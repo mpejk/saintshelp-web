@@ -133,3 +133,4 @@ details{border-top:1px solid var(--line)}summary{padding:10px 0;cursor:pointer}s
 @media print{.top,.nav,.foot,.row,.bar,.turn,.pick{display:none!important}}
 b,strong{font-weight:400}.lead b{font:400 1.05em/1.3 var(--head);color:var(--ink)}.bar b{font:400 19px/1.3 var(--head)}
 #resume,#empty,.lead+.go,.lead+#resume+.go{text-align:center}
+[data-act=save] .on,[data-act=save][aria-pressed=true] .off{display:none}[data-act=save][aria-pressed=true] .on{display:inline}

@@ -4,10 +4,12 @@ const SHELL = ["", "themes/", "library/", "saved/", "about/", "emblem.svg", "sty
 // All or nothing, and past the browser's own cache: half a shell, or one of two releases, would not work offline.
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(SHELL.map((p) => new Request(BASE + p, { cache: "reload" }))))); });
 self.addEventListener("activate", (e) => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith("saintshelp-") && k !== KEEP && k !== PAGES) await caches.delete(k);
+  let renewed = false;
+  for (const k of await caches.keys()) if (k.startsWith("saintshelp-") && k !== KEEP && k !== PAGES) renewed = (await caches.delete(k)) || renewed;
   const c = await caches.open(KEEP);                                          // and the search data of older releases
   for (const r of await c.keys()) { const p = new URL(r.url).pathname.slice(BASE.length); if (/^[dm]\//.test(p) && !NOW.some((x) => p.startsWith(x))) await c.delete(r); }
   await self.clients.claim();
+  if (renewed) for (const w of await self.clients.matchAll({ type: "window" })) if (w.url === self.location.origin + BASE) w.navigate(w.url).catch(() => {});      // the old front page is on the screen: show the new one
 })()));
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin || !u.pathname.startsWith(BASE)) return;
@@ -19,7 +21,8 @@ self.addEventListener("fetch", (e) => {
   })());
   e.respondWith((async () => {
     const c = await caches.open(PAGES), page = e.request.mode === "navigate" || u.pathname.endsWith("/"), key = page ? u.pathname : u.pathname + u.search;      // never the question itself
-    try { const r = await fetch(e.request); if (r.ok) e.waitUntil(c.put(key, r.clone()).catch(() => {})); return r; }
+    try { const r = await fetch(e.request, page ? { cache: "no-cache" } : undefined);      // a new release shows at the next visit, not ten minutes later
+      if (r.ok) e.waitUntil(c.put(key, r.clone()).catch(() => {})); return r; }
     catch (err) { const hit = await c.match(key); if (hit) return hit; if (e.request.mode === "navigate") { const h = await c.match(BASE); if (h) return h; } throw err; }
   })());
 });

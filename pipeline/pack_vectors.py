@@ -18,7 +18,9 @@ life-of-campion life-of-francis life-of-ignatius-spencer life-of-frances-of-rome
 
 # Passages that could wound someone who asks in trouble (blame for the bereaved, "leave off remedies", harsh words on wives or children)
 # stay readable in their books but are not given as answers. Known by book and by words that occur in them.
-NOT_AN_ANSWER = {"julian-revelations": ["But in God there may be no wrath", "our Lord was never wroth", "suffereth Him not to be wroth", "God rejoiceth that He is our Mother", "which is our Mother as anent the Substance"],
+NOT_AN_ANSWER = {"jerome-letters": ["as often as I render her due to my wife"], "baker-sermons": ["(Peroration"], "augustine-tractates-john": ["Moses ate manna, Aaron ate manna"],
+"kinkead-baltimore-catechism": ["in case the person should die without the Sacraments", "It would be terrible to let such persons die"],
+"julian-revelations": ["But in God there may be no wrath", "our Lord was never wroth", "suffereth Him not to be wroth", "God rejoiceth that He is our Mother", "which is our Mother as anent the Substance"],
 "hermas-shepherd": ["there is but one repentance to the servants of God", "he has opportunity to repent but once"], "damascene-orthodox-faith": ["we do not speak of the Spirit as from the Son"], "brother-lawrence": ["leave off human remedies"], "chrysostom-ephesians": ["be she drunkard, or railer", "so advantageous for moulding a wife"], "stapleton-catholic-morals": ["the evil of its birth"],
 "gibbons-faith-of-our-fathers": ["frightful death of Maria Monk"], "five-minute-sermons-1": ["eternal woe to you guilty", "revolting spectacles to men and angels"], "desales-devout-life": ["I would sooner see you die than"],
 "ambrose-repentance-virgins": ["God is not offended by a remedy against evil"], "albert-union-with-god": ["mere nothing"], "desales-letters-world": ["the shortest is the best"]}
@@ -58,6 +60,7 @@ if __name__ == "__main__":
     n = np.array([len(x["t"].split()) for x in rows]); p = p * np.clip(n / 45, .3, 1)          # very short scraps rarely stand alone
     known = {k for k, v in BOOKS.items() if v[6][0] == "ia"}; words = scans.vocab(known)
     hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d|On the contrary, It (seems|would seem))", x["t"]))
+                     or x["b"].startswith("aquinas") and x["t"].startswith("On the contrary") and "I answer that" not in x["t"]      # one side of the question; his own answer comes after it
                      or "[...]" in x["t"]                                             # a line lost in the scan
                      or x["b"] == "aquinas-prayer" and bool(re.match(r"\d\. |But some |Some, however", x["t"]))      # objections, set out with their answers
                      or bool(re.search(NOT_IN_ANSWERS.get(x["b"], r"(?!)"), x["h"]))

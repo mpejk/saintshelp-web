@@ -67,7 +67,7 @@ const nice = (s) => esc(s).replace(/\\n/g, "<br>");
 
 // ---- passages as HTML ----
 const verseMark = (h) => h.replace(/^\[(\d+)\] ?/, '<sup>$1</sup>');
-const number = (h) => h.replace(/^(\d{1,3}\.) /, '<span class="no">$1</span> ');      // the edition's own paragraph numbers, set quietly
+const number = (h) => h.replace(/^(\d{1,3}(?:\.| Q\.)) /, '<span class="no">$1</span> ');      // the edition's own paragraph numbers, set quietly
 export function passageHtml(b, p) { return p.parts.map((x) => `<p>${b.shelf === "scripture" ? verseMark(nice(x.text)) : number(nice(x.text))}</p>`).join(""); }
 const pageOf = (b, n) => { let k = b.pages.findIndex((pg) => pg[0].passages[0].n > n); return k < 0 ? b.pages.length : k; };
 function unnamed(b) { return /^(revised|from the)|not named/.test(b.translator); }                  // not a name: no "tr." in front
@@ -76,7 +76,7 @@ const creditPlain = (b) => [b.translator && (unnamed(b) ? "" : "tr. ") + b.trans
 export function find(slug, n) { const b = bySlug.get(slug); for (const s of b.sections) for (const p of s.passages) if (p.n === n) return { b, s, p }; throw new Error(`${slug} has no passage ${n}`); }
 export function reference(b, s, p) { const r = sectionRef(b, s), x = b.shelf === "scripture" && verses(p); return x ? `${r}:${x[0]}${x[1] > x[0] ? "–" + x[1] : ""}` : r; }
 
-const button = (k, en, hr) => `<button type="button" data-act="${k}">${icons[k === "save" ? "saved" : k]}${T(en, hr)}</button>`, save = button("save", "Save", "Spremi"), share = button("share", "Share", "Podijeli");
+const button = (k, en, hr) => `<button type="button" data-act="${k}">${icons[k === "save" ? "saved" : k]}${k === "save" ? `<span class="off">${T(en, hr)}</span><span class="on">${T("Saved", "Spremljeno")}</span>` : T(en, hr)}</button>`, save = button("save", "Save", "Spremi"), share = button("share", "Share", "Podijeli");
 const actions = `<div class="acts">${save}${share}</div>`, allActions = `<div class="acts">${save}${button("copy", "Copy", "Kopiraj")}${share}</div>`;      // a passage in the list; one picked in the reader
 write("js/parts.js", `export const icons = ${JSON.stringify(actions)};\n`);
 function card(slug, n) {
@@ -115,18 +115,19 @@ const shelfHtml = SHELVES.map(([id, en, hr]) => {
   const authors = new Map(); for (const b of list) { if (!authors.has(b.author)) authors.set(b.author, []); authors.get(b.author).push(b); }
   return `<section class="shelf" id="${id}"><h2>${T(en, hr)}</h2><dl lang="en">${[...authors].map(([a, bs]) => `<div data-find="${esc((a + " " + bs.map((b) => b.title).join(" ")).toLowerCase())}"><dt>${esc(a)}<small lang="en">${esc(bs[0].dates || "")}</small></dt><dd>${bs.map((b) => `<a href="${BASE}library/${b.slug}/">${esc(b.title)}</a>`).join("")}</dd></div>`).join("")}</dl></section>`;
 }).join("");
-const FIRST = ["imitation-of-christ", "liguori-preparation-for-death", "montfort-true-devotion", "kinkead-baltimore-catechism", "augustine-confessions", "therese-story-of-a-soul"].map((k) => bySlug.get(k)).filter(Boolean);
+const FIRST = ["imitation-of-christ", "liguori-glories-of-mary", "montfort-true-devotion", "kinkead-baltimore-catechism", "augustine-confessions", "therese-story-of-a-soul"].map((k) => bySlug.get(k)).filter(Boolean);
 const first = `<section class="shelf first"><h2>${T("Books to begin with", "Knjige za početak")}</h2><ul lang="en">${FIRST.map((b) => `<li><a href="${BASE}library/${b.slug}/">${esc(b.title)}<small>${esc(b.author)}</small></a></li>`).join("")}</ul></section>`;
 const totalWords = books.reduce((a, b) => a + b.words, 0);
 page("library/", {
   title: "Library – SaintsHelp", titleHr: "Knjižnica – SaintsHelp", page: "library", script: "library",
   desc: `${books.length} books by and about the saints, free to read.`,
-  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain.`, `${books.length} knjiga, ${String(Math.round(totalWords / 1e5) / 10).replace(".", ",")} milijuna riječi. Sve su tiskane prije 1930. i u javnoj su domeni. Knjige su na engleskom.`)}</p>
+  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain.`, `${books.length} ${[2, 3, 4].includes(books.length % 10) && ![12, 13, 14].includes(books.length % 100) ? "knjige" : "knjiga"}, ${String(Math.round(totalWords / 1e5) / 10).replace(".", ",")} milijuna riječi. Sve su tiskane prije 1930. i u javnoj su domeni. Knjige su na engleskom.`)}</p>
 <p id="resume" hidden></p>
 <label class="field"><span class="vh">${T("Find a book or author", "Pronađi knjigu ili autora")}</span><input id="find" type="search" autocomplete="off" ${attr("placeholder", "Find a book or author", "Pronađi knjigu ili autora")}></label>
 <div role="status"><p id="none" hidden>${T("No book or author by that name.", "Nema knjige ni autora s tim imenom.")}</p></div>
 <nav class="jump">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<a href="#${id}">${T(en, hr)}</a>`).join("")}</nav>${first}${shelfHtml}`,
 });
+const rough = new Set(); { let i = 0; for (const b of books) { let all = 0, off = 0; for (const x of b.sections) for (const _ of x.passages) { all++; off += prior[i++] === 0; } if (b.source.scan && off / all > 0.45) rough.add(b.slug); } }      // scans in which about half the passages hold a doubtful word
 for (const b of books) {
   const groups = []; const seen = new Set();
   b.pages.forEach((pg, k) => pg.forEach((x) => {
@@ -145,7 +146,7 @@ for (const b of books) {
 <p class="lead"><b>${esc(b.author)}</b>${b.dates ? ` <span lang="en">(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span lang="en">${esc(b.about)}.</span>` : ""}</p>
 <p class="go"><a class="btn" id="start" href="${BASE}read/${b.slug}/1/">${T("Start reading", "Počni čitati")}</a></p>
 <form class="inside" action="${BASE}" method="get"><input type="hidden" name="in" value="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input name="q" type="search" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
-${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, so a few words may be misread. Passages with a doubtful word are left out of the search results. Compare with the page before you quote it in print.`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a> pa je poneka riječ možda krivo pročitana. Odlomci s dvojbenom riječju ne prikazuju se u rezultatima pretrage. Prije objavljivanja navoda usporedite ga sa stranicom.`)}</p>` : ""}
+${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Passages with a doubtful word are left out of the search results. Compare with the page before you quote it in print.`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a> ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Odlomci s dvojbenom riječju ne prikazuju se u rezultatima pretrage. Prije objavljivanja navoda usporedite ga sa stranicom.`)}</p>` : ""}
 <h2>${T("Contents", "Sadržaj")}</h2>${toc}
 <h2>${T("This edition", "Ovo izdanje")}</h2><dl class="facts">${b.translator ? `<dt>${T("Translation", "Prijevod")}</dt><dd>${esc(b.translator)}</dd>` : ""}<dt>${T("Published", "Objavljeno")}</dt><dd>${esc(b.edition)}</dd>${b.written ? `<dt>${T("Written", "Napisano")}</dt><dd>${esc(b.written)}</dd>` : ""}<dt>${T("Text from", "Tekst iz")}</dt><dd><a href="${esc(b.source.url)}">${esc(b.source.name)}</a></dd><dt>${T("Length", "Duljina")}</dt><dd>${n0(b.words)} ${T("words", "riječi")}</dd></dl>`,
   });
@@ -190,8 +191,8 @@ page("", {
   desc: `Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} books, free, no account.`,
   body: `<div class="ask"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="${BASE}emblem.svg#full"/></svg><h1>${T("The counsel of the saints, in their own words", "Savjet svetaca, njihovim riječima")}</h1>
 <p class="epi"><span lang="en">Seek counsel always of a wise man.</span> <cite>${T("Tobias 4:19", "Tobija 4, 19")}</cite></p>
-<form id="ask" action="${BASE}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="search" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button>${T("Search", "Traži")}</button>
-<div class="where"><span>${T("Search in", "Traži u")}</span>${scope}</div></form></div>
+<form id="ask" action="${BASE}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="go" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button>${T("Ask", "Pitaj")}</button>
+<div class="where"><span>${T("Look in", "Traži u")}</span>${scope}</div></form></div>
 <div id="results" hidden></div>
 <div id="front">
 <p id="resume" hidden></p>

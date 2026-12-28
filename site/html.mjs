@@ -5,7 +5,7 @@ export const T = (en, hr) => `<span data-l="en" lang="en">${en}</span><span data
 export const attr = (name, en, hr) => `${name}="${esc(en)}" data-${name}-en="${esc(en)}" data-${name}-hr="${esc(hr)}"`;
 
 export function shell({ base, site, v, title, desc, body, page, cls = "", script = "", path = "", titleHr, head = "" }) {
-  const nav = [["search", "", "Search", "Traži"], ["themes", "themes/", "Subjects", "Teme"], ["library", "library/", "Library", "Knjižnica"], ["saved", "saved/", "Saved", "Spremljeno"]]
+  const nav = [["search", "", "Ask", "Pitaj"], ["themes", "themes/", "Subjects", "Teme"], ["library", "library/", "Library", "Knjižnica"], ["saved", "saved/", "Saved", "Spremljeno"]]
     .map(([k, href, en, hr]) => `<a href="${base}${href}"${page === k ? ' aria-current="page"' : ""}>${icons[k]}${T(en, hr)}</a>`).join("");
   return `<!doctype html>
 <html lang="en" data-lang="en" data-base="${base}" data-d="${v.data}" data-m="${v.model}">
