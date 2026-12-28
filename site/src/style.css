@@ -78,6 +78,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 .quote{padding:32px 0 20px;border-bottom:1px solid var(--line)}.quote:last-child{border:0}
 .quote blockquote,.text{font:400 calc(21px*var(--size))/1.58 var(--read);hyphens:manual;overflow-wrap:break-word}
 .quote blockquote{margin:0 0 16px;text-wrap:pretty}.quote blockquote p{margin:0 0 .6em}.quote blockquote p:last-child{margin:0}
+.no{font:.7em/1 var(--ui);color:var(--soft)}
 sup{font:700 .6em/0 var(--ui);color:var(--red);margin-right:.25em;vertical-align:.5em}
 .src{margin:0;line-height:1.4;color:var(--soft)}.src b{color:var(--red)}.src cite{font:italic 400 18px/1.4 var(--read);color:var(--ink)}.src b+cite{margin-left:.35em}
 .src .ref,.src .cred{display:block;font-size:16px}

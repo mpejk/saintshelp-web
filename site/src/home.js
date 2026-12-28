@@ -15,7 +15,7 @@ const get = (u, cache = "default") => fetch(u, { cache }).then((r) => { if (!r.o
 const json = (u) => get(u).then((r) => r.json());
 const ready = () => (ready.p ||= json(DATA + "meta.json").then((m) => {
   meta = m; progress = 0; const w = (worker = new Worker(new URL("./worker.js", import.meta.url), { type: "module" }));
-  worker.postMessage({ type: "init", meta: { ...m, books: m.books.map(({ slug, author, title, shelf, o, c }) => ({ slug, author, title, shelf, o, c })) }, urls: { data: DATA, model: MODEL, bytes: m.bytes, keep: OFFLINE && !navigator.connection?.saveData } });
+  worker.postMessage({ type: "init", meta: { ...m, books: m.books.map(({ slug, author, title, shelf, o, c }) => ({ slug, author, title, shelf, o, c })) }, urls: { data: DATA, model: MODEL, bytes: m.bytes, themes: Object.keys(m.themes).map((t) => `${BASE}themes/${t}/`), keep: OFFLINE && !navigator.connection?.saveData } });
   w.onmessage = onMessage; w.onerror = () => { w.terminate(); if (w !== worker) return; ready.p = null; if (open) fail(); };      // the next search starts a new one
 }).catch((e) => { ready.p = null; throw e; }));
 

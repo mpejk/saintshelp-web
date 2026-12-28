@@ -70,10 +70,10 @@ export class Search {
     }
     best.sort((x, y) => y[0] - x[0]);
     let cut = best;
-    if (sem) {
+    if (sem) {                                                // Croatian questions arrive as a row of English words, which compares a little lower
       let near = 0; for (let i = 0; i < sem.length; i++) if (sem[i] > near && (!this.prior || this.prior[i])) near = sem[i];
       const own = best.reduce((m, x) => Math.max(m, sem[x[1]]), 0);
-      cut = near < W.answer && !first.length ? [] : best.filter((x) => sem[x[1]] >= Math.max(own - W.spread, 0.3));
+      cut = near < (e.sure ? W.answer - 0.07 : W.answer) && !first.length ? [] : best.filter((x) => sem[x[1]] >= Math.max(own - W.spread, 0.3));
     }
     const lead = scope || only ? [] : first.map((i, k) => [(sem ? sem[i] : 0) - k * 0.01, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1]);
     const rest = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]).filter((i) => !lead.some((j) => Math.abs(i - j) < 2));

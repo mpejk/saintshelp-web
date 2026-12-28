@@ -34,7 +34,7 @@ ljut:angry anger|gnjev:anger wrath|srdzb:anger|bijes:anger wrath|zivc:anger impa
 tjesk:anxiety fear|zabrin:anxious cares|brig:cares anxiety|brin:anxious cares|stres:trouble anxiety|strah:fear|boji:fear|bojim:fear afraid|plas:fear|nemir:trouble unrest|mir:peace|spoko:peace tranquillity|sigurn:security confidence|preoptere:burdened weary|umor:weary weariness|iscrplj:weary weariness
 tug:sadness sorrow|tuz:sadness sorrow|zalos:sorrow sadness|zaljen:mourning sorrow|zalov:mourning death|depres:sadness dejection|ocaj:despair|ocaja:despair|beznad:despair hope|nad:hope|ufanj:hope confidence|utjeh:consolation comfort|utjes:consolation comfort|plac:weeping tears|suz:tears weeping|samoc:loneliness solitude|usaml:lonely solitude forsaken|napust:forsaken abandoned|ostavlj:forsaken
 smrt:death|umrl:died death departed|umr:die death|umir:dying death|pokoj:departed dead|sprovod:burial death|vjecn:eternal|raj:heaven paradise|neb:heaven|pak:hell|cistilis:purgatory|sud:judgment|usudi:dare|uskrs:resurrection easter|uskrsn:resurrection|bozic:nativity christmas|korizm:lent fasting|dosasc:advent
-bolest:sickness suffering|bolesn:sick sickness|boles:sickness|bol:pain suffering|patnj:suffering|pati:suffering|patim:suffering|trplj:suffering patience|kriz:cross|zdrav:health|star:old age|starost:old age|rak:sickness suffering|ozdrav:healing|lijec:healing physician
+bolj:better|najbolj:best|bolest:sickness suffering|bolesn:sick sickness|boles:sickness|bol:pain suffering|patnj:suffering|pati:suffering|patim:suffering|trplj:suffering patience|kriz:cross|zdrav:health|star:old age|starost:old age|rak:sickness suffering|ozdrav:healing|lijec:healing physician
 molitv:prayer|moli:pray prayer|molim:pray prayer|krunic:rosary mary|rozarij:rosary mary|meditac:meditation prayer|razmatr:meditation|sabran:recollection|rastres:distractions prayer|suho:dryness aridity|suhoc:dryness aridity|tisin:silence|sutnj:silence|sut:silence|klanj:adoration worship|slav:glory praise|hval:thanksgiving praise|zahval:gratitude thanksgiving|blagoslov:blessing
 grijeh:sin|grijes:sin|gresn:sinner|grjes:sin|ispovij:confession|ispovjed:confession|ispovje:confession|pokor:penance|pokaj:repentance contrition|kaj:repentance contrition|obrac:conversion|obrat:conversion|oprost:forgiveness pardon|oprast:forgive pardon|oprosti:forgive|milosrd:mercy|milost:grace|kriv:guilt fault|krivn:guilt remorse|savjest:conscience|skrupul:scruples conscience|sram:shame|stid:shame
 napas:temptation|kusnj:temptation trial|isku:temptation|djav:devil demons|vrag:devil|sotona:satan devil|demon:demons devil|zlo:evil|zla:evil|zlob:malice|navik:habit custom|ovisn:evil habit slave|alkohol:drunkenness wine|pij:drunkenness|pijan:drunkenness|kock:gaming dice|pornogr:lust impurity|pozud:lust concupiscence|bludn:lust fornication|necis:impurity|cistoc:chastity purity|cist:pure purity|seks:chastity lust|tijel:body
@@ -76,10 +76,10 @@ export function isCroatian(q, hint = false) {
 export function expand(q, hint = false) {
   const weights = new Map(), add = (w, x) => { for (const t of terms(w)) if (!(weights.get(t) >= x)) weights.set(t, x); };
   let text = q.trim(); const hr = isCroatian(q, hint);
-  if (hr) { const c = croatian(q); text = [...new Set(c.out)].join(" "); }
+  let sure = false; if (hr) { const c = croatian(q); sure = c.known > 1; text = [...new Set(c.out)].join(" "); }
   add(text, 1);
   const extra = [];
   for (const w of new Set(rawWords(text))) { const m = MODERN.get(w); if (m) { add(m, 0.45); extra.push(m); } }
-  return { weights, text, extra: extra.join(" "), hr };
+  return { weights, text, extra: extra.join(" "), hr, sure };
 }
 export { stem };

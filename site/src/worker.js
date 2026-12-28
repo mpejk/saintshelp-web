@@ -30,6 +30,7 @@ const keep = () => (kept ||= (async () => {
   const c = await caches.open("saintshelp-data"), rest = ["vectors.bin", "prior.bin", "meta.json", "bible.json", "days.json", ...Array.from({ length: SHARDS }, (_, i) => `w/${i}.bin`)].map((f) => urls.data + f).concat(urls.model + "model.bin", urls.model + "vocab.txt");
   const some = async () => { for (let u; (u = rest.shift()); ) if (!(await c.match(u))) { const r = await fetch(u, { cache: "force-cache" }); if (!r.ok) throw new Error(r.status); await c.put(u, r); } };
   await Promise.all([some(), some(), some(), some()]);
+  const pages = await caches.open("saintshelp-__SITE__"); for (const u of urls.themes) if (!(await pages.match(u))) await pages.add(u);      // and the theme pages, about 0.3 MB
 })().catch(() => { kept = null; }));                         // tried again after the next search
 
 const answer = (id, stage, { ids, text, hr }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, text, hr }); };

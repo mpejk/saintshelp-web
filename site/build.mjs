@@ -67,7 +67,8 @@ const nice = (s) => esc(s).replace(/\\n/g, "<br>");
 
 // ---- passages as HTML ----
 const verseMark = (h) => h.replace(/^\[(\d+)\] ?/, '<sup>$1</sup>');
-export function passageHtml(b, p) { return p.parts.map((x) => `<p>${b.shelf === "scripture" ? verseMark(nice(x.text)) : nice(x.text)}</p>`).join(""); }
+const number = (h) => h.replace(/^(\d{1,3}\.) /, '<span class="no">$1</span> ');      // the edition's own paragraph numbers, set quietly
+export function passageHtml(b, p) { return p.parts.map((x) => `<p>${b.shelf === "scripture" ? verseMark(nice(x.text)) : number(nice(x.text))}</p>`).join(""); }
 const pageOf = (b, n) => { let k = b.pages.findIndex((pg) => pg[0].passages[0].n > n); return k < 0 ? b.pages.length : k; };
 function unnamed(b) { return /^(revised|from the)|not named/.test(b.translator); }                  // not a name: no "tr." in front
 function credit(b) { return [b.translator && (unnamed(b) ? "" : T("tr.", "prev.") + " ") + esc(b.translator), esc(b.edition)].filter(Boolean).join(", "); }
@@ -93,7 +94,7 @@ for (const b of books) {
       const heads = h.slice(i).map((t, j) => { const lv = i + j === 0 && h.length > 1 ? 2 : 3; return `<h${lv}>${esc(t)}${x.first ? "" : ` <small>${T("continued", "nastavak")}</small>`}</h${lv}>`; }).join("");
       last = h;
       const paras = new Map();
-      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"`}>${b.shelf === "scripture" ? verseMark(t) : t}</span>`); });
+      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"`}>${b.shelf === "scripture" ? verseMark(t) : number(t)}</span>`); });
       return `<section data-h="${esc(sectionRef(b, x.s))}" id="s${x.i}${x.first ? "" : "-" + (k + 1)}">${heads}${[...paras.values()].map((t) => `<p>${t}</p>`).join("\n")}</section>`;
     }).join("\n");
     const nav = `<nav class="turn">${k ? `<a rel="prev" href="${BASE}read/${b.slug}/${k}/">${T("Previous page", "Prethodna stranica")}</a>` : "<span></span>"}<span>${k + 1} / ${b.pages.length}</span>${k + 1 < b.pages.length ? `<a rel="next" href="${BASE}read/${b.slug}/${k + 2}/">${T("Next page", "Sljedeća stranica")}</a>` : "<span></span>"}</nav>`;
