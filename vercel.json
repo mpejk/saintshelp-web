@@ -2,7 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "mkdir -p out && echo moved > out/moved.txt",
+  "buildCommand": "mkdir -p out && echo '<!doctype html><title>SaintsHelp</title><meta http-equiv=refresh content=\"0;url=https://mpejk.github.io/saintshelp-web/\"><a href=\"https://mpejk.github.io/saintshelp-web/\">SaintsHelp</a>' > out/index.html",
   "outputDirectory": "out",
-  "redirects": [{ "source": "/:path*", "destination": "https://mpejk.github.io/saintshelp-web/", "permanent": false }]
+  "redirects": [
+    { "source": "/", "destination": "https://mpejk.github.io/saintshelp-web/", "permanent": false },
+    { "source": "/(.*)", "destination": "https://mpejk.github.io/saintshelp-web/", "permanent": false }
+  ]
 }
