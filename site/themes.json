@@ -1,0 +1,426 @@
+{
+ "groups": [
+  {
+   "en": "In the heart",
+   "hr": "U srcu",
+   "themes": [
+    {
+     "id": "anxiety",
+     "en": "Anxiety and worry",
+     "hr": "Tjeskoba i brige",
+     "q": "How do I stop being anxious and worrying about the future?",
+     "passages": []
+    },
+    {
+     "id": "anger",
+     "en": "Anger",
+     "hr": "Ljutnja",
+     "q": "How do I overcome my anger and bad temper?",
+     "passages": []
+    },
+    {
+     "id": "sadness",
+     "en": "Sadness",
+     "hr": "Tuga",
+     "q": "What helps against sadness and dejection of spirit?",
+     "passages": []
+    },
+    {
+     "id": "discouragement",
+     "en": "Discouragement",
+     "hr": "Obeshrabrenost",
+     "q": "I keep falling and feel discouraged about my faults",
+     "passages": []
+    },
+    {
+     "id": "fear",
+     "en": "Fear",
+     "hr": "Strah",
+     "q": "I am afraid, how do I find courage in God?",
+     "passages": []
+    },
+    {
+     "id": "loneliness",
+     "en": "Loneliness",
+     "hr": "Usamljenost",
+     "q": "I feel alone and abandoned by everyone",
+     "passages": []
+    },
+    {
+     "id": "envy",
+     "en": "Envy and comparison",
+     "hr": "Zavist i uspoređivanje",
+     "q": "I am jealous of the good fortune of others",
+     "passages": []
+    },
+    {
+     "id": "pride",
+     "en": "Pride and vanity",
+     "hr": "Oholost i taština",
+     "q": "How do I recognise pride and vainglory in myself?",
+     "passages": []
+    },
+    {
+     "id": "guilt",
+     "en": "Guilt and scruples",
+     "hr": "Krivnja i skrupule",
+     "q": "I am troubled by scruples and guilt for past sins already confessed",
+     "passages": []
+    },
+    {
+     "id": "peace",
+     "en": "Inner peace",
+     "hr": "Unutarnji mir",
+     "q": "How do I keep peace of heart in all things?",
+     "passages": []
+    },
+    {
+     "id": "joy",
+     "en": "Joy",
+     "hr": "Radost",
+     "q": "Serving God with joy and cheerfulness",
+     "passages": []
+    },
+    {
+     "id": "gratitude",
+     "en": "Gratitude",
+     "hr": "Zahvalnost",
+     "q": "Giving thanks to God for everything",
+     "passages": []
+    }
+   ]
+  },
+  {
+   "en": "With other people",
+   "hr": "S drugima",
+   "themes": [
+    {
+     "id": "forgiveness",
+     "en": "Forgiving someone",
+     "hr": "Opraštanje",
+     "q": "How do I forgive someone who has hurt me?",
+     "passages": []
+    },
+    {
+     "id": "difficult-people",
+     "en": "Difficult people",
+     "hr": "Teški ljudi",
+     "q": "How to bear patiently with difficult and annoying people",
+     "passages": []
+    },
+    {
+     "id": "marriage",
+     "en": "Husband and wife",
+     "hr": "Muž i žena",
+     "q": "How should husband and wife love one another?",
+     "passages": []
+    },
+    {
+     "id": "children",
+     "en": "Raising children",
+     "hr": "Odgoj djece",
+     "q": "How should parents bring up their children?",
+     "passages": []
+    },
+    {
+     "id": "friendship",
+     "en": "Friendship",
+     "hr": "Prijateljstvo",
+     "q": "What is true friendship?",
+     "passages": []
+    },
+    {
+     "id": "gossip",
+     "en": "Gossip and the tongue",
+     "hr": "Ogovaranje i jezik",
+     "q": "Speaking ill of others, detraction and gossip",
+     "passages": []
+    },
+    {
+     "id": "judging",
+     "en": "Judging others",
+     "hr": "Osuđivanje drugih",
+     "q": "Do not judge rashly the faults of your neighbour",
+     "passages": []
+    },
+    {
+     "id": "insults",
+     "en": "When I am insulted",
+     "hr": "Kad me vrijeđaju",
+     "q": "How to accept insults, criticism and contempt",
+     "passages": []
+    },
+    {
+     "id": "the-poor",
+     "en": "The poor",
+     "hr": "Siromašni",
+     "q": "Giving alms and caring for the poor",
+     "passages": []
+    },
+    {
+     "id": "gentleness",
+     "en": "Gentleness",
+     "hr": "Blagost",
+     "q": "Meekness and gentleness towards others",
+     "passages": []
+    }
+   ]
+  },
+  {
+   "en": "In ordinary life",
+   "hr": "U svakodnevici",
+   "themes": [
+    {
+     "id": "work",
+     "en": "Daily work",
+     "hr": "Svakodnevni posao",
+     "q": "Doing ordinary daily work for the love of God",
+     "passages": []
+    },
+    {
+     "id": "money",
+     "en": "Money",
+     "hr": "Novac",
+     "q": "Riches, greed and trusting in money",
+     "passages": []
+    },
+    {
+     "id": "time",
+     "en": "Time and laziness",
+     "hr": "Vrijeme i lijenost",
+     "q": "Wasting time, idleness and putting off what is good",
+     "passages": []
+    },
+    {
+     "id": "simplicity",
+     "en": "Simplicity",
+     "hr": "Jednostavnost",
+     "q": "Living simply and content with little",
+     "passages": []
+    },
+    {
+     "id": "decisions",
+     "en": "Decisions and vocation",
+     "hr": "Odluke i poziv",
+     "q": "How do I know what God wants me to do?",
+     "passages": []
+    },
+    {
+     "id": "silence",
+     "en": "Silence",
+     "hr": "Tišina",
+     "q": "The value of silence and solitude",
+     "passages": []
+    },
+    {
+     "id": "food-and-fasting",
+     "en": "Food and fasting",
+     "hr": "Hrana i post",
+     "q": "Why should we fast, and overcome gluttony?",
+     "passages": []
+    },
+    {
+     "id": "small-things",
+     "en": "Little things",
+     "hr": "Male stvari",
+     "q": "Doing little things with great love",
+     "passages": []
+    }
+   ]
+  },
+  {
+   "en": "In trial",
+   "hr": "U kušnji",
+   "themes": [
+    {
+     "id": "suffering",
+     "en": "Suffering",
+     "hr": "Patnja",
+     "q": "Why does God allow suffering?",
+     "passages": []
+    },
+    {
+     "id": "illness",
+     "en": "Illness",
+     "hr": "Bolest",
+     "q": "How to bear sickness and pain",
+     "passages": []
+    },
+    {
+     "id": "grief",
+     "en": "Losing someone",
+     "hr": "Gubitak voljene osobe",
+     "q": "Someone I love has died, how can I bear the grief?",
+     "passages": []
+    },
+    {
+     "id": "death",
+     "en": "Death",
+     "hr": "Smrt",
+     "q": "Preparing for death without fear",
+     "passages": []
+    },
+    {
+     "id": "temptation",
+     "en": "Temptation",
+     "hr": "Napast",
+     "q": "How to resist temptation",
+     "passages": []
+    },
+    {
+     "id": "lust",
+     "en": "Purity",
+     "hr": "Čistoća",
+     "q": "Overcoming lust and guarding chastity",
+     "passages": []
+    },
+    {
+     "id": "bad-habits",
+     "en": "Bad habits",
+     "hr": "Loše navike",
+     "q": "How to break a bad habit of sin",
+     "passages": []
+    },
+    {
+     "id": "the-cross",
+     "en": "Carrying the cross",
+     "hr": "Nošenje križa",
+     "q": "Taking up the cross with patience",
+     "passages": []
+    },
+    {
+     "id": "patience",
+     "en": "Patience",
+     "hr": "Strpljivost",
+     "q": "How to grow in patience under affliction",
+     "passages": []
+    },
+    {
+     "id": "despair",
+     "en": "Despair",
+     "hr": "Očaj",
+     "q": "Do not despair of the mercy of God",
+     "passages": []
+    }
+   ]
+  },
+  {
+   "en": "With God",
+   "hr": "S Bogom",
+   "themes": [
+    {
+     "id": "how-to-pray",
+     "en": "How to pray",
+     "hr": "Kako moliti",
+     "q": "How should I pray?",
+     "passages": []
+    },
+    {
+     "id": "dryness",
+     "en": "Dryness in prayer",
+     "hr": "Suhoća u molitvi",
+     "q": "I feel nothing when I pray, dryness in prayer",
+     "passages": []
+    },
+    {
+     "id": "distractions",
+     "en": "Distractions in prayer",
+     "hr": "Rastresenost u molitvi",
+     "q": "I am distracted by wandering thoughts in prayer",
+     "passages": []
+    },
+    {
+     "id": "gods-presence",
+     "en": "God’s presence",
+     "hr": "Božja prisutnost",
+     "q": "Living always in the presence of God",
+     "passages": []
+    },
+    {
+     "id": "trust",
+     "en": "Trust in God",
+     "hr": "Pouzdanje u Boga",
+     "q": "Trusting in divine providence, abandonment to God",
+     "passages": []
+    },
+    {
+     "id": "gods-will",
+     "en": "God’s will",
+     "hr": "Božja volja",
+     "q": "Conforming my will to the will of God",
+     "passages": []
+    },
+    {
+     "id": "love-of-god",
+     "en": "Loving God",
+     "hr": "Ljubav prema Bogu",
+     "q": "How do I love God with my whole heart?",
+     "passages": []
+    },
+    {
+     "id": "mercy",
+     "en": "God’s mercy",
+     "hr": "Božje milosrđe",
+     "q": "The mercy of God towards sinners who return",
+     "passages": []
+    },
+    {
+     "id": "confession",
+     "en": "Confession",
+     "hr": "Ispovijed",
+     "q": "Why should I confess my sins to a priest?",
+     "passages": []
+    },
+    {
+     "id": "communion",
+     "en": "Holy Communion",
+     "hr": "Sveta pričest",
+     "q": "Receiving Holy Communion worthily and with devotion",
+     "passages": []
+    },
+    {
+     "id": "faith-and-doubt",
+     "en": "Faith and doubt",
+     "hr": "Vjera i sumnja",
+     "q": "I have doubts against the faith",
+     "passages": []
+    },
+    {
+     "id": "humility",
+     "en": "Humility",
+     "hr": "Poniznost",
+     "q": "What is humility and how do I become humble?",
+     "passages": []
+    },
+    {
+     "id": "our-lady",
+     "en": "Our Lady",
+     "hr": "Majka Božja",
+     "q": "Confidence in the intercession of the Blessed Virgin Mary",
+     "passages": []
+    },
+    {
+     "id": "heaven",
+     "en": "Heaven",
+     "hr": "Nebo",
+     "q": "What will the happiness of heaven be like?",
+     "passages": []
+    },
+    {
+     "id": "starting-again",
+     "en": "Starting again",
+     "hr": "Početi iznova",
+     "q": "Beginning again after falling, conversion without delay",
+     "passages": []
+    },
+    {
+     "id": "perseverance",
+     "en": "Perseverance",
+     "hr": "Ustrajnost",
+     "q": "Persevering to the end in the spiritual life",
+     "passages": []
+    }
+   ]
+  }
+ ]
+}

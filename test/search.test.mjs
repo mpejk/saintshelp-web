@@ -1,0 +1,38 @@
+// Real questions, asked the way people ask them. These guard the search against getting worse.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { engine } from "../site/engine.mjs";
+import { bibleRef } from "../site/src/bible.js";
+import { expand } from "../site/src/vocabulary.js";
+import { stem } from "../site/src/text.js";
+
+const e = engine();
+const ask = async (q, o) => { const r = await e.search(q, o); return { ...r, hits: r.ids.map((id) => ({ slug: e.bookOf(id).slug, author: e.bookOf(id).author, shelf: e.bookOf(id).shelf, text: e.texts[id] })) }; };
+
+const EVERYDAY = [
+  ["How do I forgive someone who hurt me?", /forgiv|enem|injur|pardon/i], ["I am so angry with my husband", /ang(er|ry)|wrath|passion|meek/i], ["I can't stop worrying about the future", /anxi|solicit|care|morrow|worr|future/i],
+  ["My mother died and I miss her", /mother|death|died|mourn|depart|weep/i], ["I get distracted when I pray", /distract|wander|thought|attent/i], ["I feel nothing when I pray", /dry|arid|consolat|desolat|devotion|prayer/i],
+  ["how to deal with gossip", /detract|slander|backbit|tongue|speak|talk/i], ["I keep committing the same sin", /sin|fall|habit|relapse/i], ["how should I raise my children", /child|son|parent/i], ["am I too proud?", /prid|proud|humil|vain/i],
+  ["I am afraid of dying", /death|die|dying/i], ["how much should I give to the poor", /poor|alms/i], ["I'm lazy and waste time", /sloth|idle|time|lazy/i], ["trust in God when everything goes wrong", /trust|confiden|providen|adversit|will of God/i],
+];
+test("everyday questions are answered to the point", async () => {
+  for (const [q, re] of EVERYDAY) { const { hits } = await ask(q); assert(hits.length >= 5, `${q}: ${hits.length} passages`); const ok = hits.slice(0, 5).filter((h) => re.test(h.text)).length; assert(ok >= 4, `${q}: only ${ok} of 5 to the point`); }
+});
+test("Croatian questions find the same kind of passage", async () => {
+  for (const [q, re] of [["Kako oprostiti onome tko me povrijedio?", /forgiv|injur|enem|pardon/i], ["Ljut sam na svoju djecu", /ang|child|wrath/i], ["Bojim se smrti", /death|die|dying/i], ["Ne mogu moliti, rastresen sam", /pray|distract/i], ["Kako odgajati djecu?", /child|son|educat/i]]) {
+    const { hits, hr } = await ask(q); assert(hr, q); assert(hits.slice(0, 5).filter((h) => re.test(h.text)).length >= 4, q);
+  }
+});
+test("results come from several authors", async () => { const { hits } = await ask("what is humility"); assert(new Set(hits.slice(0, 5).map((h) => h.author)).size >= 3); });
+test("the scope is respected", async () => {
+  assert((await ask("patience", { scope: "scripture" })).hits.every((h) => h.shelf === "scripture"));
+  assert((await ask("time and memory", { scope: "augustine-confessions" })).hits.every((h) => h.slug === "augustine-confessions"));
+  assert((await ask("What did Augustine say about friendship?")).hits.every((h) => /Augustine/.test(h.author)));
+});
+test("a question the library cannot answer gets an honest empty result", async () => { for (const q of ["best pizza in New York", "how to fix a python import error", "football results tonight", "asdf qwerty zxcv"]) assert.equal((await ask(q)).hits.length, 0, q); });
+test("matching by wording alone works while the model loads", async () => { const { hits } = await ask("patience in suffering", { embed: null }); assert(hits.length >= 5 && hits.slice(0, 5).every((h) => /patien|suffer/i.test(h.text))); });
+test("Bible references are recognised", () => {
+  assert.deepEqual([bibleRef("John 3:16").book, bibleRef("John 3:16").chapter], ["John", 3]); assert.equal(bibleRef("Psalm 23").chapter, 22); assert.equal(bibleRef("1 Samuel 3").book, "1 Kings"); assert.equal(bibleRef("Mt 5,3").book, "Matthew"); assert.equal(bibleRef("how to pray"), null); assert.equal(bibleRef("my 3 children"), null);
+});
+test("language detection", () => { assert(expand("Kako moliti").hr); assert(expand("tjeskoba i strah").hr); for (const q of ["how to pray", "pride", "sin", "peace", "I am sad", "do I need a priest"]) assert(!expand(q).hr, q); assert(expand("mir", true).hr); });
+test("word forms meet", () => { assert.equal(stem("prayers"), stem("prayeth")); assert.equal(stem("neighbour"), stem("neighbors")); assert.equal(stem("forgiving"), stem("forgive")); });

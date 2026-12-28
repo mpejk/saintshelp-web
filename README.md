@@ -1,50 +1,64 @@
 # SaintsHelp
 
-A citation-only search engine over classic spiritual texts. Users ask questions and receive verbatim passages from the books — no AI-generated answers.
+**Find what the saints actually said.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written or summarised by AI.
 
-**Live**: [saintshelp.com](https://saintshelp.com)
+Live: [saintshelp.com](https://saintshelp.com)
 
-## Stack
+The whole site is a folder of plain files. There is no server, database, account, key or monthly cost. Any static host can serve it; this repository publishes itself to GitHub Pages.
 
-- **Framework**: Next.js 16 (App Router, client components)
-- **Hosting**: Vercel
-- **Database**: Supabase (PostgreSQL + pgvector + Auth + Storage)
-- **Embeddings**: Voyage AI (voyage-3, 1024 dims)
-- **Styling**: Inline React styles with light/dark theme system
+## Run it
 
-## Features
-
-- **Semantic search** across uploaded PDF books using vector similarity
-- **Conversational context** — follow-up questions reference prior conversation
-- **Full-book reader** — expand any passage to read the entire book in a scrollable overlay
-- **Icon-based UI** — expand, feedback (good/confused), and copy controls on each passage
-- **Book management** — admin upload, topic tagging, user book selection
-- **Auth flow** — sign up, email confirm, admin approval
-- **Dark mode** with flash-free hydration
-
-## Development
+Needs Node 20 or later. There is nothing to install.
 
 ```bash
-npm install
-npm run dev          # http://localhost:3000
-npx tsc --noEmit     # type-check
+npm run dev
 ```
 
-Required environment variables in `.env.local`:
-```
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-VOYAGE_API_KEY=
-```
-
-## Deploy
+opens the site on http://localhost:3000.
 
 ```bash
-npx vercel build
-npx vercel deploy --prebuilt
-npx vercel alias <url> saintshelp.com
-npx vercel alias <url> www.saintshelp.com
+npm test
 ```
 
-See [CLAUDE.md](./CLAUDE.md) for full architecture documentation.
+checks the texts, the search and the built site.
+
+## How it is put together
+
+| Folder | What it holds |
+|---|---|
+| `library/texts/` | One text file per book. This is the only source of every quotation on the site. |
+| `library/catalog.json` | Title, author, translator, edition, year and origin of each book. The readable version is [CATALOGUE.md](CATALOGUE.md). |
+| `data/` | What the search needs: one small vector per passage, and a small language model that turns a question into a vector. |
+| `site/` | The generator (`build.mjs`), the browser code (`src/`), and the chosen passages for each theme (`themes.json`). |
+| `pipeline/` | Python scripts that import books and compute `data/`. Needed only when books change. |
+| `test/` | The automated checks. |
+
+### The search
+
+1. The question is matched by wording (an ordinary word index, instant).
+2. A small model, running in the visitor's browser, compares its meaning with every passage.
+3. The two are combined, at most two passages per author are shown first, and weak matches are left out. If nothing is close enough, the site says so.
+
+The model can compare texts. It cannot write any. Questions never leave the device. Croatian questions are matched to English search words (`site/src/vocabulary.js`); quotations are not translated.
+
+## Add a book
+
+1. Add an entry to `pipeline/sources.py` and, for a new author, one to `pipeline/authors.py`. Only editions printed before 1930, with a named translator. No machine translations.
+2. Put the downloaded original in the raw folder and run `pipeline/refresh.sh RAW_FOLDER MODEL_FOLDER`.
+3. Read a few pages of the result, then run `npm test`.
+
+`node site/try.mjs "your question"` prints what the site would answer.
+
+Passage numbers can shift when a book's text changes. `site/themes.json` refers to passages by number, and `pipeline/refresh.sh` moves those references along with the text.
+
+## Publish
+
+A push to `main` runs the tests and publishes to GitHub Pages (`.github/workflows/site.yml`). `vercel.json` lets Vercel serve the same files.
+
+## The earlier version
+
+The first SaintsHelp (Next.js, Supabase, Voyage AI, accounts) is kept on the branch [`legacy/nextjs-supabase`](https://github.com/mpejk/saintshelp-web/tree/legacy/nextjs-supabase). Its database and uploaded books were not touched.
+
+## Rights
+
+The books are in the public domain in the United States. The fonts (Libre Bodoni, Gentium Book Plus, Alegreya Sans) are under the SIL Open Font License; the licences are in `site/static/fonts/`.

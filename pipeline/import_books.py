@@ -24,7 +24,8 @@ REJECT = re.compile(r"chat\s?gpt|gpt-\d|the below translation|(latin|greek|syria
 JUNK = re.compile(r"^(table of )?contents?\b|^(general )?index\b|transcriber|^foot-?notes?:?$|^notes?:?\.?$|errata|corrigenda|list of (the )?illustrations|^illustrations|publisher|advertisement|project gutenberg|full license|imprimatur|approbation|^dedication|^bibliograph|by the same author|e-text prepared|^introduct|^preface|translator.s (note|preface)|editor.s (note|preface)|^prefatory|^glossary|^declaration", re.I)
 
 def norm(s):
-    s = html.unescape(s)
+    s = re.sub(r"</?(i|b|em|sup|a)\b[^>]*>", "", html.unescape(s)).replace("&eumlaut;", "e").replace("elo-eumlaut;", "eloe").replace("&oelig;", "œ")
+    s = re.sub(r"(?<=[a-z])Ã(?=[a-z])", "", s)
     s = unicodedata.normalize("NFC", s).replace("\u00ad", "").replace("\ufeff", "").replace("\u200b", "")
     s = s.replace("\xa0", " ").replace("ﬁ", "fi").replace("ﬂ", "fl")
     s = re.sub(r"\[(pg|page)\.? ?[ivxlc\d]+\]|\{\d+\}|\{[ivxlc]+\}", " ", s, flags=re.I)

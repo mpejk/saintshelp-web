@@ -1,30 +1,14 @@
 {
-  "name": "web",
-  "version": "0.1.0",
+  "name": "saintshelp",
+  "version": "2.0.0",
   "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "build": "node site/build.mjs",
+    "test": "node --test --test-concurrency=4 test/",
+    "serve": "node site/serve.mjs",
+    "dev": "node site/build.mjs && node site/serve.mjs"
   },
-  "dependencies": {
-    "@supabase/supabase-js": "^2.97.0",
-    "next": "16.1.6",
-    "pdf-parse": "^2.4.5",
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.1.6",
-    "pg": "^8.19.0",
-    "postgres": "^3.4.8",
-    "tailwindcss": "^4",
-    "typescript": "^5"
-  }
+  "engines": { "node": ">=20" }
 }

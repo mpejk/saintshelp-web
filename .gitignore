@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# built site and python leftovers
+/dist/
+/dist-test/
+__pycache__/

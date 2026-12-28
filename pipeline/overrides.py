@@ -39,7 +39,7 @@ OV = {
  "hammer-thoughts-saints": {"days": 1, "sub": [(r'^"Every day will I bless Thee.*\)\. ?', "")]},
  "gilli-month-of-mary": {"drop": r"Sister of the Institute|Books for the Month"},
  "newman-sermons-7": {"min": 150}, "newman-sermons-8": {"min": 150},
- "newman-gerontius": {"drop": r"John Henry Newman|Eternal Years"},
+ "newman-gerontius": {"drop": r"John Henry Newman|Eternal Years|^The Dream of Gerontius$", "dropp": r"^(LONDON|LONGMANS|Copyright|BY$|All rights|First edition|FRATRI|JOANNI|ORATORII)"},
  "life-of-francis": {"from": r"> Book I$", "path_from": 1, "sub": [(r"^The Life and Legends of Saint.*", "Book I")]},
  "butler-lives-1": {}, "bede-history": {"from": r"Book I >", "drop": r"^Bede.s Ecc"},
  "life-of-frances-of-rome": {"drop": r"^With$", "min": 150},
