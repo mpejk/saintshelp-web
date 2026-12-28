@@ -10,7 +10,7 @@ import { shell, esc, T, attr } from "./html.mjs";
 import { icons } from "./icons.mjs";
 
 const BASE = (process.env.BASE || "/").replace(/\/*$/, "/");
-const SITE = (process.env.SITE || "https://saintshelp.com").replace(/\/+$/, "");
+const SITE = (process.env.SITE || "https://www.saintshelp.com").replace(/\/+$/, "");
 const OUT = path.join(ROOT, process.env.OUT || "dist");
 const read = (f, enc = "utf8") => fs.readFileSync(path.join(ROOT, f), enc);
 const write = (f, s) => { const p = path.join(OUT, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };

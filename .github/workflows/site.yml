@@ -28,24 +28,19 @@ jobs:
       pages: write
     env:
       GH_TOKEN: ${{ github.token }}
+      DOMAIN: www.saintshelp.com            # the file CNAME on gh-pages tells GitHub Pages the domain
+      SITE: https://www.saintshelp.com
+      BASE: /
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Ask GitHub for the public address
-        run: |
-          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
-          cname=$(jq -r '.cname // ""' "$RUNNER_TEMP/pages.json")
-          site=$(jq -r '.html_url' "$RUNNER_TEMP/pages.json")
-          site=${site%/}; site=https://${site#*://}   # reported as http until the certificate of a new domain is ready
-          rest=${site#https://}; folder=${rest#"${rest%%/*}"}
-          printf '%s\n' "SITE=$site" "BASE=$folder/" "CNAME=$cname" | tee -a "$GITHUB_ENV"
       - run: npm run build
       - name: Publish
         run: |
           cd dist
           touch .nojekyll
-          if [ -n "$CNAME" ]; then echo "$CNAME" > CNAME; fi
+          echo "$DOMAIN" > CNAME
           git init -q -b gh-pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

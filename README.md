@@ -2,7 +2,7 @@
 
 **Find what the saints actually said.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written or summarised by AI.
 
-Live: [mpejk.github.io/saintshelp-web](https://mpejk.github.io/saintshelp-web/) (and saintshelp.com once the domain points to GitHub Pages)
+Live: [www.saintshelp.com](https://www.saintshelp.com/)
 
 The whole site is a folder of plain files. There is no server, database, account, key or monthly cost. Any static host can serve it; this repository publishes itself to GitHub Pages.
 
@@ -53,9 +53,9 @@ Passage numbers can shift when a book's text changes. `site/themes.json` refers 
 
 ## Publish
 
-GitHub is the only service the site needs. A push to `main` runs the tests, builds the site and puts it on the branch `gh-pages` as a single commit (`.github/workflows/site.yml`); GitHub Pages serves that branch at https://mpejk.github.io/saintshelp-web/. Do not edit `gh-pages` by hand: every run replaces it. A pull request is only tested and built.
+GitHub is the only service the site needs. A push to `main` runs the tests, builds the site and puts it on the branch `gh-pages` as a single commit (`.github/workflows/site.yml`); GitHub Pages serves that branch at https://www.saintshelp.com/ (the domain is set as `DOMAIN` in the workflow; the DNS records are at GoDaddy). Do not edit `gh-pages` by hand: every run replaces it. A pull request is only tested and built.
 
-To use a custom domain, set it under Settings → Pages, point the domain's DNS records at GitHub, then run "Test and publish" once by hand (Actions → Test and publish → Run workflow). The build asks GitHub for the site's address, so links, canonical addresses and the sitemap follow the domain.
+To move to another domain, point its DNS records at GitHub, then change `DOMAIN`, `SITE` and `BASE` in the workflow. Links, canonical addresses and the sitemap follow.
 
 To build for another address yourself: `SITE=https://example.org/folder BASE=/folder/ npm run build`.
 

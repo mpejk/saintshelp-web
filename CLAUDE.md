@@ -49,6 +49,6 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 
 ## Publishing
 
-A push to `main` tests, builds and publishes `dist/` as a single commit on the branch `gh-pages`, which GitHub Pages serves (`.github/workflows/site.yml`; `BASE` and `SITE` come from the Pages settings). Never edit `gh-pages` by hand. GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The custom domain is set under Settings → Pages.
+A push to `main` tests, builds and publishes `dist/` as a single commit on the branch `gh-pages`, which GitHub Pages serves (`.github/workflows/site.yml`; the domain is set there as `DOMAIN`, `SITE` and `BASE`). Never edit `gh-pages` by hand. GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The DNS records of saintshelp.com are at GoDaddy; its MX and TXT records are for sending email.
 
 The former app (Next.js, Supabase, Voyage AI) is on the branch `legacy/nextjs-supabase`. Its production database and stored PDFs still exist and must not be changed or deleted without the owner's explicit word.
