@@ -115,7 +115,7 @@ BOOKS = {
  "baker-sermons": ("Sermons", "Fr. Francis A. Baker", "", "1867", "1865", P, ("pg", 58812), {}),
  "gibbons-faith-of-our-fathers": ("The Faith of Our Fathers", "James Cardinal Gibbons", "", "1917", "1876", P, ("pg", 27435), {}),
  "stapleton-catholic-morals": ("Explanation of Catholic Morals", "John H. Stapleton", "", "1904", "1904", P, ("pg", 18438), {}),
- "kinkead-baltimore-catechism": ("An Explanation of the Baltimore Catechism", "Thomas L. Kinkead", "", "1891", "1891", P, ("pg", 14554), {}),
+ "kinkead-baltimore-catechism": ("An Explanation of the Baltimore Catechism", "Thomas L. Kinkead", "", "1921 (first published 1891)", "1891", P, ("pg", 14554), {}),
  # ---- added from the Christian Classics Ethereal Library -------------------------------------
  "desales-devout-life": ("Introduction to the Devout Life", "St. Francis de Sales", "Rivingtons edition, translator not named", "1876", "1609", S, ("ccel", "desales/devout_life"), {}),
  "desales-love-of-god": ("Treatise on the Love of God", "St. Francis de Sales", "Henry Benedict Mackey", "1884", "1616", S, ("ccel", "desales/love"), {}),

@@ -41,7 +41,7 @@ OV = {
  "newman-sermons-7": {"min": 150}, "newman-sermons-8": {"min": 150},
  "newman-gerontius": {"drop": r"John Henry Newman|Eternal Years|^The Dream of Gerontius$", "dropp": r"^(LONDON|LONGMANS|Copyright|BY$|All rights|First edition|FRATRI|JOANNI|ORATORII)"},
  "life-of-francis": {"from": r"> Book I$", "path_from": 1, "sub": [(r"^The Life and Legends of Saint.*", "Book I")]},
- "butler-lives-1": {}, "bede-history": {"from": r"Book I >", "drop": r"^Bede.s Ecc"},
+ "butler-lives-1": {"from": r"^January I\b"}, "bede-history": {"from": r"Book I >", "drop": r"^Bede.s Ecc"},
  "life-of-frances-of-rome": {"drop": r"^With$", "min": 150},
  "life-of-campion": {"from": r"^I Youth", "drop": r"St. Nicholas Series"},
  "life-of-rita": {"from": r"Chapter I\b"}, 
@@ -94,7 +94,7 @@ OV.update({
  "frings-rosary": {"phead": r"^[IVX]+\. [A-Z ]{8,}$", "from": r"(?i)I\. The Name", "sub": [(r"^The (Excellence of the )?Rosary$", "")]},
  "albert-union-with-god": {"phead": r"^(CHAPTER [IVX]+|[A-Z ,\u2014'’-]{12,})$", "from": r"Chapter I\b"},
  "hammer-mary-help": {"drop": r"Benziger|^Rules for|On the Manner"},
- "lady-poverty": {"from": r"I$", "to": r"(?i)spiritual significance"},
+ "lady-poverty": {"from": r"(^|> )I\b", "to": r"(?i)spiritual significance"},
  "st-paul-ortus-christi": {"drop": r"^Mother St\. Paul$", "dropp": r"^(Works by the same|SPONSA|PASSIO|MATER|DONA) "},
  "campion-ten-reasons": {"from": r"First Reason"},
  "chrysostom-leaves": {"from": r"^Part I\b", "sub": [(r"\( ", "("), (r"Part (I+)\. the King", r"Part \1. The King")]},
@@ -138,3 +138,49 @@ more("ambrose-letters", dropp=r"^\[To complete")
 more("teresa-life", dropp=r"^(Third Edition Enlarged|With additional Notes|MCMIV)")
 for k in ("therese-story-of-a-soul", "paulist-sermons", "life-of-ignatius-spencer"):
     more(k, sub=[(r"^((?:Chapter|Book|Letter|Sermon) [IVXLC\d]+) ([A-Za-z])(?!n \d)", lambda m: f"{m.group(1)}. {m.group(2).upper()}")])
+
+# ---- editors' matter inside the text, and headings the source file prints as paragraphs (see also corrections.py) ----
+# lead: the line in italics under a chapter number is the chapter's title ("title") or the editor's summary ("drop")
+for k in ("cassian-conferences", "cassian-institutes", "sulpicius-martin"): more(k, lead="title")
+for k in ("ambrose-duties", "ambrose-repentance-virgins", "augustine-confessions", "augustine-city-of-god", "augustine-christian-doctrine", "augustine-enchiridion", "chrysostom-statues"): more(k, lead="drop")
+for k in ("augustine-city-of-god", "augustine-christian-doctrine"): more(k, dropp=r"^—?Argument\s?[-—]")
+CAPLINE = r"^[^a-z]*[A-Z]{3}[^a-z]*$"
+# modern translations (Pearse 2026, Metlen 1937) and the editor's abstract of Letter 59
+more("jerome-letters", skip=r"introduction|letter_(059|093|094|106|149|15[0-4])\.")
+more("gregory-nazianzen-orations", start=r"[\"“]?(I|1)\. ", dropp=r"^Gregory Nazianzen, \" Julian|^(Delivered|Preached) at Constantinople")
+more("chrysostom-short-works", dropp=r"^The date of the following letter")
+more("chrysostom-lazarus", dropp=r"^CONCERNING [^a-z]{30,}")
+more("chrysostom-lazarus", dropp=r"^CONCERNING DRUNKARDS")
+more("augustine-short-works", dropp=r"^(Erasmus infers|An objection has been raised from its|ST\. Augustin speaks of his work|The Benedictine editors introduce|\[This treatise shows)")
+more("vincent-commonitory", drop=r"^A Commonitory$")
+more("cyprian-letters", dropp=r"^Argument\.")
+more("basil-letters", dropp=r"^\[(A short letter in|Consolatory on|Commendatory on|Included among|Asking a friend|All short and)")
+more("boethius-consolation", plevel=5, phead=r"^SUMMARY\.?$")
+more("cell-of-self-knowledge", drop=r"^II\. Divers", plevel=5, phead=r"^HERE (AFTER )?(FOLLOWETH|BEGINNETH)")
+more("aquinas-prayer", dropp=r"Cardinal Cajetan, [Oo]n")
+more("damascene-holy-images", dropp=r"^[⁰¹²³⁴-⁹]")
+more("brother-lawrence", dropp=r"^\[\d: ")
+more("ambrose-letters", to=r"^Epistola V\b")
+more("baker-sermons", to=r"^The End")
+more("albert-union-with-god", dropp=r"^(R\. AND T\. WASHBOURNE|The Angelus Series|OF$|Authorized Translations)", plevel=5)
+more("teresa-interior-castle", dropp=r"^HERE ENDS THE INTERIOR")
+more("therese-story-of-a-soul", dropp=r"^NOTE\.—The above poems")
+more("therese-thoughts", drop=r"^Prayer for the Beatification", sub=[(r"^(Suffering|Confidence)$", r"\1"), (r"^S(r\.|aint) Thérèse of the Child Jesus$", "")], min=2)
+more("gilli-month-of-mary", dropp=r"^(Copies of this|R\. WASHBOURNE)", plevel=5, phead=r"^(?!'SIR)[^a-z]*[A-Z]{3}[^a-z]*$")
+more("hammer-mary-help", dropp=r"\(p\. \d+\)|^Hail Mary, etc\.$|^Indulgence\. ", plevel=5, phead=r"(?i)^(MEDITATION|PRACTICE|PREPARATORY PRAYER|PRAYER OF THE CHURCH|PRAYER|EJACULATION|INDULGENCES)$")
+more("valuy-fraternal-charity", phead=r"^CHARITABLE RELIGIOUS$")
+more("st-paul-ortus-christi", plevel=5, phead=r"^Point [IVX]+\. ")
+more("butler-lives-1", drop=r"^Contents", dropp=r"^(Only Complete and Unabridged|THE LIVES OF THE FATHERS, MARTYRS|VOL\. II|NEW YORK: P\. ?J\.|\d+\. .*\.{6})", phead=CAPLINE)
+more("butler-lives-7", dropp=r"^SUPPLEMENT TO SADLIER", plevel=5, phead=CAPLINE)
+for k in ("rolle-fire-of-love", "lady-poverty", "life-of-frances-of-rome", "ruysbroeck-adornment"): more(k, plevel=5, phead=CAPLINE)
+OV["lady-poverty"]["phead"] = r"^(?!AMEN)[^a-z]*[A-Z]{3}[^a-z]*$"
+OV["life-of-frances-of-rome"]["from"] = r"^Chapter I\b"
+more("life-of-rita", plevel=5, phead=r"^NOTE TO CHAPTER")
+OV["hammer-mary-help"]["min"] = 1
+more("gregory-nyssa-macrina", plevel=5, phead=CAPLINE, dropp=r"^\[TO THE MONK")
+more("quadrupani-light-and-peace", plevel=5, phead=r"^INSTRUCTIONS FOR DEVOUT")
+OV["quadrupani-light-and-peace"]["dropp"] = r"^(NIHIL|IMPRIM)"          # the translator's additions, between asterisks: corrections.starred
+more("five-minute-sermons-1", dropp=r"^Rev\. Algernon A\. Brown\.?$")
+more("gibbons-faith-of-our-fathers", dropp=r"^Apostolic Church\. Catholic Church\. Protestant|^Name of Place Founder|^\d+\. .*(The Catholic Church (All|Women)|The Apostolic Church The|The Church prescribes|Every Catholic Bishop|The Catholic Church The Prot|The Bishops and Priests|One of the most No|Literally following|Like the Apostle and)")
+OV["kinkead-baltimore-catechism"]["dropp"] = r"^\{T\.N\."
+more("quadrupani-light-and-peace", **{"from": r"Part First"})

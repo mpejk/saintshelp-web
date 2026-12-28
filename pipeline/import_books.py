@@ -8,7 +8,8 @@ RAW_DIR/ia/<id>.html            Internet Archive full text of a scanned book (se
 RAW_DIR/ccelx/<author>_<work>.xml  Christian Classics Ethereal Library
 RAW_DIR/hcf/                    clone of HistoricalChristianFaith/Writings-Database
 
-Only layout is changed: hard line wraps, page numbers, footnotes and editors' notes go; words are never altered.
+Only layout is changed: hard line wraps, page numbers, footnotes and editors' notes go; words are never altered,
+except the transcription faults listed one by one in corrections.py.
 Output format: "# Heading > Sub-heading" starts a section; each following line is one paragraph;
 " / " is never used - a line break inside verse is written as the two characters backslash-n.
 """
@@ -17,7 +18,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment
 sys.path.insert(0, os.path.dirname(__file__))
 from sources import BOOKS
 from overrides import OV
-import scans
+import scans, corrections
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "library", "texts")
@@ -161,6 +162,19 @@ def hcf_files(raw, paths, o):
         fs.sort(key=lambda f: natural(os.path.relpath(f, q)))
         for f in fs: yield p, f
 
+LEAD = re.compile(r"^(?:\s|<br\s*/?>|</?p[^>]*>)*<i>(.*?)</i>", re.S)
+def lead(body, i, how):
+    """The editor's line in italics between a chapter number and the text: the chapter's title ("title") or a summary ("drop")."""
+    k, s = body[i]
+    after = body[i + 1] if k != "t" and i + 1 < len(body) else None; before = body[i - 1] if k == "t" and i else None
+    m = LEAD.match(after[1]) if after else None
+    if m and how == "title":
+        x = norm(re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", m.group(1))))
+        if 3 < len(x) < 220 and not x.endswith((" his", " the", " of")): return [(k, s.rstrip(" .") + ". " + corrections.words("", x, True))]
+    m = LEAD.match(s) if before and before[0] != "t" else None
+    if m and re.search(r"translat|public domain", m.group(1), re.I): m = None         # the source's credit line, dropped below
+    return [(k, s[m.end():])] if m else [(k, s)]
+
 def hcf_blocks(raw, paths, o, log):
     out = []; last = None
     for p, f in hcf_files(raw, paths, o):
@@ -178,6 +192,7 @@ def hcf_blocks(raw, paths, o, log):
         for m in re.finditer(r"<h([1-6])[^>]*>(.*?)</h\1>", t, re.S):
             body.append(("t", t[i:m.start()])); body.append((int(m.group(1)), m.group(2))); i = m.end()
         body.append(("t", t[i:]))
+        if o.get("lead"): body = [x for i, x in enumerate(body) for x in lead(body, i, o["lead"])]
         for k, s in body:
             if k != "t":
                 s = tidy_heading(re.sub("<[^>]+>", " ", s))
@@ -258,6 +273,8 @@ def clean(secs, o, title):
         same = lambda a, b: re.sub(r"\W", "", a).lower() == re.sub(r"\W", "", b).lower()
         if len(paras) > 1 and any(same(paras[0], y) for y in (path[-1], re.sub(r"^(Chapter|Chap\.)? ?[\dIVXLC]+[.:]? ", "", path[-1]))): paras = paras[1:]    # the title, printed again
         if paras: paras = [re.sub(r"^([\"“']?)([A-Z]{2,})(?=[ ,][a-zA-Z])", lambda m: m.group(1) + (m.group(2) if re.fullmatch(r"[IVXLC]+|A", m.group(2)) else m.group(2).capitalize()), paras[0]) if re.search(r"[a-z]{3}", paras[0]) else paras[0]] + paras[1:]
+        if o.get("start"):                   # the editor's introduction, before the numbered text
+            i = max((i for i, x in enumerate(paras[:14]) if re.match(o["start"], x)), default=0); paras = paras[i:]
         if o.get("dropp"): paras = [x for x in paras if not re.search(o["dropp"], x)]
         drop1 = o.get("path_from", 0)
         path = path[drop1:] or path[-1:]
@@ -281,6 +298,7 @@ def clean(secs, o, title):
         else: out.append([path, paras])
     return out
 
+LETTERS = r"^(Aleph|Beth|Ghimel|Daleth|He|Vau|Zain|Heth|Teth|Jod|Caph|Lamed|Mem|Nun|Samech|Ain|Phe|Sade|Coph|Res|Sin|Thau)\. "
 def bible(path):
     t = open(path, "rb").read().decode("utf8").replace("\r", "")
     out = []
@@ -290,6 +308,7 @@ def bible(path):
         for blk in re.split(r"\n\s*\n", body):
             m = re.match(r"\s*(\d+):(\d+)\.\s+(.*)", blk, re.S)
             if m: vs.append((int(m.group(2)), norm(re.sub(r"\s+", " ", m.group(3)))))
+        if h.strip().startswith("Lamentations"): vs = [(n, re.sub(LETTERS, "", x)) for n, x in vs]        # the Hebrew letters that number the verses
         m = re.match(r"(.*) Chapter (\d+)$", h.strip())
         if vs: out.append([[m.group(1), ("Psalm " if m.group(1) == "Psalms" else "Chapter ") + m.group(2)], [f"[{n}] {x}" for n, x in vs]])
     return out
@@ -311,7 +330,7 @@ def build(raw, slug, log):
         out = []
         for k, x in bl:
             m = k == "p" and len(x) < 160 and re.match(o["phead"], x)
-            out.append((3, tidy_heading(x)) if m else (k, x))
+            out.append((o.get("plevel", 3), tidy_heading(x)) if m else (k, x))
         bl = out
     return clean(sections(bl, o), o, title)
 
@@ -343,8 +362,15 @@ def main():
     os.makedirs(OUT, exist_ok=True); tot = 0
     for slug in want:
         log = []
-        try: secs = build(raw, slug, log)
+        try:
+            secs = build(raw, slug, log)
+            if slug not in SCANS: secs = corrections.correct(slug, secs, BOOKS[slug][6][0])
         except FileNotFoundError as e: print(f"!! {slug}: missing {e.filename}"); continue
+        if slug == "aquinas-prayer":      # after each article the translator adds extracts from others (Augustine, Cajetan), and each question opens with a contents list: neither is St. Thomas here
+            for x in secs:
+                i = next((i for i, p in enumerate(x[1]) if re.match(r"(Cajetan|S\. (Augustine|Gregory|Thomas)) ?:", p)), len(x[1]))
+                x[1][:] = [p for p in x[1][:i] if not re.match(r"[IVX]+\. .{8,200}\?", p)]
+            secs = [x for x in secs if x[1]]
         fixes = HEADINGS.get(slug, {}); unused = set(fixes) - {" > ".join(path) for path, _ in secs}
         secs = [[fixes.get(" > ".join(path), " > ".join(path)).split(" > "), ps] for path, ps in secs]
         for x in sorted(unused): print(f"!! {slug}: headings.json entry matches nothing: {x}")
