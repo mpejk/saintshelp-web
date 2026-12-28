@@ -7,11 +7,12 @@ import { isCroatian } from "./vocabulary.js";
 
 const form = $("#ask"), q = $("#q"), where = $("#in"), results = $("#results"), front = $("#front");
 const grow = () => { q.style.height = "auto"; q.style.height = q.scrollHeight + 2 + "px"; };
-const home = { en: "SaintsHelp – find what the saints actually said", hr: "SaintsHelp – pronađite što su sveci zaista rekli" };
+const home = { en: "SaintsHelp – the counsel of the saints, in their own words", hr: "SaintsHelp – savjet svetaca, njihovim riječima" };
 let meta, worker, id = 0, shown = [], touched = false, progress = 0, pending = null;
 let open = false, last = null, at = location.search;         // a question without its final answer yet; the list on the screen; the address it belongs to
 
-const get = (u, cache = "default") => fetch(u, { cache }).then((r) => { if (!r.ok) throw Object.assign(new Error(r.status), { gone: r.status === 404 }); return r; });
+const get = (u, cache = "default", tries = 3) => fetch(u, { cache }).then((r) => { if (!r.ok) throw Object.assign(new Error(r.status), { gone: r.status === 404 }); return r; })
+  .catch((e) => { if (e.gone || tries < 2 || navigator.onLine === false) throw e; return new Promise((r) => setTimeout(r, 700 * (4 - tries))).then(() => get(u, cache, tries - 1)); });      // a dropped connection is tried again
 const json = (u) => get(u).then((r) => r.json());
 const ready = () => (ready.p ||= json(DATA + "meta.json").then((m) => {
   meta = m; progress = 0; const w = (worker = new Worker(new URL("./worker.js", import.meta.url), { type: "module" }));
@@ -44,14 +45,14 @@ async function search(text, scope, push, back) {
   at = location.search; history.scrollRestoration = "manual";
   q.value = text; where.value = scope; grow(); q.blur();
   document.body.classList.add("asked"); front.hidden = true; results.hidden = false; shown = []; touched = false; pending = null;
-  results.innerHTML = `<p id="status" class="status" role="status" tabindex="-1"></p><div id="direct"></div><p id="also" class="also"></p><div class="quotes" id="list"></div><p class="go" id="more" hidden><button type="button" class="btn quiet">${T("More passages", "Još odlomaka")}</button></p>`;
+  results.innerHTML = `<p id="status" class="status" role="status" tabindex="-1"></p><div id="direct"></div><p id="also" class="also"></p><div class="quotes" id="list"></div><p class="go" id="more" hidden><button type="button" class="btn quiet">${T("Three more", "Još tri")}</button></p>`;
   status(T("Searching…", "Tražim…")); $("#status").focus({ preventScroll: true }); document.title = `${text} – SaintsHelp`;
   const mine = ++id;
   const risk = crisis(text); if (risk) $("#direct").innerHTML = helpNote(risk, isCroatian(text, hr()));      // needs no data: it must appear even on a bad connection
   try {
     await ready(); if (mine !== id) return;
     if (risk) { open = false; status(""); return show({ stage: "full", ids: meta.care, text, hr: false }, 3, back?.y ?? null); }
-    const themes = scope ? [] : topics(text); $("#also").innerHTML = themes.length ? `${T("Chosen passages:", "Odabrani odlomci:")} ${themes.map((t) => `<a href="${BASE}themes/${t}/">${T(meta.themes[t].en, meta.themes[t].hr)}</a>`).join(" ")}` : "";
+    const themes = scope ? [] : topics(text); $("#also").innerHTML = themes.length ? `${T("Subject:", "Tema:")} ${themes.map((t) => `<a href="${BASE}themes/${t}/">${T(meta.themes[t].en, meta.themes[t].hr)}</a>`).join(" ")}` : "";
     const ref = bibleRef(text);
     if (ref) json(DATA + "bible.json").then((b) => { const pg = b[ref.book]?.[ref.chapter]; if (pg && mine === id) $("#direct").innerHTML = `<p class="go"><a class="btn" href="${BASE}read/douay-rheims-bible/${pg}">${T("Open", "Otvori")} ${esc(ref.book)} ${ref.chapter}</a>${ref.note ? `<small>${T(...ref.note)}</small>` : ""}</p>`; }).catch(() => {});
     if (back) { if (back.stage !== "full") waiting(1); await show(back, back.n, back.y); if (mine !== id || (last && back.stage === "full")) return; if (last) touched = true; await ready(); }
@@ -62,7 +63,7 @@ async function fail(gone) {
   const mine = id; if (results.hidden || (gone && (await renew())) || mine !== id) return;
   open = false; if (last?.stage === "full") return;
   if (last) return status(T("These are matches by wording. The deeper search could not be loaded; check your connection and search again.", "Ovo su pogoci po riječima. Dublje pretraživanje nije se učitalo; provjerite vezu i pokušajte ponovno."));
-  status(T("The library could not be loaded. Check your connection and search again.", "Knjižnica se nije mogla učitati. Provjerite vezu i pokušajte ponovno."));
+  status(`${T("The library could not be loaded. Check your connection.", "Knjižnica se nije mogla učitati. Provjerite vezu.")} <button type="button" class="link" id="again">${T("Try again", "Pokušaj ponovno")}</button>`); $("#again")?.addEventListener("click", () => search(q.value, where.value, false));
 }
 function onMessage({ data: m }) {
   if (m.type === "progress") { progress = m.f; const b = $("#status progress"); if (b) b.value = m.f; return; }
@@ -71,19 +72,19 @@ function onMessage({ data: m }) {
   if (m.type !== "results") return;
   if (m.stage === "words") { if (m.ids.length && !last) show(m); waiting(m.ids.length); return; }
   open = false;
-  if (touched && last) { pending = m; status(`<button type="button" class="link" id="better">${T("Better matches are ready. Show them", "Spremni su bolji pogoci. Prikaži ih")}</button>`); $("#better").onclick = () => { show(pending); pending = null; scrollTo({ top: 0 }); }; return; }
+  if (touched && last) { pending = m; status(`<button type="button" class="link" id="better">${T("Closer passages were found. Show them", "Pronađeni su bliži odlomci. Prikaži ih")}</button>`); $("#better").onclick = () => { show(pending); pending = null; scrollTo({ top: 0 }); }; return; }
   show(m);
 }
-const waiting = (n) => status(`${n ? T("First matches by wording. Reading more closely…", "Prvi pogoci po riječima. Čitam pažljivije…") : T("Reading more closely…", "Čitam pažljivije…")} <progress max="1" value="${progress}"></progress><small>${T("The first search prepares your device; later ones are quick.", "Prvo pretraživanje priprema uređaj; sljedeća su brza.")}</small>`);
+const waiting = (n) => status(`${T("Searching the books…", "Pretražujem knjige…")} <progress max="1" value="${progress}"></progress>${progress < 1 ? `<small>${T("Only the first search takes this long.", "Samo prvo pretraživanje traje ovoliko.")}</small>` : ""}`);
 
 // The list and the place in it are kept with the history entry, so Back from a book returns to exactly the same view.
 function keep() { clearTimeout(keep.t); if (last && !results.hidden) try { history.replaceState({ ...last, y: scrollY }, ""); } catch { /* Safari allows 100 in 30 seconds */ } }
 
-async function show(m, count = 5, y = null) {
-  const mine = id; shown = m.ids; const list = $("#list");
+async function show(m, count = 3, y = null) {
+  const mine = id; shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
   if (!m.ids.length) {
     last = null; list.innerHTML = ""; $("#more").hidden = true;
-    return status(`<b>${T("No passage here answers that well enough.", "Nijedan odlomak ne odgovara dovoljno dobro.")}</b> ${where.value ? `<button type="button" class="link" id="wide">${T("Search all books", "Traži u svim knjigama")}</button>` : T(`Try it in other words, or <a href="${BASE}themes/">begin from a theme</a>.`, `Pokušajte drugim riječima ili <a href="${BASE}themes/">krenite od neke teme</a>.`)}`), $("#wide")?.addEventListener("click", () => search(q.value, "", true));
+    return status(`<b>${T("No passage here answers that well enough.", "Nijedan odlomak ne odgovara dovoljno dobro.")}</b> ${where.value ? `<button type="button" class="link" id="wide">${T("Search all books", "Traži u svim knjigama")}</button>` : T(`Try it in other words, or <a href="${BASE}themes/">choose a subject</a>.`, `Pokušajte drugim riječima ili <a href="${BASE}themes/">odaberite temu</a>.`)}`), $("#wide")?.addEventListener("click", () => search(q.value, "", true));
   }
   let n = 0, first = true, lost = false, gone = false;
   const add = async (k) => {
@@ -103,7 +104,7 @@ async function show(m, count = 5, y = null) {
   if (!(await add(count))) return;
   if (m.stage === "full" && !lost) status(m.hr ? T("Searched in English for", "Traženo na engleskom") + `: <i lang="en">${esc(m.text)}</i>. ${T("The books are in English.", "Knjige su na engleskom.")}` : "");
   if (y !== null) { list.offsetHeight; await document.fonts?.ready; if (mine === id && shown === m.ids) scrollTo({ top: y, behavior: "instant" }); }      // measured in the real letters
-  $("#more button").onclick = () => { touched = true; add(5); };
+  $("#more button").onclick = () => { touched = true; add(3); };
 }
 results.addEventListener("click", (e) => { if (e.target.closest("a")) keep(); if (e.target.closest(".quote")) touched = true; });
 addEventListener("scroll", () => { if (scrollY > 260) touched = true; clearTimeout(keep.t); keep.t = setTimeout(keep, 250); }, { passive: true });
@@ -124,8 +125,10 @@ addEventListener("popstate", () => { if (location.search !== at) route(); else k
 
 // ---- the saying for today ----
 resume($("#resume"));
-json(DATA + "days.json").then((days) => {
+json(DATA + "days.json").then(({ days, feasts }) => {
   const d = new Date(), x = days[`${d.getMonth() + 1}-${d.getDate()}`] || days[`${d.getMonth() + 1}-1`], box = $("#today"); if (!x) return;
   $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b><span class="cred">${T("in", "u")} <a href="${BASE}library/hammer-thoughts-saints/">Thoughts and Counsels of the Saints for Every Day</a></span>`;
-  const date = () => { $("h2 span:last-child", box).textContent = d.toLocaleDateString(hr() ? "hr" : "en-GB", { day: "numeric", month: "long" }); }; date(); addEventListener("langchange", date); box.hidden = false;
+  const y = d.getFullYear(), leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0), day = d.getMonth() === 1 && leap && d.getDate() > 23 ? d.getDate() - 1 : d.getDate(), feast = d.getMonth() === 1 && leap && d.getDate() === 24 ? null : feasts[`${d.getMonth() + 1}-${day}`];      // in a leap year St. Matthias is kept on the 25th
+  if (feast) $(".feast", box).innerHTML = T(...feast);
+  const date = () => { $("h2", box).textContent = d.toLocaleDateString(hr() ? "hr" : "en-GB", { weekday: "long", day: "numeric", month: "long" }).replace(/^./, (c) => c.toUpperCase()); }; date(); addEventListener("langchange", date); box.hidden = false;
 }).catch((e) => { if (e.gone) renew(); });

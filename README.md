@@ -1,6 +1,6 @@
 # SaintsHelp
 
-**Find what the saints actually said.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written or summarised by AI.
+**The counsel of the saints, in their own words.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written or summarised by AI.
 
 Live: [www.saintshelp.com](https://www.saintshelp.com/)
 
@@ -29,7 +29,7 @@ checks the texts, the search and the built site.
 | `library/texts/` | One text file per book. This is the only source of every quotation on the site. |
 | `library/catalog.json` | Title, author, translator, edition, year and origin of each book. The readable version is [CATALOGUE.md](CATALOGUE.md). |
 | `data/` | What the search needs: one small vector per passage, and a small language model that turns a question into a vector. |
-| `site/` | The generator (`build.mjs`), the browser code (`src/`), and the chosen passages for each theme (`themes.json`). |
+| `site/` | The generator (`build.mjs`), the browser code (`src/`), and the chosen passages for each subject (`themes.json`), the feasts of the Roman calendar of 1954 (`calendar.txt`). |
 | `pipeline/` | Python scripts that import books and compute `data/`. Needed only when books change. |
 | `test/` | The automated checks. |
 

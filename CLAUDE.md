@@ -37,7 +37,8 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 - `site/src/`: `search.js` (wording + meaning + prior), `embedder.js` (the model in plain JavaScript), `worker.js` (both, off the main thread), `vocabulary.js` (Croatian to English search words, everyday words to old ones), `bible.js` (references such as "John 3:16"), and one file per page type.
 - `site/themes.json`: `[book, passage number, "opening words"]`, the most helpful first. The build fails if the opening words no longer match. `care` holds the three passages shown to someone in danger.
 - `site/src/topics.js`: plain-word rules (English and Croatian) that say which theme a question is about; three of that theme's chosen passages then lead the results. The same file recognises questions about suicide and violence: those get `help.js` (emergency numbers) and the `care` passages **instead of** search results. Never remove this; check the numbers once a year.
-- `NOT_AN_ANSWER` in `pipeline/pack_vectors.py`: passages that could wound someone in trouble. They stay in their books but are never given as results.
+- `site/calendar.txt`: the fixed feasts of the Roman calendar of 1954, shown under the date on the home page.
+- `NOT_IN_ANSWERS` in `pipeline/pack_vectors.py`: chapters kept out of the results because the Church did not receive their teaching or because they mislead alone (St. Cyprian on heretics' baptism, Cassian's Conference 13 and others). `NOT_AN_ANSWER` in `pipeline/pack_vectors.py`: passages that could wound someone in trouble. They stay in their books but are never given as results.
 
 ### Importing books
 
@@ -47,8 +48,14 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 
 `WEIGHT` in `site/src/search.js` belongs to the current model. If the model changes, tune it again on `test/search.test.mjs` and on nonsense questions, which must return nothing.
 
+### Look and wording
+
+The site should look like an old hand missal and read like one: Old Standard for titles, Gentium for text, black ink, red only for rubrics (titles, sources, initials), one centred column. No therapeutic or advertising phrases ("what is on your heart"), no emoji. Few passages: three at a time, twelve at most. The emblem (`site/static/emblem.svg`, `#full` with rays, `#small` without) and the icons belong together. Newman's sermons before his conversion in 1845 are Anglican and stay out; so do books without an author or a year.
+
 ## Publishing
 
 A push to `main` tests, builds and publishes `dist/` as a single commit on the branch `gh-pages`, which GitHub Pages serves (`.github/workflows/site.yml`; the domain is set there as `DOMAIN`, `SITE` and `BASE`). Never edit `gh-pages` by hand. GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The DNS records of saintshelp.com are at GoDaddy; its MX and TXT records are for sending email.
+
+`vercel.json` only tells the old Vercel projects not to build; delete it, and its line in the workflow, once those projects are deleted.
 
 The former app (Next.js, Supabase, Voyage AI) is on the branch `legacy/nextjs-supabase`. Its production database and stored PDFs still exist and must not be changed or deleted without the owner's explicit word.

@@ -1,7 +1,7 @@
 const i = (d) => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const icons = {
   search: i('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>'),
-  themes: i('<path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7C19.5 15.9 12 20.5 12 20.5z"/>'),
+  themes: i('<path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="M4.5 5v3M3 6.5h3M4.5 10.5v3M3 12h3M4.5 16v3M3 17.5h3"/>'),
   library: i('<path d="M12 6.5C10 5 7 4.5 3.5 4.8v13.7c3.5-.3 6.5.2 8.5 1.7 2-1.5 5-2 8.5-1.7V4.8C17 4.5 14 5 12 6.5zM12 6.5v13.7"/>'),
   saved: i('<path d="M6.5 4h11v16.5L12 16.5l-5.5 4z"/>'),
   theme: i('<circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/>'),

@@ -11,16 +11,24 @@ sys.path.insert(0, os.path.dirname(__file__))
 import scans
 from sources import BOOKS
 COUNSEL = """imitation-of-christ quadrupani-light-and-peace caussade-abandonment brother-lawrence camus-spirit-de-sales chantal-letters catherine-letters rolle-perfect-living
-cassian-conferences five-minute-sermons-1 five-minute-sermons-2 baker-sermons hammer-thoughts-saints newman-sermons-7 newman-sermons-8 desales-devout-life scupoli-spiritual-combat
+cassian-conferences five-minute-sermons-1 five-minute-sermons-2 baker-sermons hammer-thoughts-saints desales-devout-life scupoli-spiritual-combat
 desales-love-of-god teresa-way-of-perfection vianney-spirit grou-manual-interior-souls valuy-fraternal-charity loyola-before-most-holy""".split()
 OTHER = """butler-lives-1 butler-lives-7 bede-history irenaeus-against-heresies augustine-city-of-god damascene-orthodox-faith damascene-holy-images basil-hexaemeron cyprian-letters
-life-of-campion life-of-columba life-of-francis life-of-ignatius-spencer life-of-frances-of-rome sulpicius-martin gibbons-faith-of-our-fathers justin-apology vincent-commonitory gregory-dialogues athanasius-incarnation""".split()
+life-of-campion life-of-francis life-of-ignatius-spencer life-of-frances-of-rome sulpicius-martin gibbons-faith-of-our-fathers justin-apology vincent-commonitory gregory-dialogues athanasius-incarnation""".split()
 
 # Passages that could wound someone who asks in trouble (blame for the bereaved, "leave off remedies", harsh words on wives or children)
 # stay readable in their books but are not given as answers. Known by book and by words that occur in them.
-NOT_AN_ANSWER = {"brother-lawrence": ["leave off human remedies"], "chrysostom-ephesians": ["be she drunkard, or railer", "so advantageous for moulding a wife"], "stapleton-catholic-morals": ["the evil of its birth"],
+NOT_AN_ANSWER = {"julian-revelations": ["But in God there may be no wrath", "our Lord was never wroth", "suffereth Him not to be wroth", "God rejoiceth that He is our Mother", "which is our Mother as anent the Substance"],
+"hermas-shepherd": ["there is but one repentance to the servants of God", "he has opportunity to repent but once"], "damascene-orthodox-faith": ["we do not speak of the Spirit as from the Son"], "brother-lawrence": ["leave off human remedies"], "chrysostom-ephesians": ["be she drunkard, or railer", "so advantageous for moulding a wife"], "stapleton-catholic-morals": ["the evil of its birth"],
 "gibbons-faith-of-our-fathers": ["frightful death of Maria Monk"], "five-minute-sermons-1": ["eternal woe to you guilty", "revolting spectacles to men and angels"], "desales-devout-life": ["I would sooner see you die than"],
 "ambrose-repentance-virgins": ["God is not offended by a remedy against evil"], "albert-union-with-god": ["mere nothing"], "desales-letters-world": ["the shortest is the best"]}
+
+# Kept out of the answers by their headings: what the Church did not receive, or what misleads when read alone. The books keep them.
+NOT_IN_ANSWERS = {"cyprian-letters": r"^Epistle (69|7[0-5]),",                        # against Pope St. Stephen, on the baptism of heretics
+ "cassian-conferences": r"^Conference 13\.",                                           # grace and free will: answered by St. Prosper
+ "irenaeus-against-heresies": r"^Book 5, Chapter XXX(II|III|IV|V|VI)\.",               # an earthly kingdom of a thousand years
+ "gregory-nyssa-works": r"^On the Soul and the Resurrection",                          # leans to the restoration of all
+ "gibbons-faith-of-our-fathers": r"^Chapter XVII\."}
 
 def learn(X, y, w, steps=400, lr=4.0, reg=2e-4):
     b = np.zeros(X.shape[1], np.float32); c = 0.0
@@ -52,9 +60,11 @@ if __name__ == "__main__":
     hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d|On the contrary, It (seems|would seem))", x["t"]))
                      or "[...]" in x["t"]                                             # a line lost in the scan
                      or x["b"] == "aquinas-prayer" and bool(re.match(r"\d\. |But some |Some, however", x["t"]))      # objections, set out with their answers
+                     or bool(re.search(NOT_IN_ANSWERS.get(x["b"], r"(?!)"), x["h"]))
                      or any(w in x["t"] for w in NOT_AN_ANSWER.get(x["b"], [])) for x in rows])
     for k, v in NOT_AN_ANSWER.items():
         for w in v: assert any(x["b"] == k and w in x["t"] for x in rows), (k, w)
+    for k, v in NOT_IN_ANSWERS.items(): assert any(x["b"] == k and re.search(v, x["h"]) for x in rows), k
     print(int(hide.sum()), "passages kept out of the results")
     np.where(hide, 0, np.clip(p * 255, 1, 255)).astype(np.uint8).tofile(os.path.join(out, "prior.bin"))
     json.dump({"total": len(V), "dim": dim, "bits": bits, "scale": scale}, open(os.path.join(out, "search.json"), "w"))

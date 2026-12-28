@@ -1,6 +1,6 @@
 // Keeps what you have used available: search data and model for good, pages and scripts refreshed when online.
 const V = "__SITE__", BASE = "__BASE__", KEEP = "saintshelp-data", PAGES = "saintshelp-" + V, NOW = ["d/__DATA__/", "m/__MODEL__/"];
-const SHELL = ["", "themes/", "library/", "saved/", "about/", "logo.svg", "style.css?" + V, ..."__SCRIPTS__".split(" ").map((f) => `js/${f}?${V}`)];
+const SHELL = ["", "themes/", "library/", "saved/", "about/", "emblem.svg", "style.css?" + V, ..."__SCRIPTS__".split(" ").map((f) => `js/${f}?${V}`)];
 // All or nothing, and past the browser's own cache: half a shell, or one of two releases, would not work offline.
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(SHELL.map((p) => new Request(BASE + p, { cache: "reload" }))))); });
 self.addEventListener("activate", (e) => e.waitUntil((async () => {

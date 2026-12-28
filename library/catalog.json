@@ -614,7 +614,7 @@
  {
   "slug": "cassian-conferences",
   "title": "Conferences",
-  "author": "St. John Cassian",
+  "author": "John Cassian",
   "dates": "c. 360–435",
   "about": "Monk who brought the wisdom of the desert to the West",
   "translator": "Edgar C. S. Gibson",
@@ -631,7 +631,7 @@
  {
   "slug": "cassian-institutes",
   "title": "The Institutes",
-  "author": "St. John Cassian",
+  "author": "John Cassian",
   "dates": "c. 360–435",
   "about": "Monk who brought the wisdom of the desert to the West",
   "translator": "Edgar C. S. Gibson",
@@ -1221,7 +1221,7 @@
    "name": "Project Gutenberg, eBook 52057",
    "url": "https://www.gutenberg.org/ebooks/52057"
   },
-  "words": 28370
+  "words": 23314
  },
  {
   "slug": "liguori-glories-of-mary",
@@ -1263,7 +1263,7 @@
   "author": "Bl. Anne Catherine Emmerich",
   "dates": "1774–1824",
   "about": "Augustinian nun and mystic",
-  "translator": "from the German",
+  "translator": "written down by Clemens Brentano; from the German",
   "edition": "1904",
   "written": "1833",
   "shelf": "classics",
@@ -1324,40 +1324,6 @@
    "url": "https://www.gutenberg.org/ebooks/48887"
   },
   "words": 55320
- },
- {
-  "slug": "newman-sermons-7",
-  "title": "Parochial and Plain Sermons, Vol. VII",
-  "author": "St. John Henry Newman",
-  "dates": "1801–1890",
-  "about": "Cardinal, Doctor of the Church",
-  "translator": "",
-  "edition": "1891",
-  "written": "1842",
-  "shelf": "sermons",
-  "series": "",
-  "source": {
-   "name": "Project Gutenberg, eBook 24256",
-   "url": "https://www.gutenberg.org/ebooks/24256"
-  },
-  "words": 64743
- },
- {
-  "slug": "newman-sermons-8",
-  "title": "Parochial and Plain Sermons, Vol. VIII",
-  "author": "St. John Henry Newman",
-  "dates": "1801–1890",
-  "about": "Cardinal, Doctor of the Church",
-  "translator": "",
-  "edition": "1891",
-  "written": "1843",
-  "shelf": "sermons",
-  "series": "",
-  "source": {
-   "name": "Project Gutenberg, eBook 24284",
-   "url": "https://www.gutenberg.org/ebooks/24284"
-  },
-  "words": 67758
  },
  {
   "slug": "newman-gerontius",
@@ -1477,40 +1443,6 @@
    "url": "https://www.gutenberg.org/ebooks/52481"
   },
   "words": 54239
- },
- {
-  "slug": "life-of-columba",
-  "title": "The Life of St. Columba",
-  "author": "Anonymous",
-  "dates": "",
-  "about": "Unnamed author",
-  "translator": "",
-  "edition": "19th century",
-  "written": "19th century",
-  "shelf": "lives",
-  "series": "",
-  "source": {
-   "name": "Project Gutenberg, eBook 38682",
-   "url": "https://www.gutenberg.org/ebooks/38682"
-  },
-  "words": 7324
- },
- {
-  "slug": "life-of-bridget",
-  "title": "The Life of St. Bridget",
-  "author": "Anonymous",
-  "dates": "",
-  "about": "Unnamed author",
-  "translator": "",
-  "edition": "19th century",
-  "written": "19th century",
-  "shelf": "lives",
-  "series": "",
-  "source": {
-   "name": "Project Gutenberg, eBook 38613",
-   "url": "https://www.gutenberg.org/ebooks/38613"
-  },
-  "words": 2475
  },
  {
   "slug": "life-of-campion",

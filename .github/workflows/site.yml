@@ -41,6 +41,7 @@ jobs:
           cd dist
           touch .nojekyll
           echo "$DOMAIN" > CNAME
+          cp ../vercel.json .                # keeps the old Vercel project from building this branch
           git init -q -b gh-pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

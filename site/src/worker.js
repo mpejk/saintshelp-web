@@ -4,7 +4,10 @@ import { Embedder } from "./embedder.js";
 import { SHARDS } from "./text.js";
 
 let engine, urls, model = null, prior = null, kept = null, latest = 0;
-const get = async (u, onBytes) => {
+const get = async (u, onBytes) => {                            // a dropped connection is tried again before anyone is told
+  for (let tries = 3; ; ) try { return await load(u, onBytes); } catch (e) { if (e.gone || !--tries || navigator.onLine === false) throw e; await new Promise((r) => setTimeout(r, 700 * (3 - tries))); }
+};
+const load = async (u, onBytes) => {
   const r = await fetch(u); if (!r.ok) throw Object.assign(new Error(`${r.status} ${u}`), { gone: r.status === 404 });
   if (!onBytes || !r.body) return r.arrayBuffer();
   const parts = []; let n = 0; const rd = r.body.getReader();

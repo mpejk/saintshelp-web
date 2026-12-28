@@ -1,6 +1,6 @@
 # Catalogue
 
-147 books, 14,452,596 words. Written by `site/catalogue.mjs`; do not edit by hand.
+143 books, 14,305,240 words. Written by `site/catalogue.mjs`; do not edit by hand.
 
 ## Holy Scripture
 
@@ -79,8 +79,8 @@
 | Letters | St. Jerome | W. H. Fremantle | 1893 | 302,917 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | Sermons | St. Leo the Great | Charles Lett Feltoe | 1895 | 71,299 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | Catechetical Lectures | St. Cyril of Jerusalem | Edwin Hamilton Gifford | 1894 | 107,554 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
-| Conferences | St. John Cassian | Edgar C. S. Gibson | 1894 | 194,946 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
-| The Institutes | St. John Cassian | Edgar C. S. Gibson | 1894 | 64,663 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
+| Conferences | John Cassian | Edgar C. S. Gibson | 1894 | 194,946 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
+| The Institutes | John Cassian | Edgar C. S. Gibson | 1894 | 64,663 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | The Commonitory | St. Vincent of Lérins | C. A. Heurtley | 1894 | 19,322 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | The Book of Pastoral Rule | St. Gregory the Great | James Barmby | 1895 | 65,117 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | Homilies and Hymns | St. Ephrem the Syrian | J. B. Morris and A. E. Johnston | 1898 | 55,230 | [Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
@@ -112,9 +112,9 @@
 | The Fire of Love and The Mending of Life | Richard Rolle | Richard Misyn (1435), modernised by Frances M. M. Comper | 1920 | 61,638 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/rolle/fire.html) |
 | The Form of Perfect Living | Richard Rolle | Geraldine E. Hodgson | 1910 | 29,236 | [Project Gutenberg, eBook 25856](https://www.gutenberg.org/ebooks/25856) |
 | The Practice of the Presence of God | Brother Lawrence | from the French, translator not named | 1895 | 10,508 | [Project Gutenberg, eBook 13871](https://www.gutenberg.org/ebooks/13871) |
-| Abandonment to Divine Providence | Jean-Pierre de Caussade | Ella McMahon | 1887 | 28,370 | [Project Gutenberg, eBook 52057](https://www.gutenberg.org/ebooks/52057) |
+| Abandonment to Divine Providence | Jean-Pierre de Caussade | Ella McMahon | 1887 | 23,314 | [Project Gutenberg, eBook 52057](https://www.gutenberg.org/ebooks/52057) |
 | Light and Peace | Carlo Giuseppe Quadrupani | from the French, translator not named | 1898 | 22,631 | [Project Gutenberg, eBook 38355](https://www.gutenberg.org/ebooks/38355) |
-| The Dolorous Passion of Our Lord Jesus Christ | Bl. Anne Catherine Emmerich | from the German | 1904 | 100,058 | [Project Gutenberg, eBook 10866](https://www.gutenberg.org/ebooks/10866) |
+| The Dolorous Passion of Our Lord Jesus Christ | Bl. Anne Catherine Emmerich | written down by Clemens Brentano; from the German | 1904 | 100,058 | [Project Gutenberg, eBook 10866](https://www.gutenberg.org/ebooks/10866) |
 | The Dream of Gerontius | St. John Henry Newman |  | 1909 | 5,426 | [Project Gutenberg, eBook 48927](https://www.gutenberg.org/ebooks/48927) |
 | The Scale (or Ladder) of Perfection | Walter Hilton | Serenus Cressy (1659) | 1908 | 93,604 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/hilton/ladder.html) |
 | The Cloud of Unknowing | Anonymous (14th century) | Evelyn Underhill | 1922 | 34,318 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/anonymous2/cloud.html) |
@@ -147,8 +147,6 @@
 | The Life and Legends of St. Francis of Assisi | Candide Chalippe | revised by Hilarion Duerk | 1917 | 152,564 | [Project Gutenberg, eBook 6367](https://www.gutenberg.org/ebooks/6367) |
 | The Life of St. Frances of Rome | Lady Georgiana Fullerton |  | 1855 | 70,264 | [Project Gutenberg, eBook 8495](https://www.gutenberg.org/ebooks/8495) |
 | Life of St. Rita of Cascia | Richard Connolly |  | 1903 | 54,239 | [Project Gutenberg, eBook 52481](https://www.gutenberg.org/ebooks/52481) |
-| The Life of St. Columba | Anonymous |  | 19th century | 7,324 | [Project Gutenberg, eBook 38682](https://www.gutenberg.org/ebooks/38682) |
-| The Life of St. Bridget | Anonymous |  | 19th century | 2,475 | [Project Gutenberg, eBook 38613](https://www.gutenberg.org/ebooks/38613) |
 | Blessed Edmund Campion | Louise Imogen Guiney |  | 1908 | 31,591 | [Project Gutenberg, eBook 52731](https://www.gutenberg.org/ebooks/52731) |
 | Life of Father Ignatius of St. Paul, Passionist | Fr. Pius a Spiritu Sancto |  | 1866 | 187,690 | [Project Gutenberg, eBook 51370](https://www.gutenberg.org/ebooks/51370) |
 | The Life of St. Malachy | St. Bernard of Clairvaux | H. J. Lawlor | 1920 | 34,691 | [Project Gutenberg, eBook 25761](https://www.gutenberg.org/ebooks/25761) |
@@ -173,8 +171,6 @@
 
 | Work | Author | Translator | Edition | Words | Text from |
 |---|---|---|---|--:|---|
-| Parochial and Plain Sermons, Vol. VII | St. John Henry Newman |  | 1891 | 64,743 | [Project Gutenberg, eBook 24256](https://www.gutenberg.org/ebooks/24256) |
-| Parochial and Plain Sermons, Vol. VIII | St. John Henry Newman |  | 1891 | 67,758 | [Project Gutenberg, eBook 24284](https://www.gutenberg.org/ebooks/24284) |
 | Five-Minute Sermons, Vol. I | The Paulist Fathers |  | 1879 | 133,241 | [Project Gutenberg, eBook 60107](https://www.gutenberg.org/ebooks/60107) |
 | Five-Minute Sermons, Vol. II | The Paulist Fathers |  | 1886 | 136,476 | [Project Gutenberg, eBook 60267](https://www.gutenberg.org/ebooks/60267) |
 | Sermons, Vol. VI | The Paulist Fathers |  | 1871 | 72,956 | [Project Gutenberg, eBook 59991](https://www.gutenberg.org/ebooks/59991) |

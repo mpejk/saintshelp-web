@@ -3,7 +3,7 @@ import { loadCatalog, loadBook, words } from "./passages.mjs";
 
 const AIM = 2300, LIMIT = 3600;
 export const SHELVES = [
-  ["scripture", "Holy Scripture", "Sveto pismo"], ["saints", "Written by the saints", "Napisali sveci"], ["fathers", "Church Fathers", "Crkveni oci"],
+  ["scripture", "Holy Scripture", "Sveto pismo"], ["saints", "The saints", "Sveci"], ["fathers", "Church Fathers and early writers", "Crkveni oci i rani pisci"],
   ["classics", "Spiritual classics", "Duhovni klasici"], ["lives", "Lives of the saints", "Životi svetaca"], ["mary", "Our Lady", "Blažena Djevica Marija"],
   ["sermons", "Sermons and teaching", "Propovijedi i nauk"],
 ];

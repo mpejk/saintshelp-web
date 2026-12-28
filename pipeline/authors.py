@@ -11,7 +11,7 @@ AUTHORS = {
  "St. Jerome": ("c. 342–420", "Priest, translator of the Bible, Doctor of the Church"),
  "St. Leo the Great": ("c. 400–461", "Pope, Doctor of the Church"),
  "St. Cyril of Jerusalem": ("c. 313–386", "Bishop of Jerusalem, Doctor of the Church"),
- "St. John Cassian": ("c. 360–435", "Monk who brought the wisdom of the desert to the West"),
+ "John Cassian": ("c. 360–435", "Monk who brought the wisdom of the desert to the West"),
  "St. Vincent of Lérins": ("died c. 445", "Monk of Lérins"),
  "Sulpicius Severus": ("c. 363–425", "Disciple and biographer of St. Martin of Tours"),
  "St. Gregory the Great": ("c. 540–604", "Pope, Doctor of the Church"),

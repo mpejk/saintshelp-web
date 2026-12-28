@@ -26,7 +26,7 @@ $("#lang")?.addEventListener("click", () => { root.dataset.lang = hr() ? "en" : 
 $("#theme")?.addEventListener("click", () => {
   const t = (root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark");
   try { localStorage.setItem("saintshelp.theme", t); } catch { /* private mode */ }
-  $("meta[name=theme-color]").content = t === "dark" ? "#141210" : "#ffffff";
+  $("meta[name=theme-color]").content = t === "dark" ? "#17120e" : "#fdfcf8";
 });
 
 export function toast(msg) {
