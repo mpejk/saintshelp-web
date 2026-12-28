@@ -136,3 +136,5 @@ more("paulist-sermons", dropp=r"Page \d+$|^New York")
 more("life-of-ignatius-spencer", dropp=r"^\[Transcriber")
 more("ambrose-letters", dropp=r"^\[To complete")
 more("teresa-life", dropp=r"^(Third Edition Enlarged|With additional Notes|MCMIV)")
+for k in ("therese-story-of-a-soul", "paulist-sermons", "life-of-ignatius-spencer"):
+    more(k, sub=[(r"^((?:Chapter|Book|Letter|Sermon) [IVXLC\d]+) ([A-Za-z])(?!n \d)", lambda m: f"{m.group(1)}. {m.group(2).upper()}")])
