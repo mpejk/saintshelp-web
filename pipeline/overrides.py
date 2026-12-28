@@ -111,3 +111,28 @@ OV["rolle-fire-of-love"] = {"from": r"Prologue of Richard Rolle"}
 OV["john-cross-spiritual-canticle"] = {"head": r"^(PROLOGUE|SONG OF THE SOUL AND THE BRIDEGROOM|ARGUMENT|EXPLANATION OF THE STANZAS|STANZAS? [IVXLl, ]+?( i •)?)$", "numbered": 1, "start": r"^PROLOGUE$", "stop": r"^INDEX TO PASS", "titled": "no",
   "run": r"^\W*(\d+ )?A SPIRITUAL CANTICLE\b.{0,20}$|OF THE SOUL AND ITS BRIDEGROOM|^\W*[\[(]?STAN\b.{0,12}$"}
 OV["john-cross-spiritual-canticle"].update(sub=[(r"XXXVILI|XXXVIlI", "XXXVIII"), (r"^(Stanza XVI) I •$", r"\1")], linesub=[(r"^0 (?=[a-z])", "O "), (r"\\is\b", "us")])
+
+# ---- leftovers that are not part of the work: publishers' lists, indexes, modern notes, printed notes under the text ----
+def more(slug, dropp=None, drop=None, sub=(), **k):
+    o = OV.setdefault(slug, {}); o.update(k); o["sub"] = list(o.get("sub", [])) + list(sub)
+    for key, v in (("dropp", dropp), ("drop", drop)):
+        if v: o[key] = f"{o[key]}|{v}" if o.get(key) else v
+more("catherine-dialogue", dropp=r"\b1970\b")
+more("suso-eternal-wisdom", sub=[(r"^Little Book of Eternal Wisdom Title\. ", "")])
+more("bernard-life-of-malachy", to=r"^Additional Notes", sub=[(r"^(Text|Here begins the life.*)?$", "Chapter I")], dropp=r"^The early life of Malachy\. Having")
+more("anselm-devotions", to=r"^Indexes")
+more("chrysostom-leaves", to=r"^Selection from Burns")
+more("desales-love-of-god", drop=r"Other Books")
+more("albert-union-with-god", to=r"^The First Seven")
+more("desales-maxims", dropp=r"^(Live Jesus!|God be Praised|M\. H\. Gill|Transcriber|Blackletter|Maxim 398 is|The following table)")
+more("rolle-fire-of-love", dropp=r"</div")
+more("costelloe-bonaventure", dropp=r"Vatican\.\]|Assisi\)\]")
+more("quadrupani-light-and-peace", dropp=r"^(NIHIL|IMPRIM|\*)")
+more("forbes-athanasius", dropp=r"^\*"); more("forbes-vincent-de-paul", dropp=r"^\*")
+more("teresa-interior-castle", drop=r"Subject Index")
+more("faber-growth-in-holiness", dropp=r"^JAN ")
+more("kinkead-baltimore-catechism", dropp=r"\[In 1966")
+more("paulist-sermons", dropp=r"Page \d+$|^New York")
+more("life-of-ignatius-spencer", dropp=r"^\[Transcriber")
+more("ambrose-letters", dropp=r"^\[To complete")
+more("teresa-life", dropp=r"^(Third Edition Enlarged|With additional Notes|MCMIV)")

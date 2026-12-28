@@ -103,15 +103,17 @@ const shelfHtml = SHELVES.map(([id, en, hr]) => {
   const authors = new Map(); for (const b of list) { if (!authors.has(b.author)) authors.set(b.author, []); authors.get(b.author).push(b); }
   return `<section class="shelf" id="${id}"><h2>${T(en, hr)}</h2><dl>${[...authors].map(([a, bs]) => `<div data-find="${esc((a + " " + bs.map((b) => b.title).join(" ")).toLowerCase())}"><dt>${esc(a)}<small lang="en">${esc(bs[0].dates || "")}</small></dt><dd>${bs.map((b) => `<a href="${BASE}library/${b.slug}/">${esc(b.title)}</a>`).join("")}</dd></div>`).join("")}</dl></section>`;
 }).join("");
+const FIRST = ["imitation-of-christ", "desales-devout-life", "therese-story-of-a-soul", "augustine-confessions", "brother-lawrence", "caussade-abandonment"].map((k) => bySlug.get(k)).filter(Boolean);
+const first = `<section class="shelf first"><h2>${T("Good first books", "Dobre knjige za početak")}</h2><ul>${FIRST.map((b) => `<li><a href="${BASE}library/${b.slug}/">${esc(b.title)}</a><small>${esc(b.author)}</small></li>`).join("")}</ul></section>`;
 const totalWords = books.reduce((a, b) => a + b.words, 0);
 page("library/", {
   title: "Library – SaintsHelp", titleHr: "Knjižnica – SaintsHelp", page: "library", script: "library",
-  desc: `${books.length} complete books by and about the saints, free to read.`,
-  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} complete books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were published before 1930 and belong to everyone.`, `${books.length} cjelovitih knjiga, ${String(Math.round(totalWords / 1e5) / 10).replace(".", ",")} milijuna riječi. Sve su objavljene prije 1930. i pripadaju svima. Knjige su na engleskom.`)}</p>
+  desc: `${books.length} books by and about the saints, free to read.`,
+  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were published before 1930 and belong to everyone.`, `${books.length} knjiga, ${String(Math.round(totalWords / 1e5) / 10).replace(".", ",")} milijuna riječi. Sve su objavljene prije 1930. i pripadaju svima. Knjige su na engleskom.`)}</p>
 <p id="resume" hidden></p>
 <label class="field"><span class="vh">${T("Find a book or author", "Pronađi knjigu ili autora")}</span><input id="find" type="search" autocomplete="off" ${attr("placeholder", "Find a book or author", "Pronađi knjigu ili autora")}></label>
 <p id="none" hidden>${T("No book or author by that name.", "Nema knjige ni autora s tim imenom.")}</p>
-<nav class="jump">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<a href="#${id}">${T(en, hr)}</a>`).join("")}</nav>${shelfHtml}`,
+<nav class="jump">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<a href="#${id}">${T(en, hr)}</a>`).join("")}</nav>${first}${shelfHtml}`,
 });
 for (const b of books) {
   const groups = []; const seen = new Set();
@@ -150,6 +152,8 @@ for (const g of themes.groups) for (const t of g.themes) {
   });
 }
 const index = `<div class="index">${themes.groups.map((g) => `<section><h3>${T(g.en, g.hr)}</h3><ul>${g.themes.filter((t) => t.passages.length).map((t) => `<li><a href="${BASE}themes/${t.id}/">${T(t.en, t.hr)}</a></li>`).join("")}</ul></section>`).join("")}</div>`;
+const START = ["anxiety", "forgiveness", "grief", "patience", "temptation", "dryness", "children", "trust"].map((id) => all.find((t) => t.id === id)).filter((t) => t?.passages.length);
+const start = `<ul class="start">${START.map((t) => `<li><a href="${BASE}themes/${t.id}/">${T(t.en, t.hr)}</a></li>`).join("")}</ul><p class="all"><a href="${BASE}themes/">${T(`All ${all.filter((t) => t.passages.length).length} themes`, `Sve teme (${all.filter((t) => t.passages.length).length})`)}</a></p>`;
 page("themes/", {
   title: "Themes – SaintsHelp", titleHr: "Teme – SaintsHelp", desc: "Chosen passages for everyday life, from anger to thanksgiving.", page: "themes",
   body: `<h1>${T("Themes", "Teme")}</h1><p class="lead">${T("Passages chosen for the ordinary moments of a day and of a life.", "Odabrani odlomci za obične trenutke dana i života.")}</p>${index}`,
@@ -169,15 +173,15 @@ write(`d/${v.data}/days.json`, JSON.stringify(days));
 const scope = `<select name="in" id="in" ${attr("aria-label", "Where to search", "Gdje tražiti")}><option value="" data-hr="Sve knjige">All books</option><optgroup label="Shelves" data-hr="Police">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<option value="${id}" data-hr="${esc(hr)}">${en}</option>`).join("")}</optgroup>${SHELVES.map(([id, en, hr]) => `<optgroup label="${en}" data-hr="${esc(hr)}">${books.filter((b) => b.shelf === id).map((b) => `<option value="${b.slug}">${esc(b.shelf === "scripture" ? b.title : `${b.author}: ${b.title}`)}</option>`).join("")}</optgroup>`).join("")}</select>`;
 page("", {
   title: "SaintsHelp – find what the saints actually said", titleHr: "SaintsHelp – pronađite što su sveci zaista rekli", page: "search", cls: "home", script: "home",
-  desc: `Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} complete books, free, no account.`,
+  desc: `Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} books, free, no account.`,
   body: `<div class="ask"><h1>${T("Find what the saints actually said.", "Pronađite što su sveci zaista rekli.")}</h1>
 <form id="ask" action="${BASE}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="search" autocomplete="off" required ${attr("placeholder", "What is on your heart?", "Što vam je na srcu?")}></textarea><button>${T("Search", "Traži")}</button>
 <div class="where"><span>${T("Search in", "Traži u")}</span>${scope}</div></form></div>
 <div id="results" aria-live="polite" hidden></div>
 <div id="front">
+<section class="begin"><h2>${T("Or begin here", "Ili krenite odavde")}</h2>${start}</section>
 <section class="today" id="today" hidden><h2>${T("Today", "Danas")} <span></span></h2><blockquote lang="en"></blockquote><p class="src"></p></section>
 <p id="resume" hidden></p>
-<section><h2>${T("For what you are living through", "Za ono što proživljavate")}</h2>${index}</section>
 <section class="promise"><h2>${T("What you can rely on", "Na što se možete osloniti")}</h2><ul><li>${T("<b>Their words only.</b> Every answer is a passage copied from a real book. Nothing is written or summarised by AI.", "<b>Samo njihove riječi.</b> Svaki je odgovor odlomak prepisan iz stvarne knjige. Ništa ne piše i ne sažima umjetna inteligencija.")}</li><li>${T("<b>Always the source.</b> Author, work, chapter, translator and year, and one tap to read it in the book.", "<b>Uvijek izvor.</b> Autor, djelo, poglavlje, prevoditelj i godina, a jednim dodirom čitate dalje u knjizi.")}</li><li>${T("<b>Private and free.</b> No account. Your questions stay on your device.", "<b>Privatno i besplatno.</b> Bez računa. Vaša pitanja ostaju na vašem uređaju.")}</li></ul></section></div>`,
 });
 page("saved/", {

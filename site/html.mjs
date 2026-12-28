@@ -30,7 +30,7 @@ export function shell({ base, v, title, desc, body, page, cls = "", script = "",
 <main id="main">
 ${body}
 </main>
-<footer class="foot"><p>${T("Every word on this page comes from a real book.", "Svaka riječ na ovoj stranici dolazi iz stvarne knjige.")} <a href="${base}about/">${T("How it works and where the texts come from", "Kako radi i odakle su tekstovi")}</a></p></footer>
+<footer class="foot"><p>${T("Every quotation here comes from a real book.", "Svaki je navod ovdje iz stvarne knjige.")} <a href="${base}about/">${T("How it works and where the texts come from", "Kako radi i odakle su tekstovi")}</a></p></footer>
 <script type="module" src="${base}js/${script || "app"}.js?${v.site}"></script>
 </body>
 </html>

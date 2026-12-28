@@ -33,6 +33,7 @@ def norm(s):
     s = s.replace("\xa0", " ").replace("ﬁ", "fi").replace("ﬂ", "fl")
     s = re.sub(r"\[(pg|page)\.? ?[ivxlc\d]+\]|\{\d+\}|\{[ivxlc]+\}", " ", s, flags=re.I)
     s = re.sub(r"\[(footnote|sidenote|illustration)[^\]]*\]", " ", s, flags=re.I)
+    s = re.sub(r"\s*[\[{]transcriber'?s'? note[^\]}]*[\]}]", "", s, flags=re.I)
     s = re.sub(r"\s?\[\s?(\d{1,4}|[A-Z]|\*|†|‡)\s?\]", "", s)
     s = re.sub(r"\[\d{1,3}\.\]\s*", "", s).replace("{}", "").replace("[]", "")
     s = re.sub(r"-{2,}", "—", s)
@@ -81,6 +82,11 @@ def html_blocks(path):
         cl = " ".join(el.get("class") or [])
         if cl and any(NOTECLS.search(c) for c in cl.split()) and el.name not in ("h1", "h2", "h3", "h4"):
             if len(el.get_text()) < 4000: el.decompose()
+    for a in soup.find_all("a", attrs={"name": True}):
+        if a.decomposed: continue
+        if re.fullmatch(r"\w*note\d+", a["name"]) and re.fullmatch(r"\d+", a.get_text().strip()):      # the footnote itself
+            p = a.find_parent("p"); p.decompose() if p and p.get_text().strip().startswith(a.get_text().strip()) else None
+        elif re.fullmatch(r"\w*\d+\.\d+", a["name"]): a.unwrap()                                          # the author's paragraph number
     for a in soup.find_all(["a", "sup"]):
         if not a.decomposed and re.fullmatch(r"\s*[\[(]?\s*(\d{1,4}|[a-z*†‡§]|note \d+)\s*[\])]?\s*", a.get_text() or "", re.I) and a.get_text().strip().upper() not in ("I","A","O"): a.decompose()
     for br in soup.find_all("br"): br.replace_with("\u2028")
