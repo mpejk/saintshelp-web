@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p out && echo moved > out/moved.txt",
+  "outputDirectory": "out",
+  "redirects": [{ "source": "/:path*", "destination": "https://mpejk.github.io/saintshelp-web/", "permanent": false }]
+}
