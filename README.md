@@ -53,7 +53,9 @@ Passage numbers can shift when a book's text changes. `site/themes.json` refers 
 
 ## Publish
 
-A push to `main` runs the tests and publishes to GitHub Pages (`.github/workflows/site.yml`). `vercel.json` lets Vercel serve the same files.
+A push to `main` runs the tests and publishes to GitHub Pages (`.github/workflows/site.yml`). GitHub is the only service the site needs.
+
+The custom domain is set under Settings → Pages; the build picks up the right address by itself.
 
 ## The earlier version
 

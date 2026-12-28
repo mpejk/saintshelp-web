@@ -47,6 +47,6 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 
 ## Publishing
 
-A push to `main` tests and publishes to GitHub Pages, and Vercel builds the same `dist/` for saintshelp.com (`vercel.json`). There are no secrets.
+A push to `main` tests and publishes to GitHub Pages (`.github/workflows/site.yml`). GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The custom domain is set under Settings → Pages.
 
 The former app (Next.js, Supabase, Voyage AI) is on the branch `legacy/nextjs-supabase`. Its production database and stored PDFs still exist and must not be changed or deleted without the owner's explicit word.
