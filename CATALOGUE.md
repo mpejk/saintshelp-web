@@ -1,6 +1,6 @@
 # Catalogue
 
-147 books, 14,434,934 words. Written by `site/catalogue.mjs`; do not edit by hand.
+147 books, 14,452,596 words. Written by `site/catalogue.mjs`; do not edit by hand.
 
 ## Holy Scripture
 
@@ -24,7 +24,7 @@
 | Treatise on the Love of God | St. Francis de Sales | Henry Benedict Mackey | 1884 | 200,312 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/desales/love.html) |
 | On Loving God | St. Bernard of Clairvaux | William Harman van Allen | 1909 | 13,264 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/bernard/loving_god.html) |
 | The Interior Castle | St. Teresa of Ávila | The Benedictines of Stanbrook | 1921 | 62,251 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/teresa/castle2.html) |
-| A Spiritual Canticle | St. John of the Cross | David Lewis | 1909 | 70,725 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritualcanticl09john) |
+| A Spiritual Canticle | St. John of the Cross | David Lewis | 1909 | 70,607 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritualcanticl09john) |
 | The Dialogue | St. Catherine of Siena | Algar Thorold | 1907 | 81,926 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/catherine/dialog.html) |
 | Prayers, Meditations and Letters | St. Anselm | Clement C. J. Webb | 1903 | 31,973 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/anselm/devotions.html) |
 | Little Book of Eternal Wisdom | Bl. Henry Suso | Richard Raby | 1910 | 39,913 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/suso/wisdom.html) |
@@ -35,13 +35,13 @@
 | Apologia pro Vita Sua | St. John Henry Newman |  | 1864 | 135,902 | [Project Gutenberg, eBook 19690](https://www.gutenberg.org/ebooks/19690) |
 | Ten Reasons | St. Edmund Campion | Joseph Rickaby | 1914 | 13,810 | [Project Gutenberg, eBook 13133](https://www.gutenberg.org/ebooks/13133) |
 | The Book of the Lover and the Beloved | Bl. Ramon Llull | E. Allison Peers | 1923 | 17,897 | [Project Gutenberg, eBook 60704](https://www.gutenberg.org/ebooks/60704) |
-| The Way of Perfection | St. Teresa of Ávila | The Benedictines of Stanbrook | 1919 | 68,660 | [Internet Archive, scan of the printed book](https://archive.org/details/thewayofperfecti00tereuoft) |
-| The Ascent of Mount Carmel | St. John of the Cross | David Lewis | 1906 | 101,707 | [Internet Archive, scan of the printed book](https://archive.org/details/TheAscentOfMountCarmel) |
-| The Dark Night of the Soul | St. John of the Cross | David Lewis | 1908 | 42,535 | [Internet Archive, scan of the printed book](https://archive.org/details/TheDarkNightOfTheSoul1908) |
-| The Living Flame of Love, Letters and Maxims | St. John of the Cross | David Lewis | 1919 | 63,790 | [Internet Archive, scan of the printed book](https://archive.org/details/a588512100johnuoft) |
-| Letters to Persons in the World | St. Francis de Sales | Henry Benedict Mackey | 1890 | 113,841 | [Internet Archive, scan of the printed book](https://archive.org/details/letterstopersons00franuoft) |
-| The Spirit of the Curé of Ars | St. John Vianney | collected by A. Monnin, translated under John Edward Bowden | 1865 | 53,115 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritcurarsstj00monngoog) |
-| Preparation for Death | St. Alphonsus Liguori | A Catholic clergyman | 1893 | 113,641 | [Internet Archive, scan of the printed book](https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori) |
+| The Way of Perfection | St. Teresa of Ávila | The Benedictines of Stanbrook | 1919 | 68,452 | [Internet Archive, scan of the printed book](https://archive.org/details/thewayofperfecti00tereuoft) |
+| The Ascent of Mount Carmel | St. John of the Cross | David Lewis | 1922 | 100,155 | [Internet Archive, scan of the printed book](https://archive.org/details/ascentofmountcar00johnuoft) |
+| The Dark Night of the Soul | St. John of the Cross | David Lewis | 1908 | 42,892 | [Internet Archive, scan of the printed book](https://archive.org/details/TheDarkNightOfTheSoul1908) |
+| The Living Flame of Love, Letters and Maxims | St. John of the Cross | David Lewis | 1919 | 62,545 | [Internet Archive, scan of the printed book](https://archive.org/details/a588512100johnuoft) |
+| Letters to Persons in the World | St. Francis de Sales | Henry Benedict Mackey | 1890 | 112,558 | [Internet Archive, scan of the printed book](https://archive.org/details/letterstopersons00franuoft) |
+| The Spirit of the Curé of Ars | St. John Vianney | collected by A. Monnin, translated under John Edward Bowden | 1865 | 53,425 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritcurarsstj00monngoog) |
+| Preparation for Death | St. Alphonsus Liguori | A Catholic clergyman | 1893 | 113,572 | [Internet Archive, scan of the printed book](https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori) |
 
 ## Church Fathers
 
@@ -100,7 +100,7 @@
 | Who Is the Rich Man That Shall Be Saved? | Clement of Alexandria | William Wilson | 1885 | 12,146 | [Ante-Nicene Fathers, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | Leaves from St. John Chrysostom | St. John Chrysostom | Mary H. Allies | 1889 | 73,998 | [Project Gutenberg, eBook 62447](https://www.gutenberg.org/ebooks/62447) |
 | Letters | St. Ambrose | H. Walford | 1881 | 170,636 | [Project Gutenberg, eBook 58783](https://www.gutenberg.org/ebooks/58783) |
-| The Sayings of the Desert Fathers | The Desert Fathers | E. A. Wallis Budge | 1907 | 126,552 | [Internet Archive, scan of the printed book](https://archive.org/details/paradiseorgarden02ann) |
+| The Sayings of the Desert Fathers | The Desert Fathers | E. A. Wallis Budge | 1907 | 129,090 | [Internet Archive, scan of the printed book](https://archive.org/details/paradiseorgarden02ann) |
 
 ## Spiritual classics
 
@@ -124,11 +124,11 @@
 | The Lady Poverty | Early Franciscans | Montgomery Carmichael | 1901 | 9,839 | [Project Gutenberg, eBook 66025](https://www.gutenberg.org/ebooks/66025) |
 | Ortus Christi: Meditations for Advent | Mother St. Paul |  | 1921 | 42,876 | [Project Gutenberg, eBook 39223](https://www.gutenberg.org/ebooks/39223) |
 | The Cell of Self-Knowledge | English mystics (12th–15th century) | Edmund G. Gardner (modern spelling) | 1910 | 25,468 | [Project Gutenberg, eBook 4544](https://www.gutenberg.org/ebooks/4544) |
-| The Spiritual Combat | Dom Lorenzo Scupoli | Rivingtons edition, translator not named | 1875 | 44,912 | [Internet Archive, scan of the printed book](https://archive.org/details/TheSpiritualCombat) |
-| Manual for Interior Souls | Fr. Jean Nicolas Grou | from the French, translator not named | 1890 | 118,982 | [Internet Archive, scan of the printed book](https://archive.org/details/ManualForInteriorSouls) |
-| The Practice of Christian and Religious Perfection, Vol. 1 | Fr. Alphonsus Rodriguez, S.J. | from the French of Regnier des Marais, translator not named | 1861 | 231,792 | [Internet Archive, scan of the printed book](https://archive.org/details/PracticeOfChristianAndReligiousPerfectionV1) |
-| All for Jesus | Fr. Frederick William Faber |  | 1854 | 118,987 | [Internet Archive, scan of the printed book](https://archive.org/details/allforjesus00fabeuoft) |
-| Growth in Holiness | Fr. Frederick William Faber |  | 1855 | 141,562 | [Internet Archive, scan of the printed book](https://archive.org/details/growthinholiness00faberich) |
+| The Spiritual Combat | Dom Lorenzo Scupoli | Rivingtons edition, translator not named | 1875 | 44,613 | [Internet Archive, scan of the printed book](https://archive.org/details/TheSpiritualCombat) |
+| Manual for Interior Souls | Fr. Jean Nicolas Grou | from the French, translator not named | 1890 | 117,624 | [Internet Archive, scan of the printed book](https://archive.org/details/ManualForInteriorSouls) |
+| The Practice of Christian and Religious Perfection, Vol. 1 | Fr. Alphonsus Rodriguez, S.J. | from the French of Regnier des Marais, translator not named | 1861 | 235,076 | [Internet Archive, scan of the printed book](https://archive.org/details/PracticeOfChristianAndReligiousPerfectionV1) |
+| All for Jesus | Fr. Frederick William Faber |  | 1854 | 128,322 | [Internet Archive, scan of the printed book](https://archive.org/details/allforjesus00fabeuoft) |
+| Growth in Holiness | Fr. Frederick William Faber |  | 1855 | 144,024 | [Internet Archive, scan of the printed book](https://archive.org/details/growthinholiness00faberich) |
 
 ## Lives of the saints
 
@@ -157,7 +157,7 @@
 | St. Vincent de Paul | F. A. Forbes |  | 1919 | 19,837 | [Project Gutenberg, eBook 27706](https://www.gutenberg.org/ebooks/27706) |
 | St. Athanasius | F. A. Forbes |  | 1919 | 20,177 | [Project Gutenberg, eBook 27707](https://www.gutenberg.org/ebooks/27707) |
 | St. Bonaventure | Fr. Laurence Costelloe |  | 1911 | 24,006 | [Project Gutenberg, eBook 33448](https://www.gutenberg.org/ebooks/33448) |
-| Blessed John Vianney, Curé d’Ars | Joseph Vianney | C. W. W. | 1906 | 53,987 | [Internet Archive, scan of the printed book](https://archive.org/details/the-blessed-john-vianney-cure-d-ars-by-joseph-vianney) |
+| Blessed John Vianney, Curé d’Ars | Joseph Vianney | C. W. W. | 1906 | 53,792 | [Internet Archive, scan of the printed book](https://archive.org/details/the-blessed-john-vianney-cure-d-ars-by-joseph-vianney) |
 
 ## Our Lady
 
@@ -167,7 +167,7 @@
 | The Month of Mary, in the Spirit of St. Francis de Sales | Gaspar Gilli | a Sister of the Institute of Charity | 1890 | 55,320 | [Project Gutenberg, eBook 48887](https://www.gutenberg.org/ebooks/48887) |
 | The Excellence of the Rosary | Rev. M. J. Frings |  | 1912 | 22,337 | [Project Gutenberg, eBook 18170](https://www.gutenberg.org/ebooks/18170) |
 | Mary, Help of Christians: Novenas | Fr. Bonaventure Hammer |  | 1909 | 18,223 | [Project Gutenberg, eBook 33671](https://www.gutenberg.org/ebooks/33671) |
-| True Devotion to the Blessed Virgin | St. Louis-Marie de Montfort | Frederick William Faber | 1904 | 40,623 | [Internet Archive, scan of the printed book](https://archive.org/details/treatiseontruede00grig) |
+| True Devotion to the Blessed Virgin | St. Louis-Marie de Montfort | Frederick William Faber | 1904 | 46,326 | [Internet Archive, scan of the printed book](https://archive.org/details/treatiseontruede00grig) |
 
 ## Sermons and teaching
 

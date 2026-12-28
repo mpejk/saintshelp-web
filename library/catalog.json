@@ -1749,7 +1749,7 @@
    "url": "https://archive.org/details/spiritualcanticl09john",
    "scan": true
   },
-  "words": 70725
+  "words": 70607
  },
  {
   "slug": "catherine-dialogue",
@@ -2260,7 +2260,7 @@
    "url": "https://archive.org/details/thewayofperfecti00tereuoft",
    "scan": true
   },
-  "words": 68660
+  "words": 68452
  },
  {
   "slug": "john-cross-ascent",
@@ -2269,16 +2269,16 @@
   "dates": "1542–1591",
   "about": "Carmelite priest and mystic, Doctor of the Church",
   "translator": "David Lewis",
-  "edition": "1906",
+  "edition": "1922",
   "written": "c. 1579–1585",
   "shelf": "saints",
   "series": "",
   "source": {
    "name": "Internet Archive, scan of the printed book",
-   "url": "https://archive.org/details/TheAscentOfMountCarmel",
+   "url": "https://archive.org/details/ascentofmountcar00johnuoft",
    "scan": true
   },
-  "words": 101707
+  "words": 100155
  },
  {
   "slug": "john-cross-dark-night",
@@ -2296,7 +2296,7 @@
    "url": "https://archive.org/details/TheDarkNightOfTheSoul1908",
    "scan": true
   },
-  "words": 42535
+  "words": 42892
  },
  {
   "slug": "john-cross-living-flame",
@@ -2314,7 +2314,7 @@
    "url": "https://archive.org/details/a588512100johnuoft",
    "scan": true
   },
-  "words": 63790
+  "words": 62545
  },
  {
   "slug": "scupoli-spiritual-combat",
@@ -2332,7 +2332,7 @@
    "url": "https://archive.org/details/TheSpiritualCombat",
    "scan": true
   },
-  "words": 44912
+  "words": 44613
  },
  {
   "slug": "grou-manual-interior-souls",
@@ -2350,7 +2350,7 @@
    "url": "https://archive.org/details/ManualForInteriorSouls",
    "scan": true
   },
-  "words": 118982
+  "words": 117624
  },
  {
   "slug": "desales-letters-world",
@@ -2368,7 +2368,7 @@
    "url": "https://archive.org/details/letterstopersons00franuoft",
    "scan": true
   },
-  "words": 113841
+  "words": 112558
  },
  {
   "slug": "rodriguez-perfection-1",
@@ -2386,7 +2386,7 @@
    "url": "https://archive.org/details/PracticeOfChristianAndReligiousPerfectionV1",
    "scan": true
   },
-  "words": 231792
+  "words": 235076
  },
  {
   "slug": "vianney-spirit",
@@ -2404,7 +2404,7 @@
    "url": "https://archive.org/details/spiritcurarsstj00monngoog",
    "scan": true
   },
-  "words": 53115
+  "words": 53425
  },
  {
   "slug": "vianney-life",
@@ -2422,7 +2422,7 @@
    "url": "https://archive.org/details/the-blessed-john-vianney-cure-d-ars-by-joseph-vianney",
    "scan": true
   },
-  "words": 53987
+  "words": 53792
  },
  {
   "slug": "liguori-preparation-for-death",
@@ -2440,7 +2440,7 @@
    "url": "https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori",
    "scan": true
   },
-  "words": 113641
+  "words": 113572
  },
  {
   "slug": "montfort-true-devotion",
@@ -2458,7 +2458,7 @@
    "url": "https://archive.org/details/treatiseontruede00grig",
    "scan": true
   },
-  "words": 40623
+  "words": 46326
  },
  {
   "slug": "faber-all-for-jesus",
@@ -2476,7 +2476,7 @@
    "url": "https://archive.org/details/allforjesus00fabeuoft",
    "scan": true
   },
-  "words": 118987
+  "words": 128322
  },
  {
   "slug": "faber-growth-in-holiness",
@@ -2494,7 +2494,7 @@
    "url": "https://archive.org/details/growthinholiness00faberich",
    "scan": true
   },
-  "words": 141562
+  "words": 144024
  },
  {
   "slug": "sayings-desert-fathers",
@@ -2512,6 +2512,6 @@
    "url": "https://archive.org/details/paradiseorgarden02ann",
    "scan": true
   },
-  "words": 126552
+  "words": 129090
  }
 ]

@@ -4,7 +4,7 @@ A scanned page brings running heads, page numbers, footnotes and words cut at th
 the fourth. A misread word is corrected only when the misreading is a known one ("tlie", "objecl:") and the result is a common word in the
 proofread books of this library. Everything else is left as it is; passages that still hold misread words are kept out of the search
 (see pack_vectors.py) but stay in the reader, whose pages link to the scan."""
-import collections, glob, html, os, re
+import difflib, collections, glob, html, os, re
 from bs4 import BeautifulSoup
 
 LIB = os.path.join(os.path.dirname(__file__), "../library/texts")
@@ -22,6 +22,8 @@ def vocab(scans=()):                                   # words of the proofread 
 SUBS = [("cl", "ct"), ("dl", "ct"), ("dt", "ct"), ("d", "ct"), ("ed", "ect"), ("fe", "fect"), ("ft", "ct"), ("tli", "th"), ("li", "h"), ("ii", "n"), ("rn", "m"), ("vv", "w"), ("1", "l"), ("1", "i"), ("0", "o"), ("fl", "st"), ("f", "s"), ("ll", "li"), ("u", "n"), ("n", "u"), ("c", "e"), ("e", "c"), ("h", "b"), ("b", "h"), ("i", "l"), ("l", "i"), ("tb", "th"), ("rr", "n"), ("m", "in"), ("nn", "un")]
 def fix_word(w, V):
     lw = w.lower()
+    if re.search(r"[a-z]U$", w) and V[lw[:-1] + "ll"] >= 2: return w[:-1] + "ll"      # "heU", "wiU"
+    if w == "Ber": return w                                                      # St. Bernard, as cited
     if V[lw] >= 2 or len(w) < 3 or (w[0].isupper() and V[lw] == 0 and len(w) > 3 and w[1:].islower() and False): return w
     best = None
     for a, b in SUBS:
@@ -37,6 +39,7 @@ def fix_line(s, V):
     s = re.sub(r"([A-Za-z]{2,})c?l:", lambda m: (m.group(1) + "ct") if V[(m.group(1) + "ct").lower()] >= 20 and V[(m.group(1) + "cl").lower()] < 2 else m.group(), s)
     s = re.sub(r"([A-Za-z]+)c[T7]([a-z]*)", lambda m: m.group(1) + "ct" + m.group(2) if V[(m.group(1) + "ct" + m.group(2)).lower()] else m.group(), s)
     s = re.sub(r"(?<![\w.])1(?= (?:am|have|was|do|did|will|shall|should|would|may|must|can|could|think|know|say|said|had|feel|see|mean|speak)\b)", "I", s)
+    s = re.sub(r"(?<![\w.,:£$])(?<!\d )0(?= [A-Za-z])", "O", s)      # "0 Lord"
     return re.sub(r"[A-Za-z01]*[A-Za-z][A-Za-z01]*", lambda m: fix_word(m.group(), V), s)
 
 def ends(s): return bool(re.search(r"[.!?:][\"”’')\]]*$", s))
@@ -47,7 +50,7 @@ def join(lines, V):
         a, b = re.search(r"([A-Za-z]+)(-?)$", out), re.match(r"([a-z]+)", n)
         if a and b:
             w = (a.group(1) + b.group(1)).lower()
-            if a.group(2): out = out[:-1] + n if V[w] >= 1 or V[b.group(1)] < 5 else out + n; continue
+            if a.group(2): out = out[:-1] + n if V[w] >= 1 or V[b.group(1)] < 5 or V[a.group(1).lower()] < 5 and V[b.group(1)] < 30 else out + n; continue
             if V[w] >= 3 and (V[a.group(1).lower()] < 30 or V[b.group(1)] < 30) and V[w] > 3 * min(V[a.group(1).lower()], V[b.group(1)]): out += n; continue
         out += " " + n
     return out
@@ -57,12 +60,44 @@ def scan_blocks(path, o, scans=()):
     V = vocab(scans)
     t = open(path, encoding="utf8", errors="replace").read(); t = html.unescape(re.search(r"<pre>(.*?)</pre>", t, re.S).group(1))
     lines = [re.sub(r"^#+ ?", "* ", re.sub(r"\s+", " ", l).strip()) for l in t.split("\n")]
+    if o.get("top"):                                       # the first line after "Digitized by Google" is the running head of the next page
+        for i, l in enumerate(lines):
+            if re.search(r"Digitized by", l):
+                j = next((j for j in range(i + 1, min(i + 9, len(lines))) if lines[j]), None)
+                if j and len(lines[j].split()) <= 14 and re.search(r"^\W*\d{1,3} |[\d ]*\d\W*$", lines[j]): lines[j] = "¤"
     lines = ["" if re.fullmatch(r"(Digitized|igitized)? ?by|(Digitized )?by .{0,12}(Google|oogle|\^)\W*|Google|Digitized by.*", l) else l for l in lines]
     for a, b in o.get("linesub", []): lines = [re.sub(a, b, l) for l in lines]
+    front = re.sub(r"[^a-z]", "", "".join(lines[:o.get("summary", 0)]).lower())
+    if o.get("heads"):                                     # running heads, also misread ones, wherever they stand: "¤" ends the page
+        low = o.get("heads_low", .8); want = [(re.sub(r"[^a-z]", "", h.lower()), h.isupper()) for h in o["heads"]]
+        for i, l in enumerate(lines):
+            k = re.sub(r"[^a-z]", "", l.lower())
+            if 5 <= len(k) and len(l.split()) <= 12 and l[:1] != "#" and not re.match(r"[a-z]", l) or o.get("heads_low") and 5 <= len(k):
+                U = sum(c.isupper() for c in l) > .6 * len(k)
+                if any(abs(len(w) - len(k)) <= .25 * len(w) and (U == up or o.get("heads_low")) and (w == k or len(w) > 7 and difflib.SequenceMatcher(None, w, k).ratio() >= low) for w, up in want): lines[i] = "¤"
+    for i in o.get("blank", []): lines[i] = ""             # footnotes and scraps the rules below would miss
     for i, h, k in o.get("marks", []):
         if isinstance(k, str): i = next(j for j in range(i, i + 400) if "observe the" in lines[j] or "without" in lines[j]) if False else next(j for j in range(i, i + 40) if not lines[j]); k = 0
         for j in range(i, i + max(k, 1)): lines[j] = ""
         lines[i] = "§§" + h
+    if o.get("verse"):                                     # poems: the lines of a stanza stay lines ("¶" becomes a verse break at the end)
+        a, b = o["verse"]; group = []
+        def close():
+            if group: lines[group[0]] = "¶".join(x for _, x in texts); lines[group[0] - 1] = lines[group[0] - 1] if lines[group[0] - 1].startswith("§§") else ""
+            group.clear(); texts.clear()
+        texts = []; lines0 = list(lines); note = False
+        for i in range(a, b):
+            l = lines[i]
+            if not l: continue
+            if l.startswith("§§"): close(); continue
+            lines[i] = ""
+            if l.startswith("*") or i and note and lines0[i - 1]: note = True; continue      # a footnote and its next lines
+            note = False
+            if re.fullmatch(r"\W*[ivxlnmIVXL0-9]{1,6}\W*|.{0,5} ?POEMS.{0,5}", l): close() if "POEMS" not in l and not re.search(r"\d{2}", l) else None; continue
+            if re.fullmatch(r"THE (BRIDE|BRIDEGROOM|CREATURES ANSWER)", l) or re.match(r"\d{1,2} [A-Z]", l) and not l.startswith("1 "): close()
+            group.append(i); texts.append((i, re.sub(r"^\d{1,2} (?=[A-Z])", "", l)))
+            if len(group) >= 8 and re.search(r"[.!?]\W*$", l): close()
+        close()
     if o.get("lines"): lines = lines[o["lines"][0]:o["lines"][1]]
     toc = {}
     if o.get("toc"):                                       # chapter titles from the printed table of contents
@@ -83,15 +118,21 @@ def scan_blocks(path, o, scans=()):
         k = next((i for i, l in enumerate(lines) if i > 200 and re.search(o["stop"], l)), None); lines = lines[:k]
     raw = []; cur = []
     for l in lines + [""]:
-        if l: cur.append(l)
+        if l.startswith("§§") and cur: raw.append(cur); cur = []
+        if l == "¤":
+            if cur: raw.append(cur); cur = []
+            raw.append([l])
+        elif l: cur.append(l)
         elif cur: raw.append(cur); cur = []
     if o.get("quoted"):                                    # the old way of opening every line of a speech with a quotation mark
-        raw = [[re.sub(r"^(['\"“” 1Ii]{1,5}(?=['\"“” ])['\"“” ]*|[\"“”']+)(?=[A-Za-z])", "", l) if i and not re.search(r"[,:]$", b[i - 1]) else re.sub(r"^\"\s+", '"', l) for i, l in enumerate(b)] for b in raw]
+        raw = [[re.sub(r"^(['\"“” 1Ii]{1,5}(?=['\"“” ])['\"“” ]*|[\"“”']+)(?=[A-Za-z])", "", l) if i and (not re.search(r"[,:]$", b[i - 1]) or re.match(r"[^A-Za-z]*[a-z]", l)) else re.sub(r"^\"\s+", '"', l) for i, l in enumerate(b)] for b in raw]
     key = lambda l: re.sub(r"[^A-Z]", "", l.upper())[:14]
     solo = collections.Counter(key(b[0]) for b in raw if len(b[0].split()) <= 9 and len(key(b[0])) >= 5)
     HEAD = re.compile(o.get("head", "§§") + "|^§§"); RUN = re.compile(o["run"]) if o.get("run") else None
     PARTS = re.compile(o["part"]) if o.get("part") else None
     NOTE = re.compile(o.get("notes") or (r"^(\d{1,3} ?[A-Z(\"“'‘]|[*†‡§^]|\d{1,2} [a-z])" if o.get("numbered") else r"^(\d{1,3}[ .)]? ?[A-Z(\"“'‘]|[*†‡§^]|\([\da-z]\))"))
+    def note(ls):                                         # "2. The fruit of His Passion ..." is a numbered paragraph of the text, not a footnote
+        return NOTE.search(ls[0]) and not (re.match(r"\d{1,2}[.)] \W?[A-Za-z]", ls[0]) and sum(len(l.split()) for l in ls) >= 5)
     def running(l):
         if l.startswith("§§"): return False
         n = len(l.split()); L = [c for c in l if c.isalpha()]; up = sum(c.isupper() for c in L) / max(1, len(L))
@@ -99,6 +140,7 @@ def scan_blocks(path, o, scans=()):
         if RUN and RUN.search(l): return True
         if HEAD.search(l) or PARTS and PARTS.search(l): return False
         num = re.search(r"^\W*[\dIl]{1,3}\b|\b[\dIlOS]{1,3}\W*$", l)
+        if re.match(r"\d{1,3}[^\w\s]{1,2} ?\W?[A-Z]", l) and up < .4 and n >= 5: return False      # "77. They used to say that ..."
         return n <= 10 and (up > .6 and (num or solo[key(l)] >= 3) or num and solo[key(l)] >= 3)
     blocks = []                                           # ("page",) | ("head", text) | ("p", lines)
     for b in raw:
@@ -111,9 +153,9 @@ def scan_blocks(path, o, scans=()):
     out = []; i = 0
     while i < len(blocks):
         b = blocks[i]
-        if b[0] == "p" and NOTE.search(b[1][0]):          # footnote: a marked block with only marked blocks (or its own tail) before the page ends
+        if b[0] == "p" and note(b[1]):          # footnote: a marked block with only marked blocks (or its own tail) before the page ends
             j = i
-            while j < len(blocks) and blocks[j][0] == "p" and (j == i or NOTE.search(blocks[j][1][0]) or j - i < 3 and len(blocks[j][1]) < 4): j += 1
+            while j < len(blocks) and blocks[j][0] == "p" and (j == i or note(blocks[j][1]) or j - i < 3 and len(blocks[j][1]) < 4): j += 1
             if j == len(blocks) or blocks[j][0] in ("page", "head"): i = j; continue
         out.append(b); i += 1
     PART = re.compile(o["part"]) if o.get("part") else None
@@ -125,7 +167,8 @@ def scan_blocks(path, o, scans=()):
         if b[0] == "head" and b[1].startswith("§§"):
             q = b[1][2:].split(" > "); 
             if len(q) > 1 and q[0] != part: part = q[0]; res.append((1, part))
-            res.append((2, q[-1])); title = False; page = False; continue
+            res.append((2, q[-1])); title = False; page = False
+            k = re.match(r"(?:[A-Z][a-z]+ )?([IVXLC]+)\.", q[-1]); n = unroman(k.group(1)) if k else n; continue
         if b[0] == "head":
             if o.get("headx") and re.search(o["headx"], b[1]): res.append((1, b[1])); title = False; page = False; continue
             if PART and PART.search(b[1]):
@@ -136,7 +179,7 @@ def scan_blocks(path, o, scans=()):
                 k = unroman(k) if k else 0
                 if o.get("name") and n + 1 < k <= n + 4 and roman(k) == re.sub(r".*[^IVXLC]([IVXLC]+)\W*$", r"\1", " " + b[1]): print("   heading not found before", b[1], "(expected", str(n + 1) + ")"); n = k - 1
                 n += 1; h = o["name"].format(n=n, r=roman(n)) if o.get("name") else b[1]
-                tt = toc.get((max(part - 1, 0), n)) or (o["titles"][n - 1] if o.get("titles") and n <= len(o["titles"]) else None); res.append((2, h + ". " + tt if tt else h)); title = "skip" if o.get("titled") == "skip" else 0 if tt or o.get("titled") == "no" else True
+                tt = toc.get((max(part - 1, 0) if isinstance(part, int) else 0, n)) or (o["titles"][n - 1] if o.get("titles") and n <= len(o["titles"]) else None); res.append((2, h + ". " + tt if tt else h)); title = "skip" if o.get("titled") == "skip" else 0 if tt or o.get("titled") == "no" else True
             page = False; continue
         s = join([re.sub(r"\s*\^", "", x) for x in b[1]], V)
         s = re.sub(r"(?<=[A-Za-z][.,;:!?])\d{1,2}(?=\s|$)|(?<=[a-z])\d{1,2}(?=[\s,.;:])|(?<=[a-z.,;:!?\"”])\s?[*†‡§]+", "", s)
@@ -147,6 +190,9 @@ def scan_blocks(path, o, scans=()):
         if k and len(u) / k > o.get("foreign", .45) or not k and len(s) < 25 and not re.search(r"[A-Za-z]{3}", s): page = True; continue    # Latin, or an ornament read as letters
         s = fix_line(re.sub(r"\s+([,;:.!?])", r"\1", s), V); s = re.sub(r"\s?—\s?", "—", s)
         s = re.sub(r"(?<=\w)' (?=s\b)", "'", s)
+        if o.get("summary") and title != True and res and res[-1][0] == 2 and len(s.split()) < 60 and upper(s) < .55:      # the editor's summary under the heading, known from the table of contents
+            k = re.sub(r"[^a-z]", "", s.lower())
+            if len(k) > 11 and all(any(x[i:i + 12] in front for i in range(max(1, len(x) - 11))) for x in (k[:26], k[-22:])): continue
         if title or o.get("dropcap") and res and res[-1][0] == 2:                                       # the chapter's title follows its number
             if title != "cap" and upper(s) > .55 and len(s.split()) < 60 or o.get("titled") == "p" and title == True and len(s.split()) < 45:
                 res[-1] = (2, res[-1][1] + (" " if title == 2 else ". ") + re.sub(r"\W*\d*\W*$", "", s)); title = 2; continue
@@ -162,9 +208,21 @@ def scan_blocks(path, o, scans=()):
         else: res.append(("p", s))
         page = False
     res = [(k, quotes(x) if k == "p" else x) for k, x in res]
+    res = [(k, x.replace("¶", "\\n") if k == "p" else x) for k, x in res]
+    for a, b in FAULTS: res = [(k, re.sub(a, b, x) if k == "p" else x) for k, x in res]
     for a, b in o.get("fix", []):                         # checked by hand against the page
         res = [(k, re.sub(a, b, x)) for k, x in res]
     return res
+
+FAULTS = [                                                 # misreadings that recur in every scan and can mean nothing else
+    (r"\bill\.(?= ?\d)", "iii."), (r"\bseternam\b", "aeternam"), (r"\beritics\b", "critics"), (r"\bsnb-?tracts\b", "subtracts"), (r"\bby-the\b", "by the"), (r"\bdemons—who-are\b", "demons—who are"), (r"\b([Ii]n|no more) hen(?=[;.,])", r"\1 hell"),
+    (r"(?<=[a-z,;:.] )[|_~■^»«](?= [\w\"'])", ""), (r"  +", " "), (r" [|_~■•^]+$", ""),
+    (r"(?<=[.,;:!?\"”]) ?[*†‡§](?=\s|$)", ""), (r"(?<=['’]) [*†‡§](?=\s|$)", ""), (r"(?<=[a-z]) \* (?=[a-z])", " "),
+    (r"\bot (?=(the|God|his|His|our|a|all|this|that|these|those|itself|their|it|sin|Christ|Him|him)\b)", "of "), (r"\biu\b", "in"), (r"\bihe\b|\btlie\b", "the"), (r"\boi (?=[a-zA-Z])", "of "),
+    (r"\bWTien\b", "When"), (r"\bOGod\b", "O God"), (r"(?<=[a-z]) aud (?=[a-z])", " and "), (r"(?<=[.!?] )Tn (?=[a-z])|^Tn (?=[a-z])", "In "), (r"(?<=[.!?] )Lt (?=[a-z])|^Lt (?=[a-z])", "It "),
+    (r"(?<=[a-z]) 1(?=[\"'”’]|$|\.\.)", "!"),
+    (r"(?<!\bas)(?<!\bthan)(?<!\bwhom)(?<!\bthat)(?<!\bwhich)(?<!\bbut)(?<!\band)(?<!\bnot)(?<!\bam)(?<!\bdo)(?<!\bdid)(?<!\bwhen)(?<!\bif)(?<!\bhow)(?<!\bcan)(?<!\bwhat)(?<!\bis)(?<!\bis it)(?<=[a-z]) I(?=[\"'”’]|$|\.\.)", "!"),
+]
 
 def dropcap(s, V):
     """An ornamental first letter that the scan set apart or lost: "ROM Easter" is "From Easter", "D istrust" is "Distrust"."""

@@ -41,7 +41,7 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 
 ### Importing books
 
-`pipeline/import_books.py` reads Project Gutenberg, the Historical Christian Faith database, CCEL and archive.org scans. Per-book settings are in `pipeline/overrides.py`. For scans (`pipeline/scans.py`), only known misreadings are corrected; a passage that still holds an unknown word gets prior 0. St. Thomas's objections get prior 0 too, because they are not his teaching. Always read samples of a newly imported book.
+`pipeline/import_books.py` reads Project Gutenberg, the Historical Christian Faith database, CCEL and archive.org scans. Per-book settings are in `pipeline/overrides.py`. For scans (`pipeline/scans.py`), only known misreadings are corrected; a passage that still holds an unknown word gets prior 0. St. Thomas's objections get prior 0 too, because they are not his teaching. `pipeline/corrections.py` holds the corrections to e-texts that are not scans (joined words, editors' notes), `pipeline/kinkead.py` the printed wording of the Baltimore Catechism of 1921, `pipeline/headings.json` corrected chapter titles. The scan corrections count words in the proofread books, so changing those books can change a scan book too: re-import the scan books afterwards and read the differences. Always read samples of a newly imported book.
 
 ### Search weights
 

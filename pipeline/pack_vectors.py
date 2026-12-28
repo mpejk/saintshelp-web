@@ -50,6 +50,7 @@ if __name__ == "__main__":
     n = np.array([len(x["t"].split()) for x in rows]); p = p * np.clip(n / 45, .3, 1)          # very short scraps rarely stand alone
     known = {k for k, v in BOOKS.items() if v[6][0] == "ia"}; words = scans.vocab(known)
     hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d|On the contrary, It (seems|would seem))", x["t"]))
+                     or "[...]" in x["t"]                                             # a line lost in the scan
                      or x["b"] == "aquinas-prayer" and bool(re.match(r"\d\. |But some |Some, however", x["t"]))      # objections, set out with their answers
                      or any(w in x["t"] for w in NOT_AN_ANSWER.get(x["b"], [])) for x in rows])
     for k, v in NOT_AN_ANSWER.items():

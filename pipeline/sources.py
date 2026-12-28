@@ -154,7 +154,7 @@ BOOKS = {
  "costelloe-bonaventure": ("St. Bonaventure", "Fr. Laurence Costelloe", "", "1911", "1911", L, ("pg", 33448), {}),
  # ---- read from scans of the printed books ----------------------------------------------------
  "teresa-way-of-perfection": ("The Way of Perfection", "St. Teresa of Ávila", "The Benedictines of Stanbrook", "1919", "1566", S, ("ia", "thewayofperfecti00tereuoft"), {}),
- "john-cross-ascent": ("The Ascent of Mount Carmel", "St. John of the Cross", "David Lewis", "1906", "c. 1579–1585", S, ("ia", "TheAscentOfMountCarmel"), {}),
+ "john-cross-ascent": ("The Ascent of Mount Carmel", "St. John of the Cross", "David Lewis", "1922", "c. 1579–1585", S, ("ia", "ascentofmountcar00johnuoft"), {}),
  "john-cross-dark-night": ("The Dark Night of the Soul", "St. John of the Cross", "David Lewis", "1908", "c. 1584", S, ("ia", "TheDarkNightOfTheSoul1908"), {}),
  "john-cross-living-flame": ("The Living Flame of Love, Letters and Maxims", "St. John of the Cross", "David Lewis", "1919", "c. 1585", S, ("ia", "a588512100johnuoft"), {}),
  "scupoli-spiritual-combat": ("The Spiritual Combat", "Dom Lorenzo Scupoli", "Rivingtons edition, translator not named", "1875", "1589", C, ("ia", "TheSpiritualCombat"), {}),
