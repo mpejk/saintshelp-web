@@ -4,6 +4,8 @@
     python3 pipeline/import_books.py RAW_DIR [slug ...]
 
 RAW_DIR/pg/<id>.htm|.txt        Project Gutenberg files
+RAW_DIR/ia/<id>.html            Internet Archive full text of a scanned book (see scans.py)
+RAW_DIR/ccelx/<author>_<work>.xml  Christian Classics Ethereal Library
 RAW_DIR/hcf/                    clone of HistoricalChristianFaith/Writings-Database
 
 Only layout is changed: hard line wraps, page numbers, footnotes and editors' notes go; words are never altered.
@@ -15,6 +17,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment
 sys.path.insert(0, os.path.dirname(__file__))
 from sources import BOOKS
 from overrides import OV
+import scans
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "library", "texts")
@@ -31,7 +34,7 @@ def norm(s):
     s = re.sub(r"\[(pg|page)\.? ?[ivxlc\d]+\]|\{\d+\}|\{[ivxlc]+\}", " ", s, flags=re.I)
     s = re.sub(r"\[(footnote|sidenote|illustration)[^\]]*\]", " ", s, flags=re.I)
     s = re.sub(r"\s?\[\s?(\d{1,4}|[A-Z]|\*|†|‡)\s?\]", "", s)
-    s = re.sub(r"\[\d{1,3}\.\]\s*", "", s).replace("{}", "")
+    s = re.sub(r"\[\d{1,3}\.\]\s*", "", s).replace("{}", "").replace("[]", "")
     s = re.sub(r"-{2,}", "—", s)
     s = re.sub(r"[ \t\r\f]+", " ", s)
     s = re.sub(r" +([,;:.!?])", r"\1", s)
@@ -55,7 +58,7 @@ def tidy_heading(s):
             if rom.match(core) and core.lower() not in {"i","mild","dim","mix","civil","did","di","mi","vim"} or core in {"I", "O"} or re.fullmatch(r"([A-Za-z]\.)+[A-Za-z]", core): return x.upper()
             if i and core.lower() in small: return x.lower()
             return re.sub(r"[A-Za-zÀ-ÿ]", lambda m: m.group().upper(), x.lower(), count=1)
-        s = " ".join(w(i, x) for i, x in enumerate(s.split(" ")))
+        ws = s.split(" "); s = " ".join(w(i and not re.search(r"[.:]$", ws[i - 1]), x) for i, x in enumerate(ws))
     return s
 
 # ---------------------------------------------------------------- block streams
@@ -245,6 +248,9 @@ def clean(secs, o, title):
         if o.get("firsthalf") and len(paras) > 1: paras = paras[:(len(paras) + 1) // 2]
         if o.get("titlepara") and len(paras) > 1 and len(paras[0]) < 140 and not re.match(r"\d+\.", paras[0]):
             path = path[:-1] + [path[-1] + ". " + tidy_heading(paras[0])]; paras = paras[1:]
+        same = lambda a, b: re.sub(r"\W", "", a).lower() == re.sub(r"\W", "", b).lower()
+        if len(paras) > 1 and any(same(paras[0], y) for y in (path[-1], re.sub(r"^(Chapter|Chap\.)? ?[\dIVXLC]+[.:]? ", "", path[-1]))): paras = paras[1:]    # the title, printed again
+        if paras: paras = [re.sub(r"^([\"“']?)([A-Z]{2,})(?=[ ,][a-zA-Z])", lambda m: m.group(1) + (m.group(2) if re.fullmatch(r"[IVXLC]+|A", m.group(2)) else m.group(2).capitalize()), paras[0]) if re.search(r"[a-z]{3}", paras[0]) else paras[0]] + paras[1:]
         if o.get("dropp"): paras = [x for x in paras if not re.search(o["dropp"], x)]
         drop1 = o.get("path_from", 0)
         path = path[drop1:] or path[-1:]
@@ -281,16 +287,49 @@ def bible(path):
         if vs: out.append([[m.group(1), ("Psalm " if m.group(1) == "Psalms" else "Chapter ") + m.group(2)], [f"[{n}] {x}" for n, x in vs]])
     return out
 
+SCANS = {k for k, v in BOOKS.items() if v[6][0] == "ia"}
 def build(raw, slug, log):
     title, author, tr, year, written, shelf, src, o = BOOKS[slug]
     o = {**o, **OV.get(slug, {})}
     if o.get("bible"): return bible(os.path.join(raw, "pg", "1581.txt"))
-    if src[0] == "hcf": bl = hcf_blocks(raw, src[1], o, log)
+    if src[0] == "ia": bl = scans.scan_blocks(os.path.join(raw, "ia", src[1] + ".html"), o, SCANS); bl = [(k, x if k == "p" else tidy_heading(x)) for k, x in bl]
+    elif src[0] == "ccel": bl = scans.ccel_blocks(os.path.join(raw, "ccelx", src[1].replace("/", "_") + ".xml"), tidy_heading, norm)
+    elif src[0] == "hcf": bl = hcf_blocks(raw, src[1], o, log)
     else:
         f = os.path.join(raw, "pg", str(src[1]))
         if o.get("txt") or not os.path.exists(f + ".htm"): bl = text_blocks(f + ".txt")
         else: bl = html_blocks(f + ".htm")
+    if o.get("summa"): return summa(bl)
+    if o.get("phead"):                                     # headings the source file marks up as ordinary paragraphs
+        out = []
+        for k, x in bl:
+            m = k == "p" and len(x) < 160 and re.match(o["phead"], x)
+            out.append((3, tidy_heading(x)) if m else (k, x))
+        bl = out
     return clean(sections(bl, o), o, title)
+
+def summa(bl):
+    """St. Thomas states the case against him first. Objections, answer and replies become separate sections, so that nobody can take an
+    objection for his teaching; the search leaves the objections out."""
+    out = []; q = art = None; nart = 0; names = "FIRST SECOND THIRD FOURTH FIFTH SIXTH SEVENTH EIGHTH NINTH TENTH ELEVENTH TWELFTH THIRTEENTH FOURTEENTH FIFTEENTH SIXTEENTH SEVENTEENTH".split()
+    texts = [(k, re.sub(r"\s*_{5,}\s*$", "", x if isinstance(x, str) else "")) for k, x in bl]; part = None; wait = None
+    def sec(*p): out.append([list(p), []])
+    for k, x in texts:
+        m = re.fullmatch(r"(?i)question (\d+)", x.strip(" ."))
+        if m: q = "Question " + m.group(1); wait = "q"; art = None; continue
+        if not q or not x: continue
+        if wait == "q":
+            q += ". " + tidy_heading(re.sub(r"\s*\(In .*", "", x)); wait = None; sec(q); continue
+        m = re.match(r"(?i)(\w+) ARTICLE\b", x)
+        if m and m.group(1).upper() in names and len(x) < 60: nart = names.index(m.group(1).upper()) + 1; wait = "a"; continue
+        if wait == "a": art = f"Article {nart}. " + tidy_heading(x); wait = None; part = None; continue
+        if k != "p": continue
+        if art:
+            new = "Objections" if re.match(r"Objection 1|Obj\. ?\d", x) else "St. Thomas’s answer" if re.match(r"_?(On the contrary|I answer that)", x) else "Replies to the objections" if re.match(r"_?Reply (Obj|to)", x) else part or "St. Thomas’s answer"
+            if new != part: part = new; sec(q, art, new)
+        elif not out: continue
+        out[-1][1].append(x.replace("_", ""))
+    return [x for x in out if x[1]]
 
 def main():
     raw = sys.argv[1]; want = sys.argv[2:] or list(BOOKS)

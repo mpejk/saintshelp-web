@@ -1,25 +1,47 @@
 # Catalogue
 
-97 books, 10,622,137 words. Written by `site/catalogue.mjs`; do not edit by hand.
+147 books, 14,555,683 words. Written by `site/catalogue.mjs`; do not edit by hand.
 
 ## Holy Scripture
 
 | Work | Author | Translator | Edition | Words | Text from |
 |---|---|---|---|--:|---|
-| The Holy Bible (Douay-Rheims) | Sacred Scripture | Douay-Rheims, revised by Bishop Richard Challoner | 1752 | 924,080 | [Project Gutenberg, eBook 8300](https://www.gutenberg.org/ebooks/8300) |
+| The Holy Bible (Douay-Rheims) | Sacred Scripture | Douay-Rheims, revised by Bishop Richard Challoner | 1752 | 924,080 | [Project Gutenberg, eBook 1581](https://www.gutenberg.org/ebooks/1581) |
 
 ## Written by the saints
 
 | Work | Author | Translator | Edition | Words | Text from |
 |---|---|---|---|--:|---|
 | Letters | St. Catherine of Siena | Vida D. Scudder | 1905 | 77,131 | [Project Gutenberg, eBook 7403](https://www.gutenberg.org/ebooks/7403) |
-| The Life of St. Teresa, by Herself | St. Teresa of Ávila | David Lewis | 1904 | 179,690 | [Project Gutenberg, eBook 8120](https://www.gutenberg.org/ebooks/8120) |
+| The Life of St. Teresa, by Herself | St. Teresa of Ávila | David Lewis | 1904 | 179,079 | [Project Gutenberg, eBook 8120](https://www.gutenberg.org/ebooks/8120) |
 | The Autobiography | St. Ignatius of Loyola | J. F. X. O’Conor | 1900 | 18,018 | [Project Gutenberg, eBook 24534](https://www.gutenberg.org/ebooks/24534) |
 | On Prayer and the Contemplative Life | St. Thomas Aquinas | Hugh Pope | 1914 | 56,330 | [Project Gutenberg, eBook 22295](https://www.gutenberg.org/ebooks/22295) |
 | The Spirit of St. Francis de Sales | Jean-Pierre Camus | J. S. | 1910 | 131,611 | [Project Gutenberg, eBook 9184](https://www.gutenberg.org/ebooks/9184) |
 | Selected Letters | St. Jane Frances de Chantal | Sisters of the Visitation, Harrow | 1918 | 53,613 | [Project Gutenberg, eBook 50592](https://www.gutenberg.org/ebooks/50592) |
 | The Story of a Soul | St. Thérèse of Lisieux | Thomas N. Taylor | 1912 | 98,283 | [Project Gutenberg, eBook 16772](https://www.gutenberg.org/ebooks/16772) |
 | Thoughts and Counsels of the Saints for Every Day | Various saints | Bonaventure Hammer | 1900 | 9,351 | [Project Gutenberg, eBook 33649](https://www.gutenberg.org/ebooks/33649) |
+| Introduction to the Devout Life | St. Francis de Sales | Rivingtons edition, translator not named | 1876 | 78,600 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/desales/devout_life.html) |
+| Treatise on the Love of God | St. Francis de Sales | Henry Benedict Mackey | 1884 | 200,344 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/desales/love.html) |
+| On Loving God | St. Bernard of Clairvaux | William Harman van Allen | 1909 | 13,264 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/bernard/loving_god.html) |
+| The Interior Castle | St. Teresa of Ávila | The Benedictines of Stanbrook | 1921 | 65,340 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/teresa/castle2.html) |
+| A Spiritual Canticle | St. John of the Cross | David Lewis | 1909 | 70,725 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritualcanticl09john) |
+| The Dialogue | St. Catherine of Siena | Algar Thorold | 1907 | 82,049 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/catherine/dialog.html) |
+| Prayers, Meditations and Letters | St. Anselm | Clement C. J. Webb | 1903 | 32,156 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/anselm/devotions.html) |
+| Little Book of Eternal Wisdom | Bl. Henry Suso | Richard Raby | 1910 | 39,913 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/suso/wisdom.html) |
+| The Adornment of the Spiritual Marriage | Bl. John of Ruysbroeck | C. A. Wynschenk Dom | 1916 | 67,157 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/ruysbroeck/adornment.html) |
+| Maxims and Counsels for Every Day of the Year | St. Francis de Sales | Ella McMahon | 1884 | 16,449 | [Project Gutenberg, eBook 73661](https://www.gutenberg.org/ebooks/73661) |
+| Thoughts of St. Thérèse | St. Thérèse of Lisieux | An Irish Carmelite | 1915 | 31,818 | [Project Gutenberg, eBook 63294](https://www.gutenberg.org/ebooks/63294) |
+| Summa Theologica: The Virtues (Part II-II) | St. Thomas Aquinas | Fathers of the English Dominican Province | 1920 | 707,506 | [Project Gutenberg, eBook 18755](https://www.gutenberg.org/ebooks/18755) |
+| Apologia pro Vita Sua | St. John Henry Newman |  | 1864 | 135,902 | [Project Gutenberg, eBook 19690](https://www.gutenberg.org/ebooks/19690) |
+| Ten Reasons | St. Edmund Campion | Joseph Rickaby | 1914 | 13,820 | [Project Gutenberg, eBook 13133](https://www.gutenberg.org/ebooks/13133) |
+| The Book of the Lover and the Beloved | Bl. Ramon Llull | E. Allison Peers | 1923 | 17,911 | [Project Gutenberg, eBook 60704](https://www.gutenberg.org/ebooks/60704) |
+| The Way of Perfection | St. Teresa of Ávila | The Benedictines of Stanbrook | 1919 | 68,660 | [Internet Archive, scan of the printed book](https://archive.org/details/thewayofperfecti00tereuoft) |
+| The Ascent of Mount Carmel | St. John of the Cross | David Lewis | 1906 | 101,707 | [Internet Archive, scan of the printed book](https://archive.org/details/TheAscentOfMountCarmel) |
+| The Dark Night of the Soul | St. John of the Cross | David Lewis | 1908 | 42,536 | [Internet Archive, scan of the printed book](https://archive.org/details/TheDarkNightOfTheSoul1908) |
+| The Living Flame of Love, Letters and Maxims | St. John of the Cross | David Lewis | 1919 | 63,790 | [Internet Archive, scan of the printed book](https://archive.org/details/a588512100johnuoft) |
+| Letters to Persons in the World | St. Francis de Sales | Henry Benedict Mackey | 1890 | 113,842 | [Internet Archive, scan of the printed book](https://archive.org/details/letterstopersons00franuoft) |
+| The Spirit of the Curé of Ars | St. John Vianney | collected by A. Monnin, translated under John Edward Bowden | 1865 | 53,115 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritcurarsstj00monngoog) |
+| Preparation for Death | St. Alphonsus Liguori | A Catholic clergyman | 1893 | 113,641 | [Internet Archive, scan of the printed book](https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori) |
 
 ## Church Fathers
 
@@ -76,6 +98,9 @@
 | Letters | St. Cyprian | Robert Ernest Wallis | 1886 | 113,824 | [Ante-Nicene Fathers, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | On Prayer, Patience, Repentance and To the Martyrs | Tertullian | S. Thelwall | 1885 | 24,445 | [Ante-Nicene Fathers, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
 | Who Is the Rich Man That Shall Be Saved? | Clement of Alexandria | William Wilson | 1885 | 12,146 | [Ante-Nicene Fathers, via the Historical Christian Faith writings database](https://github.com/HistoricalChristianFaith/Writings-Database) |
+| Leaves from St. John Chrysostom | St. John Chrysostom | Mary H. Allies | 1889 | 79,238 | [Project Gutenberg, eBook 62447](https://www.gutenberg.org/ebooks/62447) |
+| Letters | St. Ambrose | H. Walford | 1881 | 174,803 | [Project Gutenberg, eBook 58783](https://www.gutenberg.org/ebooks/58783) |
+| The Sayings of the Desert Fathers | The Desert Fathers | E. A. Wallis Budge | 1907 | 126,552 | [Internet Archive, scan of the printed book](https://archive.org/details/paradiseorgarden02ann) |
 
 ## Spiritual classics
 
@@ -84,12 +109,26 @@
 | The Consolation of Philosophy | St. Boethius | H. R. James | 1897 | 39,815 | [Project Gutenberg, eBook 14328](https://www.gutenberg.org/ebooks/14328) |
 | The Imitation of Christ (The Following of Christ) | Thomas à Kempis | Bishop Richard Challoner | 1819 | 60,535 | [Project Gutenberg, eBook 60377](https://www.gutenberg.org/ebooks/60377) |
 | Revelations of Divine Love | Julian of Norwich | Grace Warrack | 1901 | 55,311 | [Project Gutenberg, eBook 52958](https://www.gutenberg.org/ebooks/52958) |
+| The Fire of Love and The Mending of Life | Richard Rolle | Richard Misyn (1435), modernised by Frances M. M. Comper | 1920 | 62,393 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/rolle/fire.html) |
 | The Form of Perfect Living | Richard Rolle | Geraldine E. Hodgson | 1910 | 29,236 | [Project Gutenberg, eBook 25856](https://www.gutenberg.org/ebooks/25856) |
 | The Practice of the Presence of God | Brother Lawrence | from the French | 1895 | 10,605 | [Project Gutenberg, eBook 13871](https://www.gutenberg.org/ebooks/13871) |
 | Abandonment to Divine Providence | Jean-Pierre de Caussade | Ella McMahon | 1887 | 28,370 | [Project Gutenberg, eBook 52057](https://www.gutenberg.org/ebooks/52057) |
 | Light and Peace | Carlo Giuseppe Quadrupani | from the French | 1898 | 35,253 | [Project Gutenberg, eBook 38355](https://www.gutenberg.org/ebooks/38355) |
 | The Dolorous Passion of Our Lord Jesus Christ | Bl. Anne Catherine Emmerich | from the German | 1904 | 100,058 | [Project Gutenberg, eBook 10866](https://www.gutenberg.org/ebooks/10866) |
 | The Dream of Gerontius | St. John Henry Newman |  | 1909 | 5,426 | [Project Gutenberg, eBook 48927](https://www.gutenberg.org/ebooks/48927) |
+| The Scale (or Ladder) of Perfection | Walter Hilton | Serenus Cressy (1659) | 1908 | 93,604 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/hilton/ladder.html) |
+| The Cloud of Unknowing | Anonymous (14th century) | Evelyn Underhill | 1922 | 34,318 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/anonymous2/cloud.html) |
+| On Union with God | Attributed to St. Albert the Great | A Benedictine of Princethorpe Priory | 1911 | 10,049 | [Project Gutenberg, eBook 36402](https://www.gutenberg.org/ebooks/36402) |
+| Fraternal Charity | Fr. Benoît Valuy | Authorised translation | 1908 | 10,991 | [Project Gutenberg, eBook 33701](https://www.gutenberg.org/ebooks/33701) |
+| Before the Most Holy | Mother Mary Loyola |  | 1904 | 23,246 | [Project Gutenberg, eBook 76888](https://www.gutenberg.org/ebooks/76888) |
+| The Lady Poverty | Early Franciscans | Montgomery Carmichael | 1901 | 10,666 | [Project Gutenberg, eBook 66025](https://www.gutenberg.org/ebooks/66025) |
+| Ortus Christi: Meditations for Advent | Mother St. Paul |  | 1921 | 43,385 | [Project Gutenberg, eBook 39223](https://www.gutenberg.org/ebooks/39223) |
+| The Cell of Self-Knowledge | English mystics (12th–15th century) | Edmund G. Gardner (modern spelling) | 1910 | 29,122 | [Project Gutenberg, eBook 4544](https://www.gutenberg.org/ebooks/4544) |
+| The Spiritual Combat | Dom Lorenzo Scupoli | Rivingtons edition, translator not named | 1875 | 44,912 | [Internet Archive, scan of the printed book](https://archive.org/details/TheSpiritualCombat) |
+| Manual for Interior Souls | Fr. Jean Nicolas Grou | from the French | 1890 | 118,982 | [Internet Archive, scan of the printed book](https://archive.org/details/ManualForInteriorSouls) |
+| The Practice of Christian and Religious Perfection, Vol. 1 | Fr. Alphonsus Rodriguez, S.J. | from the French of Regnier des Marais | 1861 | 231,792 | [Internet Archive, scan of the printed book](https://archive.org/details/PracticeOfChristianAndReligiousPerfectionV1) |
+| All for Jesus | Fr. Frederick William Faber |  | 1854 | 118,986 | [Internet Archive, scan of the printed book](https://archive.org/details/allforjesus00fabeuoft) |
+| Growth in Holiness | Fr. Frederick William Faber |  | 1855 | 141,566 | [Internet Archive, scan of the printed book](https://archive.org/details/growthinholiness00faberich) |
 
 ## Lives of the saints
 
@@ -105,13 +144,20 @@
 | Lives of the Saints: January to March | Alban Butler |  | 1864 | 381,113 | [Project Gutenberg, eBook 20450](https://www.gutenberg.org/ebooks/20450) |
 | Lives of the Saints: July | Alban Butler |  | 1864 | 145,693 | [Project Gutenberg, eBook 49604](https://www.gutenberg.org/ebooks/49604) |
 | Ecclesiastical History of England | St. Bede the Venerable | A. M. Sellar | 1907 | 113,405 | [Project Gutenberg, eBook 38326](https://www.gutenberg.org/ebooks/38326) |
-| The Life and Legends of St. Francis of Assisi | Candide Chalippe | revised by Hilarion Duerk | 1917 | 152,568 | [Project Gutenberg, eBook 6367](https://www.gutenberg.org/ebooks/6367) |
+| The Life and Legends of St. Francis of Assisi | Candide Chalippe | revised by Hilarion Duerk | 1917 | 152,566 | [Project Gutenberg, eBook 6367](https://www.gutenberg.org/ebooks/6367) |
 | The Life of St. Frances of Rome | Lady Georgiana Fullerton |  | 1855 | 70,380 | [Project Gutenberg, eBook 8495](https://www.gutenberg.org/ebooks/8495) |
-| Life of St. Rita of Cascia | Richard Connolly |  | 1903 | 54,265 | [Project Gutenberg, eBook 52481](https://www.gutenberg.org/ebooks/52481) |
+| Life of St. Rita of Cascia | Richard Connolly |  | 1903 | 54,259 | [Project Gutenberg, eBook 52481](https://www.gutenberg.org/ebooks/52481) |
 | The Life of St. Columba | Anonymous |  | 19th century | 7,324 | [Project Gutenberg, eBook 38682](https://www.gutenberg.org/ebooks/38682) |
 | The Life of St. Bridget | Anonymous |  | 19th century | 2,475 | [Project Gutenberg, eBook 38613](https://www.gutenberg.org/ebooks/38613) |
 | Blessed Edmund Campion | Louise Imogen Guiney |  | 1908 | 31,598 | [Project Gutenberg, eBook 52731](https://www.gutenberg.org/ebooks/52731) |
 | Life of Father Ignatius of St. Paul, Passionist | Fr. Pius a Spiritu Sancto |  | 1866 | 187,726 | [Project Gutenberg, eBook 51370](https://www.gutenberg.org/ebooks/51370) |
+| The Life of St. Malachy | St. Bernard of Clairvaux | H. J. Lawlor | 1920 | 39,855 | [Project Gutenberg, eBook 25761](https://www.gutenberg.org/ebooks/25761) |
+| Saint Augustin | Louis Bertrand | Vincent O’Sullivan | 1914 | 101,555 | [Project Gutenberg, eBook 9069](https://www.gutenberg.org/ebooks/9069) |
+| The Life of St. Monica | F. A. Forbes |  | 1928 | 19,950 | [Project Gutenberg, eBook 35941](https://www.gutenberg.org/ebooks/35941) |
+| St. Vincent de Paul | F. A. Forbes |  | 1919 | 19,857 | [Project Gutenberg, eBook 27706](https://www.gutenberg.org/ebooks/27706) |
+| St. Athanasius | F. A. Forbes |  | 1919 | 20,215 | [Project Gutenberg, eBook 27707](https://www.gutenberg.org/ebooks/27707) |
+| St. Bonaventure | Fr. Laurence Costelloe |  | 1911 | 24,030 | [Project Gutenberg, eBook 33448](https://www.gutenberg.org/ebooks/33448) |
+| Blessed John Vianney, Curé d’Ars | Joseph Vianney | C. W. W. | 1906 | 53,987 | [Internet Archive, scan of the printed book](https://archive.org/details/the-blessed-john-vianney-cure-d-ars-by-joseph-vianney) |
 
 ## Our Lady
 
@@ -119,6 +165,9 @@
 |---|---|---|---|--:|---|
 | The Glories of Mary | St. Alphonsus Liguori | from the Italian | 1852 | 173,589 | [Project Gutenberg, eBook 72411](https://www.gutenberg.org/ebooks/72411) |
 | The Month of Mary, in the Spirit of St. Francis de Sales | Gaspar Gilli | a Sister of the Institute of Charity | 1890 | 55,726 | [Project Gutenberg, eBook 48887](https://www.gutenberg.org/ebooks/48887) |
+| The Excellence of the Rosary | Rev. M. J. Frings |  | 1912 | 22,337 | [Project Gutenberg, eBook 18170](https://www.gutenberg.org/ebooks/18170) |
+| Mary, Help of Christians: Novenas | Fr. Bonaventure Hammer |  | 1909 | 19,467 | [Project Gutenberg, eBook 33671](https://www.gutenberg.org/ebooks/33671) |
+| True Devotion to the Blessed Virgin | St. Louis-Marie de Montfort | Frederick William Faber | 1904 | 40,623 | [Internet Archive, scan of the printed book](https://archive.org/details/treatiseontruede00grig) |
 
 ## Sermons and teaching
 
@@ -133,3 +182,4 @@
 | The Faith of Our Fathers | James Cardinal Gibbons |  | 1917 | 112,608 | [Project Gutenberg, eBook 27435](https://www.gutenberg.org/ebooks/27435) |
 | Explanation of Catholic Morals | John H. Stapleton |  | 1904 | 95,120 | [Project Gutenberg, eBook 18438](https://www.gutenberg.org/ebooks/18438) |
 | An Explanation of the Baltimore Catechism | Thomas L. Kinkead |  | 1891 | 127,273 | [Project Gutenberg, eBook 14554](https://www.gutenberg.org/ebooks/14554) |
+| The Inner Way: Sermons for Festivals | Johannes Tauler | Arthur Wollaston Hutton | 1909 | 87,439 | [Christian Classics Ethereal Library](https://www.ccel.org/ccel/tauler/inner_way.html) |

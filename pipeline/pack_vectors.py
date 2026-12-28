@@ -3,12 +3,16 @@
 
 vectors.bin  every passage vector, a few bits per number (the question keeps full precision in the browser)
 prior.bin    one byte per passage: how much it reads like counsel (high) rather than chronicle, polemic or lists (low).
+             0 means never shown as a result: misread words in a scanned book, or an objection St. Thomas goes on to answer.
              Learned from whole books whose character is known; it only nudges the order of results."""
-import json, os, sys
+import json, os, re, sys
 import numpy as np
+sys.path.insert(0, os.path.dirname(__file__))
+import scans
+from sources import BOOKS
 COUNSEL = """imitation-of-christ quadrupani-light-and-peace caussade-abandonment brother-lawrence camus-spirit-de-sales chantal-letters catherine-letters rolle-perfect-living
 cassian-conferences five-minute-sermons-1 five-minute-sermons-2 baker-sermons hammer-thoughts-saints newman-sermons-7 newman-sermons-8 desales-devout-life scupoli-spiritual-combat
-desales-love-of-god teresa-way-of-perfection liguori-conformity benedict-rule""".split()
+desales-love-of-god teresa-way-of-perfection vianney-spirit grou-manual-interior-souls valuy-fraternal-charity loyola-before-most-holy""".split()
 OTHER = """butler-lives-1 butler-lives-7 bede-history irenaeus-against-heresies augustine-city-of-god damascene-orthodox-faith damascene-holy-images basil-hexaemeron cyprian-letters
 life-of-campion life-of-columba life-of-francis life-of-ignatius-spencer life-of-frances-of-rome sulpicius-martin gibbons-faith-of-our-fathers justin-apology vincent-commonitory gregory-dialogues athanasius-incarnation""".split()
 
@@ -18,6 +22,10 @@ def learn(X, y, w, steps=400, lr=4.0, reg=2e-4):
         p = 1 / (1 + np.exp(-(X @ b + c))); g = (p - y) * w
         b -= lr * (X.T @ g + reg * b); c -= lr * g.sum()
     return b, c
+
+def doubtful(t, words):
+    bad, n = scans.unknown(t, words)
+    return bool(bad) or bool(re.search(r"[A-Za-z][0-9<>|{}_=*^~\\]|[|{}<>=^~\\_■•¢§£]|\b[b-hj-np-zB-HJ-NP-Z]\b(?![.'’])|[a-z][A-Z]|€|['\"] ['\"]|\b(99|66)\b|\[[A-Z]{3}|\b(?!st\b|mr\b|dr\b|ss\b|th\b|nd\b|rd\b|v?i+\b|xv?i*\b|vv\b|pp?\b|ff\b|lxx|cxx?)[b-df-hj-np-tv-xz]{2,3}\b", t))
 
 if __name__ == "__main__":
     V = np.load(sys.argv[1]).astype(np.float32); rows = [json.loads(l) for l in open(sys.argv[2], encoding="utf8")]
@@ -34,6 +42,9 @@ if __name__ == "__main__":
     y = pos[m].astype(np.float32); w = np.where(y > 0, .5 / pos.sum(), .5 / neg.sum()).astype(np.float32)
     b, c = learn(V[m], y, w); p = 1 / (1 + np.exp(-(V @ b + c)))
     n = np.array([len(x["t"].split()) for x in rows]); p = p * np.clip(n / 45, .3, 1)          # very short scraps rarely stand alone
-    np.clip(p * 255, 0, 255).astype(np.uint8).tofile(os.path.join(out, "prior.bin"))
+    known = {k for k, v in BOOKS.items() if v[6][0] == "ia"}; words = scans.vocab(known)
+    hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d)", x["t"])) for x in rows])
+    print(int(hide.sum()), "passages kept out of the results")
+    np.where(hide, 0, np.clip(p * 255, 1, 255)).astype(np.uint8).tofile(os.path.join(out, "prior.bin"))
     json.dump({"total": len(V), "dim": dim, "bits": bits, "scale": scale}, open(os.path.join(out, "search.json"), "w"))
     print(len(V), "passages", packed.nbytes / 1e6, "MB; counsel mean", p[pos].mean().round(2), "other mean", p[neg].mean().round(2))

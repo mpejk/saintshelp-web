@@ -13,7 +13,8 @@ for slug, (title, author, tr, year, written, shelf, src, o) in BOOKS.items():
     if author not in AUTHORS: print("author not described:", author)
     k, i = src[0], src[1]
     s = o.get("source") or ({"name": f"Project Gutenberg, eBook {i}", "url": f"https://www.gutenberg.org/ebooks/{i}"} if k == "pg" else
-        {"name": o.get("ed", "Public-domain translation") + ", via the Historical Christian Faith writings database", "url": "https://github.com/HistoricalChristianFaith/Writings-Database"} if k == "hcf" else o["source"])
+        {"name": o.get("ed", "Public-domain translation") + ", via the Historical Christian Faith writings database", "url": "https://github.com/HistoricalChristianFaith/Writings-Database"} if k == "hcf" else
+        {"name": "Internet Archive, scan of the printed book", "url": f"https://archive.org/details/{i}", "scan": True} if k == "ia" else {"name": "Christian Classics Ethereal Library", "url": f"https://www.ccel.org/ccel/{i}.html"})
     out.append({"slug": slug, "title": title, "author": author, "dates": AUTHORS.get(author, ("", ""))[0], "about": AUTHORS.get(author, ("", ""))[1], "translator": tr, "edition": year, "written": written, "shelf": shelf,
                 "series": o.get("ed", ""), "source": s, "words": len([w for l in t.split("\n") if not l.startswith("#") for w in l.split()])})
 json.dump(out, open(os.path.join(R, "library/catalog.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)

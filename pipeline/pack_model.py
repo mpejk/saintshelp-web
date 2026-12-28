@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Pack a small BERT-type embedding model (ONNX) into one compact file that site/src/embedder.js can run without any library.
 
-    python3 pipeline/pack_model.py MODEL_DIR OUT_DIR [bits]
+    python3 pipeline/pack_model.py MODEL_DIR OUT_DIR [bits] [bits for the word table]
 
 Weights become signed 8- or 4-bit integers with one scale per group of 32 values. Format: JSON header length (uint32), header, data.
 """
-import json, struct, sys, os, numpy as np, onnx
+import json, re, struct, sys, os, numpy as np, onnx
 from onnx import numpy_helper as nh
-mdir, out, bits = sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 4
+mdir, out, bits = sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 8
+ebits = int(sys.argv[4]) if len(sys.argv) > 4 else 4
 m = onnx.load(mdir + "/model.onnx"); init = {i.name: nh.to_array(i) for i in m.graph.initializer}
 # MatMul weights lose their names when exported: recover them from the bias that is added right after.
 W = {}
@@ -18,10 +19,12 @@ for n in m.graph.node:
         if b and a and prod[a].op_type == "MatMul":
             w = next(x for x in prod[a].input if x in init); W[b[:-5]] = init[w]          # shape (in, out)
 def get(sfx): return next(v for k, v in init.items() if k.endswith(sfx))
-E = get("word_embeddings.weight"); P = get("position_embeddings.weight")[:128]; T = get("token_type_embeddings.weight")[0]
+v = json.load(open(mdir + "/tokenizer.json"))["model"]["vocab"]; v = sorted(v.items(), key=lambda x: x[1])
+keep = [(k, i) for k, i in v if k in ("[UNK]", "[CLS]", "[SEP]") or re.fullmatch(r"(##)?([a-z0-9]+|[^\w\s])", k)]       # letters this site can meet after accents are removed
+E = get("word_embeddings.weight")[[i for _, i in keep]]; P = get("position_embeddings.weight")[:128]; T = get("token_type_embeddings.weight")[0]
 layers = 1 + max(int(k.split("layer.")[1].split(".")[0]) for k in W if "layer." in k)
 tensors, blob = [], b""
-def add(name, a, q):
+def add(name, a, q, bits=bits):
     global blob
     a = np.asarray(a, np.float32)
     if q:
@@ -32,7 +35,7 @@ def add(name, a, q):
         d = s.astype(np.float16).tobytes() + v.tobytes()
     else: d = a.astype(np.float16).tobytes()
     tensors.append({"n": name, "s": list(a.shape), "q": bits if q else 0, "o": len(blob)}); blob += d + b"\0" * (-len(d) % 4)
-add("emb", E, True); add("pos", P + T, False)
+add("emb", E, True, ebits); add("pos", P + T, False)
 add("ln.w", get("embeddings.LayerNorm.weight"), False); add("ln.b", get("embeddings.LayerNorm.bias"), False)
 for l in range(layers):
     p = next(k for k in W if f"layer.{l}." in k).split(f"layer.{l}.")[0] + f"layer.{l}."
@@ -44,6 +47,5 @@ cfg = json.load(open(mdir + "/embed.json"))
 h = json.dumps({"layers": layers, "dim": E.shape[1], "heads": E.shape[1] // 32, "pool": cfg["pool"], "query": cfg["query"], "tensors": tensors}).encode(); h += b" " * (-(len(h) + 4) % 4)
 os.makedirs(out, exist_ok=True)
 open(out + "/model.bin", "wb").write(struct.pack("<I", len(h)) + h + blob)
-v = json.load(open(mdir + "/tokenizer.json"))["model"]["vocab"]
-open(out + "/vocab.txt", "w", encoding="utf8").write("\n".join(k for k, _ in sorted(v.items(), key=lambda x: x[1])))
-print("layers", layers, "size MB", round((len(h) + len(blob)) / 1e6, 1))
+open(out + "/vocab.txt", "w", encoding="utf8").write("\n".join(k for k, _ in keep))
+print("layers", layers, "words", len(keep), "size MB", round((len(h) + len(blob)) / 1e6, 1))

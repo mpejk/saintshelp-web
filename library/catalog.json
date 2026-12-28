@@ -1071,6 +1071,23 @@
   "words": 55311
  },
  {
+  "slug": "rolle-fire-of-love",
+  "title": "The Fire of Love and The Mending of Life",
+  "author": "Richard Rolle",
+  "dates": "c. 1300–1349",
+  "about": "English hermit and mystic",
+  "translator": "Richard Misyn (1435), modernised by Frances M. M. Comper",
+  "edition": "1920",
+  "written": "c. 1343",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/rolle/fire.html"
+  },
+  "words": 62393
+ },
+ {
   "slug": "rolle-perfect-living",
   "title": "The Form of Perfect Living",
   "author": "Richard Rolle",
@@ -1102,7 +1119,7 @@
    "name": "Project Gutenberg, eBook 8120",
    "url": "https://www.gutenberg.org/ebooks/8120"
   },
-  "words": 179690
+  "words": 179079
  },
  {
   "slug": "ignatius-autobiography",
@@ -1425,7 +1442,7 @@
    "name": "Project Gutenberg, eBook 6367",
    "url": "https://www.gutenberg.org/ebooks/6367"
   },
-  "words": 152568
+  "words": 152566
  },
  {
   "slug": "life-of-frances-of-rome",
@@ -1459,7 +1476,7 @@
    "name": "Project Gutenberg, eBook 52481",
    "url": "https://www.gutenberg.org/ebooks/52481"
   },
-  "words": 54265
+  "words": 54259
  },
  {
   "slug": "life-of-columba",
@@ -1647,5 +1664,854 @@
    "url": "https://www.gutenberg.org/ebooks/14554"
   },
   "words": 127273
+ },
+ {
+  "slug": "desales-devout-life",
+  "title": "Introduction to the Devout Life",
+  "author": "St. Francis de Sales",
+  "dates": "1567–1622",
+  "about": "Bishop of Geneva, Doctor of the Church",
+  "translator": "Rivingtons edition, translator not named",
+  "edition": "1876",
+  "written": "1609",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/desales/devout_life.html"
+  },
+  "words": 78600
+ },
+ {
+  "slug": "desales-love-of-god",
+  "title": "Treatise on the Love of God",
+  "author": "St. Francis de Sales",
+  "dates": "1567–1622",
+  "about": "Bishop of Geneva, Doctor of the Church",
+  "translator": "Henry Benedict Mackey",
+  "edition": "1884",
+  "written": "1616",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/desales/love.html"
+  },
+  "words": 200344
+ },
+ {
+  "slug": "bernard-loving-god",
+  "title": "On Loving God",
+  "author": "St. Bernard of Clairvaux",
+  "dates": "1090–1153",
+  "about": "Cistercian abbot, Doctor of the Church",
+  "translator": "William Harman van Allen",
+  "edition": "1909",
+  "written": "c. 1130",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/bernard/loving_god.html"
+  },
+  "words": 13264
+ },
+ {
+  "slug": "teresa-interior-castle",
+  "title": "The Interior Castle",
+  "author": "St. Teresa of Ávila",
+  "dates": "1515–1582",
+  "about": "Carmelite reformer, Doctor of the Church",
+  "translator": "The Benedictines of Stanbrook",
+  "edition": "1921",
+  "written": "1577",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/teresa/castle2.html"
+  },
+  "words": 65340
+ },
+ {
+  "slug": "john-cross-spiritual-canticle",
+  "title": "A Spiritual Canticle",
+  "author": "St. John of the Cross",
+  "dates": "1542–1591",
+  "about": "Carmelite priest and mystic, Doctor of the Church",
+  "translator": "David Lewis",
+  "edition": "1909",
+  "written": "1584",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/spiritualcanticl09john",
+   "scan": true
+  },
+  "words": 70725
+ },
+ {
+  "slug": "catherine-dialogue",
+  "title": "The Dialogue",
+  "author": "St. Catherine of Siena",
+  "dates": "1347–1380",
+  "about": "Dominican tertiary, Doctor of the Church",
+  "translator": "Algar Thorold",
+  "edition": "1907",
+  "written": "1378",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/catherine/dialog.html"
+  },
+  "words": 82049
+ },
+ {
+  "slug": "anselm-devotions",
+  "title": "Prayers, Meditations and Letters",
+  "author": "St. Anselm",
+  "dates": "1033–1109",
+  "about": "Archbishop of Canterbury, Doctor of the Church",
+  "translator": "Clement C. J. Webb",
+  "edition": "1903",
+  "written": "c. 1080",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/anselm/devotions.html"
+  },
+  "words": 32156
+ },
+ {
+  "slug": "hilton-ladder",
+  "title": "The Scale (or Ladder) of Perfection",
+  "author": "Walter Hilton",
+  "dates": "died 1396",
+  "about": "Augustinian canon of Thurgarton",
+  "translator": "Serenus Cressy (1659)",
+  "edition": "1908",
+  "written": "c. 1390",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/hilton/ladder.html"
+  },
+  "words": 93604
+ },
+ {
+  "slug": "cloud-of-unknowing",
+  "title": "The Cloud of Unknowing",
+  "author": "Anonymous (14th century)",
+  "dates": "14th century",
+  "about": "Unknown English contemplative",
+  "translator": "Evelyn Underhill",
+  "edition": "1922",
+  "written": "late 14th century",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/anonymous2/cloud.html"
+  },
+  "words": 34318
+ },
+ {
+  "slug": "suso-eternal-wisdom",
+  "title": "Little Book of Eternal Wisdom",
+  "author": "Bl. Henry Suso",
+  "dates": "c. 1295–1366",
+  "about": "Dominican priest and mystic",
+  "translator": "Richard Raby",
+  "edition": "1910",
+  "written": "c. 1328",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/suso/wisdom.html"
+  },
+  "words": 39913
+ },
+ {
+  "slug": "tauler-inner-way",
+  "title": "The Inner Way: Sermons for Festivals",
+  "author": "Johannes Tauler",
+  "dates": "c. 1300–1361",
+  "about": "Dominican preacher of Strasbourg",
+  "translator": "Arthur Wollaston Hutton",
+  "edition": "1909",
+  "written": "c. 1340",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/tauler/inner_way.html"
+  },
+  "words": 87439
+ },
+ {
+  "slug": "ruysbroeck-adornment",
+  "title": "The Adornment of the Spiritual Marriage",
+  "author": "Bl. John of Ruysbroeck",
+  "dates": "1293–1381",
+  "about": "Flemish priest and mystic",
+  "translator": "C. A. Wynschenk Dom",
+  "edition": "1916",
+  "written": "c. 1350",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Christian Classics Ethereal Library",
+   "url": "https://www.ccel.org/ccel/ruysbroeck/adornment.html"
+  },
+  "words": 67157
+ },
+ {
+  "slug": "desales-maxims",
+  "title": "Maxims and Counsels for Every Day of the Year",
+  "author": "St. Francis de Sales",
+  "dates": "1567–1622",
+  "about": "Bishop of Geneva, Doctor of the Church",
+  "translator": "Ella McMahon",
+  "edition": "1884",
+  "written": "1602–1622",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 73661",
+   "url": "https://www.gutenberg.org/ebooks/73661"
+  },
+  "words": 16449
+ },
+ {
+  "slug": "therese-thoughts",
+  "title": "Thoughts of St. Thérèse",
+  "author": "St. Thérèse of Lisieux",
+  "dates": "1873–1897",
+  "about": "Carmelite, Doctor of the Church",
+  "translator": "An Irish Carmelite",
+  "edition": "1915",
+  "written": "1888–1897",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 63294",
+   "url": "https://www.gutenberg.org/ebooks/63294"
+  },
+  "words": 31818
+ },
+ {
+  "slug": "albert-union-with-god",
+  "title": "On Union with God",
+  "author": "Attributed to St. Albert the Great",
+  "dates": "",
+  "about": "Long printed under St. Albert’s name; now thought to be by a later Benedictine, John of Kastl",
+  "translator": "A Benedictine of Princethorpe Priory",
+  "edition": "1911",
+  "written": "15th century",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 36402",
+   "url": "https://www.gutenberg.org/ebooks/36402"
+  },
+  "words": 10049
+ },
+ {
+  "slug": "valuy-fraternal-charity",
+  "title": "Fraternal Charity",
+  "author": "Fr. Benoît Valuy",
+  "dates": "1808–1869",
+  "about": "French Jesuit",
+  "translator": "Authorised translation",
+  "edition": "1908",
+  "written": "19th century",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 33701",
+   "url": "https://www.gutenberg.org/ebooks/33701"
+  },
+  "words": 10991
+ },
+ {
+  "slug": "aquinas-summa-virtues",
+  "title": "Summa Theologica: The Virtues (Part II-II)",
+  "author": "St. Thomas Aquinas",
+  "dates": "1225–1274",
+  "about": "Dominican theologian, Doctor of the Church",
+  "translator": "Fathers of the English Dominican Province",
+  "edition": "1920",
+  "written": "1271–1272",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 18755",
+   "url": "https://www.gutenberg.org/ebooks/18755"
+  },
+  "words": 707506
+ },
+ {
+  "slug": "newman-apologia",
+  "title": "Apologia pro Vita Sua",
+  "author": "St. John Henry Newman",
+  "dates": "1801–1890",
+  "about": "Cardinal, Doctor of the Church",
+  "translator": "",
+  "edition": "1864",
+  "written": "1864",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 19690",
+   "url": "https://www.gutenberg.org/ebooks/19690"
+  },
+  "words": 135902
+ },
+ {
+  "slug": "frings-rosary",
+  "title": "The Excellence of the Rosary",
+  "author": "Rev. M. J. Frings",
+  "dates": "early 20th century",
+  "about": "Priest and preacher",
+  "translator": "",
+  "edition": "1912",
+  "written": "1912",
+  "shelf": "mary",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 18170",
+   "url": "https://www.gutenberg.org/ebooks/18170"
+  },
+  "words": 22337
+ },
+ {
+  "slug": "hammer-mary-help",
+  "title": "Mary, Help of Christians: Novenas",
+  "author": "Fr. Bonaventure Hammer",
+  "dates": "1842–1917",
+  "about": "Franciscan priest and writer",
+  "translator": "",
+  "edition": "1909",
+  "written": "1908",
+  "shelf": "mary",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 33671",
+   "url": "https://www.gutenberg.org/ebooks/33671"
+  },
+  "words": 19467
+ },
+ {
+  "slug": "loyola-before-most-holy",
+  "title": "Before the Most Holy",
+  "author": "Mother Mary Loyola",
+  "dates": "1845–1930",
+  "about": "Sister of the Bar Convent, York",
+  "translator": "",
+  "edition": "1904",
+  "written": "1900",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 76888",
+   "url": "https://www.gutenberg.org/ebooks/76888"
+  },
+  "words": 23246
+ },
+ {
+  "slug": "lady-poverty",
+  "title": "The Lady Poverty",
+  "author": "Early Franciscans",
+  "dates": "13th century",
+  "about": "Unknown companion or early follower of St. Francis",
+  "translator": "Montgomery Carmichael",
+  "edition": "1901",
+  "written": "13th century",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 66025",
+   "url": "https://www.gutenberg.org/ebooks/66025"
+  },
+  "words": 10666
+ },
+ {
+  "slug": "st-paul-ortus-christi",
+  "title": "Ortus Christi: Meditations for Advent",
+  "author": "Mother St. Paul",
+  "dates": "early 20th century",
+  "about": "Religious of the Retreat of the Sacred Heart",
+  "translator": "",
+  "edition": "1921",
+  "written": "1921",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 39223",
+   "url": "https://www.gutenberg.org/ebooks/39223"
+  },
+  "words": 43385
+ },
+ {
+  "slug": "campion-ten-reasons",
+  "title": "Ten Reasons",
+  "author": "St. Edmund Campion",
+  "dates": "1540–1581",
+  "about": "Jesuit priest and martyr",
+  "translator": "Joseph Rickaby",
+  "edition": "1914",
+  "written": "1581",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 13133",
+   "url": "https://www.gutenberg.org/ebooks/13133"
+  },
+  "words": 13820
+ },
+ {
+  "slug": "chrysostom-leaves",
+  "title": "Leaves from St. John Chrysostom",
+  "author": "St. John Chrysostom",
+  "dates": "c. 347–407",
+  "about": "Archbishop of Constantinople, Doctor of the Church",
+  "translator": "Mary H. Allies",
+  "edition": "1889",
+  "written": "c. 380–407",
+  "shelf": "fathers",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 62447",
+   "url": "https://www.gutenberg.org/ebooks/62447"
+  },
+  "words": 79238
+ },
+ {
+  "slug": "ambrose-letters",
+  "title": "Letters",
+  "author": "St. Ambrose",
+  "dates": "c. 339–397",
+  "about": "Bishop of Milan, Doctor of the Church",
+  "translator": "H. Walford",
+  "edition": "1881",
+  "written": "c. 374–397",
+  "shelf": "fathers",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 58783",
+   "url": "https://www.gutenberg.org/ebooks/58783"
+  },
+  "words": 174803
+ },
+ {
+  "slug": "bernard-life-of-malachy",
+  "title": "The Life of St. Malachy",
+  "author": "St. Bernard of Clairvaux",
+  "dates": "1090–1153",
+  "about": "Cistercian abbot, Doctor of the Church",
+  "translator": "H. J. Lawlor",
+  "edition": "1920",
+  "written": "1149",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 25761",
+   "url": "https://www.gutenberg.org/ebooks/25761"
+  },
+  "words": 39855
+ },
+ {
+  "slug": "cell-of-self-knowledge",
+  "title": "The Cell of Self-Knowledge",
+  "author": "English mystics (12th–15th century)",
+  "dates": "",
+  "about": "Richard of St. Victor, Margery Kempe, Walter Hilton and others",
+  "translator": "Edmund G. Gardner (modern spelling)",
+  "edition": "1910",
+  "written": "12th–15th century",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 4544",
+   "url": "https://www.gutenberg.org/ebooks/4544"
+  },
+  "words": 29122
+ },
+ {
+  "slug": "lull-lover-beloved",
+  "title": "The Book of the Lover and the Beloved",
+  "author": "Bl. Ramon Llull",
+  "dates": "c. 1232–1316",
+  "about": "Franciscan tertiary, missionary and philosopher of Majorca",
+  "translator": "E. Allison Peers",
+  "edition": "1923",
+  "written": "c. 1283",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 60704",
+   "url": "https://www.gutenberg.org/ebooks/60704"
+  },
+  "words": 17911
+ },
+ {
+  "slug": "bertrand-saint-augustin",
+  "title": "Saint Augustin",
+  "author": "Louis Bertrand",
+  "dates": "1866–1941",
+  "about": "French writer, member of the Académie française",
+  "translator": "Vincent O’Sullivan",
+  "edition": "1914",
+  "written": "1913",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 9069",
+   "url": "https://www.gutenberg.org/ebooks/9069"
+  },
+  "words": 101555
+ },
+ {
+  "slug": "forbes-monica",
+  "title": "The Life of St. Monica",
+  "author": "F. A. Forbes",
+  "dates": "1869–1936",
+  "about": "Scottish religious and writer of saints’ lives",
+  "translator": "",
+  "edition": "1928",
+  "written": "1915",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 35941",
+   "url": "https://www.gutenberg.org/ebooks/35941"
+  },
+  "words": 19950
+ },
+ {
+  "slug": "forbes-vincent-de-paul",
+  "title": "St. Vincent de Paul",
+  "author": "F. A. Forbes",
+  "dates": "1869–1936",
+  "about": "Scottish religious and writer of saints’ lives",
+  "translator": "",
+  "edition": "1919",
+  "written": "1919",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 27706",
+   "url": "https://www.gutenberg.org/ebooks/27706"
+  },
+  "words": 19857
+ },
+ {
+  "slug": "forbes-athanasius",
+  "title": "St. Athanasius",
+  "author": "F. A. Forbes",
+  "dates": "1869–1936",
+  "about": "Scottish religious and writer of saints’ lives",
+  "translator": "",
+  "edition": "1919",
+  "written": "1919",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 27707",
+   "url": "https://www.gutenberg.org/ebooks/27707"
+  },
+  "words": 20215
+ },
+ {
+  "slug": "costelloe-bonaventure",
+  "title": "St. Bonaventure",
+  "author": "Fr. Laurence Costelloe",
+  "dates": "early 20th century",
+  "about": "Franciscan priest",
+  "translator": "",
+  "edition": "1911",
+  "written": "1911",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 33448",
+   "url": "https://www.gutenberg.org/ebooks/33448"
+  },
+  "words": 24030
+ },
+ {
+  "slug": "teresa-way-of-perfection",
+  "title": "The Way of Perfection",
+  "author": "St. Teresa of Ávila",
+  "dates": "1515–1582",
+  "about": "Carmelite reformer, Doctor of the Church",
+  "translator": "The Benedictines of Stanbrook",
+  "edition": "1919",
+  "written": "1566",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/thewayofperfecti00tereuoft",
+   "scan": true
+  },
+  "words": 68660
+ },
+ {
+  "slug": "john-cross-ascent",
+  "title": "The Ascent of Mount Carmel",
+  "author": "St. John of the Cross",
+  "dates": "1542–1591",
+  "about": "Carmelite priest and mystic, Doctor of the Church",
+  "translator": "David Lewis",
+  "edition": "1906",
+  "written": "c. 1579–1585",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/TheAscentOfMountCarmel",
+   "scan": true
+  },
+  "words": 101707
+ },
+ {
+  "slug": "john-cross-dark-night",
+  "title": "The Dark Night of the Soul",
+  "author": "St. John of the Cross",
+  "dates": "1542–1591",
+  "about": "Carmelite priest and mystic, Doctor of the Church",
+  "translator": "David Lewis",
+  "edition": "1908",
+  "written": "c. 1584",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/TheDarkNightOfTheSoul1908",
+   "scan": true
+  },
+  "words": 42536
+ },
+ {
+  "slug": "john-cross-living-flame",
+  "title": "The Living Flame of Love, Letters and Maxims",
+  "author": "St. John of the Cross",
+  "dates": "1542–1591",
+  "about": "Carmelite priest and mystic, Doctor of the Church",
+  "translator": "David Lewis",
+  "edition": "1919",
+  "written": "c. 1585",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/a588512100johnuoft",
+   "scan": true
+  },
+  "words": 63790
+ },
+ {
+  "slug": "scupoli-spiritual-combat",
+  "title": "The Spiritual Combat",
+  "author": "Dom Lorenzo Scupoli",
+  "dates": "c. 1530–1610",
+  "about": "Theatine priest",
+  "translator": "Rivingtons edition, translator not named",
+  "edition": "1875",
+  "written": "1589",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/TheSpiritualCombat",
+   "scan": true
+  },
+  "words": 44912
+ },
+ {
+  "slug": "grou-manual-interior-souls",
+  "title": "Manual for Interior Souls",
+  "author": "Fr. Jean Nicolas Grou",
+  "dates": "1731–1803",
+  "about": "French Jesuit and spiritual director",
+  "translator": "from the French",
+  "edition": "1890",
+  "written": "before 1803",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/ManualForInteriorSouls",
+   "scan": true
+  },
+  "words": 118982
+ },
+ {
+  "slug": "desales-letters-world",
+  "title": "Letters to Persons in the World",
+  "author": "St. Francis de Sales",
+  "dates": "1567–1622",
+  "about": "Bishop of Geneva, Doctor of the Church",
+  "translator": "Henry Benedict Mackey",
+  "edition": "1890",
+  "written": "1602–1622",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/letterstopersons00franuoft",
+   "scan": true
+  },
+  "words": 113842
+ },
+ {
+  "slug": "rodriguez-perfection-1",
+  "title": "The Practice of Christian and Religious Perfection, Vol. 1",
+  "author": "Fr. Alphonsus Rodriguez, S.J.",
+  "dates": "1538–1616",
+  "about": "Spanish Jesuit, master of novices",
+  "translator": "from the French of Regnier des Marais",
+  "edition": "1861",
+  "written": "1609",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/PracticeOfChristianAndReligiousPerfectionV1",
+   "scan": true
+  },
+  "words": 231792
+ },
+ {
+  "slug": "vianney-spirit",
+  "title": "The Spirit of the Curé of Ars",
+  "author": "St. John Vianney",
+  "dates": "1786–1859",
+  "about": "Parish priest of Ars",
+  "translator": "collected by A. Monnin, translated under John Edward Bowden",
+  "edition": "1865",
+  "written": "c. 1840–1859",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/spiritcurarsstj00monngoog",
+   "scan": true
+  },
+  "words": 53115
+ },
+ {
+  "slug": "vianney-life",
+  "title": "Blessed John Vianney, Curé d’Ars",
+  "author": "Joseph Vianney",
+  "dates": "early 20th century",
+  "about": "Biographer of the Curé of Ars",
+  "translator": "C. W. W.",
+  "edition": "1906",
+  "written": "1905",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/the-blessed-john-vianney-cure-d-ars-by-joseph-vianney",
+   "scan": true
+  },
+  "words": 53987
+ },
+ {
+  "slug": "liguori-preparation-for-death",
+  "title": "Preparation for Death",
+  "author": "St. Alphonsus Liguori",
+  "dates": "1696–1787",
+  "about": "Founder of the Redemptorists, Doctor of the Church",
+  "translator": "A Catholic clergyman",
+  "edition": "1893",
+  "written": "1758",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori",
+   "scan": true
+  },
+  "words": 113641
+ },
+ {
+  "slug": "montfort-true-devotion",
+  "title": "True Devotion to the Blessed Virgin",
+  "author": "St. Louis-Marie de Montfort",
+  "dates": "1673–1716",
+  "about": "French missionary priest",
+  "translator": "Frederick William Faber",
+  "edition": "1904",
+  "written": "c. 1712",
+  "shelf": "mary",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/treatiseontruede00grig",
+   "scan": true
+  },
+  "words": 40623
+ },
+ {
+  "slug": "faber-all-for-jesus",
+  "title": "All for Jesus",
+  "author": "Fr. Frederick William Faber",
+  "dates": "1814–1863",
+  "about": "Priest of the London Oratory",
+  "translator": "",
+  "edition": "1854",
+  "written": "1853",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/allforjesus00fabeuoft",
+   "scan": true
+  },
+  "words": 118986
+ },
+ {
+  "slug": "faber-growth-in-holiness",
+  "title": "Growth in Holiness",
+  "author": "Fr. Frederick William Faber",
+  "dates": "1814–1863",
+  "about": "Priest of the London Oratory",
+  "translator": "",
+  "edition": "1855",
+  "written": "1854",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/growthinholiness00faberich",
+   "scan": true
+  },
+  "words": 141566
+ },
+ {
+  "slug": "sayings-desert-fathers",
+  "title": "The Sayings of the Desert Fathers",
+  "author": "The Desert Fathers",
+  "dates": "4th–5th century",
+  "about": "Hermits and monks of Egypt, Palestine and Syria",
+  "translator": "E. A. Wallis Budge",
+  "edition": "1907",
+  "written": "4th–5th century",
+  "shelf": "fathers",
+  "series": "",
+  "source": {
+   "name": "Internet Archive, scan of the printed book",
+   "url": "https://archive.org/details/paradiseorgarden02ann",
+   "scan": true
+  },
+  "words": 126552
  }
 ]

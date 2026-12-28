@@ -61,7 +61,7 @@ export class Search {
     const best = [];                                         // the strongest few hundred, kept sorted lazily
     let floor = -Infinity;
     for (const b of this.meta.books) if (inScope(b)) for (let i = b.o, z = b.o + b.c; i < z; i++) {
-      if (!sem && !lex[i]) continue;
+      if (!sem && !lex[i] || this.prior && !this.prior[i]) continue;      // 0: never shown (see pipeline/pack_vectors.py)
       const s = (sem ? sem[i] : 0) + (W.lex * lex[i]) / top + (this.prior ? W.prior * (this.prior[i] / 255) : 0);
       if (s > floor) { best.push([s, i, b]); if (best.length > 1200) { best.sort((x, y) => y[0] - x[0]); best.length = 400; floor = best[399][0]; } }
     }
