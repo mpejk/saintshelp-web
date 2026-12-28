@@ -16,6 +16,12 @@ desales-love-of-god teresa-way-of-perfection vianney-spirit grou-manual-interior
 OTHER = """butler-lives-1 butler-lives-7 bede-history irenaeus-against-heresies augustine-city-of-god damascene-orthodox-faith damascene-holy-images basil-hexaemeron cyprian-letters
 life-of-campion life-of-columba life-of-francis life-of-ignatius-spencer life-of-frances-of-rome sulpicius-martin gibbons-faith-of-our-fathers justin-apology vincent-commonitory gregory-dialogues athanasius-incarnation""".split()
 
+# Passages that could wound someone who asks in trouble (blame for the bereaved, "leave off remedies", harsh words on wives or children)
+# stay readable in their books but are not given as answers. Known by book and by words that occur in them.
+NOT_AN_ANSWER = {"brother-lawrence": ["leave off human remedies"], "chrysostom-ephesians": ["be she drunkard, or railer", "so advantageous for moulding a wife"], "stapleton-catholic-morals": ["the evil of its birth"],
+"gibbons-faith-of-our-fathers": ["frightful death of Maria Monk"], "five-minute-sermons-1": ["eternal woe to you guilty", "revolting spectacles to men and angels"], "desales-devout-life": ["I would sooner see you die than"],
+"ambrose-repentance-virgins": ["God is not offended by a remedy against evil"], "albert-union-with-god": ["mere nothing"], "desales-letters-world": ["the shortest is the best"]}
+
 def learn(X, y, w, steps=400, lr=4.0, reg=2e-4):
     b = np.zeros(X.shape[1], np.float32); c = 0.0
     for _ in range(steps):
@@ -43,7 +49,10 @@ if __name__ == "__main__":
     b, c = learn(V[m], y, w); p = 1 / (1 + np.exp(-(V @ b + c)))
     n = np.array([len(x["t"].split()) for x in rows]); p = p * np.clip(n / 45, .3, 1)          # very short scraps rarely stand alone
     known = {k for k, v in BOOKS.items() if v[6][0] == "ia"}; words = scans.vocab(known)
-    hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d)", x["t"])) for x in rows])
+    hide = np.array([x["b"] in known and doubtful(x["t"], words) or bool(re.match(r"(Objection 1|Obj\. \d|On the contrary, It (seems|would seem))", x["t"]))
+                     or any(w in x["t"] for w in NOT_AN_ANSWER.get(x["b"], [])) for x in rows])
+    for k, v in NOT_AN_ANSWER.items():
+        for w in v: assert any(x["b"] == k and w in x["t"] for x in rows), (k, w)
     print(int(hide.sum()), "passages kept out of the results")
     np.where(hide, 0, np.clip(p * 255, 1, 255)).astype(np.uint8).tofile(os.path.join(out, "prior.bin"))
     json.dump({"total": len(V), "dim": dim, "bits": bits, "scale": scale}, open(os.path.join(out, "search.json"), "w"))

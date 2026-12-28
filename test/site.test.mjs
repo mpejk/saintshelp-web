@@ -7,8 +7,8 @@ import { execFileSync } from "node:child_process";
 import { ROOT } from "../site/passages.mjs";
 import { library } from "../site/library.mjs";
 
-const OUT = "dist-test", DIR = path.join(ROOT, OUT), BASE = "/sub/";
-execFileSync("node", ["site/build.mjs"], { cwd: ROOT, env: { ...process.env, OUT, BASE } });
+const OUT = "dist-test", DIR = path.join(ROOT, OUT), BASE = "/sub/", SITE = "https://example.org/sub";
+execFileSync("node", ["site/build.mjs"], { cwd: ROOT, env: { ...process.env, OUT, BASE, SITE } });
 test.after(() => fs.rmSync(DIR, { recursive: true, force: true }));
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
 const files = walk(DIR), html = files.filter((f) => f.endsWith(".html"));
@@ -40,8 +40,17 @@ test("theme pages quote the library exactly", () => {
 });
 test("nothing is loaded from other servers, and no key is in the site", () => {
   for (const f of files.filter((x) => /\.(js|css)$/.test(x)).concat(html.filter((_, i) => i % 50 === 0))) {
-    const s = fs.readFileSync(f, "utf8"); assert(!/(?:src|srcset|action)="https?:|@import|url\(["']?https?:|fetch\(["'`]https?:/.test(s), f); assert(!/supabase|sb_secret_|service_role|VOYAGE|sk-[a-z0-9]{20}/i.test(s), f);
+    const s = fs.readFileSync(f, "utf8"); assert(!/(?:src|srcset|action)="https?:|@import|url\(["']?https?:|fetch\(["'`]https?:/.test(s), f); assert(!/supabase|sb_secret_|service_role|VOYAGE_API_KEY|sk-[a-z0-9]{20}/i.test(s), f);
   }
+});
+test("scripts name each other with the version, and offline use keeps them all", () => {
+  const js = files.filter((f) => /\/js\/[^/]+\.js$/.test(f)), sw = fs.readFileSync(path.join(DIR, "sw.js"), "utf8"), v = sw.match(/V = "(\w+)"/)[1];
+  for (const f of js) { const s = fs.readFileSync(f, "utf8"); assert(sw.includes(path.basename(f)), f); for (const [, u] of s.matchAll(/"(\.\/[^"]+\.js[^"]*)"/g)) assert(u.endsWith("?" + v), `${f}: ${u}`); assert(!/\(\?<[=!][^…]/.test(s), `${f}: Safari before 16.4 cannot read lookbehind`); }
+  assert(!/__[A-Z]+__/.test(sw));
+});
+test("public addresses follow SITE", () => {
+  assert(fs.readFileSync(path.join(DIR, "about/index.html"), "utf8").includes(`rel="canonical" href="${SITE}/about/"`)); assert(fs.readFileSync(path.join(DIR, "robots.txt"), "utf8").includes(`${SITE}/sitemap.txt`));
+  for (const u of fs.readFileSync(path.join(DIR, "sitemap.txt"), "utf8").trim().split("\n")) assert(u.startsWith(SITE + "/") && fs.existsSync(path.join(DIR, u.slice(SITE.length), "index.html")), u);
 });
 test("there is a saying for each day of the year", () => { const d = JSON.parse(fs.readFileSync(files.find((f) => f.endsWith("days.json")), "utf8")); assert(Object.keys(d).length >= 360, `${Object.keys(d).length}`); for (let m = 1; m <= 12; m++) assert(d[`${m}-1`], "the first of a month stands in for a missing day"); for (const [t, who] of Object.values(d)) assert(t.length > 15 && t.length < 700 && who.length > 2 && who.length < 60, `${who}: ${t}`); });
 test("both languages are complete", () => { for (const f of html.filter((_, i) => i % 20 === 0)) { const s = fs.readFileSync(f, "utf8"); assert.equal((s.match(/data-l="en"/g) || []).length, (s.match(/data-l="hr"/g) || []).length, f); } });

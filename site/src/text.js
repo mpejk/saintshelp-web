@@ -7,15 +7,15 @@ const STOP = new Set(("a about above after again all also am an and any are as a
   "hast doth dost art wilt shalt o oh st saint saints say says said tell want need feel feeling im ive dont cant one thing things something go going am make keep someone people way").split(" "));
 
 export function stem(w) {
-  w = w.replace(/(?<=..)our(?=s|ed|ing|er|able|ful|less|ite|$)/, "or").replace(/(?<=...)is(?=e$|ed$|es$|ing$|ation)/, "iz");
-  const cut = (re, to = "") => { if (re.test(w)) { w = w.replace(re, to); return true; } return false; };
-  cut(/(?<=...)ies$/, "y") || cut(/(?<=..)ied$/, "y") || cut(/(?<=..)sses$/, "ss") || cut(/(?<=..(?:ch|sh|x|z))es$/) || cut(/(?<=..[^su])s$/);
-  if (/(?<=...)iness(?:es)?$/.test(w)) w = w.replace(/iness(?:es)?$/, "y");
-  else if (cut(/(?<=....)ness$/) || cut(/(?<=....)fully?$/) || cut(/(?<=...)ily$/, "y") || cut(/(?<=....)ly$/)) { /* done */ }
+  // The part before an ending is captured, not looked behind at: Safari before 16.4 cannot read (?<=…).
+  w = w.replace(/(..)our(?=s|ed|ing|er|able|ful|less|ite|$)/, "$1or").replace(/(...)is(?=e$|ed$|es$|ing$|ation)/, "$1iz");
+  const cut = (re, to = "") => { if (re.test(w)) { w = w.replace(re, "$1" + to); return true; } return false; };
+  cut(/(...)ies$/, "y") || cut(/(..)ied$/, "y") || cut(/(..)sses$/, "ss") || cut(/(..(?:ch|sh|x|z))es$/) || cut(/(..[^su])s$/);
+  if (cut(/(...)iness(?:es)?$/, "y") || cut(/(....)ness$/) || cut(/(....)fully?$/) || cut(/(...)ily$/, "y") || cut(/(....)ly$/)) { /* done */ }
   else if (/[aeiouy].*(?:ing|ed|eth|edst)$/.test(w.slice(0, 40)) && w.length > 5) {
     w = w.replace(/(?:ing|edst|ed|eth)$/, "").replace(/([bdgmnprt])\1$/, "$1");
   }
-  cut(/(?<=...)i$/, "y"); cut(/(?<=...)e$/);
+  cut(/(...)i$/, "y"); cut(/(...)e$/);
   return w;
 }
 

@@ -14,7 +14,7 @@ NP2 = "Nicene and Post-Nicene Fathers, Second Series"
 AN = "Ante-Nicene Fathers"
 
 BOOKS = {
- "douay-rheims-bible": ("The Holy Bible (Douay-Rheims)", "Sacred Scripture", "Douay-Rheims, revised by Bishop Richard Challoner", "1752", "", "scripture", ("pg", 8300), {"bible": 1, "source": {"name": "Project Gutenberg, eBook 1581", "url": "https://www.gutenberg.org/ebooks/1581"}}),
+ "douay-rheims-bible": ("The Holy Bible (Douay-Rheims)", "Sacred Scripture", "revised by Bishop Richard Challoner", "1752", "", "scripture", ("pg", 8300), {"bible": 1, "source": {"name": "Project Gutenberg, eBook 1581", "url": "https://www.gutenberg.org/ebooks/1581"}}),
  # ---- Fathers -------------------------------------------------------------------------------
  "augustine-confessions": ("The Confessions", "St. Augustine", "J. G. Pilkington", "1886", "c. 400", F, ("hcf", ["Augustine of Hippo/Confessions"]), {"ed": NP1}),
  "augustine-city-of-god": ("The City of God", "St. Augustine", "Marcus Dods", "1887", "413–426", F, ("hcf", ["Augustine of Hippo/The City of God"]), {"ed": NP1}),
@@ -86,10 +86,10 @@ BOOKS = {
  "aquinas-prayer": ("On Prayer and the Contemplative Life", "St. Thomas Aquinas", "Hugh Pope", "1914", "c. 1271", S, ("pg", 22295), {}),
  "camus-spirit-de-sales": ("The Spirit of St. Francis de Sales", "Jean-Pierre Camus", "J. S.", "1910", "1641", S, ("pg", 9184), {}),
  "chantal-letters": ("Selected Letters", "St. Jane Frances de Chantal", "Sisters of the Visitation, Harrow", "1918", "1605–1641", S, ("pg", 50592), {}),
- "brother-lawrence": ("The Practice of the Presence of God", "Brother Lawrence", "from the French", "1895", "1692", C, ("pg", 13871), {}),
+ "brother-lawrence": ("The Practice of the Presence of God", "Brother Lawrence", "from the French, translator not named", "1895", "1692", C, ("pg", 13871), {}),
  "caussade-abandonment": ("Abandonment to Divine Providence", "Jean-Pierre de Caussade", "Ella McMahon", "1887", "c. 1740", C, ("pg", 52057), {}),
- "liguori-glories-of-mary": ("The Glories of Mary", "St. Alphonsus Liguori", "from the Italian", "1852", "1750", M, ("pg", 72411), {}),
- "quadrupani-light-and-peace": ("Light and Peace", "Carlo Giuseppe Quadrupani", "from the French", "1898", "1795", C, ("pg", 38355), {}),
+ "liguori-glories-of-mary": ("The Glories of Mary", "St. Alphonsus Liguori", "from the Italian, translator not named", "1852", "1750", M, ("pg", 72411), {}),
+ "quadrupani-light-and-peace": ("Light and Peace", "Carlo Giuseppe Quadrupani", "from the French, translator not named", "1898", "1795", C, ("pg", 38355), {}),
  "emmerich-dolorous-passion": ("The Dolorous Passion of Our Lord Jesus Christ", "Bl. Anne Catherine Emmerich", "from the German", "1904", "1833", C, ("pg", 10866), {}),
  "therese-story-of-a-soul": ("The Story of a Soul", "St. Thérèse of Lisieux", "Thomas N. Taylor", "1912", "1895–1897", S, ("pg", 16772), {}),
  "hammer-thoughts-saints": ("Thoughts and Counsels of the Saints for Every Day", "Various saints", "Bonaventure Hammer", "1900", "", S, ("pg", 33649), {}),
@@ -158,9 +158,9 @@ BOOKS = {
  "john-cross-dark-night": ("The Dark Night of the Soul", "St. John of the Cross", "David Lewis", "1908", "c. 1584", S, ("ia", "TheDarkNightOfTheSoul1908"), {}),
  "john-cross-living-flame": ("The Living Flame of Love, Letters and Maxims", "St. John of the Cross", "David Lewis", "1919", "c. 1585", S, ("ia", "a588512100johnuoft"), {}),
  "scupoli-spiritual-combat": ("The Spiritual Combat", "Dom Lorenzo Scupoli", "Rivingtons edition, translator not named", "1875", "1589", C, ("ia", "TheSpiritualCombat"), {}),
- "grou-manual-interior-souls": ("Manual for Interior Souls", "Fr. Jean Nicolas Grou", "from the French", "1890", "before 1803", C, ("ia", "ManualForInteriorSouls"), {}),
+ "grou-manual-interior-souls": ("Manual for Interior Souls", "Fr. Jean Nicolas Grou", "from the French, translator not named", "1890", "before 1803", C, ("ia", "ManualForInteriorSouls"), {}),
  "desales-letters-world": ("Letters to Persons in the World", "St. Francis de Sales", "Henry Benedict Mackey", "1890", "1602–1622", S, ("ia", "letterstopersons00franuoft"), {}),
- "rodriguez-perfection-1": ("The Practice of Christian and Religious Perfection, Vol. 1", "Fr. Alphonsus Rodriguez, S.J.", "from the French of Regnier des Marais", "1861", "1609", C, ("ia", "PracticeOfChristianAndReligiousPerfectionV1"), {}),
+ "rodriguez-perfection-1": ("The Practice of Christian and Religious Perfection, Vol. 1", "Fr. Alphonsus Rodriguez, S.J.", "from the French of Regnier des Marais, translator not named", "1861", "1609", C, ("ia", "PracticeOfChristianAndReligiousPerfectionV1"), {}),
  "vianney-spirit": ("The Spirit of the Curé of Ars", "St. John Vianney", "collected by A. Monnin, translated under John Edward Bowden", "1865", "c. 1840–1859", S, ("ia", "spiritcurarsstj00monngoog"), {}),
  "vianney-life": ("Blessed John Vianney, Curé d’Ars", "Joseph Vianney", "C. W. W.", "1906", "1905", L, ("ia", "the-blessed-john-vianney-cure-d-ars-by-joseph-vianney"), {}),
  "liguori-preparation-for-death": ("Preparation for Death", "St. Alphonsus Liguori", "A Catholic clergyman", "1893", "1758", S, ("ia", "preparation_for_death_1893-st_alphonsus_m_liguori"), {}),

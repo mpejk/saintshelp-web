@@ -35,7 +35,9 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 - `data/`: `vectors.bin` (2 bits per dimension), `prior.bin` (one byte per passage: counsel high, chronicle and polemic low, **0 = never shown as a result**), `model.bin` and `vocab.txt` (the packed text-comparison model), `search.json`.
 - `site/build.mjs` writes every page and the 256 word-index shards. `site/engine.mjs` runs the browser's search code in Node for tests.
 - `site/src/`: `search.js` (wording + meaning + prior), `embedder.js` (the model in plain JavaScript), `worker.js` (both, off the main thread), `vocabulary.js` (Croatian to English search words, everyday words to old ones), `bible.js` (references such as "John 3:16"), and one file per page type.
-- `site/themes.json`: `[book, passage number, "opening words"]`. The build fails if the opening words no longer match.
+- `site/themes.json`: `[book, passage number, "opening words"]`, the most helpful first. The build fails if the opening words no longer match. `care` holds the three passages shown to someone in danger.
+- `site/src/topics.js`: plain-word rules (English and Croatian) that say which theme a question is about; three of that theme's chosen passages then lead the results. The same file recognises questions about suicide and violence: those get `help.js` (emergency numbers) and the `care` passages **instead of** search results. Never remove this; check the numbers once a year.
+- `NOT_AN_ANSWER` in `pipeline/pack_vectors.py`: passages that could wound someone in trouble. They stay in their books but are never given as results.
 
 ### Importing books
 
@@ -47,6 +49,6 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 
 ## Publishing
 
-A push to `main` tests and publishes to GitHub Pages (`.github/workflows/site.yml`). GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The custom domain is set under Settings → Pages.
+A push to `main` tests, builds and publishes `dist/` as a single commit on the branch `gh-pages`, which GitHub Pages serves (`.github/workflows/site.yml`; `BASE` and `SITE` come from the Pages settings). Never edit `gh-pages` by hand. GitHub is the only service in use, by the owner's decision: do not add Vercel, Supabase or any other host, API or key. The custom domain is set under Settings → Pages.
 
 The former app (Next.js, Supabase, Voyage AI) is on the branch `legacy/nextjs-supabase`. Its production database and stored PDFs still exist and must not be changed or deleted without the owner's explicit word.

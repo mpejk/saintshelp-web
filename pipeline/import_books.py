@@ -21,6 +21,7 @@ import scans
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "library", "texts")
+HEADINGS = json.load(open(os.path.join(os.path.dirname(__file__), "headings.json"), encoding="utf8"))    # misread headings, corrected by hand against the scan
 
 # A file carrying any of these is a modern or machine-made text, not a public-domain edition.
 REJECT = re.compile(r"chat\s?gpt|gpt-\d|the below translation|(latin|greek|syriac|coptic|armenian) source:|no public-domain english|\bAI translation", re.I)
@@ -344,6 +345,9 @@ def main():
         log = []
         try: secs = build(raw, slug, log)
         except FileNotFoundError as e: print(f"!! {slug}: missing {e.filename}"); continue
+        fixes = HEADINGS.get(slug, {}); unused = set(fixes) - {" > ".join(path) for path, _ in secs}
+        secs = [[fixes.get(" > ".join(path), " > ".join(path)).split(" > "), ps] for path, ps in secs]
+        for x in sorted(unused): print(f"!! {slug}: headings.json entry matches nothing: {x}")
         n = sum(len(p.split()) for _, ps in secs for p in ps); tot += n
         with open(os.path.join(OUT, slug + ".txt"), "w", encoding="utf8") as fh:
             for path, ps in secs: fh.write("# " + " > ".join(path) + "\n" + "\n".join(ps) + "\n\n")

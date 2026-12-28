@@ -6,34 +6,53 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm test
-      - id: pages
-        if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v5
-        with: { enablement: true }
       - run: npm run build
-        env:
-          BASE: ${{ steps.pages.outputs.base_path }}/
-      - if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
-        with: { path: dist }
+  # The built site is one commit without history on the branch gh-pages, which GitHub Pages serves.
   publish:
-    if: github.event_name != 'pull_request'
-    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    permissions:
+      contents: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Ask GitHub for the public address
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          cname=$(jq -r '.cname // ""' "$RUNNER_TEMP/pages.json")
+          site=$(jq -r '.html_url' "$RUNNER_TEMP/pages.json")
+          site=${site%/}; site=https://${site#*://}   # reported as http until the certificate of a new domain is ready
+          rest=${site#https://}; folder=${rest#"${rest%%/*}"}
+          printf '%s\n' "SITE=$site" "BASE=$folder/" "CNAME=$cname" | tee -a "$GITHUB_ENV"
+      - run: npm run build
+      - name: Publish
+        run: |
+          cd dist
+          touch .nojekyll
+          if [ -n "$CNAME" ]; then echo "$CNAME" > CNAME; fi
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Site built from $GITHUB_SHA"
+          gh auth setup-git
+          git push -q --force "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" gh-pages
+      - name: Ask for a Pages build
+        # A push made with the workflow's own token may not start one. If GitHub refuses, the site is still pushed.
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::GitHub did not accept the request for a Pages build"

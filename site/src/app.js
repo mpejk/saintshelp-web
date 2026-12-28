@@ -19,7 +19,7 @@ function applyLang() {
     if (!e.dataset.en) e.dataset.en = e.tagName === "OPTION" ? e.textContent : e.label;
     const t = l === "hr" ? e.dataset.hr : e.dataset.en; if (e.tagName === "OPTION") e.textContent = t; else e.label = t;
   }
-  document.title = (l === "hr" && document.body.dataset.titleHr) || titleEn;
+  if (!document.body.classList.contains("asked")) document.title = (l === "hr" && document.body.dataset.titleHr) || titleEn;
 }
 applyLang();
 $("#lang")?.addEventListener("click", () => { root.dataset.lang = hr() ? "en" : "hr"; try { localStorage.setItem("saintshelp.lang", root.dataset.lang); } catch { /* private mode */ } applyLang(); dispatchEvent(new Event("langchange")); });
@@ -43,12 +43,16 @@ export function describe(el) {
 }
 export const source = (q) => [q.who, q.title, q.ref].filter(Boolean).join(", ") + (q.cred ? ` (${q.cred})` : "");
 export const plain = (q) => `“${q.text}”\n— ${source(q)}`;
+// Passage numbers can move when a book is corrected; the opening words tell whether a number still means the same passage.
+export const opening = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim().slice(0, 60);
 const full = (u) => new URL(u, location.href).href;
 
 export const saved = {
   all: () => store.get("quotes", []),
-  has: (k) => saved.all().some((q) => q.k === k),
-  toggle(q) { const l = saved.all(), i = l.findIndex((x) => x.k === q.k); if (i < 0) l.unshift({ ...q, at: Date.now() }); else l.splice(i, 1); return store.set("quotes", l) ? i < 0 : null; },
+  at: (l, { k, text }) => l.findIndex((q) => q.k === k && opening(q.text) === opening(text)),
+  has: (q) => saved.at(saved.all(), q) >= 0,
+  url: (q) => `${q.url.split("#")[0]}#p${q.k.split(":")[1]}=${encodeURIComponent(opening(q.text))}`,      // the reader checks the words
+  toggle(q) { const l = saved.all(), i = saved.at(l, q); if (i < 0) l.unshift({ ...q, at: Date.now() }); else l.splice(i, 1); return store.set("quotes", l) ? i < 0 : null; },
 };
 
 export async function copy(t) {
@@ -65,7 +69,7 @@ export async function act(kind, q, btn) {
     else toast((await copy(d.text + "\n" + d.url)) ? L("Copied with a link", "Kopirano s poveznicom") : L("Could not copy", "Kopiranje nije uspjelo"));
   }
 }
-export function markSaved(scope = document) { for (const a of $$(".quote[data-p]", scope)) $('[data-act="save"]', a)?.setAttribute("aria-pressed", saved.has(a.dataset.b + ":" + a.dataset.p)); }
+export function markSaved(scope = document) { for (const a of $$(".quote[data-p]", scope)) $('[data-act="save"]', a)?.setAttribute("aria-pressed", saved.has(describe(a))); }
 document.addEventListener("click", (e) => { const b = e.target.closest(".quote [data-act]"); if (b) act(b.dataset.act, describe(b.closest(".quote")), b); });
 markSaved();
 
@@ -73,4 +77,10 @@ export function resume(el) {
   const r = store.get("last"); if (!el || !r) return;
   el.innerHTML = `${T("Continue reading", "Nastavi čitati")} <a href="${esc(r.url)}">${esc(r.title)}</a>`; el.hidden = false;
 }
-if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(BASE + "sw.js", { scope: BASE }).catch(() => {});
+// After a new release the old data folder is gone. Fetch this page afresh and start again, once.
+export async function renew() {
+  try { if (sessionStorage.getItem("saintshelp.renewed") === DATA) return false; sessionStorage.setItem("saintshelp.renewed", DATA); await fetch(location.href.split("#")[0], { cache: "reload" }); } catch { return false; }
+  location.reload(); return true;
+}
+export const OFFLINE = "serviceWorker" in navigator && location.protocol === "https:";
+if (OFFLINE) navigator.serviceWorker.register(BASE + "sw.js", { scope: BASE }).catch(() => {});

@@ -1,10 +1,11 @@
 // Everything heavy happens here, off the main thread and on the visitor's own device.
 import { Search } from "./search.js";
 import { Embedder } from "./embedder.js";
+import { SHARDS } from "./text.js";
 
-let engine, urls, model = null, prior = null, latest = 0;
+let engine, urls, model = null, prior = null, kept = null, latest = 0;
 const get = async (u, onBytes) => {
-  const r = await fetch(u); if (!r.ok) throw new Error(`${r.status} ${u}`);
+  const r = await fetch(u); if (!r.ok) throw Object.assign(new Error(`${r.status} ${u}`), { gone: r.status === 404 });
   if (!onBytes || !r.body) return r.arrayBuffer();
   const parts = []; let n = 0; const rd = r.body.getReader();
   for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); n += value.length; onBytes(n); }
@@ -24,16 +25,26 @@ function warm() {                                            // the model and th
   return model;
 }
 
+// After the first full answer: put what any other question needs on the device, so new searches work without a connection.
+const keep = () => (kept ||= (async () => {
+  const c = await caches.open("saintshelp-data"), rest = ["vectors.bin", "prior.bin", "meta.json", "bible.json", "days.json", ...Array.from({ length: SHARDS }, (_, i) => `w/${i}.bin`)].map((f) => urls.data + f).concat(urls.model + "model.bin", urls.model + "vocab.txt");
+  const some = async () => { for (let u; (u = rest.shift()); ) if (!(await c.match(u))) { const r = await fetch(u, { cache: "force-cache" }); if (!r.ok) throw new Error(r.status); await c.put(u, r); } };
+  await Promise.all([some(), some(), some(), some()]);
+})().catch(() => { kept = null; }));                         // tried again after the next search
+
+const answer = (id, stage, { ids, text, hr }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, text, hr }); };
+
 onmessage = async ({ data: m }) => {
   if (m.type === "init") { urls = m.urls; engine = new Search(m.meta, (p) => get(urls.data + p)); getPrior().catch(() => {}); return; }
   if (m.type === "warm") { warm().then(() => postMessage({ type: "ready" }), () => {}); return; }
   if (m.type === "search") {
     latest = m.id; const ready = model && (await Promise.race([model.then(() => true, () => false), new Promise((r) => setTimeout(r, 30, false))]));
     try {
-      if (!ready) { const r = await engine.search(m.q, { scope: m.scope, hint: m.hint }); if (latest === m.id) postMessage({ type: "results", id: m.id, stage: "words", ...r }); }
+      await getPrior().catch(getPrior);                       // it says which passages must never be shown, so nothing is answered without it
+      if (!ready) answer(m.id, "words", await engine.search(m.q, { scope: m.scope, hint: m.hint, first: m.first }));
       const e = await warm(); if (latest !== m.id) return;
-      const r = await engine.search(m.q, { scope: m.scope, hint: m.hint, embed: (t) => e.embed(t) });
-      if (latest === m.id) postMessage({ type: "results", id: m.id, stage: "full", ...r });
-    } catch (e) { if (latest === m.id) postMessage({ type: "failed", id: m.id, message: String(e.message || e) }); }
+      answer(m.id, "full", await engine.search(m.q, { scope: m.scope, hint: m.hint, first: m.first, embed: (t) => e.embed(t) }));
+      if (urls.keep) keep();
+    } catch (e) { if (latest === m.id) postMessage({ type: "failed", id: m.id, gone: !!e.gone, message: String(e.message || e) }); }
   }
 };

@@ -5,7 +5,9 @@ import { terms, shardOf } from "./text.js";
 import { expand } from "./vocabulary.js";
 
 const K = 1.2;
-export const WEIGHT = { lex: 0.12, prior: 0.08, min: 0.3 };
+// answer: if nothing in the whole library comes this close, the question gets the honest empty result (real questions reach 0.44 and more, nonsense stays below)
+// spread: weaker than the best by more than this is not shown
+export const WEIGHT = { lex: 0.14, prior: 0.05, answer: 0.4375, spread: 0.12 };
 
 // Not five passages by the same author, and neighbours in a book count as one.
 function pick(list, perAuthor, max) {
@@ -46,8 +48,9 @@ export class Search {
     return score;
   }
 
+  // first: hand-chosen passages of the theme the question is about (see topics.js); the three closest lead the list
   // q: the question; scope: "" | shelf | book slug; embed: text → vector (left out while the model is loading)
-  async search(q, { scope = "", hint = false, embed = null, max = 25, W = WEIGHT } = {}) {
+  async search(q, { scope = "", hint = false, embed = null, max = 25, first = [], W = WEIGHT } = {}) {
     let only = null, ask = q;
     if (!scope) for (const [re, who] of NAMES) if (re.test(q)) {
       const hit = this.meta.books.filter((b) => who.test(b.author) || who.test(b.title)), rest = q.replace(re, " ").replace(/\b(what (did|does|do)|says?|said|on|about|by|according to|in the|teach(es)?)\b/gi, " ").trim();
@@ -66,8 +69,15 @@ export class Search {
       if (s > floor) { best.push([s, i, b]); if (best.length > 1200) { best.sort((x, y) => y[0] - x[0]); best.length = 400; floor = best[399][0]; } }
     }
     best.sort((x, y) => y[0] - x[0]);
-    const cut = sem ? best.filter((x) => sem[x[1]] >= W.min) : best;
-    return { ids: pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]), scores: null, text: e.text, hr: e.hr, sem, best };
+    let cut = best;
+    if (sem) {
+      let near = 0; for (let i = 0; i < sem.length; i++) if (sem[i] > near && (!this.prior || this.prior[i])) near = sem[i];
+      const own = best.reduce((m, x) => Math.max(m, sem[x[1]]), 0);
+      cut = near < W.answer && !first.length ? [] : best.filter((x) => sem[x[1]] >= Math.max(own - W.spread, 0.3));
+    }
+    const lead = scope || only ? [] : first.map((i, k) => [(sem ? sem[i] : 0) - k * 0.01, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1]);
+    const rest = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]).filter((i) => !lead.some((j) => Math.abs(i - j) < 2));
+    return { ids: [...lead, ...rest].slice(0, max), scores: null, text: e.text, hr: e.hr, sem, best };
   }
 
   setVectors(buf) { this.vec = new Uint8Array(buf); }
