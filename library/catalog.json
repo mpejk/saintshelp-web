@@ -1,0 +1,1457 @@
+[
+ {
+  "slug": "douay-rheims-bible",
+  "title": "The Holy Bible (Douay-Rheims)",
+  "author": "Sacred Scripture",
+  "translator": "Douay-Rheims, revised by Bishop Richard Challoner",
+  "edition": "1752",
+  "written": "",
+  "shelf": "scripture",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 8300",
+   "url": "https://www.gutenberg.org/ebooks/8300"
+  },
+  "words": 924080
+ },
+ {
+  "slug": "augustine-confessions",
+  "title": "The Confessions",
+  "author": "St. Augustine",
+  "translator": "J. G. Pilkington",
+  "edition": "1886",
+  "written": "c. 400",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 117165
+ },
+ {
+  "slug": "augustine-city-of-god",
+  "title": "The City of God",
+  "author": "St. Augustine",
+  "translator": "Marcus Dods",
+  "edition": "1887",
+  "written": "413–426",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 423846
+ },
+ {
+  "slug": "augustine-enchiridion",
+  "title": "Enchiridion: On Faith, Hope and Love",
+  "author": "St. Augustine",
+  "translator": "J. F. Shaw",
+  "edition": "1887",
+  "written": "c. 421",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 32865
+ },
+ {
+  "slug": "augustine-christian-doctrine",
+  "title": "On Christian Doctrine",
+  "author": "St. Augustine",
+  "translator": "J. F. Shaw",
+  "edition": "1887",
+  "written": "397–426",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 63488
+ },
+ {
+  "slug": "augustine-sermon-on-the-mount",
+  "title": "Our Lord’s Sermon on the Mount",
+  "author": "St. Augustine",
+  "translator": "William Findlay",
+  "edition": "1888",
+  "written": "c. 394",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 53935
+ },
+ {
+  "slug": "augustine-first-john",
+  "title": "Homilies on the First Epistle of John",
+  "author": "St. Augustine",
+  "translator": "H. Browne",
+  "edition": "1888",
+  "written": "c. 407",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 60390
+ },
+ {
+  "slug": "augustine-tractates-john",
+  "title": "Tractates on the Gospel of John",
+  "author": "St. Augustine",
+  "translator": "John Gibb and James Innes",
+  "edition": "1888",
+  "written": "c. 406–420",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 397251
+ },
+ {
+  "slug": "augustine-psalms",
+  "title": "Expositions on the Psalms",
+  "author": "St. Augustine",
+  "translator": "J. Tweed, T. Scratton and others",
+  "edition": "1888",
+  "written": "c. 392–418",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 645865
+ },
+ {
+  "slug": "augustine-sermons-new-testament",
+  "title": "Sermons on the New Testament",
+  "author": "St. Augustine",
+  "translator": "R. G. MacMullen",
+  "edition": "1888",
+  "written": "c. 393–430",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 293144
+ },
+ {
+  "slug": "augustine-short-works",
+  "title": "On Patience, Marriage and Other Short Works",
+  "author": "St. Augustine",
+  "translator": "H. Browne, C. L. Cornish and S. D. F. Salmond",
+  "edition": "1887",
+  "written": "c. 400–421",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 90962
+ },
+ {
+  "slug": "chrysostom-statues",
+  "title": "Homilies on the Statues",
+  "author": "St. John Chrysostom",
+  "translator": "W. R. W. Stephens",
+  "edition": "1889",
+  "written": "387",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 133877
+ },
+ {
+  "slug": "chrysostom-priesthood",
+  "title": "On the Priesthood",
+  "author": "St. John Chrysostom",
+  "translator": "W. R. W. Stephens",
+  "edition": "1889",
+  "written": "c. 390",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 42538
+ },
+ {
+  "slug": "chrysostom-short-works",
+  "title": "Letters of Consolation and Short Treatises",
+  "author": "St. John Chrysostom",
+  "translator": "W. R. W. Stephens and others",
+  "edition": "1889",
+  "written": "c. 370–407",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 81488
+ },
+ {
+  "slug": "chrysostom-lazarus",
+  "title": "Discourses on the Rich Man and Lazarus",
+  "author": "St. John Chrysostom",
+  "translator": "F. Allen",
+  "edition": "1869",
+  "written": "c. 388",
+  "shelf": "fathers",
+  "series": "",
+  "source": {
+   "name": "Public-domain translation, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 31972
+ },
+ {
+  "slug": "chrysostom-matthew",
+  "title": "Homilies on the Gospel of Matthew",
+  "author": "St. John Chrysostom",
+  "translator": "George Prevost, revised by M. B. Riddle",
+  "edition": "1888",
+  "written": "c. 390",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 442927
+ },
+ {
+  "slug": "chrysostom-john",
+  "title": "Homilies on the Gospel of John",
+  "author": "St. John Chrysostom",
+  "translator": "G. T. Stupart",
+  "edition": "1889",
+  "written": "c. 391",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 292952
+ },
+ {
+  "slug": "chrysostom-romans",
+  "title": "Homilies on Romans",
+  "author": "St. John Chrysostom",
+  "translator": "J. B. Morris and W. H. Simcox",
+  "edition": "1889",
+  "written": "c. 391",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 199053
+ },
+ {
+  "slug": "chrysostom-ephesians",
+  "title": "Homilies on Ephesians",
+  "author": "St. John Chrysostom",
+  "translator": "Gross Alexander (revised)",
+  "edition": "1889",
+  "written": "c. 392–397",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 110818
+ },
+ {
+  "slug": "chrysostom-philippians-colossians",
+  "title": "Homilies on Philippians and Colossians",
+  "author": "St. John Chrysostom",
+  "translator": "John A. Broadus (revised)",
+  "edition": "1889",
+  "written": "c. 392–399",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 125222
+ },
+ {
+  "slug": "chrysostom-hebrews",
+  "title": "Homilies on Hebrews",
+  "author": "St. John Chrysostom",
+  "translator": "T. Keble, revised by F. Gardiner",
+  "edition": "1889",
+  "written": "c. 403",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 139923
+ },
+ {
+  "slug": "chrysostom-timothy-titus",
+  "title": "Homilies on Timothy and Titus",
+  "author": "St. John Chrysostom",
+  "translator": "Philip Schaff (revised)",
+  "edition": "1889",
+  "written": "c. 393–398",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, First Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, First Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 119980
+ },
+ {
+  "slug": "athanasius-life-of-antony",
+  "title": "Life of St. Antony",
+  "author": "St. Athanasius",
+  "translator": "H. Ellershaw",
+  "edition": "1892",
+  "written": "c. 360",
+  "shelf": "lives",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 24024
+ },
+ {
+  "slug": "athanasius-incarnation",
+  "title": "On the Incarnation of the Word",
+  "author": "St. Athanasius",
+  "translator": "Archibald Robertson",
+  "edition": "1892",
+  "written": "c. 318",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 26193
+ },
+ {
+  "slug": "basil-letters",
+  "title": "Letters",
+  "author": "St. Basil the Great",
+  "translator": "Blomfield Jackson",
+  "edition": "1895",
+  "written": "c. 357–378",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 168465
+ },
+ {
+  "slug": "basil-hexaemeron",
+  "title": "The Hexaemeron and On the Spirit",
+  "author": "St. Basil the Great",
+  "translator": "Blomfield Jackson",
+  "edition": "1895",
+  "written": "c. 370–375",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 78641
+ },
+ {
+  "slug": "gregory-nazianzen-orations",
+  "title": "Select Orations",
+  "author": "St. Gregory Nazianzen",
+  "translator": "C. G. Browne and J. E. Swallow",
+  "edition": "1894",
+  "written": "c. 362–383",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 231366
+ },
+ {
+  "slug": "gregory-nyssa-works",
+  "title": "On Virginity; On the Soul and the Resurrection",
+  "author": "St. Gregory of Nyssa",
+  "translator": "W. Moore and H. A. Wilson",
+  "edition": "1893",
+  "written": "c. 371–380",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 57594
+ },
+ {
+  "slug": "gregory-nyssa-macrina",
+  "title": "Life of St. Macrina",
+  "author": "St. Gregory of Nyssa",
+  "translator": "W. K. Lowther Clarke",
+  "edition": "1916",
+  "written": "c. 380",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Public-domain translation, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 11243
+ },
+ {
+  "slug": "ambrose-duties",
+  "title": "On the Duties of the Clergy",
+  "author": "St. Ambrose",
+  "translator": "H. de Romestin",
+  "edition": "1896",
+  "written": "c. 391",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 74235
+ },
+ {
+  "slug": "ambrose-repentance-virgins",
+  "title": "On Repentance, Virgins, Widows and the Mysteries",
+  "author": "St. Ambrose",
+  "translator": "H. de Romestin",
+  "edition": "1896",
+  "written": "c. 377–391",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 66651
+ },
+ {
+  "slug": "ambrose-satyrus",
+  "title": "On the Death of His Brother Satyrus",
+  "author": "St. Ambrose",
+  "translator": "H. de Romestin",
+  "edition": "1896",
+  "written": "c. 378",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 31660
+ },
+ {
+  "slug": "jerome-letters",
+  "title": "Letters",
+  "author": "St. Jerome",
+  "translator": "W. H. Fremantle",
+  "edition": "1893",
+  "written": "c. 370–419",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 319855
+ },
+ {
+  "slug": "jerome-lives",
+  "title": "Lives of Paul the Hermit, Hilarion and Malchus",
+  "author": "St. Jerome",
+  "translator": "W. H. Fremantle",
+  "edition": "1893",
+  "written": "c. 374–391",
+  "shelf": "lives",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 18651
+ },
+ {
+  "slug": "leo-sermons",
+  "title": "Sermons",
+  "author": "St. Leo the Great",
+  "translator": "Charles Lett Feltoe",
+  "edition": "1895",
+  "written": "440–461",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 71299
+ },
+ {
+  "slug": "cyril-catechetical-lectures",
+  "title": "Catechetical Lectures",
+  "author": "St. Cyril of Jerusalem",
+  "translator": "Edwin Hamilton Gifford",
+  "edition": "1894",
+  "written": "c. 350",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 107546
+ },
+ {
+  "slug": "cassian-conferences",
+  "title": "Conferences",
+  "author": "St. John Cassian",
+  "translator": "Edgar C. S. Gibson",
+  "edition": "1894",
+  "written": "c. 426–429",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 200667
+ },
+ {
+  "slug": "cassian-institutes",
+  "title": "The Institutes",
+  "author": "St. John Cassian",
+  "translator": "Edgar C. S. Gibson",
+  "edition": "1894",
+  "written": "c. 420",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 68673
+ },
+ {
+  "slug": "vincent-commonitory",
+  "title": "The Commonitory",
+  "author": "St. Vincent of Lérins",
+  "translator": "C. A. Heurtley",
+  "edition": "1894",
+  "written": "434",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 21060
+ },
+ {
+  "slug": "sulpicius-martin",
+  "title": "Life of St. Martin, Letters and Dialogues",
+  "author": "Sulpicius Severus",
+  "translator": "Alexander Roberts",
+  "edition": "1894",
+  "written": "c. 397–404",
+  "shelf": "lives",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 45119
+ },
+ {
+  "slug": "gregory-pastoral-rule",
+  "title": "The Book of Pastoral Rule",
+  "author": "St. Gregory the Great",
+  "translator": "James Barmby",
+  "edition": "1895",
+  "written": "c. 590",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 65117
+ },
+ {
+  "slug": "gregory-dialogues",
+  "title": "Dialogues",
+  "author": "St. Gregory the Great",
+  "translator": "P. W. (1608), re-edited by Edmund G. Gardner",
+  "edition": "1911",
+  "written": "c. 593",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Public-domain translation, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 82763
+ },
+ {
+  "slug": "ephrem-homilies-hymns",
+  "title": "Homilies and Hymns",
+  "author": "St. Ephrem the Syrian",
+  "translator": "J. B. Morris and A. E. Johnston",
+  "edition": "1898",
+  "written": "c. 350–373",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 55213
+ },
+ {
+  "slug": "damascene-orthodox-faith",
+  "title": "An Exact Exposition of the Orthodox Faith",
+  "author": "St. John Damascene",
+  "translator": "S. D. F. Salmond",
+  "edition": "1899",
+  "written": "c. 743",
+  "shelf": "fathers",
+  "series": "Nicene and Post-Nicene Fathers, Second Series",
+  "source": {
+   "name": "Nicene and Post-Nicene Fathers, Second Series, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 79191
+ },
+ {
+  "slug": "damascene-holy-images",
+  "title": "On Holy Images",
+  "author": "St. John Damascene",
+  "translator": "Mary H. Allies",
+  "edition": "1898",
+  "written": "c. 730",
+  "shelf": "fathers",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 49917",
+   "url": "https://www.gutenberg.org/ebooks/49917"
+  },
+  "words": 36261
+ },
+ {
+  "slug": "clement-corinthians",
+  "title": "First Epistle to the Corinthians",
+  "author": "St. Clement of Rome",
+  "translator": "Alexander Roberts and James Donaldson",
+  "edition": "1885",
+  "written": "c. 96",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 12179
+ },
+ {
+  "slug": "didache",
+  "title": "The Didache: Teaching of the Twelve Apostles",
+  "author": "Apostolic Fathers",
+  "translator": "M. B. Riddle",
+  "edition": "1886",
+  "written": "c. 50–120",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 2997
+ },
+ {
+  "slug": "diognetus",
+  "title": "The Epistle to Diognetus",
+  "author": "Apostolic Fathers",
+  "translator": "Alexander Roberts and James Donaldson",
+  "edition": "1885",
+  "written": "2nd century",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 4135
+ },
+ {
+  "slug": "ignatius-letters",
+  "title": "The Seven Letters",
+  "author": "St. Ignatius of Antioch",
+  "translator": "Alexander Roberts and James Donaldson",
+  "edition": "1885",
+  "written": "c. 107",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 12111
+ },
+ {
+  "slug": "polycarp",
+  "title": "Epistle to the Philippians and Martyrdom",
+  "author": "St. Polycarp",
+  "translator": "Alexander Roberts and James Donaldson",
+  "edition": "1885",
+  "written": "c. 110–156",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 5821
+ },
+ {
+  "slug": "hermas-shepherd",
+  "title": "The Shepherd",
+  "author": "Hermas",
+  "translator": "F. Crombie",
+  "edition": "1885",
+  "written": "c. 140",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 36847
+ },
+ {
+  "slug": "justin-apology",
+  "title": "The First Apology and Martyrdom",
+  "author": "St. Justin Martyr",
+  "translator": "Marcus Dods and George Reith",
+  "edition": "1885",
+  "written": "c. 155",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 21989
+ },
+ {
+  "slug": "irenaeus-against-heresies",
+  "title": "Against Heresies",
+  "author": "St. Irenaeus",
+  "translator": "Alexander Roberts and W. H. Rambaut",
+  "edition": "1885",
+  "written": "c. 180",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 211470
+ },
+ {
+  "slug": "cyprian-treatises",
+  "title": "Treatises",
+  "author": "St. Cyprian",
+  "translator": "Robert Ernest Wallis",
+  "edition": "1886",
+  "written": "c. 248–256",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 75962
+ },
+ {
+  "slug": "cyprian-letters",
+  "title": "Letters",
+  "author": "St. Cyprian",
+  "translator": "Robert Ernest Wallis",
+  "edition": "1886",
+  "written": "c. 246–258",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 113824
+ },
+ {
+  "slug": "tertullian-short-works",
+  "title": "On Prayer, Patience, Repentance and To the Martyrs",
+  "author": "Tertullian",
+  "translator": "S. Thelwall",
+  "edition": "1885",
+  "written": "c. 197–204",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 24445
+ },
+ {
+  "slug": "clement-rich-man",
+  "title": "Who Is the Rich Man That Shall Be Saved?",
+  "author": "Clement of Alexandria",
+  "translator": "William Wilson",
+  "edition": "1885",
+  "written": "c. 203",
+  "shelf": "fathers",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 12146
+ },
+ {
+  "slug": "perpetua-felicity",
+  "title": "The Passion of Saints Perpetua and Felicity",
+  "author": "Acts of the Martyrs",
+  "translator": "Robert Ernest Wallis",
+  "edition": "1885",
+  "written": "c. 203",
+  "shelf": "lives",
+  "series": "Ante-Nicene Fathers",
+  "source": {
+   "name": "Ante-Nicene Fathers, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 5114
+ },
+ {
+  "slug": "palladius-lausiac-history",
+  "title": "The Lausiac History of the Desert Fathers",
+  "author": "Palladius of Galatia",
+  "translator": "W. K. Lowther Clarke",
+  "edition": "1918",
+  "written": "c. 420",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Public-domain translation, via the Historical Christian Faith writings database",
+   "url": "https://github.com/HistoricalChristianFaith/Writings-Database"
+  },
+  "words": 36768
+ },
+ {
+  "slug": "boethius-consolation",
+  "title": "The Consolation of Philosophy",
+  "author": "St. Boethius",
+  "translator": "H. R. James",
+  "edition": "1897",
+  "written": "c. 524",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 14328",
+   "url": "https://www.gutenberg.org/ebooks/14328"
+  },
+  "words": 39815
+ },
+ {
+  "slug": "imitation-of-christ",
+  "title": "The Imitation of Christ (The Following of Christ)",
+  "author": "Thomas à Kempis",
+  "translator": "Bishop Richard Challoner",
+  "edition": "1819",
+  "written": "c. 1420",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 60377",
+   "url": "https://www.gutenberg.org/ebooks/60377"
+  },
+  "words": 60535
+ },
+ {
+  "slug": "catherine-letters",
+  "title": "Letters",
+  "author": "St. Catherine of Siena",
+  "translator": "Vida D. Scudder",
+  "edition": "1905",
+  "written": "c. 1370–1380",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 7403",
+   "url": "https://www.gutenberg.org/ebooks/7403"
+  },
+  "words": 77131
+ },
+ {
+  "slug": "julian-revelations",
+  "title": "Revelations of Divine Love",
+  "author": "Julian of Norwich",
+  "translator": "Grace Warrack",
+  "edition": "1901",
+  "written": "c. 1395",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 52958",
+   "url": "https://www.gutenberg.org/ebooks/52958"
+  },
+  "words": 55311
+ },
+ {
+  "slug": "rolle-perfect-living",
+  "title": "The Form of Perfect Living",
+  "author": "Richard Rolle",
+  "translator": "Geraldine E. Hodgson",
+  "edition": "1910",
+  "written": "c. 1340",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 25856",
+   "url": "https://www.gutenberg.org/ebooks/25856"
+  },
+  "words": 29236
+ },
+ {
+  "slug": "teresa-life",
+  "title": "The Life of St. Teresa, by Herself",
+  "author": "St. Teresa of Ávila",
+  "translator": "David Lewis",
+  "edition": "1904",
+  "written": "1565",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 8120",
+   "url": "https://www.gutenberg.org/ebooks/8120"
+  },
+  "words": 179690
+ },
+ {
+  "slug": "ignatius-autobiography",
+  "title": "The Autobiography",
+  "author": "St. Ignatius of Loyola",
+  "translator": "J. F. X. O’Conor",
+  "edition": "1900",
+  "written": "1553–1555",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 24534",
+   "url": "https://www.gutenberg.org/ebooks/24534"
+  },
+  "words": 18018
+ },
+ {
+  "slug": "aquinas-prayer",
+  "title": "On Prayer and the Contemplative Life",
+  "author": "St. Thomas Aquinas",
+  "translator": "Hugh Pope",
+  "edition": "1914",
+  "written": "c. 1271",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 22295",
+   "url": "https://www.gutenberg.org/ebooks/22295"
+  },
+  "words": 56330
+ },
+ {
+  "slug": "camus-spirit-de-sales",
+  "title": "The Spirit of St. Francis de Sales",
+  "author": "Jean-Pierre Camus",
+  "translator": "J. S.",
+  "edition": "1910",
+  "written": "1641",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 9184",
+   "url": "https://www.gutenberg.org/ebooks/9184"
+  },
+  "words": 131611
+ },
+ {
+  "slug": "chantal-letters",
+  "title": "Selected Letters",
+  "author": "St. Jane Frances de Chantal",
+  "translator": "Sisters of the Visitation, Harrow",
+  "edition": "1918",
+  "written": "1605–1641",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 50592",
+   "url": "https://www.gutenberg.org/ebooks/50592"
+  },
+  "words": 53613
+ },
+ {
+  "slug": "brother-lawrence",
+  "title": "The Practice of the Presence of God",
+  "author": "Brother Lawrence",
+  "translator": "from the French",
+  "edition": "1895",
+  "written": "1692",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 13871",
+   "url": "https://www.gutenberg.org/ebooks/13871"
+  },
+  "words": 10605
+ },
+ {
+  "slug": "caussade-abandonment",
+  "title": "Abandonment to Divine Providence",
+  "author": "Jean-Pierre de Caussade",
+  "translator": "Ella McMahon",
+  "edition": "1887",
+  "written": "c. 1740",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 52057",
+   "url": "https://www.gutenberg.org/ebooks/52057"
+  },
+  "words": 28370
+ },
+ {
+  "slug": "liguori-glories-of-mary",
+  "title": "The Glories of Mary",
+  "author": "St. Alphonsus Liguori",
+  "translator": "from the Italian",
+  "edition": "1852",
+  "written": "1750",
+  "shelf": "mary",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 72411",
+   "url": "https://www.gutenberg.org/ebooks/72411"
+  },
+  "words": 173589
+ },
+ {
+  "slug": "quadrupani-light-and-peace",
+  "title": "Light and Peace",
+  "author": "Carlo Giuseppe Quadrupani",
+  "translator": "from the French",
+  "edition": "1898",
+  "written": "1795",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 38355",
+   "url": "https://www.gutenberg.org/ebooks/38355"
+  },
+  "words": 35253
+ },
+ {
+  "slug": "emmerich-dolorous-passion",
+  "title": "The Dolorous Passion of Our Lord Jesus Christ",
+  "author": "Bl. Anne Catherine Emmerich",
+  "translator": "from the German",
+  "edition": "1904",
+  "written": "1833",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 10866",
+   "url": "https://www.gutenberg.org/ebooks/10866"
+  },
+  "words": 100058
+ },
+ {
+  "slug": "therese-story-of-a-soul",
+  "title": "The Story of a Soul",
+  "author": "St. Thérèse of Lisieux",
+  "translator": "Thomas N. Taylor",
+  "edition": "1912",
+  "written": "1895–1897",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 16772",
+   "url": "https://www.gutenberg.org/ebooks/16772"
+  },
+  "words": 98283
+ },
+ {
+  "slug": "hammer-thoughts-saints",
+  "title": "Thoughts and Counsels of the Saints for Every Day",
+  "author": "Various saints",
+  "translator": "Bonaventure Hammer",
+  "edition": "1900",
+  "written": "",
+  "shelf": "saints",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 33649",
+   "url": "https://www.gutenberg.org/ebooks/33649"
+  },
+  "words": 9351
+ },
+ {
+  "slug": "gilli-month-of-mary",
+  "title": "The Month of Mary, in the Spirit of St. Francis de Sales",
+  "author": "Gaspar Gilli",
+  "translator": "a Sister of the Institute of Charity",
+  "edition": "1890",
+  "written": "",
+  "shelf": "mary",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 48887",
+   "url": "https://www.gutenberg.org/ebooks/48887"
+  },
+  "words": 55726
+ },
+ {
+  "slug": "newman-sermons-7",
+  "title": "Parochial and Plain Sermons, Vol. VII",
+  "author": "St. John Henry Newman",
+  "translator": "",
+  "edition": "1891",
+  "written": "1842",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 24256",
+   "url": "https://www.gutenberg.org/ebooks/24256"
+  },
+  "words": 64743
+ },
+ {
+  "slug": "newman-sermons-8",
+  "title": "Parochial and Plain Sermons, Vol. VIII",
+  "author": "St. John Henry Newman",
+  "translator": "",
+  "edition": "1891",
+  "written": "1843",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 24284",
+   "url": "https://www.gutenberg.org/ebooks/24284"
+  },
+  "words": 67761
+ },
+ {
+  "slug": "newman-gerontius",
+  "title": "The Dream of Gerontius",
+  "author": "St. John Henry Newman",
+  "translator": "",
+  "edition": "1909",
+  "written": "1865",
+  "shelf": "classics",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 48927",
+   "url": "https://www.gutenberg.org/ebooks/48927"
+  },
+  "words": 5508
+ },
+ {
+  "slug": "butler-lives-1",
+  "title": "Lives of the Saints: January to March",
+  "author": "Alban Butler",
+  "translator": "",
+  "edition": "1864",
+  "written": "1756–1759",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 20450",
+   "url": "https://www.gutenberg.org/ebooks/20450"
+  },
+  "words": 381113
+ },
+ {
+  "slug": "butler-lives-7",
+  "title": "Lives of the Saints: July",
+  "author": "Alban Butler",
+  "translator": "",
+  "edition": "1864",
+  "written": "1756–1759",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 49604",
+   "url": "https://www.gutenberg.org/ebooks/49604"
+  },
+  "words": 145693
+ },
+ {
+  "slug": "bede-history",
+  "title": "Ecclesiastical History of England",
+  "author": "St. Bede the Venerable",
+  "translator": "A. M. Sellar",
+  "edition": "1907",
+  "written": "731",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 38326",
+   "url": "https://www.gutenberg.org/ebooks/38326"
+  },
+  "words": 113405
+ },
+ {
+  "slug": "life-of-francis",
+  "title": "The Life and Legends of St. Francis of Assisi",
+  "author": "Candide Chalippe",
+  "translator": "revised by Hilarion Duerk",
+  "edition": "1917",
+  "written": "1727",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 6367",
+   "url": "https://www.gutenberg.org/ebooks/6367"
+  },
+  "words": 152568
+ },
+ {
+  "slug": "life-of-frances-of-rome",
+  "title": "The Life of St. Frances of Rome",
+  "author": "Lady Georgiana Fullerton",
+  "translator": "",
+  "edition": "1855",
+  "written": "1855",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 8495",
+   "url": "https://www.gutenberg.org/ebooks/8495"
+  },
+  "words": 70380
+ },
+ {
+  "slug": "life-of-rita",
+  "title": "Life of St. Rita of Cascia",
+  "author": "Richard Connolly",
+  "translator": "",
+  "edition": "1903",
+  "written": "1903",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 52481",
+   "url": "https://www.gutenberg.org/ebooks/52481"
+  },
+  "words": 54265
+ },
+ {
+  "slug": "life-of-columba",
+  "title": "The Life of St. Columba",
+  "author": "Anonymous",
+  "translator": "",
+  "edition": "19th century",
+  "written": "19th century",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 38682",
+   "url": "https://www.gutenberg.org/ebooks/38682"
+  },
+  "words": 7324
+ },
+ {
+  "slug": "life-of-bridget",
+  "title": "The Life of St. Bridget",
+  "author": "Anonymous",
+  "translator": "",
+  "edition": "19th century",
+  "written": "19th century",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 38613",
+   "url": "https://www.gutenberg.org/ebooks/38613"
+  },
+  "words": 2475
+ },
+ {
+  "slug": "life-of-campion",
+  "title": "Blessed Edmund Campion",
+  "author": "Louise Imogen Guiney",
+  "translator": "",
+  "edition": "1908",
+  "written": "1908",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 52731",
+   "url": "https://www.gutenberg.org/ebooks/52731"
+  },
+  "words": 31598
+ },
+ {
+  "slug": "life-of-ignatius-spencer",
+  "title": "Life of Father Ignatius of St. Paul, Passionist",
+  "author": "Fr. Pius a Spiritu Sancto",
+  "translator": "",
+  "edition": "1866",
+  "written": "1866",
+  "shelf": "lives",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 51370",
+   "url": "https://www.gutenberg.org/ebooks/51370"
+  },
+  "words": 187726
+ },
+ {
+  "slug": "five-minute-sermons-1",
+  "title": "Five-Minute Sermons, Vol. I",
+  "author": "The Paulist Fathers",
+  "translator": "",
+  "edition": "1879",
+  "written": "1879",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 60107",
+   "url": "https://www.gutenberg.org/ebooks/60107"
+  },
+  "words": 133397
+ },
+ {
+  "slug": "five-minute-sermons-2",
+  "title": "Five-Minute Sermons, Vol. II",
+  "author": "The Paulist Fathers",
+  "translator": "",
+  "edition": "1886",
+  "written": "1886",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 60267",
+   "url": "https://www.gutenberg.org/ebooks/60267"
+  },
+  "words": 136498
+ },
+ {
+  "slug": "paulist-sermons",
+  "title": "Sermons, Vol. VI",
+  "author": "The Paulist Fathers",
+  "translator": "",
+  "edition": "1871",
+  "written": "1871",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 59991",
+   "url": "https://www.gutenberg.org/ebooks/59991"
+  },
+  "words": 73401
+ },
+ {
+  "slug": "baker-sermons",
+  "title": "Sermons",
+  "author": "Fr. Francis A. Baker",
+  "translator": "",
+  "edition": "1867",
+  "written": "1865",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 58812",
+   "url": "https://www.gutenberg.org/ebooks/58812"
+  },
+  "words": 105802
+ },
+ {
+  "slug": "gibbons-faith-of-our-fathers",
+  "title": "The Faith of Our Fathers",
+  "author": "James Cardinal Gibbons",
+  "translator": "",
+  "edition": "1917",
+  "written": "1876",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 27435",
+   "url": "https://www.gutenberg.org/ebooks/27435"
+  },
+  "words": 112608
+ },
+ {
+  "slug": "stapleton-catholic-morals",
+  "title": "Explanation of Catholic Morals",
+  "author": "John H. Stapleton",
+  "translator": "",
+  "edition": "1904",
+  "written": "1904",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 18438",
+   "url": "https://www.gutenberg.org/ebooks/18438"
+  },
+  "words": 95120
+ },
+ {
+  "slug": "kinkead-baltimore-catechism",
+  "title": "An Explanation of the Baltimore Catechism",
+  "author": "Thomas L. Kinkead",
+  "translator": "",
+  "edition": "1891",
+  "written": "1891",
+  "shelf": "sermons",
+  "series": "",
+  "source": {
+   "name": "Project Gutenberg, eBook 14554",
+   "url": "https://www.gutenberg.org/ebooks/14554"
+  },
+  "words": 127273
+ }
+]
