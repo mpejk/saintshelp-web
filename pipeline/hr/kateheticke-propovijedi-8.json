@@ -4110,6 +4110,10 @@
    "svetkovanja"
   ],
   [
+   "\\bDaj name.",
+   "Daj nam«."
+  ],
+  [
    "Prvi po- ?zvanici su židovi.*?spasenje našli\\. ?",
    " […] "
   ],
@@ -4144,6 +4148,206 @@
   [
    "»[,.](?=\\w)",
    "»"
+  ],
+  [
+   "\\bsadržana diljka\\b",
+   "sadržana biljka"
+  ],
+  [
+   "\\bljuobavi\\b",
+   "ljubavi"
+  ],
+  [
+   "\\b1\\.0 četvrtu\\b",
+   "O četvrtu"
+  ],
+  [
+   "\\bi\\. Mi Boga\\b",
+   "1. Mi Boga"
+  ],
+  [
+   "\\btako: nas štiti",
+   "tako nas štiti"
+  ],
+  [
+   "\\bprama: tome",
+   "prama tome"
+  ],
+  [
+   "^, (?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bih i d\\. Ham\\b",
+   "ih i t. d. Ham"
+  ],
+  [
+   "-——",
+   "—"
+  ],
+  [
+   "\\bsnu istinu\\b",
+   "su u istinu"
+  ],
+  [
+   "\\bbit čemu oprošteni",
+   "bit će mu oprošteni"
+  ],
+  [
+   "\\bmeka čovjek ne rastavlja",
+   "neka čovjek ne rastavlja"
+  ],
+  [
+   "\\bda-grijehe\\b",
+   "da grijehe"
+  ],
+  [
+   "\\bMat\\. Io,",
+   "Mat. 10,"
+  ],
+  [
+   "(?<=[ (])I(?=\\d\\b)",
+   "1"
+  ],
+  [
+   "^\\.(?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bpred\\. sudište",
+   "pred sudište"
+  ],
+  [
+   "\\bpreko\\. Labe",
+   "preko Labe"
+  ],
+  [
+   "\\bmora-'iznajprije",
+   "mora iznajprije"
+  ],
+  [
+   "\\bobje trane\\b",
+   "obje strane"
+  ],
+  [
+   "\\bčistija; tuko\\b",
+   "čistija; tako"
+  ],
+  [
+   "\\bna udica;",
+   "na udicu;"
+  ],
+  [
+   "\\b([Gg]od)\\. 1\\.0(?=\\d\\d\\b)",
+   "\\1. 10"
+  ],
+  [
+   "(?<= )\\.(?=Što je dakle Bog)",
+   ""
+  ],
+  [
+   "\\bi Potpuni, a\\b",
+   "i potpuni, a"
+  ],
+  [
+   "\\bZidov(?=(?:i|a|ima)\\b)(?!i grada|i i oruž)",
+   "Židov"
+  ],
+  [
+   "\\bSto:? lica\\b",
+   "Stolica"
+  ],
+  [
+   "\\bToje\\b",
+   "To je"
+  ],
+  [
+   "\\bštoje\\b",
+   "što je"
+  ],
+  [
+   "^r\\. (?=[A-ZČĆŽŠĐ])",
+   "1. "
+  ],
+  [
+   "^HI\\. ",
+   "III. "
+  ],
+  [
+   "\\bIL (?=Crkv)",
+   "II. "
+  ],
+  [
+   "\\bZen(?=[aeiou]\\b)",
+   "Žen"
+  ],
+  [
+   "\\bCist(?=[aeio]\\b|oć)",
+   "Čist"
+  ],
+  [
+   "\\bSehiller",
+   "Schiller"
+  ],
+  [
+   "\\(Lik\\. ",
+   "(Lk. "
+  ],
+  [
+   "\\bgod\\. 1\\.0(?=\\d\\d\\b)",
+   "god. 10"
+  ],
+  [
+   "\\bjer\\. je\\b",
+   "jer je"
+  ],
+  [
+   "(?<=[.!?)] )i: (?=[A-ZČĆŽŠĐ])",
+   ""
+  ],
+  [
+   "\\b(on|ona|oni): (?=ne \\w)",
+   "\\1 "
+  ],
+  [
+   ", A Tko\\b",
+   ". Tko"
+  ],
+  [
+   "\\bbo gubi\\b",
+   "gubi"
+  ],
+  [
+   "\\bs» (?=za)",
+   "se "
+  ],
+  [
+   "\\bjer\\. (?=[a-zčćžšđ])",
+   "jer "
+  ],
+  [
+   "\\bime ime\\b",
+   "ime"
+  ],
+  [
+   "\\b(do|mu|du|izra|pred|za|po|pro|prizna|oko|drvo|milo|dužno|osta)- (puštate|brom|stinja|stima|vladalo|hovne|mete|voditi|vati|vima|djelju|sipanom)\\b",
+   "\\1\\2"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{3})- (?=(?:dana|bez|puta|nikada|svijeća|opet|jakost|Božansko|tijela|ustanovljena|strogo|propuste|djece|sakupljeni|iskusne|Crkva|Bog)\\b)",
+   " "
+  ],
+  [
+   "(?<=\\d)- dana",
+   " dana"
+  ],
+  [
+   " i- ",
+   " i "
+  ],
+  [
+   "\\bzakrilji- vali",
+   "zakriljivali"
   ],
   [
    "\\b([Tt]a|[Dd]a|[Nn]a|[Zz]a)i\\b(?= )",
@@ -4794,7 +4998,7 @@
    " […] "
   ],
   [
-   "2\\. Ispovijed napokon mor.{582}povijeda i ispovijednik\\.",
+   "2\\. Ispovijed napokon mor.{581}povijeda i ispovijednik\\.",
    " […] "
   ],
   [
@@ -5378,6 +5582,10 @@
    " […] "
   ],
   [
+   "Po križu je Katehetičke propovijedi VIHI\\.",
+   " […] "
+  ],
+  [
    "U tom slučaju mogu i smi.{132}ivenu vlast nad gjavlom\\.",
    " […] "
   ],
@@ -5394,19 +5602,7 @@
    " […] "
   ],
   [
-   "Mješaju se u našu radost.{148} zločinca u dubinu duše\\.",
-   " […] "
-  ],
-  [
-   "Svi važni momenti osobit.{827}P ga Po\\. pjesmama slave\\.",
-   " […] "
-  ],
-  [
-   "Molitva s tim mazanjem r.{494}ao crkvi nešto darovati\\.",
-   " […] "
-  ],
-  [
-   "Svakako pak vjenemo, da .{223} istu se upotrebljavaju\\.",
+   "Mješaju se u našu radost.{2176} istu se upotrebljavaju\\.",
    " […] "
   ],
   [

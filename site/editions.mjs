@@ -8,7 +8,8 @@ export const EDITIONS = {
   },
   hr: {
     lang: "hr", dir: "hr/", texts: "library/hr/texts", catalog: "library/hr/catalog.json", data: "data/hr", themes: "site/themes.hr.json", answers: "site/answers.hr.json", days: "library/hr/days.txt",
-    epigraph: null, first: ["nasljeduj-hrista"],
+    epigraph: ["sveto-pismo-stari-zavjet-skaric", "Tobija", 4, 19, "Pitaj svedjer svita u mudroga."],
+    first: ["nasljeduj-hrista", "filotea", "povijest-jedne-duse", "duhovni-boj", "marijino-cvijece", "pucki-katekizam-2"],
   },
 };
 export const edition = (lang = process.env.EDITION || "en") => EDITIONS[lang];

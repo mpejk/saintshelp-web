@@ -1,0 +1,4069 @@
+{
+ "title": "Život katoličke crkve",
+ "author": "Leonard Goffiné",
+ "dates": "1648. – 1719.",
+ "about": "Njemački premonstratenac, župnik i pisac nabožnih knjiga",
+ "translator": "Zbor duhovne mladeži zagrebačke",
+ "edition": "Treće izdanje, Zagreb, Dionička tiskara, 1899. (prvo izdanje 1857.; bez predgovora i lauretanskih litanija s molitvama iza njih)",
+ "written": "1690.",
+ "shelf": "sermons",
+ "order": 51,
+ "ia": "zivot_katolicke_crkve_za_mladez_i_odrasle_1899-leonard_goffine",
+ "evidence": "Život katoličke crkve. Poučna i molitvena knjižica za mladež i odrasle. Prema O. Leonardu Goffiné-u priredio i izdao Zbor duhovne mladeži zagrebačke. Treće izdanje. S odobrenjem duhovnog glavarstva. 1899. Dionička tiskara u Zagrebu.",
+ "rights": "Leonard Goffiné † 1719.; priredio Zbor duhovne mladeži zagrebačke (skupno, imena nisu navedena); tiskano 1899.",
+ "start": "^• Uvod",
+ "stop": "^• Litanije lauretanske",
+ "heads": [
+  [
+   1,
+   "^• "
+  ],
+  [
+   2,
+   "^•• "
+  ]
+ ],
+ "titled": false,
+ "notes": "^zzzz",
+ "run": "^\\W*[A-Za-z]{0,2}\\W*\\d{0,3}\\W*$|^.{0,6}[—=-] ?.{1,5} ?[—=-].{0,3}$",
+ "text": [
+  [
+   "^Uvod\\.$",
+   "\n\n• Uvod\n\n"
+  ],
+  [
+   "^Što znamenuje erkvena godina\\?$",
+   "\n\n•• Što znamenuje crkvena godina?\n\n"
+  ],
+  [
+   "^Kako se dijeli crkvena godina\\?$",
+   "\n\n•• Kako se dijeli crkvena godina?\n\n"
+  ],
+  [
+   "^Što je io nedjelja\\?$",
+   "\n\n•• Što je to nedjelja?\n\n"
+  ],
+  [
+   "^Zašto je nedjelja Bogu posvećena \\?$",
+   "\n\n•• Zašto je nedjelja Bogu posvećena?\n\n"
+  ],
+  [
+   "^Kako treba da po nedjeljama Bogu služimo i za spas\\n+se brinemo \\?$",
+   "\n\n•• Kako treba da po nedjeljama Bogu služimo i za spas se brinemo?\n\n"
+  ],
+  [
+   "^Što su to djelatni dani\\?$",
+   "\n\n•• Što su to djelatni dani?\n\n"
+  ],
+  [
+   "^Što su to sveikovine \\?$",
+   "\n\n•• Što su to svetkovine?\n\n"
+  ],
+  [
+   "^Imade li crkva pravo naregjivati svetkovine \\?$",
+   "\n\n•• Imade li crkva pravo naregjivati svetkovine?\n\n"
+  ],
+  [
+   "^Kako se imadu slaviti svetkovine \\?$",
+   "\n\n•• Kako se imadu slaviti svetkovine?\n\n"
+  ],
+  [
+   "^Što su to posni dani\\?$",
+   "\n\n•• Što su to posni dani?\n\n"
+  ],
+  [
+   "^Zašto: crkva nalaže postiti \\?$",
+   "\n\n•• Zašto crkva nalaže postiti?\n\n"
+  ],
+  [
+   "^Koji su zapovijedani postovi \\?$",
+   "\n\n•• Koji su zapovijedani postovi?\n\n"
+  ],
+  [
+   "^Zašto obdržavamo korizmeni post\\?$",
+   "\n\n•• Zašto obdržavamo korizmeni post?\n\n"
+  ],
+  [
+   "^Što je to adventski post\\?$",
+   "\n\n•• Što je to adventski post?\n\n"
+  ],
+  [
+   "^Što su to kvatrni postovi\\?$",
+   "\n\n•• Što su to kvatrni postovi?\n\n"
+  ],
+  [
+   "^Zašto crkva brani petkom i subotom mrsiti\\?$",
+   "\n\n•• Zašto crkva brani petkom i subotom mrsiti?\n\n"
+  ],
+  [
+   "^Tko je dužan postiti\\?$",
+   "\n\n•• Tko je dužan postiti?\n\n"
+  ],
+  [
+   "^Čim griješimo proti postu\\?$",
+   "\n\n•• Čim griješimo proti postu?\n\n"
+  ],
+  [
+   "^Sveto došašće \\(advennt\\)\\.$",
+   "\n\n• Sveto došašće (advenat)\n\n"
+  ],
+  [
+   "^Što je advenat i zašto je naregjen\\?$",
+   "\n\n•• Što je advenat i zašto je naregjen?\n\n"
+  ],
+  [
+   "^Zašto bijaše potrebit Spasitelj \\?$",
+   "\n\n•• Zašto bijaše potrebit Spasitelj?\n\n"
+  ],
+  [
+   "^Kad je Spasitelj došao na svijet\\?$",
+   "\n\n•• Kad je Spasitelj došao na svijet?\n\n"
+  ],
+  [
+   "^Bjehu li krjepostni po Spasitelju izbavljeni prije nego\\n+što je došao na svijet\\?$",
+   "\n\n•• Bjehu li krjepostni po Spasitelju izbavljeni prije nego što je došao na svijet?\n\n"
+  ],
+  [
+   "^Kako sveikuje crkva došašće\\?$",
+   "\n\n•• Kako svetkuje crkva došašće?\n\n"
+  ],
+  [
+   "^— 12 —\\n+Prva nedjelja ađventa\\.$",
+   "\n\n• Prva nedjelja adventa\n\n"
+  ],
+  [
+   "^livangjelje po se\\. Duki u pogl\\. 21\\.\\n+retku 23—33\\.$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 21, 23—33\n\n"
+  ],
+  [
+   "^Zašto se danas čita evangjelje o posljednjem sudu \\?$",
+   "\n\n•• Zašto se danas čita evangjelje o posljednjem sudu?\n\n"
+  ],
+  [
+   "^Koji će znaci biti pred posljednjim sudom \\?$",
+   "\n\n•• Koji će znaci biti pred posljednjim sudom?\n\n"
+  ],
+  [
+   "^Zašto če se sve to zbiti\\?$",
+   "\n\n•• Zašto će se sve to zbiti?\n\n"
+  ],
+  [
+   "^Zašto nam Isus ipak zapovijeda, da dignemo glave,\\n+jer nam je blizu spasenje\\?$",
+   "\n\n•• Zašto nam Isus ipak zapovijeda, da dignemo glave, jer nam je blizu spasenje?\n\n"
+  ],
+  [
+   "^Kako će početi posljednji sud\\?$",
+   "\n\n•• Kako će početi posljednji sud?\n\n"
+  ],
+  [
+   "^Kako će sam sud bivati\\?$",
+   "\n\n•• Kako će sam sud bivati?\n\n"
+  ],
+  [
+   "^Zašto će Bog činiti općeniti sud \\?$",
+   "\n\n•• Zašto će Bog činiti općeniti sud?\n\n"
+  ],
+  [
+   "^Kad će biti posljednji sud\\?$",
+   "\n\n•• Kad će biti posljednji sud?\n\n"
+  ],
+  [
+   "^Molitva\\.$",
+   "\n\n•• Molitva\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Druga nedjelja adventa\\.$",
+   "\n\n• Druga nedjelja adventa\n\n"
+  ],
+  [
+   "^Fivangjelje po se\\. Mateju, pogl\\. 11, 2—10\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 11, 2—10\n\n"
+  ],
+  [
+   "^Zašto je bio Ivan utamničen\\?$",
+   "\n\n•• Zašto je bio Ivan utamničen?\n\n"
+  ],
+  [
+   "^Zašto odasla Ivan svoje učenike k Isusu\\?$",
+   "\n\n•• Zašto odasla Ivan svoje učenike k Isusu?\n\n"
+  ],
+  [
+   "^Zašto veli Isus Ivanovim učenicima : Idite i recite\\n+Ivanu: Slijepi vide i t\\. d\\.\\?$",
+   "\n\n•• Zašto veli Isus Ivanovim učenicima: Idite i recite Ivanu: Slijepi vide i t. d\n\n"
+  ],
+  [
+   "^Zašto dodaje Spasitelj: Blago onome, koji se ne\\n+sablazni o mene \\?$",
+   "\n\n•• Zašto dodaje Spasitelj: Blago onome, koji se ne sablazni o mene?\n\n"
+  ],
+  [
+   "^Zašto pita Isus: Što ste izašli i t\\. d\\.\\?$",
+   "\n\n•• Zašto pita Isus: Što ste izašli i t. d\n\n"
+  ],
+  [
+   "^Zašto veli Isus, da je ivan više nego prorok\\?$",
+   "\n\n•• Zašto veli Isus, da je Ivan više nego prorok?\n\n"
+  ],
+  [
+   "^Zašto se zove Ivan ,,angjeo“\\?$",
+   "\n\n•• Zašto se zove Ivan ,,angjeo“?\n\n"
+  ],
+  [
+   "^Kako je Ivan Isukrstu pripravic put\\?$",
+   "\n\n•• Kako je Ivan Isukrstu pripravio put?\n\n"
+  ],
+  [
+   "^pa\\n+Blagdan bezgrješnoga začeća\\n+bl\\. Djevice Marije\\.$",
+   "\n\n• Blagdan bezgrješnoga začeća bl. Djevice Marije\n\n"
+  ],
+  [
+   "^Pa je li taka nauka i vjerski članak \\?$",
+   "\n\n•• Pa je li taka nauka i vjerski članak?\n\n"
+  ],
+  [
+   "^Što znamenuje taj vjerski članak\\?$",
+   "\n\n•• Što znamenuje taj vjerski članak?\n\n"
+  ],
+  [
+   "^Je li ta nauka nova\\?$",
+   "\n\n•• Je li ta nauka nova?\n\n"
+  ],
+  [
+   "^Kako postade ta nauka općenit i obvezatan članak\\n+vjere\\?$",
+   "\n\n•• Kako postade ta nauka općenit i obvezatan članak vjere?\n\n"
+  ],
+  [
+   "^Zašto je ta istina u naše doba proglašena člankom\\n+vjere \\?$",
+   "\n\n•• Zašto je ta istina u naše doba proglašena člankom vjere?\n\n"
+  ],
+  [
+   "^Sto se učimo iz tajne bezgrješnog začeća Marijina\\?$",
+   "\n\n•• Što se učimo iz tajne bezgrješnog začeća Marijina?\n\n"
+  ],
+  [
+   "^Fvangjelje po sv\\. Luki, pogl\\. 1, 26$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 1, 26\n\n"
+  ],
+  [
+   "^Što se učimo iz tog evangjelja \\?$",
+   "\n\n•• Što se učimo iz tog evangjelja?\n\n"
+  ],
+  [
+   "^Treća nedjelja adventa\\.$",
+   "\n\n• Treća nedjelja adventa\n\n"
+  ],
+  [
+   "^Erangjelje po sr\\. Ivanu 1, 19—28\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 1, 19—28\n\n"
+  ],
+  [
+   "^Zašto su ga pitali, da li je Ilija \\?$",
+   "\n\n•• Zašto su ga pitali, da li je Ilija?\n\n"
+  ],
+  [
+   "^Zašto pitahu: lesi li prorok\\?$",
+   "\n\n•• Zašto pitahu: Jesi li prorok?\n\n"
+  ],
+  [
+   "^Što znači: Ja sam glas onoga, što vapije u pustinji\\?$",
+   "\n\n•• Što znači: Ja sam glas onoga, što vapije u pustinji?\n\n"
+  ],
+  [
+   "^Što je bio i što je djelovao krst Ivanov\\?$",
+   "\n\n•• Što je bio i što je djelovao krst Ivanov?\n\n"
+  ],
+  [
+   "^Kakove nam spasonosne opomene pruža ovo\\n+evangjelje \\?$",
+   "\n\n•• Kakove nam spasonosne opomene pruža ovo evangjelje?\n\n"
+  ],
+  [
+   "^Četvrta nedjelja adventa\\.$",
+   "\n\n• Četvrta nedjelja adventa\n\n"
+  ],
+  [
+   "^Erangjelje sv\\. Luke u poglavlju 5\\.\\n+retku 1—6\\.$",
+   "\n\n•• Evangjelje po sv. Luki u poglavlju 5\n\n"
+  ],
+  [
+   "^Zašto se tako potanko opisuje godina, u kojoj poče\\n+ivan propovijedati\\?$",
+   "\n\n•• Zašto se tako potanko opisuje godina, u kojoj poče Ivan propovijedati?\n\n"
+  ],
+  [
+   "^Što znači: Govoraše Bog ivanu\\?$",
+   "\n\n•• Što znači: Govoraše Bog ivanu?\n\n"
+  ],
+  [
+   "^Sto se učimo odatle\\?$",
+   "\n\n•• Što se učimo odatle?\n\n"
+  ],
+  [
+   "^Što znači: Sve doline neka se popune \\?$",
+   "\n\n•• Što znači: Sve doline neka se popune?\n\n"
+  ],
+  [
+   "^Što su brda i brežuljci, koje imademo sniziti \\?$",
+   "\n\n•• Što su brda i brežuljci, koje imademo sniziti?\n\n"
+  ],
+  [
+   "^Što znači: Krivo se neka ispravi\\?$",
+   "\n\n•• Što znači: Krivo se neka ispravi?\n\n"
+  ],
+  [
+   "^Što znači: Hrapavi putevi neka se uglade\\?$",
+   "\n\n•• Što znači: Hrapavi putevi neka se uglade?\n\n"
+  ],
+  [
+   "^Zašto se taj blagdan iako svečano slavi\\?$",
+   "\n\n•• Zašto se taj blagdan iako svečano slavi?\n\n"
+  ],
+  [
+   "^Zašto se danas tri sv\\. mise služe\\?$",
+   "\n\n•• Zašto se danas tri sv. mise služe?\n\n"
+  ],
+  [
+   "^Zašto se prva sv\\. misa već oko ponoći služi \\?$",
+   "\n\n•• Zašto se prva sv. misa već oko ponoći služi?\n\n"
+  ],
+  [
+   "^Na Božić ili rogjenje Gospoda našega\\n+\\.\\n+Isusa Krista\\.$",
+   "\n\n• Na Božić ili rogjenje Gospoda našega Isusa Krista\n\n"
+  ],
+  [
+   "^Što nas uče razne okolnosti, koje su ovdje o Isusovu\\n+porodu nacrtane \\?$",
+   "\n\n•• Što nas uče razne okolnosti, koje su ovdje o Isusovu porodu nacrtane?\n\n"
+  ],
+  [
+   "^Zašto se zove Isus prvorogjeni sin Marijin\\?$",
+   "\n\n•• Zašto se zove Isus prvorogjeni sin Marijin?\n\n"
+  ],
+  [
+   "^Zašto se je Spasitelj tako siromašno u štalici rodio \\?$",
+   "\n\n•• Zašto se je Spasitelj tako siromašno u štalici rodio?\n\n"
+  ],
+  [
+   "^Zašto je bio porod Isusov najprije pastirima, a ne\\n+Irudu kralju javljen\\? \\.$",
+   "\n\n•• Zašto je bio porod Isusov najprije pastirima, a ne Irudu kralju javljen?\n\n"
+  ],
+  [
+   "^Zašto su pjevali angjeli: ,,Slava Bogu na visini\\?“$",
+   "\n\n•• Zašto su pjevali angjeli: ,,Slava Bogu na visini?\n\n"
+  ],
+  [
+   "^Zašto pjevahu: ,,Mir ljudima na zemlji\\?“$",
+   "\n\n•• Zašto pjevahu: ,,Mir ljudima na zemlji?\n\n"
+  ],
+  [
+   "^A zašto su nrimetnuli: ,,Ljudima dobre volje \\?“$",
+   "\n\n•• A zašto su primetnuli: ,,Ljudima dobre volje?\n\n"
+  ],
+  [
+   "^Što nas uče pobožni pastiri\\?$",
+   "\n\n•• Što nas uče pobožni pastiri?\n\n"
+  ],
+  [
+   "^Što učiniše pastiri, kad su malahnoga Isusa vidjeti \\?$",
+   "\n\n•• Što učiniše pastiri, kad su malahnoga Isusa vidjeti?\n\n"
+  ],
+  [
+   "^Jesu li pastiri zamučali, kad su Spasiteija vidjeli \\?$",
+   "\n\n•• Jesu li pastiri zamučali, kad su Spasiteija vidjeli?\n\n"
+  ],
+  [
+   "^Što se možemo naučiti od Marije\\?$",
+   "\n\n•• Što se možemo naučiti od Marije?\n\n"
+  ],
+  [
+   "^Frangjelje po sr\\. Ivanu, pogb\\. 1\\. 1—14\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu, pogl. 1, 1—14\n\n"
+  ],
+  [
+   "^Što razumijeva sv\\. Ivan pod imenom: Riječ \\?$",
+   "\n\n•• Što razumijeva sv. Ivan pod imenom: Riječ?\n\n"
+  ],
+  [
+   "^Sto će reči: U početak hkijaše Riječ, i Riječ bijaše \\.\\n+kod Boga\\?$",
+   "\n\n•• Što će reči: U početak bijaše Riječ, i Riječ bijaše . kod Boga?\n\n"
+  ],
+  [
+   "^Kako bijaše u Njemu život\\?$",
+   "\n\n•• Kako bijaše u Njemu život?\n\n"
+  ],
+  [
+   "^Zašto se zove taj život svjetlom ljudi\\?$",
+   "\n\n•• Zašto se zove taj život svjetlom ljudi?\n\n"
+  ],
+  [
+   "^Što će reći: U svoje dogje, a njegovi ga ne primiše\\?$",
+   "\n\n•• Što će reći: U svoje dogje, a njegovi ga ne primiše?\n\n"
+  ],
+  [
+   "^Što će reći: Riječ postade tijelo \\?$",
+   "\n\n•• Što će reći: Riječ postade tijelo?\n\n"
+  ],
+  [
+   "^Svetkovina sv\\. Stjepana prvo\\-\\n+mučenika\\.$",
+   "\n\n• Svetkovina sv. Stjepana prvomučenika\n\n"
+  ],
+  [
+   "^Što nas uči život sv\\. Stjepana \\?$",
+   "\n\n•• Što nas uči život sv. Stjepana?\n\n"
+  ],
+  [
+   "^dlivangjelje po sv\\. Mateju, pogl\\. 23, 34—3\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 23\n\n"
+  ],
+  [
+   "^Tko su to proroci\\?$",
+   "\n\n•• Tko su to proroci?\n\n"
+  ],
+  [
+   "^Sto znači: Da dodje na vas sva pravedna krv \\?$",
+   "\n\n•• Što znači: Da dodje na vas sva pravedna krv?\n\n"
+  ],
+  [
+   "^Zašio se Spasitelj isporegjuje s kokoši \\?$",
+   "\n\n•• Zašto se Spasitelj isporegjuje s kokoši?\n\n"
+  ],
+  [
+   "^Tko ubija još i sada proroke i propovjednike \\?$",
+   "\n\n•• Tko ubija još i sada proroke i propovjednike?\n\n"
+  ],
+  [
+   "^Što znači pusta kuća\\?$",
+   "\n\n•• Što znači pusta kuća?\n\n"
+  ],
+  [
+   "^zadobimo\\. Amen\\.\\n+Svetkovina sv\\. Ivana apostola i\\n+blagovjesnika\\.$",
+   "\n\n• Svetkovina sv. Ivana apostola i blagovjesnika\n\n"
+  ],
+  [
+   "^Što nam kazuje povjesnica o sv\\. ivanu\\?$",
+   "\n\n•• Što nam kazuje povjesnica o sv. ivanu?\n\n"
+  ],
+  [
+   "^Zašto se ivan obično zove učenikom ljubavi \\?$",
+   "\n\n•• Zašto se Ivan obično zove učenikom ljubavi?\n\n"
+  ],
+  [
+   "^lrangjelje po sv\\. Ivamu, pogl\\. 21, 19—24\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu, pogl. 21, 19—24\n\n"
+  ],
+  [
+   "^U čem ima Petar Isusa nasljedovati \\?$",
+   "\n\n•• U čem ima Petar Isusa nasljedovati?\n\n"
+  ],
+  [
+   "^Zašto ukori Gospodin Peira, kada je želio znati, što\\n+s Ivanom namjerava \\?$",
+   "\n\n•• Zašto ukori Gospodin Peira, kada je želio znati, što s Ivanom namjerava?\n\n"
+  ],
+  [
+   "^Zašto kaže isus o Ivanu: Hoću da ovako ostane, dokle\\n+ja ne dogjem\\?$",
+   "\n\n•• Zašto kaže Isus o Ivanu: Hoću da ovako ostane, dokle ja ne dogjem?\n\n"
+  ],
+  [
+   "^Svetkovina nevine dječice\\.$",
+   "\n\n• Svetkovina nevine dječice\n\n"
+  ],
+  [
+   "^Ivangjelje po sv\\. Mateju, pogl\\. 2, 13—18\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 2, 13—18\n\n"
+  ],
+  [
+   "^Zašto je htio Herod Isusa ubiti\\?\\.$",
+   "\n\n•• Zašto je htio Herod Isusa ubiti?\n\n"
+  ],
+  [
+   "^Koji su ljudi Herodu slični\\?$",
+   "\n\n•• Koji su ljudi Herodu slični?\n\n"
+  ],
+  [
+   "^Kako je Bog Heroda kaznio\\?$",
+   "\n\n•• Kako je Bog Heroda kaznio?\n\n"
+  ],
+  [
+   "^Što znači čuveni plač u Rami\\?$",
+   "\n\n•• Što znači čuveni plač u Rami?\n\n"
+  ],
+  [
+   "^Zašto je htio svemogući Spasiteij prod Herodom\\n+pobjeći \\?$",
+   "\n\n•• Zašto je htio svemogući Spasiteij prod Herodom pobjeći?\n\n"
+  ],
+  [
+   "^Što se učimo od sv\\. losina, Isusova hranitelja \\?$",
+   "\n\n•• Što se učimo od sv. Josipa, Isusova hranitelja?\n\n"
+  ],
+  [
+   "^Česa nas opominju nezgode, što ih je sv\\. obitelj\\n+podnosila \\?$",
+   "\n\n•• Česa nas opominju nezgode, što ih je sv. obitelj podnosila?\n\n"
+  ],
+  [
+   "^Molitva,$",
+   "\n\n•• Molitva\n\n"
+  ],
+  [
+   "^Prva nedjelja po Božiću\\.$",
+   "\n\n• Prva nedjelja po Božiću\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Luki, pogl\\. 2, aa$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 2\n\n"
+  ],
+  [
+   "^Što znači : Simeon blagoslovi Mariju \\?$",
+   "\n\n•• Što znači : Simeon blagoslovi Mariju?\n\n"
+  ],
+  [
+   "^Komu je Krist na propast\\?$",
+   "\n\n•• Komu je Krist na propast?\n\n"
+  ],
+  [
+   "^Kome je Krišt na spasenje\\?$",
+   "\n\n•• Kome je Krišt na spasenje?\n\n"
+  ],
+  [
+   "^Kako je mač probo dušu Marijinu \\?$",
+   "\n\n•• Kako je mač probo dušu Marijinu?\n\n"
+  ],
+  [
+   "^Kako to pokazuje misli mnogih srdaca\\?$",
+   "\n\n•• Kako to pokazuje misli mnogih srdaca?\n\n"
+  ],
+  [
+   "^Što se pohvalna govori o proročici Ani\\?$",
+   "\n\n•• Što se pohvalna govori o proročici Ani?\n\n"
+  ],
+  [
+   "^uš\\n+——————\\n+Posljednji dan godine\\.$",
+   "\n\n• Posljednji dan godine\n\n"
+  ],
+  [
+   "^==\\n+Nova godina ili praznik obrezanja \\|\\n+Gospodina našega Isusa Krista\\.$",
+   "\n\n• Nova godina ili praznik obrezanja Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Zašto se taj dan zove nova godina\\?$",
+   "\n\n•• Zašto se taj dan zove nova godina?\n\n"
+  ],
+  [
+   "^Što imaš danas činiti\\?$",
+   "\n\n•• Što imaš danas činiti?\n\n"
+  ],
+  [
+   "^Zašto želimo jedan drugome sreinu godinu\\?$",
+   "\n\n•• Zašto želimo jedan drugome sreinu godinu?\n\n"
+  ],
+  [
+   "^lvangjelje po sv\\. Luki, vogl\\. 2, 21\\.$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 2, 21\n\n"
+  ],
+  [
+   "^Zašto se je Isus podložio Mojsijevu zakonu u obrezanju \\?$",
+   "\n\n•• Zašto se je Isus podložio Mojsijevu zakonu u obrezanju?\n\n"
+  ],
+  [
+   "^Odakle ime Isus\\?$",
+   "\n\n•• Odakle ime Isus?\n\n"
+  ],
+  [
+   "^Zašto se je Isus ovako zvao\\?$",
+   "\n\n•• Zašto se je Isus ovako zvao?\n\n"
+  ],
+  [
+   "^Kakovu moć ima to ime\\?$",
+   "\n\n•• Kakovu moć ima to ime?\n\n"
+  ],
+  [
+   "^Kako treba izgovarati to ime\\?$",
+   "\n\n•• Kako treba izgovarati to ime?\n\n"
+  ],
+  [
+   "^Kako još možemo i moramo Isusovo ime častiti\\?$",
+   "\n\n•• Kako još možemo i moramo Isusovo ime častiti?\n\n"
+  ],
+  [
+   "^Nedjelja po novom ljetu\\.$",
+   "\n\n• Nedjelja po novom ljetu\n\n"
+  ],
+  [
+   "^Fvangjelje po sv\\. Mateju, pogl\\. 2, 19—23\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 2, 19—23\n\n"
+  ],
+  [
+   "^Česa nas još opominje Herodova\\. smrt\\?$",
+   "\n\n•• Česa nas još opominje Herodova. smrt?\n\n"
+  ],
+  [
+   "^Sto nam kaže ovo evangjelje o Isusu\\?$",
+   "\n\n•• Što nam kaže ovo evangjelje o Isusu?\n\n"
+  ],
+  [
+   "^A što se odavle učimo\\?$",
+   "\n\n•• A što se odavle učimo?\n\n"
+  ],
+  [
+   "^Što se osobito od Marije i Josipa učimo\\?$",
+   "\n\n•• Što se osobito od Marije i Josipa učimo?\n\n"
+  ],
+  [
+   "^Zašto htjede hiti Isus u Nazaretu odgojen \\?$",
+   "\n\n•• Zašto htjede hiti Isus u Nazaretu odgojen?\n\n"
+  ],
+  [
+   "^rf==\\n+Blagdan bogojavljenja ili praznik\\n+svetih triju kraljeva\\.$",
+   "\n\n• Blagdan Bogojavljenja ili praznik svetih triju kraljeva\n\n"
+  ],
+  [
+   "^Česa nas opominje taj blagdan \\?$",
+   "\n\n•• Česa nas opominje taj blagdan?\n\n"
+  ],
+  [
+   "^Zašto se zove taj dan Bogojavljenje\\?$",
+   "\n\n•• Zašto se zove taj dan Bogojavljenje?\n\n"
+  ],
+  [
+   "^livangjelje po\\. sv\\. Mateju, pogl\\. 2, 1—12\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 2, 1—12\n\n"
+  ],
+  [
+   "^Što je potaknulo sv\\. tri kralja na tako tegotan put\\?$",
+   "\n\n•• Što je potaknulo sv. tri kralja na tako tegotan put?\n\n"
+  ],
+  [
+   "^Zašto se uplaši Herod i sav Jeruzalem \\?$",
+   "\n\n•• Zašto se uplaši Herod i sav Jeruzalem?\n\n"
+  ],
+  [
+   "^Zašto je Herod svećeničke poglavice i narodne pisce\\n+sabrao \\?$",
+   "\n\n•• Zašto je Herod svećeničke poglavice i narodne pisce sabrao?\n\n"
+  ],
+  [
+   "^Zašto reče Herod, da će se i on pokloniti djetetu \\?$",
+   "\n\n•• Zašto reče Herod, da će se i on pokloniti djetetu?\n\n"
+  ],
+  [
+   "^Zašto su se sv\\. tri kralja Isusu klečeći poklonila \\?$",
+   "\n\n•• Zašto su se sv. tri kralja Isusu klečeći poklonila?\n\n"
+  ],
+  [
+   "^Što nas uče sv\\. tri kralja svojim darovima\\?$",
+   "\n\n•• Što nas uče sv. tri kralja svojim darovima?\n\n"
+  ],
+  [
+   "^Kako možemo i mi Isusa sličnim darovima darovati\\?$",
+   "\n\n•• Kako možemo i mi Isusa sličnim darovima darovati?\n\n"
+  ],
+  [
+   "^Zašto su se sv\\. tri kralja drugim putem vratila u\\n+svoju zemlju \\?$",
+   "\n\n•• Zašto su se sv. tri kralja drugim putem vratila u svoju zemlju?\n\n"
+  ],
+  [
+   "^Prva nedjelja po Bogojavljenju\\.$",
+   "\n\n• Prva nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Luki, pogl\\. 2, 49—52\\.$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 2, 42—52\n\n"
+  ],
+  [
+   "^Zašto je pošao isus sa svojim roditeljima u Jeruzalim\\n+u crkvu\\?$",
+   "\n\n•• Zašto je pošao Isus sa svojim roditeljima u Jeruzalim u crkvu?\n\n"
+  ],
+  [
+   "^Zašto veli evangjelje: pogjoše roditelji njegovi u Je\\-\\n+ruzalim po običaju praznika\\?$",
+   "\n\n•• Zašto veli evangjelje: pogjoše roditelji njegovi u Jeruzalim po običaju praznika?\n\n"
+  ],
+  [
+   "^Zašto osta dječak Isus u Jeruzalimu \\?$",
+   "\n\n•• Zašto osta dječak Isus u Jeruzalimu?\n\n"
+  ],
+  [
+   "^Zašto su Marija i Josip Isusa tako pomljivo tražili \\?$",
+   "\n\n•• Zašto su Marija i Josip Isusa tako pomljivo tražili?\n\n"
+  ],
+  [
+   "^Zašto je Isus boravio u crkvi megju učiteljima\\?$",
+   "\n\n•• Zašto je Isus boravio u crkvi megju učiteljima?\n\n"
+  ],
+  [
+   "^Što slijedi odatle, što \\.je bio Isus svojim roditeljima:\\n+poslušan \\?$",
+   "\n\n•• Što slijedi odatle, što je bio Isus svojim roditeljima: poslušan?\n\n"
+  ],
+  [
+   "^Kako je Isus napredovao u mudrosti, dobi i milosti\\?$",
+   "\n\n•• Kako je Isus napredovao u mudrosti, dobi i milosti?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Druga nedjelja po Bogojavljenju\\.$",
+   "\n\n• Druga nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^Pvangjelje po sv\\. Ivanu, pogl\\. 2, 1—11\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu, pogl. 2, 1—11\n\n"
+  ],
+  [
+   "^Zašto reče Isus Mariji: Što je meni i tebi do toga \\?$",
+   "\n\n•• Zašto reče Isus Mariji: Što je meni i tebi do toga?\n\n"
+  ],
+  [
+   "^Što nas uče riječi: Još nije došao moj čas\\?$",
+   "\n\n•• Što nas uče riječi: Još nije došao moj čas?\n\n"
+  ],
+  [
+   "^Zašto zapovjedi Isus, da nose vino kumu\\?$",
+   "\n\n•• Zašto zapovjedi Isus, da nose vino kumu?\n\n"
+  ],
+  [
+   "^Cesa nas jaš navlastito opominje kananejska svadba \\?$",
+   "\n\n•• Cesa nas jaš navlastito opominje kananejska svadba?\n\n"
+  ],
+  [
+   "^Svetkovina obraćenja sv\\. Pavla\\.$",
+   "\n\n• Svetkovina obraćenja sv. Pavla\n\n"
+  ],
+  [
+   "^Kako se je zbilo to čudnovato obraćenje \\?$",
+   "\n\n•• Kako se je zbilo to čudnovato obraćenje?\n\n"
+  ],
+  [
+   "^Što nas uči ovaj dogagjaj \\?$",
+   "\n\n•• Što nas uči ovaj dogagjaj?\n\n"
+  ],
+  [
+   "^divangjelje po sv\\. Ivanu, pogl\\. 21, 19—24\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu, pogl. 21, 19—24\n\n"
+  ],
+  [
+   "^Kakvu nagradu obeća Sin Božji onim, koji ga\\n+nasljeduju \\?$",
+   "\n\n•• Kakvu nagradu obeća Sin Božji onim, koji ga nasljeduju?\n\n"
+  ],
+  [
+   "^Gdje se osobito još dan danas ljudi Isusu za volju\\n+odriču vremenitih dobara\\?$",
+   "\n\n•• Gdje se osobito još dan danas ljudi Isusu za volju odriču vremenitih dobara?\n\n"
+  ],
+  [
+   "^M\\n+Svijećnica ili blagdan očišćavanja\\n+bl\\. Dj\\. Marije\\.$",
+   "\n\n• Svijećnica ili blagdan očišćenja bl. Dj. Marije\n\n"
+  ],
+  [
+   "^Česa nas opominje taj blagdan\\?$",
+   "\n\n•• Česa nas opominje taj blagdan?\n\n"
+  ],
+  [
+   "^Zašto se danas svijeće blagosilju i zašto ih zapa\\-\\n+ljujemo u ophodu\\?$",
+   "\n\n•• Zašto se danas svijeće blagosilju i zašto ih zapaljujemo u ophodu?\n\n"
+  ],
+  [
+   "^Hivangjelje po sv\\. Luki, pogl\\. 2, 22,—39,$",
+   "\n\n•• Evangjelje po sv. Luki, pogl. 2\n\n"
+  ],
+  [
+   "^Zašto su božansko dijete Isusa donesli u jeruzalimski\\n+hram \\?$",
+   "\n\n•• Zašto su božansko dijete Isusa donesli u jeruzalimski hram?\n\n"
+  ],
+  [
+   "^Zašto nije Marija prikazala jagnjeta nego dvije\\n+grlice\\?$",
+   "\n\n•• Zašto nije Marija prikazala jagnjeta nego dvije grlice?\n\n"
+  ],
+  [
+   "^Kako se dogodi, da je Simeon zatekao Isusa u crkvi\\?$",
+   "\n\n•• Kako se dogodi, da je Simeon zatekao Isusa u crkvi?\n\n"
+  ],
+  [
+   "^Zašto je želio Simeon umrijeti, držeći Isusa u\\n+naručaju \\?$",
+   "\n\n•• Zašto je želio Simeon umrijeti, držeći Isusa u naručaju?\n\n"
+  ],
+  [
+   "^Zašto imenova Simeon Isusa svjetlom, koje da obasja\\n+neznabošce \\?$",
+   "\n\n•• Zašto imenova Simeon Isusa svjetlom, koje da obasja neznabošce?\n\n"
+  ],
+  [
+   "^Mraz \\. \\. \\. \\. \\.\\n+Ireća nedjelja po Bogojavljenju\\.$",
+   "\n\n• Treća nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^Zašto pruži Isus ruku i dotaknu se gubavca\\?$",
+   "\n\n•• Zašto pruži Isus ruku i dotaknu se gubavca?\n\n"
+  ],
+  [
+   "^Zašto zapovjedi Isus gubaveu, da o tom nikome\\n+ništa ne kaže\\?$",
+   "\n\n•• Zašto zapovjedi Isus gubaveu, da o tom nikome ništa ne kaže?\n\n"
+  ],
+  [
+   "^Zašto posla Isus gubavca k svećeniku, naloživši mu\\n+da prinese dar\\? ;$",
+   "\n\n•• Zašto posla Isus gubavca k svećeniku, naloživši mu da prinese dar?\n\n"
+  ],
+  [
+   "^Što nas uči satnikova brižnost za svoga slugu\\?$",
+   "\n\n•• Što nas uči satnikova brižnost za svoga slugu?\n\n"
+  ],
+  [
+   "^Ima li se gospodar brinuti takogjer za dušu svoje\\n+sližinčadi \\?$",
+   "\n\n•• Ima li se gospodar brinuti takogjer za dušu svoje služinčadi?\n\n"
+  ],
+  [
+   "^Što je dužna služinčad svome gospodaru \\?$",
+   "\n\n•• Što je dužna služinčad svome gospodaru?\n\n"
+  ],
+  [
+   "^Božje; bit će joj dobro na ovom i na drugom\\n+svijetu\\. '\\n+Zašto reče Isus satniku: Ja ću doći i izliječit ću ga\\?$",
+   "\n\n•• Božje; bit će joj dobro na ovom i na drugom svijetu. ' Zašto reče Isus satniku: Ja ću doći i izliječit ću ga?\n\n"
+  ],
+  [
+   "^Zašto reče satnik: Gospodine, nijesam dostojan, da\\n+dogješ pod krov moj\\?$",
+   "\n\n•• Zašto reče satnik: Gospodine, nijesam dostojan, da dogješ pod krov moj?\n\n"
+  ],
+  [
+   "^Sto će reči, da će doći mnogi od istoka i zapada u\\n+nebo i £\\. d\\.\\?$",
+   "\n\n•• Što će reči, da će doći mnogi od istoka i zapada u nebo i t. d\n\n"
+  ],
+  [
+   "^Četvrta nedjelja po Bogojavljenju\\.$",
+   "\n\n• Četvrta nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^FEvangjelje po sv\\. Mateju, pogl\\. 8, 23—27\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 8, 23—27\n\n"
+  ],
+  [
+   "^Zašto je dopustio Isus, da se podiže tolika oluja,\\n+kad je bio s učenicima na moru\\?$",
+   "\n\n•• Zašto je dopustio Isus, da se podiže tolika oluja, kad je bio s učenicima na moru?\n\n"
+  ],
+  [
+   "^Zašto je spavao Spasitelj, dok je oluja bijesnila \\?$",
+   "\n\n•• Zašto je spavao Spasitelj, dok je oluja bijesnila?\n\n"
+  ],
+  [
+   "^Zašto je ipak Isus ukorio svoje učenike\\?$",
+   "\n\n•• Zašto je ipak Isus ukorio svoje učenike?\n\n"
+  ],
+  [
+   "^Zašto ustade Isus, te zapovjedi vjetrovima i moru\\?$",
+   "\n\n•• Zašto ustade Isus, te zapovjedi vjetrovima i moru?\n\n"
+  ],
+  [
+   "^Što nam još predstavlja lagjica u današnjem svetom\\n+m evangjelju \\?$",
+   "\n\n•• Što nam još predstavlja lagjica u današnjem svetom evangjelju?\n\n"
+  ],
+  [
+   "^Peta nedjelja po Bogojavljenju\\.$",
+   "\n\n• Peta nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Mateju, pogl\\. 13, 24—30\\.$",
+   "\n\n•• Evangjelje po sv. Mateju, pogl. 13, 24—30\n\n"
+  ],
+  [
+   "^Što se ovdje razumijeva pod kraljevstvom Božjim \\?$",
+   "\n\n•• Što se ovdje razumijeva pod kraljevstvom Božjim?\n\n"
+  ],
+  [
+   "^Što se razumijeva pod dobrim sjemenom\\?$",
+   "\n\n•• Što se razumijeva pod dobrim sjemenom?\n\n"
+  ],
+  [
+   "^Tko je taj neprijatelj, koji posija kukolj po pšenici\\?$",
+   "\n\n•• Tko je taj neprijatelj, koji posija kukolj po pšenici?\n\n"
+  ],
+  [
+   "^Kada spavaju ljudi \\?$",
+   "\n\n•• Kada spavaju ljudi?\n\n"
+  ],
+  [
+   "^Zašto ne da Bog, da se iskorijene i utamane zli ljudi\\?$",
+   "\n\n•• Zašto ne da Bog, da se iskorijene i utamane zli ljudi?\n\n"
+  ],
+  [
+   "^Kako nam valja biti na oprezu, da se dobri uza zle\\n+ne pokvare \\?$",
+   "\n\n•• Kako nam valja biti na oprezu, da se dobri uza zle ne pokvare?\n\n"
+  ],
+  [
+   "^Kad će biti vrijeme žetve\\?$",
+   "\n\n•• Kad će biti vrijeme žetve?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Šesta nedjelja po Bogojavljenju\\.$",
+   "\n\n• Šesta nedjelja po Bogojavljenju\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 13, 31—35\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 13, 31—35\n\n"
+  ],
+  [
+   "^Zašto se crkva Isusova prispodahlja gorušičnu zrnu \\?$",
+   "\n\n•• Zašto se crkva Isusova prispodahlja gorušičnu zrnu?\n\n"
+  ],
+  [
+   "^Zašto prispodablja Isus nauk svoj kvasu\\?$",
+   "\n\n•• Zašto prispodablja Isus nauk svoj kvasu?\n\n"
+  ],
+  [
+   "^A kako je to, da ipak ima u kršćanstvu toliko\\n+grijeha i zločinstva \\?$",
+   "\n\n•• A kako je to, da ipak ima u kršćanstvu toliko grijeha i zločinstva?\n\n"
+  ],
+  [
+   "^Po čem se navlastito Isukrstova crkva tako jako\\n+rasprostrani \\?$",
+   "\n\n•• Po čem se navlastito Isukrstova crkva tako jako rasprostrani?\n\n"
+  ],
+  [
+   "^Nijesu li se i krivi vjerozakoni brzo i daleko raspro\\-\\n+stranili \\?$",
+   "\n\n•• Nijesu li se i krivi vjerozakoni brzo i daleko rasprostranili?\n\n"
+  ],
+  [
+   "^Česa nas još opominje polagani rast gorušična zrna\\n+i skromno djelovanje kvasa\\?$",
+   "\n\n•• Česa nas još opominje polagani rast gorušična zrna i skromno djelovanje kvasa?\n\n"
+  ],
+  [
+   "^Nedjelja sedamdđesetnien\\.$",
+   "\n\n• Nedjelja sedamdesetnica\n\n"
+  ],
+  [
+   "^Zašto se ova nedjelja tako zove\\?$",
+   "\n\n•• Zašto se ova nedjelja tako zove?\n\n"
+  ],
+  [
+   "^Zašto prestaje crkva počevši od danas do Uskrsa\\n+pjevati vesele pjesme, kao n\\. pr\\. aleluja itd\\.\\?$",
+   "\n\n•• Zašto prestaje crkva počevši od danas do Uskrsa pjevati vesele pjesme, kao n. pr. aleluja itd\n\n"
+  ],
+  [
+   "^Lvangjelje sv\\. Mateja 20, 1—16\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 20, 1—16\n\n"
+  ],
+  [
+   "^Kako Bog zove ljude\\?$",
+   "\n\n•• Kako Bog zove ljude?\n\n"
+  ],
+  [
+   "^Što nam valja činiti, da kakvu zlu navadu isko\\-\\n+rjenimo\\?$",
+   "\n\n•• Što nam valja činiti, da kakvu zlu navadu iskorjenimo?\n\n"
+  ],
+  [
+   "^Koji su ljudi besposleni\\?$",
+   "\n\n•• Koji su ljudi besposleni?\n\n"
+  ],
+  [
+   "^Zašto su dobili posljednji toliko, koliko prvi\\?$",
+   "\n\n•• Zašto su dobili posljednji toliko, koliko prvi?\n\n"
+  ],
+  [
+   "^Što nas uči gospodarov odgovor, što ga dade onima,\\n+koji su mrmljali\\?$",
+   "\n\n•• Što nas uči gospodarov odgovor, što ga dade onima, koji su mrmljali?\n\n"
+  ],
+  [
+   "^Kako se imaju razumjeti riječi: Tako će biti po\\-\\n+sljednji prvi, a prvi posljednji \\?$",
+   "\n\n•• Kako se imaju razumjeti riječi: Tako će biti posljednji prvi, a prvi posljednji?\n\n"
+  ],
+  [
+   "^Sto će reči: mnogo ih je zvanih, a malo izabranih\\?$",
+   "\n\n•• Što će reči: mnogo ih je zvanih, a malo izabranih?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Nedjelja šezdesetnica\\.$",
+   "\n\n• Nedjelja šezdesetnica\n\n"
+  ],
+  [
+   "^lvangjelje sv\\. Luke 8, £—15\\.$",
+   "\n\n•• Evangjelje po sv. Luki 8, 4—15\n\n"
+  ],
+  [
+   "^Zašto se riječ Božja prispodablja sjemenu\\?$",
+   "\n\n•• Zašto se riječ Božja prispodablja sjemenu?\n\n"
+  ],
+  [
+   "^Zašto Isus u toj priči poviče: Koji ima uši da čuje,\\n+neka čuje\\?$",
+   "\n\n•• Zašto Isus u toj priči poviče: Koji ima uši da čuje, neka čuje?\n\n"
+  ],
+  [
+   "^Otkuda toliko kukolja zločina, premda se sjeme riječi\\n+Božje tako često sije\\?$",
+   "\n\n•• Otkuda toliko kukolja zločina, premda se sjeme riječi Božje tako često sije?\n\n"
+  ],
+  [
+   "^Što imamo činiti prije propovijedi \\?$",
+   "\n\n•• Što imamo činiti prije propovijedi?\n\n"
+  ],
+  [
+   "^Kako se imamo ponašati kod propovijedi \\?$",
+   "\n\n•• Kako se imamo ponašati kod propovijedi?\n\n"
+  ],
+  [
+   "^Što nam prije svega ireba za ovršivanje riječi\\n+Božje \\?$",
+   "\n\n•• Što nam prije svega ireba za ovršivanje riječi Božje?\n\n"
+  ],
+  [
+   "^Nedjelja pedesetnica\\.$",
+   "\n\n• Nedjelja pedesetnica\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 18, 31—43\\.$",
+   "\n\n•• Evangjelje po sv. Luki 18, 31—43\n\n"
+  ],
+  [
+   "^Zašto je Isus učenicima prorekao svoju muku\\?$",
+   "\n\n•• Zašto je Isus učenicima prorekao svoju muku?\n\n"
+  ],
+  [
+   "^Zar nijesu učenici Isusovi baš ništa razumjeli što im\\n+je o svojoj muci prorekao\\?$",
+   "\n\n•• Zar nijesu učenici Isusovi baš ništa razumjeli što im je o svojoj muci prorekao?\n\n"
+  ],
+  [
+   "^Zašto se sam Spasitelj iako često imenuje sinom\\n+čovječjim \\?$",
+   "\n\n•• Zašto se sam Spasitelj iako često imenuje sinom čovječjim?\n\n"
+  ],
+  [
+   "^Zašto upita Isus: što hoćeš, da ti učinim \\?$",
+   "\n\n•• Zašto upita Isus: što hoćeš, da ti učinim?\n\n"
+  ],
+  [
+   "^Što se možemo učiti od slijepca\\?$",
+   "\n\n•• Što se možemo učiti od slijepca?\n\n"
+  ],
+  [
+   "^Na što nas to opominje, što je ozdravljeni slijepac\\n+slavio Boga i slijedio Isusa\\?$",
+   "\n\n•• Na što nas to opominje, što je ozdravljeni slijepac slavio Boga i slijedio Isusa?\n\n"
+  ],
+  [
+   "^Zašto se ovo evangjelje čita upravo na današnju\\n+nedjelju \\?$",
+   "\n\n•• Zašto se ovo evangjelje čita upravo na današnju nedjelju?\n\n"
+  ],
+  [
+   "^Pepelnica \\(čista srijeda\\) i početak ko\\-\\n+rizme\\.$",
+   "\n\n• Pepelnica (čista srijeda) i početak korizme\n\n"
+  ],
+  [
+   "^Zašto se ovaj dan zove pepelnica \\?$",
+   "\n\n•• Zašto se ovaj dan zove pepelnica?\n\n"
+  ],
+  [
+   "^Kako imamo primiti blagoslovljeni pepeo \\?$",
+   "\n\n•• Kako imamo primiti blagoslovljeni pepeo?\n\n"
+  ],
+  [
+   "^Zašto se počamši od danas sve do konca korizme\\n+žrtvenici modrim pokrivalom pokrivaju i na nje se\\n+meću slike od muke Isusove \\?$",
+   "\n\n•• Zašto se počamši od danas sve do konca korizme žrtvenici modrim pokrivalom pokrivaju i na nje se meću slike od muke Isusove?\n\n"
+  ],
+  [
+   "^livangjelje sv\\. Mateja 6, 16—21\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 6, 16—21\n\n"
+  ],
+  [
+   "^Što je htio Isus reči riječima: Kad postite, ne budite\\n+turobni kano licemjeri itd\\.\\?$",
+   "\n\n•• Što je htio Isus reči riječima: Kad postite, ne budite turobni kano licemjeri itd\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti opomena: Ne sabirajte blaga\\n+na zemlji\\?$",
+   "\n\n•• Kako se ima razumjeti opomena: Ne sabirajte blaga na zemlji?\n\n"
+  ],
+  [
+   "^Prva korizmena nedjelja\\.$",
+   "\n\n• Prva korizmena nedjelja\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja £, 1—11\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 4, 1—11\n\n"
+  ],
+  [
+   "^Zašto je htio Isus biti napastovan \\?$",
+   "\n\n•• Zašto je htio Isus biti napastovan?\n\n"
+  ],
+  [
+   "^Što je napast\\?$",
+   "\n\n•• Što je napast?\n\n"
+  ],
+  [
+   "^Je li mogao biti Spasitelj u srcu napastovan\\?$",
+   "\n\n•• Je li mogao biti Spasitelj u srcu napastovan?\n\n"
+  ],
+  [
+   "^Koje je napasti imao Isus svladati \\?$",
+   "\n\n•• Koje je napasti imao Isus svladati?\n\n"
+  ],
+  [
+   "^Što se učimo odatle, što su Spasitelju po svladanoj\\n+napasti angjeli služili \\?$",
+   "\n\n•• Što se učimo odatle, što su Spasitelju po svladanoj napasti angjeli služili?\n\n"
+  ],
+  [
+   "^Otkuda dolaze napasti\\?$",
+   "\n\n•• Otkuda dolaze napasti?\n\n"
+  ],
+  [
+   "^Može li nas vrag na zlo siliti\\?$",
+   "\n\n•• Može li nas vrag na zlo siliti?\n\n"
+  ],
+  [
+   "^Škode li nam napasti \\?$",
+   "\n\n•• Škode li nam napasti?\n\n"
+  ],
+  [
+   "^Kad privoli čovjek na napast\\?$",
+   "\n\n•• Kad privoli čovjek na napast?\n\n"
+  ],
+  [
+   "^Koja su najbolja sredstva, da svladamo napasti\\?$",
+   "\n\n•• Koja su najbolja sredstva, da svladamo napasti?\n\n"
+  ],
+  [
+   "^Druga korizmena nedjelja\\.$",
+   "\n\n• Druga korizmena nedjelja\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 17, 1—9\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 17, 1—9\n\n"
+  ],
+  [
+   "^Zašto se htjede Isus na brdu Taboru pred učenicima\\n+preobraziti \\?$",
+   "\n\n•• Zašto se htjede Isus na brdu Taboru pred učenicima preobraziti?\n\n"
+  ],
+  [
+   "^Zašto se ukaza Mojsija i Ilija\\?$",
+   "\n\n•• Zašto se ukaza Mojsija i Ilija?\n\n"
+  ],
+  [
+   "^Zašto je htio Petar na brdu tri kolibe načiniti\\?$",
+   "\n\n•• Zašto je htio Petar na brdu tri kolibe načiniti?\n\n"
+  ],
+  [
+   "^Otkuda dogje glas, što se čuo\\?$",
+   "\n\n•• Otkuda dogje glas, što se čuo?\n\n"
+  ],
+  [
+   "^Treća korizmena nedjelja\\.$",
+   "\n\n• Treća korizmena nedjelja\n\n"
+  ],
+  [
+   "^Lvangjelje sv\\. Duke 11, 14—25\\.$",
+   "\n\n•• Evangjelje po sv. Luki 11, 14—25\n\n"
+  ],
+  [
+   "^Zašto je Isus iz opsjednutih češće izgonio vragove\\?$",
+   "\n\n•• Zašto je Isus iz opsjednutih češće izgonio vragove?\n\n"
+  ],
+  [
+   "^Što se razumijeva pod nijemim vragom\\?$",
+   "\n\n•• Što se razumijeva pod nijemim vragom?\n\n"
+  ],
+  [
+   "^Kako izgoni Isus još i sad tog nijemog vraga \\?$",
+   "\n\n•• Kako izgoni Isus još i sad tog nijemog vraga?\n\n"
+  ],
+  [
+   "^Kako oprovrgava Isus sramoini prigovor, kao da on\\n+s pomoću Belzehuba vragove izgoni\\? \\|$",
+   "\n\n•• Kako oprovrgava Isus sramoini prigovor, kao da on s pomoću Belzehuba vragove izgoni?\n\n"
+  ],
+  [
+   "^Što znače riječi: kad se jaki naoruža\\?$",
+   "\n\n•• Što znače riječi: kad se jaki naoruža?\n\n"
+  ],
+  [
+   "^Kako se ima razumijevati povratak vraga\\?$",
+   "\n\n•• Kako se ima razumijevati povratak vraga?\n\n"
+  ],
+  [
+   "^grlimo\\.\\n+Četvrta korizmena nedjelja\\.$",
+   "\n\n• Četvrta korizmena nedjelja\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 6, 1—15\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 6, 1—15\n\n"
+  ],
+  [
+   "^Zašto je za Isusom povrvila tolika svjetina\\?$",
+   "\n\n•• Zašto je za Isusom povrvila tolika svjetina?\n\n"
+  ],
+  [
+   "^Zašto je to Isus upitao Filipa\\?$",
+   "\n\n•• Zašto je to Isus upitao Filipa?\n\n"
+  ],
+  [
+   "^Zašto je Isus, dajući hvalu Bogu, prama nebu\\n+pogledao \\?$",
+   "\n\n•• Zašto je Isus, dajući hvalu Bogu, prama nebu pogledao?\n\n"
+  ],
+  [
+   "^Zašto zapovjedi Isus, da komade pokupe\\?$",
+   "\n\n•• Zašto zapovjedi Isus, da komade pokupe?\n\n"
+  ],
+  [
+   "^Zašto pobježe Isus poslije toga čuda\\?$",
+   "\n\n•• Zašto pobježe Isus poslije toga čuda?\n\n"
+  ],
+  [
+   "^Komu je ovo evangjelje osobito na utjehu \\?$",
+   "\n\n•• Komu je ovo evangjelje osobito na utjehu?\n\n"
+  ],
+  [
+   "^Svetkovina sv\\. Josipa othranitelja\\n+Isusova\\.$",
+   "\n\n• Svetkovina sv. Josipa othranitelja Isusova\n\n"
+  ],
+  [
+   "^lvangjelje sv\\. Mateja 1, 18—21\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 1, 18—21\n\n"
+  ],
+  [
+   "^Zašto je bila prehlažena Djevica sa sv\\. Josipom\\n+zaručena\\?$",
+   "\n\n•• Zašto je bila prehlažena Djevica sa sv. Josipom zaručena?\n\n"
+  ],
+  [
+   "^Zašto namisli Josip svoju zaručnicu Mariju otpustiti \\?$",
+   "\n\n•• Zašto namisli Josip svoju zaručnicu Mariju otpustiti?\n\n"
+  ],
+  [
+   "^Zašto nije Marija sama otkrila tajne \\?$",
+   "\n\n•• Zašto nije Marija sama otkrila tajne?\n\n"
+  ],
+  [
+   "^Možemo li se uzdati u zagovor ovoga sveca\\?$",
+   "\n\n•• Možemo li se uzdati u zagovor ovoga sveca?\n\n"
+  ],
+  [
+   "^Kada se osobito imamo k sv\\. losipu za pomoć uteči \\?$",
+   "\n\n•• Kada se osobito imamo k sv. Josipu za pomoć uteči?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+slagovijest ili navješćenje\\n+Marijino\\.$",
+   "\n\n• Blagovijest ili naviještenje Marijino\n\n"
+  ],
+  [
+   "^Kakvo se tu otajstvo opisuje \\?$",
+   "\n\n•• Kakvo se tu otajstvo opisuje?\n\n"
+  ],
+  [
+   "^Koja je dakle bila svrha Gabrijelova poslanja\\n+k Mariji\\?$",
+   "\n\n•• Koja je dakle bila svrha Gabrijelova poslanja k Mariji?\n\n"
+  ],
+  [
+   "^Zašto ju je nazvao angjeo milosti punom\\?$",
+   "\n\n•• Zašto ju je nazvao angjeo milosti punom?\n\n"
+  ],
+  [
+   "^Zašto joj kaza Gabrijel: Gospodin je s tobom\\?$",
+   "\n\n•• Zašto joj kaza Gabrijel: Gospodin je s tobom?\n\n"
+  ],
+  [
+   "^Zašto je angjeo nazva blagoslovenom megju ženama\\?$",
+   "\n\n•• Zašto je angjeo nazva blagoslovenom megju ženama?\n\n"
+  ],
+  [
+   "^Kako se vladala Marija za toga pozdrava\\?$",
+   "\n\n•• Kako se vladala Marija za toga pozdrava?\n\n"
+  ],
+  [
+   "^Je li tada Marija na to privolila\\?$",
+   "\n\n•• Je li tada Marija na to privolila?\n\n"
+  ],
+  [
+   "^Na što nas potiče današnji blagdan\\?$",
+   "\n\n•• Na što nas potiče današnji blagdan?\n\n"
+  ],
+  [
+   "^Peta korizmena nedjelja\\.$",
+   "\n\n• Peta korizmena nedjelja\n\n"
+  ],
+  [
+   "^Lvangjelje sv\\. Ivana 8, 46—59\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 8, 46—59\n\n"
+  ],
+  [
+   "^Zašto upita Isus Židove: Tko će me od vas koriti\\n+za grijeh \\?$",
+   "\n\n•• Zašto upita Isus Židove: Tko će me od vas koriti za grijeh?\n\n"
+  ],
+  [
+   "^Zašto kaza Isus: Tko je od Boga, sluša riječ Božju \\?$",
+   "\n\n•• Zašto kaza Isus: Tko je od Boga, sluša riječ Božju?\n\n"
+  ],
+  [
+   "^Što obećaje Isus onima, koji njegovu riječ drže \\?$",
+   "\n\n•• Što obećaje Isus onima, koji njegovu riječ drže?\n\n"
+  ],
+  [
+   "^Kako se obrani Isus proti onomu prigovoru, da ima\\n+vraga u sebi\\?$",
+   "\n\n•• Kako se obrani Isus proti onomu prigovoru, da ima vraga u sebi?\n\n"
+  ],
+  [
+   "^Što znače riječi: Ja sam od prije, nego što se\\n+Abraham rodio \\?$",
+   "\n\n•• Što znače riječi: Ja sam od prije, nego što se Abraham rodio?\n\n"
+  ],
+  [
+   "^Zašto se sakri Isukrst\\?$",
+   "\n\n•• Zašto se sakri Isukrst?\n\n"
+  ],
+  [
+   "^== s\\n+Cvjetnica\\.$",
+   "\n\n• Cvjetnica\n\n"
+  ],
+  [
+   "^Zašto se ova nedjelja tako zove \\?$",
+   "\n\n•• Zašto se ova nedjelja tako zove?\n\n"
+  ],
+  [
+   "^Zašto crkva današnji dan kitice blagosilja \\?$",
+   "\n\n•• Zašto crkva današnji dan kitice blagosilja?\n\n"
+  ],
+  [
+   "^Zašto se vodi ophod s kiticama\\?$",
+   "\n\n•• Zašto se vodi ophod s kiticama?\n\n"
+  ],
+  [
+   "^Zašto se kuca tri puta križem na crkvenim vratima,\\n+i zašto se ova tada otvore \\?$",
+   "\n\n•• Zašto se kuca tri puta križem na crkvenim vratima, i zašto se ova tada otvore?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 21, 1—9\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 21, 1—9\n\n"
+  ],
+  [
+   "^Što vidimo otuda, što su učenici sve onako našli,\\n+kako im bješe Isus o magarici i magaretu rekao \\?$",
+   "\n\n•• Što vidimo otuda, što su učenici sve onako našli, kako im bješe Isus o magarici i magaretu rekao?\n\n"
+  ],
+  [
+   "^Na koliko pripada Isusu naslov ,,kralja“\\?$",
+   "\n\n•• Na koliko pripada Isusu naslov ,,kralja“?\n\n"
+  ],
+  [
+   "^Zašto htjede Isus tako svečano ulaziti \\?$",
+   "\n\n•• Zašto htjede Isus tako svečano ulaziti?\n\n"
+  ],
+  [
+   "^Zašto izigjoše Židovi s kiticama pred njega\\?$",
+   "\n\n•• Zašto izigjoše Židovi s kiticama pred njega?\n\n"
+  ],
+  [
+   "^Kako se zove tjedan, koji današnjim danom počinje\\?$",
+   "\n\n•• Kako se zove tjedan, koji današnjim danom počinje?\n\n"
+  ],
+  [
+   "^Kako se imamo prirediti za svetkovanje otkupljenja\\?$",
+   "\n\n•• Kako se imamo prirediti za svetkovanje otkupljenja?\n\n"
+  ],
+  [
+   "^Muka Gospodina našega Isukrsta\\.$",
+   "\n\n• Muka Gospodina našega Isukrsta\n\n"
+  ],
+  [
+   "^I\\. dio za nedjelju \\?$",
+   "\n\n•• I. dio za nedjelju\n\n"
+  ],
+  [
+   "^IV\\. dio za srijedu\\.$",
+   "\n\n•• IV. dio za srijedu\n\n"
+  ],
+  [
+   "^Večernjica Velikoga tjedna\\.$",
+   "\n\n• Večernjica Velikoga tjedna\n\n"
+  ],
+  [
+   "^Što je večernjica, koja se služi na Veliku srijedu,\\n+četvrtak i petak \\?$",
+   "\n\n•• Što je večernjica, koja se služi na Veliku srijedu, četvrtak i petak?\n\n"
+  ],
+  [
+   "^Zašto se trnu svijeće na velikom trouglastom svijet\\-\\n+njaku jedna za drugom\\?$",
+   "\n\n•• Zašto se trnu svijeće na velikom trouglastom svijetnjaku jedna za drugom?\n\n"
+  ],
+  [
+   "^Zašto se večernjica velikog tjedna svrši svaki put sa\\n+štropotom \\?$",
+   "\n\n•• Zašto se večernjica velikog tjedna svrši svaki put sa štropotom?\n\n"
+  ],
+  [
+   "^_\\& mi >\\n+—==\\n+Veliki četvrtak\\.$",
+   "\n\n• Veliki četvrtak\n\n"
+  ],
+  [
+   "^Zašto se zove ovaj dan Veliki četvrtak \\?$",
+   "\n\n•• Zašto se zove ovaj dan Veliki četvrtak?\n\n"
+  ],
+  [
+   "^Sto je radio preljubezni Spasitelj ovaj dan\\?$",
+   "\n\n•• Što je radio preljubezni Spasitelj ovaj dan?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Tvana 13, 1—15\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 13, 1—15\n\n"
+  ],
+  [
+   "^Sto učimo iz ovoga evangjelja \\?$",
+   "\n\n•• Što učimo iz ovoga evangjelja?\n\n"
+  ],
+  [
+   "^Što učini Spasitelj poslije pranja nogu\\?$",
+   "\n\n•• Što učini Spasitelj poslije pranja nogu?\n\n"
+  ],
+  [
+   "^Što se zatim dogodilo \\?$",
+   "\n\n•• Što se zatim dogodilo?\n\n"
+  ],
+  [
+   "^Zašto danas u orkvi samo po jedan misnik sv\\. misu\\n+čita \\?$",
+   "\n\n•• Zašto danas u orkvi samo po jedan misnik sv. misu čita?\n\n"
+  ],
+  [
+   "^Zašto zazvone na ,,Gloria in excelsis“ sva zvona \\?$",
+   "\n\n•• Zašto zazvone na ,,Gloria in excelsis“ sva zvona?\n\n"
+  ],
+  [
+   "^Zašto se zavezuju zvona do velike subote\\?$",
+   "\n\n•• Zašto se zavezuju zvona do velike subote?\n\n"
+  ],
+  [
+   "^Zašto se nosi svetotajstvo u provodu na posehno\\n+mjesto te se pred njim moli\\?$",
+   "\n\n•• Zašto se nosi svetotajstvo u provodu na posehno mjesto te se pred njim moli?\n\n"
+  ],
+  [
+   "^Zašto se po službi Božjoj skida sa žrtvenika ures\\?$",
+   "\n\n•• Zašto se po službi Božjoj skida sa žrtvenika ures?\n\n"
+  ],
+  [
+   "^Što još biva danas po biskupskim erkvama\\?$",
+   "\n\n•• Što još biva danas po biskupskim erkvama?\n\n"
+  ],
+  [
+   "^Zašto se sv\\. misa zove prava žriva\\?$",
+   "\n\n•• Zašto se sv. misa zove prava žriva?\n\n"
+  ],
+  [
+   "^Zašto se zove sv\\. misa spomenik krvne žrive\\n+Isusove\\?$",
+   "\n\n•• Zašto se zove sv. misa spomenik krvne žrive Isusove?\n\n"
+  ],
+  [
+   "^Kako je sv\\. misa nekrvno opetovanje žrtve na križu\\?$",
+   "\n\n•• Kako je sv. misa nekrvno opetovanje žrtve na križu?\n\n"
+  ],
+  [
+   "^Što nam koristi sveta misa\\?$",
+   "\n\n•• Što nam koristi sveta misa?\n\n"
+  ],
+  [
+   "^Što slijedi otuda \\?$",
+   "\n\n•• Što slijedi otuda?\n\n"
+  ],
+  [
+   "^Kako treba slušati sv\\. misu, da nam bude korisna\\?$",
+   "\n\n•• Kako treba slušati sv. misu, da nam bude korisna?\n\n"
+  ],
+  [
+   "^Što će redi svetu misu cijelu slušati\\?$",
+   "\n\n•• Što će redi svetu misu cijelu slušati?\n\n"
+  ],
+  [
+   "^Kadi se sv\\. misa sluša pobožno\\?$",
+   "\n\n•• Kadi se sv. misa sluša pobožno?\n\n"
+  ],
+  [
+   "^Što se ima činiti pod evangjeljem \\?$",
+   "\n\n•• Što se ima činiti pod evangjeljem?\n\n"
+  ],
+  [
+   "^Što se ima činiti pod prikazanjem \\?$",
+   "\n\n•• Što se ima činiti pod prikazanjem?\n\n"
+  ],
+  [
+   "^Što imamo činiti pod podizanjem \\?$",
+   "\n\n•• Što imamo činiti pod podizanjem?\n\n"
+  ],
+  [
+   "^Što imamo činiti napokon pod pričešću misnika \\?$",
+   "\n\n•• Što imamo činiti napokon pod pričešću misnika?\n\n"
+  ],
+  [
+   "^Kakvim se mislima imamo vratiti od sv\\. mise\\?$",
+   "\n\n•• Kakvim se mislima imamo vratiti od sv. mise?\n\n"
+  ],
+  [
+   "^Veliki petak\\.$",
+   "\n\n• Veliki petak\n\n"
+  ],
+  [
+   "^Zašto mi kršćani slavimo tako ovaj dan\\?$",
+   "\n\n•• Zašto mi kršćani slavimo tako ovaj dan?\n\n"
+  ],
+  [
+   "^Zašto je Isus toliko irpio\\?$",
+   "\n\n•• Zašto je Isus toliko irpio?\n\n"
+  ],
+  [
+   "^Kako započinje danas služba Božja\\?$",
+   "\n\n•• Kako započinje danas služba Božja?\n\n"
+  ],
+  [
+   "^Što hiva poslije ovoga čitanja\\?$",
+   "\n\n•• Što hiva poslije ovoga čitanja?\n\n"
+  ],
+  [
+   "^Što ide za mukom\\?$",
+   "\n\n•• Što ide za mukom?\n\n"
+  ],
+  [
+   "^Zašto se zastrti križ sve malo po malo razastire,\\n+puku pokazuje, i zašto mu se po tri put klecajući\\n+klanja \\? ;$",
+   "\n\n•• Zašto se zastrti križ sve malo po malo razastire, puku pokazuje, i zašto mu se po tri put klecajući klanja?\n\n"
+  ],
+  [
+   "^Što dalje slijedi u službi Božioj\\?$",
+   "\n\n•• Što dalje slijedi u službi Božioj?\n\n"
+  ],
+  [
+   "^Kako se služba Božja svršava\\?$",
+   "\n\n•• Kako se služba Božja svršava?\n\n"
+  ],
+  [
+   "^Velika ili sveta subota\\.$",
+   "\n\n• Velika ili sveta subota\n\n"
+  ],
+  [
+   "^Čemu tri voštanice na troparožnom sviječnjaku \\?$",
+   "\n\n•• Čemu tri voštanice na troparožnom sviječnjaku?\n\n"
+  ],
+  [
+   "^Sto znamenuje uskrsna svijeća \\?$",
+   "\n\n•• Što znamenuje uskrsna svijeća?\n\n"
+  ],
+  [
+   "^Cemu se čita dvanaest proročansiva \\?$",
+   "\n\n•• Cemu se čita dvanaest proročansiva?\n\n"
+  ],
+  [
+   "^Na što krsna voda, koja se danas blagosivlje \\?$",
+   "\n\n•• Na što krsna voda, koja se danas blagosivlje?\n\n"
+  ],
+  [
+   "^Kako se blagoslivlje krsna voda\\?$",
+   "\n\n•• Kako se blagoslivlje krsna voda?\n\n"
+  ],
+  [
+   "^Zašto se svećenik posvetivši vodu prostre kod\\n+žrivenika\\?$",
+   "\n\n•• Zašto se svećenik posvetivši vodu prostre kod žrivenika?\n\n"
+  ],
+  [
+   "^Zašto se danas opet rese žrtvenici\\?$",
+   "\n\n•• Zašto se danas opet rese žrtvenici?\n\n"
+  ],
+  [
+   "^Lvangjelje sv\\. Mateja 28, 1—7\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 28, 1—7\n\n"
+  ],
+  [
+   "^Što imamo učiti iz ovoga evangjelja \\?$",
+   "\n\n•• Što imamo učiti iz ovoga evangjelja?\n\n"
+  ],
+  [
+   "^Kako se ovršuje ova podnevna pobožnost \\?$",
+   "\n\n•• Kako se ovršuje ova podnevna pobožnost?\n\n"
+  ],
+  [
+   "^Uskrs\\.$",
+   "\n\n• Uskrs\n\n"
+  ],
+  [
+   "^Otkud potiče uskrsni blagdan \\?$",
+   "\n\n•• Otkud potiče uskrsni blagdan?\n\n"
+  ],
+  [
+   "^Šta je dakle naš Uskrs\\?$",
+   "\n\n•• Šta je dakle naš Uskrs?\n\n"
+  ],
+  [
+   "^Što de reći riječ ,,Aleluja“ koja se čuje toliko puta\\n+9 Uskrsu\\?$",
+   "\n\n•• Što de reći riječ ,,Aleluja“ koja se čuje toliko puta 9 Uskrsu?\n\n"
+  ],
+  [
+   "^Kako ćemo najdostojnije Uskrs slaviti\\?$",
+   "\n\n•• Kako ćemo najdostojnije Uskrs slaviti?\n\n"
+  ],
+  [
+   "^Fvangjelje sv\\. Marka 16, 1—7\\.$",
+   "\n\n•• Evangjelje po sv. Marku 16, 1—7\n\n"
+  ],
+  [
+   "^Zašto su došle ove svete žene, da dragomastima\\n+pomažu Isusovo tijelo\\?$",
+   "\n\n•• Zašto su došle ove svete žene, da dragomastima pomažu Isusovo tijelo?\n\n"
+  ],
+  [
+   "^Zašto tolik zapečaćen kamen, te straža pri grobu\\?$",
+   "\n\n•• Zašto tolik zapečaćen kamen, te straža pri grobu?\n\n"
+  ],
+  [
+   "^Što se zbude megjutim pri grobu\\?$",
+   "\n\n•• Što se zbude megjutim pri grobu?\n\n"
+  ],
+  [
+   "^Zašto posla angjeo žene k učenicima Isusovim a\\n+imenito k Petru\\?$",
+   "\n\n•• Zašto posla angjeo žene k učenicima Isusovim a imenito k Petru?\n\n"
+  ],
+  [
+   "^Kako je ustao Spasitelj iz groba\\?$",
+   "\n\n•• Kako je ustao Spasitelj iz groba?\n\n"
+  ],
+  [
+   "^Zašto je ustao Spasitelj \\?$",
+   "\n\n•• Zašto je ustao Spasitelj?\n\n"
+  ],
+  [
+   "^Uskrsni ponedjeljak\\.$",
+   "\n\n• Uskrsni ponedjeljak\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 24, 13—35\\.$",
+   "\n\n•• Evangjelje po sv. Luki 24, 13—35\n\n"
+  ],
+  [
+   "^O čem su se razgovarali učenici putem\\?$",
+   "\n\n•• O čem su se razgovarali učenici putem?\n\n"
+  ],
+  [
+   "^Zašto im se ne dade isus odmah spoznati \\?$",
+   "\n\n•• Zašto im se ne dade Isus odmah spoznati?\n\n"
+  ],
+  [
+   "^Zašto se učini Isus, kao da će još dalje\\?$",
+   "\n\n•• Zašto se učini Isus, kao da će još dalje?\n\n"
+  ],
+  [
+   "^Šta nas uče riječi: Ostani s nama, jer se već mrači\\?$",
+   "\n\n•• Šta nas uče riječi: Ostani s nama, jer se već mrači?\n\n"
+  ],
+  [
+   "^Zašto su ga učenici po lamanju kruha prepoznali\\?$",
+   "\n\n•• Zašto su ga učenici po lamanju kruha prepoznali?\n\n"
+  ],
+  [
+   "^Što možemo naučiti odatle, što su se ovi učenici\\n+tako žurno natrag vratili\\?$",
+   "\n\n•• Što možemo naučiti odatle, što su se ovi učenici tako žurno natrag vratili?\n\n"
+  ],
+  [
+   "^Uskrsni utorak\\.$",
+   "\n\n• Uskrsni utorak\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 24, 36—47\\.$",
+   "\n\n•• Evangjelje po sv. Luki 24, 36—47\n\n"
+  ],
+  [
+   "^Zašto nazva Isus mir svojim učenicima \\?$",
+   "\n\n•• Zašto nazva Isus mir svojim učenicima?\n\n"
+  ],
+  [
+   "^Zašto je isus pokazao učenicima rane na rukama i\\n+nogama \\?$",
+   "\n\n•• Zašto je Isus pokazao učenicima rane na rukama i nogama?\n\n"
+  ],
+  [
+   "^Zašto je Isukrst još po svom uskrsnuću zadržao\\n+svetih pet rana\\?$",
+   "\n\n•• Zašto je Isukrst još po svom uskrsnuću zadržao svetih pet rana?\n\n"
+  ],
+  [
+   "^Šta hoće isus da reče tim: Ovo su riječi itd\\. \\?$",
+   "\n\n•• Šta hoće Isus da reče tim: Ovo su riječi itd\n\n"
+  ],
+  [
+   "^Čemu se Spasitelj toliko trudi, da osvjedoči apostole\\n+o svom uskrsnuću \\?$",
+   "\n\n•• Čemu se Spasitelj toliko trudi, da osvjedoči apostole o svom uskrsnuću?\n\n"
+  ],
+  [
+   "^Na što nas sjeća izreka: Te je trebalo da Isus trpi\\n+i treći dan ustane od mrtvih\\?$",
+   "\n\n•• Na što nas sjeća izreka: Te je trebalo da Isus trpi i treći dan ustane od mrtvih?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Prva nedjelja po Uskrsu\\.$",
+   "\n\n• Prva nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Zašto se ova nedjelja zove i bijela nedjelja\\?$",
+   "\n\n•• Zašto se ova nedjelja zove i bijela nedjelja?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 20, 19—831\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 20, 19—31\n\n"
+  ],
+  [
+   "^Zašto Isukrst toliko puta nazivlje mir svojim\\n+učenicima \\?$",
+   "\n\n•• Zašto Isukrst toliko puta nazivlje mir svojim učenicima?\n\n"
+  ],
+  [
+   "^Što znače riječi: Kao što je Otac mene poslao, iako\\n+šaljem i ja vas\\?$",
+   "\n\n•• Što znače riječi: Kao što je Otac mene poslao, iako šaljem i ja vas?\n\n"
+  ],
+  [
+   "^Kakove dužnosti potiču iz tih istina\\?$",
+   "\n\n•• Kakove dužnosti potiču iz tih istina?\n\n"
+  ],
+  [
+   "^Zašto dahnu u nje\\?$",
+   "\n\n•• Zašto dahnu u nje?\n\n"
+  ],
+  [
+   "^Sto se sve iziskuje za vrijedno primanje Svetotajstva\\n+pokore\\?$",
+   "\n\n•• Što se sve iziskuje za vrijedno primanje Svetotajstva pokore?\n\n"
+  ],
+  [
+   "^Zašto dopusti Bog, da Toma nije isprva vjerovao\\n+ukazanju Isukrstovu \\?$",
+   "\n\n•• Zašto dopusti Bog, da Toma nije isprva vjerovao ukazanju Isukrstovu?\n\n"
+  ],
+  [
+   "^Pa je li ipak imao pravu vjeru Toma, kad je Isukrsta\\n+očima vidio \\?$",
+   "\n\n•• Pa je li ipak imao pravu vjeru Toma, kad je Isukrsta očima vidio?\n\n"
+  ],
+  [
+   "^Zašto je vjera zaslužna\\?$",
+   "\n\n•• Zašto je vjera zaslužna?\n\n"
+  ],
+  [
+   "^Druga nedjelja po Uskrsu\\.$",
+   "\n\n• Druga nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 10, 11—16\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 10, 11—16\n\n"
+  ],
+  [
+   "^Zašio se prispodablja Isus s dobrim pastirom \\?$",
+   "\n\n•• Zašto se prispodablja Isus s dobrim pastirom?\n\n"
+  ],
+  [
+   "^Oikud se može poznati, daje tko jedan od Isukrstovih\\n+ovčica, to jest jedan od izabranika \\?$",
+   "\n\n•• Oikud se može poznati, daje tko jedan od Isukrstovih ovčica, to jest jedan od izabranika?\n\n"
+  ],
+  [
+   "^Tko se razumijeva pod najamnikom \\?$",
+   "\n\n•• Tko se razumijeva pod najamnikom?\n\n"
+  ],
+  [
+   "^Koje su to druge ovce Isusove \\?$",
+   "\n\n•• Koje su to druge ovce Isusove?\n\n"
+  ],
+  [
+   "^Možemo li i izgubiti pravu vjeru i milost Božju \\?$",
+   "\n\n•• Možemo li i izgubiti pravu vjeru i milost Božju?\n\n"
+  ],
+  [
+   "^Kako će biti jedna ovčarna i jedan pastir \\?$",
+   "\n\n•• Kako će biti jedna ovčarna i jedan pastir?\n\n"
+  ],
+  [
+   "^Treća nedjelja po Uskrsu\\.$",
+   "\n\n• Treća nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 16, 16—22\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 16, 16—22\n\n"
+  ],
+  [
+   "^Kad izusti Isus ove riječi \\?$",
+   "\n\n•• Kad izusti Isus ove riječi?\n\n"
+  ],
+  [
+   "^Što hoće da reče riječima: Do mala, i ne čete me\\n+vidjeti \\?$",
+   "\n\n•• Što hoće da reče riječima: Do mala, i ne čete me vidjeti?\n\n"
+  ],
+  [
+   "^Kad se to dogodilo, da se je svijet radovao, a\\n+učenici Isusovi tugovali\\? '$",
+   "\n\n•• Kad se to dogodilo, da se je svijet radovao, a učenici Isusovi tugovali?\n\n"
+  ],
+  [
+   "^Sto obeća dragi Spasitelj \\?$",
+   "\n\n•• Što obeća dragi Spasitelj?\n\n"
+  ],
+  [
+   "^Što imaju značiti riječi: Do mala itd\\. \\?$",
+   "\n\n•• Što imaju značiti riječi: Do mala itd\n\n"
+  ],
+  [
+   "^— 281 —\\n+Četvrta nedjelja po Uskrsu\\.$",
+   "\n\n• Četvrta nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 16, 5—14\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 16, 5—14\n\n"
+  ],
+  [
+   "^Zašto se rastužiše na te riječi apostoli\\?$",
+   "\n\n•• Zašto se rastužiše na te riječi apostoli?\n\n"
+  ],
+  [
+   "^Kako je imao Duh Sveti uvjeriti svijet o grijehu \\?$",
+   "\n\n•• Kako je imao Duh Sveti uvjeriti svijet o grijehu?\n\n"
+  ],
+  [
+   "^Kako je imao Duh sveti uvjeriti svijet o pravdi \\?$",
+   "\n\n•• Kako je imao Duh sveti uvjeriti svijet o pravdi?\n\n"
+  ],
+  [
+   "^Zašto ne reče Isukrst apostolima sve što im je imao\\n+kazati \\?$",
+   "\n\n•• Zašto ne reče Isukrst apostolima sve što im je imao kazati?\n\n"
+  ],
+  [
+   "^Kako Duh Sveti uči istinu \\?$",
+   "\n\n•• Kako Duh Sveti uči istinu?\n\n"
+  ],
+  [
+   "^ps 285 —\\.\\n+Peta nedjelja po Uskrsu\\.$",
+   "\n\n• Peta nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Tvana 16, 23—30\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 16, 23—30\n\n"
+  ],
+  [
+   "^Što učimo iz toga evangjelja\\?$",
+   "\n\n•• Što učimo iz toga evangjelja?\n\n"
+  ],
+  [
+   "^Zašto se moramo Bogu moliti\\?$",
+   "\n\n•• Zašto se moramo Bogu moliti?\n\n"
+  ],
+  [
+   "^Što moramo prositi\\?$",
+   "\n\n•• Što moramo prositi?\n\n"
+  ],
+  [
+   "^Za koga se moramo moliti \\?$",
+   "\n\n•• Za koga se moramo moliti?\n\n"
+  ],
+  [
+   "^Zašto nam više puta Bog ne usliša molitve \\?$",
+   "\n\n•• Zašto nam više puta Bog ne usliša molitve?\n\n"
+  ],
+  [
+   "^Kako dakle moramo moliti \\?$",
+   "\n\n•• Kako dakle moramo moliti?\n\n"
+  ],
+  [
+   "^Kad nam osobito treba moliti\\?$",
+   "\n\n•• Kad nam osobito treba moliti?\n\n"
+  ],
+  [
+   "^Zašto nas uči Isus da ovu molitvu počinjemo sa:\\n+Oičenaš \\?$",
+   "\n\n•• Zašto nas uči Isus da ovu molitvu počinjemo sa: Očenaš?\n\n"
+  ],
+  [
+   "^Zašto kažemo: Koji si na nebesi \\?$",
+   "\n\n•• Zašto kažemo: Koji si na nebesi?\n\n"
+  ],
+  [
+   "^Što molimo u sedam prošnja Oičenaša\\?$",
+   "\n\n•• Što molimo u sedam prošnja Očenaša?\n\n"
+  ],
+  [
+   "^m\\n+==\\n+Prosni dani\\.$",
+   "\n\n• Prosni dani\n\n"
+  ],
+  [
+   "^Što su tako zvani ophodi\\?$",
+   "\n\n•• Što su tako zvani ophodi?\n\n"
+  ],
+  [
+   "^Jesu li ophodi što nova\\?$",
+   "\n\n•• Jesu li ophodi što nova?\n\n"
+  ],
+  [
+   "^Cemu se kod njih nose križevi i zastave \\?$",
+   "\n\n•• Cemu se kod njih nose križevi i zastave?\n\n"
+  ],
+  [
+   "^Zašto idu ophodi oko polja\\?$",
+   "\n\n•• Zašto idu ophodi oko polja?\n\n"
+  ],
+  [
+   "^Kako je nastao ophod na Markovo\\?$",
+   "\n\n•• Kako je nastao ophod na Markovo?\n\n"
+  ],
+  [
+   "^Otkud ophodi na tri djelatnika u tako zvanom križnom\\n+ijednu \\?$",
+   "\n\n•• Otkud ophodi na tri djelatnika u tako zvanom križnom tjednu?\n\n"
+  ],
+  [
+   "^Lrangjelje po sv\\. Luki up\\. 111\\. 5—13\\.$",
+   "\n\n•• Evangjelje po sv. Luki 11, 5—13\n\n"
+  ],
+  [
+   "^Na što nas opominje priča o dosadnom prosiocu \\?$",
+   "\n\n•• Na što nas opominje priča o dosadnom prosiocu?\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti obećanje: Svaki, koji prosi\\n+dobije \\?$",
+   "\n\n•• Kako se ima razumjeti obećanje: Svaki, koji prosi dobije?\n\n"
+  ],
+  [
+   "^Zašto obećaje isus: Da će Giac svakome, iko zaprosi,\\n+dati svoga dobroga Duha \\?$",
+   "\n\n•• Zašto obećaje Isus: Da će Otac svakome, tko zaprosi, dati svoga dobroga Duha?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Blagdan lsukrstova uzašašća \\(Spasovo\\)\\.$",
+   "\n\n• Blagdan Isukrstova Uzašašća (Spasovo)\n\n"
+  ],
+  [
+   "^Cesa nas opominje današnji hlagdan\\?$",
+   "\n\n•• Cesa nas opominje današnji hlagdan?\n\n"
+  ],
+  [
+   "^lHvangjelje po sv\\. Marku u p\\. 16, r\\. 14—20\\.$",
+   "\n\n•• Evangjelje po sv. Marku 16, 14—20\n\n"
+  ],
+  [
+   "^Hoće li se zaista oni spasti, koji uzvjeruju te se\\n+pokrste\\?$",
+   "\n\n•• Hoće li se zaista oni spasti, koji uzvjeruju te se pokrste?\n\n"
+  ],
+  [
+   "^Cemu nadari Isukrst svoje učenike čudotvornom\\n+moći \\?$",
+   "\n\n•• Cemu nadari Isukrst svoje učenike čudotvornom moći?\n\n"
+  ],
+  [
+   "^Ima li jošte čudotvornoga dara kod pravovjernika\\?$",
+   "\n\n•• Ima li jošte čudotvornoga dara kod pravovjernika?\n\n"
+  ],
+  [
+   "^Možemo li mi svi stanovitim načinom tvoriti slična\\n+čudesa \\?$",
+   "\n\n•• Možemo li mi svi stanovitim načinom tvoriti slična čudesa?\n\n"
+  ],
+  [
+   "^Gdje ie uzašao Spasitelj na nebo \\?$",
+   "\n\n•• Gdje ie uzašao Spasitelj na nebo?\n\n"
+  ],
+  [
+   "^Kako je uzašao Isus na neho\\?$",
+   "\n\n•• Kako je uzašao Isus na neho?\n\n"
+  ],
+  [
+   "^Zašto se Spasitelj povrati na nebo\\?$",
+   "\n\n•• Zašto se Spasitelj povrati na nebo?\n\n"
+  ],
+  [
+   "^Koja čuvstva valja da probudi današnji blagdan u\\n+srcu kršćanina\\?$",
+   "\n\n•• Koja čuvstva valja da probudi današnji blagdan u srcu kršćanina?\n\n"
+  ],
+  [
+   "^m ——\\n+=\\n+Šesta nedjelja po Uskrsu\\.$",
+   "\n\n• Šesta nedjelja po Uskrsu\n\n"
+  ],
+  [
+   "^Kako svjedoči Duh Sv\\. za Isusa\\?$",
+   "\n\n•• Kako svjedoči Duh Sv. za Isusa?\n\n"
+  ],
+  [
+   "^Moramo li i mi svjedočiti za Isusa\\?$",
+   "\n\n•• Moramo li i mi svjedočiti za Isusa?\n\n"
+  ],
+  [
+   "^Kakav dade nauk Isus svojim učenicima glede\\n+budućih patnja \\?$",
+   "\n\n•• Kakav dade nauk Isus svojim učenicima glede budućih patnja?\n\n"
+  ],
+  [
+   "^A je li bilo neznanje Židova bez krivnje\\?$",
+   "\n\n•• A je li bilo neznanje Židova bez krivnje?\n\n"
+  ],
+  [
+   "^Kako se imamo pripraviti za buduće Duhove \\?$",
+   "\n\n•• Kako se imamo pripraviti za buduće Duhove?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Blagdan duhova \\(trojaci\\)\\.$",
+   "\n\n• Blagdan Duhova (Trojaci)\n\n"
+  ],
+  [
+   "^Zašto slavimo ovaj blagdan \\?$",
+   "\n\n•• Zašto slavimo ovaj blagdan?\n\n"
+  ],
+  [
+   "^Kako sigje Duh Sveti\\?$",
+   "\n\n•• Kako sigje Duh Sveti?\n\n"
+  ],
+  [
+   "^Zašto dogje Duh Sveti na židovske duhove \\?$",
+   "\n\n•• Zašto dogje Duh Sveti na židovske duhove?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 14, 24—31\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 14, 24—31\n\n"
+  ],
+  [
+   "^Što nas uče Isusove riječi: Ako me tko ljubi, držat\\n+će moje riječi itd\\.\\?$",
+   "\n\n•• Što nas uče Isusove riječi: Ako me tko ljubi, držat će moje riječi itd\n\n"
+  ],
+  [
+   "^Što čini Duh Sveti \\?$",
+   "\n\n•• Što čini Duh Sveti?\n\n"
+  ],
+  [
+   "^Jesmo li i mi već primili Duha Svetoga\\?$",
+   "\n\n•• Jesmo li i mi već primili Duha Svetoga?\n\n"
+  ],
+  [
+   "^Kako se dijeli potvrda\\?$",
+   "\n\n•• Kako se dijeli potvrda?\n\n"
+  ],
+  [
+   "^Je li sve važno, što biva kod potvrde\\?$",
+   "\n\n•• Je li sve važno, što biva kod potvrde?\n\n"
+  ],
+  [
+   "^Kako se mora potvrgjenik pripraviti za to\\n+Svetotajstvo \\?$",
+   "\n\n•• Kako se mora potvrgjenik pripraviti za to Svetotajstvo?\n\n"
+  ],
+  [
+   "^Zašto reče Isus: Otac je veći od mene\\?$",
+   "\n\n•• Zašto reče Isus: Otac je veći od mene?\n\n"
+  ],
+  [
+   "^Kako se imaju razumjeti riječi: Sad već ne ću mnogo\\n+s vama govoriti \\?$",
+   "\n\n•• Kako se imaju razumjeti riječi: Sad već ne ću mnogo s vama govoriti?\n\n"
+  ],
+  [
+   "^Ponedjeljak po Duhovima\\.$",
+   "\n\n• Ponedjeljak po Duhovima\n\n"
+  ],
+  [
+   "^Fvangjelje sv\\. Ivana 8, 16—21\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 3, 16—21\n\n"
+  ],
+  [
+   "^Jesmo li strogo dužni u Isusa vjerovati\\?$",
+   "\n\n•• Jesmo li strogo dužni u Isusa vjerovati?\n\n"
+  ],
+  [
+   "^Što vele one riječi: Što pako \\(svijet\\) osudi itd\\. \\?$",
+   "\n\n•• Što vele one riječi: Što pako (svijet) osudi itd\n\n"
+  ],
+  [
+   "^Kako dalje izriče Isus svoju misao \\?$",
+   "\n\n•• Kako dalje izriče Isus svoju misao?\n\n"
+  ],
+  [
+   "^Utorak po Duhovima\\.$",
+   "\n\n• Utorak po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Tvana 10, 1—10\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 10, 1—10\n\n"
+  ],
+  [
+   "^Kako se ima ova priča razumjeti\\?$",
+   "\n\n•• Kako se ima ova priča razumjeti?\n\n"
+  ],
+  [
+   "^Što se može razumjeti pod ,,vratima“ ovčarne \\?$",
+   "\n\n•• Što se može razumjeti pod ,,vratima“ ovčarne?\n\n"
+  ],
+  [
+   "^Tko se razumijeva pod vratarom \\?$",
+   "\n\n•• Tko se razumijeva pod vratarom?\n\n"
+  ],
+  [
+   "^Zašto sebe Isus zove ,vrata k ovčicama“\\?$",
+   "\n\n•• Zašto sebe Isus zove ,vrata k ovčicama“?\n\n"
+  ],
+  [
+   "^Kako imamo po isusu život i to obilan\\?$",
+   "\n\n•• Kako imamo po Isusu život i to obilan?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Blagdan presv\\. Trojstva i prva\\n+nedjelja po Duhovima\\.$",
+   "\n\n• Blagdan presvetoga Trojstva i prva nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Zašto slavimo ovaj blagilan \\?$",
+   "\n\n•• Zašto slavimo ovaj blagdan?\n\n"
+  ],
+  [
+   "^Jivangjelje po 86\\. Mateju u pp\\. 29\\. 0\\. 19—20\\.$",
+   "\n\n•• Evangjelje po sv. Mateju\n\n"
+  ],
+  [
+   "^Zar nije isus imao od vijeka sve viasti na nebu i na\\n+zemlji \\?$",
+   "\n\n•• Zar nije Isus imao od vijeka sve viasti na nebu i na zemlji?\n\n"
+  ],
+  [
+   "^Što htjede Isus navlastito kazati riječima: Učite ih\\n+ila drže sve\\?$",
+   "\n\n•• Što htjede Isus navlastito kazati riječima: Učite ih ila drže sve?\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti obećanje: Ja sam s vama\\?$",
+   "\n\n•• Kako se ima razumjeti obećanje: Ja sam s vama?\n\n"
+  ],
+  [
+   "^Što naredi Isus riječima : Krstite ih u ime Oca itd\\.\\?$",
+   "\n\n•• Što naredi Isus riječima : Krstite ih u ime Oca itd\n\n"
+  ],
+  [
+   "^Što čini sveti krst\\?$",
+   "\n\n•• Što čini sveti krst?\n\n"
+  ],
+  [
+   "^Kolikovrstan je krst\\?$",
+   "\n\n•• Kolikovrstan je krst?\n\n"
+  ],
+  [
+   "^Tko može krstiti\\?$",
+   "\n\n•• Tko može krstiti?\n\n"
+  ],
+  [
+   "^Čemu su krsni kumovi\\?$",
+   "\n\n•• Čemu su krsni kumovi?\n\n"
+  ],
+  [
+   "^Što znače oni mnogi obredi pri krstu \\?$",
+   "\n\n•• Što znače oni mnogi obredi pri krstu?\n\n"
+  ],
+  [
+   "^Koji su najznamenitiji obredi pri svetom krstu\\?$",
+   "\n\n•• Koji su najznamenitiji obredi pri svetom krstu?\n\n"
+  ],
+  [
+   "^Što je krsni zavjet\\?$",
+   "\n\n•• Što je krsni zavjet?\n\n"
+  ],
+  [
+   "^Erangjelje sv\\. Luke 6, 36— 42\\.$",
+   "\n\n•• Evangjelje po sv. Luki 6, 36—42\n\n"
+  ],
+  [
+   "^Što nas uče one riječi: Ne osugjujto itd\\. \\?$",
+   "\n\n•• Što nas uče one riječi: Ne osugjujte itd\n\n"
+  ],
+  [
+   "^Što še reći: Dajte, i vam će se dati\\?$",
+   "\n\n•• Što še reći: Dajte, i vam će se dati?\n\n"
+  ],
+  [
+   "^Šio nam pokazuje priča o trunu i brvnu\\?$",
+   "\n\n•• Šio nam pokazuje priča o trunu i brvnu?\n\n"
+  ],
+  [
+   "^=== —\\n+Tijelovo \\(Brašančevo\\)\\.$",
+   "\n\n• Tijelovo (Brašančevo)\n\n"
+  ],
+  [
+   "^Kako je uveden ovaj blagdan \\?$",
+   "\n\n•• Kako je uveden ovaj blagdan?\n\n"
+  ],
+  [
+   "^Zašto se obdržavaju na ovaj blagdan tako sjajni\\n+ophodi \\?$",
+   "\n\n•• Zašto se obdržavaju na ovaj blagdan tako sjajni ophodi?\n\n"
+  ],
+  [
+   "^Kaka se slavi ovaj blagilan\\?$",
+   "\n\n•• Kako se slavi ovaj blagdan?\n\n"
+  ],
+  [
+   "^Što nam dakle valja kao katolicima vjerovati o ovome\\n+presvetom otajstvu\\?$",
+   "\n\n•• Što nam dakle valja kao katolicima vjerovati o ovome presvetom otajstvu?\n\n"
+  ],
+  [
+   "^A zašto to vjerujemo \\?$",
+   "\n\n•• A zašto to vjerujemo?\n\n"
+  ],
+  [
+   "^Tko nam pak svjedoči, da se ove riječi imaju ovako\\n+razumjeti \\?$",
+   "\n\n•• Tko nam pak svjedoči, da se ove riječi imaju ovako razumjeti?\n\n"
+  ],
+  [
+   "^Zašto naredi Isus ovo presveto olajstvo \\?$",
+   "\n\n•• Zašto naredi Isus ovo presveto olajstvo?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 6, 56—59\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 6, 56—59\n\n"
+  ],
+  [
+   "^Zašto veli Spasitelj : Tijelo moje jest prava hrana\\?$",
+   "\n\n•• Zašto veli Spasitelj : Tijelo moje jest prava hrana?\n\n"
+  ],
+  [
+   "^Zašto reče isus: Ovo je kruh, što sigje s neba\\?$",
+   "\n\n•• Zašto reče Isus: Ovo je kruh, što sigje s neba?\n\n"
+  ],
+  [
+   "^Kako nam valja pristupiti k stolu Gospodnjemu, da\\n+stečemo sve ove milosti\\?$",
+   "\n\n•• Kako nam valja pristupiti k stolu Gospodnjemu, da stečemo sve ove milosti?\n\n"
+  ],
+  [
+   "^Kako se valja ponašati kod same pričesti\\?$",
+   "\n\n•• Kako se valja ponašati kod same pričesti?\n\n"
+  ],
+  [
+   "^Što valja činiti poslije svete pričesti\\?$",
+   "\n\n•• Što valja činiti poslije svete pričesti?\n\n"
+  ],
+  [
+   "^Druga nedjelja po Duhovima\\.$",
+   "\n\n• Druga nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 14, 16—24\\.$",
+   "\n\n•• Evangjelje po sv. Luki 14, 16—24\n\n"
+  ],
+  [
+   "^Koji su io, koji se izpričavahu \\?$",
+   "\n\n•• Koji su to, koji se izpričavahu?\n\n"
+  ],
+  [
+   "^Tko su ti drugi\\?$",
+   "\n\n•• Tko su ti drugi?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+\\*k\\n+Treća nedjelja po Duhovima\\.$",
+   "\n\n• Treća nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^livangjelje sv\\. Luke 15, 1—10\\.$",
+   "\n\n•• Evangjelje po sv. Luki 15, 1—10\n\n"
+  ],
+  [
+   "^Zašto su dolazili grješnici k isusu a Isus k njima \\?$",
+   "\n\n•• Zašto su dolazili grješnici k Isusu a Isus k njima?\n\n"
+  ],
+  [
+   "^Smijemo li se i s opakim ljudima družiti \\?$",
+   "\n\n•• Smijemo li se i s opakim ljudima družiti?\n\n"
+  ],
+  [
+   "^Zašto su mrmljali farizeji\\?$",
+   "\n\n•• Zašto su mrmljali farizeji?\n\n"
+  ],
+  [
+   "^Zašto se posluži Isukrst pričom o izgubljenoj ovci\\.i\\n+grošu \\?$",
+   "\n\n•• Zašto se posluži Isukrst pričom o izgubljenoj ovci.i grošu?\n\n"
+  ],
+  [
+   "^Postupa li i sad Isus ovako s grješnicima\\?$",
+   "\n\n•• Postupa li i sad Isus ovako s grješnicima?\n\n"
+  ],
+  [
+   "^Zašto se raduju angjeli na nebu nad grješnikom,\\n+koji pokoru čini\\?$",
+   "\n\n•• Zašto se raduju angjeli na nebu nad grješnikom, koji pokoru čini?\n\n"
+  ],
+  [
+   "^Zašto je veće veselje na nebu nad jednim pokornikom,\\n+nego nad devedeset i devet pravednika\\?$",
+   "\n\n•• Zašto je veće veselje na nebu nad jednim pokornikom, nego nad devedeset i devet pravednika?\n\n"
+  ],
+  [
+   "^Ne bi li dakle probitačno bilo griješiti, pa onda obrativši\\n+se — to više Boga uzradovati \\?$",
+   "\n\n•• Ne bi li dakle probitačno bilo griješiti, pa onda obrativši se — to više Boga uzradovati?\n\n"
+  ],
+  [
+   "^Amen\\. e\\.\\n+Četvrta nedjelja po Duhovima\\.$",
+   "\n\n• Četvrta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 5, 1\\-—11\\.$",
+   "\n\n•• Evangjelje po sv. Luki 5, 1—11\n\n"
+  ],
+  [
+   "^Što poučna sadržaju riječi: i zamoli isus Simona itd\\. \\?$",
+   "\n\n•• Što poučna sadržaju riječi: i zamoli Isus Simona itd\n\n"
+  ],
+  [
+   "^Zašto učaše Isus iz lagjice Petrove\\?$",
+   "\n\n•• Zašto učaše Isus iz lagjice Petrove?\n\n"
+  ],
+  [
+   "^Što nam pokazuje ona okolnost, da je Petar, bacivši\\n+mrežu na riječ Isusovu, ulovio toliku silu riba\\?$",
+   "\n\n•• Što nam pokazuje ona okolnost, da je Petar, bacivši mrežu na riječ Isusovu, ulovio toliku silu riba?\n\n"
+  ],
+  [
+   "^U čem se sastoji dobra nakana\\?$",
+   "\n\n•• U čem se sastoji dobra nakana?\n\n"
+  ],
+  [
+   "^Tko su oni ljudi, koji ništa ne uloviše \\?$",
+   "\n\n•• Tko su oni ljudi, koji ništa ne uloviše?\n\n"
+  ],
+  [
+   "^Što se vidi iz riječi Petrovih: Izigji od\\. mene\\n+Gospode! itd\\. \\?$",
+   "\n\n•• Što se vidi iz riječi Petrovih: Izigji od. mene Gospode! itd\n\n"
+  ],
+  [
+   "^Što znamo o životu svetoga Ivana\\?$",
+   "\n\n•• Što znamo o životu svetoga Ivana?\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Luki 1, 37—68\\.$",
+   "\n\n•• Evangjelje po sv. Luki 1\n\n"
+  ],
+  [
+   "^Na što nas potiče radost susjeda i rogjaka \\?$",
+   "\n\n•• Na što nas potiče radost susjeda i rogjaka?\n\n"
+  ],
+  [
+   "^Što se mogu učiti roditelji i odgojitelji iz onoga\\n+pitanja: Što će biti ovaj dječak\\?$",
+   "\n\n•• Što se mogu učiti roditelji i odgojitelji iz onoga pitanja: Što će biti ovaj dječak?\n\n"
+  ],
+  [
+   "^Bi li valjalo da se i sama djeca ovako popitaju \\?$",
+   "\n\n•• Bi li valjalo da se i sama djeca ovako popitaju?\n\n"
+  ],
+  [
+   "^===\\n+Svetkovina svetih apostola Petra\\n+i Pavla\\.$",
+   "\n\n• Svetkovina svetih apostola Petra i Pavla\n\n"
+  ],
+  [
+   "^Što nam pripovijeda sveta povjesnica o poglavici\\n+apostolskom svetom Petru\\?$",
+   "\n\n•• Što nam pripovijeda sveta povjesnica o poglavici apostolskom svetom Petru?\n\n"
+  ],
+  [
+   "^Što znamo o svetom Pavlu apostolu\\?$",
+   "\n\n•• Što znamo o svetom Pavlu apostolu?\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Mateju 16, 13—19\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 16, 13—19\n\n"
+  ],
+  [
+   "^Zašto upita Isus učenike za koga ga drže\\?$",
+   "\n\n•• Zašto upita Isus učenike za koga ga drže?\n\n"
+  ],
+  [
+   "^Zašto odgovori sam Petar\\?$",
+   "\n\n•• Zašto odgovori sam Petar?\n\n"
+  ],
+  [
+   "^A otkud znaiijaše Petar, da je Isukrst sin Božji\\?$",
+   "\n\n•• A otkud znadijaše Petar, da je Isukrst sin Božji?\n\n"
+  ],
+  [
+   "^Kakovu je nagradu stekao Petar onim očitovanjem \\?$",
+   "\n\n•• Kakovu je nagradu stekao Petar onim očitovanjem?\n\n"
+  ],
+  [
+   "^Što se razumijeva pod ključevima kraljevstva\\n+nebeskoga \\?$",
+   "\n\n•• Što se razumijeva pod ključevima kraljevstva nebeskoga?\n\n"
+  ],
+  [
+   "^Koja je dakle prava crkva po riječima Isusovim \\?$",
+   "\n\n•• Koja je dakle prava crkva po riječima Isusovim?\n\n"
+  ],
+  [
+   "^Dakle se zbilja ne može spasti izvan katoličke\\n+crkve\\?$",
+   "\n\n•• Dakle se zbilja ne može spasti izvan katoličke crkve?\n\n"
+  ],
+  [
+   "^Hoće li svi propasti, koji su izvan rimske crkve\\?$",
+   "\n\n•• Hoće li svi propasti, koji su izvan rimske crkve?\n\n"
+  ],
+  [
+   "^Peta nedjelja po Duhovima\\.$",
+   "\n\n• Peta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Maleja 5, 20—\\#4\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 5, 20—24\n\n"
+  ],
+  [
+   "^Kakova je bila pravednost farizeja \\?$",
+   "\n\n•• Kakova je bila pravednost farizeja?\n\n"
+  ],
+  [
+   "^U čem se dakle sasioji prava pravednost\\?$",
+   "\n\n•• U čem se dakle sasioji prava pravednost?\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti, što ovdje govori Isus o\\n+mržnji i psovanju \\?$",
+   "\n\n•• Kako se ima razumjeti, što ovdje govori Isus o mržnji i psovanju?\n\n"
+  ],
+  [
+   "^Zašto nam valja poći s bližnjim se pomiriti\\?$",
+   "\n\n•• Zašto nam valja poći s bližnjim se pomiriti?\n\n"
+  ],
+  [
+   "^Kakovim se načinom valja s bližnjim pomiriti \\?$",
+   "\n\n•• Kakovim se načinom valja s bližnjim pomiriti?\n\n"
+  ],
+  [
+   "^25\\n+Šesta nedjelja po Duhovima\\.$",
+   "\n\n• Šesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^livangjelje sv\\. Marka 8, 1—9\\.$",
+   "\n\n•• Evangjelje po sv. Marku 8, 1—9\n\n"
+  ],
+  [
+   "^Što nas uči narod, koji bijaše s Isusom\\?$",
+   "\n\n•• Što nas uči narod, koji bijaše s Isusom?\n\n"
+  ],
+  [
+   "^Što nas uče riječi Isusove: Žao mi je naroda\\?$",
+   "\n\n•• Što nas uče riječi Isusove: Žao mi je naroda?\n\n"
+  ],
+  [
+   "^Blagoslivlje li i katolička crkva hranu\\?$",
+   "\n\n•• Blagoslivlje li i katolička crkva hranu?\n\n"
+  ],
+  [
+   "^Sedma nedjelja po Duhovima\\.$",
+   "\n\n• Sedma nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Erangjelje sv\\. Mateja 7, 15—21\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 7, 15—21\n\n"
+  ],
+  [
+   "^Tko su lažni proroci\\?$",
+   "\n\n•• Tko su lažni proroci?\n\n"
+  ],
+  [
+   "^Koji ljudi spadaju osobito u današnje vrijeme megju\\n+lažne proroke\\?$",
+   "\n\n•• Koji ljudi spadaju osobito u današnje vrijeme megju lažne proroke?\n\n"
+  ],
+  [
+   "^Koji se ljudi mogu još nazvati lažnim prorocima \\?$",
+   "\n\n•• Koji se ljudi mogu još nazvati lažnim prorocima?\n\n"
+  ],
+  [
+   "^Kako dolaze svi ovi u ovčijem odijelu \\?$",
+   "\n\n•• Kako dolaze svi ovi u ovčijem odijelu?\n\n"
+  ],
+  [
+   "^Po čemu se mogu poznati lažni proroci\\?$",
+   "\n\n•• Po čemu se mogu poznati lažni proroci?\n\n"
+  ],
+  [
+   "^Zašto kaže Isus: Svako drvo, koje dobra roda ne\\n+rodi, posjeći će se itd\\.\\?$",
+   "\n\n•• Zašto kaže Isus: Svako drvo, koje dobra roda ne rodi, posjeći će se itd\n\n"
+  ],
+  [
+   "^Amen\\. '\\n+Na dan sv\\. apostola Jakova\\n+starijeg\\.$",
+   "\n\n• Na dan sv. apostola Jakova starijeg\n\n"
+  ],
+  [
+   "^Što znamo o životu svetoga ovoga apostola \\?$",
+   "\n\n•• Što znamo o životu svetoga ovoga apostola?\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Mateju 20, 20—283\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 20, 20—23\n\n"
+  ],
+  [
+   "^Što je upravo tražila ta mati od Gospodina\\?$",
+   "\n\n•• Što je upravo tražila ta mati od Gospodina?\n\n"
+  ],
+  [
+   "^Zašto kaže Isus: Vi ne znate, što prosite \\?$",
+   "\n\n•• Zašto kaže Isus: Vi ne znate, što prosite?\n\n"
+  ],
+  [
+   "^Kako se imaju razumijevati riječi Isusove: Možete li\\n+piti čašu, što ću je ja piti\\?$",
+   "\n\n•• Kako se imaju razumijevati riječi Isusove: Možete li piti čašu, što ću je ja piti?\n\n"
+  ],
+  [
+   "^Što je hrabrilo našega svetoga apostola i sve sluge\\n+Božje u mukama \\?$",
+   "\n\n•• Što je hrabrilo našega svetoga apostola i sve sluge Božje u mukama?\n\n"
+  ],
+  [
+   "^Ne ćemo li biti strpljivi, da veseli u\\n+nevoljama kad se toga sjetimo\\?$",
+   "\n\n•• Ne ćemo li biti strpljivi, da veseli u nevoljama kad se toga sjetimo?\n\n"
+  ],
+  [
+   "^Zašto kaže Spasitelj: Da sjedete meni s desne ili\\n+s lijeve ne mogu vam dati\\?$",
+   "\n\n•• Zašto kaže Spasitelj: Da sjedete meni s desne ili s lijeve ne mogu vam dati?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Osma nedjelja po Duhovima\\.$",
+   "\n\n• Osma nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 16, 1—9\\.$",
+   "\n\n•• Evangjelje po sv. Luki 16, 1—9\n\n"
+  ],
+  [
+   "^Tko se razumijeva pod bogatim čovjekom i njegovim\\n+upraviteljem \\?$",
+   "\n\n•• Tko se razumijeva pod bogatim čovjekom i njegovim upraviteljem?\n\n"
+  ],
+  [
+   "^Zašto upotrehi Isus ovu priču\\?$",
+   "\n\n•• Zašto upotrehi Isus ovu priču?\n\n"
+  ],
+  [
+   "^Tke je rasipnik \\?$",
+   "\n\n•• Tke je rasipnik?\n\n"
+  ],
+  [
+   "^Na što zavodi rasipnost \\?$",
+   "\n\n•• Na što zavodi rasipnost?\n\n"
+  ],
+  [
+   "^Zašto je pohvalio bogataš upravitelja \\?$",
+   "\n\n•• Zašto je pohvalio bogataš upravitelja?\n\n"
+  ],
+  [
+   "^Kako se razumijeva opomena: Valja nepravednim\\n+bogatstvom prijatelja tražiti\\?$",
+   "\n\n•• Kako se razumijeva opomena: Valja nepravednim bogatstvom prijatelja tražiti?\n\n"
+  ],
+  [
+   "^Koji su to prijatelji\\?$",
+   "\n\n•• Koji su to prijatelji?\n\n"
+  ],
+  [
+   "^Deveta nedjelja po Duhovima\\.$",
+   "\n\n• Deveta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sr\\. Luke 19, 41—47\\.$",
+   "\n\n•• Evangjelje po sv. Luki 19, 41—47\n\n"
+  ],
+  [
+   "^Kad posjeti Gospodin Jeruzalem \\?$",
+   "\n\n•• Kad posjeti Gospodin Jeruzalem?\n\n"
+  ],
+  [
+   "^Tko se može još razumijevati pod neskrušenim\\n+Jeruzalemom \\?$",
+   "\n\n•• Tko se može još razumijevati pod neskrušenim Jeruzalemom?\n\n"
+  ],
+  [
+   "^Kako se ispunilo Isusovo proročanstva \\?$",
+   "\n\n•• Kako se ispunilo Isusovo proročanstva?\n\n"
+  ],
+  [
+   "^Kako je to, da su bili u erkvi kupci i prodavaoci \\?$",
+   "\n\n•• Kako je to, da su bili u erkvi kupci i prodavaoci?\n\n"
+  ],
+  [
+   "^Pa zašto se tako razljuti Spasitelj na kupce i\\n+prodavaoce\\?$",
+   "\n\n•• Pa zašto se tako razljuti Spasitelj na kupce i prodavaoce?\n\n"
+  ],
+  [
+   "^Kako nam se dakie valja u crkvama viadati\\?$",
+   "\n\n•• Kako nam se dakie valja u crkvama viadati?\n\n"
+  ],
+  [
+   "^Plagdan Uzašašća Marijina\\.$",
+   "\n\n• Blagdan Uzašašća Marijina\n\n"
+  ],
+  [
+   "^Kako umrije Marija \\?$",
+   "\n\n•• Kako umrije Marija?\n\n"
+  ],
+  [
+   "^Je li i njezino tijelo istrunulo\\?$",
+   "\n\n•• Je li i njezino tijelo istrunulo?\n\n"
+  ],
+  [
+   "^Kako je bila Marija u neho primljena \\?$",
+   "\n\n•• Kako je bila Marija u neho primljena?\n\n"
+  ],
+  [
+   "^Kako nam valja slaviti današnju svetkovinu\\?$",
+   "\n\n•• Kako nam valja slaviti današnju svetkovinu?\n\n"
+  ],
+  [
+   "^Evangjelje po sv\\. Luki 10, 38—42\\.$",
+   "\n\n•• Evangjelje po sv. Luki 10, 38—42\n\n"
+  ],
+  [
+   "^Zašto se danas čita ovo sv\\. evangjelje \\?$",
+   "\n\n•• Zašto se danas čita ovo sv. evangjelje?\n\n"
+  ],
+  [
+   "^Što učimo od onih dviju sestara u današnjem sv\\.\\n+evangjelju\\?$",
+   "\n\n•• Što učimo od onih dviju sestara u današnjem sv. evangjelju?\n\n"
+  ],
+  [
+   "^Koje je to ,jedno“ potrebito \\?$",
+   "\n\n•• Koje je to ,jedno“ potrebito?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+— 44 —\\n+Deseta nedjelja po Duhovima\\.$",
+   "\n\n• Deseta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Lrangjelje sv\\. Luke 18, 9—14\\.$",
+   "\n\n•• Evangjelje po sv. Luki 18, 9—14\n\n"
+  ],
+  [
+   "^Zašto reče isus priču o farizeju i cariniku \\?$",
+   "\n\n•• Zašto reče Isus priču o farizeju i cariniku?\n\n"
+  ],
+  [
+   "^Zašto se Bogu ne svidje molitva farizejeva \\?$",
+   "\n\n•• Zašto se Bogu ne svidje molitva farizejeva?\n\n"
+  ],
+  [
+   "^Zašto se Bogu tako svidje molitva carinikova\\?$",
+   "\n\n•• Zašto se Bogu tako svidje molitva carinikova?\n\n"
+  ],
+  [
+   "^Što nam valja misliti, kad nas mami napast, da\\n+druge preziremo\\?$",
+   "\n\n•• Što nam valja misliti, kad nas mami napast, da druge preziremo?\n\n"
+  ],
+  [
+   "^Kako će proči oni, koji se ne obratiše, zatim samoljupci\\n+: i častohlepnici \\?$",
+   "\n\n•• Kako će proči oni, koji se ne obratiše, zatim samoljupci : i častohlepnici?\n\n"
+  ],
+  [
+   "^Jedanaesta nedjelja po Duhovima\\.$",
+   "\n\n• Jedanaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Marka 7, 31—37\\.$",
+   "\n\n•• Evangjelje po sv. Marku 7, 31—37\n\n"
+  ],
+  [
+   "^Što vidimo iz prvih riječi današnjega sv\\. evangjelja \\?$",
+   "\n\n•• Što vidimo iz prvih riječi današnjega sv. evangjelja?\n\n"
+  ],
+  [
+   "^Tko je bio taj gluhonijemi, što ga dovedoše k Spa\\-\\n+sitelju \\?$",
+   "\n\n•• Tko je bio taj gluhonijemi, što ga dovedoše k Spasitelju?\n\n"
+  ],
+  [
+   "^Zašto uze Isus gluhonijema iz naroda na samo \\?$",
+   "\n\n•• Zašto uze Isus gluhonijema iz naroda na samo?\n\n"
+  ],
+  [
+   "^Zašto mu se dotače Isus ušiju, jezika itd\\?$",
+   "\n\n•• Zašto mu se dotače Isus ušiju, jezika itd?\n\n"
+  ],
+  [
+   "^Kako se ima razumijevati uzdah Isusov \\?$",
+   "\n\n•• Kako se ima razumijevati uzdah Isusov?\n\n"
+  ],
+  [
+   "^Dvanaesta nedjelja po Duhovima\\.$",
+   "\n\n• Dvanaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^ifvangjelje se\\. Luke 10, 253—937\\.$",
+   "\n\n•• Evangjelje po sv. Luki 10, 23—37\n\n"
+  ],
+  [
+   "^Zašto nazivlje Isus svoje učenike blaženima\\?$",
+   "\n\n•• Zašto nazivlje Isus svoje učenike blaženima?\n\n"
+  ],
+  [
+   "^Što je još potrebno uz vjeru za blaženstvo \\?$",
+   "\n\n•• Što je još potrebno uz vjeru za blaženstvo?\n\n"
+  ],
+  [
+   "^Tko je naš bližnji \\?$",
+   "\n\n•• Tko je naš bližnji?\n\n"
+  ],
+  [
+   "^Kako treba da ljubimo bližnjega\\?$",
+   "\n\n•• Kako treba da ljubimo bližnjega?\n\n"
+  ],
+  [
+   "^Zašto treba bližnjega ljubiti\\?$",
+   "\n\n•• Zašto treba bližnjega ljubiti?\n\n"
+  ],
+  [
+   "^Kako se razumijeva ova priča u duhovnome smislu\\?$",
+   "\n\n•• Kako se razumijeva ova priča u duhovnome smislu?\n\n"
+  ],
+  [
+   "^Što znamo o naregjenju ovoga Svetotajstva \\?$",
+   "\n\n•• Što znamo o naregjenju ovoga Svetotajstva?\n\n"
+  ],
+  [
+   "^Koje su dakle milosti toga Svetotajstva \\?$",
+   "\n\n•• Koje su dakle milosti toga Svetotajstva?\n\n"
+  ],
+  [
+   "^Što valja bolesniku raditi da bude dionikom ove\\n+milosti \\?$",
+   "\n\n•• Što valja bolesniku raditi da bude dionikom ove milosti?\n\n"
+  ],
+  [
+   "^Jesmo li dužni primiti posljednju pomast \\?$",
+   "\n\n•• Jesmo li dužni primiti posljednju pomast?\n\n"
+  ],
+  [
+   "^Sto radi svečenik, kad ide u holesnikovu kuću\\?$",
+   "\n\n•• Što radi svečenik, kad ide u bolesnikovu kuću?\n\n"
+  ],
+  [
+   "^Sto govori svećenik mažuči svetim uljem\\?$",
+   "\n\n•• Što govori svećenik mažući svetim uljem?\n\n"
+  ],
+  [
+   "^Što valja činiti bolesniku kad je primio Svetotajstvo\\n+pomazanja \\?$",
+   "\n\n•• Što valja činiti bolesniku kad je primio Svetotajstvo pomazanja?\n\n"
+  ],
+  [
+   "^\\|\\n+“Frinaesta nedjelja po Duhovima\\.$",
+   "\n\n• Trinaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Sto je bila guba\\?$",
+   "\n\n•• Što je bila guba?\n\n"
+  ],
+  [
+   "^Što se može s gubom isporediti \\?$",
+   "\n\n•• Što se može s gubom isporediti?\n\n"
+  ],
+  [
+   "^Zašto stojahu gubavi iz daleka\\?$",
+   "\n\n•• Zašto stojahu gubavi iz daleka?\n\n"
+  ],
+  [
+   "^Zašto posla Isus gubave k svećenicima\\?$",
+   "\n\n•• Zašto posla Isus gubave k svećenicima?\n\n"
+  ],
+  [
+   "^Zašto upita Isus za drugu devetoricu očišćenika\\?$",
+   "\n\n•• Zašto upita Isus za drugu devetoricu očišćenika?\n\n"
+  ],
+  [
+   "^Što nas uči izliječeni Samaritanac \\?$",
+   "\n\n•• Što nas uči izliječeni Samaritanac?\n\n"
+  ],
+  [
+   "^Svetkovina svetih angjela čuvara\\.$",
+   "\n\n• Svetkovina svetih angjela čuvara\n\n"
+  ],
+  [
+   "^Tko su sveti angjeli \\?$",
+   "\n\n•• Tko su sveti angjeli?\n\n"
+  ],
+  [
+   "^U čemu se sastoji dostojanstvo sv\\. angjela \\?$",
+   "\n\n•• U čemu se sastoji dostojanstvo sv. angjela?\n\n"
+  ],
+  [
+   "^Ljube li nas ti blaženi dusi\\?$",
+   "\n\n•• Ljube li nas ti blaženi dusi?\n\n"
+  ],
+  [
+   "^Kako nam zasvjedočuju sv\\. angjeli čuvari svoju\\n+ljubav i skrb\\?$",
+   "\n\n•• Kako nam zasvjedočuju sv. angjeli čuvari svoju ljubav i skrb?\n\n"
+  ],
+  [
+   "^Što nas uči ta ljubežljiva zaštita svetih angjela\\?$",
+   "\n\n•• Što nas uči ta ljubežljiva zaštita svetih angjela?\n\n"
+  ],
+  [
+   "^Sto od nas zaslužuju ovi zaštitnici\\?$",
+   "\n\n•• Što od nas zaslužuju ovi zaštitnici?\n\n"
+  ],
+  [
+   "^Molitva$",
+   "\n\n•• Molitva\n\n"
+  ],
+  [
+   "^Fvangjelje sv\\. Mateja 18, 1—10\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 18, 1—10\n\n"
+  ],
+  [
+   "^Zašto je stavio Isus dijete megju svoje učenike\\?$",
+   "\n\n•• Zašto je stavio Isus dijete megju svoje učenike?\n\n"
+  ],
+  [
+   "^Kako boće Isus, da s malenima postupamo \\?$",
+   "\n\n•• Kako boće Isus, da s malenima postupamo?\n\n"
+  ],
+  [
+   "^Je li moguće, da ne bude nikakovih sablazni\\?$",
+   "\n\n•• Je li moguće, da ne bude nikakovih sablazni?\n\n"
+  ],
+  [
+   "^Što hoće Isus da reče kad govori o odsjecanju uda \\?$",
+   "\n\n•• Što hoće Isus da reče kad govori o odsjecanju uda?\n\n"
+  ],
+  [
+   "^Rad česa se još imamo bojati smučivanja \\?$",
+   "\n\n•• Rad česa se još imamo bojati smučivanja?\n\n"
+  ],
+  [
+   "^Četrnaesta nedjelja po Duhovima\\.$",
+   "\n\n• Četrnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Lvangjelje sv\\. Mateja 6, 24—33\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 6, 24—33\n\n"
+  ],
+  [
+   "^Zašto zabranjuje Isus da odviše prianjamo i da se\\n+brinemo za zemaljska dobra\\?$",
+   "\n\n•• Zašto zabranjuje Isus da odviše prianjamo i da se brinemo za zemaljska dobra?\n\n"
+  ],
+  [
+   "^Tko su ona dva gospodara, kojima nije moći zajedno\\n+služiti\\?$",
+   "\n\n•• Tko su ona dva gospodara, kojima nije moći zajedno služiti?\n\n"
+  ],
+  [
+   "^Kome koristi bogatstvo, a kome škodi\\?$",
+   "\n\n•• Kome koristi bogatstvo, a kome škodi?\n\n"
+  ],
+  [
+   "^Zašto nam stavlja dragi Spasitelj za primjer ptice\\n+nebeske i ljiljane poljske\\?$",
+   "\n\n•• Zašto nam stavlja dragi Spasitelj za primjer ptice nebeske i ljiljane poljske?\n\n"
+  ],
+  [
+   "^Zar da se upravo ništa ne skrhimo za vremenito \\?$",
+   "\n\n•• Zar da se upravo ništa ne skrbimo za vremenito?\n\n"
+  ],
+  [
+   "^Što nas može osloboditi od suvišnih briga\\?$",
+   "\n\n•• Što nas može osloboditi od suvišnih briga?\n\n"
+  ],
+  [
+   "^Kako postajemo dostojni Božje pomoći\\?$",
+   "\n\n•• Kako postajemo dostojni Božje pomoći?\n\n"
+  ],
+  [
+   "^Zašto se mnoge obitelji ne mogu dokopati trajna\\n+vremenita blagostanja \\?$",
+   "\n\n•• Zašto se mnoge obitelji ne mogu dokopati trajna vremenita blagostanja?\n\n"
+  ],
+  [
+   "^—=_\\n+=a\\n+Narogjenje Marijino\\.$",
+   "\n\n• Narogjenje Marijino\n\n"
+  ],
+  [
+   "^Zašto slavimo današnju svetkovinu \\?$",
+   "\n\n•• Zašto slavimo današnju svetkovinu?\n\n"
+  ],
+  [
+   "^Koga sve razveseli porogjenje Marijino \\?$",
+   "\n\n•• Koga sve razveseli porogjenje Marijino?\n\n"
+  ],
+  [
+   "^Što da radimo na današnji dan\\?$",
+   "\n\n•• Što da radimo na današnji dan?\n\n"
+  ],
+  [
+   "^Petnaesta nedjelja po Duhovima,$",
+   "\n\n• Petnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 7, 11—16\\.$",
+   "\n\n•• Evangjelje po sv. Luki 7, 11—16\n\n"
+  ],
+  [
+   "^Česa nas opominje preminuli mladić\\?$",
+   "\n\n•• Česa nas opominje preminuli mladić?\n\n"
+  ],
+  [
+   "^Što nas uči ovaj sprovod naimski\\?$",
+   "\n\n•• Što nas uči ovaj sprovod naimski?\n\n"
+  ],
+  [
+   "^Zašto se sažali Isusu na ovu udovu\\?$",
+   "\n\n•• Zašto se sažali Isusu na ovu udovu?\n\n"
+  ],
+  [
+   "^Što nam predstavlja umrli mladić i plačna majka\\?$",
+   "\n\n•• Što nam predstavlja umrli mladić i plačna majka?\n\n"
+  ],
+  [
+   "^Zašto reče Isus udovi: Ne plači\\?$",
+   "\n\n•• Zašto reče Isus udovi: Ne plači?\n\n"
+  ],
+  [
+   "^Što nas uči uzkrišenje mladića\\?$",
+   "\n\n•• Što nas uči uzkrišenje mladića?\n\n"
+  ],
+  [
+   "^Zašto sam Isus predade majci uskrišenog mladića \\?$",
+   "\n\n•• Zašto sam Isus predade majci uskrišenog mladića?\n\n"
+  ],
+  [
+   "^Što nas uči narod, što se tamo nalazio\\?$",
+   "\n\n•• Što nas uči narod, što se tamo nalazio?\n\n"
+  ],
+  [
+   "^Šesnaesta nedjelja po Duhovima\\.$",
+   "\n\n• Šesnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Luke 14, 1—11\\.$",
+   "\n\n•• Evangjelje po sv. Luki 14, 1—11\n\n"
+  ],
+  [
+   "^Zašto je Isus s farizejima blagovao \\?$",
+   "\n\n•• Zašto je Isus s farizejima blagovao?\n\n"
+  ],
+  [
+   "^Zašto su oni pazili na njega \\?$",
+   "\n\n•• Zašto su oni pazili na njega?\n\n"
+  ],
+  [
+   "^Zašto se skupost broji u sedam glavnih grijeha \\?$",
+   "\n\n•• Zašto se skupost broji u sedam glavnih grijeha?\n\n"
+  ],
+  [
+   "^Zašto upita Isus: Je li slobodno u suhotu liječiti \\?$",
+   "\n\n•• Zašto upita Isus: Je li slobodno u suhotu liječiti?\n\n"
+  ],
+  [
+   "^Kakao treba da svetimo nedjelje i svece\\?$",
+   "\n\n•• Kakao treba da svetimo nedjelje i svece?\n\n"
+  ],
+  [
+   "^Što nam nalaže isus pričom o gostovima\\?$",
+   "\n\n•• Što nam nalaže Isus pričom o gostovima?\n\n"
+  ],
+  [
+   "^— 462 —\\n+Sedamnaesta nedjelja po Duhovima\\.$",
+   "\n\n• Sedamnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^bvangjelje sv\\. Mateja 22, 34—46\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 22, 34—46\n\n"
+  ],
+  [
+   "^Zašto moramo Boga ljubiti\\?$",
+   "\n\n•• Zašto moramo Boga ljubiti?\n\n"
+  ],
+  [
+   "^Kako moramo Boga ljubiti\\?$",
+   "\n\n•• Kako moramo Boga ljubiti?\n\n"
+  ],
+  [
+   "^Kako će moći čovjek sve više Boga ljubiti\\?$",
+   "\n\n•• Kako će moći čovjek sve više Boga ljubiti?\n\n"
+  ],
+  [
+   "^Kad imamo ovršivati ljubav Božju\\?$",
+   "\n\n•• Kad imamo ovršivati ljubav Božju?\n\n"
+  ],
+  [
+   "^Zašto upita isus: Što mislite za Krista \\?$",
+   "\n\n•• Zašto upita Isus: Što mislite za Krista?\n\n"
+  ],
+  [
+   "^Amen\\.\\n+Osamnaesta nedjela po Duhovima\\.$",
+   "\n\n• Osamnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^kvangjelje sv\\. Mateja 9, 1—8\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 9, 1—8\n\n"
+  ],
+  [
+   "^Koji bijaše grad, što ga evangjelje zove gradom\\n+Isusovim \\?$",
+   "\n\n•• Koji bijaše grad, što ga evangjelje zove gradom Isusovim?\n\n"
+  ],
+  [
+   "^Sto se učimo od onih, koji su donijeli bolesnika\\n+k Isusu \\?$",
+   "\n\n•• Što se učimo od onih, koji su donijeli bolesnika k Isusu?\n\n"
+  ],
+  [
+   "^Zašto Spasitelj oprosti ovomu bolesniku najprije\\n+grijehe \\?$",
+   "\n\n•• Zašto Spasitelj oprosti ovomu bolesniku najprije grijehe?\n\n"
+  ],
+  [
+   "^Što očutješe farizeji, kad je Isus bolesnicima otpustio\\n+grijehe \\?$",
+   "\n\n•• Što očutješe farizeji, kad je Isus bolesnicima otpustio grijehe?\n\n"
+  ],
+  [
+   "^Kako je dokazao Isus, da je on Bog i vlastan praštati\\n+urijshe \\?$",
+   "\n\n•• Kako je dokazao Isus, da je on Bog i vlastan praštati grijehe?\n\n"
+  ],
+  [
+   "^Što nas uči Isusov ozbiljni ukor: Zašto mislite zlo \\?$",
+   "\n\n•• Što nas uči Isusov ozbiljni ukor: Zašto mislite zlo?\n\n"
+  ],
+  [
+   "^Što se učimo od svijeta, koji je hvalio Boga \\?$",
+   "\n\n•• Što se učimo od svijeta, koji je hvalio Boga?\n\n"
+  ],
+  [
+   "^Deveinaesta nedjelja po Duhovima\\.$",
+   "\n\n• Devetnaesta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^lvangjelje sv\\. Mateja 22, 1— 14\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 22, 1—14\n\n"
+  ],
+  [
+   "^Tko je kralj u ovoj priči\\?$",
+   "\n\n•• Tko je kralj u ovoj priči?\n\n"
+  ],
+  [
+   "^Tko su ti pozvanici \\?$",
+   "\n\n•• Tko su ti pozvanici?\n\n"
+  ],
+  [
+   "^Tko bijaše mjesto njih pozvan \\?$",
+   "\n\n•• Tko bijaše mjesto njih pozvan?\n\n"
+  ],
+  [
+   "^Sto još prispodablja Spasitelj s gozbom \\?$",
+   "\n\n•• Što još prispodablja Spasitelj s gozbom?\n\n"
+  ],
+  [
+   "^Koja je to svadbena odjeća, šio je moramo u\\n+vječnost donijeti \\?$",
+   "\n\n•• Koja je to svadbena odjeća, šio je moramo u vječnost donijeti?\n\n"
+  ],
+  [
+   "^Dvadeseta nedjelja po Duhovima,$",
+   "\n\n• Dvadeseta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana £, 46—58\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 4\n\n"
+  ],
+  [
+   "^Što nas već u početku uči kraljev čovjek \\?$",
+   "\n\n•• Što nas već u početku uči kraljev čovjek?\n\n"
+  ],
+  [
+   "^Zašto reče Isus: Ne vjerujete, ako ne vidite čudesa\\?$",
+   "\n\n•• Zašto reče Isus: Ne vjerujete, ako ne vidite čudesa?\n\n"
+  ],
+  [
+   "^Sto nas uči bolest sinovljeva \\?$",
+   "\n\n•• Što nas uči bolest sinovljeva?\n\n"
+  ],
+  [
+   "^Kako treba da se čovjek vlada u bolesti\\?$",
+   "\n\n•• Kako treba da se čovjek vlada u bolesti?\n\n"
+  ],
+  [
+   "^Zašto upita kraljev čovjek svoje siuge za uru, kad\\n+odlahnu sinu njegovu\\?$",
+   "\n\n•• Zašto upita kraljev čovjek svoje siuge za uru, kad odlahnu sinu njegovu?\n\n"
+  ],
+  [
+   "^Što nas uči dogagjaj, da je sva obitelj toga kraljeva\\n+j čovjeka u isusa povjerovala \\?$",
+   "\n\n•• Što nas uči dogagjaj, da je sva obitelj toga kraljeva čovjeka u Isusa povjerovala?\n\n"
+  ],
+  [
+   "^===\\n+===\\n+Blagdan crkvene posvedbe\\.$",
+   "\n\n• Blagdan crkvene posvedbe\n\n"
+  ],
+  [
+   "^Česa nas spominje taj blagdan \\?$",
+   "\n\n•• Česa nas spominje taj blagdan?\n\n"
+  ],
+  [
+   "^Je li crkvena posvedba što nova\\?$",
+   "\n\n•• Je li crkvena posvedba što nova?\n\n"
+  ],
+  [
+   "^Kako se posvećuju kuće Božje u katoličkoj crkvi\\?$",
+   "\n\n•• Kako se posvećuju kuće Božje u katoličkoj crkvi?\n\n"
+  ],
+  [
+   "^Zašto se crkve svete\\?$",
+   "\n\n•• Zašto se crkve svete?\n\n"
+  ],
+  [
+   "^Fvangjelje sv\\. Luke 19, 1—10\\.$",
+   "\n\n•• Evangjelje po sv. Luki 19, 1—10\n\n"
+  ],
+  [
+   "^Tko bijaše Zakej i zašto hijede vidjeti Isusa\\?$",
+   "\n\n•• Tko bijaše Zakej i zašto hijede vidjeti Isusa?\n\n"
+  ],
+  [
+   "^Što učini Zakej čuvši ovo od Isusa \\?$",
+   "\n\n•• Što učini Zakej čuvši ovo od Isusa?\n\n"
+  ],
+  [
+   "^Kako je došlo spasenje kući Zakejevoj\\?$",
+   "\n\n•• Kako je došlo spasenje kući Zakejevoj?\n\n"
+  ],
+  [
+   "^Smijemo li na dan crkvene posvedbe jedan drugoga\\n+pozvati i posjetiti \\?$",
+   "\n\n•• Smijemo li na dan crkvene posvedbe jedan drugoga pozvati i posjetiti?\n\n"
+  ],
+  [
+   "^Svi Sveti\\.$",
+   "\n\n• Svi Sveti\n\n"
+  ],
+  [
+   "^Kako je nastala ova sveikovina\\?$",
+   "\n\n•• Kako je nastala ova sveikovina?\n\n"
+  ],
+  [
+   "^Zašto uvede crkva tu svetkovinu \\?$",
+   "\n\n•• Zašto uvede crkva tu svetkovinu?\n\n"
+  ],
+  [
+   "^Što je dakle upravo to štovanje \\?$",
+   "\n\n•• Što je dakle upravo to štovanje?\n\n"
+  ],
+  [
+   "^Zašto štujemo svece\\?$",
+   "\n\n•• Zašto štujemo svece?\n\n"
+  ],
+  [
+   "^Dali se tim što umanjuje ono štovanje, koje smo\\n+Bogu dužni\\?$",
+   "\n\n•• Dali se tim što umanjuje ono štovanje, koje smo Bogu dužni?\n\n"
+  ],
+  [
+   "^Zašto zazivamo u potrebi svece u pomoć \\?$",
+   "\n\n•• Zašto zazivamo u potrebi svece u pomoć?\n\n"
+  ],
+  [
+   "^Što je potrebno, da bude štovanje i zazivanje Bogu i\\n+sveiima povolino\\?$",
+   "\n\n•• Što je potrebno, da bude štovanje i zazivanje Bogu i sveiima povolino?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 5, 1—12\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 5, 1—12\n\n"
+  ],
+  [
+   "^Zašto se čita danas evangjelje od osam blaženosti \\?$",
+   "\n\n•• Zašto se čita danas evangjelje od osam blaženosti?\n\n"
+  ],
+  [
+   "^Koji su siromasi duhom\\?$",
+   "\n\n•• Koji su siromasi duhom?\n\n"
+  ],
+  [
+   "^Tko je u istinu krotak \\?$",
+   "\n\n•• Tko je u istinu krotak?\n\n"
+  ],
+  [
+   "^Tko su ti tužni, koji će se jednoć utješiti\\?$",
+   "\n\n•• Tko su ti tužni, koji će se jednoć utješiti?\n\n"
+  ],
+  [
+   "^Kakav je to glad i žegja pravde, koja će se jednom\\n+utažiti \\?$",
+   "\n\n•• Kakav je to glad i žegja pravde, koja će se jednom utažiti?\n\n"
+  ],
+  [
+   "^Koji su milostivi \\?$",
+   "\n\n•• Koji su milostivi?\n\n"
+  ],
+  [
+   "^Koji su čista srca\\?$",
+   "\n\n•• Koji su čista srca?\n\n"
+  ],
+  [
+   "^Zašto se nazivlju mirni Božjim sinovima\\?$",
+   "\n\n•• Zašto se nazivlju mirni Božjim sinovima?\n\n"
+  ],
+  [
+   "^Kojima pripada pošljednja blaženost\\?$",
+   "\n\n•• Kojima pripada pošljednja blaženost?\n\n"
+  ],
+  [
+   "^m\\n+===\\n+Dušni dan\\.$",
+   "\n\n• Dušni dan\n\n"
+  ],
+  [
+   "^Kaki je to dan dušni dan\\?$",
+   "\n\n•• Kaki je to dan dušni dan?\n\n"
+  ],
+  [
+   "^Zašto se upravo danas slavi uspomena tih duša\\?$",
+   "\n\n•• Zašto se upravo danas slavi uspomena tih duša?\n\n"
+  ],
+  [
+   "^Koja se svetkovina opslužuje neposredno pred\\n+dušnim danom \\?$",
+   "\n\n•• Koja se svetkovina opslužuje neposredno pred dušnim danom?\n\n"
+  ],
+  [
+   "^Je li katoličko groblje časno mjesto \\?$",
+   "\n\n•• Je li katoličko groblje časno mjesto?\n\n"
+  ],
+  [
+   "^Od kakove je znamenitosti i važnosti groblje za\\n+mrtve \\?$",
+   "\n\n•• Od kakove je znamenitosti i važnosti groblje za mrtve?\n\n"
+  ],
+  [
+   "^Je li groblje i za žive od velike važnosti\\?$",
+   "\n\n•• Je li groblje i za žive od velike važnosti?\n\n"
+  ],
+  [
+   "^Što slijedi odatle \\?$",
+   "\n\n•• Što slijedi odatle?\n\n"
+  ],
+  [
+   "^Što se čini u erkvi na dušni dan\\?$",
+   "\n\n•• Što se čini u erkvi na dušni dan?\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Ivana 5, 25—29\\.$",
+   "\n\n•• Evangjelje po sv. Ivanu 5, 25—29\n\n"
+  ],
+  [
+   "^O čemu nas uvjerava ovo sv\\. evangjelje\\?$",
+   "\n\n•• O čemu nas uvjerava ovo sv. evangjelje?\n\n"
+  ],
+  [
+   "^Kako će uskrsnuti mrtvi\\?$",
+   "\n\n•• Kako će uskrsnuti mrtvi?\n\n"
+  ],
+  [
+   "^Pa kako će moči gnjila tjelesa, kojih su čestice možda\\n+po čitavom svijetu raznešene, opet ustati\\?$",
+   "\n\n•• Pa kako će moći gnjila tjelesa, kojih su čestice možda po čitavom svijetu raznešene, opet ustati?\n\n"
+  ],
+  [
+   "^Zašto će Spasitelj na sudnji dan uzbuditi tjelesa \\?$",
+   "\n\n•• Zašto će Spasitelj na sudnji dan uzbuditi tjelesa?\n\n"
+  ],
+  [
+   "^Hoćemo li mi svi jednako uskrsnuti\\?$",
+   "\n\n•• Hoćemo li mi svi jednako uskrsnuti?\n\n"
+  ],
+  [
+   "^Budući da će naša tjelesa uskrsnuti, što nam valja\\n+zato činiti\\?$",
+   "\n\n•• Budući da će naša tjelesa uskrsnuti, što nam valja zato činiti?\n\n"
+  ],
+  [
+   "^Zašto se upravo danas čita ovo evangjelje\\?$",
+   "\n\n•• Zašto se upravo danas čita ovo evangjelje?\n\n"
+  ],
+  [
+   "^Zašto vjeruje katolik u čistilište\\?$",
+   "\n\n•• Zašto vjeruje katolik u čistilište?\n\n"
+  ],
+  [
+   "^Kakova je muka u čistilištu\\?$",
+   "\n\n•• Kakova je muka u čistilištu?\n\n"
+  ],
+  [
+   "^Kako možemo pomoći tim nevoljnim dušama \\?$",
+   "\n\n•• Kako možemo pomoći tim nevoljnim dušama?\n\n"
+  ],
+  [
+   "^Što nas mora nukati, da pomognemo nevoljnim\\n+dušama \\?$",
+   "\n\n•• Što nas mora nukati, da pomognemo nevoljnim dušama?\n\n"
+  ],
+  [
+   "^Na što treba, da nas potiče vjera u čistilište\\?$",
+   "\n\n•• Na što treba, da nas potiče vjera u čistilište?\n\n"
+  ],
+  [
+   "^Što su sveti oprosti\\?$",
+   "\n\n•• Što su sveti oprosti?\n\n"
+  ],
+  [
+   "^Je li katolička srkva vlasna dijeliti oproste \\?$",
+   "\n\n•• Je li katolička crkva vlasna dijeliti oproste?\n\n"
+  ],
+  [
+   "^Dvadeset i prva nedjelja po Duhovima\\.$",
+   "\n\n• Dvadeset i prva nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Fvangjelje sv\\. Mateja 18, 23—35\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 18, 23—35\n\n"
+  ],
+  [
+   "^Koga nam predstavlja nemilostivi sluga \\?$",
+   "\n\n•• Koga nam predstavlja nemilostivi sluga?\n\n"
+  ],
+  [
+   "^Što valja da zaključimo iz riječi, što ih je kralj\\n+progovorio sluzi \\?$",
+   "\n\n•• Što valja da zaključimo iz riječi, što ih je kralj progovorio sluzi?\n\n"
+  ],
+  [
+   "^Jesu li isto tako Bogu neugedni i drugi nemilostivi\\n+ljudi \\?$",
+   "\n\n•• Jesu li isto tako Bogu neugodni i drugi nemilostivi ljudi?\n\n"
+  ],
+  [
+   "^Što treba da se odatle učimo \\?$",
+   "\n\n•• Što treba da se odatle učimo?\n\n"
+  ],
+  [
+   "^Zašto moramo neprijatelje ljubiti\\?$",
+   "\n\n•• Zašto moramo neprijatelje ljubiti?\n\n"
+  ],
+  [
+   "^Molitva\\. \\.$",
+   "\n\n•• Molitva\n\n"
+  ],
+  [
+   "^Dradeset i druga nedjelja po Duhovinma\\.$",
+   "\n\n• Dvadeset i druga nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^lvangjelje sv\\. Mateja 22, 15—21\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 22, 15—21\n\n"
+  ],
+  [
+   "^Zašto htjedoše farizeji uhvatiti Gespodina u riječi\\?$",
+   "\n\n•• Zašto htjedoše farizeji uhvatiti Gespodina u riječi?\n\n"
+  ],
+  [
+   "^Koji su dakle pravi licemjeri\\?$",
+   "\n\n•• Koji su dakle pravi licemjeri?\n\n"
+  ],
+  [
+   "^Što pohvalna posvjedočiše farizeji i nehotice za\\n+Spasitelja \\?$",
+   "\n\n•• Što pohvalna posvjedočiše farizeji i nehotice za Spasitelja?\n\n"
+  ],
+  [
+   "^Što nas osobita uči isus u ovom sv\\. evanyjeiju \\?$",
+   "\n\n•• Što nas osobita uči Isus u ovom sv. evangjelju?\n\n"
+  ],
+  [
+   "^Zar ne bi bilo holie, da su svi ljudi prosti oil\\n+pokornosti \\?$",
+   "\n\n•• Zar ne bi bilo bolje, da su svi ljudi prosti od pokornosti?\n\n"
+  ],
+  [
+   "^mč\\n+Dvadeset i treća nedjelja po Duhovima\\.\\*$",
+   "\n\n• Dvadeset i treća nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 9\\), 15—26\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 9\n\n"
+  ],
+  [
+   "^Sto nas uči taj starješina i ona žena\\?$",
+   "\n\n•• Što nas uči taj starješina i ona žena?\n\n"
+  ],
+  [
+   "^Sto nas uči isusova pripravnosi da pomogne \\?$",
+   "\n\n•• Što nas uči Isusova pripravnosi da pomogne?\n\n"
+  ],
+  [
+   "^Zašto reče Isus: Djevojka samo spava\\?$",
+   "\n\n•• Zašto reče Isus: Djevojka samo spava?\n\n"
+  ],
+  [
+   "^Zašto se Spasitelju podsmjehivahu ljudi \\?$",
+   "\n\n•• Zašto se Spasitelju podsmjehivahu ljudi?\n\n"
+  ],
+  [
+   "^=a geg —\\n+Dvadeset i četvrta nedjelja po\\n+Duhovima\\.\\*$",
+   "\n\n• Dvadeset i četvrta nedjelja po Duhovima\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja 24, 15—35\\.$",
+   "\n\n•• Evangjelje po sv. Mateju 24, 15—35\n\n"
+  ],
+  [
+   "^O kakoj mrzosti onustošenja jest ovdje gover \\?$",
+   "\n\n•• O kakoj mrzosti opustošenja jest ovdje gover?\n\n"
+  ],
+  [
+   "^Zašio opominje Isus na mošitvu, da taj bijeg ne hude\\n+zimi ili u subotu\\?$",
+   "\n\n•• Zašto opominje Isus na molitvu, da taj bijeg ne bude zimi ili u subotu?\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti ta velika nevolja \\?$",
+   "\n\n•• Kako se ima razumjeti ta velika nevolja?\n\n"
+  ],
+  [
+   "^Koji su lažni kristi i proroci\\?$",
+   "\n\n•• Koji su lažni kristi i proroci?\n\n"
+  ],
+  [
+   "^Što znače riječi: Kao što izlazi munja itd\\.\\?$",
+   "\n\n•• Što znače riječi: Kao što izlazi munja itd\n\n"
+  ],
+  [
+   "^Što hoće Spasitelj da kaže strvinom i orlovima \\?$",
+   "\n\n•• Što hoće Spasitelj da kaže strvinom i orlovima?\n\n"
+  ],
+  [
+   "^Zašto navijesti Isus znakove budućega suda skoro\\n+po razorenju Jeruzalema \\?$",
+   "\n\n•• Zašto navijesti Isus znakove budućega suda skoro po razorenju Jeruzalema?\n\n"
+  ],
+  [
+   "^Što će regi: Zvijezde će s neba spasti \\?$",
+   "\n\n•• Što će regi: Zvijezde će s neba spasti?\n\n"
+  ],
+  [
+   "^Koji je znak Sina čovječjega\\?$",
+   "\n\n•• Koji je znak Sina čovječjega?\n\n"
+  ],
+  [
+   "^Kako se ima razumjeti proročanstvo: Ovaj naraštaj\\n+“ne će proći\\?$",
+   "\n\n•• Kako se ima razumjeti proročanstvo: Ovaj naraštaj “ne će proći?\n\n"
+  ],
+  [
+   "^Misne molitve\\.\\n+o$",
+   "\n\n• Misne molitve\n\n"
+  ],
+  [
+   "^Posveta mise\\.$",
+   "\n\n•• Posveta mise\n\n"
+  ],
+  [
+   "^Početak mise\\.$",
+   "\n\n•• Početak mise\n\n"
+  ],
+  [
+   "^Slava\\.$",
+   "\n\n•• Slava\n\n"
+  ],
+  [
+   "^Čitanje poslanice\\.$",
+   "\n\n•• Čitanje poslanice\n\n"
+  ],
+  [
+   "^Evangjeije\\.$",
+   "\n\n•• Evangjeije\n\n"
+  ],
+  [
+   "^Vjerovanje\\.$",
+   "\n\n•• Vjerovanje\n\n"
+  ],
+  [
+   "^Prikazba\\.$",
+   "\n\n•• Prikazba\n\n"
+  ],
+  [
+   "^Predslavlje\\.$",
+   "\n\n•• Predslavlje\n\n"
+  ],
+  [
+   "^Skrovna misa\\.$",
+   "\n\n•• Skrovna misa\n\n"
+  ],
+  [
+   "^Podizanje krvi\\.$",
+   "\n\n•• Podizanje krvi\n\n"
+  ],
+  [
+   "^Poslije podizanja\\.$",
+   "\n\n•• Poslije podizanja\n\n"
+  ],
+  [
+   "^Očenaš\\.$",
+   "\n\n•• Očenaš\n\n"
+  ],
+  [
+   "^Jaganjče Božji\\.$",
+   "\n\n•• Jaganjče Božji\n\n"
+  ],
+  [
+   "^Tijelo Kristovo, spasi me\\.$",
+   "\n\n•• Tijelo Kristovo, spasi me\n\n"
+  ],
+  [
+   "^Krvi Kristova, napoj me\\.$",
+   "\n\n•• Krvi Kristova, napoj me\n\n"
+  ],
+  [
+   "^Vodo iz prsi Kristovih, operi me\\.$",
+   "\n\n•• Vodo iz prsi Kristovih, operi me\n\n"
+  ],
+  [
+   "^Megju rane svoje sakrij me\\.$",
+   "\n\n•• Megju rane svoje sakrij me\n\n"
+  ],
+  [
+   "^Ne dopusti, da se odijelim od Tebe\\.$",
+   "\n\n•• Ne dopusti, da se odijelim od Tebe\n\n"
+  ],
+  [
+   "^Od neprijatelja hudobnoga brani me\\.$",
+   "\n\n•• Od neprijatelja hudobnoga brani me\n\n"
+  ],
+  [
+   "^Poslije pričesti svećenikove\\.$",
+   "\n\n•• Poslije pričesti svećenikove\n\n"
+  ],
+  [
+   "^Zadnja misna molitva\\.$",
+   "\n\n•• Zadnja misna molitva\n\n"
+  ],
+  [
+   "^Zadnje evangjelje\\.$",
+   "\n\n•• Zadnje evangjelje\n\n"
+  ],
+  [
+   "^< —\\n+— 549 —\\n+Litanije lauretanske\\.$",
+   "\n\n• Litanije lauretanske\n\n"
+  ]
+ ],
+ "sub": [
+  [
+   "_",
+   " "
+  ],
+  [
+   "[*>=<|\\\\](?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "/\\\\ ",
+   "A "
+  ],
+  [
+   " 1Bog",
+   " Bog"
+  ],
+  [
+   "\\bpPutenu",
+   "putenu"
+  ],
+  [
+   "\\bpPropov",
+   "propov"
+  ],
+  [
+   "^R7 ",
+   ""
+  ],
+  [
+   "= 29 sla",
+   "sla"
+  ],
+  [
+   "\\s*[—.\\-=a-zo ]*\\.ooooo =\\W*$",
+   ""
+  ],
+  [
+   "(?<=[.!?“«]) [i'‘|]$",
+   ""
+  ],
+  [
+   " ?[|¦~]+ ?",
+   " "
+  ],
+  [
+   "ĝj|đj(?=[aeiou])",
+   "gj"
+  ]
+ ],
+ "fix": [],
+ "words": {
+  "reće": "reče",
+  "drvčta": "drveta",
+  "mjeseću": "mjesecu",
+  "bezsiješno": "bezgrješno",
+  "zaćecu": "začeću",
+  "neoskrvnjeno": "neoskvrnjeno",
+  "lrud": "Irud",
+  "sve'i": "sveti",
+  "imilosti": "milosti",
+  "hvaljašeGospodina": "hvaljaše Gospodina",
+  "vtkup": "otkup",
+  "njegovovome": "njegovome",
+  "nemarnošcću": "nemarnošću",
+  "ponajpaće": "ponajpače",
+  "beskrajnjoj": "beskrajnoj",
+  "ljubavii": "ljubavi",
+  "prokšenošću": "prkošenošću",
+  "užijemo": "uzijemo",
+  "svetomijno": "svetomirno",
+  "izraclskim": "izraelskim",
+  "uspješmije": "uspješnije",
+  "samostanskosa": "samostanskoga",
+  "giptu": "Egiptu",
+  "ganulana": "ganula na",
+  "najsirajnu": "najskrajnu",
+  "pogibeljnapoznanja": "pogibeljna poznanja",
+  "pomiznosti": "poniznosti",
+  "goyarajući": "govorajući",
+  "revnoyao": "revnovao",
+  "pristupišvi": "pristupivši",
+  "upotrebitii": "upotrebiti",
+  "uzobjestimo": "uzobijestimo",
+  "slušajtel": "slušajte",
+  "ovetoga": "svetoga",
+  "neprikama": "neprilikama",
+  "angjceo": "angjeo",
+  "razdijei": "razdijeli",
+  "črkvene": "crkvene",
+  "kanancjske": "kananejske",
+  "jenebrojenim": "nebrojenim",
+  "propaaneš": "propadneš",
+  "strplivo": "strpljivo",
+  "zahvanost": "zahvalnost",
+  "blažensta": "blaženstva",
+  "otajsvu": "otajstvu",
+  "na'oko": "naoko",
+  "probotka": "probitka",
+  "drugomšto": "drugom, što",
+  "šćanstva": "kršćanstva",
+  "udorednih": "ćudorednih",
+  "naukaistina": "nauka istina",
+  "iblagoslovljenim": "blagoslovljenim",
+  "hego": "nego",
+  "vienski": "vjenski",
+  "najmudrlje": "najmudrije",
+  "izgogovori": "izgovori",
+  "lIDuha": "Duha",
+  "livungjelje": "Evangjelje",
+  "evagjelje": "evangjelje",
+  "probitaćno": "probitačno",
+  "ovišio": "ovisio",
+  "ožjoj": "Božjoj",
+  "lupsžima": "lupežima",
+  "gleduj": "gledaj",
+  "nevidiyo": "nevidivo",
+  "najplododnosnija": "najplodonosnija",
+  "podjeiluje": "podjeljuje",
+  "gjeoski": "angjeoski",
+  "evangjesski": "evangjeoski",
+  "ičast": "čast",
+  "amjesnika": "zamjesnika",
+  "neprijatelima": "neprijateljima",
+  "togjendan": "Rogjendan",
+  "nevokornicima": "nepokornicima",
+  "ovršiyao": "ovršivao",
+  "razdriešeno": "razdriješeno",
+  "ofćenita": "općenita",
+  "afostolska": "apostolska",
+  "itumačitelja": "tumačitelja",
+  "rasevili": "rascvili",
+  "strpljvo": "strpljivo",
+  "razlikoyala": "razlikovala",
+  "suangjela": "evangjela",
+  "svyejednako": "svejednako",
+  "siblazni": "sablazni",
+  "gojinčadi": "gojenčadi",
+  "mitvac": "mrtvac",
+  "izliječiyši": "izliječivši",
+  "ljibi": "ljubi",
+  "liječimoili": "liječimo ili",
+  "buditii": "buditi",
+  "svyadbenoga": "svadbenoga",
+  "osjećalima": "osjećajima",
+  "nokora": "pokora",
+  "milosrdnostii": "milosrdnosti",
+  "inajotajnije": "najotajnije",
+  "jckovima": "jecovima",
+  "nokoriti": "pokoriti",
+  "idohvati": "dohvati",
+  "svemogućtvu": "svemogućstvu",
+  "vedikim": "velikim",
+  "pomunt": "pomiri",
+  "kraljuješš": "kraljuješ",
+  "goovorio": "govorio",
+  "gorovio": "govorio",
+  "vječanstvo": "vjenčanstvo",
+  "sijepoti": "sljepoti",
+  "milosreju": "milosrgju",
+  "dirajučem": "dirajućem",
+  "pazljivošću": "pažljivošću",
+  "otkkupljenja": "otkupljenja",
+  "akoumni": "ako umni",
+  "kažezle": "kaže zle",
+  "amgelorum": "Angelorum",
+  "panus": "panis",
+  "uhištuje": "uništuje",
+  "ercolsis": "excelsis",
+  "knam": "k nam",
+  "pPutenu": "putenu",
+  "pPropovjednicima": "Propovjednicima",
+  "mrsitiijedanput": "mrsiti jedanput",
+  "psovlce": "psovke",
+  "divangjelje": "Evangjelje"
+ },
+ "names": [
+  "angjelju",
+  "antikrstova",
+  "baši",
+  "biljegama",
+  "bičovah",
+  "bičovat",
+  "bičovaše",
+  "bjegala",
+  "bjeseda",
+  "blagosilješ",
+  "blagoslivljući",
+  "blagosovena",
+  "bogopsovnikom",
+  "bogopsovno",
+  "bogumilo",
+  "boguodano",
+  "bočiti",
+  "buktećoj",
+  "bunjenja",
+  "carinički",
+  "cariništa",
+  "carovanja",
+  "cvatnoj",
+  "djetinskoj",
+  "dnevima",
+  "dobljenoj",
+  "dobročina",
+  "dobročine",
+  "dobročinima",
+  "dolazil",
+  "dopadnija",
+  "dopadniji",
+  "dopadnijima",
+  "dopadnik",
+  "dotaknućem",
+  "dovjekovali",
+  "dovjekujemo",
+  "dočnemo",
+  "došasne",
+  "dragomasti",
+  "drijemlje",
+  "drugovanja",
+  "dušobolnici",
+  "dušobudne",
+  "dušobudnu",
+  "dvijem",
+  "dvjem",
+  "elamljani",
+  "farizejcima",
+  "figuris",
+  "gabrijela",
+  "godovni",
+  "gojenčad",
+  "gojenčadi",
+  "gore",
+  "goru",
+  "hinbenosti",
+  "hiniteljima",
+  "hljebaca",
+  "hoćahu",
+  "htijahu",
+  "huke",
+  "idite",
+  "ikakih",
+  "improperije",
+  "imućstvo",
+  "inovjernik",
+  "ipravljati",
+  "ismijevati",
+  "ismjehav",
+  "ispunimo",
+  "ispunjivanjem",
+  "ispunjujući",
+  "izbrajao",
+  "izdanik",
+  "izpovijegju",
+  "jadikovcu",
+  "jagnjicu",
+  "jačimo",
+  "jedinorogjenac",
+  "jedinorogjenca",
+  "jednorogjeni",
+  "jelovaše",
+  "jerusalimskoj",
+  "jeruzalimski",
+  "jeruzalimskih",
+  "jeruzalimskoga",
+  "kamenovar",
+  "kamenovatelji",
+  "kazneći",
+  "kašnjega",
+  "kašnjim",
+  "knjiva",
+  "kojekakovi",
+  "kojimgod",
+  "kopljemi",
+  "kostište",
+  "krajcarak",
+  "krajnom",
+  "kratkoumljem",
+  "krepko",
+  "krepče",
+  "krjepostni",
+  "kršćanskokatoličke",
+  "kvaruju",
+  "kvatrni",
+  "kvatrnim",
+  "lastan",
+  "licumjercima",
+  "ljubežljivom",
+  "ljubiše",
+  "ljubopitnosti",
+  "lovak",
+  "lutičkoj",
+  "lutičkome",
+  "malovjerne",
+  "mamertinsku",
+  "mamona",
+  "maslinskom",
+  "milosrgja",
+  "mislio",
+  "mnijenju",
+  "množali",
+  "moje",
+  "molitvu",
+  "moradijahu",
+  "mudaraca",
+  "mukotrpnika",
+  "najgorčijega",
+  "najkrepča",
+  "najkrepče",
+  "najkrepču",
+  "najljubezniju",
+  "najljubljenijih",
+  "najshodnijim",
+  "najskrajnu",
+  "nakazila",
+  "namigavahu",
+  "naopetovati",
+  "naviješća",
+  "naviješćaju",
+  "naviješćao",
+  "našljedovanjem",
+  "nebesnom",
+  "nedohitnim",
+  "nekvasnim",
+  "nemrsom",
+  "neodvlačno",
+  "neoprovrzivo",
+  "neprevariva",
+  "neprijateljni",
+  "neprijateljnih",
+  "nesmotrenjacima",
+  "nesrećniku",
+  "neuplašivu",
+  "neuprošen",
+  "neuskolebivim",
+  "neuskolebivo",
+  "nevjerci",
+  "nevjerovatno",
+  "nevrijedniku",
+  "nešivena",
+  "nijemi",
+  "nijetimo",
+  "novokrštenici",
+  "novoposvećene",
+  "obazrijevši",
+  "obitališta",
+  "objačeni",
+  "obrambom",
+  "obraćenom",
+  "obrezavamo",
+  "obržava",
+  "odgojivali",
+  "odičenim",
+  "odičeno",
+  "odičenosti",
+  "odrešivati",
+  "odrješuj",
+  "odvrnula",
+  "ogrtjeva",
+  "okrštenik",
+  "oltarnjak",
+  "opadače",
+  "opornošću",
+  "oprosnim",
+  "opskrbljavati",
+  "opskrbljeti",
+  "opslužava",
+  "oslabljeti",
+  "osobito",
+  "ostarjelosti",
+  "osvetnim",
+  "othraniteljem",
+  "othranitelji",
+  "othranitelju",
+  "otkupljenik",
+  "otkupljenike",
+  "otpočivao",
+  "otpustljivih",
+  "otraške",
+  "otvoraš",
+  "ovakovome",
+  "ovišiti",
+  "ovlašćenika",
+  "ovršavamo",
+  "ovršivanjem",
+  "ovršuj",
+  "ovršuješ",
+  "ovršujući",
+  "ovčarna",
+  "ovčarne",
+  "ovčinju",
+  "očitnicima",
+  "očišćavajućom",
+  "očišćavanju",
+  "paradizu",
+  "pastirstvu",
+  "plaćni",
+  "pobožnice",
+  "podnjećuje",
+  "podnosivim",
+  "podrugavaju",
+  "podsmjehačima",
+  "poglavarstvenim",
+  "pojačuje",
+  "pokrepljujućim",
+  "pokrepljujuću",
+  "pokrepom",
+  "pom",
+  "pomljivije",
+  "pomljivošću",
+  "pomnaža",
+  "pomnožali",
+  "ponjali",
+  "poregjaju",
+  "poslenošću",
+  "posvedbe",
+  "posvedbu",
+  "posvejućoj",
+  "posvetan",
+  "potkrepiti",
+  "potvrgjenicima",
+  "potvrgjenika",
+  "potvrgjenike",
+  "potvrgjeniku",
+  "pouča",
+  "poučaju",
+  "povjerenje",
+  "povrati",
+  "poćutilo",
+  "poćutjela",
+  "pošiljem",
+  "poždrli",
+  "požidovljenici",
+  "pragjakon",
+  "pravovjernoga",
+  "praštamo",
+  "preimućstvo",
+  "prejao",
+  "prekršuju",
+  "preljubezne",
+  "preljubeznoj",
+  "preljubeznom",
+  "preljubeznome",
+  "preljubežljivoj",
+  "preminuću",
+  "premožna",
+  "preodičen",
+  "preopunu",
+  "presrećna",
+  "presrećni",
+  "pretečen",
+  "prevejani",
+  "prezirane",
+  "prikazalac",
+  "pripitovnici",
+  "pritjerivati",
+  "priugotavljaju",
+  "priugotovio",
+  "priučaju",
+  "pričešćanjem",
+  "proglašivao",
+  "proklet",
+  "prolijali",
+  "propovijedma",
+  "prosna",
+  "prosvjetljujućim",
+  "rascviljene",
+  "raspinjaš",
+  "rastrući",
+  "rasvjetlenju",
+  "rasvjetljujuću",
+  "razašilja",
+  "razglašivahu",
+  "raznešena",
+  "razrešivanja",
+  "razumljene",
+  "rekući",
+  "revnovala",
+  "riječma",
+  "rogjakinj",
+  "rujenu",
+  "rukopolaganjem",
+  "sablaznicima",
+  "sablazniku",
+  "samoljubu",
+  "samosilnicima",
+  "sastrag",
+  "savjesnice",
+  "sačinjaju",
+  "sebeznalost",
+  "sedamdesetgodišnjem",
+  "sedmoručni",
+  "serafimi",
+  "siromacima",
+  "sirotinske",
+  "sirotni",
+  "skrbitelja",
+  "skrbjeli",
+  "skupošću",
+  "sladokusju",
+  "slastohlepni",
+  "slastohlepnost",
+  "slavodobićem",
+  "služinće",
+  "smutljivih",
+  "smutljivim",
+  "smutljivoj",
+  "smutljivom",
+  "spasonoša",
+  "sprovedemo",
+  "sprovedmo",
+  "sprovodiše",
+  "srećna",
+  "srećnima",
+  "srećnomu",
+  "stališima",
+  "staplja",
+  "stojana",
+  "stradajućih",
+  "stradajućima",
+  "strastne",
+  "stubili",
+  "studenica",
+  "subaštinicima",
+  "subaštinikom",
+  "sukršćana",
+  "suvjernik",
+  "sućutljiva",
+  "svakdašnji",
+  "svemogućja",
+  "svemogućje",
+  "sveudiljni",
+  "sveudiljnim",
+  "sveudiljnu",
+  "sveznanstvo",
+  "svjetilom",
+  "svrhunaravskome",
+  "tatima",
+  "tram",
+  "tratnje",
+  "treskavica",
+  "trh",
+  "trha",
+  "tronućem",
+  "tronuću",
+  "trpijaše",
+  "tukoše",
+  "tvrdosti",
+  "tvrgjuje",
+  "udiljnim",
+  "udobolje",
+  "udostoja",
+  "ukr",
+  "ukragjeno",
+  "ukroćuju",
+  "uljezavši",
+  "uljeznu",
+  "umnožana",
+  "umnožav",
+  "uporavimo",
+  "uporavljaš",
+  "upravljatelju",
+  "urešivanjem",
+  "ushtijemo",
+  "uskisnu",
+  "usklikni",
+  "uskrišenja",
+  "usplamtimo",
+  "usposobe",
+  "usposobite",
+  "ustaloga",
+  "ustreptjeti",
+  "uvoj",
+  "uzajamce",
+  "uzovnici",
+  "uzovnicima",
+  "uščita",
+  "uščuju",
+  "užljubi",
+  "vapilca",
+  "vapioca",
+  "velesjajno",
+  "velevažni",
+  "velikodušjem",
+  "višeput",
+  "vjekovitim",
+  "vjekovitoj",
+  "vjekuje",
+  "vjerozakonski",
+  "vjerozakonskih",
+  "vjerozakonskim",
+  "vladohlepan",
+  "vladohleplja",
+  "vojujućom",
+  "voštenice",
+  "vrhunaravsku",
+  "zabunjivao",
+  "zadobljen",
+  "zakonoznancima",
+  "zalogajca",
+  "zamenitijega",
+  "zamjenitu",
+  "zamučani",
+  "zaposlavi",
+  "zasvjedočavao",
+  "zasvjedočujemo",
+  "zatajamo",
+  "zatajanja",
+  "zatajavanja",
+  "zatajavši",
+  "zdvojenje",
+  "zlostavljena",
+  "znatiče",
+  "čedance",
+  "četrdesetsatne",
+  "četverotjedni",
+  "četverovlasnik",
+  "četverovlasniku",
+  "četvorostruko",
+  "čistilišću",
+  "čščre",
+  "šezdesetnica",
+  "škripajući",
+  "živjete",
+  "žuhke",
+  "žuhku"
+ ]
+}

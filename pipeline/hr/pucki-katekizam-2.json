@@ -1,7 +1,7 @@
 {
  "author": "Franjo Spirago",
  "dates": "1862. – 1942.",
- "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten, jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Izostavljeni su i jedan odlomak o alkoholu te cijela poglavlja o vjerskoj snošljivosti, narodnosti, položaju žene i socijalizmu",
+ "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten, jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena s […]. Izostavljeni su i jedan odlomak o alkoholu te cijela poglavlja o vjerskoj snošljivosti, narodnosti, položaju žene i socijalizmu",
  "translator": "Stjepan Butura",
  "written": "",
  "shelf": "sermons",
@@ -2077,6 +2077,14 @@
    "do mržnje"
   ],
   [
+   "\\bodregjenu su dakle\\b",
+   "odregjena su dakle"
+  ],
+  [
+   "\\btko \\(se od\\b",
+   "tko se od"
+  ],
+  [
    " i zaslužuje jednaku kazan kao Židovi, koji su obružili.*?i prezreli ga(?=\\.)",
    " […] "
   ],
@@ -2091,6 +2099,214 @@
   [
    "Taki se katolik mora stidjeti, jer on čini.*?poganin\\. ?",
    " […] "
+  ],
+  [
+   "\\(Njegovi potomci stanuju u Africi.*?pogani\\)",
+   " […] "
+  ],
+  [
+   "Kinezi su narod, koji nema dana.*?milijuna ljudi\\.\\)",
+   " […] "
+  ],
+  [
+   "\\bsadržana diljka\\b",
+   "sadržana biljka"
+  ],
+  [
+   "\\bljuobavi\\b",
+   "ljubavi"
+  ],
+  [
+   "\\b1\\.0 četvrtu\\b",
+   "O četvrtu"
+  ],
+  [
+   "\\bi\\. Mi Boga\\b",
+   "1. Mi Boga"
+  ],
+  [
+   "\\btako: nas štiti",
+   "tako nas štiti"
+  ],
+  [
+   "\\bprama: tome",
+   "prama tome"
+  ],
+  [
+   "^, (?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bih i d\\. Ham\\b",
+   "ih i t. d. Ham"
+  ],
+  [
+   "-——",
+   "—"
+  ],
+  [
+   "\\bsnu istinu\\b",
+   "su u istinu"
+  ],
+  [
+   "\\bbit čemu oprošteni",
+   "bit će mu oprošteni"
+  ],
+  [
+   "\\bmeka čovjek ne rastavlja",
+   "neka čovjek ne rastavlja"
+  ],
+  [
+   "\\bda-grijehe\\b",
+   "da grijehe"
+  ],
+  [
+   "\\bMat\\. Io,",
+   "Mat. 10,"
+  ],
+  [
+   "(?<=[ (])I(?=\\d\\b)",
+   "1"
+  ],
+  [
+   "^\\.(?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bpred\\. sudište",
+   "pred sudište"
+  ],
+  [
+   "\\bpreko\\. Labe",
+   "preko Labe"
+  ],
+  [
+   "\\bmora-'iznajprije",
+   "mora iznajprije"
+  ],
+  [
+   "\\bobje trane\\b",
+   "obje strane"
+  ],
+  [
+   "\\bčistija; tuko\\b",
+   "čistija; tako"
+  ],
+  [
+   "\\bna udica;",
+   "na udicu;"
+  ],
+  [
+   "\\b([Gg]od)\\. 1\\.0(?=\\d\\d\\b)",
+   "\\1. 10"
+  ],
+  [
+   "(?<= )\\.(?=Što je dakle Bog)",
+   ""
+  ],
+  [
+   "\\bi Potpuni, a\\b",
+   "i potpuni, a"
+  ],
+  [
+   "\\bZidov(?=(?:i|a|ima)\\b)(?!i grada|i i oruž)",
+   "Židov"
+  ],
+  [
+   "\\bSto:? lica\\b",
+   "Stolica"
+  ],
+  [
+   "\\bToje\\b",
+   "To je"
+  ],
+  [
+   "\\bštoje\\b",
+   "što je"
+  ],
+  [
+   "^r\\. (?=[A-ZČĆŽŠĐ])",
+   "1. "
+  ],
+  [
+   "^HI\\. ",
+   "III. "
+  ],
+  [
+   "\\bIL (?=Crkv)",
+   "II. "
+  ],
+  [
+   "\\bZen(?=[aeiou]\\b)",
+   "Žen"
+  ],
+  [
+   "\\bCist(?=[aeio]\\b|oć)",
+   "Čist"
+  ],
+  [
+   "\\bSehiller",
+   "Schiller"
+  ],
+  [
+   "\\(Lik\\. ",
+   "(Lk. "
+  ],
+  [
+   "\\bgod\\. 1\\.0(?=\\d\\d\\b)",
+   "god. 10"
+  ],
+  [
+   "\\bjer\\. je\\b",
+   "jer je"
+  ],
+  [
+   "(?<=[.!?)] )i: (?=[A-ZČĆŽŠĐ])",
+   ""
+  ],
+  [
+   "\\b(on|ona|oni): (?=ne \\w)",
+   "\\1 "
+  ],
+  [
+   ", A Tko\\b",
+   ". Tko"
+  ],
+  [
+   "\\bbo gubi\\b",
+   "gubi"
+  ],
+  [
+   "\\bs» (?=za)",
+   "se "
+  ],
+  [
+   "\\bjer\\. (?=[a-zčćžšđ])",
+   "jer "
+  ],
+  [
+   "\\bime ime\\b",
+   "ime"
+  ],
+  [
+   "\\b(do|mu|du|izra|pred|za|po|pro|prizna|oko|drvo|milo|dužno|osta)- (puštate|brom|stinja|stima|vladalo|hovne|mete|voditi|vati|vima|djelju|sipanom)\\b",
+   "\\1\\2"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{3})- (?=(?:dana|bez|puta|nikada|svijeća|opet|jakost|Božansko|tijela|ustanovljena|strogo|propuste|djece|sakupljeni|iskusne|Crkva|Bog)\\b)",
+   " "
+  ],
+  [
+   "(?<=\\d)- dana",
+   " dana"
+  ],
+  [
+   " i- ",
+   " i "
+  ],
+  [
+   "\\bzakrilji- vali",
+   "zakriljivali"
   ],
   [
    "\\b([Tt]a|[Dd]a|[Nn]a|[Zz]a)i\\b(?= )",
@@ -2573,6 +2789,10 @@
    " "
   ],
   [
+   "\"",
+   ""
+  ],
+  [
    "\\s*\\[…\\](?:\\s*\\[…\\])*\\s*",
    " […] "
   ],
@@ -2725,7 +2945,7 @@
    " […] "
   ],
   [
-   "^“mm 8, 28\\.\\) Make Josipa .{3302}sti zemaljske\\. \\(sv\\. Alf\\)$",
+   "^“mm 8, 28\\.\\) Make Josipa .{3300}sti zemaljske\\. \\(sv\\. Alf\\)$",
    " […] "
   ],
   [
@@ -2733,7 +2953,7 @@
    " […] "
   ],
   [
-   "1\\. Svjetovna je ljubav u.{176}da dan svjetovni čovjek\\.",
+   "1\\. Svjetovna je ljubav u.{175}da dan svjetovni čovjek\\.",
    " […] "
   ],
   [
@@ -2861,7 +3081,7 @@
    " […] "
   ],
   [
-   "Ljubi ono, što je Bog na.{589} vježbamo u krjepostima\\.",
+   "Ljubi ono, što je Bog na.{588} vježbamo u krjepostima\\.",
    " […] "
   ],
   [
@@ -2989,7 +3209,7 @@
    " […] "
   ],
   [
-   "Pogani jenjuj slavu Stvo.{106} su sunce mj i zvijezde,",
+   "Pogani jenjuj slavu Stvo.{105} su sunce mj i zvijezde,",
    " […] "
   ],
   [
@@ -2997,7 +3217,7 @@
    " […] "
   ],
   [
-   "^1\\. Krivo štovanje Boga j.{1623}i praznovjerje se slažu\\.$",
+   "^1\\. Krivo štovanje Boga j.{1622}i praznovjerje se slažu\\.$",
    " […] "
   ],
   [
@@ -3053,7 +3273,7 @@
    " […] "
   ],
   [
-   "Mariju su već za života .{349}d angjela sv\\. Tom\\. Akv\\.\\)",
+   "Mariju su već za života .{348}d angjela sv\\. Tom\\. Akv\\.\\)",
    " […] "
   ],
   [
@@ -3221,7 +3441,7 @@
    " […] "
   ],
   [
-   "Jakov je obeć će žrtvova.{408}om tamošnjega pučanstva\\.",
+   "Jakov je obeć će žrtvova.{407}om tamošnjega pučanstva\\.",
    " […] "
   ],
   [
@@ -3277,7 +3497,7 @@
    " […] "
   ],
   [
-   "^Moramo očitovati počitan.{2268}noću Božjega blagoslova\\.$",
+   "^Moramo očitovati počitan.{2266}noću Božjega blagoslova\\.$",
    " […] "
   ],
   [
@@ -3321,7 +3541,7 @@
    " […] "
   ],
   [
-   "^Bog ne da, da mu se čovj.{2078}ji je zaboravio na Boga\\.$",
+   "^Bog ne da, da mu se čovj.{2077}ji je zaboravio na Boga\\.$",
    " […] "
   ],
   [
@@ -3585,7 +3805,7 @@
    " […] "
   ],
   [
-   "Razne vlade podupiru ta .{149} sr v re\\. rm alkoholnom\\.",
+   "Razne vlade podupiru ta .{147} sr v re\\. rm alkoholnom\\.",
    " […] "
   ],
   [
@@ -3625,7 +3845,7 @@
    " […] "
   ],
   [
-   "Tko tuče oca a m oi neka.{456} djecu imadu, \\(Kornel a\\.",
+   "Tko tuče oca a m oi neka.{455} djecu imadu, \\(Kornel a\\.",
    " […] "
   ],
   [
@@ -3661,7 +3881,7 @@
    " […] "
   ],
   [
-   "Za rastavljene \\(raskolni.{111}adam“\\. \\(1\\. Kralj\\. 8, 7\\.\\)",
+   "Za rastavljene \\(raskolni.{110}adam“\\. \\(1\\. Kralj\\. 8, 7\\.\\)",
    " […] "
   ],
   [
@@ -3694,6 +3914,10 @@
   ],
   [
    "Gnjilo drvo svjetluca u .{181}ske objavi\\. \\(sv\\. Bonav\\.\\)",
+   " […] "
+  ],
+  [
+   "što suuzvišeni na koju visoku službu,",
    " […] "
   ],
   [
@@ -3949,7 +4173,7 @@
    " […] "
   ],
   [
-   "^biti i Jakov je morao bj.{796}ire lažne govore\\. \\(Sir,:$",
+   "^biti i Jakov je morao bj.{793}ire lažne govore\\. \\(Sir,:$",
    " […] "
   ],
   [
@@ -4065,7 +4289,7 @@
    " […] "
   ],
   [
-   "^\\(sv\\. Kris\\) Tko darove na.{1397}r duh je više od tijela\\.$",
+   "^\\(sv\\. Kris\\) Tko darove na.{1395}r duh je više od tijela\\.$",
    " […] "
   ],
   [
@@ -4121,11 +4345,7 @@
    " […] "
   ],
   [
-   "Sv\\. biskup Nikola \\(† 342.{165} ha; adili ostali sveci\\.",
-   " […] "
-  ],
-  [
-   "Zato moramo radije takim.{267}g i zahvalni či: činiti\\.",
+   "Sv\\. biskup Nikola \\(† 342.{576}g i zahvalni či: činiti\\.",
    " […] "
   ],
   [
@@ -4277,7 +4497,7 @@
    " […] "
   ],
   [
-   "Bog je razlog iju ara je.{947}unutarnji život duhovni,",
+   "Bog je razlog iju ara je.{946}unutarnji život duhovni,",
    " […] "
   ],
   [
@@ -4333,7 +4553,7 @@
    " […] "
   ],
   [
-   "3\\. Ili nastane zla pohot.{2137} u vjernosti prama Bogu;",
+   "3\\. Ili nastane zla pohot.{2134} u vjernosti prama Bogu;",
    " […] "
   ],
   [
@@ -4341,7 +4561,7 @@
    " […] "
   ],
   [
-   "Hotio je tim Pokazati, k.{38}iti na duhovni život hd\"",
+   "Hotio je tim Pokazati, k.{37}diti na duhovni život hd",
    " […] "
   ],
   [
@@ -4501,7 +4721,7 @@
    " […] "
   ],
   [
-   "— Volja opakoga vrlo je oslab\\- \"on ree nn ro ljena\\.",
+   "— Volja opakoga vrlo je oslab\\- on ree nn ro ljena\\.",
    " […] "
   ],
   [
@@ -4569,7 +4789,7 @@
    " […] "
   ],
   [
-   "^1 a peć 8, 2\\.\\) Na nebu i.{2039}Boga i ne boji se ljudi\\.$",
+   "^1 a peć 8, 2\\.\\) Na nebu i.{2038}Boga i ne boji se ljudi\\.$",
    " […] "
   ],
   [
@@ -4790,6 +5010,10 @@
   ],
   [
    "Sve velike stvari nastal.{125}d, od mnogo drveta Šuma\\.",
+   " […] "
+  ],
+  [
+   "I sv\\. Pavao kaže o sebi:.{101}vijedao SUB Kor\\. 9, 27\\.\\)",
    " […] "
   ],
   [

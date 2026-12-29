@@ -8,6 +8,6 @@ PY=${PYTHON:-python3}
 [ "$1" = "-" ] || $PY pipeline/hr_import.py "$RAW" "$@"        # "-": keep the texts as they are
 $PY pipeline/hr_catalog.py
 EDITION=hr node site/dump.mjs > "$RAW/hr/passages.jsonl"
-$PY pipeline/hr_embed.py "$MODEL" "$RAW/hr/passages.jsonl" "$RAW/hr/vectors-cache.npz" "$RAW/hr/vectors.npy"
+$PY pipeline/hr_embed.py "$MODEL" "$RAW/hr/passages.jsonl" "$RAW/hr/vectors-cache.npz" "$RAW/hr/vectors.npy" "$RAW"
 $PY pipeline/hr_pack.py "$RAW" "$RAW/hr/vectors.npy" "$RAW/hr/passages.jsonl"
 EDITION=hr node site/rethread.mjs

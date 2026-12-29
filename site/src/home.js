@@ -147,8 +147,9 @@ addEventListener("popstate", () => { if (location.search !== at) route(); else k
 
 // ---- the saying for today ----
 resume($("#resume"));
+// a day without a saying of its own keeps the one before it
 json(DATA + "days.json").then(({ days, feasts, book }) => {
-  const d = new Date(), x = days[`${d.getMonth() + 1}-${d.getDate()}`] || days[`${d.getMonth() + 1}-1`], box = $("#today"); if (!x) return;
+  const d = new Date(), on = (n) => { const t = new Date(d); t.setDate(t.getDate() - n); return days[`${t.getMonth() + 1}-${t.getDate()}`]; }, x = Array.from({ length: 60 }, (_, n) => on(n)).find(Boolean), box = $("#today"); if (!x) return;
   $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b><span class="cred">${T("in", "u knjizi")} <a href="${BASE}library/${book[0]}/">${esc(book[1])}</a></span>`;
   const y = d.getFullYear(), leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0), day = d.getMonth() === 1 && leap && d.getDate() > 23 ? d.getDate() - 1 : d.getDate(), feast = d.getMonth() === 1 && leap && d.getDate() === 24 ? null : feasts[`${d.getMonth() + 1}-${day}`];      // in a leap year St. Matthias is kept on the 25th
   if (feast) $(".feast", box).textContent = feast;

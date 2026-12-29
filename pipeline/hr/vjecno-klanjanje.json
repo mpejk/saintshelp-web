@@ -4,7 +4,7 @@
  "dates": "1723. – iza 1782.",
  "about": "Benediktinac iz samostana u Sankt Gallenu",
  "translator": "Sestre Krvi Isusove u Banjoj Luci; himne, pretpjeve i dio psalama Petar Angjelić; dio psalama iz Vatančićeva psaltira",
- "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju",
+ "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju. Zazivi „Gospodine, otvori usne moje“, koji se ponavljaju na početku svakoga sata, ovdje su ispušteni",
  "written": "18. stoljeće",
  "shelf": "classics",
  "order": 50,
@@ -372,6 +372,10 @@
   ]
  ],
  "fix": [
+  [
+   "^Gospodine[.,]? otvori usne mo[\\s\\S]{0,60}?navij?[\\s\\S]*$",
+   ""
+  ],
   [
    "(?<=[a-zčćžšđ])Š",
    "š"
@@ -1025,10 +1029,6 @@
    "mojega"
   ],
   [
-   "(?<![\\w])nugjam(?!\\w)",
-   "nudjam"
-  ],
-  [
    "(?<![\\w])bojecim(?!\\w)",
    "bojećim"
   ],
@@ -1258,7 +1258,7 @@
   ],
   [
    "(?<![\\w])nugiao(?!\\w)",
-   "nudjao"
+   "nugjao"
   ],
   [
    "(?<![\\w])srnijernošću(?!\\w)",
@@ -1278,7 +1278,15 @@
   ],
   [
    "(?<![\\w])ougjam(?!\\w)",
-   "nudjam"
+   "nugjam"
+  ],
+  [
+   "(?<![\\w])ljubiol(?!\\w)",
+   "ljubio!"
+  ],
+  [
+   "(?<![\\w])prijestd(?!\\w)",
+   "prijesto"
   ],
   [
    "(?<![\\w])re ovnike(?!\\w)",
@@ -1421,10 +1429,6 @@
    "bijedne"
   ],
   [
-   "(?<![\\w])gjeoo(?!\\w)",
-   "gjeno"
-  ],
-  [
    "(?<![\\w])oazva(?!\\w)",
    "nazva"
   ],
@@ -1447,10 +1451,6 @@
   [
    "(?<![\\w])posiamljen(?!\\w)",
    "posramljen"
-  ],
-  [
-   "(?<![\\w])naknagjenje(?!\\w)",
-   "nakagjenje"
   ],
   [
    "(?<![\\w])sveađiljna(?!\\w)",
@@ -1705,10 +1705,6 @@
    "griješnici"
   ],
   [
-   "(?<![\\w])valaca(?!\\w)",
-   "valaca"
-  ],
-  [
    "(?<![\\w])ukiuu(?!\\w)",
    "ukinu"
   ],
@@ -1727,14 +1723,6 @@
   [
    "(?<![\\w])gnjesima(?!\\w)",
    "grijesima"
-  ],
-  [
-   "(?<![\\w])prel’jepi(?!\\w)",
-   "prel’jepi"
-  ],
-  [
-   "(?<![\\w])goro,(?!\\w)",
-   "goro,"
   ],
   [
    "(?<![\\w])glas\\^moj(?!\\w)",
@@ -1795,10 +1783,6 @@
   [
    "(?<![\\w])necs(?!\\w)",
    "neba"
-  ],
-  [
-   "(?<![\\w])\\.(?!\\w)",
-   "neka se zahvaljuju"
   ],
   [
    "(?<![\\w])obiloost(?!\\w)",
@@ -1875,9 +1859,71 @@
   [
    " $",
    ""
+  ],
+  [
+   "^\\W*Oltarskom Sakramentu\\W*$",
+   ""
+  ],
+  [
+   "(?<![\\w])ćistilišću(?!\\w)",
+   "čistilišću"
+  ],
+  [
+   "(?<![\\w])ljubezoi(?!\\w)",
+   "ljubezni"
+  ],
+  [
+   "(?<![\\w])hiljau(?!\\w)",
+   "hiljadu"
+  ],
+  [
+   "(?<![\\w])gorljivsu(?!\\w)",
+   "gorljivosti"
+  ],
+  [
+   "(?<![\\w])dubkim(?!\\w)",
+   "dubokim"
+  ],
+  [
+   "(?<![\\w])pooiznošću(?!\\w)",
+   "poniznošću"
+  ],
+  [
+   "(?<![\\w])nježoom(?!\\w)",
+   "nježnom"
+  ],
+  [
+   "(?<![\\w])ljubiol(?!\\w)",
+   "ljubio!"
+  ],
+  [
+   "(?<![\\w])kaleia(?!\\w)",
+   "kaleža"
+  ],
+  [
+   "(?<![\\w])kaleiu(?!\\w)",
+   "kaležu"
+  ],
+  [
+   "(?<![\\w])nafle(?!\\w)",
+   "nagle"
+  ],
+  [
+   "(?<![\\w])zadnji put(?!\\w)",
+   "zadnji put"
   ]
  ],
  "names": [
+  "nugjam",
+  "nugjaš",
+  "nugjao",
+  "rastrešenošću",
+  "zadovoljuješ",
+  "ispunjujem",
+  "uv’jek",
+  "cv’jetak",
+  "cv’jetu",
+  "bezćutnosti",
   "jačiš",
   "jačite",
   "jača",
@@ -2308,7 +2354,7 @@
   "§1 Molitva BI. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu.": "Molitva BI. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu.",
   "§2 Molitva BI. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu.": "Molitva BI. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu.",
   "§1 Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _": "Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _",
-  "§2 Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _": "Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _",
+  "§2 Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _": "Sjedinjenje sa Srcem Isusovim",
   "§1 Čuvstva ljubavi k presvetom Srcu Isusovu.": "Čuvstva ljubavi k presvetom Srcu Isusovu.",
   "§2 Čuvstva ljubavi k presvetom Srcu Isusovu.": "Čuvstva ljubavi k presvetom Srcu Isusovu.",
   "§1 Litanije na čast presvetom Oltarskom Sakramentu.": "Litanije na čast presvetom Oltarskom Sakramentu.",
@@ -2330,7 +2376,7 @@
   "§1 Uzdasi ljubavi presvetom Sakramentu.": "Uzdasi ljubavi presvetom Sakramentu.",
   "§2 Uzdasi ljubavi presvetom Sakramentu.": "Uzdasi ljubavi presvetom Sakramentu.",
   "§1 i^obožnost žalosne krunice na utjehu duža u čistilišću.": "i^obožnost žalosne krunice na utjehu duža u čistilišću.",
-  "§2 i^obožnost žalosne krunice na utjehu duža u čistilišću.": "i^obožnost žalosne krunice na utjehu duža u čistilišću.",
+  "§2 i^obožnost žalosne krunice na utjehu duža u čistilišću.": "Pobožnost žalosne krunice na utjehu duša u čistilišću",
   "§1 Pobožnost Isusu u presvetom Oltarskom sakramentu.": "Pobožnost Isusu u presvetom Oltarskom sakramentu.",
   "§2 Pobožnost Isusu u presvetom Oltarskom sakramentu.": "Pobožnost Isusu u presvetom Oltarskom sakramentu.",
   "§1 Pobožnost na čast sedam svetih satova.": "Pobožnost na čast sedam svetih satova.",
@@ -2354,7 +2400,21 @@
   "OtproSnja za huljenje na Boga": "Otprošnja za huljenje na Boga",
   "VU. Molba": "VII. Molba",
   "Sedma žal09t": "Sedma žalost",
-  "Ćetrfiajsta postaja": "Četrnajsta postaja"
+  "Ćetrfiajsta postaja": "Četrnajsta postaja",
+  "Iz slavospjeva Anina (1. k™1! 21>": "Iz slavospjeva Anina",
+  "Molitva za papu«": "Molitva za papu",
+  "Molitve svetom licu Isusovu!": "Molitve svetom licu Isusovu",
+  "Molitve svetom licu Isusovu 1": "Molitve svetom licu Isusovu",
+  "Otprošnja. '": "Otprošnja",
+  "Pobožnostjna čast Božanskom obličju«": "Pobožnost na čast Božanskom obličju",
+  "Sjedinjenje sa Srcem Isusovim.^ Duboko klanjanje Srca Isusova, « _": "Sjedinjenje sa Srcem Isusovim",
+  "VI. Za dar pob'ožnosti": "VI. Za dar pobožnosti",
+  "Zahvala za ustanovljenje vječnog\"": "Zahvala za ustanovljenje vječnog klanjanja",
+  "i^obožnost žalosne krunice na utjehu duža u čistilišću.": "Pobožnost žalosne krunice na utjehu duša u čistilišću",
+  "4. pokornički psalam (Ps. to.)": "4. pokornički psalam (Ps. 50.)",
+  "7. pokornički psalam (Ps. 162.)": "7. pokornički psalam (Ps. 142.)",
+  "Litanije o svetom obliiju Isusovu": "Litanije o svetom obličju Isusovu",
+  "Molitva BI. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu.": "Molitva Bl. Dj. Mariji, da nam isprosi veliku ljubav k Srcu Isusovu"
  },
  "skip": "^$^",
  "run": "^\\W*.{1,3}j?e.no [Kk]lanjanje\\W*\\d*\\W*$"

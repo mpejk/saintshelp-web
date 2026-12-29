@@ -1,0 +1,3239 @@
+{
+ "title": "Katolički katekizam po Deharbu",
+ "author": "Josip Deharbe",
+ "dates": "1800. – 1871.",
+ "about": "Njemački isusovac, pisac katekizama",
+ "translator": "prevoditelj nije naveden",
+ "edition": "Zagreb, za crkvenu porabu, 1909. (bez dodatka s molitvama, litanijama i pjesmama)",
+ "written": "1847.",
+ "shelf": "classics",
+ "order": 52,
+ "ia": "katolicki_katekizam_za_crkvenu_porabu_po_deharbu_1909",
+ "evidence": "Katolički katekizam za crkvenu porabu po Deharbu. Ordinariatus archidioecesis Zagrabiensis, nihil obstat Dr. Josephus Lang, imprimatur 11. Decembris 1908. Georgius, Archiepiscopus.",
+ "rights": "Joseph Deharbe † 1871.; prevoditelj i priređivač nisu imenovani; tiskano 1909.",
+ "start": "^• Pristup",
+ "stop": "^Molitve\\.$",
+ "heads": [
+  [
+   1,
+   "^• "
+  ],
+  [
+   2,
+   "^•• "
+  ],
+  [
+   3,
+   "^••• "
+  ]
+ ],
+ "titled": false,
+ "notes": "^zzzz",
+ "run": "^\\W*[A-Za-z]{0,3}\\W*\\d{0,3}\\W*$",
+ "text": [
+  [
+   "^\\$ 1 Pojam i predmet vjere\\.$",
+   "\n\n••• § 1. Pojam i predmet vjere\n\n"
+  ],
+  [
+   "^1\\. Što će reći kršćanski vjerovati\\?$",
+   "\n\n1. Što će reći kršćanski vjerovati?\n\n"
+  ],
+  [
+   "^2, Zašto smo dužni vjerovati sve, što je\\n+Bog objavio \\?$",
+   "\n\n2. Zašto smo dužni vjerovati sve, što je Bog objavio?\n\n"
+  ],
+  [
+   "^3\\. Kako je do nas došlo, što je Bog ob\\-\\n+javio\\?$",
+   "\n\n3. Kako je do nas došlo, što je Bog objavio?\n\n"
+  ],
+  [
+   "^4\\. Što je Sveto Pismo\\?$",
+   "\n\n4. Što je Sveto Pismo?\n\n"
+  ],
+  [
+   "^5\\. Kako se dijeli Sveto Pismo\\?$",
+   "\n\n5. Kako se dijeli Sveto Pismo?\n\n"
+  ],
+  [
+   "^6\\. Što je u knjigama staroga zavjeta\\? ' \\.$",
+   "\n\n6. Što je u knjigama staroga zavjeta?\n\n"
+  ],
+  [
+   "^7\\. Što je u knjigama novoga zavjeta 2$",
+   "\n\n7. Što je u knjigama novoga zavjeta?\n\n"
+  ],
+  [
+   "^8\\. Je li dosta vjerovati samo ono, što je\\n+u Svetom Pismu\\?$",
+   "\n\n8. Je li dosta vjerovati samo ono, što je u Svetom Pismu?\n\n"
+  ],
+  [
+   "^9\\. Sto je usmena predaja\\?$",
+   "\n\n9. Što je usmena predaja?\n\n"
+  ],
+  [
+   "^10\\. Kako je usmena predaja do nas došla\\?$",
+   "\n\n10. Kako je usmena predaja do nas došla?\n\n"
+  ],
+  [
+   "^l1\\. Što je sve dakle dužan vjerovati krš\\-\\n+ćanin katolik \\?$",
+   "\n\n11. Što je sve dakle dužan vjerovati kršćanin katolik?\n\n"
+  ],
+  [
+   "^S\\. 2\\. Potreba vjere\\.$",
+   "\n\n••• § 2. Potreba vjere\n\n"
+  ],
+  [
+   "^12\\. Je li vjera za spasenje potrebita\\?$",
+   "\n\n12. Je li vjera za spasenje potrebita?\n\n"
+  ],
+  [
+   "^13\\. Može li se čovjek u svakoj vjeri spasti\\?$",
+   "\n\n13. Može li se čovjek u svakoj vjeri spasti?\n\n"
+  ],
+  [
+   "^14\\. Gdje je prava vjera, koju je Krist učio \\?$",
+   "\n\n14. Gdje je prava vjera, koju je Krist učio?\n\n"
+  ],
+  [
+   "^15\\. Zašto je samo wu orkvi katoličkoj prava vjera\\?$",
+   "\n\n15. Zašto je samo wu orkvi katoličkoj prava vjera?\n\n"
+  ],
+  [
+   "^Š\\. 8\\. Svojstva vjere\\.$",
+   "\n\n••• § 3. Svojstva vjere\n\n"
+  ],
+  [
+   "^16\\. Kakva treba da nam je vjera\\?$",
+   "\n\n16. Kakva treba da nam je vjera?\n\n"
+  ],
+  [
+   "^17\\. Kada nam je vjera cjelovita\\?$",
+   "\n\n17. Kada nam je vjera cjelovita?\n\n"
+  ],
+  [
+   "^18\\. Kada nam je vjera tvrda\\?$",
+   "\n\n18. Kada nam je vjera tvrda?\n\n"
+  ],
+  [
+   "^19\\. Kada nam je vjera stalna\\? \\.$",
+   "\n\n19. Kada nam je vjera stalna?\n\n"
+  ],
+  [
+   "^20\\. Kada nam je vjera živa\\?$",
+   "\n\n20. Kada nam je vjera živa?\n\n"
+  ],
+  [
+   "^21\\. Je li dosta samo srcem vjerovati\\?$",
+   "\n\n21. Je li dosta samo srcem vjerovati?\n\n"
+  ],
+  [
+   "^29, Kakvim znakom pokazuje kršćanin ka\\-\\n+tolik svoju vjeru\\?$",
+   "\n\n22. Kakvim znakom pokazuje kršćanin katolik svoju vjeru?\n\n"
+  ],
+  [
+   "^23\\. Zašto pokazujemo svoju vjeru upravo znakom\\n+svetoga križa \\# '$",
+   "\n\n23. Zašto pokazujemo svoju vjeru upravo znakom svetoga križa?\n\n"
+  ],
+  [
+   "^24\\. Odakle je to, da se križamo\\?$",
+   "\n\n24. Odakle je to, da se križamo?\n\n"
+  ],
+  [
+   "^25\\. Kada se treba križati\\?$",
+   "\n\n25. Kada se treba križati?\n\n"
+  ],
+  [
+   "^26\\. Zašto je spasonosno \\.često se križati 2$",
+   "\n\n26. Zašto je spasonosno često se križati?\n\n"
+  ],
+  [
+   "^Vjerovanje apostolsko\\.$",
+   "\n\n•• Vjerovanje apostolsko\n\n"
+  ],
+  [
+   "^27\\. Gdje je ukratko, što treba da najprije\\n+znamo i vjerujemo\\?$",
+   "\n\n27. Gdje je ukratko, što treba da najprije znamo i vjerujemo?\n\n"
+  ],
+  [
+   "^28\\. Zašto se zove apostolsko £$",
+   "\n\n28. Zašto se zove apostolsko?\n\n"
+  ],
+  [
+   "^29\\. Kako glasi vjerovanje apostolsko \\?$",
+   "\n\n29. Kako glasi vjerovanje apostolsko?\n\n"
+  ],
+  [
+   "^Prvi članak vjere,$",
+   "\n\n•• Prvi članak vjere\n\n"
+  ],
+  [
+   "^30\\. Kako glasi prvi članak vjere\\?$",
+   "\n\n30. Kako glasi prvi članak vjere?\n\n"
+  ],
+  [
+   "^8\\. 1\\. Bog\\.$",
+   "\n\n••• § 1. Bog\n\n"
+  ],
+  [
+   "^31\\. Je li više nego jedan Bog\\?$",
+   "\n\n31. Je li više nego jedan Bog?\n\n"
+  ],
+  [
+   "^32\\. Tko je Bog\\?$",
+   "\n\n32. Tko je Bog?\n\n"
+  ],
+  [
+   "^33\\. Zašto velimo da je Bog duh\\?$",
+   "\n\n33. Zašto velimo da je Bog duh?\n\n"
+  ],
+  [
+   "^34\\. Zašto velimo, da je Bog beskrajno\\n+savršen \\?$",
+   "\n\n34. Zašto velimo, da je Bog beskrajno savršen?\n\n"
+  ],
+  [
+   "^35\\. Koja savršenstva Božja treba da oso\\-\\n+bito pamtimo\\?$",
+   "\n\n35. Koja savršenstva Božja treba da osobito pamtimo?\n\n"
+  ],
+  [
+   "^36\\. Što će reći: Bog je vječan\\?$",
+   "\n\n36. Što će reći: Bog je vječan?\n\n"
+  ],
+  [
+   "^37\\. Što će veći: Bog je nepromjenljiv 2$",
+   "\n\n37. Što će reći: Bog je nepromjenljiv?\n\n"
+  ],
+  [
+   "^38\\. Što će reći: Bog je svudašnji\\?$",
+   "\n\n38. Što će reći: Bog je svudašnji?\n\n"
+  ],
+  [
+   "^39\\. Što će reći: Bog je sveznajući\\?$",
+   "\n\n39. Što će reći: Bog je sveznajući?\n\n"
+  ],
+  [
+   "^40\\. Što će reći: Bog je premudar \\#$",
+   "\n\n40. Što će reći: Bog je premudar?\n\n"
+  ],
+  [
+   "^41\\. Što će reći: Bog je svemogući\\?$",
+   "\n\n41. Što će reći: Bog je svemogući?\n\n"
+  ],
+  [
+   "^42\\. Što će reći: Bog je svet\\?$",
+   "\n\n42. Što će reći: Bog je svet?\n\n"
+  ],
+  [
+   "^43\\. Što će reći: Bog je pravedan\\?$",
+   "\n\n43. Što će reći: Bog je pravedan?\n\n"
+  ],
+  [
+   "^44\\. Kada plaća Bog potpuno\\?$",
+   "\n\n44. Kada plaća Bog potpuno?\n\n"
+  ],
+  [
+   "^45\\. Što će reći: Bog je dobrostiv\\?$",
+   "\n\n45. Što će reći: Bog je dobrostiv?\n\n"
+  ],
+  [
+   "^46\\. Čim nam je Bog najviše dokazao svoju ljubav\\n+\\+ dobrotu\\?$",
+   "\n\n46. Čim nam je Bog najviše dokazao svoju ljubav i dobrotu?\n\n"
+  ],
+  [
+   "^47\\. Sto će reći: Bog je milosrdan \\?$",
+   "\n\n47. Što će reći: Bog je milosrdan?\n\n"
+  ],
+  [
+   "^48\\. Što će veći: Bog je istinit\\?$",
+   "\n\n48. Što će reći: Bog je istinit?\n\n"
+  ],
+  [
+   "^49\\. Što će reći: Bog je vjeran\\?$",
+   "\n\n49. Što će reći: Bog je vjeran?\n\n"
+  ],
+  [
+   "^50\\. Možemo li Boga vidjeti\\?$",
+   "\n\n50. Možemo li Boga vidjeti?\n\n"
+  ],
+  [
+   "^8\\. 2\\. Bog u tri osobe\\.$",
+   "\n\n••• § 2. Bog u tri osobe\n\n"
+  ],
+  [
+   "^51\\. Zašto velimo: Vjerujem u Boga 0ca\\?$",
+   "\n\n51. Zašto velimo: Vjerujem u Boga Oca?\n\n"
+  ],
+  [
+   "^52\\. Koliko je osoba u Bogu\\?$",
+   "\n\n52. Koliko je osoba u Bogu?\n\n"
+  ],
+  [
+   "^53\\. Je li svaka osoba Bog\\?$",
+   "\n\n53. Je li svaka osoba Bog?\n\n"
+  ],
+  [
+   "^54\\. Pa je li ipak samo jedan Bog\\?$",
+   "\n\n54. Pa je li ipak samo jedan Bog?\n\n"
+  ],
+  [
+   "^55\\. Zašto su ove tri osobe samo jedan Bog\\?$",
+   "\n\n55. Zašto su ove tri osobe samo jedan Bog?\n\n"
+  ],
+  [
+   "^56\\. Je li koja osoba starija i mogućnija\\n+od druge\\?$",
+   "\n\n56. Je li koja osoba starija i mogućnija od druge?\n\n"
+  ],
+  [
+   "^57\\. Koja se djela pripisuju posebice svakoj božan\\-\\n+skoj osobi\\?$",
+   "\n\n57. Koja se djela pripisuju posebice svakoj božanskoj osobi?\n\n"
+  ],
+  [
+   "^58\\. Kako se jedno božanstvo u tri osobe\\n+zove jednim imenom\\?$",
+   "\n\n58. Kako se jedno božanstvo u tri osobe zove jednim imenom?\n\n"
+  ],
+  [
+   "^\\$\\. 8\\. Stvaranje i upravljanje svijeta\\.$",
+   "\n\n••• § 3. Stvaranje i upravljanje svijeta\n\n"
+  ],
+  [
+   "^59\\. Zašto zovemo Boga stvoriteljem neba\\n+i zemlje\\? \\.$",
+   "\n\n59. Zašto zovemo Boga stvoriteljem neba i zemlje?\n\n"
+  ],
+  [
+   "^60\\. Što će reći stvoriti\\?$",
+   "\n\n60. Što će reći stvoriti?\n\n"
+  ],
+  [
+   "^61\\. Kako je Bog stvorio nebo i zemlju\\?$",
+   "\n\n61. Kako je Bog stvorio nebo i zemlju?\n\n"
+  ],
+  [
+   "^62\\. Zašto je Bog stvorio svijett$",
+   "\n\n62. Zašto je Bog stvorio svijet?\n\n"
+  ],
+  [
+   "^63\\. Što čini Bog, da svijet ne propadne\\?$",
+   "\n\n63. Što čini Bog, da svijet ne propadne?\n\n"
+  ],
+  [
+   "^64\\. Što će reći: Bog uzdržava svijet\\?$",
+   "\n\n64. Što će reći: Bog uzdržava svijet?\n\n"
+  ],
+  [
+   "^65\\. Sto će reći: Bog upravlja svijetom\\?$",
+   "\n\n65. Što će reći: Bog upravlja svijetom?\n\n"
+  ],
+  [
+   "^66\\. Skrbi li Bog i za nas\\?$",
+   "\n\n66. Skrbi li Bog i za nas?\n\n"
+  ],
+  [
+   "^67\\. Zašto nam Bog toliko dobra daje\\?$",
+   "\n\n67. Zašto nam Bog toliko dobra daje?\n\n"
+  ],
+  [
+   "^68\\. Kakvi treba da smo Bogu, kad je on\\n+naš predobri Otac\\?$",
+   "\n\n68. Kakvi treba da smo Bogu, kad je on naš predobri Otac?\n\n"
+  ],
+  [
+   "^69\\. Kad se Bog skrbi za nas, zašto ima nevolja\\n+na svijetu\\?$",
+   "\n\n69. Kad se Bog skrbi za nas, zašto ima nevolja na svijetu?\n\n"
+  ],
+  [
+   "^70\\. Kako treba da primamo nevolje, koje nas stignu\\?$",
+   "\n\n70. Kako treba da primamo nevolje, koje nas stignu?\n\n"
+  ],
+  [
+   "^71\\. Hoće li Bog i grijeh, što je na svijetu\\?$",
+   "\n\n71. Hoće li Bog i grijeh, što je na svijetu?\n\n"
+  ],
+  [
+   "^72\\. Kako zovemo brigu, kojom Bog uzdržava i upra\\-\\n+vlja svijet\\?$",
+   "\n\n72. Kako zovemo brigu, kojom Bog uzdržava i upravlja svijet?\n\n"
+  ],
+  [
+   "^8 4\\. Anđeli\\.$",
+   "\n\n••• § 4. Anđeli\n\n"
+  ],
+  [
+   "^73\\. Je li Bog stvorio samo ovaj svijet,\\n+koji vidimo \\?$",
+   "\n\n73. Je li Bog stvorio samo ovaj svijet, koji vidimo?\n\n"
+  ],
+  [
+   "^74\\. Kakvi su bili anđeli, kad ih je Bog\\n+stvorio \\?$",
+   "\n\n74. Kakvi su bili anđeli, kad ih je Bog stvorio?\n\n"
+  ],
+  [
+   "^75\\. Jesu li i ostali svi anđeli dobri i srećni\\?$",
+   "\n\n75. Jesu li i ostali svi anđeli dobri i srećni?\n\n"
+  ],
+  [
+   "^76\\. Kako je Bog naplatio vjerne anđele \\?$",
+   "\n\n76. Kako je Bog naplatio vjerne anđele?\n\n"
+  ],
+  [
+   "^77\\. Kakovi su dobri anđeli nama\\?$",
+   "\n\n77. Kakovi su dobri anđeli nama?\n\n"
+  ],
+  [
+   "^78\\. Što smo za to dužni svojemu anđelu\\n+čuvaru\\? i$",
+   "\n\n78. Što smo za to dužni svojemu anđelu čuvaru?\n\n"
+  ],
+  [
+   "^79\\. Kakovi su nama zli duhovi\\?$",
+   "\n\n79. Kakovi su nama zli duhovi?\n\n"
+  ],
+  [
+   "^80\\. Kako nam se treba braniti od njihove\\n+napasti\\?$",
+   "\n\n80. Kako nam se treba braniti od njihove napasti?\n\n"
+  ],
+  [
+   "^\\$ 5\\. Prvi ljudi i grijeh istočni\\.$",
+   "\n\n••• § 5. Prvi ljudi i grijeh istočni\n\n"
+  ],
+  [
+   "^81\\. Koji je najplemenitiji stvor Božji na\\n+zemlji\\?$",
+   "\n\n81. Koji je najplemenitiji stvor Božji na zemlji?\n\n"
+  ],
+  [
+   "^82\\. Kako je Bog stvorio prvoga čovjeka\\?$",
+   "\n\n82. Kako je Bog stvorio prvoga čovjeka?\n\n"
+  ],
+  [
+   "^83\\. Od česa se dakle sastoji čovjek\\?$",
+   "\n\n83. Od česa se dakle sastoji čovjek?\n\n"
+  ],
+  [
+   "^84\\. Što je duša\\?$",
+   "\n\n84. Što je duša?\n\n"
+  ],
+  [
+   "^85\\. Umre li duša, kada tijelo umre\\?$",
+   "\n\n85. Umre li duša, kada tijelo umre?\n\n"
+  ],
+  [
+   "^86\\. Kako se zovu prvi ljudi, koje je Bog\\n+stvorio \\? : i$",
+   "\n\n86. Kako se zovu prvi ljudi, koje je Bog stvorio?\n\n"
+  ],
+  [
+   "^87\\. Kako je Bog odlikovao čovjeka, kad\\n+ga je stvorio\\? \\|$",
+   "\n\n87. Kako je Bog odlikovao čovjeka, kad ga je stvorio?\n\n"
+  ],
+  [
+   "^88\\. Po čemu je bio prvi čovjek slika i pri\\-\\n+lika Božja\\? '$",
+   "\n\n88. Po čemu je bio prvi čovjek slika i prilika Božja?\n\n"
+  ],
+  [
+   "^89\\. Kamo je Bog smjestio prvoga čovjeka\\?$",
+   "\n\n89. Kamo je Bog smjestio prvoga čovjeka?\n\n"
+  ],
+  [
+   "^90\\. Kako je živiv prvi čovjek u raju ze\\-\\n+maljskom \\?'$",
+   "\n\n90. Kako je živiv prvi čovjek u raju zemaljskom?\n\n"
+  ],
+  [
+   "^91\\. Jesu li prvi ljudi ove darove od Boga\\n+dobili samo za se\\?$",
+   "\n\n91. Jesu li prvi ljudi ove darove od Boga dobili samo za se?\n\n"
+  ],
+  [
+   "^92\\. Pod koji su uvjet dobili prvi ljudi ove\\n+darove\\?$",
+   "\n\n92. Pod koji su uvjet dobili prvi ljudi ove darove?\n\n"
+  ],
+  [
+   "^93\\. Jesu li Adam i Eva držali tu zapovijed\\?$",
+   "\n\n93. Jesu li Adam i Eva držali tu zapovijed?\n\n"
+  ],
+  [
+   "^94\\. Kako su bili Adam i Eva zato kažnjeni \\?$",
+   "\n\n94. Kako su bili Adam i Eva zato kažnjeni?\n\n"
+  ],
+  [
+   "^95\\. Jesu li prvi ljudi izgubili i naravske darove\\?$",
+   "\n\n95. Jesu li prvi ljudi izgubili i naravske darove?\n\n"
+  ],
+  [
+   "^96\\. Je li ovaj grijeh naškodio samo prvim\\n+ljudima Adamu i Evi\\?$",
+   "\n\n96. Je li ovaj grijeh naškodio samo prvim ljudima Adamu i Evi?\n\n"
+  ],
+  [
+   "^97\\. Kako se zove taj grijeh, u kojem se\\n+svi rađamo\\?$",
+   "\n\n97. Kako se zove taj grijeh, u kojem se svi rađamo?\n\n"
+  ],
+  [
+   "^98\\. Na koga od svih ljudi nije prešao is\\-\\n+točni grijeh\\?$",
+   "\n\n98. Na koga od svih ljudi nije prešao istočni grijeh?\n\n"
+  ],
+  [
+   "^99\\. Koja su zla prešla s istočnim grijehom\\n+na sve ljude\\?$",
+   "\n\n99. Koja su zla prešla s istočnim grijehom na sve ljude?\n\n"
+  ],
+  [
+   "^100\\. Jesu li zle posljedice grijeha postigle samo\\n+ljude \\#$",
+   "\n\n100. Jesu li zle posljedice grijeha postigle samo ljude?\n\n"
+  ],
+  [
+   "^101\\. Što bi od čovjeka bilo, da se nije Bog\\n+na nj smilovao\\?$",
+   "\n\n101. Što bi od čovjeka bilo, da se nije Bog na nj smilovao?\n\n"
+  ],
+  [
+   "^102\\. Kako se je Bog smilovao na ljude \\?$",
+   "\n\n102. Kako se je Bog smilovao na ljude?\n\n"
+  ],
+  [
+   "^103\\. Komu je najprije Bog obećao Spasitelja\\?$",
+   "\n\n103. Komu je najprije Bog obećao Spasitelja?\n\n"
+  ],
+  [
+   "^104\\. Po kom je Bog kasnije ponavljao to obećanje \\?$",
+   "\n\n104. Po kom je Bog kasnije ponavljao to obećanje?\n\n"
+  ],
+  [
+   "^105\\. Zašto nije Spasitelj došao odmah poslije istoč\\-\\n+noga grijeha\\? \\.$",
+   "\n\n105. Zašto nije Spasitelj došao odmah poslije istočnoga grijeha?\n\n"
+  ],
+  [
+   "^Drugi članak vjere\\.$",
+   "\n\n•• Drugi članak vjere\n\n"
+  ],
+  [
+   "^106\\. Kako glasi drugi članak vjere\\?$",
+   "\n\n106. Kako glasi drugi članak vjere?\n\n"
+  ],
+  [
+   "^107\\. Tko je Isus Krist\\?$",
+   "\n\n107. Tko je Isus Krist?\n\n"
+  ],
+  [
+   "^108\\. Što znači riječ ,Isus“\\?$",
+   "\n\n108. Što znači riječ „Isus“?\n\n"
+  ],
+  [
+   "^109\\. Što znači riječ ,Krist“\\?$",
+   "\n\n109. Što znači riječ „Krist“?\n\n"
+  ],
+  [
+   "^110\\. Zašto se Isus zove pomazanih\\?$",
+   "\n\n110. Zašto se Isus zove pomazanih?\n\n"
+  ],
+  [
+   "^111\\. Zašto velimo, da je Isus naš prorok \\(učitelj\\) \\?$",
+   "\n\n111. Zašto velimo, da je Isus naš prorok (učitelj)?\n\n"
+  ],
+  [
+   "^112\\. Zašto kažemo, da je Isus naš svećenik\\?$",
+   "\n\n112. Zašto kažemo, da je Isus naš svećenik?\n\n"
+  ],
+  [
+   "^113\\. Zašto kažemo, da je 1sus naš kralj$",
+   "\n\n113. Zašto kažemo, da je Isus naš kralj?\n\n"
+  ],
+  [
+   "^114\\. Zašto se Isus Krist zove Sin Božji\\?$",
+   "\n\n114. Zašto se Isus Krist zove Sin Božji?\n\n"
+  ],
+  [
+   "^115\\. Zušto se zove jedini Sin Božje\\?$",
+   "\n\n115. Zušto se zove jedini Sin Božje?\n\n"
+  ],
+  [
+   "^116\\. Jesmo li i mi djeca Božja\\?$",
+   "\n\n116. Jesmo li i mi djeca Božja?\n\n"
+  ],
+  [
+   "^117\\. Zašto kažemo, da je Isus Krist naš a: pogo$",
+   "\n\n117. Zašto kažemo, da je Isus Krist naš Gospodin?\n\n"
+  ],
+  [
+   "^S\\. 1\\. Isus Krist, obećani mesija\\.$",
+   "\n\n••• § 1. Isus Krist, obećani mesija\n\n"
+  ],
+  [
+   "^118\\. Odakle znamo, da je Isus Krist obećani Spa\\-\\n+gitelj 2$",
+   "\n\n118. Odakle znamo, da je Isus Krist obećani Spagitelj?\n\n"
+  ],
+  [
+   "^119\\. Što su proroci prorekli o Spasitelju \\#$",
+   "\n\n119. Što su proroci prorekli o Spasitelju?\n\n"
+  ],
+  [
+   "^\\$\\. 2\\. Isus Krist pravi Bog\\.$",
+   "\n\n••• § 2. Isus Krist pravi Bog\n\n"
+  ],
+  [
+   "^120\\. Tko nam svjedoči, da ah Isus Krist Sin Božje\\n+\\# pravi Bogf$",
+   "\n\n120. Tko nam svjedoči, da je Isus Krist Sin Božji i pravi Bog?\n\n"
+  ],
+  [
+   "^121\\. Kako svjedoče proroci, da je lsus Krist\\n+pravi Bog\\?$",
+   "\n\n121. Kako svjedoče proroci, da je lsus Krist pravi Bog?\n\n"
+  ],
+  [
+   "^122\\. Kako nam svjedoči Bog Otac, da je Isus\\n+pravi Bog\\?$",
+   "\n\n122. Kako nam svjedoči Bog Otac, da je Isus pravi Bog?\n\n"
+  ],
+  [
+   "^123\\. Kako nam svjedoči sam lsus Krist, da je\\n+pravi Bog \\#$",
+   "\n\n123. Kako nam svjedoči sam lsus Krist, da je pravi Bog?\n\n"
+  ],
+  [
+   "^124\\. Što je čudo\\?$",
+   "\n\n124. Što je čudo?\n\n"
+  ],
+  [
+   "^125\\. Kaži mi koje čudo, koje je Isus učinio \\?$",
+   "\n\n125. Kaži mi koje čudo, koje je Isus učinio?\n\n"
+  ],
+  [
+   "^126\\. Što dokazuju čudesa, koja je Krist učinio\\?$",
+   "\n\n126. Što dokazuju čudesa, koja je Krist učinio?\n\n"
+  ],
+  [
+   "^127\\. Što je proroštvo\\? :$",
+   "\n\n127. Što je proroštvo?\n\n"
+  ],
+  [
+   "^128\\. Što je Isus prorekao \\#$",
+   "\n\n128. Što je Isus prorekao?\n\n"
+  ],
+  [
+   "^129\\. Koja se Kristova proroštva još i sada tspu\\-\\n+njaju\\?$",
+   "\n\n129. Koja se Kristova proroštva još i sada tspunjaju?\n\n"
+  ],
+  [
+   "^130\\. Kako je Isus nauk o svom božanstvu smrću\\n+potvrdio \\#$",
+   "\n\n130. Kako je Isus nauk o svom božanstvu smrću potvrdio?\n\n"
+  ],
+  [
+   "^131\\. Što su učili apostoli o Isusu Kristu\\?$",
+   "\n\n131. Što su učili apostoli o Isusu Kristu?\n\n"
+  ],
+  [
+   "^132\\. Što uči crkva katolička o Isusu Kristu\\?$",
+   "\n\n132. Što uči crkva katolička o Isusu Kristu?\n\n"
+  ],
+  [
+   "^Treći članak vjere\\.$",
+   "\n\n•• Treći članak vjere\n\n"
+  ],
+  [
+   "^133\\. Kako glasi treći članak vjere\\?$",
+   "\n\n133. Kako glasi treći članak vjere?\n\n"
+  ],
+  [
+   "^\\&\\. 1\\. Utjelovljenje Isusa Krista\\.$",
+   "\n\n••• § 1. Utjelovljenje Isusa Krista\n\n"
+  ],
+  [
+   "^134\\. Što nas uče riječi: ,Koji je začet po\\n+Duhu Svetom“\\?$",
+   "\n\n134. Što nas uče riječi: „Koji je začet po Duhu Svetom“?\n\n"
+  ],
+  [
+   "^135\\. Kako zovemo to otajstvo\\?$",
+   "\n\n135. Kako zovemo to otajstvo?\n\n"
+  ],
+  [
+   "^136\\. Što dakle po tom vjerujemo o Isusu\\n+Kristu\\?$",
+   "\n\n136. Što dakle po tom vjerujemo o Isusu Kristu?\n\n"
+  ],
+  [
+   "^137\\. Koliko je dakle naravi u Isusu\\. Kristu\\?$",
+   "\n\n137. Koliko je dakle naravi u Isusu. Kristu?\n\n"
+  ],
+  [
+   "^138\\. Jesu li u Isusu i dvije volje \\#$",
+   "\n\n138. Jesu li u Isusu i dvije volje?\n\n"
+  ],
+  [
+   "^139\\. Jesu li u Isusu Kristu i dvije osobe \\?$",
+   "\n\n139. Jesu li u Isusu Kristu i dvije osobe?\n\n"
+  ],
+  [
+   "^140\\. Od koga je Sin Božji primio čovječju\\n+narav\\?$",
+   "\n\n140. Od koga je Sin Božji primio čovječju narav?\n\n"
+  ],
+  [
+   "^141\\. A što je Isusu bio sv\\. Josip\\?$",
+   "\n\n141. A što je Isusu bio sv. Josip?\n\n"
+  ],
+  [
+   "^142\\. Zašto je Sin Božji postao čovjek\\?$",
+   "\n\n142. Zašto je Sin Božji postao čovjek?\n\n"
+  ],
+  [
+   "^148\\. Koliko je tomu već godina, što se Sin\\n+Božji rodio od Marije djevice\\?$",
+   "\n\n143. Koliko je tomu već godina, što se Sin Božji rodio od Marije djevice?\n\n"
+  ],
+  [
+   "^144\\. Gdje se je Isus rodio\\?$",
+   "\n\n144. Gdje se je Isus rodio?\n\n"
+  ],
+  [
+   "^145\\. Tko je prvi došao pokloniti se dje\\-\\n+tetu Isusu\\?$",
+   "\n\n145. Tko je prvi došao pokloniti se djetetu Isusu?\n\n"
+  ],
+  [
+   "^146\\. Kako su doznali pastiri, a kako mu\\-\\n+darci, da se je Isus rodio\\?$",
+   "\n\n146. Kako su doznali pastiri, a kako mudarci, da se je Isus rodio?\n\n"
+  ],
+  [
+   "^\\$\\. 2\\. Skrovito življenje Isusovo\\.$",
+   "\n\n••• § 2. Skrovito življenje Isusovo\n\n"
+  ],
+  [
+   "^147\\. Sto se dogodilo s Isusom četrdeseti\\n+dan poslije rođenja\\?$",
+   "\n\n147. Što se dogodilo s Isusom četrdeseti dan poslije rođenja?\n\n"
+  ],
+  [
+   "^148\\. Što se dogodilo s djetetom Isusom\\n+iza prikazanja u hramu\\?$",
+   "\n\n148. Što se dogodilo s djetetom Isusom iza prikazanja u hramu?\n\n"
+  ],
+  [
+   "^149\\. Gdje je živio Isus, kad se je vratio iz\\n+Misira\\?$",
+   "\n\n149. Gdje je živio Isus, kad se je vratio iz Misira?\n\n"
+  ],
+  [
+   "^150\\. Zašto je hotio Isus, Sin Božji, biti po\\-\\n+slušan\\?$",
+   "\n\n150. Zašto je hotio Isus, Sin Božji, biti poslušan?\n\n"
+  ],
+  [
+   "^151\\. Što znamo o Isusu, kad mu je bilo\\n+dvanaest godina\\?$",
+   "\n\n151. Što znamo o Isusu, kad mu je bilo dvanaest godina?\n\n"
+  ],
+  [
+   "^152\\. Zašto je Isus ostao u hramu\\?$",
+   "\n\n152. Zašto je Isus ostao u hramu?\n\n"
+  ],
+  [
+   "^153\\. Što znamo o Isusu, kad mu je bilo\\n+trideset godina\\?$",
+   "\n\n153. Što znamo o Isusu, kad mu je bilo trideset godina?\n\n"
+  ],
+  [
+   "^154\\. Što je učinio Isus, kad se vratio iz\\n+pustinje\\?$",
+   "\n\n154. Što je učinio Isus, kad se vratio iz pustinje?\n\n"
+  ],
+  [
+   "^155\\. Što je naučavao Isus\\?$",
+   "\n\n155. Što je naučavao Isus?\n\n"
+  ],
+  [
+   "^156\\. Čim je dokazao Isus Krist, da mu je\\n+nauk istinit i od Boga\\?$",
+   "\n\n156. Čim je dokazao Isus Krist, da mu je nauk istinit i od Boga?\n\n"
+  ],
+  [
+   "^157\\. Zašto je hotio Isus siromašno i po\\-\\n+nizno živjeti \\? ' '$",
+   "\n\n157. Zašto je hotio Isus siromašno i ponizno živjeti?\n\n"
+  ],
+  [
+   "^Četvrti članak vjere\\.$",
+   "\n\n•• Četvrti članak vjere\n\n"
+  ],
+  [
+   "^158\\. Kako glasi četvrti članak vjere\\?$",
+   "\n\n158. Kako glasi četvrti članak vjere?\n\n"
+  ],
+  [
+   "^159\\. Sto nas uče riječi: ,Raspet umr'o'i\\n+pokopan“\\?$",
+   "\n\n159. Što nas uče riječi: „Raspet umr'o'i pokopan“?\n\n"
+  ],
+  [
+   "^160\\. Što je trpio Isus\\?$",
+   "\n\n160. Što je trpio Isus?\n\n"
+  ],
+  [
+   "^161\\. Tko je Isusa osudio na smrt\\? \\.$",
+   "\n\n161. Tko je Isusa osudio na smrt?\n\n"
+  ],
+  [
+   "^162\\. Gdje je Isus raspet\\?$",
+   "\n\n162. Gdje je Isus raspet?\n\n"
+  ],
+  [
+   "^163\\. Kako je Isus umr\\?o\\?$",
+   "\n\n163. Kako je Isus umr?\n\n"
+  ],
+  [
+   "^164\\. Sto se je dogodilo kod smrti Isusove\\?$",
+   "\n\n164. Što se je dogodilo kod smrti Isusove?\n\n"
+  ],
+  [
+   "^165\\. Je li Isus trpio i umr'o kano Bog\\n+ili kano čovjek\\?$",
+   "\n\n165. Je li Isus trpio i umr'o kano Bog ili kano čovjek?\n\n"
+  ],
+  [
+   "^166\\. Je li Isus morao trpjeti i umrijeti\\?$",
+   "\n\n166. Je li Isus morao trpjeti i umrijeti?\n\n"
+  ],
+  [
+   "^167\\. Zašto je Isus hotio trpjeti i umrijeti\\?$",
+   "\n\n167. Zašto je Isus hotio trpjeti i umrijeti?\n\n"
+  ],
+  [
+   "^168\\. Za koje je grijehe zadovoljio Isus\\?$",
+   "\n\n168. Za koje je grijehe zadovoljio Isus?\n\n"
+  ],
+  [
+   "^169\\. Kad je Krist zadovoljio za grijehe\\n+svih ljudi, zašto se ne će svi spasti\\?$",
+   "\n\n169. Kad je Krist zadovoljio za grijehe svih ljudi, zašto se ne će svi spasti?\n\n"
+  ],
+  [
+   "^170\\. Što nam je Krist svojom mukom i smrću\\n+pribavio \\#$",
+   "\n\n170. Što nam je Krist svojom mukom i smrću pribavio?\n\n"
+  ],
+  [
+   "^171\\. Od čega nas je Krist svojom mukom i smrću\\n+otkepto 2$",
+   "\n\n171. Od čega nas je Krist svojom mukom i smrću otkepto?\n\n"
+  ],
+  [
+   "^Peti članak\\. vjere\\.$",
+   "\n\n•• Peti članak vjere\n\n"
+  ],
+  [
+   "^172\\. Kako glasi peti članak vjere\\?$",
+   "\n\n172. Kako glasi peti članak vjere?\n\n"
+  ],
+  [
+   "^173\\. Što nas uče riječi: ,Sašao nad pakao“\\?$",
+   "\n\n173. Što nas uče riječi: „Sašao nad pakao“?\n\n"
+  ],
+  [
+   "^174\\. Zašto su bile duše preminulih pra\\-\\n+vednika u pretpaklu\\? \\|$",
+   "\n\n174. Zašto su bile duše preminulih pravednika u pretpaklu?\n\n"
+  ],
+  [
+   "^175\\. Je li duša Kristova ostala uvijek u\\n+pretpaklu\\?$",
+   "\n\n175. Je li duša Kristova ostala uvijek u pretpaklu?\n\n"
+  ],
+  [
+   "^176\\. Tko nam svjedoči, da je Krist uskrsnuo\\?$",
+   "\n\n176. Tko nam svjedoči, da je Krist uskrsnuo?\n\n"
+  ],
+  [
+   "^177\\. Zašto je Krist uskrsnuo 2$",
+   "\n\n177. Zašto je Krist uskrsnuo?\n\n"
+  ],
+  [
+   "^178\\. Kako je još dugo ostao Isus na ze\\-\\n+mlji poslije svoga uskrsnuća \\?$",
+   "\n\n178. Kako je još dugo ostao Isus na zemlji poslije svoga uskrsnuća?\n\n"
+  ],
+  [
+   "^Šesti članak vjere\\.$",
+   "\n\n•• Šesti članak vjere\n\n"
+  ],
+  [
+   "^179\\. Kako glasi šesti članak vjere\\?$",
+   "\n\n179. Kako glasi šesti članak vjere?\n\n"
+  ],
+  [
+   "^180\\. Što nas uče riječi: ,,Uzašao na nebesa“ \\?$",
+   "\n\n180. Što nas uče riječi: „Uzašao na nebesa“?\n\n"
+  ],
+  [
+   "^181\\. Je li Krist sim uzašao na nebesa\\?$",
+   "\n\n181. Je li Krist sim uzašao na nebesa?\n\n"
+  ],
+  [
+   "^182\\. Gdje je Krist uzašao na nebesa\\?$",
+   "\n\n182. Gdje je Krist uzašao na nebesa?\n\n"
+  ],
+  [
+   "^183\\. Što znače riječi: , Sjedi o desnu Boga \\?“$",
+   "\n\n183. Što znače riječi: , Sjedi o desnu Boga?\n\n"
+  ],
+  [
+   "^Sedmi članak vjere\\.$",
+   "\n\n•• Sedmi članak vjere\n\n"
+  ],
+  [
+   "^184\\. Kako glasi sedmi članak vjere\\?$",
+   "\n\n184. Kako glasi sedmi članak vjere?\n\n"
+  ],
+  [
+   "^185\\. Što nas uče riječi: ,Odonud će doći\\n+suditi žive i mrtve“ \\?$",
+   "\n\n185. Što nas uče riječi: „Odonud će doći suditi žive i mrtve“?\n\n"
+  ],
+  [
+   "^186\\. Kako se zove sud na svršetku svijeta \\?$",
+   "\n\n186. Kako se zove sud na svršetku svijeta?\n\n"
+  ],
+  [
+   "^187\\. Kada će biti općeniti sud\\?$",
+   "\n\n187. Kada će biti općeniti sud?\n\n"
+  ],
+  [
+   "^188\\. O čem će se suditi\\?$",
+   "\n\n188. O čem će se suditi?\n\n"
+  ],
+  [
+   "^189\\. Kako će se držati općeniti sud \\?$",
+   "\n\n189. Kako će se držati općeniti sud?\n\n"
+  ],
+  [
+   "^199\\. Kakav će sud izreći božanski sudac \\?$",
+   "\n\n190. Kakav će sud izreći božanski sudac?\n\n"
+  ],
+  [
+   "^191\\. Što će biti poslije suda\\?$",
+   "\n\n191. Što će biti poslije suda?\n\n"
+  ],
+  [
+   "^192\\. Ima li osim općenitoga suda još kakav\\n+drugi sud\\?$",
+   "\n\n192. Ima li osim općenitoga suda još kakav drugi sud?\n\n"
+  ],
+  [
+   "^193\\. Kad već ima posebni sud, zašto će biti %\\n+općeniti 2$",
+   "\n\n193. Kad već ima posebni sud, zašto će biti % općeniti?\n\n"
+  ],
+  [
+   "^194\\. Kamo ide duša poslije posebnoga suda\\?$",
+   "\n\n194. Kamo ide duša poslije posebnoga suda?\n\n"
+  ],
+  [
+   "^195\\. Koje duše idu u čistilište \\?$",
+   "\n\n195. Koje duše idu u čistilište?\n\n"
+  ],
+  [
+   "^196\\. Hoće li poslije općenitoga suda jošte\\n+ostati čistilište \\?$",
+   "\n\n196. Hoće li poslije općenitoga suda jošte ostati čistilište?\n\n"
+  ],
+  [
+   "^Osmi članak vjere\\.$",
+   "\n\n•• Osmi članak vjere\n\n"
+  ],
+  [
+   "^197\\. Kako glasi osmi članak vjere \\?$",
+   "\n\n197. Kako glasi osmi članak vjere?\n\n"
+  ],
+  [
+   "^198\\. Tko je Duh Sveti\\?$",
+   "\n\n198. Tko je Duh Sveti?\n\n"
+  ],
+  [
+   "^199\\. Gdje je Duh Sveti\\?$",
+   "\n\n199. Gdje je Duh Sveti?\n\n"
+  ],
+  [
+   "^200\\. Kad je Duh Sveti poslan crkvi\\?$",
+   "\n\n200. Kad je Duh Sveti poslan crkvi?\n\n"
+  ],
+  [
+   "^201\\. Koje milosti dijeli Duh Sveti orkvi katoličkoj \\#$",
+   "\n\n201. Koje milosti dijeli Duh Sveti orkvi katoličkoj?\n\n"
+  ],
+  [
+   "^202\\. Koje milosti dijeli Duh Sveti duši pravednika \\?$",
+   "\n\n202. Koje milosti dijeli Duh Sveti duši pravednika?\n\n"
+  ],
+  [
+   "^203\\. Čim nas posvećuje Duh Sveti\\?$",
+   "\n\n203. Čim nas posvećuje Duh Sveti?\n\n"
+  ],
+  [
+   "^204\\. Kako dugo ostaje Duh Sveti u duši\\n+pravednika \\? '$",
+   "\n\n204. Kako dugo ostaje Duh Sveti u duši pravednika?\n\n"
+  ],
+  [
+   "^205\\. Koji su osobiti darovi Duha Svetoga \\?$",
+   "\n\n205. Koji su osobiti darovi Duha Svetoga?\n\n"
+  ],
+  [
+   "^Deveti članak vjere\\.$",
+   "\n\n•• Deveti članak vjere\n\n"
+  ],
+  [
+   "^206\\. Kako glasi deveti članak vjere\\?$",
+   "\n\n206. Kako glasi deveti članak vjere?\n\n"
+  ],
+  [
+   "^S 1\\. O crkvi uopće\\.$",
+   "\n\n••• § 1. O crkvi uopće\n\n"
+  ],
+  [
+   "^207\\. Sto je crkva katolička \\?$",
+   "\n\n207. Što je crkva katolička?\n\n"
+  ],
+  [
+   "^208\\. Tko je utemeljio crkvu\\?$",
+   "\n\n208. Tko je utemeljio crkvu?\n\n"
+  ],
+  [
+   "^209\\. Je li Krist vrhovni glavar crkve\\?$",
+   "\n\n209. Je li Krist vrhovni glavar crkve?\n\n"
+  ],
+  [
+   "^210\\. Je li Krist dao svojoj crkvi i vidlji\\-\\n+voga vrhovnoga glavara\\?$",
+   "\n\n210. Je li Krist dao svojoj crkvi i vidljivoga vrhovnoga glavara?\n\n"
+  ],
+  [
+   "^211\\. Koga je Krist najprije postavio za\\.\\n+vidljivoga vrhovnoga glavara \\?$",
+   "\n\n211. Koga je Krist najprije postavio za. vidljivoga vrhovnoga glavara?\n\n"
+  ],
+  [
+   "^212\\. Otkuda znamo, da je Krist upravo sv\\.\\n+Petra postavio za vrhovnoga glavara crkve\\?$",
+   "\n\n212. Otkuda znamo, da je Krist upravo sv. Petra postavio za vrhovnoga glavara crkve?\n\n"
+  ],
+  [
+   "^213\\. A što je Krist Petru rekao \\?$",
+   "\n\n213. A što je Krist Petru rekao?\n\n"
+  ],
+  [
+   "^214\\. Tko je po smrti sv\\. Petra vidljivi vr\\-\\n+hovni glavar crkve\\? '$",
+   "\n\n214. Tko je po smrti sv. Petra vidljivi vrhovni glavar crkve?\n\n"
+  ],
+  [
+   "^215\\. Tko je naslijedio ostale apostole u\\n+njihovoj službi\\? PV$",
+   "\n\n215. Tko je naslijedio ostale apostole u njihovoj službi?\n\n"
+  ],
+  [
+   "^216\\. Tko pomaže biskupe u službi\\?$",
+   "\n\n216. Tko pomaže biskupe u službi?\n\n"
+  ],
+  [
+   "^8 2\\. Biljege crkve\\.$",
+   "\n\n••• § 2. Biljege crkve\n\n"
+  ],
+  [
+   "^217\\. Je u Krist osnovao jednu ili više erhkvi\\?$",
+   "\n\n217. Je u Krist osnovao jednu ili više erhkvi?\n\n"
+  ],
+  [
+   "^218\\. Po čemu se pozna prava crkva Kristova\\?$",
+   "\n\n218. Po čemu se pozna prava crkva Kristova?\n\n"
+  ],
+  [
+   "^219\\. Koja crkva ima sve ove četiri biljege\\?\\.$",
+   "\n\n219. Koja crkva ima sve ove četiri biljege?\n\n"
+  ],
+  [
+   "^220\\. Zašto je rimsko\\-katolička orkva jedna\\?$",
+   "\n\n220. Zašto je rimsko-katolička orkva jedna?\n\n"
+  ],
+  [
+   "^221\\. Zašto je rimsko\\-kalolička orkva sveta 2$",
+   "\n\n221. Zašto je rimsko-kalolička orkva sveta?\n\n"
+  ],
+  [
+   "^2283\\. Zašto je vimsko\\-katolička crkva apostolska \\?\\|$",
+   "\n\n222. Zašto je rimsko-katolička crkva apostolska?\n\n"
+  ],
+  [
+   "^294\\. Imađu li ove biljege i nekatoličke sljedbe \\?$",
+   "\n\n223. Imađu li ove biljege i nekatoličke sljedbe?\n\n"
+  ],
+  [
+   "^S 3\\. Određenje crkve\\.$",
+   "\n\n••• § 3. Određenje crkve\n\n"
+  ],
+  [
+   "^295\\. Zašto je Krist osnovao crkvu\\?$",
+   "\n\n224. Zašto je Krist osnovao crkvu?\n\n"
+  ],
+  [
+   "^996\\. Kako vodi crkva\\. katolička ljude u:\\n+život vječni\\? i\\.$",
+   "\n\n225. Kako vodi crkva katolička ljude u: život vječni?\n\n"
+  ],
+  [
+   "^997\\. Tko ima u crkvi pravo naučavati,\\n+svete sakramente dijeliti i davati zapovijedi \\?$",
+   "\n\n226. Tko ima u crkvi pravo naučavati, svete sakramente dijeliti i davati zapovijedi?\n\n"
+  ],
+  [
+   "^228\\. Kako smo se dužni vladati prema\\n+crkvi katoličkoj, ako hoćemo da dođemo u\\n+život vječni\\?$",
+   "\n\n228. Kako smo se dužni vladati prema crkvi katoličkoj, ako hoćemo da dođemo u život vječni?\n\n"
+  ],
+  [
+   "^229\\. Što kaže Krist za one, koji ne slušaju\\n+crkve \\?$",
+   "\n\n229. Što kaže Krist za one, koji ne slušaju crkve?\n\n"
+  ],
+  [
+   "^230\\. Što \\. vjerujemo riječima: ,, Vjerujem u svetu\\n+«crkvu katoličku“$",
+   "\n\n230. Što vjerujemo riječima: „Vjerujem u svetu crkvu katoličku“?\n\n"
+  ],
+  [
+   "^S 4\\. Općinstvo svetih\\.$",
+   "\n\n••• § 4. Općinstvo svetih\n\n"
+  ],
+  [
+   "^231\\. Tko je još s kršćanima na zemlji\\n+združen \\?$",
+   "\n\n231. Tko je još s kršćanima na zemlji združen?\n\n"
+  ],
+  [
+   "^232\\. Kako se zove ta duhovna zadruga\\?$",
+   "\n\n232. Kako se zove ta duhovna zadruga?\n\n"
+  ],
+  [
+   "^2833\\. Zašto se članovi toga općinstva sovu sveti \\?$",
+   "\n\n233. Zašto se članovi toga općinstva zovu sveti?\n\n"
+  ],
+  [
+   "^234\\. Što nam to koristi, što smo združeni\\n+s blaženima na nebu\\?$",
+   "\n\n234. Što nam to koristi, što smo združeni s blaženima na nebu?\n\n"
+  ],
+  [
+   "^235\\. Što koristi dušama u čistilištu, što su\\n+s nama združene\\? '$",
+   "\n\n235. Što koristi dušama u čistilištu, što su s nama združene?\n\n"
+  ],
+  [
+   "^236\\. Što nam to koristi što smo združeni\\n+s drugim kršćanima na zemlji\\?$",
+   "\n\n236. Što nam to koristi što smo združeni s drugim kršćanima na zemlji?\n\n"
+  ],
+  [
+   "^Deseti članak vjere,$",
+   "\n\n•• Deseti članak vjere\n\n"
+  ],
+  [
+   "^237\\. Kako glasi deseti članak vjere\\?$",
+   "\n\n237. Kako glasi deseti članak vjere?\n\n"
+  ],
+  [
+   "^238\\. Što nas uče riječi:,,Oproštenje grijeha“\\?$",
+   "\n\n238. Što nas uče riječi:„Oproštenje grijeha“?\n\n"
+  ],
+  [
+   "^239\\. Što treba da čini grješnik, koj hoće da mu se\\n+oproste grijesi \\?$",
+   "\n\n239. Što treba da čini grješnik, koj hoće da mu se oproste grijesi?\n\n"
+  ],
+  [
+   "^240\\. Koje sakramente naredio je Krist za\\n+oproštenje grijeha\\?$",
+   "\n\n240. Koje sakramente naredio je Krist za oproštenje grijeha?\n\n"
+  ],
+  [
+   "^Jedanaesti članak vjere\\.$",
+   "\n\n•• Jedanaesti članak vjere\n\n"
+  ],
+  [
+   "^241\\. Kako glasi jedanaesti članak vjere\\?$",
+   "\n\n241. Kako glasi jedanaesti članak vjere?\n\n"
+  ],
+  [
+   "^242\\. Što biva, kad čovjek umire\\?$",
+   "\n\n242. Što biva, kad čovjek umire?\n\n"
+  ],
+  [
+   "^243\\. Zašto moraju svi ljudi umrijeti\\?$",
+   "\n\n243. Zašto moraju svi ljudi umrijeti?\n\n"
+  ],
+  [
+   "^244\\. Kako treba da se pripravljamo za smrt\\?$",
+   "\n\n244. Kako treba da se pripravljamo za smrt?\n\n"
+  ],
+  [
+   "^245\\. Dokada ostane tijelo u zemlji\\?$",
+   "\n\n245. Dokada ostane tijelo u zemlji?\n\n"
+  ],
+  [
+   "^246\\. Kako zovemo to, što će Bog probuditi\\n+tijelo i s dušom sjediniti \\?$",
+   "\n\n246. Kako zovemo to, što će Bog probuditi tijelo i s dušom sjediniti?\n\n"
+  ],
+  [
+   "^247\\. Zašto će uskrsnuti naše\\. tijelo \\?$",
+   "\n\n247. Zašto će uskrsnuti naše. tijelo?\n\n"
+  ],
+  [
+   "^248\\. Hoće li svi ljudi uskrsnuti \\?$",
+   "\n\n248. Hoće li svi ljudi uskrsnuti?\n\n"
+  ],
+  [
+   "^249\\. Na što treba da nas spona vjera o uskrsnuću\\.\\n+tijela 2$",
+   "\n\n249. Na što treba da nas spona vjera o uskrsnuću. tijela?\n\n"
+  ],
+  [
+   "^Dvanaesti članak vjere\\.$",
+   "\n\n•• Dvanaesti članak vjere\n\n"
+  ],
+  [
+   "^250\\. Kako glasi dvanaesti članak vjere\\?$",
+   "\n\n250. Kako glasi dvanaesti članak vjere?\n\n"
+  ],
+  [
+   "^251\\. Što nas uče riječi: »Život vječni“\\?$",
+   "\n\n251. Što nas uče riječi: „Život vječni“?\n\n"
+  ],
+  [
+   "^52\\. Što je nebo\\?$",
+   "\n\n252. Što je nebo?\n\n"
+  ],
+  [
+   "^253\\. Što ušivaju pravednici na nebu \\#$",
+   "\n\n253. Što uživaju pravednici na nebu?\n\n"
+  ],
+  [
+   "^254\\. Hoće li svi biti jednako blaženi \\?$",
+   "\n\n254. Hoće li svi biti jednako blaženi?\n\n"
+  ],
+  [
+   "^255\\. Hoće li i prokleti uvijek živjeti\\?$",
+   "\n\n255. Hoće li i prokleti uvijek živjeti?\n\n"
+  ],
+  [
+   "^256\\. Što je pakao\\?$",
+   "\n\n256. Što je pakao?\n\n"
+  ],
+  [
+   "^257\\. Tko će biti osuđen u pakao\\?$",
+   "\n\n257. Tko će biti osuđen u pakao?\n\n"
+  ],
+  [
+   "^258\\. Hoće li svi prokleti jednako trpjeti\\?$",
+   "\n\n258. Hoće li svi prokleti jednako trpjeti?\n\n"
+  ],
+  [
+   "^959\\. Što se razumijeva, kad se kaže: ,,Četiri\\n+posljednje stvari čovjeka“\\?$",
+   "\n\n259. Što se razumijeva, kad se kaže: „Četiri posljednje stvari čovjeka“?\n\n"
+  ],
+  [
+   "^260\\. Zašto završujemo vjerovanje apostolsko riječju:\\n+» Amen“ \\? '$",
+   "\n\n260. Zašto završujemo vjerovanje apostolsko riječju: » Amen“?\n\n"
+  ],
+  [
+   "^Glava druga\\.\\n+O zapovijedima\\.$",
+   "\n\n• Glava druga. O zapovijedima\n\n"
+  ],
+  [
+   "^1\\. Je li dosta za spasenje samo vjerovati\\n+sve, što je Bog objavio\\?$",
+   "\n\n1. Je li dosta za spasenje samo vjerovati sve, što je Bog objavio?\n\n"
+  ],
+  [
+   "^Glavna zapovijed\\.$",
+   "\n\n•• Glavna zapovijed\n\n"
+  ],
+  [
+   "^2\\. Koja je glavna zapovijed, u kojoj su\\n+sve druge\\?$",
+   "\n\n2. Koja je glavna zapovijed, u kojoj su sve druge?\n\n"
+  ],
+  [
+   "^3\\. Kako glasi ta zapovijed \\?$",
+   "\n\n3. Kako glasi ta zapovijed?\n\n"
+  ],
+  [
+   "^i \\$ 1\\. 0 ljubavi Boga:$",
+   "\n\n••• § 1. O ljubavi Boga\n\n"
+  ],
+  [
+   "^4\\. Zašto smo dužni ljubiti Boga\\?$",
+   "\n\n4. Zašto smo dužni ljubiti Boga?\n\n"
+  ],
+  [
+   "^5\\. Kako treba ljubiti Boga\\?$",
+   "\n\n5. Kako treba ljubiti Boga?\n\n"
+  ],
+  [
+   "^6\\. Kada\\. ljubimo Boga nad sve \\?$",
+   "\n\n6. Kada. ljubimo Boga nad sve?\n\n"
+  ],
+  [
+   "^7\\. Kada ljubimo Boga djelotvorno \\?$",
+   "\n\n7. Kada ljubimo Boga djelotvorno?\n\n"
+  ],
+  [
+   "^8\\. Kada ljubimo Boga \\.savršeno \\?$",
+   "\n\n8. Kada ljubimo Boga .savršeno?\n\n"
+  ],
+  [
+   "^9\\. Kada ljubimo Boga nesavršeno \\?$",
+   "\n\n9. Kada ljubimo Boga nesavršeno?\n\n"
+  ],
+  [
+   "^10\\. Čim se jača i usavršuje u nama ljubav Boga \\?$",
+   "\n\n10. Čim se jača i usavršuje u nama ljubav Boga?\n\n"
+  ],
+  [
+   "^11\\. Čim se slabi u nas ljubav hk Bogu\\.$",
+   "\n\n11. Čim se slabi u nas ljubav k Bogu?\n\n"
+  ],
+  [
+   "^12\\. Čim se gubi ljubav k Bogu\\?$",
+   "\n\n12. Čim se gubi ljubav k Bogu?\n\n"
+  ],
+  [
+   "^\\$ 2\\. Ljubav bližnjega\\.$",
+   "\n\n••• § 2. Ljubav bližnjega\n\n"
+  ],
+  [
+   "^13\\. Što nam zapovijeda zapovijed o ljubavi\\n+k bližnjemu\\?$",
+   "\n\n13. Što nam zapovijeda zapovijed o ljubavi k bližnjemu?\n\n"
+  ],
+  [
+   "^14\\. Tko je naš bližnji\\?$",
+   "\n\n14. Tko je naš bližnji?\n\n"
+  ],
+  [
+   "^15\\. Kakova treba da je ljubav k bližnjemu \\?$",
+   "\n\n15. Kakova treba da je ljubav k bližnjemu?\n\n"
+  ],
+  [
+   "^16\\. Kada je naša ljubav iskrena\\?$",
+   "\n\n16. Kada je naša ljubav iskrena?\n\n"
+  ],
+  [
+   "^17\\. Kada je naša ljubav djelotvorna \\?$",
+   "\n\n17. Kada je naša ljubav djelotvorna?\n\n"
+  ],
+  [
+   "^18\\. Kada je naša ljubav općenita\\?$",
+   "\n\n18. Kada je naša ljubav općenita?\n\n"
+  ],
+  [
+   "^19\\. Jesmo li dužni ljubiti i\\n+1 neprijatelje dužni smo ljubiti:\\n+1\\. jer nam to zapovijeda Bog,\\n+2\\. jer nam je u tom Krist primjer dao\\.\\n+neprijatelje \\?$",
+   "\n\n19. Jesmo li dužni ljubiti i neprijatelje?\n\nI neprijatelje dužni smo ljubiti:\n1. jer nam to zapovijeda Bog,\n2. jer nam je u tom Krist primjer dao.\n\n"
+  ],
+  [
+   "^20\\. Što nam treba činiti, ako smo koga uvrijedili 2$",
+   "\n\n20. Što nam treba činiti, ako smo koga uvrijedili?\n\n"
+  ],
+  [
+   "^21\\. Što nam treba činiti, ako je nas tko uvrijedio \\?$",
+   "\n\n21. Što nam treba činiti, ako je nas tko uvrijedio?\n\n"
+  ],
+  [
+   "^\\(22\\. Što čeka onoga, koji ne će da oprosti ONOMU,\\n+koji ga je uvrijedio \\?$",
+   "\n\n22. Što čeka onoga, koji ne će da oprosti ONOMU, koji ga je uvrijedio?\n\n"
+  ],
+  [
+   "^23\\. Koga osobito preporučuje Sveto Pismo\\n+ljubavi našoj\\?$",
+   "\n\n23. Koga osobito preporučuje Sveto Pismo ljubavi našoj?\n\n"
+  ],
+  [
+   "^24\\. Kako im treba pomoći\\?$",
+   "\n\n24. Kako im treba pomoći?\n\n"
+  ],
+  [
+   "^25\\. Koja su tjelesna djela milosrđa\\?$",
+   "\n\n25. Koja su tjelesna djela milosrđa?\n\n"
+  ],
+  [
+   "^26\\. Koja su duhovna djela milosrđa \\?$",
+   "\n\n26. Koja su duhovna djela milosrđa?\n\n"
+  ],
+  [
+   "^27\\. Kad smo dužni bližnjega bratski opomenuti\\n+i pokarati\\?$",
+   "\n\n27. Kad smo dužni bližnjega bratski opomenuti i pokarati?\n\n"
+  ],
+  [
+   "^\\$ 3\\. Ljubav spram sebe\\.$",
+   "\n\n••• § 3. Ljubav spram sebe\n\n"
+  ],
+  [
+   "^28\\. Smije li kršćanin \\# sebe ljubiti 2$",
+   "\n\n28. Smije li kršćanin # sebe ljubiti?\n\n"
+  ],
+  [
+   "^29\\. Kad ljubimo kršćanskim načinom sami sebe\\?$",
+   "\n\n29. Kad ljubimo kršćanskim načinom sami sebe?\n\n"
+  ],
+  [
+   "^30\\. Kako treba da se brinemo za spasenje duše svoje \\?$",
+   "\n\n30. Kako treba da se brinemo za spasenje duše svoje?\n\n"
+  ],
+  [
+   "^31\\. Tko ljubi sebe newredno\\?$",
+   "\n\n31. Tko ljubi sebe newredno?\n\n"
+  ],
+  [
+   "^Deset zapovijedi Božjih\\.$",
+   "\n\n•• Deset zapovijedi Božjih\n\n"
+  ],
+  [
+   "^32\\. Gdje nam se šire razlaže, kako treba\\n+ljubiti Boga i bližnjega\\?$",
+   "\n\n32. Gdje nam se šire razlaže, kako treba ljubiti Boga i bližnjega?\n\n"
+  ],
+  [
+   "^33\\. Deset zapovijedi Božjih:$",
+   "\n\n33. Deset zapovijedi Božjih:\n\n"
+  ],
+  [
+   "^Prva zapovijed Božja\\.$",
+   "\n\n•• Prva zapovijed Božja\n\n"
+  ],
+  [
+   "^34\\. Kako glasi prva zapovijed Božja\\?$",
+   "\n\n34. Kako glasi prva zapovijed Božja?\n\n"
+  ],
+  [
+   "^35\\. Što zapovijeda Bog u prvoj zapovijedi\\?$",
+   "\n\n35. Što zapovijeda Bog u prvoj zapovijedi?\n\n"
+  ],
+  [
+   "^/ 86\\. Kako pokazujemo, da se Bogu klanjamo\\n+i da ga dostojno štujemo \\?$",
+   "\n\n36. Kako pokazujemo, da se Bogu klanjamo i da ga dostojno štujemo?\n\n"
+  ],
+  [
+   "^37\\. Tko se ogrješuje o vjeru\\?$",
+   "\n\n37. Tko se ogrješuje o vjeru?\n\n"
+  ],
+  [
+   "^38\\. Što treba da se ufamo od Boga\\?$",
+   "\n\n38. Što treba da se ufamo od Boga?\n\n"
+  ],
+  [
+   "^39\\. Zašto treba da se mi to ufamo\\?$",
+   "\n\n39. Zašto treba da se mi to ufamo?\n\n"
+  ],
+  [
+   "^40\\. Možemo li se ufati od Boga, da će nam dati\\n+i vremenita dobra\\?$",
+   "\n\n40. Možemo li se ufati od Boga, da će nam dati i vremenita dobra?\n\n"
+  ],
+  [
+   "^41\\. Tko se ogrješuje o ufanje\\?$",
+   "\n\n41. Tko se ogrješuje o ufanje?\n\n"
+  ],
+  [
+   "^42\\. Tko se ogrješuje o ljubav k Bogu\\?$",
+   "\n\n42. Tko se ogrješuje o ljubav k Bogu?\n\n"
+  ],
+  [
+   "^43\\. Je li dosta samo nutarnjim načinom štovati\\n+Boga \\?$",
+   "\n\n43. Je li dosta samo nutarnjim načinom štovati Boga?\n\n"
+  ],
+  [
+   "^44\\. Iko se ogrješuje o izvanje štovanje Boga\\?$",
+   "\n\n44. Iko se ogrješuje o izvanje štovanje Boga?\n\n"
+  ],
+  [
+   "^45\\. Može li se još kako griješiti o dužno\\n+štovanje Boga\\?$",
+   "\n\n45. Može li se još kako griješiti o dužno štovanje Boga?\n\n"
+  ],
+  [
+   "^46\\. Tko griješi praznovjerjem\\?$",
+   "\n\n46. Tko griješi praznovjerjem?\n\n"
+  ],
+  [
+   "^47\\. Što je svetogrđe\\?$",
+   "\n\n47. Što je svetogrđe?\n\n"
+  ],
+  [
+   "^48\\. Što uči crkva katolička o štovanju i\\n+prizivanju svetih\\?$",
+   "\n\n48. Što uči crkva katolička o štovanju i prizivanju svetih?\n\n"
+  ],
+  [
+   "^49\\. Zašto je pravo i spasonosno štovati\\n+i prizivati svete\\?$",
+   "\n\n49. Zašto je pravo i spasonosno štovati i prizivati svete?\n\n"
+  ],
+  [
+   "^50\\. Kako ćemo najbolje štovati svete\\?$",
+   "\n\n50. Kako ćemo najbolje štovati svete?\n\n"
+  ],
+  [
+   "^/ 544 Kako se molimo Bogu, a kako svetima \\?$",
+   "\n\n51. Kako se molimo Bogu, a kako svetima?\n\n"
+  ],
+  [
+   "^52\\. Koga treba da štujemo i prizivljemo:\\n+nad sve anđele i svete\\?$",
+   "\n\n52. Koga treba da štujemo i prizivljemo: nad sve anđele i svete?\n\n"
+  ],
+  [
+   "^53\\. Zašto treba da štujemo blaženu djevicu Mariju\\n+nad sve anđele i svete \\?$",
+   "\n\n53. Zašto treba da štujemo blaženu djevicu Mariju nad sve anđele i svete?\n\n"
+  ],
+  [
+   "^54\\. Je li pravo štovati kipe i slike Isusa i svetih \\?$",
+   "\n\n54. Je li pravo štovati kipe i slike Isusa i svetih?\n\n"
+  ],
+  [
+   "^55\\. Je li praznovjerje moliti pred kipovima i slikama 2$",
+   "\n\n55. Je li praznovjerje moliti pred kipovima i slikama?\n\n"
+  ],
+  [
+   "^56\\. Zašto štujemo moći \\(ostatke\\) ili relikvije svetaca \\?$",
+   "\n\n56. Zašto štujemo moći (ostatke) ili relikvije svetaca?\n\n"
+  ],
+  [
+   "^Druga zapovijed Božja\\.$",
+   "\n\n•• Druga zapovijed Božja\n\n"
+  ],
+  [
+   "^57\\. Kako glasi druga zapovijed Božja\\?$",
+   "\n\n57. Kako glasi druga zapovijed Božja?\n\n"
+  ],
+  [
+   "^58\\. Što zabranjuje Bog u drugoj zapovijedi\\?$",
+   "\n\n58. Što zabranjuje Bog u drugoj zapovijedi?\n\n"
+  ],
+  [
+   "^59\\. Tko pogrđuje ime Božje\\?$",
+   "\n\n59. Tko pogrđuje ime Božje?\n\n"
+  ],
+  [
+   "^60\\. Tko nedostojno izgovara ime Božje \\?$",
+   "\n\n60. Tko nedostojno izgovara ime Božje?\n\n"
+  ],
+  [
+   "^61\\. Tko huli \\(psuje, ili kune\\) na Boga\\?$",
+   "\n\n61. Tko huli (psuje, ili kune) na Boga?\n\n"
+  ],
+  [
+   "^63\\. Tko se zaklinje ili priseže\\?$",
+   "\n\n63. Tko se zaklinje ili priseže?\n\n"
+  ],
+  [
+   "^64\\. Tko se krivo zaklinje\\? \\| :$",
+   "\n\n64. Tko se krivo zaklinje?\n\n"
+  ],
+  [
+   "^65\\. Kakav grijeh čini, tko se krivo zakune\\?$",
+   "\n\n65. Kakav grijeh čini, tko se krivo zakune?\n\n"
+  ],
+  [
+   "^66\\. Kada je još zakletva grješna 2$",
+   "\n\n66. Kada je još zakletva grješna?\n\n"
+  ],
+  [
+   "^67\\. Je li dužan držati se zakletve, iko se zakleo,\\n+da će zlo učiniti, a dobro da ne će učiniti\\?$",
+   "\n\n67. Je li dužan držati se zakletve, iko se zakleo, da će zlo učiniti, a dobro da ne će učiniti?\n\n"
+  ],
+  [
+   "^68\\. Tko čini zavjet\\?$",
+   "\n\n68. Tko čini zavjet?\n\n"
+  ],
+  [
+   "^69\\. Jesmo li dužni držati zavjet\\?$",
+   "\n\n69. Jesmo li dužni držati zavjet?\n\n"
+  ],
+  [
+   "^Treća zapovijed Božja\\.$",
+   "\n\n•• Treća zapovijed Božja\n\n"
+  ],
+  [
+   "^70\\. Kako glasi treća zapovijed Božja\\?$",
+   "\n\n70. Kako glasi treća zapovijed Božja?\n\n"
+  ],
+  [
+   "^71\\. Što zapovijeda Bog u trećoj zapovijedi\\?$",
+   "\n\n71. Što zapovijeda Bog u trećoj zapovijedi?\n\n"
+  ],
+  [
+   "^72\\. Zašto mi kršćani svetkujemo nedjelju a ne\\n+Subotu \\#$",
+   "\n\n72. Zašto mi kršćani svetkujemo nedjelju a ne Subotu?\n\n"
+  ],
+  [
+   "^73\\. Kako treba da svetkujemo nedjelju\\?$",
+   "\n\n73. Kako treba da svetkujemo nedjelju?\n\n"
+  ],
+  [
+   "^“14\\. Koji su poslovi težački\\?$",
+   "\n\n74. Koji su poslovi težački?\n\n"
+  ],
+  [
+   "^75\\. Je li kada slobodno raditi u nedjelju\\n+težački posao\\?$",
+   "\n\n75. Je li kada slobodno raditi u nedjelju težački posao?\n\n"
+  ],
+  [
+   "^76\\. Griješe li samo oni, hoji w nedjelju vade te\\-\\n+žačke poslove 2$",
+   "\n\n76. Griješe li samo oni, hoji w nedjelju vade težačke poslove?\n\n"
+  ],
+  [
+   "^Četvrta zapovijed Božja\\.$",
+   "\n\n•• Četvrta zapovijed Božja\n\n"
+  ],
+  [
+   "^77\\. Kako glasi četvrta zapovijed Božja\\?$",
+   "\n\n77. Kako glasi četvrta zapovijed Božja?\n\n"
+  ],
+  [
+   "^78\\. Što zapovijeda Bog u četvrtoj zapo\\-\\n+vijedi\\?$",
+   "\n\n78. Što zapovijeda Bog u četvrtoj zapovijedi?\n\n"
+  ],
+  [
+   "^79\\. Zašto su djeca dužna svoje roditelje\\n+štovati, ljubiti i slušati\\?$",
+   "\n\n79. Zašto su djeca dužna svoje roditelje štovati, ljubiti i slušati?\n\n"
+  ],
+  [
+   "^80\\. Koje dijete ne štuje svojih voditelja \\?$",
+   "\n\n80. Koje dijete ne štuje svojih voditelja?\n\n"
+  ],
+  [
+   "^81\\. Koje dijete ne ljubi svojih roditelja \\?$",
+   "\n\n81. Koje dijete ne ljubi svojih roditelja?\n\n"
+  ],
+  [
+   "^82\\. Koje dijete ne sluša svojih voditelja 2$",
+   "\n\n82. Koje dijete ne sluša svojih voditelja?\n\n"
+  ],
+  [
+   "^83\\. Što čeka djecu, koja svojih roditelja ne\\n+štuju, ne ljube i ne slušaju\\?$",
+   "\n\n83. Što čeka djecu, koja svojih roditelja ne štuju, ne ljube i ne slušaju?\n\n"
+  ],
+  [
+   "^84\\. Sto čeka djecu, koja četvrtu zapovijed\\n+vjerno drže\\?$",
+   "\n\n84. Što čeka djecu, koja četvrtu zapovijed vjerno drže?\n\n"
+  ],
+  [
+   "^85\\. Koga smo dužni štovati, ljubiti i slu\\-\\n+šati uz roditelje\\?$",
+   "\n\n85. Koga smo dužni štovati, ljubiti i slušati uz roditelje?\n\n"
+  ],
+  [
+   "^86\\. Kada nije slobodno slušati roditelje i poglavare \\?$",
+   "\n\n86. Kada nije slobodno slušati roditelje i poglavare?\n\n"
+  ],
+  [
+   "^87\\. Koja je najveća dužnost roditelja\\?$",
+   "\n\n87. Koja je najveća dužnost roditelja?\n\n"
+  ],
+  [
+   "^88\\. Griješe li roditelji, koji zanemaruju\\n+ove dužnosti\\?$",
+   "\n\n88. Griješe li roditelji, koji zanemaruju ove dužnosti?\n\n"
+  ],
+  [
+   "^89\\. Što je dužan sluga gospodaru svojemu\\?$",
+   "\n\n89. Što je dužan sluga gospodaru svojemu?\n\n"
+  ],
+  [
+   "^90\\. Kada se ogrješuje sluga spram svoga\\n+gospodara\\?$",
+   "\n\n90. Kada se ogrješuje sluga spram svoga gospodara?\n\n"
+  ],
+  [
+   "^Peta zapovijed Božja\\.$",
+   "\n\n•• Peta zapovijed Božja\n\n"
+  ],
+  [
+   "^91\\. Kako glasi peta zapovijed Božja\\?$",
+   "\n\n91. Kako glasi peta zapovijed Božja?\n\n"
+  ],
+  [
+   "^92\\. Što zabranjuje Bog u petoj zapovijedi\\?$",
+   "\n\n92. Što zabranjuje Bog u petoj zapovijedi?\n\n"
+  ],
+  [
+   "^93\\. Tko škodi svome životu i zdravlju\\?$",
+   "\n\n93. Tko škodi svome životu i zdravlju?\n\n"
+  ],
+  [
+   "^94\\. Kakav grijeh čini onaj, tko sdm sebe ubije\\?$",
+   "\n\n94. Kakav grijeh čini onaj, tko sdm sebe ubije?\n\n"
+  ],
+  [
+   "^95\\. Tko škodi životu i zdravlju bližnjega\\n+svoga\\?$",
+   "\n\n95. Tko škodi životu i zdravlju bližnjega svoga?\n\n"
+  ],
+  [
+   "^96\\. Tko škodi duši bližnjega\\?$",
+   "\n\n96. Tko škodi duši bližnjega?\n\n"
+  ],
+  [
+   "^97\\. Što je dužan učiniti onaj, koji je na\\-\\n+škodio tijelu ili duši bližnjega\\?$",
+   "\n\n97. Što je dužan učiniti onaj, koji je naškodio tijelu ili duši bližnjega?\n\n"
+  ],
+  [
+   "^98\\. Što zapovijeda peta zapovijed Božja\\?$",
+   "\n\n98. Što zapovijeda peta zapovijed Božja?\n\n"
+  ],
+  [
+   "^Šesta zapovijed Božja\\.$",
+   "\n\n•• Šesta zapovijed Božja\n\n"
+  ],
+  [
+   "^99\\. Kako glasi šesta zapovijed Božja\\?$",
+   "\n\n99. Kako glasi šesta zapovijed Božja?\n\n"
+  ],
+  [
+   "^100\\. Što zabranjuje Bog u šestoj zapovijedi\\?$",
+   "\n\n100. Što zabranjuje Bog u šestoj zapovijedi?\n\n"
+  ],
+  [
+   "^101\\. Zašto treba da se klonimo toga\\n+grijeha\\?$",
+   "\n\n101. Zašto treba da se klonimo toga grijeha?\n\n"
+  ],
+  [
+   "^\\(102\\. Sto treba činiti, da se očuvamo od\\n+toga grijeha\\? s$",
+   "\n\n102. Što treba činiti, da se očuvamo od toga grijeha?\n\n"
+  ],
+  [
+   "^103\\. Što zapovijeda Bog u šestoj zapovijedi\\?$",
+   "\n\n103. Što zapovijeda Bog u šestoj zapovijedi?\n\n"
+  ],
+  [
+   "^Sedma zapovijed Božja\\.$",
+   "\n\n•• Sedma zapovijed Božja\n\n"
+  ],
+  [
+   "^104\\. Kako glasi sedma zapovijed Božja\\?$",
+   "\n\n104. Kako glasi sedma zapovijed Božja?\n\n"
+  ],
+  [
+   "^\\(105\\. Što zabranjuje Bog u sedmoj zapo\\-\\n+vijedi \\?$",
+   "\n\n105. Što zabranjuje Bog u sedmoj zapovijedi?\n\n"
+  ],
+  [
+   "^106\\. Tko čini razbojstvo\\?$",
+   "\n\n106. Tko čini razbojstvo?\n\n"
+  ],
+  [
+   "^107\\. Tko krade\\?$",
+   "\n\n107. Tko krade?\n\n"
+  ],
+  [
+   "^108\\. Tko vara\\?$",
+   "\n\n108. Tko vara?\n\n"
+  ],
+  [
+   "^109\\. Tko lihvari\\?$",
+   "\n\n109. Tko lihvari?\n\n"
+  ],
+  [
+   "^110\\. Kako se jošte škodi imutku bližnjega \\?'$",
+   "\n\n110. Kako se jošte škodi imutku bližnjega?\n\n"
+  ],
+  [
+   "^111\\. Griješi li čovjek i onda teško, ako kakvu malu\\n+stvar ukrade \\?$",
+   "\n\n111. Griješi li čovjek i onda teško, ako kakvu malu stvar ukrade?\n\n"
+  ],
+  [
+   "^112\\. Što je dužan činiti onaj, koji ima što\\n+tuđe ili koji je učinio štetu bližnjemu \\?$",
+   "\n\n112. Što je dužan činiti onaj, koji ima što tuđe ili koji je učinio štetu bližnjemu?\n\n"
+  ],
+  [
+   "^113\\. Komu treba vratiti tuđe\\?$",
+   "\n\n113. Komu treba vratiti tuđe?\n\n"
+  ],
+  [
+   "^114\\. Što treba da nas odvraća od toga, da ne či\\-\\n+nimo štete imutku bližnjega$",
+   "\n\n114. Što treba da nas odvraća od toga, da ne činimo štete imutku bližnjega?\n\n"
+  ],
+  [
+   "^115\\. Što zapovijeda Bog u sedmoj zapovijedi\\?$",
+   "\n\n115. Što zapovijeda Bog u sedmoj zapovijedi?\n\n"
+  ],
+  [
+   "^Osma zapovijed Božja\\.$",
+   "\n\n•• Osma zapovijed Božja\n\n"
+  ],
+  [
+   "^\\(116\\. Kako glasi osma zapovijed Božja \\?$",
+   "\n\n116. Kako glasi osma zapovijed Božja?\n\n"
+  ],
+  [
+   "^117\\. Što zabranjuje Bog u osmoj zapovi\\-\\n+jedi ponajprije \\?$",
+   "\n\n117. Što zabranjuje Bog u osmoj zapovijedi ponajprije?\n\n"
+  ],
+  [
+   "^118\\. Što još zabranjuje osma zapovijed\\n+Božja\\?$",
+   "\n\n118. Što još zabranjuje osma zapovijed Božja?\n\n"
+  ],
+  [
+   "^119\\. Tko laže\\?$",
+   "\n\n119. Tko laže?\n\n"
+  ],
+  [
+   "^120\\. Zašto nije nikada slobodno lagati\\?$",
+   "\n\n120. Zašto nije nikada slobodno lagati?\n\n"
+  ],
+  [
+   "^121\\. Tko licemjeri 2$",
+   "\n\n121. Tko licemjeri?\n\n"
+  ],
+  [
+   "^122\\. Tko ogovara\\?$",
+   "\n\n122. Tko ogovara?\n\n"
+  ],
+  [
+   "^123\\. Kada smijemo kazati pogrješke bližnjega\\?$",
+   "\n\n123. Kada smijemo kazati pogrješke bližnjega?\n\n"
+  ],
+  [
+   "^124\\. Na što treba da pazimo, kada kazujemo po\\-\\n+grješke bližnjega\\?$",
+   "\n\n124. Na što treba da pazimo, kada kazujemo pogrješke bližnjega?\n\n"
+  ],
+  [
+   "^\\(125\\. Tko kleveće\\?$",
+   "\n\n125. Tko kleveće?\n\n"
+  ],
+  [
+   "^126\\. Griješi li \\+ onaj, koji sluša klevetanje\\?$",
+   "\n\n126. Griješi li i onaj, koji sluša klevetanje?\n\n"
+  ],
+  [
+   "^127\\. Sto je dužan učiniti onaj, koji je\\n+bližnjega oklevetao \\?$",
+   "\n\n127. Što je dužan učiniti onaj, koji je bližnjega oklevetao?\n\n"
+  ],
+  [
+   "^128\\. Je li dužan poreći i onaj, koji je raz\\-\\n+glasio prave pogrješke bližnjega \\?$",
+   "\n\n128. Je li dužan poreći i onaj, koji je razglasio prave pogrješke bližnjega?\n\n"
+  ],
+  [
+   "^129\\. Tko krivo sudi\\?$",
+   "\n\n129. Tko krivo sudi?\n\n"
+  ],
+  [
+   "^130\\. Sto zapovijeda Bog u osmoj zapovijedi\\?$",
+   "\n\n130. Što zapovijeda Bog u osmoj zapovijedi?\n\n"
+  ],
+  [
+   "^Deveta zapovijed Božja\\.$",
+   "\n\n•• Deveta zapovijed Božja\n\n"
+  ],
+  [
+   "^131\\. Kako glasi deveta zapovijed Božja\\?$",
+   "\n\n131. Kako glasi deveta zapovijed Božja?\n\n"
+  ],
+  [
+   "^132\\. Što zabranjuje Bog u devetoj zapo\\-\\n+vijedi\\? \\|$",
+   "\n\n132. Što zabranjuje Bog u devetoj zapovijedi?\n\n"
+  ],
+  [
+   "^138\\. Jesu li zle misli i želje vazda grješne\\?$",
+   "\n\n133. Jesu li zle misli i želje vazda grješne?\n\n"
+  ],
+  [
+   "^134\\. Što nam treba činiti, kad nas stanu\\n+napastovati zle misli i želje\\?$",
+   "\n\n134. Što nam treba činiti, kad nas stanu napastovati zle misli i želje?\n\n"
+  ],
+  [
+   "^Deseta zapovijed Božja\\.$",
+   "\n\n•• Deseta zapovijed Božja\n\n"
+  ],
+  [
+   "^135\\. Kako glasi deseta zapovijed Božja\\?$",
+   "\n\n135. Kako glasi deseta zapovijed Božja?\n\n"
+  ],
+  [
+   "^136\\. Što zabranjuje Bog u desetoj zapo\\-\\n+vijedi\\?$",
+   "\n\n136. Što zabranjuje Bog u desetoj zapovijedi?\n\n"
+  ],
+  [
+   "^37\\. Što zapovijeda Bog u desetoj zapovijedi \\?$",
+   "\n\n137. Što zapovijeda Bog u desetoj zapovijedi?\n\n"
+  ],
+  [
+   "^138\\. Jesmo li osim zapovijedi Božjih dužni\\n+držati koje druge zapovijedi\\?$",
+   "\n\n138. Jesmo li osim zapovijedi Božjih dužni držati koje druge zapovijedi?\n\n"
+  ],
+  [
+   "^139\\. Pet zapovijedi erkvenih :$",
+   "\n\n139. Pet zapovijedi crkvenih:\n\n"
+  ],
+  [
+   "^Prva zapovijed crkvena\\.$",
+   "\n\n•• Prva zapovijed crkvena\n\n"
+  ],
+  [
+   "^140\\. Kako glasi prva zapovijed crkvena\\?$",
+   "\n\n140. Kako glasi prva zapovijed crkvena?\n\n"
+  ],
+  [
+   "^141\\. Što zapovijeda prva zapovijed crkvena\\?$",
+   "\n\n141. Što zapovijeda prva zapovijed crkvena?\n\n"
+  ],
+  [
+   "^Druga zapovijed crkvena\\.$",
+   "\n\n•• Druga zapovijed crkvena\n\n"
+  ],
+  [
+   "^142\\. Kako glasi druga zapovijed crkvena \\?$",
+   "\n\n142. Kako glasi druga zapovijed crkvena?\n\n"
+  ],
+  [
+   "^143\\. Sto zapovijeda druga zapovijed cr\\-\\n+kvena\\?$",
+   "\n\n143. Što zapovijeda druga zapovijed crkvena?\n\n"
+  ],
+  [
+   "^144\\. Tko je dužan u nedjelju i blagdan\\n+slušati svetu misu\\? '$",
+   "\n\n144. Tko je dužan u nedjelju i blagdan slušati svetu misu?\n\n"
+  ],
+  [
+   "^145\\. Tko se ogrješuje o drugu zapovijed\\n+crkvenu\\?$",
+   "\n\n145. Tko se ogrješuje o drugu zapovijed crkvenu?\n\n"
+  ],
+  [
+   "^Treća zapovijed crkvena\\.$",
+   "\n\n•• Treća zapovijed crkvena\n\n"
+  ],
+  [
+   "^146\\. Kako glasi treća zapovijed crkvena\\?$",
+   "\n\n146. Kako glasi treća zapovijed crkvena?\n\n"
+  ],
+  [
+   "^147\\. Štozapovijeda trećazapovijed crkvena\\?$",
+   "\n\n147. Što zapovijeda treća zapovijed crkvena?\n\n"
+  ],
+  [
+   "^148\\. Tko posti\\?$",
+   "\n\n148. Tko posti?\n\n"
+  ],
+  [
+   "^149\\. Tko je dužan postiti\\?$",
+   "\n\n149. Tko je dužan postiti?\n\n"
+  ],
+  [
+   "^150\\. Koji su zapovijedani posti\\?$",
+   "\n\n150. Koji su zapovijedani posti?\n\n"
+  ],
+  [
+   "^151\\. Tko je dužan uzdržavati se od mesa\\?$",
+   "\n\n151. Tko je dužan uzdržavati se od mesa?\n\n"
+  ],
+  [
+   "^152\\. Kada se mora kršćanin uzdržavati od\\n+mesa\\?$",
+   "\n\n152. Kada se mora kršćanin uzdržavati od mesa?\n\n"
+  ],
+  [
+   "^1583\\. Što treba da čini onaj, koji ne može da posti\\?$",
+   "\n\n153. Što treba da čini onaj, koji ne može da posti?\n\n"
+  ],
+  [
+   "^154\\. Zašto postimo \\?$",
+   "\n\n154. Zašto postimo?\n\n"
+  ],
+  [
+   "^Četvrta zapovijed crkvena\\.$",
+   "\n\n•• Četvrta zapovijed crkvena\n\n"
+  ],
+  [
+   "^155\\. Kako glasi četvrta zapovijed crkvena \\?$",
+   "\n\n155. Kako glasi četvrta zapovijed crkvena?\n\n"
+  ],
+  [
+   "^156\\. Što zapovijeda četvrta zapovijed cr\\-\\n+kvena \\?$",
+   "\n\n156. Što zapovijeda četvrta zapovijed crkvena?\n\n"
+  ],
+  [
+   "^157\\. Tko je taj određeni svećenik \\?$",
+   "\n\n157. Tko je taj određeni svećenik?\n\n"
+  ],
+  [
+   "^158\\. Zašto je crkva naredila, da se o Uskrsu\\n+pričešćujemo 2$",
+   "\n\n158. Zašto je crkva naredila, da se o Uskrsu pričešćujemo?\n\n"
+  ],
+  [
+   "^Peta zapovijed crkvena\\.$",
+   "\n\n•• Peta zapovijed crkvena\n\n"
+  ],
+  [
+   "^159\\. Kako glasi peta zapovijed crkvena\\?$",
+   "\n\n159. Kako glasi peta zapovijed crkvena?\n\n"
+  ],
+  [
+   "^160\\. Što zabranjuje peta zapovijed crkvena\\?$",
+   "\n\n160. Što zabranjuje peta zapovijed crkvena?\n\n"
+  ],
+  [
+   "^161\\. Koje je vrijeme zabranjeno\\?$",
+   "\n\n161. Koje je vrijeme zabranjeno?\n\n"
+  ],
+  [
+   "^Prestupak zapovijedi,$",
+   "\n\n••• § 1. Grijeh uopće\n\n"
+  ],
+  [
+   "^162\\. Što će reći\\. griješiti\\? \\|$",
+   "\n\n162. Što će reći griješiti?\n\n"
+  ],
+  [
+   "^163\\. Kako\\. može tko sagriješiti\\?$",
+   "\n\n163. Kako može tko sagriješiti?\n\n"
+  ],
+  [
+   "^164\\. Jesu li svi grijesi jednaki\\?$",
+   "\n\n164. Jesu li svi grijesi jednaki?\n\n"
+  ],
+  [
+   "^165\\. Tko čini smrtni grijeh\\?$",
+   "\n\n165. Tko čini smrtni grijeh?\n\n"
+  ],
+  [
+   "^166\\. Zašto se to zove smrtni grijeh\\?$",
+   "\n\n166. Zašto se to zove smrtni grijeh?\n\n"
+  ],
+  [
+   "^167\\. Odakle vidimo, koliko je zlo smrtni\\n+grijeh\\?$",
+   "\n\n167. Odakle vidimo, koliko je zlo smrtni grijeh?\n\n"
+  ],
+  [
+   "^168\\. Što treba da nas osobito odvraća od Ssmrtnoga\\n+grijeha\\?$",
+   "\n\n168. Što treba da nas osobito odvraća od Ssmrtnoga grijeha?\n\n"
+  ],
+  [
+   "^169\\. Kakovu kazan dobavljamo sebi smrtnim\\n+grijehom \\?$",
+   "\n\n169. Kakovu kazan dobavljamo sebi smrtnim grijehom?\n\n"
+  ],
+  [
+   "^170\\. Treba li se čuvati samo smrtnoga\\n+grijeha\\?$",
+   "\n\n170. Treba li se čuvati samo smrtnoga grijeha?\n\n"
+  ],
+  [
+   "^171\\. Tko čini laki grijeh\\?$",
+   "\n\n171. Tko čini laki grijeh?\n\n"
+  ],
+  [
+   "^172\\. Zašto treba da se čuvamo i lakih grijeha\\?$",
+   "\n\n172. Zašto treba da se čuvamo i lakih grijeha?\n\n"
+  ],
+  [
+   "^173\\. Kakovu kazan dobavljamo sebi lakim\\n+grijehom \\? y$",
+   "\n\n173. Kakovu kazan dobavljamo sebi lakim grijehom?\n\n"
+  ],
+  [
+   "^S 2\\. Različite vrsti grijeha\\.$",
+   "\n\n••• § 2. Različite vrsti grijeha\n\n"
+  ],
+  [
+   "^174\\. Koje su još osobite vrste grijeha\\?$",
+   "\n\n174. Koje su još osobite vrste grijeha?\n\n"
+  ],
+  [
+   "^178\\. Koji SU glavni gr tjesi \\#$",
+   "\n\n175. Koji su glavni grijesi?\n\n"
+  ],
+  [
+   "^176\\. Zašto se ovi grijesi zovu glavni\\?$",
+   "\n\n176. Zašto se ovi grijesi zovu glavni?\n\n"
+  ],
+  [
+   "^177\\. Koji su grijesi protiv Duha Svetog\\?$",
+   "\n\n177. Koji su grijesi protiv Duha Svetog?\n\n"
+  ],
+  [
+   "^178\\. Zašto se ovi grijesi zovu grijesi protiv Duha\\n+Svetoga \\?$",
+   "\n\n178. Zašto se ovi grijesi zovu grijesi protiv Duha Svetoga?\n\n"
+  ],
+  [
+   "^179, Koji su u nebo vičući grijesi\\?$",
+   "\n\n179. Koji su u nebo vičući grijesi?\n\n"
+  ],
+  [
+   "^180\\. Zašto se ovi grijesi govu u nebo vičući\\?$",
+   "\n\n180. Zašto se ovi grijesi zovu u nebo vičući?\n\n"
+  ],
+  [
+   "^1861\\. Koji su tuđe grijesi\\?$",
+   "\n\n181. Koji su tuđi grijesi?\n\n"
+  ],
+  [
+   "^182\\. Zašto se ovi grijesi zovu tuđi\\?$",
+   "\n\n182. Zašto se ovi grijesi zovu tuđi?\n\n"
+  ],
+  [
+   "^Kršćanska krepost i savršenost\\.$",
+   "\n\n•• Kršćanska krepost i savršenost\n\n"
+  ],
+  [
+   "^183\\. Što je kršćanska krepost\\?$",
+   "\n\n183. Što je kršćanska krepost?\n\n"
+  ],
+  [
+   "^184\\. Kolikovrsna je kršćanska krepost\\?$",
+   "\n\n184. Kolikovrsna je kršćanska krepost?\n\n"
+  ],
+  [
+   "^185\\. Koja se krepost zove ulivena\\?$",
+   "\n\n185. Koja se krepost zove ulivena?\n\n"
+  ],
+  [
+   "^186\\. Koje nam je kreposti Bog osobito ulio \\?$",
+   "\n\n186. Koje nam je kreposti Bog osobito ulio?\n\n"
+  ],
+  [
+   "^187\\. Kada smo dužni probuđivati vjeru,\\n+ufanje i ljubav\\?$",
+   "\n\n187. Kada smo dužni probuđivati vjeru, ufanje i ljubav?\n\n"
+  ],
+  [
+   "^188\\. Kako možemo ukratko probuditi u sebi \\.\\n+vjeru, ufanje i ljubav\\?$",
+   "\n\n188. Kako možemo ukratko probuditi u sebi . vjeru, ufanje i ljubav?\n\n"
+  ],
+  [
+   "^189\\. Koja se krepost zove pribavljena \\?$",
+   "\n\n189. Koja se krepost zove pribavljena?\n\n"
+  ],
+  [
+   "^190\\. Kako se uopće zovu kreposti, koje uređuju\\n+našu ćud prema Božjoj volji\\?$",
+   "\n\n190. Kako se uopće zovu kreposti, koje uređuju našu ćud prema Božjoj volji?\n\n"
+  ],
+  [
+   "^191\\. Koje su glavne ćudoredne kreposti\\?$",
+   "\n\n191. Koje su glavne ćudoredne kreposti?\n\n"
+  ],
+  [
+   "^192\\. Koje su kreposti glavnim grijesima protivne \\#$",
+   "\n\n192. Koje su kreposti glavnim grijesima protivne?\n\n"
+  ],
+  [
+   "^193\\. Treba li da napredujemo u kreposti\\?$",
+   "\n\n193. Treba li da napredujemo u kreposti?\n\n"
+  ],
+  [
+   "^194\\. Što nam preporučuje Krist, da budemo sve\\n+savršeniji 2$",
+   "\n\n194. Što nam preporučuje Krist, da budemo sve savršeniji?\n\n"
+  ],
+  [
+   "^195\\. Koji su ti evanđeoski savjeti\\?$",
+   "\n\n195. Koji su ti evanđeoski savjeti?\n\n"
+  ],
+  [
+   "^196\\. Tko je dužan držati ove savjete\\?$",
+   "\n\n196. Tko je dužan držati ove savjete?\n\n"
+  ],
+  [
+   "^< 197\\. Može li čovjek w svakom staležu savršeno\\n+živjeti\\? ' '$",
+   "\n\n197. Može li čovjek u svakom staležu savršeno živjeti?\n\n"
+  ],
+  [
+   "^198\\. Što treba da čini kršćanin, da dođe\\n+do savršenosti\\? ža$",
+   "\n\n198. Što treba da čini kršćanin, da dođe do savršenosti?\n\n"
+  ],
+  [
+   "^199\\. Što će reći odricati se sebe\\?$",
+   "\n\n199. Što će reći odricati se sebe?\n\n"
+  ],
+  [
+   "^200\\. Kako možemo najlakše vršiti svoje svakidašnje\\n+poslove bogumilim načinom \\# i$",
+   "\n\n200. Kako možemo najlakše vršiti svoje svakidašnje poslove bogumilim načinom?\n\n"
+  ],
+  [
+   "^201\\. Kako treba da se družimo s bližnjem\\?$",
+   "\n\n201. Kako treba da se družimo s bližnjem?\n\n"
+  ],
+  [
+   "^902\\. Kako treba da se vladamo u nevolji\\?$",
+   "\n\n202. Kako treba da se vladamo u nevolji?\n\n"
+  ],
+  [
+   "^Glava treća\\.\\n+Sredstva, kojima dobivamo milosti Božje\\.$",
+   "\n\n• Glava treća. Sredstva, kojima dobivamo milosti Božje\n\n"
+  ],
+  [
+   "^Milost uopće\\.$",
+   "\n\n•• Milost uopće\n\n"
+  ],
+  [
+   "^1\\. Možemo li sami od sebe vjerovati, za\\-\\n+povijedi držati i spasti se\\?$",
+   "\n\n1. Možemo li sami od sebe vjerovati, zapovijedi držati i spasti se?\n\n"
+  ],
+  [
+   "^2, Što je to milost Božja\\?$",
+   "\n\n2. Što je to milost Božja?\n\n"
+  ],
+  [
+   "^3\\. Kolikovrsna je milost\\?$",
+   "\n\n3. Kolikovrsna je milost?\n\n"
+  ],
+  [
+   "^8 1\\. Djelujuća milost\\.$",
+   "\n\n••• § 1. Djelujuća milost\n\n"
+  ],
+  [
+   "^4\\. Što djeluje u nama milost djelujuća\\?$",
+   "\n\n4. Što djeluje u nama milost djelujuća?\n\n"
+  ],
+  [
+   "^5\\. Je li nam djelujuća milost potrebita \\?$",
+   "\n\n5. Je li nam djelujuća milost potrebita?\n\n"
+  ],
+  [
+   "^6\\. Daje li Bog svakomu čovjeku milost \\?$",
+   "\n\n6. Daje li Bog svakomu čovjeku milost?\n\n"
+  ],
+  [
+   "^7\\. Što treba da čovjek čini, da mu bude milost\\n+na spasenje\\?$",
+   "\n\n7. Što treba da čovjek čini, da mu bude milost na spasenje?\n\n"
+  ],
+  [
+   "^\\$ 2\\. Posvećujuća milost\\.$",
+   "\n\n••• § 2. Posvećujuća milost\n\n"
+  ],
+  [
+   "^8\\. Sto je milost posvećujuća\\?$",
+   "\n\n8. Što je milost posvećujuća?\n\n"
+  ],
+  [
+   "^9\\. Čim dobivamo milost Božju\\?$",
+   "\n\n9. Čim dobivamo milost Božju?\n\n"
+  ],
+  [
+   "^10\\. Gdjedobiva grješnik milostposvećujuću\\?$",
+   "\n\n10. Gdjedobiva grješnik milostposvećujuću?\n\n"
+  ],
+  [
+   "^11\\. Kako dugo ostaje milost posvećujuća\\n+u duši pravednikovoj\\?$",
+   "\n\n11. Kako dugo ostaje milost posvećujuća u duši pravednikovoj?\n\n"
+  ],
+  [
+   "^12\\. Kakova su dobra djela, što ih činimo\\n+u milosti posvećujućoj \\?$",
+   "\n\n12. Kakova su dobra djela, što ih činimo u milosti posvećujućoj?\n\n"
+  ],
+  [
+   "^13\\. Što zaslužujemo dobrim djelima, koja činimo\\n+u milosti\\? \\| šoka '$",
+   "\n\n13. Što zaslužujemo dobrim djelima, koja činimo u milosti?\n\n"
+  ],
+  [
+   "^14\\. Može li čovjek i u smrtnom grijehu činiti 2a\\-\\n+služna djela\\? :$",
+   "\n\n14. Može li čovjek i u smrtnom grijehu činiti 2aslužna djela?\n\n"
+  ],
+  [
+   "^15\\. Jesu li dakle bez koristi dobra djela, što se\\n+čine u smrtnom grijehu\\? VR$",
+   "\n\n15. Jesu li dakle bez koristi dobra djela, što se čine u smrtnom grijehu?\n\n"
+  ],
+  [
+   "^16\\. Je li dužan svatko činiti dobra djela\\?$",
+   "\n\n16. Je li dužan svatko činiti dobra djela?\n\n"
+  ],
+  [
+   "^17\\. Koja dobra djela preporučuje nam 0so\\-\\n+bitv Sveto Pismo\\?$",
+   "\n\n17. Koja dobra djela preporučuje nam 0sobitv Sveto Pismo?\n\n"
+  ],
+  [
+   "^18\\. Na što osobito gleda Bog u našim do\\-\\n+brim djelima\\?$",
+   "\n\n18. Na što osobito gleda Bog u našim dobrim djelima?\n\n"
+  ],
+  [
+   "^19, Što je dobra nakana\\?$",
+   "\n\n19. Što je dobra nakana?\n\n"
+  ],
+  [
+   "^20\\. Kako se može ukratko probuditi dobra\\n+nakana\\?$",
+   "\n\n20. Kako se može ukratko probuditi dobra nakana?\n\n"
+  ],
+  [
+   "^21\\. Je li korisno češće probuditi dobru\\n+nakanu \\?$",
+   "\n\n21. Je li korisno češće probuditi dobru nakanu?\n\n"
+  ],
+  [
+   "^Sveti sakramenti\\.$",
+   "\n\n•• Sveti sakramenti\n\n"
+  ],
+  [
+   "^29, Što je sakramenat\\?$",
+   "\n\n22. Što je sakramenat?\n\n"
+  ],
+  [
+   "^23\\. Kakve milosti daju sakramenti\\?$",
+   "\n\n23. Kakve milosti daju sakramenti?\n\n"
+  ],
+  [
+   "^24\\. Od koga imadu sakramenti svoju moće$",
+   "\n\n24. Od koga imadu sakramenti svoju moć?\n\n"
+  ],
+  [
+   "^25\\. Koliko je sakramenata naredio Krist\\?$",
+   "\n\n25. Koliko je sakramenata naredio Krist?\n\n"
+  ],
+  [
+   "^26\\. Koji su ti sakramenti\\?$",
+   "\n\n26. Koji su ti sakramenti?\n\n"
+  ],
+  [
+   "^27\\. Kako razlikujemo samome\\?$",
+   "\n\n27. Kako razlikujemo samome?\n\n"
+  ],
+  [
+   "^28\\. Koji su sakramenti živih 2$",
+   "\n\n28. Koji su sakramenti živih?\n\n"
+  ],
+  [
+   "^29\\. Zašto se ovi sakramenti zovu sakramenti živih \\?$",
+   "\n\n29. Zašto se ovi sakramenti zovu sakramenti živih?\n\n"
+  ],
+  [
+   "^30\\. Koji su sakramenti mrtvih 2$",
+   "\n\n30. Koji su sakramenti mrtvih?\n\n"
+  ],
+  [
+   "^31\\. Zašto se ovi sakramenti zovu sakramenti mrtvih \\?$",
+   "\n\n31. Zašto se ovi sakramenti zovu sakramenti mrtvih?\n\n"
+  ],
+  [
+   "^32\\. Koje sakramente možemo primiti samo jedamput\\n+u životu\\?$",
+   "\n\n32. Koje sakramente možemo primiti samo jedamput u životu?\n\n"
+  ],
+  [
+   "^33\\. Zašto se ova tri sakramenta mogu primiti samo\\n+jedamput u životu\\?$",
+   "\n\n33. Zašto se ova tri sakramenta mogu primiti samo jedamput u životu?\n\n"
+  ],
+  [
+   "^34\\. Kako treba da primamo sakramente \\?$",
+   "\n\n34. Kako treba da primamo sakramente?\n\n"
+  ],
+  [
+   "^35\\. Kako griješi, tko nedostojno primi koji\\n+sakramenat\\?$",
+   "\n\n35. Kako griješi, tko nedostojno primi koji sakramenat?\n\n"
+  ],
+  [
+   "^Krst\\.$",
+   "\n\n•• Krst\n\n"
+  ],
+  [
+   "^36\\. Koji je prvi i najpotrebitiji sakramenat\\?$",
+   "\n\n36. Koji je prvi i najpotrebitiji sakramenat?\n\n"
+  ],
+  [
+   "^37\\. Zašto je krst prvi sakramenat\\?$",
+   "\n\n37. Zašto je krst prvi sakramenat?\n\n"
+  ],
+  [
+   "^38\\. Zašto je krst najpotrebitiji sakramenat\\?$",
+   "\n\n38. Zašto je krst najpotrebitiji sakramenat?\n\n"
+  ],
+  [
+   "^89\\. Što je krst\\?$",
+   "\n\n39. Što je krst?\n\n"
+  ],
+  [
+   "^40\\. Kako se podjeljuje krst\\?$",
+   "\n\n40. Kako se podjeljuje krst?\n\n"
+  ],
+  [
+   "^41\\. Koje milosti daje sakramenat krsta\\?$",
+   "\n\n41. Koje milosti daje sakramenat krsta?\n\n"
+  ],
+  [
+   "^42\\. Kad je Krist zapovjedio krstiti\\?$",
+   "\n\n42. Kad je Krist zapovjedio krstiti?\n\n"
+  ],
+  [
+   "^43\\. Tko može\\. valjano krstiti\\? \\|$",
+   "\n\n43. Tko može. valjano krstiti?\n\n"
+  ],
+  [
+   "^44\\. Kakovom vodom treba krstiti\\?$",
+   "\n\n44. Kakovom vodom treba krstiti?\n\n"
+  ],
+  [
+   "^45\\. Kakovu nakanu treba da ima, tko krsti \\#$",
+   "\n\n45. Kakovu nakanu treba da ima, tko krsti?\n\n"
+  ],
+  [
+   "^\\. 46\\. Kakovo ime treba dati djetetu u krštenju\\?$",
+   "\n\n46. Kakovo ime treba dati djetetu u krštenju?\n\n"
+  ],
+  [
+   "^47\\. Zašto su Me ken na krštenju\\? \\-$",
+   "\n\n47. Zašto su Me ken na krštenju?\n\n"
+  ],
+  [
+   "^48\\. Što obećavamo Bogu u krštenju 2$",
+   "\n\n48. Što obećavamo Bogu u krštenju?\n\n"
+  ],
+  [
+   "^49\\. Može li se kr štenje vodom čim naknaditi 2$",
+   "\n\n49. Može li se kr štenje vodom čim naknaditi?\n\n"
+  ],
+  [
+   "^Potvrda\\.$",
+   "\n\n•• Potvrda\n\n"
+  ],
+  [
+   "^50\\. Što je potvrda\\?$",
+   "\n\n50. Što je potvrda?\n\n"
+  ],
+  [
+   "^104\\n+BI\\. Koje milosii daje sveta potvrda\\?$",
+   "\n\n51. Koje milosti daje sveta potvrda?\n\n"
+  ],
+  [
+   "^52\\. Tko ima vlast potvrđivati\\?$",
+   "\n\n52. Tko ima vlast potvrđivati?\n\n"
+  ],
+  [
+   "^53\\. Kako se potvrda podjeljuje \\?$",
+   "\n\n53. Kako se potvrda podjeljuje?\n\n"
+  ],
+  [
+   "^54\\. Što treba da čini, tko ide na svetu\\n+potvrdu\\?$",
+   "\n\n54. Što treba da čini, tko ide na svetu potvrdu?\n\n"
+  ],
+  [
+   "^55\\. Je li potvrda za spasenje potrebita \\?$",
+   "\n\n55. Je li potvrda za spasenje potrebita?\n\n"
+  ],
+  [
+   "^Presveti oltarski sakramenat\\.$",
+   "\n\n•• Presveti oltarski sakramenat\n\n"
+  ],
+  [
+   "^81\\. Krist je nazočan u presvetom oltarskom sakramentu\\.$",
+   "\n\n••• § 1. Krist je nazočan u presvetom oltarskom sakramentu\n\n"
+  ],
+  [
+   "^56\\. Što je presveti oltarski sakramenat\\?$",
+   "\n\n56. Što je presveti oltarski sakramenat?\n\n"
+  ],
+  [
+   "^'57\\. Kada je Isus Krist naredio presveti\\n+oltarski sakramenat\\?$",
+   "\n\n57. Kada je Isus Krist naredio presveti oltarski sakramenat?\n\n"
+  ],
+  [
+   "^59\\. Što je postalo od kruha i vina, kad je\\n+Isus Krist nad njima izgovorio ove riječi: Ovo\\n+je tijelo moje, ovo je krv moja\\?$",
+   "\n\n59. Što je postalo od kruha i vina, kad je Isus Krist nad njima izgovorio ove riječi: Ovo je tijelo moje, ovo je krv moja?\n\n"
+  ],
+  [
+   "^60\\. Što je poslije ovih Kristovih riječi još\\n+ostalo od kruha i vina\\?$",
+   "\n\n60. Što je poslije ovih Kristovih riječi još ostalo od kruha i vina?\n\n"
+  ],
+  [
+   "^61\\. Što su to prilike kruha i vina\\?$",
+   "\n\n61. Što su to prilike kruha i vina?\n\n"
+  ],
+  [
+   "^62\\. Je li Krist dao i apostolima vlast pre\\-\\n+tvarati kruh u svoje tijelo i vino u svoju krv\\?$",
+   "\n\n62. Je li Krist dao i apostolima vlast pretvarati kruh u svoje tijelo i vino u svoju krv?\n\n"
+  ],
+  [
+   "^63\\. Na koga je prešla od apostola ta vlast\\?$",
+   "\n\n63. Na koga je prešla od apostola ta vlast?\n\n"
+  ],
+  [
+   "^64\\. Kada vrše biskupi i svećenici tu vlast\\?$",
+   "\n\n64. Kada vrše biskupi i svećenici tu vlast?\n\n"
+  ],
+  [
+   "^65\\. je li poslije pretvorbe \\(podizane\\) jošte\\n+kruh i vino na oltaru\\?$",
+   "\n\n65. Je li poslije pretvorbe (podizanja) jošte kruh i vino na oltaru?\n\n"
+  ],
+  [
+   "^66\\. Kako dugo ostaje Krist s tijelom i dušom na\\-\\n+zočan pod prilikama kruha i vina\\?$",
+   "\n\n66. Kako dugo ostaje Krist s tijelom i dušom nazočan pod prilikama kruha i vina?\n\n"
+  ],
+  [
+   "^67\\. Je li pod prilikom kruha samo, dijeti Kristovo\\n+i pod prilikom vina samo krv njegova\\?$",
+   "\n\n67. Je li pod prilikom kruha samo, dijeti Kristovo i pod prilikom vina samo krv njegova?\n\n"
+  ],
+  [
+   "^68\\. Kada svećenik lomi oni hostiju, lomi li tada\\n+i tijelo Kristovo 2$",
+   "\n\n68. Kada svećenik lomi oni hostiju, lomi li tada i tijelo Kristovo?\n\n"
+  ],
+  [
+   "^69\\. Jesmo li dužni klanjati se Kristu u\\n+presvetom oltarskom sakramentu\\?$",
+   "\n\n69. Jesmo li dužni klanjati se Kristu u presvetom oltarskom sakramentu?\n\n"
+  ],
+  [
+   "^70\\. Zašto je\\. Krist naredio presveti oltarski sakra\\-\\n+menat\\?$",
+   "\n\n70. Zašto je. Krist naredio presveti oltarski sakramenat?\n\n"
+  ],
+  [
+   "^S 2\\. Sveta misa\\.$",
+   "\n\n••• § 2. Sveta misa\n\n"
+  ],
+  [
+   "^72\\. Je li uvijek bilo žrtava\\?$",
+   "\n\n72. Je li uvijek bilo žrtava?\n\n"
+  ],
+  [
+   "^73\\. Koja je žrtva novoga zavjeta\\?$",
+   "\n\n73. Koja je žrtva novoga zavjeta?\n\n"
+  ],
+  [
+   "^74\\. Jesu li smrću Isusovom prestale sve žrtve\\?$",
+   "\n\n74. Jesu li smrću Isusovom prestale sve žrtve?\n\n"
+  ],
+  [
+   "^75\\. Koja je to neprestana žrtva novoga zavjeta \\?$",
+   "\n\n75. Koja je to neprestana žrtva novoga zavjeta?\n\n"
+  ],
+  [
+   "^76\\. Što je sveta misa\\?$",
+   "\n\n76. Što je sveta misa?\n\n"
+  ],
+  [
+   "^77\\. Kako se razlikuje sveta misa od žrtve\\n+Kristove na Križu\\?$",
+   "\n\n77. Kako se razlikuje sveta misa od žrtve Kristove na Križu?\n\n"
+  ],
+  [
+   "^78\\. Zašto je Krist naredio nekrvnu žrtvu\\n+ili svetu misu\\?$",
+   "\n\n78. Zašto je Krist naredio nekrvnu žrtvu ili svetu misu?\n\n"
+  ],
+  [
+   "^79\\. Koji su glavni dijelovi svete mise\\?$",
+   "\n\n79. Koji su glavni dijelovi svete mise?\n\n"
+  ],
+  [
+   "^80\\. Komu prikazajemo svetu misu\\?$",
+   "\n\n80. Komu prikazajemo svetu misu?\n\n"
+  ],
+  [
+   "^81\\. Zašto prikazujemo Bogu svetu misu\\?$",
+   "\n\n81. Zašto prikazujemo Bogu svetu misu?\n\n"
+  ],
+  [
+   "^82\\. Komu koristi sveta misa\\?$",
+   "\n\n82. Komu koristi sveta misa?\n\n"
+  ],
+  [
+   "^8 3\\. Sveta pričest\\.$",
+   "\n\n••• § 3. Sveta pričest\n\n"
+  ],
+  [
+   "^83\\. Što će reći pričestiti se\\?$",
+   "\n\n83. Što će reći pričestiti se?\n\n"
+  ],
+  [
+   "^84\\. Jesmo li dužni pričešćivati se\\?$",
+   "\n\n84. Jesmo li dužni pričešćivati se?\n\n"
+  ],
+  [
+   "^85\\. Kakve milosti daje nam sveta pričest\\?$",
+   "\n\n85. Kakve milosti daje nam sveta pričest?\n\n"
+  ],
+  [
+   "^86\\. Prima li svatko u svetoj pričesti ove\\n+milosti\\?$",
+   "\n\n86. Prima li svatko u svetoj pričesti ove milosti?\n\n"
+  ],
+  [
+   "^87\\. Kakav grijeh čini, tko se nedostojno\\n+pričesti\\?$",
+   "\n\n87. Kakav grijeh čini, tko se nedostojno pričesti?\n\n"
+  ],
+  [
+   "^88\\. Što treba da učini prije pričešćivanja,\\n+tko je u smrtnom grijehu\\?$",
+   "\n\n88. Što treba da učini prije pričešćivanja, tko je u smrtnom grijehu?\n\n"
+  ],
+  [
+   "^89\\. Je li pričest nedostojna, kad se tko pričesti u\\n+lakim grijesima £$",
+   "\n\n89. Je li pričest nedostojna, kad se tko pričesti u lakim grijesima?\n\n"
+  ],
+  [
+   "^90\\. Što treba u sebi probuditi prije samoga pri\\-\\n+češćivanja \\#$",
+   "\n\n90. Što treba u sebi probuditi prije samoga pričešćivanja?\n\n"
+  ],
+  [
+   "^91\\. Kako se treba pripraviti tijelom za\\.\\n+svetu pričest\\? ,$",
+   "\n\n91. Kako se treba pripraviti tijelom za. svetu pričest?\n\n"
+  ],
+  [
+   "^92\\. Što treba činiti poslije pričešćivanja\\?$",
+   "\n\n92. Što treba činiti poslije pričešćivanja?\n\n"
+  ],
+  [
+   "^93\\. Što treba da molimo poslije pričešćivanja\\?$",
+   "\n\n93. Što treba da molimo poslije pričešćivanja?\n\n"
+  ],
+  [
+   "^Svagdanja pričest\\.$",
+   "\n\n••• Svagdanja pričest\n\n"
+  ],
+  [
+   "^Pokora\\.$",
+   "\n\n•• Pokora\n\n"
+  ],
+  [
+   "^94\\. Što je sakramenat pokore\\?$",
+   "\n\n94. Što je sakramenat pokore?\n\n"
+  ],
+  [
+   "^95\\. Kada je Krist naredio sakramenat\\n+pokore\\?$",
+   "\n\n95. Kada je Krist naredio sakramenat pokore?\n\n"
+  ],
+  [
+   "^96\\. Je li Krist samo apostolima dao vlast opraštati\\n+grijehe\\?$",
+   "\n\n96. Je li Krist samo apostolima dao vlast opraštati grijehe?\n\n"
+  ],
+  [
+   "^97\\. Koje milosti dobivamo u salta\\n+pokore \\?$",
+   "\n\n97. Koje milosti dobivamo u salta pokore?\n\n"
+  ],
+  [
+   "^98\\. Je li sakramenat pokore za spasenje potrebit\\?$",
+   "\n\n98. Je li sakramenat pokore za spasenje potrebit?\n\n"
+  ],
+  [
+   "^99\\. Mogu li se i drukčije opr ostiti grijesi\\?$",
+   "\n\n99. Mogu li se i drukčije opr ostiti grijesi?\n\n"
+  ],
+  [
+   "^100\\. Što treba da učini onaj, koji hoće da\\n+dostojno primi sakramenat pokore\\?$",
+   "\n\n100. Što treba da učini onaj, koji hoće da dostojno primi sakramenat pokore?\n\n"
+  ],
+  [
+   "^g 10 ispitivanju savjesti\\.$",
+   "\n\n••• § 1. O ispitivanju savjesti\n\n"
+  ],
+  [
+   "^101\\.\\.Što će reći: ispitivati svoju savjest\\?$",
+   "\n\n101. .Što će reći: ispitivati svoju savjest?\n\n"
+  ],
+  [
+   "^102\\. Kako možemo ispitivati svoju savjest\\?$",
+   "\n\n102. Kako možemo ispitivati svoju savjest?\n\n"
+  ],
+  [
+   "^103\\. Treba li da se ispitujemo i za broj\\n+grijeha\\?$",
+   "\n\n103. Treba li da se ispitujemo i za broj grijeha?\n\n"
+  ],
+  [
+   "^104\\. Kako možemo sebi olakšati ispitivanje savjesti \\#$",
+   "\n\n104. Kako možemo sebi olakšati ispitivanje savjesti?\n\n"
+  ],
+  [
+   "^\\$ 2\\. O pokajanju\\.$",
+   "\n\n••• § 2. O pokajanju\n\n"
+  ],
+  [
+   "^105\\. Što će reći: pokajati se\\?$",
+   "\n\n105. Što će reći: pokajati se?\n\n"
+  ],
+  [
+   "^106\\. Kakovo treba da je pokajanje\\?$",
+   "\n\n106. Kakovo treba da je pokajanje?\n\n"
+  ],
+  [
+   "^107\\. Kada je pokajanje unutrašnje \\?$",
+   "\n\n107. Kada je pokajanje unutrašnje?\n\n"
+  ],
+  [
+   "^108\\. Kada je pokajanje općenito\\?$",
+   "\n\n108. Kada je pokajanje općenito?\n\n"
+  ],
+  [
+   "^109\\. Kada se kajemo svrhunaravski \\?$",
+   "\n\n109. Kada se kajemo svrhunaravski?\n\n"
+  ],
+  [
+   "^110\\. Što nam treba činiti, da se možemo svrhu\\-\\n+naravski pokajati 2$",
+   "\n\n110. Što nam treba činiti, da se možemo svrhunaravski pokajati?\n\n"
+  ],
+  [
+   "^111\\. Na koliko načina možemo se svrhunaravski\\n+pokajati 2$",
+   "\n\n111. Na koliko načina možemo se svrhunaravski pokajati?\n\n"
+  ],
+  [
+   "^112\\. Kada se kajemo savršeno\\? \\.$",
+   "\n\n112. Kada se kajemo savršeno?\n\n"
+  ],
+  [
+   "^113\\. Kada se kajemo nesavršeno \\#$",
+   "\n\n113. Kada se kajemo nesavršeno?\n\n"
+  ],
+  [
+   "^114\\. Treba li se savršeno pokajati i onda, tada\\n+idemo na ispovijed\\? \\.$",
+   "\n\n114. Treba li se savršeno pokajati i onda, tada idemo na ispovijed?\n\n"
+  ],
+  [
+   "^115\\. Kada treba da se pokajemo idući na\\n+ispovijed \\?$",
+   "\n\n115. Kada treba da se pokajemo idući na ispovijed?\n\n"
+  ],
+  [
+   "^116\\. Treba li t dr ugda da se savršeno \\.pokajemo\\?$",
+   "\n\n116. Treba li t dr ugda da se savršeno .pokajemo?\n\n"
+  ],
+  [
+   "^117\\. Mogu li se ikada oprostiti grijesi bez\\n+kajanja \\?$",
+   "\n\n117. Mogu li se ikada oprostiti grijesi bez kajanja?\n\n"
+  ],
+  [
+   "^8 3\\. O odluci\\.$",
+   "\n\n••• § 3. O odluci\n\n"
+  ],
+  [
+   "^118\\. Što treba da je združeno s pokajanjem\\?$",
+   "\n\n118. Što treba da je združeno s pokajanjem?\n\n"
+  ],
+  [
+   "^119\\. Što je dobra odluka\\?$",
+   "\n\n119. Što je dobra odluka?\n\n"
+  ],
+  [
+   "^120\\. Kakva treba da je odluka\\?$",
+   "\n\n120. Kakva treba da je odluka?\n\n"
+  ],
+  [
+   "^121\\. Što treba da odluči, tko ima pravu\\n+volju popraviti se\\?$",
+   "\n\n121. Što treba da odluči, tko ima pravu volju popraviti se?\n\n"
+  ],
+  [
+   "^122\\. Sto je bližnja grješna prigoda\\?$",
+   "\n\n122. Što je bližnja grješna prigoda?\n\n"
+  ],
+  [
+   "^123\\. Što treba da zapamte oni, koji se ne\\n+čuvaju bližnje grješne prigode \\?$",
+   "\n\n123. Što treba da zapamte oni, koji se ne čuvaju bližnje grješne prigode?\n\n"
+  ],
+  [
+   "^S 4\\. O ispovijedi\\.$",
+   "\n\n••• § 4. O ispovijedi\n\n"
+  ],
+  [
+   "^124\\. Što će reći: ispovjediti se\\?$",
+   "\n\n124. Što će reći: ispovjediti se?\n\n"
+  ],
+  [
+   "^125\\. Zašto je pokovnik dužan ispovjediti grijehe\\?$",
+   "\n\n125. Zašto je pokovnik dužan ispovjediti grijehe?\n\n"
+  ],
+  [
+   "^126\\. Kako se treba ispovijedati\\?$",
+   "\n\n126. Kako se treba ispovijedati?\n\n"
+  ],
+  [
+   "^127\\. Kada se ispovijedamo potpuno\\?$",
+   "\n\n127. Kada se ispovijedamo potpuno?\n\n"
+  ],
+  [
+   "^128\\. Sto treba kazati o teškim grijesima\\?$",
+   "\n\n128. Što treba kazati o teškim grijesima?\n\n"
+  ],
+  [
+   "^129\\. Kako će grješnik kazati onda, kada\\n+ne zna pravo, koliko je puta učinio koji teški\\n+:grijeh \\?$",
+   "\n\n129. Kako će grješnik kazati onda, kada ne zna pravo, koliko je puta učinio koji teški :grijeh?\n\n"
+  ],
+  [
+   "^130\\. Koje prilike treba ispovjediti \\?$",
+   "\n\n130. Koje prilike treba ispovjediti?\n\n"
+  ],
+  [
+   "^131\\. Bi li dosta bilo reći: ja sam zlo mislio ili činio \\?$",
+   "\n\n131. Bi li dosta bilo reći: ja sam zlo mislio ili činio?\n\n"
+  ],
+  [
+   "^132\\. Kako treba ispovjediti prilike grijeha\\?$",
+   "\n\n132. Kako treba ispovjediti prilike grijeha?\n\n"
+  ],
+  [
+   "^133\\. Trebamo li \\# lake grijehe ispovjediti\\?$",
+   "\n\n133. Trebamo li # lake grijehe ispovjediti?\n\n"
+  ],
+  [
+   "^134\\. Kada se ispovijedamo iskreno\\?$",
+   "\n\n134. Kada se ispovijedamo iskreno?\n\n"
+  ],
+  [
+   "^135\\. Što treba da promisli grješnik, koga\\n+je sram“iskreno se ispovjediti\\?$",
+   "\n\n135. Što treba da promisli grješnik, koga je sram“iskreno se ispovjediti?\n\n"
+  ],
+  [
+   "^136\\. Kada se ispovijedamo razgovijetno\\?$",
+   "\n\n136. Kada se ispovijedamo razgovijetno?\n\n"
+  ],
+  [
+   "^137\\. Što treba da čini pokornik, ako je na\\n+ispovijedi zaboravio kazati koji grijeh\\?$",
+   "\n\n137. Što treba da čini pokornik, ako je na ispovijedi zaboravio kazati koji grijeh?\n\n"
+  ],
+  [
+   "^138\\. Što treba da čini onaj grješnik, koji\\n+svojom krivnjom nije kazao koji grijeh\\?$",
+   "\n\n138. Što treba da čini onaj grješnik, koji svojom krivnjom nije kazao koji grijeh?\n\n"
+  ],
+  [
+   "^139\\. Kako se zove ispovijed, «u kojoj grje\\-\\n+šnik ponavlja sve ili više ispovijedi\\?$",
+   "\n\n139. Kako se zove ispovijed, «u kojoj grješnik ponavlja sve ili više ispovijedi?\n\n"
+  ],
+  [
+   "^140\\. Kada je velika ispovijed potrebita\\?$",
+   "\n\n140. Kada je velika ispovijed potrebita?\n\n"
+  ],
+  [
+   "^141\\. Kad nije ispovijed vana\\?$",
+   "\n\n141. Kad nije ispovijed vana?\n\n"
+  ],
+  [
+   "^142\\. Kad je velika ispovijed korisna\\?$",
+   "\n\n142. Kad je velika ispovijed korisna?\n\n"
+  ],
+  [
+   "^143\\. Kako se počinje ispovijed\\?$",
+   "\n\n143. Kako se počinje ispovijed?\n\n"
+  ],
+  [
+   "^144\\. Kako se završuje ispovijed\\?$",
+   "\n\n144. Kako se završuje ispovijed?\n\n"
+  ],
+  [
+   "^145\\. Na što treba paziti prije nego' li svr\\-\\n+šimo ispovijed \\?$",
+   "\n\n145. Na što treba paziti prije nego' li svršimo ispovijed?\n\n"
+  ],
+  [
+   "^\\$ 5\\. O zadovolištini\\.$",
+   "\n\n••• § 5. O zadovolištini\n\n"
+  ],
+  [
+   "^146\\. Što će reći: zadovoljštinu učiniti\\?$",
+   "\n\n146. Što će reći: zadovoljštinu učiniti?\n\n"
+  ],
+  [
+   "^147\\. Zašto nam ispovjednik zadaje pokoru\\?$",
+   "\n\n147. Zašto nam ispovjednik zadaje pokoru?\n\n"
+  ],
+  [
+   "^148\\. Oprašta li Bog s grijehom i sve kazni\\?$",
+   "\n\n148. Oprašta li Bog s grijehom i sve kazni?\n\n"
+  ],
+  [
+   "^149\\. Koja je to vremenita kazan grijeha\\?$",
+   "\n\n149. Koja je to vremenita kazan grijeha?\n\n"
+  ],
+  [
+   "^150\\. Valja li ispovijed, ako grješnik ne izvrši na\\-\\n+doženu pokoru 2$",
+   "\n\n150. Valja li ispovijed, ako grješnik ne izvrši nadoženu pokoru?\n\n"
+  ],
+  [
+   "^151\\. Je li dosta izvršiti samo onu pokoru, koju\\n+nam ispovjednik dade\\? '$",
+   "\n\n151. Je li dosta izvršiti samo onu pokoru, koju nam ispovjednik dade?\n\n"
+  ],
+  [
+   "^152\\. Sto čeka onoga, tko zanemari zadovoljiti pra\\-\\n+vici Božjoj\\?$",
+   "\n\n152. Što čeka onoga, tko zanemari zadovoljiti pravici Božjoj?\n\n"
+  ],
+  [
+   "^158\\. Što treba osobito da činimo, da se ne\\n+povratimo u grijeh\\? i$",
+   "\n\n153. Što treba osobito da činimo, da se ne povratimo u grijeh?\n\n"
+  ],
+  [
+   "^Oprost\\.$",
+   "\n\n•• Oprost\n\n"
+  ],
+  [
+   "^154\\. Što je oprost\\?$",
+   "\n\n154. Što je oprost?\n\n"
+  ],
+  [
+   "^155\\. Što se uopće zahtijeva, da možemo\\n+dobiti oprost\\?$",
+   "\n\n155. Što se uopće zahtijeva, da možemo dobiti oprost?\n\n"
+  ],
+  [
+   "^156\\. Kolikovrstan je oprost\\?$",
+   "\n\n156. Kolikovrstan je oprost?\n\n"
+  ],
+  [
+   "^157\\. Što to znači na pr\\. oprost\\.£0 dana\\.$",
+   "\n\n157. Što to znači na pr. oprost 40 dana?\n\n"
+  ],
+  [
+   "^158\\. Što je jubilejski oprost\\?$",
+   "\n\n158. Što je jubilejski oprost?\n\n"
+  ],
+  [
+   "^159\\. Može li oprost\\. koristiti i dušama u\\n+čistilištu \\? pr$",
+   "\n\n159. Može li oprost. koristiti i dušama u čistilištu?\n\n"
+  ],
+  [
+   "^Zadnja pomast\\.$",
+   "\n\n•• Zadnja pomast\n\n"
+  ],
+  [
+   "^160\\. Što je zadnja pomast\\?$",
+   "\n\n160. Što je zadnja pomast?\n\n"
+  ],
+  [
+   "^161\\. Kako koristi zadnja pomast duši\\?$",
+   "\n\n161. Kako koristi zadnja pomast duši?\n\n"
+  ],
+  [
+   "^162\\. Kako koristi zadnja pomast tijelu\\?$",
+   "\n\n162. Kako koristi zadnja pomast tijelu?\n\n"
+  ],
+  [
+   "^168\\.\\.Tko može\\. primiti zadnju pomast\\?$",
+   "\n\n163. Tko može primiti zadnju pomast?\n\n"
+  ],
+  [
+   "^164\\. Kako treba da bolesnik primi zadnju pomast €$",
+   "\n\n164. Kako treba da bolesnik primi zadnju pomast?\n\n"
+  ],
+  [
+   "^165\\. Kada treba da primi bolesnik zadnju:\\n+pomast\\?$",
+   "\n\n165. Kada treba da primi bolesnik zadnju: pomast?\n\n"
+  ],
+  [
+   "^= 166\\. Što treba pripraviti u kući, u kojoj se:\\n+ima podijeliti zadnja pomast\\?$",
+   "\n\n166. Što treba pripraviti u kući, u kojoj se: ima podijeliti zadnja pomast?\n\n"
+  ],
+  [
+   "^Sveti red\\.$",
+   "\n\n•• Sveti red\n\n"
+  ],
+  [
+   "^167\\. Što je sveti red\\?$",
+   "\n\n167. Što je sveti red?\n\n"
+  ],
+  [
+   "^168\\. Kakovu osobitu vlast imadu svećenici \\?$",
+   "\n\n168. Kakovu osobitu vlast imadu svećenici?\n\n"
+  ],
+  [
+   "^169\\. Tko ima vlast podjeljivati sveti red\\?$",
+   "\n\n169. Tko ima vlast podjeljivati sveti red?\n\n"
+  ],
+  [
+   "^“170\\. Može li se sveti vel izgubiti\\?$",
+   "\n\n170. Može li se sveti vel izgubiti?\n\n"
+  ],
+  [
+   "^Ženidba\\.$",
+   "\n\n•• Ženidba\n\n"
+  ],
+  [
+   "^171\\. Sto je ženidba\\?$",
+   "\n\n171. Što je ženidba?\n\n"
+  ],
+  [
+   "^172\\. Tko je naredio ženidbu\\?$",
+   "\n\n172. Tko je naredio ženidbu?\n\n"
+  ],
+  [
+   "^173\\. Kako se prima sakramenat ženidbe\\?$",
+   "\n\n173. Kako se prima sakramenat ženidbe?\n\n"
+  ],
+  [
+   "^174\\. Koje su ženidbene dužnosti\\?$",
+   "\n\n174. Koje su ženidbene dužnosti?\n\n"
+  ],
+  [
+   "^Nerazrješivost ženidbe\\.$",
+   "\n\n••• Nerazrješivost ženidbe\n\n"
+  ],
+  [
+   "^175\\. Kako dugo traje ženidbeni vez\\?$",
+   "\n\n175. Kako dugo traje ženidbeni vez?\n\n"
+  ],
+  [
+   "^176\\. Može ii možda sveti otac papa ras\\-\\n+kinuti ženidbeni vez\\? i$",
+   "\n\n176. Može ii možda sveti otac papa raskinuti ženidbeni vez?\n\n"
+  ],
+  [
+   "^Ženidbena vjernost\\.$",
+   "\n\n••• Ženidbena vjernost\n\n"
+  ],
+  [
+   "^177\\. Što imadu promisliti oni, koji dođu u\\n+napast, da prekrše ženidbenu vjernost\\?$",
+   "\n\n177. Što imadu promisliti oni, koji dođu u napast, da prekrše ženidbenu vjernost?\n\n"
+  ],
+  [
+   "^Uzgoj djece\\.$",
+   "\n\n••• Uzgoj djece\n\n"
+  ],
+  [
+   "^178\\. Što je rekao Bog, kad je blagoslovio\\n+prve ljude u raju zemaljskom \\?$",
+   "\n\n178. Što je rekao Bog, kad je blagoslovio prve ljude u raju zemaljskom?\n\n"
+  ],
+  [
+   "^179\\. Kako griješe oni, koji učine što proti rađanju\\n+djece \\?$",
+   "\n\n179. Kako griješe oni, koji učine što proti rađanju djece?\n\n"
+  ],
+  [
+   "^Zaruke i zaručnici\\.$",
+   "\n\n••• Zaruke i zaručnici\n\n"
+  ],
+  [
+   "^180\\. Što moraju ponajprije učiniti, koji se\\n+kane uzeti\\?$",
+   "\n\n180. Što moraju ponajprije učiniti, koji se kane uzeti?\n\n"
+  ],
+  [
+   "^181\\. Što si obećavaju zaručnici kad skla\\-\\n+paju zaruke\\?$",
+   "\n\n181. Što si obećavaju zaručnici kad sklapaju zaruke?\n\n"
+  ],
+  [
+   "^182\\. Kada imade ovo obećanje valjanost\\n+pred crkvom\\?$",
+   "\n\n182. Kada imade ovo obećanje valjanost pred crkvom?\n\n"
+  ],
+  [
+   "^183\\. Jesu li zaručnici dužni izvršiti, što su\\n+si zarukama obećali \\?$",
+   "\n\n183. Jesu li zaručnici dužni izvršiti, što su si zarukama obećali?\n\n"
+  ],
+  [
+   "^184\\. Koji se zaručuju lahkoumno\\?$",
+   "\n\n184. Koji se zaručuju lahkoumno?\n\n"
+  ],
+  [
+   "^185\\. Na što treba da paze zaručnici, prije\\n+nego li će primiti sakramenat ženidbe\\?$",
+   "\n\n185. Na što treba da paze zaručnici, prije nego li će primiti sakramenat ženidbe?\n\n"
+  ],
+  [
+   "^Ženidbene zapreke i zabrane\\.$",
+   "\n\n••• Ženidbene zapreke i zabrane\n\n"
+  ],
+  [
+   "^186\\. Sto priječi primanje sakramenta že\\-\\n+nidbe\\?$",
+   "\n\n186. Što priječi primanje sakramenta ženidbe?\n\n"
+  ],
+  [
+   "^187\\. Kada je ženidba nevaljana\\?$",
+   "\n\n187. Kada je ženidba nevaljana?\n\n"
+  ],
+  [
+   "^188\\. Kada je ženidba nedopuštena\\?$",
+   "\n\n188. Kada je ženidba nedopuštena?\n\n"
+  ],
+  [
+   "^Mješovita ženidba\\.$",
+   "\n\n••• Mješovita ženidba\n\n"
+  ],
+  [
+   "^189\\. Kako se zove ženidba, u kojoj je\\n+jedna stranka katolička, a druga nekatoličko\\-\\n+kršćanska \\?$",
+   "\n\n189. Kako se zove ženidba, u kojoj je jedna stranka katolička, a druga nekatoličkokršćanska?\n\n"
+  ],
+  [
+   "^190\\. Zašto zabranjuje crkva mješovite že\\-\\n+nidbe \\?$",
+   "\n\n190. Zašto zabranjuje crkva mješovite ženidbe?\n\n"
+  ],
+  [
+   "^191\\. Kada dopušta crkva mješovitu ženidbu \\?$",
+   "\n\n191. Kada dopušta crkva mješovitu ženidbu?\n\n"
+  ],
+  [
+   "^192\\. Kakav grijeh učini katolička stranka,\\n+koja se vjenča pred nekatoličkim službenikom \\?$",
+   "\n\n192. Kakav grijeh učini katolička stranka, koja se vjenča pred nekatoličkim službenikom?\n\n"
+  ],
+  [
+   "^Građanska ženidba\\.$",
+   "\n\n••• Građanska ženidba\n\n"
+  ],
+  [
+   "^193\\. Koja se ženidba zove gran ili Gwilna\\n+ženidba \\?$",
+   "\n\n193. Koja se ženidba zove gran ili Gwilna ženidba?\n\n"
+  ],
+  [
+   "^194\\. Je li se građanskom ženidbom po sebi već\\n+prima sakramenat ženidbe\\?$",
+   "\n\n194. Je li se građanskom ženidbom po sebi već prima sakramenat ženidbe?\n\n"
+  ],
+  [
+   "^195\\. U kakvom se grijehu nalaze oni katolici, koji\\n+živu samo u građanskoj ženidbi\\?$",
+   "\n\n195. U kakvom se grijehu nalaze oni katolici, koji živu samo u građanskoj ženidbi?\n\n"
+  ],
+  [
+   "^196\\. Što su blagoslovine \\?$",
+   "\n\n196. Što su blagoslovine?\n\n"
+  ],
+  [
+   "^197\\. Tho je naredio blagoslovine \\?$",
+   "\n\n197. Tho je naredio blagoslovine?\n\n"
+  ],
+  [
+   "^198\\. Zašto treba da se blagoslovinama\\n+pobožno služimo\\?$",
+   "\n\n198. Zašto treba da se blagoslovinama pobožno služimo?\n\n"
+  ],
+  [
+   "^199\\. Kako treba napose služiti se blago\\-\\n+slovljenom vodom \\?$",
+   "\n\n199. Kako treba napose služiti se blagoslovljenom vodom?\n\n"
+  ],
+  [
+   "^Molitva\\.$",
+   "\n\n•• Molitva\n\n"
+  ],
+  [
+   "^200\\. Što će reći moliti\\?$",
+   "\n\n200. Što će reći moliti?\n\n"
+  ],
+  [
+   "^201\\. Zašto molimo \\?$",
+   "\n\n201. Zašto molimo?\n\n"
+  ],
+  [
+   "^202\\. Je li molitva“ svakomu potrebita \\?$",
+   "\n\n202. Je li molitva“ svakomu potrebita?\n\n"
+  ],
+  [
+   "^203\\. Zašto je molitva svakomu trebat$",
+   "\n\n203. Zašto je molitva svakomu potrebita?\n\n"
+  ],
+  [
+   "^204\\. Zar ne zna Bog \\# bez naše molitve, “što\\n+nama treba \\#$",
+   "\n\n204. Zar ne zna Bog i bez naše molitve, “što nama treba?\n\n"
+  ],
+  [
+   "^205\\. Kako nam koristi molitva 2$",
+   "\n\n205. Kako nam koristi molitva?\n\n"
+  ],
+  [
+   "^206\\. Kako treba da molimo\\?$",
+   "\n\n206. Kako treba da molimo?\n\n"
+  ],
+  [
+   "^207\\. Kada molimo pobožno \\?$",
+   "\n\n207. Kada molimo pobožno?\n\n"
+  ],
+  [
+   "^208\\. Kada molimo ponizno \\?$",
+   "\n\n208. Kada molimo ponizno?\n\n"
+  ],
+  [
+   "^209\\. Kada molimo pouzdano\\?$",
+   "\n\n209. Kada molimo pouzdano?\n\n"
+  ],
+  [
+   "^210\\. Kada molimo Bogu odano\\?$",
+   "\n\n210. Kada molimo Bogu odano?\n\n"
+  ],
+  [
+   "^211\\. Kada molimo postojano \\?$",
+   "\n\n211. Kada molimo postojano?\n\n"
+  ],
+  [
+   "^212\\. Zašto ne dobivamo uvijek ono, što\\n+molimo\\?$",
+   "\n\n212. Zašto ne dobivamo uvijek ono, što molimo?\n\n"
+  ],
+  [
+   "^213\\. Kada osobito treba da molimo\\?$",
+   "\n\n213. Kada osobito treba da molimo?\n\n"
+  ],
+  [
+   "^214\\. Zašto treba da se osobito molimo u crkvi\\?$",
+   "\n\n214. Zašto treba da se osobito molimo u crkvi?\n\n"
+  ],
+  [
+   "^215\\. Za koga treba da molimo\\?$",
+   "\n\n215. Za koga treba da molimo?\n\n"
+  ],
+  [
+   "^216\\. Sto će reći pobožno razmišljavati\\?$",
+   "\n\n216. Što će reći pobožno razmišljavati?\n\n"
+  ],
+  [
+   "^S 1\\. Molitva Gospodnja\\.$",
+   "\n\n••• § 1. Molitva Gospodnja\n\n"
+  ],
+  [
+   "^217\\. Koja je najizvrsnija molitva\\?$",
+   "\n\n217. Koja je najizvrsnija molitva?\n\n"
+  ],
+  [
+   "^218\\. Zašto se ,Oče naš“ zove molitva\\n+Gospodnja\\? \\|$",
+   "\n\n218. Zašto se „Oče naš“ zove molitva Gospodnja?\n\n"
+  ],
+  [
+   "^219\\. Sto ima u sebi ,Oče naš“\\?$",
+   "\n\n219. Što ima u sebi „Oče naš“?\n\n"
+  ],
+  [
+   "^220\\. Kako glasi predgovor \\?$",
+   "\n\n220. Kako glasi predgovor?\n\n"
+  ],
+  [
+   "^221\\. Na što nas opominje riječ ,,Oče“\\?$",
+   "\n\n221. Na što nas opominje riječ „Oče“?\n\n"
+  ],
+  [
+   "^298\\. Zašto dodajemo: ,koji st na nebesili“ć \\?\\#$",
+   "\n\n222. Zašto dodajemo: „koji si na nebesih“?\n\n"
+  ],
+  [
+   "^224\\. Što prosimo prvom prošnjom: »sveti\\n+se ime tvoje“\\? s$",
+   "\n\n224. Što prosimo prvom prošnjom: „sveti se ime tvoje“?\n\n"
+  ],
+  [
+   "^225\\. Što prosimo drugom prošnjom: ,,dođi\\n+kraljevstvo tvoje“\\?$",
+   "\n\n225. Što prosimo drugom prošnjom: „dođi kraljevstvo tvoje“?\n\n"
+  ],
+  [
+   "^226\\. Što prosimo trećom prošnjom: »budi\\n+volja tvoja, kako na nebu tako i na zemlji“\\?$",
+   "\n\n226. Što prosimo trećom prošnjom: „budi volja tvoja, kako na nebu tako i na zemlji“?\n\n"
+  ],
+  [
+   "^227\\. Što prosimo četvrtom prošnjom : ,kruh\\n+naš svagdašnji daj nam danas“\\?$",
+   "\n\n227. Što prosimo četvrtom prošnjom : „kruh naš svagdašnji daj nam danas“?\n\n"
+  ],
+  [
+   "^228\\. Zašto nam Krist zapovijeda, da samo svag\\-\\n+dašnji kruh ištemo \\?$",
+   "\n\n228. Zašto nam Krist zapovijeda, da samo svagdašnji kruh ištemo?\n\n"
+  ],
+  [
+   "^229\\. Što prosimo petom prošnjom: ,i ot\\-\\n+pusti nam duge naše, kao što i mi otpuštamo\\n+dužnikom našim“\\?$",
+   "\n\n229. Što prosimo petom prošnjom: „i otpusti nam duge naše, kao što i mi otpuštamo dužnikom našim“?\n\n"
+  ],
+  [
+   "^230\\. Što prosimo šestom prošnjom: i ne\\n+uvedi nas u napast“\\?$",
+   "\n\n230. Što prosimo šestom prošnjom: i ne uvedi nas u napast“?\n\n"
+  ],
+  [
+   "^231\\. Tho nas napastuje na grijeh\\?$",
+   "\n\n231. Tho nas napastuje na grijeh?\n\n"
+  ],
+  [
+   "^232\\. Je li već sama napast grijeh\\?$",
+   "\n\n232. Je li već sama napast grijeh?\n\n"
+  ],
+  [
+   "^233\\. Što treba da činimo, da ne padnemo\\n+u napast\\?$",
+   "\n\n233. Što treba da činimo, da ne padnemo u napast?\n\n"
+  ],
+  [
+   "^234\\. Što prosimo sedmom prošnjom : ,nego\\n+izbavi nas od zla“\\?$",
+   "\n\n234. Što prosimo sedmom prošnjom : „nego izbavi nas od zla“?\n\n"
+  ],
+  [
+   "^235\\. Zašto dodajemo Amen“ to jest: tako\\n+neka bude\\?$",
+   "\n\n235. Zašto dodajemo Amen“ to jest: tako neka bude?\n\n"
+  ],
+  [
+   "^S 2\\. Pozdrav anđelov\\.$",
+   "\n\n••• § 2. Pozdrav anđelov\n\n"
+  ],
+  [
+   "^236\\. Što molimo obično poslije Očenaša\\?$",
+   "\n\n236. Što molimo obično poslije Očenaša?\n\n"
+  ],
+  [
+   "^237\\. Što ima u sebi pozdrav anđelov\\?$",
+   "\n\n237. Što ima u sebi pozdrav anđelov?\n\n"
+  ],
+  [
+   "^238\\. Koje su riječi hvala\\?$",
+   "\n\n238. Koje su riječi hvala?\n\n"
+  ],
+  [
+   "^240\\. Zašto velimo Mariji: ,, Gospodin s tobom“\\?$",
+   "\n\n240. Zašto velimo Mariji: „ Gospodin s tobom“?\n\n"
+  ],
+  [
+   "^241\\. Zašto velimo Mariji: ,blagoslovena tt među\\n+ženamiće$",
+   "\n\n241. Zašto velimo Mariji: „blagoslovena ti među ženami“?\n\n"
+  ],
+  [
+   "^242\\. Zašto dodajemo: ,,blagosloven plod utrobe tvoje,\\n+Isus“\\?$",
+   "\n\n242. Zašto dodajemo: „blagosloven plod utrobe tvoje, Isus“?\n\n"
+  ],
+  [
+   "^243\\. Koje su riječi: prošnja \\?$",
+   "\n\n243. Koje su riječi: prošnja?\n\n"
+  ],
+  [
+   "^244, Zašto je crkva dodala ove riječi\\?$",
+   "\n\n244. Zašto je crkva dodala ove riječi?\n\n"
+  ],
+  [
+   "^245\\. Što molimo, kad u jutru, o podne i\\n+u večer zvoni na molitvu\\?$",
+   "\n\n245. Što molimo, kad u jutru, o podne i u večer zvoni na molitvu?\n\n"
+  ],
+  [
+   "^246\\. Zašto molimo ,,Anđeo Gospodnji“\\?$",
+   "\n\n246. Zašto molimo „Anđeo Gospodnji“?\n\n"
+  ],
+  [
+   "^247\\. Što molimo u uskrsno vrijeme mjesto ,,Anđeo\\n+Gospodnji“\\?$",
+   "\n\n247. Što molimo u uskrsno vrijeme mjesto „Anđeo Gospodnji“?\n\n"
+  ],
+  [
+   "^Crkveni obredi\\.$",
+   "\n\n•• Crkveni obredi\n\n"
+  ],
+  [
+   "^248\\. Što su crkveni obredi \\(ceremonije\\)\\?$",
+   "\n\n248. Što su crkveni obredi (ceremonije)?\n\n"
+  ],
+  [
+   "^249\\. Zašto je crkva naredila obrede za\\n+službu Božju\\?$",
+   "\n\n249. Zašto je crkva naredila obrede za službu Božju?\n\n"
+  ],
+  [
+   "^250\\. Zašto se drže ophodi ili procesije\\?$",
+   "\n\n250. Zašto se drže ophodi ili procesije?\n\n"
+  ],
+  [
+   "^Hodočašća, bratovštine i misije\\.$",
+   "\n\n•• Hodočašća, bratovštine i misije\n\n"
+  ],
+  [
+   "^251\\. Što treba držati o hodočašću\\?$",
+   "\n\n251. Što treba držati o hodočašću?\n\n"
+  ],
+  [
+   "^252\\. Što želi crkva, kako da se vrše ho\\-\\n+dočašća\\?$",
+   "\n\n252. Što želi crkva, kako da se vrše hodočašća?\n\n"
+  ],
+  [
+   "^253\\. Što treba držati o bratovštinama\\?$",
+   "\n\n253. Što treba držati o bratovštinama?\n\n"
+  ],
+  [
+   "^254\\. Što su pučke misije \\?$",
+   "\n\n254. Što su pučke misije?\n\n"
+  ],
+  [
+   "(?<![\\w\\d“])(?:, ?,|,|»|p(?=[A-ZČŠŽ]))(?=[^\\s,“„»][^“„»]{2,500}“)",
+   "„"
+  ],
+  [
+   "\\n+(?=\\W{0,2}[1-9l][.,] [a-zčšž])",
+   "\n\n"
+  ],
+  [
+   "^(Opomena|Primjeri?)\\W{1,3}(?=[A-ZČŠŽ„])",
+   "\\n\\n\\1. "
+  ]
+ ],
+ "sub": [],
+ "fix": [],
+ "words": {},
+ "names": []
+}

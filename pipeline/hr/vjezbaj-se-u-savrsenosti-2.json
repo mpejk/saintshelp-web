@@ -8,12 +8,12 @@
  "ia": "vjezbaj_se_u_savrsenosti_1905-alfonzo_rodriguez",
  "file": 0,
  "title": "Vježbaj se u savršenosti i kršćanskim krepostima. Drugi dio",
- "edition": "",
- "evidence": "",
- "rights": "",
+ "edition": "Rijeka, tisak Petra Battare, 1905.",
+ "evidence": "VJEŽBAJ SE U SAVRŠENOSTI I KRŠĆANSKIM KREPOSTIMA. ŠPANJOLSKI NAPISAO Č. O. ALFONZO RODRIGUEZ, svećenik Družbe Isusove. PRIGODOM SLAVLJA PEDESETGODIŠNJICE PROGLAŠENJA DOGMATA BEZGRJEŠNOGA ZAČETKA Sa španjolskoga preveli O. O. KAPUCINI NA RIJECI. RIJEKA. TISAK PETRA BATTARE. Odobrenje: Segniae, die 30. Augusti 1905.",
+ "rights": "Pisac umro 1616. Preveli kapucini na Rijeci; u odobrenju reda (Rim, 28. siječnja 1904.) imenovani su provincijal O. Bernardin iz Omišlja (Škrivanić, 1855.–1932., prema Glasu Koncila) i bogoslovi Ćiril i Ferdinand; prezimena i godine smrti dvojice bogoslova nijesu utvrđene. Tiskano 1905.",
  "twin": "",
  "order": 11,
- "start": "^•Prva rasprava",
+ "start": "^•Čitatelju",
  "heads": [
   [
    1,
@@ -33,7 +33,11 @@
  "run": "^\\W*(?:\\d+ )?\\W*(?:\\w{0,3}[.,']? ?)?\\w{0,4}[a-z]?s\\W?p\\w{0,3}[rvaiu]+\\w{0,3}[.,]? ?(?:[IVXLTUYHKFlitfrJV1-8\\\\.,'’ ]{1,9})[.,]? \\W*\\w{0,2}\\W?[a-z]{0,2}\\W?g\\w{1,2}[aitl]\\w{1,3}[vj]?\\w{0,3}\\W{0,3}\\w{0,3}\\W{0,3}[a-z]?\\W*$",
  "text": [
   [
-   "\\A(?:.*\\n){32144}",
+   "\\A(?:.*\\n){32000}",
+   ""
+  ],
+  [
+   "^ *•+ ?",
    ""
   ],
   [
@@ -42,6 +46,14 @@
   ],
   [
    "^[^\\w\\n]*\\d{1,3}[^\\w\\n]*$",
+   ""
+  ],
+  [
+   "^Čitatelju\\.$",
+   "\n•Čitatelju\n"
+  ],
+  [
+   "^Alfonzo Rodriguez\\.$",
    ""
   ],
   [
@@ -125,7 +137,7 @@
    "\n••Dvadeseto poglavlje. Drugo sredstvo, koje će nam učiniti mrtvenje lakim i ugodnim, jest nada u nagradu\n"
   ],
   [
-   "^Dvadeset\\ i\\ ppvo\\ poglavlje\\.\\n+Sto\\ smo\\ rekli\\ u\\ prijašnjem\\ poglavlju,\\ potvrdit\\ ćemo\\ nekojim$",
+   "^Dvadeset\\ i\\ ppvo\\ poglavlje\\.\\n+Sto\\ smo\\ rekli\\ u\\ prijašnjem\\ poglavlju,\\ potvrdit\\ ćemo\\ nekojim\\n+primjerima\\.$",
    "\n••Dvadeset i prvo poglavlje. Što smo rekli u prijašnjem poglavlju, potvrdit ćemo nekojim primjerima\n"
   ],
   [
@@ -157,7 +169,7 @@
    "\n••Peto poglavlje. Šutnja je izvrsno sredstvo, da budemo ljudi od molitve\n"
   ],
   [
-   "^šesto\\ poglavlje\\.\\n+Šutnja\\ je\\ vrlo\\ važno\\ sredstvo,\\ da\\ napredujemo\\ i\\ postignemo$",
+   "^šesto\\ poglavlje\\.\\n+Šutnja\\ je\\ vrlo\\ važno\\ sredstvo,\\ da\\ napredujemo\\ i\\ postignemo\\n+savršenost\\.$",
    "\n••Šesto poglavlje. Šutnja je vrlo važno sredstvo, da napredujemo i postignemo savršenost\n"
   ],
   [
@@ -213,7 +225,7 @@
    "\n••Peto poglavlje. O prvomu stepenu poniznosti, koji sastoji u tome, da malo do sebe držimo i nisko mislimo o samima sebi\n"
   ],
   [
-   "^\\|j\\ šesto\\ poglavlje\\.\\n+f$",
+   "^\\|j\\ šesto\\ poglavlje\\.\\n+f\\n+1\\ 1\\ 0\\ spoznanju\\ satnoga\\ sehe\\^\\ koje\\ je\\ korijen\\ te\\ jedino\\ i\\ nužno\\n+II\\ sredstvo\\^\\ da\\ postignemo\\ poniznost,$",
    "\n••Šesto poglavlje. O spoznanju samoga sebe, koje je korijen te jedino i nužno sredstvo, da postignemo poniznost\n"
   ],
   [
@@ -221,35 +233,55 @@
    "\n••Sedmo poglavlje. Vrlo važno sredstvo, da čovjek spozna samoga sebe i postigne poniznost, jest promatranje svojih grijeha\n"
   ],
   [
-   "^;\\ Osmo\\ poglavlje\\.\\n+I$",
+   "^;\\ Osmo\\ poglavlje\\.\\n+I\\n+I\\ Kako\\ se\\ moramo\\ vježbati\\ u\\ spoznanju\\ samih\\ sebe,\\ da\\ ne\\ klo\\-\\n+‘\\ nemo\\ duhoM\\ i\\ 7i6\\ izguoiMO\\ pouzdanja\\.$",
    "\n••Osmo poglavlje. Kako se moramo vježbati u spoznanju samih sebe, da ne klonemo duhom i ne izgubimo pouzdanja\n"
   ],
   [
-   "^Jedanaesto\\ poglavlje\\.\\n+Ko\\]\\(i\\ 'JOŠ\\ druga\\ 'velika\\ dobra\\ '6\\ korist\\ crpemo,\\ kad\\ se\\ vježbamo\\n+u\\ spoznanju\\ sa'mih\\ sebe\\.$",
+   "^Oeveto\\ poglavlje\\.\\n+,ema\\ Mra\\ i\\ Miku\\ ,,\\n+spomanju\\ samih\\ sebe\\.$",
    "\n••Deveto poglavlje. Kako velika dobra i koliku korist crpemo, kad se vježbamo u spoznanju samih sebe\n"
   ],
   [
-   "^iDvanaesto\\ poglavlje\\.\\n+Kako\\ je\\ korisno\\^\\ da\\ se\\ vježbamo\\ u\\ spoznanju\\ samih\\ sebe\\.$",
+   "^Deseto\\ poglavlje\\.\\n+Spoznanje\\ samoga\\ sebe\\ ne\\ prouzrokuje\\ malodušnosti,\\ nego\\n+dapače\\ hrabrost\\ i\\ jakost\\.$",
    "\n••Deseto poglavlje. Spoznanje samoga sebe ne prouzrokuje malodušnosti, nego dapače hrabrost i jakost\n"
   ],
   [
-   "^Twnaesto\\ poglavlje\\.\\n+0\\ drugom\\ stepenu\\ poniznosti\\.\\ Tumači\\ se,\\ u\\ čem\\ ovaj\\ stepen$",
+   "^Jedanaesto\\ poglavlje\\.\\n+Ko\\]\\(i\\ 'JOŠ\\ druga\\ 'velika\\ dobra\\ '6\\ korist\\ crpemo,\\ kad\\ se\\ vježbamo\\n+u\\ spoznanju\\ sa'mih\\ sebe\\.$",
    "\n••Jedanaesto poglavlje. Koja još druga velika dobra i korist crpemo, kad se vježbamo u spoznanju samih sebe\n"
   ],
   [
-   "^Četrnaesto\\ poglavlje,\\n+0\\ nekoliko\\ stepenica,\\ po\\ kojima\\ se\\ moramo\\ nspinjati\\ do\\ savr\\-$",
+   "^iDvanaesto\\ poglavlje\\.\\n+Kako\\ je\\ korisno\\^\\ da\\ se\\ vježbamo\\ u\\ spoznanju\\ samih\\ sebe\\.$",
    "\n••Dvanaesto poglavlje. Kako je korisno, da se vježbamo u spoznanju samih sebe\n"
   ],
   [
-   "^Osamnaesto\\ poglavlje\\.\\n+0\\ nekojim\\ sredstvima,\\ da\\ postignemo\\ ovaj\\ drugi\\ stepen\\ poni\\-$",
+   "^Twnaesto\\ poglavlje\\.\\n+0\\ drugom\\ stepenu\\ poniznosti\\.\\ Tumači\\ se,\\ u\\ čem\\ ovaj\\ stepen\\n+sastoji\\.$",
    "\n••Trinaesto poglavlje. O drugom stepenu poniznosti. Tumači se, u čem ovaj stepen sastoji\n"
   ],
   [
-   "^Devetnaesto\\ poglavlje\\.\\n+0\\ nekojim\\ ljudskim\\ razlozima\\ i\\ razmišljanjima,\\ kojima\\ se\\n+moramo\\ poslužiti,\\ da\\ budemo\\ ponizni\\.$",
+   "^Četrnaesto\\ poglavlje,\\n+0\\ nekoliko\\ stepenica,\\ po\\ kojima\\ se\\ moramo\\ nspinjati\\ do\\ savr\\-\\n+šenosti\\ ovoga\\ drugoga\\ stepena\\ poniznosti\\.$",
    "\n••Četrnaesto poglavlje. O nekoliko stepenica, po kojima se moramo uspinjati do savršenosti ovoga drugoga stepena poniznosti\n"
   ],
   [
-   "^Dvadeseto\\ poglavlje\\.\\n+0\\ drugim\\ ljudskim\\ radovima,\\ koji\\ će\\ nam\\ pomoći,\\ da\\ budemo$",
+   "^Petnaesto\\ poglavlje\\.\\n+0\\ četvrtoj\\ stepenici,\\ koja\\ sastoji\\ u\\ tome,\\ da\\ Mimo\\ biti\\ presi\\-\\n+rani\\ i\\ omalovaMvani,\\ i\\ da\\ se\\ radujemo\\ tome\\.$",
+   "\n••Petnaesto poglavlje. O četvrtoj stepenici, koja sastoji u tome, da želimo biti prezirani i omalovaživani, i da se radujemo tome\n"
+  ],
+  [
+   "^Šesnaesto\\ poglavlje\\.\\n+Sawš,m,t\\ ponimmti\\ i\\ drugih\\ kreposti\\ sustoji\\ u\\ tomu\\ da\\ vr\\-\\n+s,mo\\ nphove\\ ane\\ o\\ nasladom\\ i\\ ugodnošću\\-,\\ i\\ od\\ kake\\ je\\ lo\\n+vdšfiosti\\^\\ dct\\ ustvdjefHo\\ u\\ IcTsposti\\.$",
+   "\n••Šesnaesto poglavlje. Savršenost poniznosti i drugih kreposti sastoji u tome, da vršimo njihove čine s nasladom i ugodnošću; i od kolike je to važnosti, da ustrajemo u kreposti\n"
+  ],
+  [
+   "^Sedamnaesto\\ poglavlje\\.\\n+Tumači\\ se\\ bolje\\ savršenost,\\ do\\ koje\\ se\\ moramo\\ nastojati\\ uspeti\\n+na\\ ovom\\ drugom\\ stepenu\\ poniznosti\\.$",
+   "\n••Sedamnaesto poglavlje. Tumači se bolje savršenost, do koje se moramo nastojati uspeti na ovom drugom stepenu poniznosti\n"
+  ],
+  [
+   "^Osamnaesto\\ poglavlje\\.\\n+0\\ nekojim\\ sredstvima,\\ da\\ postignemo\\ ovaj\\ drugi\\ stepen\\ poni\\-\\n+znosti\\^\\ a\\ osobito\\ o\\ primjeru\\ Krista\\ Gospodina\\ našega\\.$",
+   "\n••Osamnaesto poglavlje. O nekojim sredstvima, da postignemo ovaj drugi stepen poniznosti, a osobito o primjeru Krista Gospodina našega\n"
+  ],
+  [
+   "^Devetnaesto\\ poglavlje\\.\\n+0\\ nekojim\\ ljudskim\\ razlozima\\ i\\ razmišljanjima,\\ kojima\\ se\\n+moramo\\ poslužiti,\\ da\\ budemo\\ ponizni\\.$",
+   "\n••Devetnaesto poglavlje. O nekojim ljudskim razlozima i razmišljanjima, kojima se moramo poslužiti, da budemo ponizni\n"
+  ],
+  [
+   "^Dvadeseto\\ poglavlje\\.\\n+0\\ drugim\\ ljudskim\\ radovima,\\ koji\\ će\\ nam\\ pomoći,\\ da\\ budemo\\n+ponizni\\.$",
    "\n••Dvadeseto poglavlje. O drugim ljudskim razlozima, koji će nam pomoći, da budemo ponizni\n"
   ],
   [
@@ -277,7 +309,7 @@
    "\n••Dvadeset i šesto poglavlje. Moramo se čuvati, da ništa sebi u hvalu ne govorimo\n"
   ],
   [
-   "^Dvadeset\\ i\\ sedmo\\ poglavlje\\.\\n+Kako\\ se\\ u\\ molitvi\\ moramo\\ vježbati\\ u\\ ovome\\ drugom\\ stepenu$",
+   "^Dvadeset\\ i\\ sedmo\\ poglavlje\\.\\n+Kako\\ se\\ u\\ molitvi\\ moramo\\ vježbati\\ u\\ ovome\\ drugom\\ stepenu\\n+poniznosti\\.$",
    "\n••Dvadeset i sedmo poglavlje. Kako se u molitvi moramo vježbati u ovome drugom stepenu poniznosti\n"
   ],
   [
@@ -285,7 +317,7 @@
    "\n••Dvadeset i osmo poglavlje. Kako moramo činiti posebno ispitivanje o poniznosti\n"
   ],
   [
-   "^Dvadeset\\ i\\ deveto\\ poglavlje\\.\\n+Kaho\\ možemo\\ biti\\ ponizni\\ i\\ ujedno\\ željeti,\\ da\\ nan\\ ljudi\\ stu'ju$",
+   "^Dvadeset\\ i\\ deveto\\ poglavlje\\.\\n+Kaho\\ možemo\\ biti\\ ponizni\\ i\\ ujedno\\ željeti,\\ da\\ nan\\ ljudi\\ stu'ju\\n+i\\ cijene\\.$",
    "\n••Dvadeset i deveto poglavlje. Kako možemo biti ponizni i ujedno željeti, da nas ljudi štuju i cijene\n"
   ],
   [
@@ -313,15 +345,15 @@
    "\n••Trideset i peto poglavlje. Treći stupanj poniznosti jest sredstvo, da svladamo sve napasti i postignemo savršenost u svim krepostima\n"
   ],
   [
-   "^Trideset\\ i\\ šesto\\ poglavlje\\.\\n+Poniznost\\ nije\\ protivna\\ velikodušnosti,\\ nasuprot\\ je\\ njezin\\ temelj$",
+   "^Trideset\\ i\\ šesto\\ poglavlje\\.\\n+Poniznost\\ nije\\ protivna\\ velikodušnosti,\\ nasuprot\\ je\\ njezin\\ temelj\\n+i\\ uzrok\\.$",
    "\n••Trideset i šesto poglavlje. Poniznost nije protivna velikodušnosti, nasuprot je njezin temelj i uzrok\n"
   ],
   [
-   "^Trideset\\ i\\ sedmo\\ poglavlje\\.\\n+Druga\\ velika\\ dobra\\ i\\ koristi\\^\\ što\\ su\\ sadržane\\ u\\ ovom\\ trećem$",
+   "^Trideset\\ i\\ sedmo\\ poglavlje\\.\\n+Druga\\ velika\\ dobra\\ i\\ koristi\\^\\ što\\ su\\ sadržane\\ u\\ ovom\\ trećem\\n+stepenu\\ poniznosti\\.$",
    "\n••Trideset i sedmo poglavlje. Druga velika dobra i koristi, što su sadržane u ovom trećem stepenu poniznosti\n"
   ],
   [
-   "^Tmdeset\\ i\\ osmo\\ poglavlje\\.\\n+Koje\\ velike\\ darove\\ i\\ mdosti\\ iskazuje\\ Bog\\ poniznima\\ \\^\\ i\\ zaUo$",
+   "^Tmdeset\\ i\\ osmo\\ poglavlje\\.\\n+Koje\\ velike\\ darove\\ i\\ mdosti\\ iskazuje\\ Bog\\ poniznima\\ \\^\\ i\\ zaUo\\n+ih\\ toliko\\ uzvisuje\\.$",
    "\n••Trideset i osmo poglavlje. Koje velike darove i milosti iskazuje Bog poniznima, i zašto ih toliko uzvisuje\n"
   ],
   [
@@ -381,11 +413,11 @@
    "\n••Dvanaesto poglavlje. Veoma nas mora oduševiti i ohrabriti, da se borimo u napastima, pomisao, da nas gleda Bog\n"
   ],
   [
-   "^Trinaesto\\ poglavlje\\.\\n+Dva\\ vrlo\\ dobra\\ razloga,\\ da\\ se\\ hrabro\\ i\\ s\\ pouzdanjem\\ borimo$",
+   "^Trinaesto\\ poglavlje\\.\\n+Dva\\ vrlo\\ dobra\\ razloga,\\ da\\ se\\ hrabro\\ i\\ s\\ pouzdanjem\\ borimo\\n+u\\ napastima\\.$",
    "\n••Trinaesto poglavlje. Dva vrlo dobra razloga, da se hrabro i s pouzdanjem borimo u napastima\n"
   ],
   [
-   "^četitnaesto\\ poglavlje\\.\\n+Bog\\ ne\\ dopušta\\^\\ da\\ tko\\ bude\\ više\\ napastovan,\\ nego\\ što\\ može\\n+podnijeti,\\ i\\ ne\\ smijemo\\ klonuti\\ duhom,\\ kad\\ napast\\ raste\\ ili$",
+   "^četitnaesto\\ poglavlje\\.\\n+Bog\\ ne\\ dopušta\\^\\ da\\ tko\\ bude\\ više\\ napastovan,\\ nego\\ što\\ može\\n+podnijeti,\\ i\\ ne\\ smijemo\\ klonuti\\ duhom,\\ kad\\ napast\\ raste\\ ili\\n+traje\\.$",
    "\n••Četrnaesto poglavlje. Bog ne dopušta, da tko bude više napastovan, nego što može podnijeti, i ne smijemo klonuti duhom, kad napast raste ili traje\n"
   ],
   [
@@ -405,7 +437,7 @@
    "\n••Osamnaesto poglavlje. Druga dva vrlo važna sredstva, naime da se s početka opiremo i da nigda ne budemo besposleni\n"
   ],
   [
-   "^Devistnaesto\\ poglavlje\\.\\n+0\\ napastima\\^\\ koje\\ dolaze\\ pod\\ izlikom\\ dobra\\.\\ Izvrsno\\ je\\n+sredstvo\\ proti\\ svim\\ napastima,\\ da\\ ih\\ spoznamo\\ i\\ držimo$",
+   "^Devistnaesto\\ poglavlje\\.\\n+0\\ napastima\\^\\ koje\\ dolaze\\ pod\\ izlikom\\ dobra\\.\\ Izvrsno\\ je\\n+sredstvo\\ proti\\ svim\\ napastima,\\ da\\ ih\\ spoznamo\\ i\\ držimo\\n+za\\ takove\\.$",
    "\n••Devetnaesto poglavlje. O napastima, koje dolaze pod izlikom dobra. Izvrsno je sredstvo proti svim napastima, da ih spoznamo i držimo za takove\n"
   ],
   [
@@ -433,7 +465,7 @@
    "\n••Treće poglavlje. Ni pod izlikom propovijedanja ne smije redovnik pohagjati svojih rogjaka i ići kući\n"
   ],
   [
-   "^Četvt\\^to\\ poglavlje\\.\\n+Osobito\\ se\\ mora\\ redovnik\\ veoma\\ čuvati\\^\\ da\\ se\\ ne\\ miješa\\ ti$",
+   "^Četvt\\^to\\ poglavlje\\.\\n+Osobito\\ se\\ mora\\ redovnik\\ veoma\\ čuvati\\^\\ da\\ se\\ ne\\ miješa\\ ti\\n+poslove\\ rogjakd\\.$",
    "\n••Četvrto poglavlje. Osobito se mora redovnik veoma čuvati, da se ne miješa u poslove rogjaka\n"
   ],
   [
@@ -441,7 +473,7 @@
    "\n••Peto poglavlje. Što smo rekli, potvrdit ćemo nekojim primjerima\n"
   ],
   [
-   "^Šesto\\ poglavlje\\.\\n+Koje\\ nam\\ još\\ drugo\\ do\\ i\\ škodu\\ prouzrokuje\\ ljubav\\ prema\\n+'rogjacima\\.\\^\\ i\\ kako\\ nas\\ je\\ Krist\\ naš\\ Otkupitelj\\ učio,\\ da\\ ih$",
+   "^Šesto\\ poglavlje\\.\\n+Koje\\ nam\\ još\\ drugo\\ do\\ i\\ škodu\\ prouzrokuje\\ ljubav\\ prema\\n+'rogjacima\\.\\^\\ i\\ kako\\ nas\\ je\\ Krist\\ naš\\ Otkupitelj\\ učio,\\ da\\ ih\\n+izbjegavamo\\.$",
    "\n••Šesto poglavlje. Koje nam još drugo zlo i škodu prouzrokuje ljubav prema rogjacima, i kako nas je Krist naš Otkupitelj učio, da ih izbjegavamo\n"
   ],
   [
@@ -485,6 +517,10 @@
    "\n••Drugo poglavlje. Kako je korisno i ugodno Bogu razmišljanje muke Krista našega Otkupitelja\n"
   ],
   [
+   "^Tpeee\\ poglavlje\\.\\n+Aofe\\ moramo\\ ramUm\\ o\\ muci\\ Krista\\ našega\\ Otkupitelja\\ i\\n+pooudtti\\ pri\\ tom\\ čuvstvo\\ sućuti\\.$",
+   "\n••Treće poglavlje. Kako moramo razmišljati o muci Krista našega Otkupitelja i pobuditi pri tom čuvstvo sućuti\n"
+  ],
+  [
    "^četvt\\^to\\ pogladile\\.\\n+KaU\\ moramo\\ razmišljajući\\ muku\\ Krista,\\ Gospfina\\ našega,\\n+pobugjivati\\ bol\\ i\\ pokajanje\\ za\\ svoje\\ grijehe\\.$",
    "\n••Četvrto poglavlje. Kako moramo razmišljajući muku Krista, Gospodina našega, pobugjivati bol i pokajanje za svoje grijehe\n"
   ],
@@ -501,7 +537,7 @@
    "\n••Sedmo poglavlje. O čuvstvu udivljenja i nade\n"
   ],
   [
-   "^Osmo\\ poglavlje\\.\\n+Rozmišl'jajufi\\ otajstva\\ Kristova,\\ moramo\\ pohiiditi\\ cmstvo,\\ da$",
+   "^Osmo\\ poglavlje\\.\\n+Rozmišl'jajufi\\ otajstva\\ Kristova,\\ moramo\\ pohiiditi\\ cmstvo,\\ da\\n+Oa\\ nasljedujemo\\.$",
    "\n••Osmo poglavlje. Razmišljajući otajstva Kristova, moramo pobuditi čuvstvo, da Ga nasljedujemo\n"
   ],
   [
@@ -601,75 +637,75 @@
    ""
   ],
   [
-   "^(?:Psal\\.\\ 101,\\ 18\\n+Ibid\\.\\ 73,\\ 21\\.|Prov\\.\\ 28,\\ 14\\.\\n+Pccli\\.\\ Sy\\ 5\\.|Lih\\.\\ 4\\.\\ c\\.\\ 1\\.\\n+ejus\\ Vitae\\.|Pliitarch\\.\\ de\\n+profectu\\n+morum\\.|Lite\\.\\ 22;\\ 24\\.\\n+Mare\\.\\ 9,\\ 32\\.|In\\ Vita\\n+Patrum\\ 2\\.\\ p\\.\\n+§\\ 80,|Lih,\\ 4\\.\\ c\\.\\ 5\\.\\n+ejus\\-\\ Vitae,|D\\.\\ Hieron\\.\\ in\\n+Joelis\\ 2;\\ 25\\.|D\\.\\ Hieron\\.\\ in\\n+Eccle\\.\\ 3j\\ 8\\.|Jac\\.\\ 1;\\ 2\\.\\n+Rom\\.\\ 5j\\ 3\\.\\ 4\\.|Psat\\.\\ 78,\\ 22\\.\\n+Psal\\.\\ 84,\\ 2\\.|Psal\\.\\ 16,\\ 7\\.\\n+Ihid\\.\\ 17,\\ 31\\.|J\\)\\.\\ llierou\\.\\n+ep\\.\\ ad\\ Eustoch|Fsal\\.\\ 90,\\ 15\\.\\n+IJxođ\\.\\ 3,\\ 2\\.|Lud\\.\\ Blos\\.\\ in\\n+spec\\.\\ špirit\\.|Cant\\.\\ 2\\^\\ 14\\.\\n+Joh\\.\\ 14,\\ 13\\.|D\\.\\ Ignat\\.\\ lih\\.\\n+Exer\\.\\ spir\\.|D\\.\\ Chrys\\.\\ in\\n+in\\ Fmi\\ 7;\\ IS\\.|Exod\\.\\ 16,\\ 15\\.\\n+Joan\\.\\ 6,\\ 53\\.|D\\.\\ Bern\\.\\ c\\.\\ 3\\.\\n+Meditatio\\.|R\\&g\\.\\ 25\\.\\ Sum\\-\\n+mar,\\ Const\\.|D\\.\\ Aug\\.\\ 1\\.\\ de\\n+continentia\\.|D\\.\\ Aut\\.\\ ab\\.\\ in\\n+eius\\ Vita\\.|D\\.\\ llieron\\.\\ in\\n+loh\\ 38,\\ 17\\.|D,\\ Bonav\\.\\n+tom\\.\\ 2\\.\\ o\\^nisc\\.|tract\\.\\ 1\\.\\n+c\\.\\ 4\\.\\ per\\ lot\\.|de\\ profecUi\\n+Beligios\\.\\ c\\.\\ 9\\.|1\\.\\ JJ\\.\\ tract\\.\\ 5\\.\\n+c\\.\\ 16\\.|D,\\ Doroth\\.\\n+serm\\.\\ đe\\n+humil\\.|Ibid\\ 106,\\ 6\\.\\n+Ibid\\.\\ 77,\\ 34\\.|Psal\\ 9S,\\ 17\\.\\n+Ibid\\.\\ 55,\\ 10\\.|D\\.\\ Ilieron\\.\\ in\\n+3\\.\\ ad\\ Gal\\.|Gerson\\.\\ traci,\\n+contra\\ pusill\\.|D\\.\\ Ei\\^lirem\\n+tom,\\ 2\\.\\ traci\\.|Ihid\\.\\ 69,\\ 5\\.\\n+Ibid\\.\\ 68,\\ 1\\.|D\\.\\ Aitg\\.\\ in\\n+Psalm\\.\\ 93\\.\\ \\^|D\\.\\ CJmjs\\.\\n+in\\ ep\\.\\ Gal\\.\\ 2\\.|Joan,\\ 6,\\ 57\\.\\n+Psal\\.\\ lio,\\ 4\\.|B\\.\\ Angela\\ de\\n+Ftdg\\.\\ c\\.\\ 66\\.|1\\.\\ p,\\ tract\\.\\ 5\\.\\n+c\\.\\ 16\\*\\.|Lud\\.\\ Blos\\.\\ in\\n+spec,\\ špirit\\.|0\\ razmišljanju\\ muke\\ Krifcžtove\\.|0\\ rLizinišljanju\\ muke\\ Krintove\\.|0\\ raziiiisljanju\\ muke\\ Kristove\\.|Rasj\\)rava\\ VI\\ 1\\.\\ poglavlje\\ 8\\.|Rasprava\\ VIII\\ \\.\\ poglavlje\\ 13\\.|_\\ M\\ \\-\\ \\-\\ —\\ '\\ \\^\\ \\^\\ \\-\\ \\-|Lih\\.\\ 2\\.\\ c\\.\\ 15\\.\\n+in\\ Vita\\.|Lih\\.\\ de\\ gestis\\n+SS\\.\\ Patrum\\.|Psal\\.\\ 55,\\ 8\\.\\n+Isa\\.\\ 55,\\ 1\\.|lacob\\.\\ 5,\\ 2\\.\\n+Ihicl\\ I,\\ 26\\.|D\\.\\ August,\\ ep\\.\\n+ad\\ Dioscor\\.|D\\.\\ Ambr\\.\\ in\\n+2\\.\\ Cor\\.\\ 11\\.|D\\.\\ Ambr\\.\\ 1\\.\\ 7\\.\\n+ep\\.\\ 44\\.|04\\.\\ ad\\ Mire\\-\\n+lium\\ Episcop\\.|de\\ Gen\\.\\ ad\\n+Utteram\\ c\\.\\ lo\\.|D\\.\\ Bdisil\\.\\ in\\n+lsa\\.\\ 6y\\ 8\\.|D\\.\\ Ang\\.\\ g\\.hS\\.\\n+sup\\.\\ Gen\\.|D\\.\\ Hieron\\.\\ in\\n+Jon\\.\\ 2,\\ 1\\.|Leo\\ Papa\\n+serm,\\ 4\\.\\n+Quadrag\\.|1\\.\\ 10\\.\\ de\\ civit\\.\\n+c\\.\\ 29\\.|et\\ 16\\.,\\ 7\\.\\n+IJphes\\.\\ 4,\\ 8\\.|Isa\\.\\ 39,\\n+đ,\\ lieg\\.\\ 20\\.\\ 1\\.|lih\\.\\ 1\\.\\ de\\n+mirac\\.\\ c\\.\\ 2\\.|Taic\\.\\ 13\\.\\n+Ibid\\.\\ 1\\.5,\\ 16\\.|58\\.\\ c\\.\\ 26\\.\\n+Zach\\.\\ 9,\\ 17\\.|Rom\\.\\ 15,\\ 14\\.\\n+Epk\\.\\ 4,\\ 24\\.|D\\.\\ Auf/\\.\\ L\\ i\\.\\n+de\\ Trinit\\.|E\\-asprava\\ III\\.\\ poglavlje\\ 29\\.|K\\-asprava\\ III\\.\\ poglavlje\\ 89\\.|D,\\ Aiuj\\.\\ in\\n+Psal\\.\\ 84,\\ 11,|1\\.\\ p\\.\\ traci\\.\\ 3\\.\\n+c\\.\\ 8\\.|I\\)\\.\\ Bernard,\\n+c\\.\\ 3\\.\\ med\\.|A\\ rist\\.\\ 3\\.\\n+Ethic,\\ c\\.\\ 8\\.|D\\.\\ Doroth\\.\\n+serm\\.\\ de\\ hum\\.|Psal,\\ 25,\\ 2\\.\\n+Isa\\.\\ 54,\\ 7\\.|Sli\\}\\),\\ traci,\\ 3\\.\\n+c\\.\\ 36\\.|D\\.\\ Crgsost\\.\\n+conira\\ concuh\\.|Sever\\.\\ Sulp\\.\\n+in\\ ejm\\ Vita\\.|De\\ M\\.\\ Avila\\n+in\\ ejus\\ Vita\\.)$",
+   "^(?:Psal\\.\\ 101,\\ 18\\n+Ibid\\.\\ 73,\\ 21\\.|Prov\\.\\ 28,\\ 14\\.\\n+Pccli\\.\\ Sy\\ 5\\.|Lih\\.\\ 4\\.\\ c\\.\\ 1\\.\\n+ejus\\ Vitae\\.|Pliitarch\\.\\ de\\n+profectu\\n+morum\\.|Lite\\.\\ 22;\\ 24\\.\\n+Mare\\.\\ 9,\\ 32\\.|In\\ Vita\\n+Patrum\\ 2\\.\\ p\\.\\n+§\\ 80,|Lih,\\ 4\\.\\ c\\.\\ 5\\.\\n+ejus\\-\\ Vitae,|D\\.\\ Hieron\\.\\ in\\n+Joelis\\ 2;\\ 25\\.|D\\.\\ Hieron\\.\\ in\\n+Eccle\\.\\ 3j\\ 8\\.|Jac\\.\\ 1;\\ 2\\.\\n+Rom\\.\\ 5j\\ 3\\.\\ 4\\.|Psat\\.\\ 78,\\ 22\\.\\n+Psal\\.\\ 84,\\ 2\\.|Psal\\.\\ 16,\\ 7\\.\\n+Ihid\\.\\ 17,\\ 31\\.|J\\)\\.\\ llierou\\.\\n+ep\\.\\ ad\\ Eustoch|Fsal\\.\\ 90,\\ 15\\.\\n+IJxođ\\.\\ 3,\\ 2\\.|Lud\\.\\ Blos\\.\\ in\\n+spec\\.\\ špirit\\.|Cant\\.\\ 2\\^\\ 14\\.\\n+Joh\\.\\ 14,\\ 13\\.|D\\.\\ Ignat\\.\\ lih\\.\\n+Exer\\.\\ spir\\.|D\\.\\ Chrys\\.\\ in\\n+in\\ Fmi\\ 7;\\ IS\\.|Exod\\.\\ 16,\\ 15\\.\\n+Joan\\.\\ 6,\\ 53\\.|D\\.\\ Bern\\.\\ c\\.\\ 3\\.\\n+Meditatio\\.|R\\&g\\.\\ 25\\.\\ Sum\\-\\n+mar,\\ Const\\.|D\\.\\ Aug\\.\\ 1\\.\\ de\\n+continentia\\.|D\\.\\ Aut\\.\\ ab\\.\\ in\\n+eius\\ Vita\\.|D\\.\\ llieron\\.\\ in\\n+loh\\ 38,\\ 17\\.|D,\\ Bonav\\.\\n+tom\\.\\ 2\\.\\ o\\^nisc\\.|tract\\.\\ 1\\.\\n+c\\.\\ 4\\.\\ per\\ lot\\.|de\\ profecUi\\n+Beligios\\.\\ c\\.\\ 9\\.|1\\.\\ JJ\\.\\ tract\\.\\ 5\\.\\n+c\\.\\ 16\\.|D,\\ Doroth\\.\\n+serm\\.\\ đe\\n+humil\\.|Ibid\\ 106,\\ 6\\.\\n+Ibid\\.\\ 77,\\ 34\\.|Psal\\ 9S,\\ 17\\.\\n+Ibid\\.\\ 55,\\ 10\\.|D\\.\\ Ilieron\\.\\ in\\n+3\\.\\ ad\\ Gal\\.|Gerson\\.\\ traci,\\n+contra\\ pusill\\.|D\\.\\ Ei\\^lirem\\n+tom,\\ 2\\.\\ traci\\.|Ihid\\.\\ 69,\\ 5\\.\\n+Ibid\\.\\ 68,\\ 1\\.|D\\.\\ Aitg\\.\\ in\\n+Psalm\\.\\ 93\\.\\ \\^|D\\.\\ CJmjs\\.\\n+in\\ ep\\.\\ Gal\\.\\ 2\\.|Joan,\\ 6,\\ 57\\.\\n+Psal\\.\\ lio,\\ 4\\.|B\\.\\ Angela\\ de\\n+Ftdg\\.\\ c\\.\\ 66\\.|1\\.\\ p,\\ tract\\.\\ 5\\.\\n+c\\.\\ 16\\*\\.|Lud\\.\\ Blos\\.\\ in\\n+spec,\\ špirit\\.|0\\ razmišljanju\\ muke\\ Krifcžtove\\.|0\\ rLizinišljanju\\ muke\\ Krintove\\.|0\\ raziiiisljanju\\ muke\\ Kristove\\.|Rasj\\)rava\\ VI\\ 1\\.\\ poglavlje\\ 8\\.|Rasprava\\ VIII\\ \\.\\ poglavlje\\ 13\\.|Min\\.\\ Glis\\.\\ Cap\\.\\ \\(1\\.\\ i\\.\\)|_\\ M\\ \\-\\ \\-\\ —\\ '\\ \\^\\ \\^\\ \\-\\ \\-|Lih\\.\\ 2\\.\\ c\\.\\ 15\\.\\n+in\\ Vita\\.|Lih\\.\\ de\\ gestis\\n+SS\\.\\ Patrum\\.|Psal\\.\\ 55,\\ 8\\.\\n+Isa\\.\\ 55,\\ 1\\.|lacob\\.\\ 5,\\ 2\\.\\n+Ihicl\\ I,\\ 26\\.|D\\.\\ August,\\ ep\\.\\n+ad\\ Dioscor\\.|D\\.\\ Ambr\\.\\ in\\n+2\\.\\ Cor\\.\\ 11\\.|D\\.\\ Ambr\\.\\ 1\\.\\ 7\\.\\n+ep\\.\\ 44\\.|04\\.\\ ad\\ Mire\\-\\n+lium\\ Episcop\\.|de\\ Gen\\.\\ ad\\n+Utteram\\ c\\.\\ lo\\.|D\\.\\ Bdisil\\.\\ in\\n+lsa\\.\\ 6y\\ 8\\.|D\\.\\ Ang\\.\\ g\\.hS\\.\\n+sup\\.\\ Gen\\.|D\\.\\ Hieron\\.\\ in\\n+Jon\\.\\ 2,\\ 1\\.|Leo\\ Papa\\n+serm,\\ 4\\.\\n+Quadrag\\.|1\\.\\ 10\\.\\ de\\ civit\\.\\n+c\\.\\ 29\\.|et\\ 16\\.,\\ 7\\.\\n+IJphes\\.\\ 4,\\ 8\\.|Isa\\.\\ 39,\\n+đ,\\ lieg\\.\\ 20\\.\\ 1\\.|lih\\.\\ 1\\.\\ de\\n+mirac\\.\\ c\\.\\ 2\\.|Taic\\.\\ 13\\.\\n+Ibid\\.\\ 1\\.5,\\ 16\\.|58\\.\\ c\\.\\ 26\\.\\n+Zach\\.\\ 9,\\ 17\\.|Rom\\.\\ 15,\\ 14\\.\\n+Epk\\.\\ 4,\\ 24\\.|D\\.\\ Auf/\\.\\ L\\ i\\.\\n+de\\ Trinit\\.|E\\-asprava\\ III\\.\\ poglavlje\\ 29\\.|K\\-asprava\\ III\\.\\ poglavlje\\ 89\\.|D,\\ Aiuj\\.\\ in\\n+Psal\\.\\ 84,\\ 11,|1\\.\\ p\\.\\ traci\\.\\ 3\\.\\n+c\\.\\ 8\\.|I\\)\\.\\ Bernard,\\n+c\\.\\ 3\\.\\ med\\.|A\\ rist\\.\\ 3\\.\\n+Ethic,\\ c\\.\\ 8\\.|D\\.\\ Doroth\\.\\n+serm\\.\\ de\\ hum\\.|Psal,\\ 25,\\ 2\\.\\n+Isa\\.\\ 54,\\ 7\\.|Sli\\}\\),\\ traci,\\ 3\\.\\n+c\\.\\ 36\\.|D\\.\\ Crgsost\\.\\n+conira\\ concuh\\.|Sever\\.\\ Sulp\\.\\n+in\\ ejm\\ Vita\\.)$",
    ""
   ],
   [
-   "^(?:1\\.\\ \\\\0\\.\\ Ooiifes\\.\\n+c\\.\\ \\\\0j|Rasprava\\ III\\.\\ pojrlavlje\\ 12\\.|Ilasprava\\ Itl\\.\\ poglavlje\\ 13\\.|Rasprava\\ IH\\.\\ i\\^oglavljc\\ 15\\.|S\\-asprava\\ lil\\.Jpoglavlje\\ 18\\.|Rasprava\\ IV\\.\\ j\\)oglavlje\\ \\]\\.|\\.Rasprava\\ IV\\.\\ poglavlje\\ 20\\.|0\\ razuiišljtinju\\ muke\\ Kristove|0\\ razmišljanju\\ muke\\ Kristove\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 10\\.|Rasprava\\ ViTT\\.\\ poglavlje\\ 12\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 18\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 14\\.|Rasprava\\ VIIT\\.\\ poglavlje\\ 15\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 15\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 16\\.|D\\.\\ Hieron\\.\\ in\\n+loh\\ 1,\\ 1\\.|Blos\\.\\ c\\.\\ 2\\.\\ mon\\.\\n+spiriL|Vitae\\ s\\.\\n+Franc,\\ de\\n+Borg\\.|Đ\\.\\ Anselm\\.\\ 1\\n+de\\ similit\\.|D\\.\\ Greg\\.\\ I,\\n+mor\\.\\ c,\\ 6\\.|D\\.\\ Auguat\\.\\n+1\\.\\ 6\\.\\ Conf\\.|D\\.\\ Clim\\.\\ c\\.\\ de\\n+discret\\.|Siipra\\ traci\\.\\n+2\\.\\ c\\.\\ 13\\.|D\\.\\ Ber\\^iard\\.\\n+libi\\ supra\\.|D\\.\\ Clem\\.\\ 1\\.\\n+2\\.\\ recogn\\.|D\\.\\ Bernard\\.\\n+Joan\\ 13,\\ 12\\.|Psal,\\ 8,\\ 5\\.\\n+Joh\\.\\ 7;\\ 17\\.|BIOS\\.\\ c\\.\\ 6\\.\\n+mon\\.\\ spir\\.|Fxeve\\.\\ in\\n+add\\.\\ 1\\.\\ hebd\\.|serm\\.\\ 28\\.\\n+M\\.\\ Avila\\ tom\\.|Rasprava\\ I\\.\\ 2\\^og\\*lavlje\\ 7,|Rasprava\\ \\\\\\.\\ j\\^oglavlje\\ 8\\.|Rasprava\\ III\\.\\ poglavlje\\ \\?\\.|Rasprava\\ IIT\\.\\ poglavlje\\ 11\\.|Rasprava\\ III\\.\\ poglavlje\\ 12\\.|Rasprava\\ III\\.\\ poglavlje\\ 14\\.|Rasprava\\ lII\\.\\ poglavlje\\ 14\\.|Easprava\\ III\\.\\ poglavlje\\ 16\\.|Rasprava\\ III\\.\\ poglavlje\\ 18\\.|Rasprava\\ III\\.\\ poglavlje\\ 20\\.|Rasprava\\ iti\\.\\ poglavlje\\ Žl\\.|Rasprava\\ III\\.\\ poglavlje\\ 21\\.|Rasprava\\ III\\.\\ poglavlje\\ 23\\.|Rasprava\\ III\\.\\ poglavlje\\ 25\\.|Rasprava\\ III\\.\\ poglavlje\\ 27\\.|Rasprava\\ ITT\\.\\ poglavlje\\ 28\\.|Rasprava\\ III\\.\\ poglavlje\\ 28\\.|Rasprava\\ III\\.\\ poglavlje\\ 29\\.|Rasprava\\ 111\\.\\ poglavlje\\ 29\\.|Rasprava\\ III\\.\\ poglavlje\\ ŠO\\.|Rasprava\\ III\\.\\ poglavlje\\ 30\\.|Rasprava\\ III\\.\\ poglavlje\\ 31\\.|Rasprava\\ III\\.\\ poglavlje\\ 34\\.|Kasprava\\ III\\.\\ poglavlje\\ 36\\.|Rasprava\\ III\\.\\ poglavlje\\ 37\\.|Rasprava\\ III\\.\\ poglavlje\\ 88\\.|Rasi\\)rava\\ IV\\.\\ poglavlje\\ 2\\.|Rasprava\\ TV\\.\\ 2\\)oglavlje\\ 4\\.|\\-Rasprava\\ YI\\.\\ poglavlje\\ 2\\.|Rasprava\\ VI\\.\\ j\\^oglavlje\\ 7\\.|Rasprava\\ VIII\\.\\ poglavlje\\ B\\.|Rasprava\\ VlIT\\.\\ poglavlje\\ B\\.|Rasprava\\ VIIT\\.\\ poglavlje\\ 4\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vili\\.\\ poglavlju\\ 7\\.|Rasprava\\ VIlL\\ poglavlje\\)\\ 14,|Easprava\\ Vll\\.\\ poglavlje\\ 16\\.|1\\.\\ Beg\\.\\ 18,\\ 2\\.\\n+et\\ 25\\.|D\\.\\ Aug\\.\\ in\\n+Psal\\.\\ L\\ 5\\.|D\\.\\ loan\\.\\ Clim\\.\\n+c\\.\\ 54\\.|Infra\\ tract\\.\\ 3\\.\\n+c\\.\\ 16\\.|in\\ ep\\.\\ ad\\n+Ephes,\\ 4,\\ 29\\.|Tertull\\.\\ in\\n+Apolog\\.\\ 682\\.|D\\.\\ Cypr\\.\\n+serm\\.\\ de\\ nat\\.|D\\.\\ August,\\ in\\n+hunc\\ locuni|Đ\\.\\ Bern\\ in\\n+spec\\.\\ monac\\.|Psal\\ 16,\\ 8\\.\\n+Ibid\\ 67,\\ 1\\.|Sup\\.\\ tract\\.\\ 3\\.\\n+c\\.\\ 11\\.|8\\.\\ Chron\\.\\ s\\.\\n+Francisci\\.)$",
+   "^(?:De\\ M\\.\\ Avila\\n+in\\ ejus\\ Vita\\.|1\\.\\ \\\\0\\.\\ Ooiifes\\.\\n+c\\.\\ \\\\0j|Rasprava\\ III\\.\\ pojrlavlje\\ 12\\.|Ilasprava\\ Itl\\.\\ poglavlje\\ 13\\.|Rasprava\\ IH\\.\\ i\\^oglavljc\\ 15\\.|S\\-asprava\\ lil\\.Jpoglavlje\\ 18\\.|Rasprava\\ IV\\.\\ j\\)oglavlje\\ \\]\\.|\\.Rasprava\\ IV\\.\\ poglavlje\\ 20\\.|0\\ razuiišljtinju\\ muke\\ Kristove|0\\ razmišljanju\\ muke\\ Kristove\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 10\\.|Rasprava\\ ViTT\\.\\ poglavlje\\ 12\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 18\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 14\\.|Rasprava\\ VIIT\\.\\ poglavlje\\ 15\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 15\\.|Rasprava\\ Vili\\.\\ poglavlje\\ 16\\.|D\\.\\ Hieron\\.\\ in\\n+loh\\ 1,\\ 1\\.|Blos\\.\\ c\\.\\ 2\\.\\ mon\\.\\n+spiriL|Vitae\\ s\\.\\n+Franc,\\ de\\n+Borg\\.|Đ\\.\\ Anselm\\.\\ 1\\n+de\\ similit\\.|D\\.\\ Greg\\.\\ I,\\n+mor\\.\\ c,\\ 6\\.|D\\.\\ Auguat\\.\\n+1\\.\\ 6\\.\\ Conf\\.|D\\.\\ Clim\\.\\ c\\.\\ de\\n+discret\\.|Siipra\\ traci\\.\\n+2\\.\\ c\\.\\ 13\\.|D\\.\\ Ber\\^iard\\.\\n+libi\\ supra\\.|D\\.\\ Clem\\.\\ 1\\.\\n+2\\.\\ recogn\\.|D\\.\\ Bernard\\.\\n+Joan\\ 13,\\ 12\\.|Psal,\\ 8,\\ 5\\.\\n+Joh\\.\\ 7;\\ 17\\.|BIOS\\.\\ c\\.\\ 6\\.\\n+mon\\.\\ spir\\.|Fxeve\\.\\ in\\n+add\\.\\ 1\\.\\ hebd\\.|serm\\.\\ 28\\.\\n+M\\.\\ Avila\\ tom\\.|Rasprava\\ I\\.\\ 2\\^og\\*lavlje\\ 7,|Rasprava\\ \\\\\\.\\ j\\^oglavlje\\ 8\\.|Rasprava\\ III\\.\\ poglavlje\\ \\?\\.|Rasprava\\ IIT\\.\\ poglavlje\\ 11\\.|Rasprava\\ III\\.\\ poglavlje\\ 12\\.|Rasprava\\ III\\.\\ poglavlje\\ 14\\.|Rasprava\\ lII\\.\\ poglavlje\\ 14\\.|Easprava\\ III\\.\\ poglavlje\\ 16\\.|Rasprava\\ III\\.\\ poglavlje\\ 18\\.|Rasprava\\ III\\.\\ poglavlje\\ 20\\.|Rasprava\\ iti\\.\\ poglavlje\\ Žl\\.|Rasprava\\ III\\.\\ poglavlje\\ 21\\.|Rasprava\\ III\\.\\ poglavlje\\ 23\\.|Rasprava\\ III\\.\\ poglavlje\\ 25\\.|Rasprava\\ III\\.\\ poglavlje\\ 27\\.|Rasprava\\ ITT\\.\\ poglavlje\\ 28\\.|Rasprava\\ III\\.\\ poglavlje\\ 28\\.|Rasprava\\ III\\.\\ poglavlje\\ 29\\.|Rasprava\\ 111\\.\\ poglavlje\\ 29\\.|Rasprava\\ III\\.\\ poglavlje\\ ŠO\\.|Rasprava\\ III\\.\\ poglavlje\\ 30\\.|Rasprava\\ III\\.\\ poglavlje\\ 31\\.|Rasprava\\ III\\.\\ poglavlje\\ 34\\.|Kasprava\\ III\\.\\ poglavlje\\ 36\\.|Rasprava\\ III\\.\\ poglavlje\\ 37\\.|Rasprava\\ III\\.\\ poglavlje\\ 88\\.|Rasi\\)rava\\ IV\\.\\ poglavlje\\ 2\\.|Rasprava\\ TV\\.\\ 2\\)oglavlje\\ 4\\.|\\-Rasprava\\ YI\\.\\ poglavlje\\ 2\\.|Rasprava\\ VI\\.\\ j\\^oglavlje\\ 7\\.|Rasprava\\ VIII\\.\\ poglavlje\\ B\\.|Rasprava\\ VlIT\\.\\ poglavlje\\ B\\.|Rasprava\\ VIIT\\.\\ poglavlje\\ 4\\.|Rasprava\\ VIII\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vili\\.\\ poglavlju\\ 7\\.|Rasprava\\ VIlL\\ poglavlje\\)\\ 14,|Easprava\\ Vll\\.\\ poglavlje\\ 16\\.|1\\.\\ Beg\\.\\ 18,\\ 2\\.\\n+et\\ 25\\.|D\\.\\ Aug\\.\\ in\\n+Psal\\.\\ L\\ 5\\.|D\\.\\ loan\\.\\ Clim\\.\\n+c\\.\\ 54\\.|Infra\\ tract\\.\\ 3\\.\\n+c\\.\\ 16\\.|in\\ ep\\.\\ ad\\n+Ephes,\\ 4,\\ 29\\.|Tertull\\.\\ in\\n+Apolog\\.\\ 682\\.|D\\.\\ Cypr\\.\\n+serm\\.\\ de\\ nat\\.|D\\.\\ August,\\ in\\n+hunc\\ locuni|Đ\\.\\ Bern\\ in\\n+spec\\.\\ monac\\.|Psal\\ 16,\\ 8\\.\\n+Ibid\\ 67,\\ 1\\.|Sup\\.\\ tract\\.\\ 3\\.\\n+c\\.\\ 11\\.)$",
    ""
   ],
   [
-   "^(?:P\\ J\\ i®\\ \\-\\^\\^rao\\ opustošiti|Conc\\.\\ Plorevi\\.\\n+sect\\.\\ 5\\.|Rasprava\\ II\\.\\ poglavlje\\ 10\\.|Rasprava\\ IT\\.\\ poglavlje\\ 11\\.|Rasprava\\ II\\.\\ poglavlje\\ 12\\.|Rasprava\\ II\\.\\ poglavlje\\ 13\\.|Rasprava\\ II\\.\\ poglavlje\\ 14\\.|Rasprava\\ III\\.\\ poglavlje\\ 2\\.|Rasprava\\ III\\.\\ poglavlje\\ 3\\.|Rasprava\\ III\\.\\ poglavlje\\ 4\\.|Rasprava\\ III\\.\\ poglavlje\\ 7\\.|Rasprava\\ 111\\.\\ poglavlje\\ 17,|Rasprava\\ III,\\ poglavlje\\ 22\\.|Rasprava\\ IH\\.\\ poglavlje\\ 23\\.|Rasprava\\ Hl\\.\\ poglavlje\\ 33\\.|Rasprava\\ IV\\.\\ poglavlje\\ 10\\.|Rasprava\\ IV\\.\\ poglavlje\\ 11\\.|Rasprava\\ IV\\.\\ poglavlje\\ IB\\.|Rasprava\\ IV\\.\\ poglavlje\\ 14\\.|Kasprava\\ IV\\.\\ poglavlje\\ 15\\.|Rasprava\\ IV\\.\\ poglavlje\\ 16\\.|Rasprava\\ IV\\.\\ poglavlje\\ 19\\.|Rasprava\\ IV\\.\\^poglavlje\\ 20\\.|Rasprava\\ IV\\.\\ poglavlje\\ 21\\.|Rasprava\\ IV\\.\\ poglavlje\\ 22\\.|Kasprava\\ VII\\.\\ poglavlje\\ 1\\.|Rasprava\\ VII\\.\\ poglavlje\\ 1\\.|Rasprava\\ Vir\\.\\ poglavlje\\ 3\\.|Rasprava\\ VIT\\.\\ poglavlje\\ 3\\.|Rasprava\\ VII\\.\\ poglavlje\\ 4\\.|Kasprava\\ VII\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vri\\.\\ poglavlje\\ 7\\.|0\\ vazmišijanju\\ muke\\ Kristove|Rasprava\\ VIT\\.\\ poglavlje\\ 9\\.|Hasprava\\ VlT\\.\\ poglavlje\\ 9\\.|Rasprava\\ VIIL\\ poglavlje\\ IŽ\\.|Rasprava\\ VIIL\\ poglavlje\\ l5\\.|Cass\\.\\ coll\\.\\ 9\\.\\n+c\\.\\ 4\\.|D\\.\\ Aug\\.\\ in\\n+Psal\\ 4L\\ 2\\.|Đ\\.\\ August\\.\\ 1\\.\\n+Confess\\.|D\\.\\ Greg\\.Naz\\.\\n+ep\\.\\ 193\\.|llorat\\.ep\\.\\ 11\\.\\n+Uh\\.\\ 1\\.|D\\.\\ Basil\\.\\ in\\n+Psal,\\ 29\\.|hl\\ fra\\ tract,\\n+6\\.\\ c\\.\\ 4,|Psal\\ 62,\\ 9\\.\\ et\\n+72,\\ 28\\.|Eccli\\.\\ 11,\\ 54\\.\\n+Ovidius\\.|I>\\.\\ Basil\\.\\ ad\\n+Chilonem\\.|de\\ varia\\n+doctr\\.\\ c\\.\\ 53\\.|Cass,\\ coll\\.\\ 24\\.\\n+e\\.\\ 9\\.|Sup,\\ tract\\.\\ 1\\.\\n+c\\.\\ 10\\.|2\\.\\ q\\.\\ 107\\.\\n+artic\\.\\ 2\\.|Sitpva\\ traci\\.\\n+S,\\ c\\.\\ 17,|Psal\\.\\ 6,\\ 6\\\\\\ et\\n+40,\\ 5\\.|Supra\\ tract\\.\\n+J\\.\\ c\\.\\ 1\\.|Conc\\.\\ Trident\\n+sess\\.\\ 22\\.|Rasprava\\ I\\.\\ poglavljje\\ 2\\.|Rasprava\\ J\\.\\ poglavlje\\ 10\\.|Rasprava\\ 1\\.\\ poglavlje\\ 11\\.|Rasprava\\ I\\.\\ poglavlje\\ 13\\.|Kasprava\\ 1\\.\\ poglavlje\\ 13\\.|Rasprava\\ I\\.\\ poglavlje\\ 15\\.|Rasprava\\ 1\\.\\ poglavlje\\ 15\\.|Rasprava\\ I\\.\\ poglavlje\\ 16\\.|Rasprava\\ I\\.\\ poglavlje\\ 17\\.|Rasprava\\ I\\.\\ poglavlje\\ 18\\.|Rasprava\\ I\\.\\ poglavlje\\ 19\\.|Rasprava\\ I\\.\\ poglavlje\\ 20\\.|Rasprava\\ 1\\.\\ poglavlje\\ 21\\.|Rasprava\\ 1\\.\\ poglavlje\\ 22\\.|Rasprava\\ 1\\.\\ poglavlje\\ 23\\.|Rasprava\\ I\\.\\ poglavlje\\ 23\\.|Rasprava\\ II\\.\\ poglavlje\\ 1\\.|Rasprava\\ II\\.\\ poglavlje\\ 2\\.|Rasprava\\ 11\\.\\ poglavlje\\ 3\\.|Rasprava\\ II\\.\\ poglavlje\\ 4\\.|Rasprava\\ 11\\.\\ poglavlje\\ 5\\.|Rasprava\\ II\\.\\ poglavlje\\ 6\\.|Rasprava\\ II\\.\\ poglavlje\\ 8\\.|Rasprava\\ IT\\.\\ poglavlje\\ 8\\.|Rasprava\\ III,\\ poglavlje\\ 3\\.)$",
+   "^(?:8\\.\\ Chron\\.\\ s\\.\\n+Francisci\\.|P\\ J\\ i®\\ \\-\\^\\^rao\\ opustošiti|Conc\\.\\ Plorevi\\.\\n+sect\\.\\ 5\\.|Rasprava\\ II\\.\\ poglavlje\\ 10\\.|Rasprava\\ IT\\.\\ poglavlje\\ 11\\.|Rasprava\\ II\\.\\ poglavlje\\ 12\\.|Rasprava\\ II\\.\\ poglavlje\\ 13\\.|Rasprava\\ II\\.\\ poglavlje\\ 14\\.|Rasprava\\ III\\.\\ poglavlje\\ 2\\.|Rasprava\\ III\\.\\ poglavlje\\ 3\\.|Rasprava\\ III\\.\\ poglavlje\\ 4\\.|Rasprava\\ III\\.\\ poglavlje\\ 7\\.|Rasprava\\ 111\\.\\ poglavlje\\ 17,|Rasprava\\ III,\\ poglavlje\\ 22\\.|Rasprava\\ IH\\.\\ poglavlje\\ 23\\.|Rasprava\\ Hl\\.\\ poglavlje\\ 33\\.|Rasprava\\ IV\\.\\ poglavlje\\ 10\\.|Rasprava\\ IV\\.\\ poglavlje\\ 11\\.|Rasprava\\ IV\\.\\ poglavlje\\ IB\\.|Rasprava\\ IV\\.\\ poglavlje\\ 14\\.|Kasprava\\ IV\\.\\ poglavlje\\ 15\\.|Rasprava\\ IV\\.\\ poglavlje\\ 16\\.|Rasprava\\ IV\\.\\ poglavlje\\ 19\\.|Rasprava\\ IV\\.\\^poglavlje\\ 20\\.|Rasprava\\ IV\\.\\ poglavlje\\ 21\\.|Rasprava\\ IV\\.\\ poglavlje\\ 22\\.|Kasprava\\ VII\\.\\ poglavlje\\ 1\\.|Rasprava\\ VII\\.\\ poglavlje\\ 1\\.|Rasprava\\ Vir\\.\\ poglavlje\\ 3\\.|Rasprava\\ VIT\\.\\ poglavlje\\ 3\\.|Rasprava\\ VII\\.\\ poglavlje\\ 4\\.|Kasprava\\ VII\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vri\\.\\ poglavlje\\ 7\\.|0\\ vazmišijanju\\ muke\\ Kristove|Rasprava\\ VIT\\.\\ poglavlje\\ 9\\.|Hasprava\\ VlT\\.\\ poglavlje\\ 9\\.|Rasprava\\ VIIL\\ poglavlje\\ IŽ\\.|Rasprava\\ VIIL\\ poglavlje\\ l5\\.|Cass\\.\\ coll\\.\\ 9\\.\\n+c\\.\\ 4\\.|D\\.\\ Aug\\.\\ in\\n+Psal\\ 4L\\ 2\\.|Đ\\.\\ August\\.\\ 1\\.\\n+Confess\\.|D\\.\\ Greg\\.Naz\\.\\n+ep\\.\\ 193\\.|llorat\\.ep\\.\\ 11\\.\\n+Uh\\.\\ 1\\.|D\\.\\ Basil\\.\\ in\\n+Psal,\\ 29\\.|hl\\ fra\\ tract,\\n+6\\.\\ c\\.\\ 4,|Psal\\ 62,\\ 9\\.\\ et\\n+72,\\ 28\\.|Eccli\\.\\ 11,\\ 54\\.\\n+Ovidius\\.|I>\\.\\ Basil\\.\\ ad\\n+Chilonem\\.|de\\ varia\\n+doctr\\.\\ c\\.\\ 53\\.|Cass,\\ coll\\.\\ 24\\.\\n+e\\.\\ 9\\.|Sup,\\ tract\\.\\ 1\\.\\n+c\\.\\ 10\\.|2\\.\\ q\\.\\ 107\\.\\n+artic\\.\\ 2\\.|Sitpva\\ traci\\.\\n+S,\\ c\\.\\ 17,|Psal\\.\\ 6,\\ 6\\\\\\ et\\n+40,\\ 5\\.|Supra\\ tract\\.\\n+J\\.\\ c\\.\\ 1\\.|Conc\\.\\ Trident\\n+sess\\.\\ 22\\.|Rasprava\\ I\\.\\ poglavljje\\ 2\\.|Rasprava\\ J\\.\\ poglavlje\\ 10\\.|Rasprava\\ 1\\.\\ poglavlje\\ 11\\.|Rasprava\\ I\\.\\ poglavlje\\ 13\\.|Kasprava\\ 1\\.\\ poglavlje\\ 13\\.|Rasprava\\ I\\.\\ poglavlje\\ 15\\.|Rasprava\\ 1\\.\\ poglavlje\\ 15\\.|Rasprava\\ I\\.\\ poglavlje\\ 16\\.|Rasprava\\ I\\.\\ poglavlje\\ 17\\.|Rasprava\\ I\\.\\ poglavlje\\ 18\\.|Rasprava\\ I\\.\\ poglavlje\\ 19\\.|Rasprava\\ I\\.\\ poglavlje\\ 20\\.|Rasprava\\ 1\\.\\ poglavlje\\ 21\\.|Rasprava\\ 1\\.\\ poglavlje\\ 22\\.|Rasprava\\ 1\\.\\ poglavlje\\ 23\\.|Rasprava\\ I\\.\\ poglavlje\\ 23\\.|Rasprava\\ II\\.\\ poglavlje\\ 1\\.|Rasprava\\ II\\.\\ poglavlje\\ 2\\.|Rasprava\\ 11\\.\\ poglavlje\\ 3\\.|Rasprava\\ II\\.\\ poglavlje\\ 4\\.|Rasprava\\ 11\\.\\ poglavlje\\ 5\\.|Rasprava\\ II\\.\\ poglavlje\\ 6\\.|Rasprava\\ II\\.\\ poglavlje\\ 8\\.|Rasprava\\ IT\\.\\ poglavlje\\ 8\\.)$",
    ""
   ],
   [
-   "^(?:Rasprava\\ ITT\\.\\ poglavlje\\ 4,|Rasprava\\ UT\\.\\ poglavlje\\ 6\\.|Rasprava\\ lH\\.\\ poglavlje\\ 6\\.|Rasprava\\ JIL\\ poglavlje\\ 10\\.|Rasprava\\ IIL\\ poglavlje\\ 24\\.|Rasprava\\ IIL\\ poglavlje\\ 32\\.|Rasprava\\ llL\\ poglavlje\\ 3o\\.|Rasprava\\ IV\\.\\ poglavlje\\ 3\\.|Rasprava\\ IV\\.\\ poglavlje\\ 6\\.|Rasprava\\ IV\\.\\ poglavlje\\ 7\\.|Rasprava\\ IV\\.\\ poglavlje\\ 8\\.|Rasprava\\ IV\\.\\ poglavlje\\ 9\\.|Rasprava\\ IV\\.\\ poglavlje\\ 1\\.|Rasprava\\ Vf\\.\\ poglavlje\\ 3\\.|Rasprava\\ VI\\.\\ poglavlje\\ 4\\.|Rasprava\\ VI\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vi\\.\\ poglavlje\\ 6\\.|Hasprava\\ VU’L\\ poglavlje\\ 5\\.|Begula\\ 9\\.\\n+Su\\?nma\\?'u\\ \\.|Sup\\.\\ cap,\\ 4\\.\\n+per\\ tot\\.|Ihid\\.\\ ar\\.\\ 5\\.\\n+ad\\.\\ 2\\.|D\\.\\ Aup,\\ /\\n+Confess\\.\\ c\\.|Prov\\.\\ 19\\.\\n+Osee\\ 2j'\\ 6\\.|Infra\\ tract,\\n+2\\.\\ c\\.\\ 7\\.|Reg\\.\\ 29\\.\\n+Summ\\.\\ Const\\.|D\\.\\ Diadoc\\.\\n+libi\\ supra\\.|Supra\\ tract\\n+1\\.\\ c\\.\\ 15\\.|D\\.\\ Bonaven\\.\\n+uhi\\ supra\\.|Tauler\\.\\ in\\n+iiistit\\.\\ c\\.|D\\.\\ Anselm\\.\\n+tihi\\ supra\\.|D\\.\\ Doi'oth\\.\\n+serm\\.\\ 10\\.|serm\\.\\ 1\\ \\.\\n+de\\ Adventu\\.|D\\.\\ loan\\.\\ dim\\.\\n+c\\.\\ 21,|D\\.\\ Hieronijm\\.\\n+ep\\.\\ 84\\.|\\.\\ 1\\.\\ 1\\.\\ c\\.\\n+\\('Uroti,|Fdlladius\\ de\\n+ahh\\.\\ Moys\\.|Esth\\.\\ 8\\.\\ 4\\.\\ et\\n+se\\(j,|1\\.\\ Parat\\.\\ 29\\.\\n+9,\\ 17\\.|Gen\\.\\ 4,\\ 5\\ 6\\.\\n+et\\ seq\\.|Kasprava\\ T\\.\\ poglavlje\\ 1\\.|Rasprava\\ T\\.\\ poglavlje\\ 1\\.|Rasprava\\ I\\.\\ poglavlje\\ 2\\.|Rasprava\\ 1\\.\\ poglavlje\\ 3\\.|Rasprava\\ I\\.\\ poglavlje\\ 5\\.|Rasprava\\ I\\.\\ poglavlje\\ 6\\.|Rasprava\\ I\\.\\ poglavlje\\ 7\\.|Rasprava\\ 1\\.\\ poglavlje\\ 9\\.|Rasprava\\ TI\\.\\ poglavlje\\ 0,|Rasprava\\ IIL\\ poglavlje\\ 8\\.|Rasprava\\ V\\.\\ poglavlje\\ 1\\.|Rasprava\\ V\\.\\ poglavlje\\ 2\\.|Rasprava\\ V\\.\\ poglavlje\\ i\\.|Rasprava\\ V\\.\\ poglavlje\\ 7\\.|Rasprava\\ VI\\ poglavlji'\\ 7\\.|Rasprava\\ VIL\\ poglavlje\\ 1\\.|D\\.\\ Đoroth\\.\\n+serm\\.\\ 21\\.|Z\\ ZCše\\ S\\ A\\ ‘eka,\\ danaee|Jnfra\\ c\\.\\ 23\\.\\n+et\\ seg\\.|I\\)\\.\\ Hieron\\.\\ ep\\.\\n+27\\.|Diog\\.\\ Laert\\.\\n+in\\ Thal\\.|2\\.\\ Quadrag\\.\\n+serm\\.\\ 1\\.|D\\.\\ Bernard,\\n+uhi\\ supra\\.|D\\.\\ Doroth\\.\\n+doctr\\.\\ 2\\.|5\\.\\ c\\.\\ 3\\.\\n+s\\.\\ Jffnaf,|\\?\\.\\ Cor\\.\\ 4,\\ 7\\.\\n+Cor\\.|D\\.\\ Greff\\.\\ ubi\\n+sttpra\\.|D\\.\\ Doroth\\.\\n+ubi\\ supra\\.|Ibid\\.\\ 12,\\ 1\\.\\ et\\n+seg\\.|D\\.\\ Gregor\\.\\n+Jcom\\.\\ 27\\.|fract\\.\\ 4\\.\\n+c,\\ 10,\\ 11\\.|serm\\.\\ 62\\.\\n+super\\ Cant\\.|D\\.\\ Hieron\\.\\n+11\\.\\ sitp\\.|1\\.\\ Cor\\.\\ 11\\.\\n+24,\\ 26\\.|Rasprava\\ L\\ poglavlje\\ 11\\.|Rasprava\\ L\\ poglavlje\\ 18\\.|Rasprava\\ V\\.\\ poglavlje\\ 6,|In\\ Vita\\ s\\.\\n+Francibci\\.|D\\.\\ Basil\\.\\ ubi\\n+supra\\.|D\\.\\ Bern\\.\\ iihi\\n+supra\\.|1\\.\\ Cor\\.\\ 1\\.\\ 27,\\n+28\\.)$",
+   "^(?:Rasprava\\ III,\\ poglavlje\\ 3\\.|Rasprava\\ ITT\\.\\ poglavlje\\ 4,|Rasprava\\ UT\\.\\ poglavlje\\ 6\\.|Rasprava\\ lH\\.\\ poglavlje\\ 6\\.|Rasprava\\ JIL\\ poglavlje\\ 10\\.|Rasprava\\ IIL\\ poglavlje\\ 24\\.|Rasprava\\ IIL\\ poglavlje\\ 32\\.|Rasprava\\ llL\\ poglavlje\\ 3o\\.|Rasprava\\ IV\\.\\ poglavlje\\ 3\\.|Rasprava\\ IV\\.\\ poglavlje\\ 6\\.|Rasprava\\ IV\\.\\ poglavlje\\ 7\\.|Rasprava\\ IV\\.\\ poglavlje\\ 8\\.|Rasprava\\ IV\\.\\ poglavlje\\ 9\\.|Rasprava\\ IV\\.\\ poglavlje\\ 1\\.|Rasprava\\ Vf\\.\\ poglavlje\\ 3\\.|Rasprava\\ VI\\.\\ poglavlje\\ 4\\.|Rasprava\\ VI\\.\\ poglavlje\\ 6\\.|Rasprava\\ Vi\\.\\ poglavlje\\ 6\\.|Hasprava\\ VU’L\\ poglavlje\\ 5\\.|Begula\\ 9\\.\\n+Su\\?nma\\?'u\\ \\.|Sup\\.\\ cap,\\ 4\\.\\n+per\\ tot\\.|Ihid\\.\\ ar\\.\\ 5\\.\\n+ad\\.\\ 2\\.|D\\.\\ Aup,\\ /\\n+Confess\\.\\ c\\.|Prov\\.\\ 19\\.\\n+Osee\\ 2j'\\ 6\\.|Infra\\ tract,\\n+2\\.\\ c\\.\\ 7\\.|Reg\\.\\ 29\\.\\n+Summ\\.\\ Const\\.|D\\.\\ Diadoc\\.\\n+libi\\ supra\\.|Supra\\ tract\\n+1\\.\\ c\\.\\ 15\\.|D\\.\\ Bonaven\\.\\n+uhi\\ supra\\.|Tauler\\.\\ in\\n+iiistit\\.\\ c\\.|D\\.\\ Anselm\\.\\n+tihi\\ supra\\.|D\\.\\ Doi'oth\\.\\n+serm\\.\\ 10\\.|serm\\.\\ 1\\ \\.\\n+de\\ Adventu\\.|D\\.\\ loan\\.\\ dim\\.\\n+c\\.\\ 21,|D\\.\\ Hieronijm\\.\\n+ep\\.\\ 84\\.|\\.\\ 1\\.\\ 1\\.\\ c\\.\\n+\\('Uroti,|Fdlladius\\ de\\n+ahh\\.\\ Moys\\.|Esth\\.\\ 8\\.\\ 4\\.\\ et\\n+se\\(j,|1\\.\\ Parat\\.\\ 29\\.\\n+9,\\ 17\\.|Gen\\.\\ 4,\\ 5\\ 6\\.\\n+et\\ seq\\.|Kasprava\\ T\\.\\ poglavlje\\ 1\\.|Rasprava\\ T\\.\\ poglavlje\\ 1\\.|Rasprava\\ I\\.\\ poglavlje\\ 2\\.|Rasprava\\ 1\\.\\ poglavlje\\ 3\\.|Rasprava\\ I\\.\\ poglavlje\\ 5\\.|Rasprava\\ I\\.\\ poglavlje\\ 6\\.|Rasprava\\ I\\.\\ poglavlje\\ 7\\.|Rasprava\\ 1\\.\\ poglavlje\\ 9\\.|Rasprava\\ TI\\.\\ poglavlje\\ 0,|Rasprava\\ IIL\\ poglavlje\\ 8\\.|Rasprava\\ V\\.\\ poglavlje\\ 1\\.|Rasprava\\ V\\.\\ poglavlje\\ 2\\.|Rasprava\\ V\\.\\ poglavlje\\ i\\.|Rasprava\\ V\\.\\ poglavlje\\ 7\\.|Rasprava\\ VI\\ poglavlji'\\ 7\\.|Rasprava\\ VIL\\ poglavlje\\ 1\\.|D\\.\\ Đoroth\\.\\n+serm\\.\\ 21\\.|Z\\ ZCše\\ S\\ A\\ ‘eka,\\ danaee|Jnfra\\ c\\.\\ 23\\.\\n+et\\ seg\\.|I\\)\\.\\ Hieron\\.\\ ep\\.\\n+27\\.|Diog\\.\\ Laert\\.\\n+in\\ Thal\\.|2\\.\\ Quadrag\\.\\n+serm\\.\\ 1\\.|D\\.\\ Bernard,\\n+uhi\\ supra\\.|D\\.\\ Doroth\\.\\n+doctr\\.\\ 2\\.|5\\.\\ c\\.\\ 3\\.\\n+s\\.\\ Jffnaf,|\\?\\.\\ Cor\\.\\ 4,\\ 7\\.\\n+Cor\\.|D\\.\\ Greff\\.\\ ubi\\n+sttpra\\.|D\\.\\ Doroth\\.\\n+ubi\\ supra\\.|Ibid\\.\\ 12,\\ 1\\.\\ et\\n+seg\\.|D\\.\\ Gregor\\.\\n+Jcom\\.\\ 27\\.|fract\\.\\ 4\\.\\n+c,\\ 10,\\ 11\\.|serm\\.\\ 62\\.\\n+super\\ Cant\\.|D\\.\\ Hieron\\.\\n+11\\.\\ sitp\\.|1\\.\\ Cor\\.\\ 11\\.\\n+24,\\ 26\\.|Rasprava\\ L\\ poglavlje\\ 11\\.|Rasprava\\ L\\ poglavlje\\ 18\\.|Rasprava\\ V\\.\\ poglavlje\\ 6,|In\\ Vita\\ s\\.\\n+Francibci\\.|D\\.\\ Basil\\.\\ ubi\\n+supra\\.|D\\.\\ Bern\\.\\ iihi\\n+supra\\.)$",
    ""
   ],
   [
-   "^(?:Vitae\\ s\\.\\n+Franc\\.\\ Xav\\.|D\\.\\ Greg\\.\\ nhi\\n+sicpra\\.|Psal\\.\\ 9,\\ 16\\.\\n+34,\\ 8\\.|Sev\\.\\ Sulp\\.\\n+dial\\.\\ 1\\.|C\\.\\ 3\\.\\ exam\\.\\n+§\\.\\ S\\.|i\\.p\\.\\ 1\\.\\ 1\\.\\ c\\.\\ 26\\.|Apoc\\.\\ 1,\\ 16\\.\\n+2,\\ 12\\.|Blos\\.\\ ithi\\ sii\\-\\n+pra\\.|D\\.\\ Titom,\\n+opuse\\.\\ 57\\.|Rasprava\\ L\\ poglavlje\\ 4\\.|Rasprava\\ L\\ poglavlje\\ 12,|Moramo\\ govoriti\\ o\\ Bogu\\.|Đ\\.\\ Doroth\\.\\n+serm\\.\\ 1,|In\\ Vita\\ s\\.\\n+Bernardi\\.|D\\.\\ Doroth\\.\\n+doct\\ 11\\.|D\\.\\ Bonav\\.\\ et\\n+Ludov\\.|LS\\.lcfT\\\\af\\ rnačin'\\^H’”|D\\.\\ Bernard,\\n+ep\\.\\ 58\\.|D\\.\\ Bern\\.\\ vhi\\n+supra\\.|4\\.\\ Beg\\.\\ 5,\\n+28,\\ 27\\.|D\\.\\ Aug\\.\\ libi\\n+supra\\.|D\\.\\ Greg\\.\\ ubi\\n+supra\\.|Exod,\\ 15,\\ 1,\\n+et\\ seq\\.|D\\ Doroth\\.\\n+doct\\.\\ 15\\.|3\\.\\ c\\.\\ 35\\.\\ et\\.\\ 38\\.|Psal\\.\\ 14\\.6,\\ 10,\\n+11\\.|M\\.\\ Avila\\ tihi\\n+supra\\.|Plut\\.\\ ep\\.\\n+ad\\ Paciutn|2\\.\\ Beg\\.\\ 9,\\ 7\\.i\\n+9\\.|Rasprava\\ III\\.\\ poglavlje|M\\.\\ Avila\\ lib\\.\\n+epist|D\\.\\ Bernard,\\n+ep\\.\\ 87,|Idem\\ super\\n+Psal\\.\\ 4\\.|In\\ vita\\ D\\.\\n+Antonii\\.|Eccli\\.\\ 30,\\ 24\\.\\n+25\\.|D\\.\\ Franc\\.\\ in\\n+Vita\\.|D\\.\\ Bonav\\.\\n+coU\\.\\ 7\\.|Gospodisrovo\"'’So%°\\ d\\ M|3\\.\\ p\\.\\ q\\.\\ 49\\.\\ ar\\.|1\\)\\.\\ Aug\\.\\ in\\n+Beg\\.|D\\.\\ Basil\\n+Hei/iU\\.\\ j|Infra\\ traci,\\n+c\\.\\ 6\\.|Ahh\\.\\ Nis\\-\\n+gtieron\\.|0\\ čednosti\\ i\\ šutnji\\.|Cetvi\\^ta\\ traspt\\^aVa\\.|In\\ Vita\\ divi\\n+Franc\\.|ilehr\\.\\ 4,\\ 14\\.\\n+16\\.|0\\ žalosti\\ i\\ radosti\\.|Ibid,\\ 25\\.\\ et\\n+seg\\.|Lite\\.\\ 16,\\ 13\\.\\n+U\\.|Fsal\\.\\ 9,2\\^:\\)i\\.30\\.|D,\\ Clim\\.\\ c\\.\\ 2\\.9\\.|Psal\\.\\ 43,\\ 23,\\n+24\\.|p\\.\\ 2\\.\\ 1\\.\\ 7\\.\\ c\\.|1\\.\\ Thess\\.\\n+4,\\ 12\\.|Psal,\\ 118,139,\\n+158\\.|D\\.\\ Aug\\.\\ c\\n+medit\\.|Psal\\.\\ 50,\\ 3\\.\\n+11\\.|IJebr\\.\\ 7,\\ 26\\.\\n+27,|0\\ svetoj\\ Pričesti\\.\\.|3\\.\\ p\\.\\ traci\\.\\ 3\\.|lob\\ 9,\\n+Lpoc\\.\\ 14\\.|0\\ opačini\\ opadanja\\.|Ibid\\.\\ 4,\\ 13\\.\\ 15\\-|1\\.\\ n\\.\\ tract\\.\\ 3\\.|Ibkl\\.\\ 15\\.\\ U\\.\\n+Ib|1\\.\\ p\\.\\ traci\\.\\ 3\\.|1\\.\\ Par\\.\\ 29,\\n+14\\.|Deut,\\ 8,\\ 11\\.\\n+14\\.|D\\.\\ \\(Mm\\.\\ c\\.\\ 25\\.|Psal\\ 118,\\ 49,\\n+50\\.|D\\.\\ Hieron\\.\\n+liic\\.|1\\.\\ Joau\\.\\ đ,\\n+10\\.|D\\.\\ Aug\\.\\ ep\\.\\ 77\\.|1\\.\\ Cor\\.\\ 10,\\n+17\\.|3\\.\\ Ber\\)\\.\\ 19,\\ 8\\.|0\\ poniznosti,\\ 1\\*\\ ‘|0\\ svfetoj\\ Pričesti\\.|1\\.\\ Cor\\.\\ 2,\\ Iđ:\\^|t\\.\\ Cor\\.\\ 10,\\ 31\\.)$",
+   "^(?:1\\.\\ Cor\\.\\ 1\\.\\ 27,\\n+28\\.|Vitae\\ s\\.\\n+Franc\\.\\ Xav\\.|D\\.\\ Greg\\.\\ nhi\\n+sicpra\\.|Psal\\.\\ 9,\\ 16\\.\\n+34,\\ 8\\.|Sev\\.\\ Sulp\\.\\n+dial\\.\\ 1\\.|C\\.\\ 3\\.\\ exam\\.\\n+§\\.\\ S\\.|i\\.p\\.\\ 1\\.\\ 1\\.\\ c\\.\\ 26\\.|Apoc\\.\\ 1,\\ 16\\.\\n+2,\\ 12\\.|Blos\\.\\ ithi\\ sii\\-\\n+pra\\.|D\\.\\ Titom,\\n+opuse\\.\\ 57\\.|Rasprava\\ L\\ poglavlje\\ 4\\.|Rasprava\\ L\\ poglavlje\\ 12,|Moramo\\ govoriti\\ o\\ Bogu\\.|Đ\\.\\ Doroth\\.\\n+serm\\.\\ 1,|In\\ Vita\\ s\\.\\n+Bernardi\\.|D\\.\\ Doroth\\.\\n+doct\\ 11\\.|D\\.\\ Bonav\\.\\ et\\n+Ludov\\.|LS\\.lcfT\\\\af\\ rnačin'\\^H’”|D\\.\\ Bernard,\\n+ep\\.\\ 58\\.|D\\.\\ Bern\\.\\ vhi\\n+supra\\.|4\\.\\ Beg\\.\\ 5,\\n+28,\\ 27\\.|D\\.\\ Aug\\.\\ libi\\n+supra\\.|D\\.\\ Greg\\.\\ ubi\\n+supra\\.|Exod,\\ 15,\\ 1,\\n+et\\ seq\\.|D\\ Doroth\\.\\n+doct\\.\\ 15\\.|3\\.\\ c\\.\\ 35\\.\\ et\\.\\ 38\\.|Psal\\.\\ 14\\.6,\\ 10,\\n+11\\.|M\\.\\ Avila\\ tihi\\n+supra\\.|Plut\\.\\ ep\\.\\n+ad\\ Paciutn|2\\.\\ Beg\\.\\ 9,\\ 7\\.i\\n+9\\.|Rasprava\\ III\\.\\ poglavlje|M\\.\\ Avila\\ lib\\.\\n+epist|D\\.\\ Bernard,\\n+ep\\.\\ 87,|Idem\\ super\\n+Psal\\.\\ 4\\.|In\\ vita\\ D\\.\\n+Antonii\\.|Eccli\\.\\ 30,\\ 24\\.\\n+25\\.|D\\.\\ Franc\\.\\ in\\n+Vita\\.|D\\.\\ Bonav\\.\\n+coU\\.\\ 7\\.|Gospodisrovo\"'’So%°\\ d\\ M|3\\.\\ p\\.\\ q\\.\\ 49\\.\\ ar\\.|1\\)\\.\\ Aug\\.\\ in\\n+Beg\\.|D\\.\\ Basil\\n+Hei/iU\\.\\ j|Infra\\ traci,\\n+c\\.\\ 6\\.|Ahh\\.\\ Nis\\-\\n+gtieron\\.|0\\ čednosti\\ i\\ šutnji\\.|Cetvi\\^ta\\ traspt\\^aVa\\.|In\\ Vita\\ divi\\n+Franc\\.|ilehr\\.\\ 4,\\ 14\\.\\n+16\\.|0\\ žalosti\\ i\\ radosti\\.|Ibid,\\ 25\\.\\ et\\n+seg\\.|Lite\\.\\ 16,\\ 13\\.\\n+U\\.|Fsal\\.\\ 9,2\\^:\\)i\\.30\\.|D,\\ Clim\\.\\ c\\.\\ 2\\.9\\.|Psal\\.\\ 43,\\ 23,\\n+24\\.|p\\.\\ 2\\.\\ 1\\.\\ 7\\.\\ c\\.|1\\.\\ Thess\\.\\n+4,\\ 12\\.|Psal,\\ 118,139,\\n+158\\.|D\\.\\ Aug\\.\\ c\\n+medit\\.|Psal\\.\\ 50,\\ 3\\.\\n+11\\.|IJebr\\.\\ 7,\\ 26\\.\\n+27,|0\\ svetoj\\ Pričesti\\.\\.|3\\.\\ p\\.\\ traci\\.\\ 3\\.|lob\\ 9,\\n+Lpoc\\.\\ 14\\.|0\\ opačini\\ opadanja\\.|Ibid\\.\\ 4,\\ 13\\.\\ 15\\-|1\\.\\ n\\.\\ tract\\.\\ 3\\.|Ibkl\\.\\ 15\\.\\ U\\.\\n+Ib|1\\.\\ p\\.\\ traci\\.\\ 3\\.|1\\.\\ Par\\.\\ 29,\\n+14\\.|Deut,\\ 8,\\ 11\\.\\n+14\\.|D\\.\\ \\(Mm\\.\\ c\\.\\ 25\\.|Psal\\ 118,\\ 49,\\n+50\\.|D\\.\\ Hieron\\.\\n+liic\\.|1\\.\\ Joau\\.\\ đ,\\n+10\\.|D\\.\\ Aug\\.\\ ep\\.\\ 77\\.|1\\.\\ Cor\\.\\ 10,\\n+17\\.|3\\.\\ Ber\\)\\.\\ 19,\\ 8\\.|0\\ poniznosti,\\ 1\\*\\ ‘|0\\ svfetoj\\ Pričesti\\.|f\\ ANTONIUS,\\ Bppus\\.)$",
    ""
   ],
   [
-   "^(?:Hebr\\.\\ 12,\\ 1\\.\\ 2\\.|4\\.\\ Beg\\.\\ 19,\\ 30\\.|q\\.\\ KK\\n+Exod\\.\\n+6,|Psal\\.\\ 29,\\ 7\\.\\ 8\\.|D\\.\\ Aug\\.\\ 1\\.\\ t2\\.|t\\.\\ Thes\\.\\ 5,\\ 10\\.|D,\\ Bonav\\.\\ 1\\.\\ 1\\.|1\\.\\ Cor\\.\\ 15,\\ 10\\.|Luc\\.\\ 1,\\ 52\\.\\ 53\\.|1\\.\\ Cor\\.\\ 15,\\ 54\\.|Gen\\.\\ 22,\\ 1\\.\\ 12\\.|Cass\\.\\ nhi\\n+supra\\.|1\\.\\ Cor\\.\\ 10,\\ 13\\.|Ibid\\.\\ 34,\\ 2\\.\\ 3\\.|D\\.\\ CUm\\.\\ c\\.\\ 26\\.|RaK\\]\\)rav;i\\ V,\\ 3\\-|l\\*rov\\.\\ 25\\ j\\ 20\\.|1\\.\\ Joan\\.\\ 3,\\ 21\\.|2\\.\\ Cor\\.\\ 7,\\^,\\ 10|4\\.\\ Peg\\.\\ 19,\\ 34\\.|0\\ Hvetoj\\ Priceati\\.|4\\.\\ Ephes\\.\\ 5;\\ 2\\.|0\\ svetoj\\ pričesti\\.|0\\ Kvetoj\\ Pričesti\\.|0\\ svetoj\\ Privesti\\.|0\\ svetoj\\ Pričesti\\.|0\\ 8vetoj\\ Pričesti\\.|F\\.\\^al\\.\\ 48,\\ 21\\.|1\\.\\ Beg\\.\\ 6%\\ 12\\.|1\\.\\ loan\\.\\ 5,\\ 3\\.|loh\\ 19,\\ 23\\.\\ 24\\.|5\\.\\ Cor\\.\\ 4,\\ 17\\.|Eci\\ li\\.\\ 19,\\ 26\\.|2\\.\\ Cor\\.\\ 6,\\ 10\\.|Lih\\.\\ 4\\.\\ c\\.\\ 4\\.|1\\.\\ Cor\\.\\ 3j\\ 11\\.|1\\.\\ Cor\\.\\ 10,\\ 4\\.|2\\.\\ Cor\\.\\ 10,\\ 3\\.|Jttditli\\-\\ 0,\\ Id\\-|2\\.\\ Cor\\.\\ 12,\\ 9\\.|Philip\\.\\ 2,6\\.\\ 7\\.|Lib\\.\\ 6\\.\\ c\\.\\ 6\\.|1\\.\\ Cor\\.\\ 1;\\ 25\\.|P\\.Hal\\.\\ 118,\\ 20\\.|2\\.\\ Iteg\\.\\ to,\\ 11|Ex\\ loan\\.\\ 8,\\ 44\\.|1\\.\\ Tim\\.\\ 1,\\ 75\\.|D\\.\\ Greg\\.\\ 1\\.\\ 34|2\\.\\ Cor\\.\\ 12,\\ 7\\.|1\\.\\ Cov\\.\\ U\\ ,19\\.|Jud\\.\\ li,\\ 5\\.\\ 8\\.|Isa\\.\\ \\(\\~\\)0,\\ 4\\.|1\\.\\ Macch,\\ 3,\\ 2\\.|Ibid,\\ 66,\\ 12\\.\\ 13|2\\.\\ Cor\\.\\ 2,\\ 11\\.|1\\.\\ Fetri\\ 5\\.\\ 8\\.|Sitp\\.\\ fraci\\.\\ 3\\.|2\\.\\ Cor\\.\\ 1,\\ 12\\.|1\\.\\ Cor\\.\\ 7,\\ 30\\.|Psal\\.\\ 1\\ 19,\\ 53\\.|1\\.\\ Joan\\.\\ 2,\\ 1\\.|2\\.\\ Reg,\\ 24,\\ 17\\.|l\\^sal\\.\\ 90\\ j\\ 10,|Mcitth\\.\\ 22\\ j\\ 4\\.|D\\.\\ I\\ gnat\\.\\ ep\\.|2\\.\\ Cor\\.\\ 5,\\ 13\\.|Pr\\(\\)i\\\\\\ 23,\\ 20\\.|1\\.\\ 5\\.\\ de\\ Sacr\\.|2,\\ ep\\.fol\\.\\ 187\\.|1\\.\\ Joan\\.\\ 2,\\ 2\\.|4\\.\\ Reg,\\ 3,\\ 13\\.|Prov\\.\\ 16\\ j\\ 32\\.|1\\.\\ Cnr,\\ 9\\^\\ 9S,|Euo\\ Rom\\.\\ 5,\\ 8\\.|D\\.\\ loan\\.\\ Clim\\.|1\\.\\ Fetr\\.\\ 2,11\\.|1\\.\\ Tim\\.\\ 6j\\ 8\\.|2\\.\\ Cor\\.\\ 7,\\ 4\\.|1\\.\\ Tim\\.\\ 5,\\ 2\\.|Seneca\\ ep,\\n+107\\.)$",
+   "^(?:1\\.\\ Cor\\.\\ 2,\\ Iđ:\\^|t\\.\\ Cor\\.\\ 10,\\ 31\\.|Hebr\\.\\ 12,\\ 1\\.\\ 2\\.|4\\.\\ Beg\\.\\ 19,\\ 30\\.|q\\.\\ KK\\n+Exod\\.\\n+6,|Psal\\.\\ 29,\\ 7\\.\\ 8\\.|D\\.\\ Aug\\.\\ 1\\.\\ t2\\.|t\\.\\ Thes\\.\\ 5,\\ 10\\.|D,\\ Bonav\\.\\ 1\\.\\ 1\\.|1\\.\\ Cor\\.\\ 15,\\ 10\\.|Luc\\.\\ 1,\\ 52\\.\\ 53\\.|1\\.\\ Cor\\.\\ 15,\\ 54\\.|Gen\\.\\ 22,\\ 1\\.\\ 12\\.|Cass\\.\\ nhi\\n+supra\\.|1\\.\\ Cor\\.\\ 10,\\ 13\\.|Ibid\\.\\ 34,\\ 2\\.\\ 3\\.|D\\.\\ CUm\\.\\ c\\.\\ 26\\.|RaK\\]\\)rav;i\\ V,\\ 3\\-|l\\*rov\\.\\ 25\\ j\\ 20\\.|1\\.\\ Joan\\.\\ 3,\\ 21\\.|2\\.\\ Cor\\.\\ 7,\\^,\\ 10|4\\.\\ Peg\\.\\ 19,\\ 34\\.|0\\ Hvetoj\\ Priceati\\.|4\\.\\ Ephes\\.\\ 5;\\ 2\\.|0\\ svetoj\\ pričesti\\.|0\\ Kvetoj\\ Pričesti\\.|0\\ svetoj\\ Privesti\\.|0\\ svetoj\\ Pričesti\\.|0\\ 8vetoj\\ Pričesti\\.|Alfonzo\\ Rodriguez\\.|F\\.\\^al\\.\\ 48,\\ 21\\.|1\\.\\ Beg\\.\\ 6%\\ 12\\.|1\\.\\ loan\\.\\ 5,\\ 3\\.|loh\\ 19,\\ 23\\.\\ 24\\.|5\\.\\ Cor\\.\\ 4,\\ 17\\.|Eci\\ li\\.\\ 19,\\ 26\\.|2\\.\\ Cor\\.\\ 6,\\ 10\\.|Lih\\.\\ 4\\.\\ c\\.\\ 4\\.|1\\.\\ Cor\\.\\ 3j\\ 11\\.|1\\.\\ Cor\\.\\ 10,\\ 4\\.|2\\.\\ Cor\\.\\ 10,\\ 3\\.|Jttditli\\-\\ 0,\\ Id\\-|2\\.\\ Cor\\.\\ 12,\\ 9\\.|Philip\\.\\ 2,6\\.\\ 7\\.|Lib\\.\\ 6\\.\\ c\\.\\ 6\\.|1\\.\\ Cor\\.\\ 1;\\ 25\\.|P\\.Hal\\.\\ 118,\\ 20\\.|2\\.\\ Iteg\\.\\ to,\\ 11|Ex\\ loan\\.\\ 8,\\ 44\\.|1\\.\\ Tim\\.\\ 1,\\ 75\\.|D\\.\\ Greg\\.\\ 1\\.\\ 34|2\\.\\ Cor\\.\\ 12,\\ 7\\.|1\\.\\ Cov\\.\\ U\\ ,19\\.|Jud\\.\\ li,\\ 5\\.\\ 8\\.|Isa\\.\\ \\(\\~\\)0,\\ 4\\.|1\\.\\ Macch,\\ 3,\\ 2\\.|Ibid,\\ 66,\\ 12\\.\\ 13|2\\.\\ Cor\\.\\ 2,\\ 11\\.|1\\.\\ Fetri\\ 5\\.\\ 8\\.|Sitp\\.\\ fraci\\.\\ 3\\.|2\\.\\ Cor\\.\\ 1,\\ 12\\.|1\\.\\ Cor\\.\\ 7,\\ 30\\.|Psal\\.\\ 1\\ 19,\\ 53\\.|1\\.\\ Joan\\.\\ 2,\\ 1\\.|2\\.\\ Reg,\\ 24,\\ 17\\.|l\\^sal\\.\\ 90\\ j\\ 10,|Mcitth\\.\\ 22\\ j\\ 4\\.|D\\.\\ I\\ gnat\\.\\ ep\\.|2\\.\\ Cor\\.\\ 5,\\ 13\\.|Pr\\(\\)i\\\\\\ 23,\\ 20\\.|1\\.\\ 5\\.\\ de\\ Sacr\\.|2,\\ ep\\.fol\\.\\ 187\\.|1\\.\\ Joan\\.\\ 2,\\ 2\\.|P\\^Va\\ itaspi’aVa\\.|4\\.\\ Reg,\\ 3,\\ 13\\.|Prov\\.\\ 16\\ j\\ 32\\.|1\\.\\ Cnr,\\ 9\\^\\ 9S,|Euo\\ Rom\\.\\ 5,\\ 8\\.|D\\.\\ loan\\.\\ Clim\\.|1\\.\\ Fetr\\.\\ 2,11\\.)$",
    ""
   ],
   [
-   "^(?:Mcclt\\.\\ 37\\ j\\ 23,|1\\.\\ loan,\\ 4,\\ b\\.|liccli\\.\\ 10,\\ 15\\.|1\\.\\ Cor\\.\\ 2,\\ 4\\.|S\\ b\\ se\\ otkrivati|Isa\\.\\ 40,\\ 29\\.\\ j|1\\.\\ Cor\\.\\ 8,\\ 1\\.|Mnftii,\\ 77\\^\\ ,0\\.|0\\ iionii'\\.nosti\\.|Cicer\\.\\ 2\\.offic\\.|Cassian\\.\\ 1\\.\\ 5\\.|Ezech\\.\\ lii\\.\\ 2\\.|0\\ poniJ\\^\\.noati\\.|1\\.\\ Cor\\.\\ 3,\\ 9\\.|Exod\\.\\ 34\\ y\\ 29\\.|1\\.\\ Cor,\\ 2,\\ 12\\.|hh\\.c\\.\\ 17\\.\\ 18\\.|Sap\\.\\ 7,\\ 1\\ 1\\ \\.|4\\.\\ Reg\\.\\ 4,\\ 0\\.|1\\.\\ Fetri\\ 5,\\ S\\.|2\\.\\ Tim\\.\\ 2j\\ 5\\.|3\\.\\ Beg\\.\\ 6,\\ i\\.|Exod\\.\\ 14,\\ 2\\.9\\.|2,\\ Cor\\.\\ 12;\\ 9\\.|1\\.\\ Beg\\.\\ 2j\\ 6\\.|1\\.\\ Beg\\.\\ 2,\\ 4\\.|MaUh\\.\\ 28,\\ \\.18\\.|\\[Ibid\\.\\ 50,\\ 17\\.|iS!fies£'S£3£\\^Sž\\^|1\\.\\ Tim\\.\\ 2,\\ 4\\.|1\\.\\ Reg\\.\\ 5,\\ 3\\.|Liic\\.\\ 22\\ j\\ 1,9,|Ex\\ D\\.\\ Ilieron\\.|Maith\\.\\ 1\\^,\\ 25,|Seneca\\ ep\\.\\ 65\\.|Matth\\.\\ 16,\\ 24\\.|2\\.\\ Keg\\ 6,\\ 20\\.|Psal\\.\\ 89\\^\\ 10\\.|Ft\\ 00\\.\\ 6,\\ 12\\.|Reg\\.\\ 29\\ Siimm\\.|Eccli\\.\\ 21,\\ 29\\.|Psal\\.\\ 38\\ j\\ 1\\.|Eccli\\.\\ 28j\\ 28\\.|Eccli\\.\\ 38,\\ 26\\.|L\\ Cor\\.\\ 1,\\ 17\\.|\\^U2\\)\\.\\ c\\.\\ 5\\.|Infra\\ cap\\.\\ 38\\.|Psal\\.\\ 138,\\ 16\\.|D,\\ Aurnijit,\\ ep,|Psal\\.\\ 68\\^\\ 21\\.|2\\.\\ Cor\\.l2j\\\\0\\.|Eccli\\.\\ 41,\\ 15\\.|Psal\\.\\ 118\\^\\ U\\.|Matth\\.\\ 12,\\ 34\\.|Matth\\.\\ 25,\\ 21\\.|Eceli\\.\\ 11,\\ 23\\.|Eccli\\.\\ 26,\\ 20\\.|0\\ ni'ipiiatiina\\.|Exođ\\.\\ \\\\3j\\ 17\\.|JĆphes\\.\\ 6,\\ 10\\.|\\}IaWt\\.\\ 4,\\ 11\\.|Psal\\.\\ 90\\.\\ li\\.|D\\.\\ August\\.\\ 1\\.|Gers\\.\\ 3\\.\\ j\\)\\-|Psal\\.\\ 105,\\ 35\\.|Fsal\\.\\ 118,\\ 28\\.|Eccli\\.\\ 21,\\ 15\\.|Psal\\.\\ 117,\\ 15\\.|Psal\\.\\ 118,\\ 22\\.|Matth\\.\\ 11,\\ 19\\.|Ihid\\.\\ 118,\\ 54\\.|S\\.\\ Francis\\.ci\\.|Ax\\)oc\\.\\ 7,\\ 14\\.|Psctl\\.\\ 49,\\ 14\\.|Eceli\\.\\ 20,\\ 19\\.|Ilebr\\.\\ 13,\\ 15\\.|Matth\\.\\ 28,\\ 20\\.|Luc\\.\\ 22\\ y\\ T7\\.|Li\\ fra\\ c\\.\\ 15\\.|Psal\\.\\ 22\\ ,\\ 5\\.)$",
+   "^(?:1\\.\\ Tim\\.\\ 6j\\ 8\\.|2\\.\\ Cor\\.\\ 7,\\ 4\\.|1\\.\\ Tim\\.\\ 5,\\ 2\\.|Seneca\\ ep,\\n+107\\.|Mcclt\\.\\ 37\\ j\\ 23,|1\\.\\ loan,\\ 4,\\ b\\.|liccli\\.\\ 10,\\ 15\\.|1\\.\\ Cor\\.\\ 2,\\ 4\\.|S\\ b\\ se\\ otkrivati|Isa\\.\\ 40,\\ 29\\.\\ j|1\\.\\ Cor\\.\\ 8,\\ 1\\.|Mnftii,\\ 77\\^\\ ,0\\.|0\\ iionii'\\.nosti\\.|Cicer\\.\\ 2\\.offic\\.|Cassian\\.\\ 1\\.\\ 5\\.|Ezech\\.\\ lii\\.\\ 2\\.|0\\ poniJ\\^\\.noati\\.|1\\.\\ Cor\\.\\ 3,\\ 9\\.|Exod\\.\\ 34\\ y\\ 29\\.|1\\.\\ Cor,\\ 2,\\ 12\\.|hh\\.c\\.\\ 17\\.\\ 18\\.|Sap\\.\\ 7,\\ 1\\ 1\\ \\.|4\\.\\ Reg\\.\\ 4,\\ 0\\.|1\\.\\ Fetri\\ 5,\\ S\\.|2\\.\\ Tim\\.\\ 2j\\ 5\\.|3\\.\\ Beg\\.\\ 6,\\ i\\.|Exod\\.\\ 14,\\ 2\\.9\\.|2,\\ Cor\\.\\ 12;\\ 9\\.|1\\.\\ Beg\\.\\ 2j\\ 6\\.|1\\.\\ Beg\\.\\ 2,\\ 4\\.|MaUh\\.\\ 28,\\ \\.18\\.|\\[Ibid\\.\\ 50,\\ 17\\.|iS!fies£'S£3£\\^Sž\\^|1\\.\\ Tim\\.\\ 2,\\ 4\\.|1\\.\\ Reg\\.\\ 5,\\ 3\\.|Liic\\.\\ 22\\ j\\ 1,9,|Ex\\ D\\.\\ Ilieron\\.|Maith\\.\\ 1\\^,\\ 25,|Seneca\\ ep\\.\\ 65\\.|Matth\\.\\ 16,\\ 24\\.|2\\.\\ Keg\\ 6,\\ 20\\.|Psal\\.\\ 89\\^\\ 10\\.|Ft\\ 00\\.\\ 6,\\ 12\\.|Reg\\.\\ 29\\ Siimm\\.|Eccli\\.\\ 21,\\ 29\\.|Psal\\.\\ 38\\ j\\ 1\\.|Eccli\\.\\ 28j\\ 28\\.|Eccli\\.\\ 38,\\ 26\\.|L\\ Cor\\.\\ 1,\\ 17\\.|\\^U2\\)\\.\\ c\\.\\ 5\\.|Infra\\ cap\\.\\ 38\\.|Psal\\.\\ 138,\\ 16\\.|D,\\ Aurnijit,\\ ep,|Psal\\.\\ 68\\^\\ 21\\.|2\\.\\ Cor\\.l2j\\\\0\\.|Eccli\\.\\ 41,\\ 15\\.|Psal\\.\\ 118\\^\\ U\\.|Matth\\.\\ 12,\\ 34\\.|Matth\\.\\ 25,\\ 21\\.|Eceli\\.\\ 11,\\ 23\\.|Eccli\\.\\ 26,\\ 20\\.|0\\ ni'ipiiatiina\\.|Exođ\\.\\ \\\\3j\\ 17\\.|JĆphes\\.\\ 6,\\ 10\\.|\\}IaWt\\.\\ 4,\\ 11\\.|Psal\\.\\ 90\\.\\ li\\.|D\\.\\ August\\.\\ 1\\.|Gers\\.\\ 3\\.\\ j\\)\\-|Psal\\.\\ 105,\\ 35\\.|Fsal\\.\\ 118,\\ 28\\.|Eccli\\.\\ 21,\\ 15\\.|Psal\\.\\ 117,\\ 15\\.|Psal\\.\\ 118,\\ 22\\.|Matth\\.\\ 11,\\ 19\\.|Ihid\\.\\ 118,\\ 54\\.|S\\.\\ Francis\\.ci\\.|Ax\\)oc\\.\\ 7,\\ 14\\.|Psctl\\.\\ 49,\\ 14\\.|Eceli\\.\\ 20,\\ 19\\.|Ilebr\\.\\ 13,\\ 15\\.)$",
    ""
   ],
   [
-   "^(?:PsaJ\\.\\ 115,\\ 12\\.|Ifebr\\.\\ lit,\\ 5\\.|Psal\\.\\ 80,\\ \\\\l\\.|t\\ Cor\\.\\ 11;\\ W\\.|D\\.\\ August,\\ ep\\.|/>\\.\\ Hieron\\.\\ in|Psal\\.\\ 49,\\ 13\\.|D\\.\\ Nil\\.\\ Abb\\.|Prov\\.\\ 29,\\ 21\\.|Colos\\.\\ 3,\\ 11\\.|loan\\.\\ 13,\\ 35\\.|Isa\\.\\ 61\\ f\\ 9\\.|loan\\.\\ 12,\\ 25\\.|Prov\\.\\ 15,\\ 19\\.|2\\.Recj,6,21,\\ 22|Terem\\.\\ 6,\\ 14\\.|l\\^a\\.\\ 10,\\ 27\\.|Exod\\.\\ 15,\\ 23\\.|Psal\\.\\ 119,\\ 5\\.|Psal\\.\\ 38,\\ 13\\.|D\\.\\ AugAn\\ reg\\.|Prov\\.\\ 27,\\ 19\\.|1\\.\\ Cor\\.l3,ll\\.|Psal\\.\\ 37,\\ 15\\.|Psal,\\ 139,\\ 12\\.|Nimi\\.\\ 19,\\ 15\\.|lacob\\.\\ 1,\\ 19\\.|Eceli\\.\\ 7,\\ 15\\.|loan\\.\\ 11,\\ 28\\.|Pj'ov\\.\\ 2h\\ 23\\.|Eccli\\.\\ 5,\\ 17\\.|Eccli\\.\\ 41,\\ 15,|Ledi\\.\\ 19,\\ 10\\.|Liic\\.\\ 24j\\ 32\\.|Matth\\.\\ U,\\ 29\\.|Eccli\\.\\ 3,\\ 20\\.|Lite\\.\\ 17,\\ 10\\.|Eccli\\.\\ 10,\\ 9\\.|Psal\\.\\ 138,\\ 5\\.|0\\ poiiiiinogti\\.|IWli\\.\\ 19,\\ 23\\.|Psal\\.\\ 87,\\ 16\\.|Luc\\.\\ 18,\\ 2/T\\.|Thren\\.\\ 3,\\ 30\\.|Isa\\.\\ \\\\4,\\ 15\\.|0\\ poni/jiiosti\\.|lacob\\.\\ 1,\\ 17\\.|Psal\\.\\ 36,\\ 20\\.|Lite\\.\\ 10,\\ 18\\.|0\\ ponr/\\.nosti\\.|Psal\\.\\ 93,\\ 17\\.|Psal\\.\\ 126,\\ 1\\.|Psal\\.\\ 59,\\ 14\\.|Psal\\.\\ 83,\\ 12\\.|Lite\\.\\ 12,\\ 48\\.|2\\ sa\\.\\ 59,\\ t\\.|Eccli\\.\\ 13,\\ 9\\.|Frov\\.\\ 16,\\ 18\\.|Sar\\.\\ uhi\\ supra|Matth\\.\\ 8,\\ 24\\.|2\\.\\ lim\\.\\ S,n\\.|J'udic\\.\\ 3,\\ 1\\.|2\\.\\ Parat\\.\\ 26,|Deui\\.\\ 32,\\ lb\\.|Psal\\.\\ 82,\\ 17\\.|Psal,\\ 118,\\ 60\\.|Ercli\\.\\ 27,\\ 0\\.|Psal\\.\\ 65,\\ 10\\.|\\(ren\\.\\ 7,\\ 17\\.|U\\ Cor\\.\\ 10,\\ 18|Tlebr\\.\\ 6,\\ 18\\.|Psal\\.\\ 90,\\ 14\\.|MatiK\\ 2C>j\\ 41\\.|Fsal\\.\\ 120,\\ 1\\.|Psal\\.\\ 141,\\ 1\\.|Psal\\.\\ 39,\\ 13\\.|Lile\\.\\ 14j\\ 26\\.|Hebr\\.\\ 12,\\ 15\\.|Psal\\.\\ 31,\\ 11\\.|ibid\\.\\ 104,\\ 3\\.)$",
+   "^(?:Matth\\.\\ 28,\\ 20\\.|Luc\\.\\ 22\\ y\\ T7\\.|Li\\ fra\\ c\\.\\ 15\\.|Psal\\.\\ 22\\ ,\\ 5\\.|PsaJ\\.\\ 115,\\ 12\\.|Ifebr\\.\\ lit,\\ 5\\.|Psal\\.\\ 80,\\ \\\\l\\.|t\\ Cor\\.\\ 11;\\ W\\.|D\\.\\ August,\\ ep\\.|/>\\.\\ Hieron\\.\\ in|Psal\\.\\ 49,\\ 13\\.|D\\.\\ Nil\\.\\ Abb\\.|Prov\\.\\ 29,\\ 21\\.|Colos\\.\\ 3,\\ 11\\.|loan\\.\\ 13,\\ 35\\.|Isa\\.\\ 61\\ f\\ 9\\.|loan\\.\\ 12,\\ 25\\.|Prov\\.\\ 15,\\ 19\\.|2\\.Recj,6,21,\\ 22|Terem\\.\\ 6,\\ 14\\.|l\\^a\\.\\ 10,\\ 27\\.|Exod\\.\\ 15,\\ 23\\.|Psal\\.\\ 119,\\ 5\\.|Psal\\.\\ 38,\\ 13\\.|D\\.\\ AugAn\\ reg\\.|Prov\\.\\ 27,\\ 19\\.|1\\.\\ Cor\\.l3,ll\\.|Psal\\.\\ 37,\\ 15\\.|Psal,\\ 139,\\ 12\\.|Nimi\\.\\ 19,\\ 15\\.|lacob\\.\\ 1,\\ 19\\.|Eceli\\.\\ 7,\\ 15\\.|loan\\.\\ 11,\\ 28\\.|Pj'ov\\.\\ 2h\\ 23\\.|Eccli\\.\\ 5,\\ 17\\.|Eccli\\.\\ 41,\\ 15,|Ledi\\.\\ 19,\\ 10\\.|Liic\\.\\ 24j\\ 32\\.|Matth\\.\\ U,\\ 29\\.|Eccli\\.\\ 3,\\ 20\\.|Lite\\.\\ 17,\\ 10\\.|Eccli\\.\\ 10,\\ 9\\.|Psal\\.\\ 138,\\ 5\\.|0\\ poiiiiinogti\\.|IWli\\.\\ 19,\\ 23\\.|Psal\\.\\ 87,\\ 16\\.|Luc\\.\\ 18,\\ 2/T\\.|Thren\\.\\ 3,\\ 30\\.|Isa\\.\\ \\\\4,\\ 15\\.|0\\ poni/jiiosti\\.|lacob\\.\\ 1,\\ 17\\.|Psal\\.\\ 36,\\ 20\\.|Lite\\.\\ 10,\\ 18\\.|0\\ ponr/\\.nosti\\.|Psal\\.\\ 93,\\ 17\\.|Psal\\.\\ 126,\\ 1\\.|Psal\\.\\ 59,\\ 14\\.|Psal\\.\\ 83,\\ 12\\.|Lite\\.\\ 12,\\ 48\\.|2\\ sa\\.\\ 59,\\ t\\.|Eccli\\.\\ 13,\\ 9\\.|Frov\\.\\ 16,\\ 18\\.|Sar\\.\\ uhi\\ supra|Matth\\.\\ 8,\\ 24\\.|2\\.\\ lim\\.\\ S,n\\.|J'udic\\.\\ 3,\\ 1\\.|2\\.\\ Parat\\.\\ 26,|Deui\\.\\ 32,\\ lb\\.|Psal\\.\\ 82,\\ 17\\.|Psal,\\ 118,\\ 60\\.|Ercli\\.\\ 27,\\ 0\\.|Psal\\.\\ 65,\\ 10\\.|\\(ren\\.\\ 7,\\ 17\\.|U\\ Cor\\.\\ 10,\\ 18|Tlebr\\.\\ 6,\\ 18\\.|Psal\\.\\ 90,\\ 14\\.|MatiK\\ 2C>j\\ 41\\.|Fsal\\.\\ 120,\\ 1\\.|Psal\\.\\ 141,\\ 1\\.|Psal\\.\\ 39,\\ 13\\.)$",
    ""
   ],
   [
-   "^(?:Psal\\.\\ 50,\\ 14\\.|Psal\\.\\ 102,\\ 3\\.|Jacoh\\.\\ 5,\\ 13\\.|Paal\\.\\ '76,\\ 4\\.|Joan\\.\\ 11,\\ 36\\.|Gen\\.\\ 49\\.\\ 10\\.|Matth\\.\\ 11,\\ 3\\.|Psa\\ \\.\\ 79,\\ 3\\.|Joatij\\ 4\\.\\ 10\\.|Hehr\\.\\ 2\\^\\ 11\\.|Joan\\.\\ 17,\\ 24\\.|Psal\\.\\ 83,\\ 10\\.|Joan\\.\\ 14,\\ 13\\.|Lite\\.\\ /\\.\\ 70\\.|D\\.\\ Thoni\\.\\ 2\\.|Lite\\.\\ 19,\\ 41\\.|Cant\\.\\ 5,\\ 10\\ j|Isa\\.\\ 12\\ f\\ 4\\.|Ihid\\.\\ 15,\\ 28\\.|Uic\\.\\ \\.7,\\ S7\\.|Joan\\.\\ 20,\\ 29\\.|Exod\\.\\ 16,\\ 12\\.|Psal\\.\\ 07,\\ 11\\.|Lite\\.\\ 9,\\ \\\\9\\.|Luc\\.\\ 22\\.\\ 19\\.|D\\.\\ Ignat\\.\\ 1\\.|iSitp\\.\\ c\\.\\ 3\\.|Geii\\.\\ 40,\\ 20\\.|llebr\\.\\ 10,\\ 4\\.|Kpkes\\.\\ 5\\.\\ 2\\.|Lite\\.\\ 22,\\ to\\.|I>\\.\\ Basil\\.\\ in|D\\.\\ Basil\\.\\ ubi|D\\.\\ Hieron\\.\\ %n|Too\\.\\ 12,\\ \\(S,|Prav\\.\\ 28,\\ 9\\.|Liic\\.\\ 21,\\ 34,|8!ap\\.\\ 8,\\ 16\\.|Matth\\.\\ 5,\\ 8\\.|Gen\\.\\ 32,\\ 24\\.|Eccl\\.\\ n,\\ 30\\.|lacoh\\.\\ 4j\\ 1\\.|t\\ Gat\\ 5,\\ 16\\.|Ibiđ\\.\\ 9,\\ 20\\.|Psal\\.\\ 10,\\ 6\\.|Eccl\\.\\ 10,\\ 7\\.|Infra\\ c\\.\\ 23\\.|Stip\\.\\ c\\.\\ 5\\.|Psal\\.\\ 32,\\ 2\\.|Matth\\.\\ 11,30\\.|Gen\\.\\ 29,\\ 20\\.|Exodi\\ 15,\\ 18\\.|Psal\\.\\ 83,\\ 8\\.|Prov\\.\\ i,\\ 23\\.|Exod\\.\\ 5,\\ 12\\.|Exod\\.\\ 4,\\ 10\\.|Prov,\\ 25,\\ 28\\.|Prov\\.\\ 22,\\ 1\\.|Frov\\.\\ 25y\\ 23,|Eccle\\.\\ 7j\\ 4\\.|B\\.\\ Basil\\.\\ in|Sap\\.\\ c\\.\\ 10\\.|Ephes\\.\\ 5,\\ 4\\.|Matth\\.\\ 11,29\\.|Psal\\.\\ 9,\\ 39\\.|loan\\.\\ 5,\\ 44\\.|Prov\\.\\ 21,\\ 1\\.|0\\ poni/aiosti\\.|Ex»d\\.\\ 3,\\ 11\\.|Isa\\.\\ đO,\\ 17\\.|Pzech\\.\\ 8,\\ 8\\.|cfn\\ fTovorimo\\.|Matfh\\.\\ 26,36\\.|Psal\\.\\ 50,\\ 9\\.|Infra\\ c\\.\\ 12\\.|Psal\\.\\ 26,\\ 1\\.|Ibid\\.\\ 22,\\ 4\\.|Ibid\\.\\ U,\\ 13\\.|Ibiđ,\\ 10,\\ 14\\.|Prov\\.\\ 11;\\ 2\\.)$",
+   "^(?:Lile\\.\\ 14j\\ 26\\.|Hebr\\.\\ 12,\\ 15\\.|Psal\\.\\ 31,\\ 11\\.|ibid\\.\\ 104,\\ 3\\.|Psal\\.\\ 50,\\ 14\\.|Psal\\.\\ 102,\\ 3\\.|Jacoh\\.\\ 5,\\ 13\\.|Paal\\.\\ '76,\\ 4\\.|Joan\\.\\ 11,\\ 36\\.|Gen\\.\\ 49\\.\\ 10\\.|Matth\\.\\ 11,\\ 3\\.|Psa\\ \\.\\ 79,\\ 3\\.|Joatij\\ 4\\.\\ 10\\.|Hehr\\.\\ 2\\^\\ 11\\.|Joan\\.\\ 17,\\ 24\\.|Psal\\.\\ 83,\\ 10\\.|Joan\\.\\ 14,\\ 13\\.|Lite\\.\\ /\\.\\ 70\\.|D\\.\\ Thoni\\.\\ 2\\.|Lite\\.\\ 19,\\ 41\\.|Cant\\.\\ 5,\\ 10\\ j|Isa\\.\\ 12\\ f\\ 4\\.|Ihid\\.\\ 15,\\ 28\\.|Uic\\.\\ \\.7,\\ S7\\.|Joan\\.\\ 20,\\ 29\\.|Exod\\.\\ 16,\\ 12\\.|Psal\\.\\ 07,\\ 11\\.|Lite\\.\\ 9,\\ \\\\9\\.|Luc\\.\\ 22\\.\\ 19\\.|D\\.\\ Ignat\\.\\ 1\\.|iSitp\\.\\ c\\.\\ 3\\.|Geii\\.\\ 40,\\ 20\\.|llebr\\.\\ 10,\\ 4\\.|Kpkes\\.\\ 5\\.\\ 2\\.|Lite\\.\\ 22,\\ to\\.|I>\\.\\ Basil\\.\\ in|D\\.\\ Basil\\.\\ ubi|D\\.\\ Hieron\\.\\ %n|VJERNI\\ ROBOVI\\.|Too\\.\\ 12,\\ \\(S,|Prav\\.\\ 28,\\ 9\\.|Liic\\.\\ 21,\\ 34,|8!ap\\.\\ 8,\\ 16\\.|Matth\\.\\ 5,\\ 8\\.|Gen\\.\\ 32,\\ 24\\.|Eccl\\.\\ n,\\ 30\\.|lacoh\\.\\ 4j\\ 1\\.|t\\ Gat\\ 5,\\ 16\\.|Ibiđ\\.\\ 9,\\ 20\\.|Psal\\.\\ 10,\\ 6\\.|Eccl\\.\\ 10,\\ 7\\.|Infra\\ c\\.\\ 23\\.|Stip\\.\\ c\\.\\ 5\\.|Psal\\.\\ 32,\\ 2\\.|Matth\\.\\ 11,30\\.|Gen\\.\\ 29,\\ 20\\.|Exodi\\ 15,\\ 18\\.|Psal\\.\\ 83,\\ 8\\.|Prov\\.\\ i,\\ 23\\.|Exod\\.\\ 5,\\ 12\\.|Exod\\.\\ 4,\\ 10\\.|Prov,\\ 25,\\ 28\\.|Prov\\.\\ 22,\\ 1\\.|Frov\\.\\ 25y\\ 23,|Eccle\\.\\ 7j\\ 4\\.|B\\.\\ Basil\\.\\ in|Sap\\.\\ c\\.\\ 10\\.|Ephes\\.\\ 5,\\ 4\\.|Matth\\.\\ 11,29\\.|Psal\\.\\ 9,\\ 39\\.|loan\\.\\ 5,\\ 44\\.|Prov\\.\\ 21,\\ 1\\.|0\\ poni/aiosti\\.|Ex»d\\.\\ 3,\\ 11\\.|Isa\\.\\ đO,\\ 17\\.|Pzech\\.\\ 8,\\ 8\\.|cfn\\ fTovorimo\\.|Matfh\\.\\ 26,36\\.|Psal\\.\\ 50,\\ 9\\.|Infra\\ c\\.\\ 12\\.)$",
    ""
   ],
   [
-   "^(?:Eom\\.\\ 2\\.\\ 13\\.|3lo\\ °o\"\\ \"s\\^ac|Prov\\.\\ 27,\\ 2\\.|Malih\\.\\ 6,\\ 1\\.|loan\\.\\ S,\\ 50\\.|Apoc\\.\\ 4,\\ 11\\.|rhil\\.\\ 2,\\ 13\\.|loan\\.\\ 15,\\ 6\\.|Ezech\\.\\ 28,17\\.|Luc\\.\\ 17,\\ 10\\.|0\\ pom/\\.nosti\\.|Gen\\.\\ 48,\\ 14\\.|Luc\\.\\ 18;\\ 14\\.|Pscd\\.\\ 41,\\ 8\\.|Apoc\\.\\ 3,\\ 17\\.|Infra\\ c\\.\\ 37\\.|lsa\\.\\ 40,\\ 31\\.|Ibid\\.\\ 8,\\ li\\.|Prop\\.\\ 11,\\ 2\\.|Psal\\.\\ 18,\\ 8\\.|BccU\\.\\ 25;\\ 4\\.|Luc\\.\\ 15;\\ 14\\.|Fsal\\.\\ 50,\\ 1\\.|Matth\\.\\ 26,\\ 43|Fsal\\.\\ 119,\\ 71|Luc\\.\\ 17,\\ \\\\0,|Psal\\.\\ 75,\\ 3\\.|Fsal\\.\\ 50,\\ 7\\.|Matth\\.\\ 4,\\ 1\\.|Luc\\.\\ ti,\\ 26\\.|Deut\\.\\ lo,\\ o\\.|1\\.\\ Thes\\.\\ 5\\.|Psal\\.\\ 26,\\ 9\\.|Act\\.\\ 14,\\ 21\\.|Apoc\\.\\ 7,\\ 14\\.|Cant\\.\\ 5,\\ 10\\.|Brov\\.\\ 23,\\ 4\\.|Gen\\.\\ 40,\\ 23\\.|Luc\\.\\ 24,\\ 29\\.|Judic\\.\\ 3y\\ 4\\.|Prov\\.\\ 17,\\ 3\\.|Exod\\.\\ 1,\\ 12\\.|Act\\.\\ 7\\.\\ 55\\.|Jacob\\.\\ 4f\\ 7\\.|Hahac\\.\\ 2y\\ 3\\.|Job\\.\\ 13f\\ 15\\.|Pcdi\\.\\ 2,\\ 11\\.|Prov\\.\\ 1,\\ 17\\.|0\\ napa»stinia\\.|Luc\\.\\ 22j\\ 28\\.|C\\.\\ 4\\.\\ exam\\.|Cap\\.\\ praeced\\.|Act,\\ 22\\.\\ IS\\.|Prat\\.\\ špirit\\.|Luc\\.\\ 12,\\ 14\\.|Ibid\\.\\ 10,\\ 3\\.|Matth\\.\\ 6,\\ 17,|Lev\\.\\ lOj\\ 19\\.|Pror\\.\\ 15,\\ 13,|Psal,\\ 129,\\ 2\\.|Epkes\\.\\ 2j\\ 4\\.|Matth\\.\\ 6,\\ G\\.|Joan\\.\\ 3,\\ 16\\.|IhiiL\\ 45,\\ 18\\.|Hehr\\.\\ 9,\\ 24\\.|Gen\\.\\ 50,\\ 15\\.|Taic\\.\\ 2,\\ 10\\.|Cant\\.\\ 5j\\ 14\\.|Ephes\\.\\ 2j\\ 4\\.|Jacoh\\.\\ Ij\\ 4\\.|Lae\\.\\ 17,\\ 17\\.|Psal\\.\\ 59,\\ 6\\.|Ezech\\.\\ 18,\\ 23|lsa\\.\\ 28;\\ 21\\.|Psal\\.\\ 45,\\ 9\\.|Joan\\.\\ 13,\\ 1\\.|Exod\\.\\ 16j\\ 18,|Dent\\.\\ 4j\\ 24\\.|Joh\\.\\ 20,\\ 11\\.|Joan\\.\\ 11,\\ M\\.)$",
+   "^(?:Psal\\.\\ 26,\\ 1\\.|Ibid\\.\\ 22,\\ 4\\.|Ibid\\.\\ U,\\ 13\\.|Ibiđ,\\ 10,\\ 14\\.|Prov\\.\\ 11;\\ 2\\.|Eom\\.\\ 2\\.\\ 13\\.|3lo\\ °o\"\\ \"s\\^ac|Prov\\.\\ 27,\\ 2\\.|Malih\\.\\ 6,\\ 1\\.|loan\\.\\ S,\\ 50\\.|Apoc\\.\\ 4,\\ 11\\.|rhil\\.\\ 2,\\ 13\\.|loan\\.\\ 15,\\ 6\\.|Ezech\\.\\ 28,17\\.|Luc\\.\\ 17,\\ 10\\.|0\\ pom/\\.nosti\\.|Gen\\.\\ 48,\\ 14\\.|Luc\\.\\ 18;\\ 14\\.|Pscd\\.\\ 41,\\ 8\\.|Apoc\\.\\ 3,\\ 17\\.|Infra\\ c\\.\\ 37\\.|lsa\\.\\ 40,\\ 31\\.|Ibid\\.\\ 8,\\ li\\.|Prop\\.\\ 11,\\ 2\\.|Psal\\.\\ 18,\\ 8\\.|BccU\\.\\ 25;\\ 4\\.|Luc\\.\\ 15;\\ 14\\.|Fsal\\.\\ 50,\\ 1\\.|Matth\\.\\ 26,\\ 43|Fsal\\.\\ 119,\\ 71|Luc\\.\\ 17,\\ \\\\0,|Psal\\.\\ 75,\\ 3\\.|Fsal\\.\\ 50,\\ 7\\.|Matth\\.\\ 4,\\ 1\\.|Luc\\.\\ ti,\\ 26\\.|Deut\\.\\ lo,\\ o\\.|1\\.\\ Thes\\.\\ 5\\.|Psal\\.\\ 26,\\ 9\\.|Act\\.\\ 14,\\ 21\\.|Apoc\\.\\ 7,\\ 14\\.|Cant\\.\\ 5,\\ 10\\.|Brov\\.\\ 23,\\ 4\\.|Gen\\.\\ 40,\\ 23\\.|Luc\\.\\ 24,\\ 29\\.|Judic\\.\\ 3y\\ 4\\.|Prov\\.\\ 17,\\ 3\\.|Exod\\.\\ 1,\\ 12\\.|Act\\.\\ 7\\.\\ 55\\.|Jacob\\.\\ 4f\\ 7\\.|Hahac\\.\\ 2y\\ 3\\.|Job\\.\\ 13f\\ 15\\.|Pcdi\\.\\ 2,\\ 11\\.|Prov\\.\\ 1,\\ 17\\.|0\\ napa»stinia\\.|Luc\\.\\ 22j\\ 28\\.|C\\.\\ 4\\.\\ exam\\.|Cap\\.\\ praeced\\.|Act,\\ 22\\.\\ IS\\.|Prat\\.\\ špirit\\.|Luc\\.\\ 12,\\ 14\\.|Ibid\\.\\ 10,\\ 3\\.|Matth\\.\\ 6,\\ 17,|Lev\\.\\ lOj\\ 19\\.|Pror\\.\\ 15,\\ 13,|Psal,\\ 129,\\ 2\\.|Epkes\\.\\ 2j\\ 4\\.|Matth\\.\\ 6,\\ G\\.|Joan\\.\\ 3,\\ 16\\.|IhiiL\\ 45,\\ 18\\.|Hehr\\.\\ 9,\\ 24\\.|Gen\\.\\ 50,\\ 15\\.|Taic\\.\\ 2,\\ 10\\.|Cant\\.\\ 5j\\ 14\\.|Ephes\\.\\ 2j\\ 4\\.|Jacoh\\.\\ Ij\\ 4\\.|Lae\\.\\ 17,\\ 17\\.|Psal\\.\\ 59,\\ 6\\.|Ezech\\.\\ 18,\\ 23|lsa\\.\\ 28;\\ 21\\.|Psal\\.\\ 45,\\ 9\\.)$",
    ""
   ],
   [
-   "^(?:Joan\\.\\ 6,\\ 56\\.|Fsal\\.\\ 22,\\ 5\\.|Luc\\.\\ 24,\\ 35\\.|Sap\\.\\ 10,\\ 20\\.|Cant\\.\\ 2j\\ 14:,|Job\\.\\ 31,\\ 31\\.|D\\.\\ Basil\\.\\ in|D\\.\\ Bonav\\.\\ in|D\\.\\ August,\\ de|D\\.\\ August,\\ in|D\\.\\ Batil\\.\\ in|Đ\\.\\ Basil\\.\\ in|Luc\\.\\ 6,\\ 46\\.|Isa\\.\\ 2Sy\\ 9\\.|Frov,\\ 8,\\ 31\\.|0\\ mi\\-tvenju\\.|L\\ Cor\\.\\ 3f\\ 1|Rom\\.\\ 7,\\ 19\\.|Sap\\.\\ 9,\\ 15\\.|Gen\\.\\ 39,\\ 7\\.|\\^■oloss\\.\\ 9\\.|Phil\\.\\ 2,\\ 4\\.|0\\ iiirtvenju\\.|Rom\\.\\ 9j\\ 21\\.|Supra\\ c\\.\\ 2\\.|1\\.\\ Cor\\.\\ 9\\.|Bom\\.\\ 7,\\ 23\\.|Rom\\.\\ 7,\\ 18\\.|Gal\\.\\ 2,\\ 20\\.|Pom\\.\\ 8,\\ 35\\.|Rom\\.\\ 8,\\ IS\\.|Psal,\\ 54,\\ 8\\.|nutr\\.\\ c\\.\\ 2,|Gen\\.\\ 49,\\ 4\\.|D\\.\\ Hierongm\\.|Fsal\\ 140,\\ 3\\.|Eccle\\.\\ 3,\\ 7,|Num\\.\\ lly\\ 4\\.|Luc\\.\\ 1,\\ 4C\\.|Midi\\.\\ 7,\\ 9\\.|Isa\\.\\ KK\\ 15\\.|Job\\.\\ 7,\\ 20\\.|mor\\.\\ e\\.\\ 5\\.|Dan\\.\\ 9j\\ 18\\.|lUd\\.\\ 9,\\ 30\\.|Proo,\\ 25,\\ 6\\.|Isa,\\ 38,\\ 17\\.|Joh\\.\\ 4,\\ 14\\.|Sup,\\ c\\.\\ 16\\.|loan\\.\\ 5,\\ 6\\.|Luc\\.\\ 1,\\ 49\\.|Sap\\.\\ 8,\\ 21\\.|FUl\\.\\ 4,\\ 13\\.|0\\ ponizDoati\\.|Jsa\\.\\ 66,\\ 2\\.|Fsal\\ 89,\\ 11\\.|0\\ ponijsnoriti|Fsal\\ 17,\\ 34\\.|Bom\\.\\ 8,\\ 17\\.|Dan\\.\\ 4,\\ 51\\.|Zach\\.\\ 18,\\ 9,|Tsa\\.\\ 1,\\ 25\\.|Joh\\.\\ 4,\\ 11\\.|Psal\\ 30,\\ 16\\.|Psal,\\ 56,\\ 2\\.|Dan\\.\\ 3,\\ 40\\.|Lm\\.\\ 38,\\ 15\\.|Bom\\.\\ L5y\\ 1\\.|Fcdi\\.\\ 8\\ 22\\.|Ibid\\.\\ 6,\\ 6\\.|Luc\\.\\ 2,\\ 44\\.|Cant\\.\\ 5,\\ 3\\.|Luc\\.\\ 9,\\ 68\\.|Luc\\.\\ 2,\\ 49\\.|Jvan\\.\\ 2,\\ 4\\.|Hebr\\.\\ 7,\\ 3\\.|Phil\\.\\ 4,\\ 4\\.|Sup\\.\\ c\\.\\ 1\\.|Gal\\.\\ 5,\\ 12\\.|Sap\\.\\ 10,\\ 2\\.)$",
+   "^(?:Joan\\.\\ 13,\\ 1\\.|Exod\\.\\ 16j\\ 18,|Dent\\.\\ 4j\\ 24\\.|Joh\\.\\ 20,\\ 11\\.|Joan\\.\\ 11,\\ M\\.|Joan\\.\\ 6,\\ 56\\.|Fsal\\.\\ 22,\\ 5\\.|Luc\\.\\ 24,\\ 35\\.|Sap\\.\\ 10,\\ 20\\.|Cant\\.\\ 2j\\ 14:,|Job\\.\\ 31,\\ 31\\.|D\\.\\ Basil\\.\\ in|D\\.\\ Bonav\\.\\ in|D\\.\\ August,\\ de|D\\.\\ August,\\ in|D\\.\\ Batil\\.\\ in|Đ\\.\\ Basil\\.\\ in|Luc\\.\\ 6,\\ 46\\.|Isa\\.\\ 2Sy\\ 9\\.|Frov,\\ 8,\\ 31\\.|0\\ mi\\-tvenju\\.|L\\ Cor\\.\\ 3f\\ 1|Rom\\.\\ 7,\\ 19\\.|Sap\\.\\ 9,\\ 15\\.|Gen\\.\\ 39,\\ 7\\.|\\^■oloss\\.\\ 9\\.|Phil\\.\\ 2,\\ 4\\.|0\\ iiirtvenju\\.|Rom\\.\\ 9j\\ 21\\.|Supra\\ c\\.\\ 2\\.|1\\.\\ Cor\\.\\ 9\\.|Bom\\.\\ 7,\\ 23\\.|Rom\\.\\ 7,\\ 18\\.|Gal\\.\\ 2,\\ 20\\.|Pom\\.\\ 8,\\ 35\\.|Rom\\.\\ 8,\\ IS\\.|Psal,\\ 54,\\ 8\\.|nutr\\.\\ c\\.\\ 2,|Gen\\.\\ 49,\\ 4\\.|D\\.\\ Hierongm\\.|Fsal\\ 140,\\ 3\\.|Eccle\\.\\ 3,\\ 7,|Num\\.\\ lly\\ 4\\.|Luc\\.\\ 1,\\ 4C\\.|Midi\\.\\ 7,\\ 9\\.|Isa\\.\\ KK\\ 15\\.|Job\\.\\ 7,\\ 20\\.|mor\\.\\ e\\.\\ 5\\.|Dan\\.\\ 9j\\ 18\\.|lUd\\.\\ 9,\\ 30\\.|Proo,\\ 25,\\ 6\\.|Isa,\\ 38,\\ 17\\.|Joh\\.\\ 4,\\ 14\\.|Sup,\\ c\\.\\ 16\\.|loan\\.\\ 5,\\ 6\\.|Luc\\.\\ 1,\\ 49\\.|Sap\\.\\ 8,\\ 21\\.|FUl\\.\\ 4,\\ 13\\.|0\\ ponizDoati\\.|Jsa\\.\\ 66,\\ 2\\.|Fsal\\ 89,\\ 11\\.|0\\ ponijsnoriti|Fsal\\ 17,\\ 34\\.|Bom\\.\\ 8,\\ 17\\.|Dan\\.\\ 4,\\ 51\\.|Zach\\.\\ 18,\\ 9,|Tsa\\.\\ 1,\\ 25\\.|Joh\\.\\ 4,\\ 11\\.|Psal\\ 30,\\ 16\\.|Psal,\\ 56,\\ 2\\.|Dan\\.\\ 3,\\ 40\\.|Lm\\.\\ 38,\\ 15\\.|Bom\\.\\ L5y\\ 1\\.|Fcdi\\.\\ 8\\ 22\\.|Ibid\\.\\ 6,\\ 6\\.|Luc\\.\\ 2,\\ 44\\.|Cant\\.\\ 5,\\ 3\\.|Luc\\.\\ 9,\\ 68\\.|Luc\\.\\ 2,\\ 49\\.|Jvan\\.\\ 2,\\ 4\\.)$",
    ""
   ],
   [
-   "^(?:Cant\\.\\ 8,\\ 1\\.|Psal\\.\\ S,\\ 4\\.|Luc\\.\\ 1,\\ 51\\.|Rom\\.\\ 5,\\ 15\\.|Rom\\.\\ 8,\\ 32\\.|Isn\\.\\ 45,\\ 4\\.|Joan\\.\\ 14\\ 2\\.|2\\.\\ Beg\\.\\ 18,|Jon\\.\\ 1,\\ 12\\.|Psal\\ 144,\\ 9\\.|Isa\\.\\ 1,\\ 24\\.|Isa\\.\\ 66,\\ 8\\.|Estk\\.\\ 1,\\ 4\\.|Dcut\\.\\ 4,\\ X\\.|D\\.\\ Atubroif\\.|Eom\\.\\ 4,\\ 18\\.|Ast\\.\\ 2,\\ 42\\.|Ibid,\\ 1,\\ 43\\.|Cant\\.\\ 3,\\ 4\\.|Psal\\.\\ 83,\\ 3,|Josne\\ 3,\\ 16\\.|Gal\\.\\ 6,\\ 14\\.|liom\\.\\ 6,\\ 9\\.|De\\ Basil\\.\\ in|0\\ poniznosti\\.|0\\ poniznosti\\-|I\\)\\.\\ Bernard,|D\\.\\ Bernard\\.,|D\\ poniznosti\\.|D\\.\\ Bonavent\\.|Matth\\.\\ 6,\\ 6|ha,\\ 51,\\ 21\\.|Osee\\ Vy\\ 10\\.|0\\ mi’tvenju\\.|Psal\\.\\ 15,\\ 2|Gen\\.\\ 4,\\ 7\\.|0\\ nirtvenju\\.|0\\ invtveniu\\.|0\\ mrt\\^enju\\.|Rom\\.\\ 7,\\ 23,|Luc,\\ 9,\\ 23\\.|Oseas\\ U,\\ 4\\.|Gal\\.\\ 6,\\ U\\.|Osee\\ 2,\\ 14\\.|ler\\.\\ 1,\\ 6\\.|Tit\\.\\ 2,\\ 7\\.|!\\.\\ 10\\.\\ i't|Osee\\ 9j\\ 14\\.|Gal\\.\\ 6,\\ 2\\.|Joh\\ 33,\\ 27\\.|Rom\\.\\ 8j\\ 3\\.|Fsal\\.\\ Ij\\ 1’|D\\.\\ Bernard\\.|Gen\\.\\ 8j\\ 5\\.|Isa,\\ 32,\\ 6\\.|Lite,\\ Mj\\ 8\\.|/W\\.\\ 0,\\ 38\\.|Luc\\.\\ h\\ 46\\.|Osee\\ 13,\\ 9\\.|FsaL\\ 15,\\ 8\\.|Matth\\.\\ 3,\\ 0|Gal\\.\\ 6j\\ 1\\.|Job\\.\\ 9,\\ 3\\.|0\\ ponmiosti\\.|Eccli\\.\\ 2j\\ L|Jacob\\.\\ 4,\\ L|Sap\\.\\ 3,\\ 5\\.|Isa\\.\\ U,\\ 2\\.|Osee\\ 11;\\ 3\\.|Sup\\.\\ traci\\.|Lm\\.\\ 4j\\ 24\\.|Deut\\ 33,\\ 0\\.|Joh\\ 40,\\ 16\\.|l>\\.\\ August\\.|Isa\\ 40,\\ 31\\.|Joh\\ r>,\\ 23\\.|Gen\\.\\ 8,\\ 9\\.|Col\\.\\ 2,\\ 3\\.|I,\\ 2\\.\\ Luc\\.|Isa\\.\\ 6j\\ 6\\.)$",
+   "^(?:Hebr\\.\\ 7,\\ 3\\.|Phil\\.\\ 4,\\ 4\\.|Sup\\.\\ c\\.\\ 1\\.|Gal\\.\\ 5,\\ 12\\.|Sap\\.\\ 10,\\ 2\\.|Cant\\.\\ 8,\\ 1\\.|Psal\\.\\ S,\\ 4\\.|Luc\\.\\ 1,\\ 51\\.|Rom\\.\\ 5,\\ 15\\.|Rom\\.\\ 8,\\ 32\\.|Isn\\.\\ 45,\\ 4\\.|Joan\\.\\ 14\\ 2\\.|2\\.\\ Beg\\.\\ 18,|Jon\\.\\ 1,\\ 12\\.|Psal\\ 144,\\ 9\\.|Isa\\.\\ 1,\\ 24\\.|Isa\\.\\ 66,\\ 8\\.|Estk\\.\\ 1,\\ 4\\.|Dcut\\.\\ 4,\\ X\\.|D\\.\\ Atubroif\\.|Eom\\.\\ 4,\\ 18\\.|Ast\\.\\ 2,\\ 42\\.|Ibid,\\ 1,\\ 43\\.|Cant\\.\\ 3,\\ 4\\.|Psal\\.\\ 83,\\ 3,|Josne\\ 3,\\ 16\\.|Gal\\.\\ 6,\\ 14\\.|liom\\.\\ 6,\\ 9\\.|De\\ Basil\\.\\ in|0\\ poniznosti\\.|0\\ poniznosti\\-|I\\)\\.\\ Bernard,|D\\.\\ Bernard\\.,|D\\ poniznosti\\.|D\\.\\ Bonavent\\.|No\\.\\ 14\\.39\\.|0\\ mrtvciiju\\.|Matth\\.\\ 6,\\ 6|ha,\\ 51,\\ 21\\.|Osee\\ Vy\\ 10\\.|0\\ mi’tvenju\\.|Psal\\.\\ 15,\\ 2|Gen\\.\\ 4,\\ 7\\.|0\\ nirtvenju\\.|0\\ invtveniu\\.|0\\ mrt\\^enju\\.|Rom\\.\\ 7,\\ 23,|Luc,\\ 9,\\ 23\\.|Oseas\\ U,\\ 4\\.|Gal\\.\\ 6,\\ U\\.|Osee\\ 2,\\ 14\\.|ler\\.\\ 1,\\ 6\\.|Tit\\.\\ 2,\\ 7\\.|!\\.\\ 10\\.\\ i't|Osee\\ 9j\\ 14\\.|Gal\\.\\ 6,\\ 2\\.|Joh\\ 33,\\ 27\\.|Rom\\.\\ 8j\\ 3\\.|Fsal\\.\\ Ij\\ 1’|D\\.\\ Bernard\\.|Gen\\.\\ 8j\\ 5\\.|Isa,\\ 32,\\ 6\\.|Lite,\\ Mj\\ 8\\.|/W\\.\\ 0,\\ 38\\.|Luc\\.\\ h\\ 46\\.|Osee\\ 13,\\ 9\\.|FsaL\\ 15,\\ 8\\.|Matth\\.\\ 3,\\ 0|Gal\\.\\ 6j\\ 1\\.|Job\\.\\ 9,\\ 3\\.|0\\ ponmiosti\\.|Eccli\\.\\ 2j\\ L|Jacob\\.\\ 4,\\ L|Sap\\.\\ 3,\\ 5\\.|Isa\\.\\ U,\\ 2\\.|Osee\\ 11;\\ 3\\.|Sup\\.\\ traci\\.|Lm\\.\\ 4j\\ 24\\.|Deut\\ 33,\\ 0\\.|Joh\\ 40,\\ 16\\.)$",
    ""
   ],
   [
-   "^(?:Pefr\\.\\ Clun\\.|J9\\.\\ August\\.|Supra\\ tract\\.|Joan,\\ 4,\\ 0\\.|lsa\\.\\ 1,\\ 9\\.|0\\ napastima\\.|D\\.\\ Aiujust\\.|PD\\.\\ Bernard,|Fsal\\ 75,\\ 3,|ha,\\ 32,\\ 17,|0\\ mrtvenju\\.|0\\ mrtvenja\\.|loh\\ 6,\\ 16\\.|0\\ mrtveBju\\.|0\\ opadanju\\.|joh\\ 7,\\ rr\\.|Joh\\ 17,\\ U\\.|Act\\.\\ 5;\\ 4t|D\\.\\ August\\.|Mattli\\.\\ 11;|Gal\\ 5;\\ 22\\.|0\\ napastimiu|D\\.\\ Gregor\\.|Ibib\\.\\ \\\\6\\.|Zoan\\.\\ 15\\ j|7\\.\\ c\\.\\ 6\\.|D\\.\\ Ambros\\.|Li\\ Vita\\ s\\.|O\\ mrtvenju\\.|D\\.\\ Bernard,|P\\.\\ Bernard,|Đ\\.\\ Bernard,|D\\.\\ Bonav\\.|0\\ išutnji\\.|š\\ i/I\\ M\\ H|serm\\.\\ 30\\.|Đ\\.\\ Basil\\.|1\\ de\\ nat\\.|Eccli\\.\\ 24,|9\\^\\ 2\\-'S\\.|Ibid\\.\\ 18\\.|loan\\.\\ 16\\.|Job\\ 7,\\ 1\\.|Ibid\\.\\ 21\\.|Ihiđ\\.\\ 60\\.|Matih\\.\\ 8\\.|6\\.\\ 8,\\ 9\\.|D\\.\\ TJiom\\.|10\\.\\ ad\\ 3,|De\\ Bernard,|0\\ napastima|Sap\\.\\ 19\\.|Ibid\\.\\ 4\\.|0\\ šutnji\\.|Ibid\\.\\ 6\\.|Ihid\\.\\ 7\\.|loan\\.\\ 4\\.|fol\\.\\ 71\\.|Prov\\.\\ J5,|D\\.\\ Ambr\\.|EpJies\\.\\ :|D\\.\\ Joan\\.|Hierarcli\\.|Hehr\\.\\ 7\\.|Isa\\.\\ 4\\.|Jhid\\ IS\\.|0\\ vsutnji|7,\\ \\.36\\.|Joan,\\ 2\\.|PsaL\\ lOS,|rsni\\ 130,|1\\.\\ Joan,|V\\ ;\\.\\.y,|Psal\\ J47,|Gen\\.\\ G\\.|Dan\\.\\ 4\\.|im\\.\\ 3\\.|In\\ Reg\\.|13,\\ 14\\.|Xaverii\\.)$",
+   "^(?:l>\\.\\ August\\.|Isa\\ 40,\\ 31\\.|Joh\\ r>,\\ 23\\.|Gen\\.\\ 8,\\ 9\\.|Col\\.\\ 2,\\ 3\\.|I,\\ 2\\.\\ Luc\\.|Isa\\.\\ 6j\\ 6\\.|Pefr\\.\\ Clun\\.|J9\\.\\ August\\.|Supra\\ tract\\.|Joan,\\ 4,\\ 0\\.|lsa\\.\\ 1,\\ 9\\.|0\\ napastima\\.|D\\.\\ Aiujust\\.|PD\\.\\ Bernard,|Fsal\\ 75,\\ 3,|ha,\\ 32,\\ 17,|0\\ mrtvenju\\.|0\\ mrtvenja\\.|loh\\ 6,\\ 16\\.|0\\ mrtveBju\\.|0\\ opadanju\\.|joh\\ 7,\\ rr\\.|Joh\\ 17,\\ U\\.|Act\\.\\ 5;\\ 4t|D\\.\\ August\\.|Mattli\\.\\ 11;|Gal\\ 5;\\ 22\\.|0\\ napastimiu|D\\.\\ Gregor\\.|Ibib\\.\\ \\\\6\\.|Zoan\\.\\ 15\\ j|7\\.\\ c\\.\\ 6\\.|D\\.\\ Ambros\\.|Li\\ Vita\\ s\\.|O\\ mrtvenju\\.|D\\.\\ Bernard,|P\\.\\ Bernard,|Đ\\.\\ Bernard,|D\\.\\ Bonav\\.|0\\ išutnji\\.|š\\ i/I\\ M\\ H|serm\\.\\ 30\\.|Đ\\.\\ Basil\\.|1\\ de\\ nat\\.|Eccli\\.\\ 24,|9\\^\\ 2\\-'S\\.|Ibid\\.\\ 18\\.|loan\\.\\ 16\\.|Job\\ 7,\\ 1\\.|Ibid\\.\\ 21\\.|Ihiđ\\.\\ 60\\.|Matih\\.\\ 8\\.|6\\.\\ 8,\\ 9\\.|D\\.\\ TJiom\\.|10\\.\\ ad\\ 3,|De\\ Bernard,|0\\ napastima|L\\.\\ t\\ S\\.|Sap\\.\\ 19\\.|Ibid\\.\\ 4\\.|0\\ šutnji\\.|Ibid\\.\\ 6\\.|Ihid\\.\\ 7\\.|loan\\.\\ 4\\.|fol\\.\\ 71\\.|Prov\\.\\ J5,|D\\.\\ Ambr\\.|EpJies\\.\\ :|D\\.\\ Joan\\.|Hierarcli\\.|Hehr\\.\\ 7\\.|Isa\\.\\ 4\\.|Jhid\\ IS\\.|0\\ vsutnji|7,\\ \\.36\\.|Joan,\\ 2\\.|PsaL\\ lOS,|rsni\\ 130,|1\\.\\ Joan,)$",
    ""
   ],
   [
-   "^(?:et\\ 194\\.|Lug\\.\\ 9f|Mom\\.\\ 5j|ad\\ Eph\\.|c\\.\\ 8\\.|c\\.\\ 7\\.|G\\.\\ 7\\.|c\\.\\ 4\\.|t\\.\\ 3\\.|c\\.\\ 6\\.|c\\.\\ 5\\.|§\\.\\ 2\\.|c\\.\\ 22,|Basil\\.|3,\\ 5\\.|Domin\\.|Franc\\.|:u\\.\\)0|Chron\\.|11\\^\\)|Ibid\\.|33\\?\\.|3,\\ S,|I2<\\)|1\\-10|i\\ 92|2\\^\\^|27\\.3|32\\^1|Dam\\.|8\\(10|1\\^6|15\\?|•2o7|16\\.|2i;i|3G;j|3\\^4|\\^7|1‘2|\\^8|100|101|102|103|lo4|105|106|ln7|108|109|111|il2|113|114|115|116|118|121|122|123|124|125|127|V2H|129|130|131|132|133|134|185|136|137|139|I\\.|142|143|145|146)$",
+   "^(?:V\\ ;\\.\\.y,|Psal\\ J47,|Gen\\.\\ G\\.|Dan\\.\\ 4\\.|im\\.\\ 3\\.|In\\ Reg\\.|13,\\ 14\\.|Xaverii\\.|et\\ 194\\.|Lug\\.\\ 9f|Mom\\.\\ 5j|ad\\ Eph\\.|c\\.\\ 8\\.|c\\.\\ 7\\.|G\\.\\ 7\\.|c\\.\\ 4\\.|t\\.\\ 3\\.|c\\.\\ 6\\.|c\\.\\ 5\\.|§\\.\\ 2\\.|c\\.\\ 22,|J\\.\\ \"i|Basil\\.|3,\\ 5\\.|Domin\\.|Franc\\.|:u\\.\\)0|Chron\\.|11\\^\\)|Ibid\\.|33\\?\\.|3,\\ S,|I2<\\)|1\\-10|i\\ 92|2\\^\\^|27\\.3|32\\^1|Dam\\.|8\\(10|1906|1\\^6|15\\?|•2o7|16\\.|2i;i|3G;j|3\\^4|\\^7|1‘2|\\^8|100|101|102|103|lo4|105|106|ln7|108|109|111|il2|113|114|115|116|118|121|122|123|124|125|127|V2H|129|130|131|132|133)$",
    ""
   ],
   [
-   "^(?:147|148|149|150|151|152|153|154|156|168|189|160|161|162|163|164|1G5|166|167|169|170|171|172|174|176|l76|177|178|7\\.|179|180|181|182|183|186|187|188|190|191|199|194|i95|197|200|201|202|203|204|205|209|210|2i2|21B|214|215|216|217|218|219|220|221|222|223|225|226|227|229|230|231|232|233|234|235|236|237|288|240|241|242|243)$",
+   "^(?:134|185|136|137|139|I\\.|142|143|145|146|147|148|149|150|151|152|153|154|156|168|189|160|161|162|163|164|1G5|166|167|169|170|171|172|174|176|l76|177|178|7\\.|179|180|181|182|183|186|187|188|190|191|199|194|i95|197|200|201|202|203|204|205|209|210|2i2|21B|214|215|216|217|218|219|220|221|222|223|225|226|227|229|230|231|232)$",
    ""
   ],
   [
-   "^(?:244|245|246|247|248|249|250|251|252|253|254|265|256|257|258|259|260|261|L\\.|262|263|264|266|267|268|269|270|271|272|276|S76|278|279|280|281|282|283|284|285|286|289|290|291|292|293|294|29G|297|298|299|4\\.|302|30B|304|305|306|307|308|310|311|312|314|315|817|S18|320|321|322|323|324|325|326|327|328|830|331|332|333|384|330)$",
+   "^(?:233|234|235|236|237|288|240|241|242|243|244|245|246|247|248|249|250|251|252|253|254|265|256|257|258|259|260|261|L\\.|262|263|264|266|267|268|269|270|271|272|276|S76|278|279|280|281|282|283|284|285|286|289|290|291|292|293|294|29G|297|298|299|4\\.|302|30B|304|305|306|307|308|310|311|312|314|315|817|S18|320|321|322|323|324)$",
    ""
   ],
   [
-   "^(?:337|338|339|340|342|343|344|345|346|347|348|349|350|351|B5Ž|353|354|355|356|357|358|359|362|365|Š66|8‘m|369|370|37i|372|373|374|375|376|377|378|380|381|382|88B|385|386|388|889|390|391|10|11|12|13|15|16|17|18|19|20|21|22|23|24|25|26|28|29|80|31|3Ž|33|34|35|36|37|38|39|40|41|48|46|47|49)$",
+   "^(?:325|326|327|328|830|331|332|333|384|330|337|338|339|340|342|343|344|345|346|347|348|349|350|351|B5Ž|353|354|355|356|357|358|359|362|365|Š66|8‘m|369|370|37i|372|373|374|375|376|377|378|380|381|382|88B|385|386|388|889|390|391|\"V|10|11|12|13|15|16|17|18|19|20|21|22|23|24|25|26|28|29|80|31|3Ž|33|34)$",
    ""
   ],
   [
-   "^(?:50|51|52|53|54|55|56|57|58|59|60|61|63|64|65|66|67|68|70|71|72|74|75|76|77|79|81|82|83|84|85|86|87|88|89|90|91|92|93|94|95|96|97|98|99|00|2|4|6|0)$",
+   "^(?:35|36|37|38|39|40|41|48|46|47|49|50|51|52|53|54|55|56|57|58|59|60|61|63|64|65|66|67|68|70|71|72|74|75|76|77|79|81|82|83|84|85|86|87|88|89|90|91|92|93|94|95|96|97|98|99|00|1|2|4|6|0)$",
    ""
   ],
   [
@@ -687,144 +723,12 @@
   [
    "(?<=\\w) [‚'„]?$",
    ""
-  ],
-  [
-   "^(?:c\\.\\ 5\\.\\ et\\ in|nanretk\\^'iT'''’\\ oko\\ svog|Sdrn\\?eti\\ ot7\\ J\\ ‘\\ što\\ ih\\ ima|dS\\ muke\\ f\\ mrtvenia\\.\\ a\\ n\\.a|jfi\\ \\-\\-\\-\\ alfoTje\\^\\ i:k\\ \"'t|j\\?\\ 'jLoljeS\\^\\^|ira’STpir\\-\\ f|irtim\\ p\\.\\ 3\\.\\ f\\.|D\\.\\ Hieron\\.\\ in|reg\\.\\ monac\\ c\\.|ad\\ filimn\\ spU|kaže\\ sf\\ A;alr\\ Mudrosti|pfod\\ ‘z:\\\\vT\\ dur\\^\\ \\^|z:\\ 'vod:j\\^\\ \\.o\\^ngM|de\\ sanci\\.\\ Vir\\-|gin\\.\\ c\\.\\ 32\\ ;|j\\ 3;|verho\\ Domini|in\\ Evang\\.|18\\.\\ de\\ Virgin,|c\\.\\ 34f\\ et\\ lih\\.|8\\.\\ de\\ Trinitate|c\\.\\ 7;|16\\.\\ et\\ in|a\\ dupsll\\ f\\ ko“a”''\\ \\^|ro:i==irrjeJavnem\\^|znamo\\ Boga\\ i\\ pokllimo\\ Mu|ipsumilluminatorem\\ nolum|dva\\ naslova\\^\\.\\^\\ i'bŠdu\\ \"da|StTe\\ £vTa™aS\\ \"/altr\\^|je\\ W\\ ova\\ f\\ ‘\\ d°bro\\.\\ A\\^azlog|nišm\\ na\\ što\\ °\\ “\\ \\^ebi|de\\ similit\\.\\ c\\.|metipsum\\ exinanivU|Tr\\^irSTm\\^alori\\^T\\ \\^|to\\ '\\ Tsmton\\^d’\\ Hudi\\^\"’|sam\\ Perficiatnr/\\.\\ \\.\\ jjeljno|So/jf\\ lS\\ desideravi\\ hnr,|DliuskL\\ !\\ iVh\\-\\^\\ •\\ \\\\\\ će\\ Ga|tolntu\\ Si\\ r\\ '\\ kao\\ bogo\\-|bS’a\\ kraha\\ “\\ i\\ ‘\\ \\^\\ kao\\ to\\-|lakoćom\\ £\\ \\^\\ najvećom|daW\\?\\ ona,\\ vrsT\\ ’\\ I\\^\\^o\\ tako|teškoću\\ u\\ J\"’'\\ protivnost\\ i|brći,'\\\\rgTako\\|jer\\ spi|Idem\\ in\\ re<h|Idem\\ de\\ ahb\\.|dut\\ poZoS\\ \"\\ \"\\ “'»š|M\\.\\ Avila\\ de|Avdi\\ fUia\\ c\\.|iiloHti\\ i\\ nulo\\^li\\.|pretuda\\ stn\\^|d|Ka\\.sprava\\ VIL\\ pogliivlje\\ 6\\.|jiix\\ rai|nrostif\\^O\\ ’\\ smilovati\\ i\\ o\\-|nrS,L!\\^\\ °\\ •\\ ‘\\ ;\\ tako\\ je\\ Bog|7nmist,\\ c\\.\\ 9\\^|popid\\.\\ et\\ 45\\.|in)$",
-   ""
-  ],
-  [
-   "^(?:luntdtcs\\ suds\\ non\\ didicBTit\\ supevctvs,|avjamo\\ svoju\\ nestrpljivost,\\ da\\ obuzdavamo\\ svoju\\ proždrliivost\\ svoie|nL\\ censura\\ austeritatis\\ et\\ virtutis\\.\\ etrixmnauo\\.|dammodo\\ cum\\ nomme\\ mteriore\\ conserere\\.\\ Tko\\ tako\\ čini\\ ruži\\ ‘zid|passionis\\ muro,\\ violenter\\ ad\\ coelo\\-|ReUailTTnfl\\ pro_excolenda\\ et\\ propaganda\\ Chrietiana|did!p\\ erant\\ exposdi,\\ ac\\ privatum\\ commodum\\ puhlicae\\ tam|fetZes\\ Reipuhlicae\\ utUi'aU\\ indiscrete\\ prae\\-|ris\\ Istae\\ asserentes\\.\\ se\\ id\\ facere\\ ob\\ fruaem\\ meli\\-|ni\\ mtae\\.autstnctiont\\ ohservantiae,\\ ad\\ alios,\\ etiam\\ Fratrum\\ Mendi\\-|nieiovuTt\\?\\^/\\.,\\ ■\\ \\^\\ ‘\\ možemo\\ red\\ za\\ svakog\\ pojedinca\\ n|gnze\\ nas\\ rii\\ T\\-\\*\\ ’\\ nosimo\\ ‘\\ sa\\ sobom,|fasni\\ ofpr\\ A\\ M\\ Sto\\ smo\\ dužni\\.\\ Kaže\\ vrlo\\ dobro|vidift\\ eeš\\^\\^da\\ \\?\\.\\ 'n\\ ‘\\ Jer\\ se\\ ne\\ će\\ mrlviti\\ ;\\ i|Tet\\ li\\ mlak\\ V\\ rni\\?\"\"\\^\\^\\ '\\ moljenju\\ i\\ u\\ svoj\\ svojoj\\ muci\\ i\\ mrtvenju,|razgovoru,\\ dangubi,\\ zabavljanju\\ i\\ vršeniu|J\\.\\ \\^\\ \\^\\ \\^\\ \\*Fut\\ je\\ lijenčina,\\ kaže|rum\\ \\^\\\\Q\\^sS7fčl\\ \\^\\ \\~\\ PWorum\\ quasi\\ sepia\\ spina\\-|rum\\ \\*\\ lo\\ isto\\ teče\\ Bog\\ po\\ proroku\\ Ozeji\\ :\\ \\*Evo,\\ ja\\ ču\\ zaaradifi|jrumT/ešaTB\\^a'i'\\^''''\\ mm\\ tuam\\ spinis\\.\\.\\ U\\ nLlade|bež\\ ikX\\ z°aDVke'°P\\^‘\\^\\^\\-\"\\?\\^°''°\\ T\\^\\-\\ Ah\\ putje\\ pravednika\\ ravan|bTažJm\\ df’hi\\ \"\\ \\*\\^bjegneš\\ trudu;\\ a\\ ja|mVvib\\ matn\\ 'l\\-f\\ ™hno\\ i\\ spokojno,\\ morao|LTLgubi\\ Lu\\ snagu\\ \\^\\ ne\\ dosagjuje\\ \\^\\ \\-ti|i:7:«m”resr\\ Od“\\.eS\\ \"’;atn:S\\ 'd\\.\\ se\\ fpi\\.e\\.o\\ s\\ po\\-|konjanik\\ kos'uj«\\ \\*\\ hod'”\\ kSriioće\\ Tkojim\\ korakom\\ hoće\\.|'„jjr\\ P°P\\-v«al\\ 'i\\ gospodans\\ ‘VkaL\\ nmn'e,\\ \\^blno|sredstvom\\ moramo\\ i\\ im\\ služiti,\\ ua\\ uu\\&l\\ r|kačc,\\ ®d\\.\\ ™ramo°\\ poTup\\.d\\ sa\\ samima\\ sobom\\ k\\ sa\\ ravopm\\ ujcimn\\ \\*|iTužhfu\\ °““e;edovniku,\\ kadgod\\ ga\\ zaprosi\\ za\\ doručak|tim\\ Zf\\ “\\ ‘\\ \"okohko\\ dana\\ ne\\ ukrade\\ ništa;\\ ali\\ malo\\ za|iSS\\ \"T\"\\-\\ d°kr\\^svojstvo,\\ da\\ bi\\ odmah\\ očitovao\\ svo/e|niimi\"\\ f'\\^\\ \\^\\ J®\\ najuspješnije\\ sredstvo,\\ da\\ ne\\ ostanemo\\ dugo\\ u|secra\\ ut\\ patrem\\.\\^|se\\ morao\\ kajati\\.\\ \\.,,•••\\ •\\ •\\ /v\\.\\ •\\ /\\-n|nihil\\ de\\ scilute\\ agitur\\ animarum\\^\\ sed\\ nugae\\ et\\ risusy\\ et\\ verhu\\ profe\\^|s\\ am\\ tek\\ —\\ Angelorum\\ esca\\ nutnvisti\\ populum\\ tuum,\\ et\\ paratum|uZLfL°toZr“‘'‘“\\-\\ ““\\ ““\\ '\\*\"■\\ “™“|Dustinirstioip\\ \"ebeska,\\ kojom\\ je\\ Bog\\ hranio\\ n|P\\ \\^\\ J\\ Sinove\\ Izraelove,\\ imala\\ je\\ za\\ svakoga\\ onaj\\ tek\\ koji\\ ie\\ htio|jer\\ k\\^d\\ b!\\ Vino\\ K\\-\\ koji\\ bi\\ htjeli;|željeni\\ IražiH\\ rJl\\ \\^ruge\\ hrane,\\ kako\\ A\\ je|«\\ 2\\ 'S\\\\a\\ 2\"\\ •'\\ “\\ “\\*\\ oiZ\\ JmtZl|nes\\ i\\ Uecordamur\\ pisctum,\\ quos\\ comedebamus\\ in\\ Aeaupto\\ aratis\\ ■\\ in|imi\\^rn\\ noh„\\ „kmt\\ pepom,\\.\\ porS\\ a\\ TL|mZnaTTa\\ llT''\\ »‘/lil\\ aliiid\\ respidunt\\ o'culi\\ nosJi,\\ 'nisi|spomirjali\\ se\\ onaca\\ Egipatskih\\.\\ Ali\\ dobri\\ bijahu\\ s\\ manom\\ sasvim|izmem\\?\\ mlli\\-ih\\ f\\ razlika\\^\\ izniegju\\ dobrih\\ i\\ savršenih\\ redovnika,\\ i|H\\ ih\\ \\^\\ \\^\\ D\\ i’\\-\\ Dobrim\\ redovnicima\\ idu\\ vrlo\\ u\\ slast|f\\ «Bogmoj,isvemojel\\ Deus\\ meus,|za\\ Se\\ i\\ n!\\ \\^\\ ‘\\ '\\^Maze\\ u\\ Njemu;\\ ali|anačLim\\ ‘\\ nema\\ ova\\ Božanska\\ mana\\ svakoga\\ t\\^ka,|li\\ kaki\\ svef\\ \\*\\ \\^\\?dije\\ slušaju\\ kaku\\ pripovijetku,\\ nego|A\\ S\\ novit\\ nisi\\ de\\ Divinis\\ texere\\ sermonemh|o\\ ali'radf\\.l\\ \"\\ i'\\^\\^\"\\ 'J\\ f\\ ne\\ mari\\ puno\\ za|senie\\ di\\.\\^e\\ W\\ iz\\ svetoga\\ Pisma\\ za\\ spa\\-|Futiies\\ Iri\\ r\\?\\ ®\\ f\\ '\\ pripovijedaju\\ bogoljubni\\ ljudi\\.|mine\\ e\\-r\\ sermones,\\ tu\\ magnopere\\ ne\\ attendito,\\ sed\\ si|dteris\\ ad\\ salutem\\ animi\\ pertinentia\\ memorare\\ au\\-|ogituTj\\ quod\\ lihenter\\ auditur\\.\\*)$",
-   "[…]"
-  ],
-  [
-   "^(?:mio\\ fom\\ •’\\ ®\\^°J“'\\.Neka\\ svi\\ znadu,\\ da\\ smo\\ redovnici\\ i\\ da\\ se|s\\ nama\\ ne\\ govori\\.\\ h‘<ivo,\\ ut\\.K|bat\\ latZ’iif\\ \\^\\ besposličar,\\ s\\ kojim\\ mu\\ je\\ va\\-|pZo\\ b\\^s\\ nii°'\\ f\\ °\\ \\*:\\*\\ °\\-J\\-a\\^Pohagjao\\ be!\\ ik\\^ke\\ kTdst|stoia/';e\\^\\.o\\^“\"‘'\"’\\ '\\^®bna\\ da\\ moramo\\ na\\-|«/\\.\\.\\.;/»\\ Mmen,\\ itt\\ ad\\ auxiUum,\\ non\\ ad\\ aeaualitatem\\ mi\\-|Sao\\ ni\\ drijeLo\\ ;\\ ali\\ kad\\ bi\\ se\\ počelo\\ razgovarati\\ o\\ nistetnim\\ \\.|„dovntoi\\ TonaSajL\\ se\\ u\\ s,emu,\\ a\\ osobito\\ o\\ ovome\\ \\.ako\\ da|ovnTk\\ 1\\*\"«\\^\\ r\\ «<\\ Soet\\ vidrnUs\\^\\ et|honorum\\ operum,\\ in\\ doctrina,\\ in\\ integritate,\\ tn\\ gramtate|tCNek\\ se\\ '„Išla\\ ai\\ prilijepi\\ aa\\ nas\\ ni,\\ i\\ iSta\\ sebi\\ pnp\\.snjmo,|Vdil‘a°\\ imanja\\ fSie,\\ 5\\.0\\ je\\ Krist\\ naš\\ Oiknpi\\.elj,\\ fd|ukaaao\\ svojii'n\\ učenicima\\ u\\ dan\\ svoga\\ slavnoga\\ Uskssnaea\\.\\ naiprpe|5\\.\\ prekorio'\\ s\\ njihova\\ ne\\.jerja\\ i\\ „rdoće\\ srca\\.\\ a\\ aai\\.n,\\ \\*|d\\ et\\ imperator\\.|znaje\\ po\\ strpjivosti\\ \\[\\ podndiSd\\.nju\\.\\ Auferantur\\ omnia\\ figmerUa\\ verborum,|fe\\ rtuno\\ gada\\ i\\ smrada\\.\\ v\\ \\.\\ •\\ ,\\ •|rfniiega\\ griojišta\\ ni\\ koje\\ takova\\ šta\\ iz\\ sebe\\ izbacuje\\.\\ Si\\ diligenter|fnnsideres,\\ 'guid\\ per\\ os\\ et\\ nares\\ ceUrosgue|mlius\\ sterquilinium\\ nunguam\\ vidish\\.\\*\\ Oh\\ kako\\ je\\ lijepo\\ r\\^kao\\ sv\\.|ih\\ ,e™nioVe“,nsfvu\\ Božjem!\\ \\-\\ \\-Prije\\ F\\.,ine\\.e7\\.|faariitiih\\-\\ znt«\\ \\*»»•\\ rijel\\ Trnju,\\ kaže\\ prorok\\ Pnusqmm|humiliarer,\\ ego\\ deliqui;\\ propterea\\ eloquium\\ tuum\\ custodiu\\.:>\\ Pr\\^e|tZo\\ Z\\ 'snLo\\ bić!\\ kojim\\ me\\ Bog\\ kazni\\ i\\ ponizuje\\ ja|već\\ dao\\ povoda,\\ ja\\ bijah\\ vec\\ sagnjesio\\ ;\\ 1\\ zato\\ \\^|oči\\ na\\ sa\\.\\.\\ •\\ ,\\ '\\ vlastitoga\\ spoznanja\\ a\\ s\\ druge\\ strane\\ sizu|pfojmrSraS\\ i\\ sila\\.i\\.i,\\ kao\\ ilo\\ su|i\\ Ja\\ usS\\ \"fsiiaa,°\\ angjdi,\\ Usagji\\ k\\ spoau\\.nj«\\ dobro\\.e\\ Bo\\^|jSaSe'\\ No\\ n!\\ «\\ ne\\ ostani,\\ da\\ ne\\ isgnbiš\\ srbanost|dinie\\ MSO\\ ntagji\\ opet\\ k\\ spoznanju\\ Boga\\.\\ da\\ se\\ pouzda,\\ es|Sr\\ u,\\ iek\\ Szi\\ uRziti\\ i\\ silaziti\\ po\\ ovim\\ liestvama\\.|oslobodi\\ '“‘“J\\ pripOTijeda\\ IS°Soi'mSTa°da\\ ju\\ je\\ gjavao\\ htio|ni\\^no\\ uzdizala\\ \\.\\ uspmjala\\ k\\ bio\\ tmina,\\ ali\\ ću|vijedam\\ fs\\^sa\\^KrUta\\ raspet4a\\ ‘\\ okupati\\ u\\ Njegovoj|r\\ “B\\-ogt\\^te\\^\\ uriTSerpižI\\ 'o\\^iakujež\\ svoje\\ po\\-|SS\\ nt\\ jaja™\\ bT“rtaK3£\"''«£\\^\\^\\^|sebe\\ navest\\ ćemo\\ nTLj°a\\^\\ velik™\\ doTra\\^\\^ko\\ \\^\\ spoznanja\\ samih|kako\\ bi\\ čovjek\\ mogao\\ postići'\\ n\\ \\^n\\ \\^\\ n\\ \\^taca\\.|non\\ alterms\\ mala\\ consideret\\ »\\ To\\ hi\\ u\\-f\\ et|»om\\ d„šom\\ damo\\ na\\ o,„\\\\ieib„,’’'h\"dTa\\ “O\\ “|da\\ postignemo\\ poniznost\\ '\\ \\^\\-aci\\ v\\^a\\ nam\\ toliko\\ pomaže,|Ali\\ sveci\\ idu\\ još\\ dalje\\ i\\ kažn\\ h\\.\\ ;»|sigurniji\\ put,\\ da\\ spoznamo\\ Bo\\^a\\ neeo\\ li\\ samoga\\ sebe|znanosti\\.\\ Sv\\.\\ Bernardo\\ kaže\\ da\\ ,>\\ o!l\\ °|sv\\.\\ Bonaventura\\ kaže,\\ da\\ nam\\ lo\\ naznaćiife\\ nn\\ \\^oga\\.\\ A|kaže\\ svetac,\\ podjeljuje\\ Bog\\ vid\\ i\\ ranTa\\^\\^Lh\\ \\^|dobijemo\\ vid,\\ te\\ vidimo\\ i\\ sn'ož’na\\ \\^\\ \\^\\ \"\\^\\^’o\\ blata,\\ za\\-|Z»0,\\ da\\ čoh\\*\\ SDornl«\\ ’ćb\"'\\ \"•»rt'™\\.\\ \\.\\ Ona\\ to\\ fini|uvrijedio,\\ i\\ čini\\ ptico,\\ ■„\\ „\\ svoji\\ „S\\ ®pff\\ ‘\\ ‘‘“'f\\.\\ 8“\\)'|sama\\ sebe,\\ oromatrati\\ hi\\^f\\ '\\ \\*\\^1\\ \\^\\ \\^otom\\ vidjeti\\ i\\ upoznati|jest\\ »edstio!\\^\\ rsp'sn,\\ '\\ o°bL'‘°®\\?\\ \\.\\ svoju\\ nislcočn,|skoću,\\ to\\ će\\ većm«\\ »povna'i\\ fnolmllf”\\ r\\*”|Oppoiita\\ mxta\\ se\\ nosi\\^'\\ mT\\ drugoga\\ većma\\ se\\ ističu\\.|oiiiev,\\ i\\ Sće\\ sf\\ m\\*\\ rSifT„“'\\ “i'‘°\\ \"\\*\\ ““|to\\ bilje\\ sZZ/rzj\\^\\^\\ vi\\-črr”d'’‘‘r“’'\\ \"'fT\\-|bra\\ osim\\ ništa\\ i\\ m\\-Heha\\ m\\ ’t\\ \\-\\ “\\ \\^\\ do\\-|sebe\\ podnos\\ ,\\ d\\ J\\ nego\\ dapače\\ kaže\\ :\\ »JVasZarž«\\ mi\\ \\./e\\ \\|\\*<»\\ sa|i;K,3S»\\ \\-\\ Mieii\\ „Je\\ eeee\\ cm\\ filii,\\ ho„,mm\\.\\-\\ Su\\ s,|S”\\ Gospodin;,\\ na\\ sinovinta\\ Ijadsldm,\\ te\\ kačei,\\ da\\ ti\\ ,e\\ naslada|r\\^ioz\\^m\\ TebŽ\\ !\\ Deus\\ semper\\ idem,\\ noverim\\ me,\\ noverim\\ te\\.\\*\\ To)$",
-   "[…]"
-  ],
-  [
-   "^(?:fe\\ V\\ eTsped\\ irastiuspoLnjuBoga,\\ u\\ Njegovoj\\ neizmjernoj|Ujalo\\ oia\\ tdte\\ LfŽl\\.\\.''’\\-'\\ 7''“\\ °®'\\ '\"\\ j'\\ ’O\\ \\*kap»|samih\\*seht\\^\\ “\\ slugama\\ Božjim\\ ona\\ sveta\\ mržnja\\ i\\ preair|samin\\ sebe,\\ o\\ čem\\ smo\\ oriie\\ anvorili\\ •\\ ier\\ ,m5o\\ \\^\\ ‘\\ piczir|zmjernu\\ dobrotu\\ Božju\\ i’\\ što\\ Boiri\\^še\\ Hube\\ to\\ S/|sadan\\ \\.\\ Quare\\ posmsti\\ me\\ contrarinm\\ Hhi\\ 4\\ \\^\\ \\-i\\ \\^|metipsi\\ gravis\\?\\^\\ Oni\\ vide\\ rin\\ \\.,\\ •\\ factus\\ mm\\ mihi\\-|rait\"ir::,iro'tb”r”afž,\\^\\ U‘\\ '““•i\"’\\ »rr'|ipaL\\^alesi'tl!’”'\"”'''\\ ‘\\ '“P\"j»“'j\\ ”'°g»\\ vlastitoga°d'Xa\\ i\\ J\\.pga|samoi\"\\^\\.\\^®”\\^«\\^\\ °e‘'\\?aL°o7a“„\\.\"\"”\\ 'jf\\*'’\\*”!'\\ \"\\ \\*P<>snanju|šnosti\\ i\\ nlašliiunlf;\\ I\\ 1\\ \\^\\ °\\ ,\\ P''0“zrokuje\\ u\\ nama\\ malodu\\-|daSče\\ Sr'\\ ’\\ 1\\^°\\ \\.\\ f\\ kome\\ činiti,\\ neeo\\ nam|stavlia\\ «\\ \\#>\\ ■\\ f\\ °nio,\\ pa\\ zato,\\ ne\\ pouzdavajući\\ se\\ u\\ se,\\ do\\-|in\\ aeternum\\ ardehis\\.»|ZZme\\ tua\\ poEnUarn\\ hahe,\\.\\ To\\ je\\ vrlo\\ V\\^\\^\\^čisti\\ šCvkuje|lauaatur\\^\\ et\\ sunt,\\ competens\\ proemium\\ perdat\\.\\ \\*|Otkupitelju,\\ veli,\\ da\\ nije\\ bilo\\ prve\\ poniznosti\\ razur\\^,\\ l\\^r\\ \\&i\\^\\^®|mogao\\ sama\\ sebe\\ omalovaživati\\ ni\\ držati\\ za\\ vrij\\ ua\\ p\\ q\\ ■|pogrgiivania\\ ier\\ ie\\ vrlo\\ dobro\\ poznavao\\ samoga\\ sebe,\\ \\^uonmn|sciebli\\ seijsim,\\ i\\ znao,\\ da\\ je\\ pravi\\ Bog\\ i\\ jednak\\ Ocu\\.|sluge\\.\\ \\-\\ Kan\\ rapinam\\ arbitratus\\ _\\ est\\ esse\\ se\\ tjJa|se\\ niie\\ zaTJot\\^“°\\ \\^\\ 'j\\^\\^avi\\ k\\ nama,\\ kad|obličje\\ slurre\\ '\\ P°\"'®‘\\^\\ postavši\\ čovjek\\ i\\ uzevši|Pm’\\ gospodar\\ neba\\ i\\ zemlje,\\ nego\\ ie\\ htio|hfMMr,\\ °\\ '\\?\\ «\\ grježnika\\.\\ <\\^Posla\\ Bog\\ Sina\\ svoga\\ u\\ obličju\\ tijela\\ arje\\-|I\\ tudmem\\ carms\\ peceati\\.\\ Nije\\ uzeo\\ grijeha,\\ jer\\ toga\\ nije\\ moglo\\ b\\ i|zov\\^n\\ kao\\^'\\^\\ ‘\\ htjide\\ biti\\ obrL\\-|h\\?o\\ u\\ T\"\"\\ \"\\ ‘\\ carinicima,\\ kao\\ da\\ bi|reL\\ rnLel”\\]\\ ’\\ '\\ 5'\\^\\^\\ •\\ ‘‘\\ \\^\\^Po\\^t\\^vljen\\ Barabi\\ i\\ držan\\ za\\ go\\-|liubav\\^uTredr\\ n\\ Njegova\\ želja,\\ da\\ trpi\\ nama\\ za|krieS\\ krvi\\ d\\ S’\\ ,m\\ s,\\ krsMu,\\ kaže,\\ \\.krHenjem,\\ ali|SI\\ A\\ i'®\\ se\\ ne\\ svrsi!\\ \\~\\ BapUsmo|kad\\ čel\\ vldS\\ Z<\\^ljno\\ je\\ želio,\\ da\\ dogje\\ već\\ onaj\\ čas,|b\\-la\\ najsramotnija\\^i\\ najpogrdnija\\ smrt\\ na\\ svijetu\\.|lerZ\\ eZJr\\^u\\ \\*\\ u\\ ime\\ NjegoVo\\.\\ iJpro\\-|Wi\\.\\ raduje,\\ LI\\ ga'\\ i'ISi\\ 'LTrifuju\\.'\\^\"”\"'\\ «|Sawš,m,t\\ ponimmti\\ i\\ drugih\\ kreposti\\ sustoji\\ u\\ tomu\\ da\\ vr\\-|vdšfiosti\\^\\ dct\\ ustvdjefHo\\ u\\ IcTsposti\\.|i\\ SbenT\\ S\\ Ti\\.’\\ vrs,\\ n\\)ene\\ čine\\.\\ Pa\\ tako\\ vidimo,\\ da|na\\ ir\\ daoačf\\ kT'\\-\\ pripravljati\\ niti\\ misliti|dlkle\\ hoTš\\ TVTT,\\ u\\ njoj\\.\\ Ako|Sie\\ SrirtT\\ ’\\ '•’\\ poniznost,\\ glidaj\\ naj\\-|Savršene\\ krennst\\ Pa\\ akn\\ o\\ J\\ \\^\\ v’\\ J\\ sreicao|moraš\\ inš\\ ’nT;,\\ I\\ \\.•\\ •\\ ’\\ poneses\\ u\\ njima\\ kako\\ treba,|douieš\\ d\\?\\ «\\ \\?\\ T\\ '\\ ‘\\ 'stina\\ da\\ je\\ to\\ dobar\\ put,\\ da|poltaviti\\ o\\^ai\\ rnisliti,\\ gdje\\ će|dTro\\ č\\ n\\?\\ H\\ \\^\\ T\"\\*'\\-\\ P\\-\"‘\\ ‘\\ što\\ su\\ mu\\ dana,\\-|S\\^ne\\ \\.\\.T’n\\ i°š\\ nije\\ stekao\\ vje\\^|srriišlia\\ ■\\ taU\\ '\\ T\\ if\\ Aristotel:\\ »Savršena\\ umjetnost\\ ne|q//j/\\ /Vi/\\*\\*;/;\\ \\^\\ svoje\\ čine\\.\\ Ars\\ perfecta\\ non\\ deliherat;\\ iam|j/vA\\ v\\ s\\ ucajevima\\ radimo\\ po\\ naviki\\ :\\ In\\ repentinis\\ secundu'tn|To\\ nas\\ u\\ \\^\\ oniremo\\ '\\ Domine,\\ memoren\\ mandata\\-|i\\ ««TE»\\ »\\ »™\\.rSZ:\\.\\ Nekoje’\\ sluge\\ Bo\\.je\\ loliko|rTeT\\.oe\\ bZlti\\ obdržavunje\\ zapovijedi\\ Božjih,\\ a\\ to\\ ,ko\\ mrze|UfoVaŠnu\\ i\\ So\\ se\\ priućiie\\ i'pri\\.iknuSe\\ opirati\\ na\\ jav,\\ napast,\\-|o'oc:\\ s\\^tanj\\^\\ TaveT’\\^ita\\-,\\ se\\ jednoj\\ napasti\\ ifi|predstavi\\ u\\ snu\\ tolikom\\ silom\\ OP’\\^\\^\\^’\\ \\^J\\^Tu\\^S|one'riiS'slefota\\ PaX:\\ T\"\\ sS,\\ spavali,\\ \\.ajedno\\ s\\ Njim\\ da|idljoTdalje\\ filozofi\\ i\\ kažu,\\ da\\ je\\ treće\\ svojstvo\\ P°|nzm'j,\\ „\\ „„avi,\\ r\\ ‘’l««\\ ,\\ »\\ /»f)$",
-   "[…]"
-  ],
-  [
-   "^(?:facio\\ tu\\ nescis\\ modo,\\ scies\\ autem\\ postea\\.i\\-\\ Opet\\ sjede\\ za\\ sto\\ i\\ ra|IS\\ I\\ Ako\\ f\\.kle\\ ja|mcZ\\ me:\\ Magister,\\ et\\ Damine,\\ et\\ bene\\ dicitis\\ ;\\ sum\\ f\\ mm\\.\\ Si\\ ejo|eao\\ lavi\\ pedes\\ Vestros,\\ Dominus\\ et\\ Magister,\\ et\\ vos\\ debetis\\ \\(dter\\ alte|mm,\\ ut\\ guisguis\\ invidere\\ voluerit,\\ guisgue\\ gesiierit\\ imitari,\\ fiat\\ ei|protivno\\.\\ •\\ b\\ r\\ \\-|Superbia\\ Nabuchodonosor\\ in\\ bestiam\\ transmutamtj\\ sed\\ humilitas\\ Jo\\-|Stn\\ Udma\\ djd4,\\ negokad\\ bi\\ g,\\ dinili\\ 0\\ ,\\^e\\ st\\.,n\\ akap\\.|Raš\\ zato\\ se\\ '/ove\\ posebno,\\ jer\\ se\\ Cini\\ samo\\ o\\ jednoj\\ stvarn\\ lo\\ e|kolr\\ ed'u\\ dt'\\ krapo\\.\\.\\ uLd’dio\\ po\\ dio\\ i\\ no\\.lo\\ po\\ malo,|da\\ bdjn\\ 'možemo\\ postidi\\ ono,\\ sto\\ selimo\\ J'\\ iščunaS\\ iz|vom\\ krePoscu\\ \\^\\ gg\\ poniznost,\\ tad\\ ne\\ smijes\\ toga\\ tako|rTpai\\ ’tl\\ gjavia\\ koji\\ ti\\ to\\ govori,\\ pa\\ mu\\ se\\ nasmij\\ i\\ na\\-|tako\\ ćes\\ se\\ osloboditi\\ ove\\ napasti\\.|d\\-u\\^ga,\\ d\\.\\ \\.ako\\ ova,\\.\\ So\\.li\\ ia\\ „„„ga\\ drugoga,\\ S\\.o\\ si\\ sblvSi|Ad\\ excusandas\\ excusationes\\ in\\ peccatis\\.\\ Sv\\.\\ Grgur,\\ tumaceci\\ one\\ rijeci\\ i\\ sa\\ \\.\\ ,\\ •|Tobove\\ •\\ «\\ Aho\\ sam\\ sakrio\\ kao\\ čovjek\\ grijeh\\ svo'j\\ i\\ zatapo\\ u\\ njedrima\\ j\\)\\.\\ \\(ireg\\.\\ 1\\.|vojim\\ opačinu\\ svoju\\ \\-\\ Si\\ ahscondi\\ quasi\\ homo\\ S3\\.|eelavi\\ in\\ sinu\\ meo\\ iniguitatem\\ meam\\^,\\ promatra\\ osobito\\^\\ ono\\ _\\.\\ mo|savršenost\\ poniznosti\\.\\ \\.\\.\\.\\ ■\\ \\^\\ \\^|stima\\.\\ Roc\\ ego\\ ipsis\\ virtutihus\\ mir\\ abilius\\ j\\ udico\\.\\ \\^\\ \\^\\ Ar,m\\.n|d\\^ta\\ tone\\ la\\ “vojlb\\ \\|lav\\.\\ i\\ poUgahu\\ \\.h\\ pred\\ p,„es\\.olom\\.\\ Sto\\ \\.u,|sv‘‘'Amb™oil™'osobi\\.i\\ dar\\ i\\ vel\\.k,\\ ardo\\.l\\ Božja,|nego\\ od\\|znakaCkojirse>a\\^\\^njJutisne\\.\\ I\\^Zato\\^ne'\\^smijemo\\ sebi\\ pripi\\-|fi\\-asprava\\ tlT\\.\\ poglavlje\\ 36\\.|per\\^\\ ut\\ salutem\\ anhnae\\ nostrae\\ consequamur\\ \\^\\ et\\ si\\ p\\?'opter\\ imbecilli\\-|lus\\ carnis\\ nieae,\\ ang\\^lus\\ satanae,\\ qui\\ me\\ colapUzeU\\ Gos\\^o6m\\ ao\\-|—\\ Et\\ vidi\\ angelum\\ descendentem\\ de\\ coelo,\\ habentem\\ clavem\\ ahtjssi,|et\\ catenam\\ magnam\\ in\\ ma\\^iu\\ sna\\.\\ Et\\ apprehendit\\ draco\\^iem,\\ serpen\\-|tem\\ antiquum,\\ qui\\ est\\ diabolus,\\ et\\ satanas,\\ et\\ Ligavit\\ illum\\ per\\ amios|7\\?mille,\\ et\\ niisit\\ eum\\ in\\ abgssum,\\ et\\ clausit,\\ et\\ signavit\\ super\\ illum:|ut\\ non\\ seducat\\ amplius\\ gentes,\\ donec\\ conmmeniur\\ mille\\ anni\\ :\\ etpost|stram\\ ipsorum\\ vitam\\ tumuUibiis\\ et\\ turhatione\\ replemus\\^\\ et\\ p>eccatorum|0\\ ncLirednoj\\ Ijubiivi\\ lu’eiuii\\ rogjčU'ima\\.|0\\ neuretlrioj\\ ljubavi\\ pioma\\ rogjaciiiui\\.|LJuf\\ tuum,\\ et\\ faciem\\ tuam\\ lava,\\ ne\\ viđearh\\ homtnibus\\ jejunans\\.\\^|j\\ _\\ mite\\ fieri\\ sicut\\ hgpocritae\\ tristes\\.\\^\\ Licemjeri\\ hoće\\ svima|SLati\\ da\\ poste\\ i\\ da\\ nešto\\ čine\\.\\ O\\.dje\\ valja\\ ua\\ pnt\\ spomenut,,|tna\\ lica\\ da’iagltdaju\\ čldni\\.i\\ sabtanl\\.\\ Ali\\ se\\ \\.ataju,\\ kažeš,\\.|Lm\\ Papi;\\ \\.Redo\\.niia\\ čedno'st\\ ne\\ smije\\ biti\\ žalosna\\ nego\\ svela|Belimsorum\\ mcdtatia\\ non\\ »t\\ motsto,\\ sei\\ sanckio\\ Redovnik\\ mora|mo\\ puno\\ mislili\\ na\\ ova\\ dobroeinsfva,\\ nf\\.\\ orori|probudi,\\ \\&\\ sa\\ „\\ „s™\\ šaljs,\\ da\\ ild«;\\ rp\\^\\^drT;,'|Krista\\ raspetoga,\\ toliko\\ \\^uta\\^niecra|sdvo\\ milosro\\-je\\ Božie\\ Nanrima\\*\\^\\ \\^\\ \\^\\ Ijubezljivo\\ predobro\\-|nji,\\ pripovijeda\\ p\\ „jeg'ovu\\ životopisu\\ Zko\\ %Zd°JTT\\ 1°\\ H,\"\"|Kad\\ vidje\\ ovaj\\ sveca\\ tako\\ žalo\\^nn\\^\\ \\^\\ i\\ poznavaše\\.|pooudtti\\ pri\\ tom\\ čuvstvo\\ sućuti\\.|onako\\^Si\\?\\ Otkupitelja\\ imademo\\ isto|U\\ rnolitvf\\ kav\\^f\\ života\\ uopće\\ đa\\ molimo,|mišliamo\\ '\\ i\\ raL\\^K\\ vrijeme\\ potrošiti\\ u\\ to,\\ da\\ raz\\-|Snursl\\ n\\ T\\ J\"\\ \"\\^»glavnije,\\ moramo|ramo\\ na,\\ \\-\\ vrijeme\\ privedu\\ u\\ djelo;\\ oko\\ to\\|a\\ mo\\-|se\\ ,de\\ u\\ molilvi,\\ i\\ plod,\\ koji\\ moranro\\ crpst/j,\\ Sje\\ j\\ p;em,\\^\\^°e|eseu,niii\\ od\\ n_e,az\\.nnnn\\.\\ \\-7:\\-|mjesto\\ \\(ette\\ f\\ Absalome,\\ sine\\ moj\\ i\\ Stm|Ahsalome\\ '\\ —\\ Fili\\ mi,\\ Ahsalom\\ !\\ Absalom,\\ filt\\ mi,\\ qms\\ miht|Ttf\\ ut\\ eao\\ moričr\\ pro\\ te\\.\\ Ab\\.alom,\\ fiU\\ mi\\ Fili\\ mi,\\ Absalom\\ h|Voli\\ ie\\ umr’o\\ kad\\ ga\\ le\\ progonio\\ i\\ htio\\ mu\\ oduzeti\\ Rr\\ j|koliko\\ vS\\^ria\\ iniat\\ ćeL\\ mi,\\ da\\ tako\\ govorimo\\ zalo\\-)$",
-   "[…]"
-  ],
-  [
-   "^(?:e,Tko\\ »\\ ■Skfre,\\ z:\\ te\\ trebalo\\ da\\ Go\\-\\ \\~\\ f\\ \\-|vllnera,\\ pro\\ qmbus\\ necesse\\ est\\ Dominum\\ Jesum\\ \\^|\\-\\ Ništa\\^\\ tolL\\ ne\\ pokazuje,\\ kako\\ je\\ težak\\ g'\\-jieK|dnosti\\.\\ budući\\ djelo\\ nejzmjernoga\\ Boga\\.\\ Nu\\ ne\\ zadovo\\ J|Deinostri,\\ in\\ quibus\\ nsitamt\\ nos\\ oriens\\ ex\\ alto\\.\\^\\ u:,\\.\\?|Tko\\ dakle\\ da\\ ne\\ ljubi\\ onoga,\\ koji\\ je\\ T\\ g\\ J“|diLitnos\\.\\^\\ Braćo\\ moja,\\ odvratimo\\ barem\\ lpbavJ\\)ubajlju\\^\\^\\^\\^|SojaD\\ a\\^u\\ fouLe\\ baš\\ najjasnije\\ očituje\\ i\\ Pokazuje\\ ljubav\\.\\ Zato|me\\ stvoriš\\.\\ Plus,\\ Domine\\ Jesu,\\ mjurus\\ ff\\ \\^\\ dobroC'O'|surn,\\ quam\\ operihus,\\ quod\\ creatus\\ sum\\ »\\ Veliko\\ b\\-jaše\\ dobj\\^oem|reče\\ i\\ postadoše,\\ On\\ zapovjedi,\\ t\\ stvorde\\ se\\ ’\\ toialo\\ Ga|sunt,\\ ipse\\ mandavit,\\ et\\ creata\\ sunt\\.\\^\\ Nu\\ \\.\\ v\\-\\ \\^|mi\\ ljubav,\\ kojom\\ Ga\\ ljubimo,\\ ne\\ njec\\.ma,\\ nep\\ \\^|moji,\\ nemojmo\\ ljubiti\\ riječju,\\ ni\\ jezikom,\\ nego\\ aj\\&\\ om,\\ \\^\\ llnaua\\ i\\.Jocm\\-3\\.18\\.|promati'ov\\.'i\\ droge\\ sliče,\\ stvari,\\ \\^oje\\ e\\ ods\\.je\\.ajo\\^|diveći\\ se\\ niima\\ i\\ neizmjernoj\\ dobroti\\ Gospodinov\\ j,\\ \\]\\ J|S\\ dieiivai\\ sa\\ stvorovi\\ tato\\ niske,\\ i\\ tako\\ nevrijedne\\ ,\\ nez\\.h\\.abc\\.|i\\ zad\\^bao\\ se\\ u\\ promatranje\\ i\\ razmišljanje\\ čudesnih\\ djfa\\ Bo\\^J'«;|k\\ što\\ će\\ kome\\ Li\\ jasniji\\ i\\ P\\^\\-\\^\\^ija\\ \\^ova\\ otajstva\\^\\ ijto|pdjatelji!\\ Zapamti\\ dobro\\ ovaj\\ razlog,\\ koji\\ od\\ \\.apostola,\\ a\\ vr\\ o\\ jc|pi\\ smrti\\ Sina\\ Njegova;\\ mn\\ \\.go\\ pomireni|š\\?;\\ pnim\\ rum\\ inhnici\\ cssemus,\\ reconaliafi\\ sitmu\\^\\ uto\\ pet|a\"\"\\*\\ “\\ \\^\\ ■'»'I\\ j«\\ »fiii«\\ i\\ obijSio\\ »0\\ om|nas\\ nnstio,\\ dok’\\ MT™ie“overn'T‘’\\-\\ \\.trkSo\\ i\\ posivao,\\ i\\ nije|i\\ aabora\\-vui\\ saia,\"\\ kad\\ 'LTve\\^“\\ d\\^o\\ „''7n'i''“'°|prostitK\\ jJeus\\.\\ cm\\ proprmm\\ est\\ mi\\-eren\\ semper\\ et\\ partere\\.\\ Istina\\ je|Boii\\?\\ naiv\\ \\.\\ !\"\\ \"\\ te\\ isto\\.\\ Ali\\.\\ što\\ je|svTJirln'\\^Nf\\ \\^\\ SOTTO«\\ i\\ milosrdnomu\\ šu\\ Njegove\\ nad|sunor\\ nn,\\ \\~\\ Domitms\\ uHiversis,\\ et\\ misericordiae\\ ejiis|rZr\\^\\^On\\ TT\\.\\^\\ m\\.losrgju\\.\\ Deus\\ autem,\\ gui\\ dives\\ est\\ In\\ mise\\-|milne'\\ °\\ m\\ ali\\ je\\ osobito\\ bogat,\\ kaže|kS\\?Zf'\\ •'®\\ ‘\\ '\\^'’anredni\\ način\\ bogat\\ milosrgjem\\ Bože\\.|Sie\\?TZ“Zr\\ °Pr\\^®ta\"jem\\ i\\ pomilovanjem\\ največma\\ o\\-|vekčina\\ B\\^\\^r\\ največma\\ očituje\\ svemogućnost\\ i|DonZi\\ oprašta\\ i\\ ima\\ milosrgje,\\ i\\ time\\ se\\ On\\ največma|f\\ dohrnltc\\?\\ V\"‘\\ Nj\"g°ve\\ naravi\\ teku\\ milosrgje|liasprava\\ Y1JI\\.\\ poglavlje\\ 1\\.|_\\ Desiđerium\\ paiiperum\\ exctudwit\\ Domtnus\\ :\\ praeparationem\\ corđis|Kaspravii\\ VIIL\\ poglćivlje\\ 8\\.|ctfiiMci\\ Mecij\\ teuui\\ nec\\ dlifiiUctifi\\.\\*|iiasprava\\ VIIL\\ poglavlje\\ 11\\.)$",
-   "[…]"
-  ],
-  [
-   "\\[…\\](?:\\s*\\n+\\s*\\[…\\])+",
-   "[…]"
   ]
  ],
  "fix": [
   [
    "<+[\\^']*(?=\\w)",
    "«"
-  ],
-  [
-   "(?<![\\w-])nje\\-\\ i(?![\\w-])",
-   "njei"
-  ],
-  [
-   "(?<![\\w-])quod\\-\\ noto(?![\\w-])",
-   "quod noto"
-  ],
-  [
-   "(?<![\\w-])Fara\\-\\ onove(?![\\w-])",
-   "Faraonove"
-  ],
-  [
-   "(?<![\\w-])t\\-\\ d(?![\\w-])",
-   "td"
-  ],
-  [
-   "(?<![\\w-])kaže\\-\\ sveto(?![\\w-])",
-   "kaže sveto"
-  ],
-  [
-   "(?<![\\w-])Nali\\-\\ verbosus(?![\\w-])",
-   "Nali verbosus"
-  ],
-  [
-   "(?<![\\w-])com\\-\\ kojim(?![\\w-])",
-   "com kojim"
-  ],
-  [
-   "(?<![\\w-])po\\-\\ in(?![\\w-])",
-   "poin"
-  ],
-  [
-   "(?<![\\w-])o\\-\\ za(?![\\w-])",
-   "oza"
-  ],
-  [
-   "(?<![\\w-])pokopane\\-\\ kop(?![\\w-])",
-   "pokopane kop"
-  ],
-  [
-   "(?<![\\w-])m\\-jestu(?![\\w-])",
-   "mjestu"
-  ],
-  [
-   "(?<![\\w-])kad\\-\\ ti(?![\\w-])",
-   "kad ti"
-  ],
-  [
-   "(?<![\\w-])živa\\-\\ a(?![\\w-])",
-   "živaa"
-  ],
-  [
-   "(?<![\\w-])važnosti\\-\\ jer(?![\\w-])",
-   "važnosti jer"
-  ],
-  [
-   "(?<![\\w-])i\\-\\ j(?![\\w-])",
-   "ij"
-  ],
-  [
-   "(?<![\\w-])v\\-\\ er(?![\\w-])",
-   "ver"
-  ],
-  [
-   "(?<![\\w-])arma\\-\\ et(?![\\w-])",
-   "arma et"
-  ],
-  [
-   "(?<![\\w-])pre\\-\\ poručuje(?![\\w-])",
-   "preporučuje"
-  ],
-  [
-   "(?<![\\w-])Sto\\-\\ su(?![\\w-])",
-   "Sto su"
-  ],
-  [
-   "(?<![\\w-])jer\\-\\ kad(?![\\w-])",
-   "jer kad"
-  ],
-  [
-   "(?<![\\w-])i\\-\\ mamo(?![\\w-])",
-   "imamo"
-  ],
-  [
-   "(?<![\\w-])v\\-\\ je(?![\\w-])",
-   "vje"
-  ],
-  [
-   "(?<![\\w-])Jere\\-\\ nim(?![\\w-])",
-   "Jere nim"
-  ],
-  [
-   "(?<![\\w-])gospo\\-\\ is(?![\\w-])",
-   "gospo is"
-  ],
-  [
-   "(?<![\\w-])ope\\-\\ n(?![\\w-])",
-   "open"
-  ],
-  [
-   "(?<![\\w-])angelos\\-\\ jer(?![\\w-])",
-   "angelos jer"
   ],
   [
    "(?<=[\\w.,!?])[>*]+(?=[\\s.,;:]|$)",
@@ -915,4042 +819,2126 @@
    ""
   ],
   [
-   "(?<!\\w)sangiiinem(?!\\w)",
-   "sanguinem"
+   "(?<![\\w-])koiima(?![\\w-])",
+   "kojima"
   ],
   [
-   "(?<!\\w)aiidiat(?!\\w)",
-   "audiat"
+   "(?<![\\w-])Koiima(?![\\w-])",
+   "Kojima"
   ],
   [
-   "(?<!\\w)cuhiculum(?!\\w)",
-   "cubiculum"
+   "(?<![\\w-])poljuhiše(?![\\w-])",
+   "poljubiše"
   ],
   [
-   "(?<!\\w)Pafrem(?!\\w)",
-   "Patrem"
+   "(?<![\\w-])Poljuhiše(?![\\w-])",
+   "Poljubiše"
   ],
   [
-   "(?<!\\w)lacie(?!\\w)",
-   "lacte"
+   "(?<![\\w-])dođijava(?![\\w-])",
+   "dodijava"
   ],
   [
-   "(?<!\\w)docehit(?!\\w)",
-   "docebit"
+   "(?<![\\w-])Dođijava(?![\\w-])",
+   "Dodijava"
   ],
   [
-   "(?<!\\w)guoniam(?!\\w)",
-   "quoniam"
+   "(?<![\\w-])srćanošću(?![\\w-])",
+   "srčanošću"
   ],
   [
-   "(?<!\\w)qiiidquid(?!\\w)",
-   "quidquid"
+   "(?<![\\w-])Srćanošću(?![\\w-])",
+   "Srčanošću"
   ],
   [
-   "(?<!\\w)ruhescerem(?!\\w)",
-   "erubescerem"
+   "(?<![\\w-])zahvalise(?![\\w-])",
+   "zahvališe"
   ],
   [
-   "(?<!\\w)nanc(?!\\w)",
-   "nunc"
+   "(?<![\\w-])Zahvalise(?![\\w-])",
+   "Zahvališe"
   ],
   [
-   "(?<!\\w)pner(?!\\w)",
-   "puer"
+   "(?<![\\w-])podlazem(?![\\w-])",
+   "podlažem"
   ],
   [
-   "(?<!\\w)ahlactatus(?!\\w)",
-   "ablactatus"
+   "(?<![\\w-])Podlazem(?![\\w-])",
+   "Podlažem"
   ],
   [
-   "(?<!\\w)Ckristo(?!\\w)",
-   "Christo"
+   "(?<![\\w-])počelirna(?![\\w-])",
+   "počelima"
   ],
   [
-   "(?<!\\w)affiictio(?!\\w)",
-   "afflictio"
+   "(?<![\\w-])Počelirna(?![\\w-])",
+   "Počelima"
   ],
   [
-   "(?<!\\w)nsipientihus(?!\\w)",
-   "insipientibus"
+   "(?<![\\w-])ćeznuti(?![\\w-])",
+   "čeznuti"
   ],
   [
-   "(?<!\\w)hella(?!\\w)",
-   "bella"
+   "(?<![\\w-])Ćeznuti(?![\\w-])",
+   "Čeznuti"
   ],
   [
-   "(?<!\\w)đominatur(?!\\w)",
-   "dominatur"
+   "(?<![\\w-])odijevarno(?![\\w-])",
+   "odijevamo"
   ],
   [
-   "(?<!\\w)ihunt(?!\\w)",
-   "ibunt"
+   "(?<![\\w-])Odijevarno(?![\\w-])",
+   "Odijevamo"
   ],
   [
-   "(?<!\\w)adinventionihus(?!\\w)",
-   "adinventionibus"
+   "(?<![\\w-])iizdarja(?![\\w-])",
+   "uzdarja"
   ],
   [
-   "(?<!\\w)guod(?!\\w)",
-   "quod"
+   "(?<![\\w-])Iizdarja(?![\\w-])",
+   "Uzdarja"
   ],
   [
-   "(?<!\\w)eguus(?!\\w)",
-   "equus"
+   "(?<![\\w-])nadmašiiju(?![\\w-])",
+   "nadmašuju"
   ],
   [
-   "(?<!\\w)hellum(?!\\w)",
-   "bellum"
+   "(?<![\\w-])Nadmašiiju(?![\\w-])",
+   "Nadmašuju"
   ],
   [
-   "(?<!\\w)diaholi(?!\\w)",
-   "diaboli"
+   "(?<![\\w-])tugjern(?![\\w-])",
+   "tugjem"
   ],
   [
-   "(?<!\\w)auasi(?!\\w)",
-   "quasi"
+   "(?<![\\w-])Tugjern(?![\\w-])",
+   "Tugjem"
   ],
   [
-   "(?<!\\w)verherans(?!\\w)",
-   "verberans"
+   "(?<![\\w-])gospodovase(?![\\w-])",
+   "gospodovaše"
   ],
   [
-   "(?<!\\w)Faulus(?!\\w)",
-   "Saulus"
+   "(?<![\\w-])Gospodovase(?![\\w-])",
+   "Gospodovaše"
   ],
   [
-   "(?<!\\w)Christij(?!\\w)",
-   "Christi"
+   "(?<![\\w-])muČiteiji(?![\\w-])",
+   "mučitelji"
   ],
   [
-   "(?<!\\w)reguiescat(?!\\w)",
-   "requiescat"
+   "(?<![\\w-])MuČiteiji(?![\\w-])",
+   "Mučitelji"
   ],
   [
-   "(?<!\\w)aguarum(?!\\w)",
-   "aquarum"
+   "(?<![\\w-])krades(?![\\w-])",
+   "kradeš"
   ],
   [
-   "(?<!\\w)aliguod(?!\\w)",
-   "aliquod"
+   "(?<![\\w-])Krades(?![\\w-])",
+   "Kradeš"
   ],
   [
-   "(?<!\\w)rnandatum(?!\\w)",
-   "mandatum"
+   "(?<![\\w-])rnrtviš(?![\\w-])",
+   "mrtviš"
   ],
   [
-   "(?<!\\w)actihus(?!\\w)",
-   "actibus"
+   "(?<![\\w-])Rnrtviš(?![\\w-])",
+   "Mrtviš"
   ],
   [
-   "(?<!\\w)harbarus(?!\\w)",
-   "barbarus"
+   "(?<![\\w-])priućiti(?![\\w-])",
+   "priučiti"
   ],
   [
-   "(?<!\\w)diehus(?!\\w)",
-   "diebus"
+   "(?<![\\w-])Priućiti(?![\\w-])",
+   "Priučiti"
   ],
   [
-   "(?<!\\w)Philistinorum(?!\\w)",
-   "Philisthinorum"
+   "(?<![\\w-])iagije(?![\\w-])",
+   "laglje"
   ],
   [
-   "(?<!\\w)loguimini(?!\\w)",
-   "loquimini"
+   "(?<![\\w-])Iagije(?![\\w-])",
+   "Laglje"
   ],
   [
-   "(?<!\\w)guietem(?!\\w)",
-   "quietem"
+   "(?<![\\w-])mrtvis(?![\\w-])",
+   "mrtviš"
   ],
   [
-   "(?<!\\w)Iftae(?!\\w)",
-   "Istae"
+   "(?<![\\w-])Mrtvis(?![\\w-])",
+   "Mrtviš"
   ],
   [
-   "(?<!\\w)eguis(?!\\w)",
-   "equis"
+   "(?<![\\w-])rnrtvimo(?![\\w-])",
+   "mrtvimo"
   ],
   [
-   "(?<!\\w)amhulantes(?!\\w)",
-   "ambulantes"
+   "(?<![\\w-])Rnrtvimo(?![\\w-])",
+   "Mrtvimo"
   ],
   [
-   "(?<!\\w)pedihus(?!\\w)",
-   "pedibus"
+   "(?<![\\w-])preteznije(?![\\w-])",
+   "pretežnije"
   ],
   [
-   "(?<!\\w)dominaheris(?!\\w)",
-   "dominaberis"
+   "(?<![\\w-])Preteznije(?![\\w-])",
+   "Pretežnije"
   ],
   [
-   "(?<!\\w)qmescere(?!\\w)",
-   "quiescere"
+   "(?<![\\w-])prozdrlosti(?![\\w-])",
+   "proždrlosti"
   ],
   [
-   "(?<!\\w)guasi(?!\\w)",
-   "quasi"
+   "(?<![\\w-])Prozdrlosti(?![\\w-])",
+   "Proždrlosti"
   ],
   [
-   "(?<!\\w)gregihus(?!\\w)",
-   "gregibus"
+   "(?<![\\w-])liestvf(?![\\w-])",
+   "ljestvi"
   ],
   [
-   "(?<!\\w)uuiversis(?!\\w)",
-   "universis"
+   "(?<![\\w-])Liestvf(?![\\w-])",
+   "Ljestvi"
   ],
   [
-   "(?<!\\w)paopsidis(?!\\w)",
-   "paropsidis"
+   "(?<![\\w-])isifni(?![\\w-])",
+   "istini"
   ],
   [
-   "(?<!\\w)seribae(?!\\w)",
-   "scribae"
+   "(?<![\\w-])Isifni(?![\\w-])",
+   "Istini"
   ],
   [
-   "(?<!\\w)hypocrifae(?!\\w)",
-   "hypocritae"
+   "(?<![\\w-])izvojstiti(?![\\w-])",
+   "izvojštiti"
   ],
   [
-   "(?<!\\w)anethiim(?!\\w)",
-   "anethum"
+   "(?<![\\w-])Izvojstiti(?![\\w-])",
+   "Izvojštiti"
   ],
   [
-   "(?<!\\w)cymmum(?!\\w)",
-   "cyminum"
+   "(?<![\\w-])nzdiži(?![\\w-])",
+   "uzdiži"
   ],
   [
-   "(?<!\\w)guis(?!\\w)",
-   "quis"
+   "(?<![\\w-])Nzdiži(?![\\w-])",
+   "Uzdiži"
   ],
   [
-   "(?<!\\w)semetipsurn(?!\\w)",
-   "semetipsum"
+   "(?<![\\w-])gospođovao(?![\\w-])",
+   "gospodovao"
   ],
   [
-   "(?<!\\w)ftam(?!\\w)",
-   "fiam"
+   "(?<![\\w-])Gospođovao(?![\\w-])",
+   "Gospodovao"
   ],
   [
-   "(?<!\\w)irašcitur(?!\\w)",
-   "irascitur"
+   "(?<![\\w-])prifatelj(?![\\w-])",
+   "prijatelj"
   ],
   [
-   "(?<!\\w)memhris(?!\\w)",
-   "membris"
+   "(?<![\\w-])Prifatelj(?![\\w-])",
+   "Prijatelj"
   ],
   [
-   "(?<!\\w)ahneget(?!\\w)",
-   "abneget"
+   "(?<![\\w-])mecuni(?![\\w-])",
+   "mecum"
   ],
   [
-   "(?<!\\w)trihuat(?!\\w)",
-   "tribuat"
+   "(?<![\\w-])Mecuni(?![\\w-])",
+   "Mecum"
   ],
   [
-   "(?<!\\w)Bedemptor(?!\\w)",
-   "Redemptor"
+   "(?<![\\w-])ćasovita(?![\\w-])",
+   "časovita"
   ],
   [
-   "(?<!\\w)dwitias(?!\\w)",
-   "divitias"
+   "(?<![\\w-])Ćasovita(?![\\w-])",
+   "Časovita"
   ],
   [
-   "(?<!\\w)Aeggptiorum(?!\\w)",
-   "Aegyptiorum"
+   "(?<![\\w-])jutrenjn(?![\\w-])",
+   "jutrenju"
   ],
   [
-   "(?<!\\w)promissiim(?!\\w)",
-   "promissum"
+   "(?<![\\w-])Jutrenjn(?![\\w-])",
+   "Jutrenju"
   ],
   [
-   "(?<!\\w)absgue(?!\\w)",
-   "absque"
+   "(?<![\\w-])zoboravljamo(?![\\w-])",
+   "zaboravljamo"
   ],
   [
-   "(?<!\\w)nomentaneum(?!\\w)",
-   "momentaneum"
+   "(?<![\\w-])Zoboravljamo(?![\\w-])",
+   "Zaboravljamo"
   ],
   [
-   "(?<!\\w)trihulationis(?!\\w)",
-   "tribulationis"
+   "(?<![\\w-])misjiš(?![\\w-])",
+   "misliš"
   ],
   [
-   "(?<!\\w)comummatorem(?!\\w)",
-   "consummatorem"
+   "(?<![\\w-])Misjiš(?![\\w-])",
+   "Misliš"
   ],
   [
-   "(?<!\\w)lesum(?!\\w)",
-   "Iesum"
+   "(?<![\\w-])zasičuje(?![\\w-])",
+   "zasićuje"
   ],
   [
-   "(?<!\\w)memhrum(?!\\w)",
-   "membrum"
+   "(?<![\\w-])Zasičuje(?![\\w-])",
+   "Zasićuje"
   ],
   [
-   "(?<!\\w)guibuS(?!\\w)",
-   "quibuS"
+   "(?<![\\w-])izustis(?![\\w-])",
+   "izustiš"
   ],
   [
-   "(?<!\\w)loguitur(?!\\w)",
-   "loquitur"
+   "(?<![\\w-])Izustis(?![\\w-])",
+   "Izustiš"
   ],
   [
-   "(?<!\\w)gradiis(?!\\w)",
-   "gradus"
+   "(?<![\\w-])starijirna(?![\\w-])",
+   "starijima"
   ],
   [
-   "(?<!\\w)aliguid(?!\\w)",
-   "aliquid"
+   "(?<![\\w-])Starijirna(?![\\w-])",
+   "Starijima"
   ],
   [
-   "(?<!\\w)usgue(?!\\w)",
-   "usque"
+   "(?<![\\w-])priućimo(?![\\w-])",
+   "priučimo"
   ],
   [
-   "(?<!\\w)guem(?!\\w)",
-   "quem"
+   "(?<![\\w-])Priućimo(?![\\w-])",
+   "Priučimo"
   ],
   [
-   "(?<!\\w)tribulationp(?!\\w)",
-   "tribulatione"
+   "(?<![\\w-])fzgubljeno(?![\\w-])",
+   "izgubljeno"
   ],
   [
-   "(?<!\\w)videhitur(?!\\w)",
-   "videbitur"
+   "(?<![\\w-])Fzgubljeno(?![\\w-])",
+   "Izgubljeno"
   ],
   [
-   "(?<!\\w)cognoscitnr(?!\\w)",
-   "cognoscitur"
+   "(?<![\\w-])slabic(?![\\w-])",
+   "slabić"
   ],
   [
-   "(?<!\\w)lahores(?!\\w)",
-   "labores"
+   "(?<![\\w-])Slabic(?![\\w-])",
+   "Slabić"
   ],
   [
-   "(?<!\\w)parmlus(?!\\w)",
-   "parvulus"
+   "(?<![\\w-])oholijii(?![\\w-])",
+   "oholiju"
   ],
   [
-   "(?<!\\w)loguebar(?!\\w)",
-   "loquebar"
+   "(?<![\\w-])Oholijii(?![\\w-])",
+   "Oholiju"
   ],
   [
-   "(?<!\\w)refraenans(?!\\w)",
-   "refrenans"
+   "(?<![\\w-])bješnjeli(?![\\w-])",
+   "bjesnjeli"
   ],
   [
-   "(?<!\\w)loguendum(?!\\w)",
-   "loquendum"
+   "(?<![\\w-])Bješnjeli(?![\\w-])",
+   "Bjesnjeli"
   ],
   [
-   "(?<!\\w)eloguia(?!\\w)",
-   "eloquia"
+   "(?<![\\w-])peceavi(?![\\w-])",
+   "peccavi"
   ],
   [
-   "(?<!\\w)loguar(?!\\w)",
-   "loquar"
+   "(?<![\\w-])Peceavi(?![\\w-])",
+   "Peccavi"
   ],
   [
-   "(?<!\\w)jrdioris(?!\\w)",
-   "tardioris"
+   "(?<![\\w-])najsrarnotnije(?![\\w-])",
+   "najsramotnije"
   ],
   [
-   "(?<!\\w)aluid(?!\\w)",
-   "aliud"
+   "(?<![\\w-])Najsrarnotnije(?![\\w-])",
+   "Najsramotnije"
   ],
   [
-   "(?<!\\w)verhis(?!\\w)",
-   "verbis"
+   "(?<![\\w-])kragia(?![\\w-])",
+   "kragja"
   ],
   [
-   "(?<!\\w)amhitu(?!\\w)",
-   "ambitu"
+   "(?<![\\w-])Kragia(?![\\w-])",
+   "Kragja"
   ],
   [
-   "(?<!\\w)loguendo(?!\\w)",
-   "loquendo"
+   "(?<![\\w-])mštavilu(?![\\w-])",
+   "ništavilu"
   ],
   [
-   "(?<!\\w)lahiis(?!\\w)",
-   "labiis"
+   "(?<![\\w-])Mštavilu(?![\\w-])",
+   "Ništavilu"
   ],
   [
-   "(?<!\\w)certiim(?!\\w)",
-   "certum"
+   "(?<![\\w-])tecuni(?![\\w-])",
+   "tecum"
   ],
   [
-   "(?<!\\w)verbim(?!\\w)",
-   "verbum"
+   "(?<![\\w-])Tecuni(?![\\w-])",
+   "Tecum"
   ],
   [
-   "(?<!\\w)Priusguam(?!\\w)",
-   "Priusquam"
+   "(?<![\\w-])izbavik(?![\\w-])",
+   "izbavih"
   ],
   [
-   "(?<!\\w)đicens(?!\\w)",
-   "dicens"
+   "(?<![\\w-])Izbavik(?![\\w-])",
+   "Izbavih"
   ],
   [
-   "(?<!\\w)Eruhescant(?!\\w)",
-   "Erubescant"
+   "(?<![\\w-])pripišerno(?![\\w-])",
+   "pripišemo"
   ],
   [
-   "(?<!\\w)praehere(?!\\w)",
-   "praebere"
+   "(?<![\\w-])Pripišerno(?![\\w-])",
+   "Pripišemo"
   ],
   [
-   "(?<!\\w)piuvias(?!\\w)",
-   "pluvias"
+   "(?<![\\w-])effieiamur(?![\\w-])",
+   "efficiamur"
   ],
   [
-   "(?<!\\w)convenlt(?!\\w)",
-   "convenit"
+   "(?<![\\w-])Effieiamur(?![\\w-])",
+   "Efficiamur"
   ],
   [
-   "(?<!\\w)eij(?!\\w)",
-   "ei"
+   "(?<![\\w-])viniim(?![\\w-])",
+   "vinum"
   ],
   [
-   "(?<!\\w)tallbus(?!\\w)",
-   "talibus"
+   "(?<![\\w-])Viniim(?![\\w-])",
+   "Vinum"
   ],
   [
-   "(?<!\\w)reetus(?!\\w)",
-   "rectus"
+   "(?<![\\w-])zemlii(?![\\w-])",
+   "zemlji"
   ],
   [
-   "(?<!\\w)eoenam(?!\\w)",
-   "coenam"
+   "(?<![\\w-])Zemlii(?![\\w-])",
+   "Zemlji"
   ],
   [
-   "(?<!\\w)Scnpturis(?!\\w)",
-   "Scripturis"
+   "(?<![\\w-])casovitu(?![\\w-])",
+   "časovitu"
   ],
   [
-   "(?<!\\w)gloriatiir(?!\\w)",
-   "gloriatur"
+   "(?<![\\w-])Casovitu(?![\\w-])",
+   "Časovitu"
   ],
   [
-   "(?<!\\w)facil(?!\\w)",
-   "facit"
+   "(?<![\\w-])nostaneš(?![\\w-])",
+   "nastaneš"
   ],
   [
-   "(?<!\\w)Zaanificare(?!\\w)",
-   "Magnificare"
+   "(?<![\\w-])Nostaneš(?![\\w-])",
+   "Nastaneš"
   ],
   [
-   "(?<!\\w)cuneta(?!\\w)",
-   "cuncta"
+   "(?<![\\w-])uspmjati(?![\\w-])",
+   "uspinjati"
   ],
   [
-   "(?<!\\w)hono(?!\\w)",
-   "bono"
+   "(?<![\\w-])Uspmjati(?![\\w-])",
+   "Uspinjati"
   ],
   [
-   "(?<!\\w)deoršum(?!\\w)",
-   "deorsum"
+   "(?<![\\w-])hahita(?![\\w-])",
+   "habita"
   ],
   [
-   "(?<!\\w)điebus(?!\\w)",
-   "diebus"
+   "(?<![\\w-])Hahita(?![\\w-])",
+   "Habita"
   ],
   [
-   "(?<!\\w)humihtate(?!\\w)",
-   "humilitate"
+   "(?<![\\w-])preobrazenju(?![\\w-])",
+   "preobraženju"
   ],
   [
-   "(?<!\\w)humilk(?!\\w)",
-   "humilis"
+   "(?<![\\w-])Preobrazenju(?![\\w-])",
+   "Preobraženju"
   ],
   [
-   "(?<!\\w)superhos(?!\\w)",
-   "superbos"
+   "(?<![\\w-])omalovazuju(?![\\w-])",
+   "omalovažuju"
   ],
   [
-   "(?<!\\w)nuhes(?!\\w)",
-   "nubes"
+   "(?<![\\w-])Omalovazuju(?![\\w-])",
+   "Omalovažuju"
   ],
   [
-   "(?<!\\w)consolahitur(?!\\w)",
-   "consolabitur"
+   "(?<![\\w-])žeIino(?![\\w-])",
+   "željno"
   ],
   [
-   "(?<!\\w)priidentiae(?!\\w)",
-   "prudentiae"
+   "(?<![\\w-])ŽeIino(?![\\w-])",
+   "Željno"
   ],
   [
-   "(?<!\\w)qhod(?!\\w)",
-   "quod"
+   "(?<![\\w-])omalovazivan(?![\\w-])",
+   "omalovaživan"
   ],
   [
-   "(?<!\\w)quoeumque(?!\\w)",
-   "quocumque"
+   "(?<![\\w-])Omalovazivan(?![\\w-])",
+   "Omalovaživan"
   ],
   [
-   "(?<!\\w)inelinabit(?!\\w)",
-   "inclinabit"
+   "(?<![\\w-])ponizujuci(?![\\w-])",
+   "ponizujući"
   ],
   [
-   "(?<!\\w)devantem(?!\\w)",
-   "elevantem"
+   "(?<![\\w-])Ponizujuci(?![\\w-])",
+   "Ponizujući"
   ],
   [
-   "(?<!\\w)confnnaat(?!\\w)",
-   "confundat"
+   "(?<![\\w-])bolorn(?![\\w-])",
+   "bolom"
   ],
   [
-   "(?<!\\w)ignohilia(?!\\w)",
-   "ignobilia"
+   "(?<![\\w-])Bolorn(?![\\w-])",
+   "Bolom"
   ],
   [
-   "(?<!\\w)conspeetu(?!\\w)",
-   "conspectu"
+   "(?<![\\w-])đoctrinam(?![\\w-])",
+   "doctrinam"
   ],
   [
-   "(?<!\\w)mimstrat(?!\\w)",
-   "ministrat"
+   "(?<![\\w-])Đoctrinam(?![\\w-])",
+   "Doctrinam"
   ],
   [
-   "(?<!\\w)tamauam(?!\\w)",
-   "tamquam"
+   "(?<![\\w-])simihs(?![\\w-])",
+   "similis"
   ],
   [
-   "(?<!\\w)Chrisfum(?!\\w)",
-   "Christum"
+   "(?<![\\w-])Simihs(?![\\w-])",
+   "Similis"
   ],
   [
-   "(?<!\\w)impernim(?!\\w)",
-   "imperium"
+   "(?<![\\w-])odiiim(?![\\w-])",
+   "odium"
   ],
   [
-   "(?<!\\w)loguaris(?!\\w)",
-   "loquaris"
+   "(?<![\\w-])Odiiim(?![\\w-])",
+   "Odium"
   ],
   [
-   "(?<!\\w)revelašti(?!\\w)",
-   "revelasti"
+   "(?<![\\w-])ononie(?![\\w-])",
+   "onome"
   ],
   [
-   "(?<!\\w)Eater(?!\\w)",
-   "Pater"
+   "(?<![\\w-])Ononie(?![\\w-])",
+   "Onome"
   ],
   [
-   "(?<!\\w)liabeas(?!\\w)",
-   "habeas"
+   "(?<![\\w-])kumilitas(?![\\w-])",
+   "humilitas"
   ],
   [
-   "(?<!\\w)lllae(?!\\w)",
-   "illae"
+   "(?<![\\w-])Kumilitas(?![\\w-])",
+   "Humilitas"
   ],
   [
-   "(?<!\\w)arhor(?!\\w)",
-   "arbor"
+   "(?<![\\w-])naiuspješniiih(?![\\w-])",
+   "najuspješnijih"
   ],
   [
-   "(?<!\\w)sterguilinium(?!\\w)",
-   "sterquilinium"
+   "(?<![\\w-])Naiuspješniiih(?![\\w-])",
+   "Najuspješnijih"
   ],
   [
-   "(?<!\\w)verrmbus(?!\\w)",
-   "vermibus"
+   "(?<![\\w-])saznase(?![\\w-])",
+   "saznaše"
   ],
   [
-   "(?<!\\w)cantatem(?!\\w)",
-   "caritatem"
+   "(?<![\\w-])Saznase(?![\\w-])",
+   "Saznaše"
   ],
   [
-   "(?<!\\w)iniauitates(?!\\w)",
-   "iniquitates"
+   "(?<![\\w-])izvedes(?![\\w-])",
+   "izvedeš"
   ],
   [
-   "(?<!\\w)ahundantia(?!\\w)",
-   "abundantia"
+   "(?<![\\w-])Izvedes(?![\\w-])",
+   "Izvedeš"
   ],
   [
-   "(?<!\\w)Avertistl(?!\\w)",
-   "Avertisti"
+   "(?<![\\w-])odstraniuju(?![\\w-])",
+   "odstranjuju"
   ],
   [
-   "(?<!\\w)negaho(?!\\w)",
-   "negabo"
+   "(?<![\\w-])Odstraniuju(?![\\w-])",
+   "Odstranjuju"
   ],
   [
-   "(?<!\\w)amhulavero(?!\\w)",
-   "ambulavero"
+   "(?<![\\w-])staležirna(?![\\w-])",
+   "staležima"
   ],
   [
-   "(?<!\\w)rohur(?!\\w)",
-   "robur"
+   "(?<![\\w-])Staležirna(?![\\w-])",
+   "Staležima"
   ],
   [
-   "(?<!\\w)perseciitor(?!\\w)",
-   "persecutor"
+   "(?<![\\w-])dodavajuci(?![\\w-])",
+   "dodavajući"
   ],
   [
-   "(?<!\\w)persecutm(?!\\w)",
-   "persecutus"
+   "(?<![\\w-])Dodavajuci(?![\\w-])",
+   "Dodavajući"
   ],
   [
-   "(?<!\\w)dignns(?!\\w)",
-   "dignus"
+   "(?<![\\w-])izledaju(?![\\w-])",
+   "izjedaju"
   ],
   [
-   "(?<!\\w)deligui(?!\\w)",
-   "deliqui"
+   "(?<![\\w-])Izledaju(?![\\w-])",
+   "Izjedaju"
   ],
   [
-   "(?<!\\w)sustme(?!\\w)",
-   "sustine"
+   "(?<![\\w-])razboritošcu(?![\\w-])",
+   "razboritošću"
   ],
   [
-   "(?<!\\w)relinguens(?!\\w)",
-   "relinquens"
+   "(?<![\\w-])Razboritošcu(?![\\w-])",
+   "Razboritošću"
   ],
   [
-   "(?<!\\w)seauamini(?!\\w)",
-   "sequamini"
+   "(?<![\\w-])pokrijerno(?![\\w-])",
+   "pokrijemo"
   ],
   [
-   "(?<!\\w)diciHs(?!\\w)",
-   "dicitis"
+   "(?<![\\w-])Pokrijerno(?![\\w-])",
+   "Pokrijemo"
   ],
   [
-   "(?<!\\w)vedes(?!\\w)",
-   "pedes"
+   "(?<![\\w-])propovjedntkovu(?![\\w-])",
+   "propovjednikovu"
   ],
   [
-   "(?<!\\w)Lstros(?!\\w)",
-   "Vestros"
+   "(?<![\\w-])Propovjedntkovu(?![\\w-])",
+   "Propovjednikovu"
   ],
   [
-   "(?<!\\w)ahsconditi(?!\\w)",
-   "absconditi"
+   "(?<![\\w-])odnosf(?![\\w-])",
+   "odnosi"
   ],
   [
-   "(?<!\\w)exaUabo(?!\\w)",
-   "exaltabo"
+   "(?<![\\w-])Odnosf(?![\\w-])",
+   "Odnosi"
   ],
   [
-   "(?<!\\w)vulus(?!\\w)",
-   "vulva"
+   "(?<![\\w-])vrijedimp(?![\\w-])",
+   "vrijedimo"
   ],
   [
-   "(?<!\\w)honam(?!\\w)",
-   "bonam"
+   "(?<![\\w-])Vrijedimp(?![\\w-])",
+   "Vrijedimo"
   ],
   [
-   "(?<!\\w)exaltaho(?!\\w)",
-   "exaltabo"
+   "(?<![\\w-])paiica(?![\\w-])",
+   "palica"
   ],
   [
-   "(?<!\\w)fortiiudinem(?!\\w)",
-   "fortitudinem"
+   "(?<![\\w-])Paiica(?![\\w-])",
+   "Palica"
   ],
   [
-   "(?<!\\w)coUiguntur(?!\\w)",
-   "colliguntur"
+   "(?<![\\w-])oboiile(?![\\w-])",
+   "obolite"
   ],
   [
-   "(?<!\\w)terranc(?!\\w)",
-   "terram"
+   "(?<![\\w-])Oboiile(?![\\w-])",
+   "Obolite"
   ],
   [
-   "(?<!\\w)ouasi(?!\\w)",
-   "quasi"
+   "(?<![\\w-])cutjeli(?![\\w-])",
+   "ćutjeli"
   ],
   [
-   "(?<!\\w)guidem(?!\\w)",
-   "quidem"
+   "(?<![\\w-])Cutjeli(?![\\w-])",
+   "Ćutjeli"
   ],
   [
-   "(?<!\\w)stultitiarn(?!\\w)",
-   "stultitiam"
+   "(?<![\\w-])prignes(?![\\w-])",
+   "prigneš"
   ],
   [
-   "(?<!\\w)omniu(?!\\w)",
-   "omnium"
+   "(?<![\\w-])Prignes(?![\\w-])",
+   "Prigneš"
   ],
   [
-   "(?<!\\w)glonam(?!\\w)",
-   "gloriam"
+   "(?<![\\w-])exemplnm(?![\\w-])",
+   "exemplum"
   ],
   [
-   "(?<!\\w)seguitur(?!\\w)",
-   "sequitur"
+   "(?<![\\w-])Exemplnm(?![\\w-])",
+   "Exemplum"
   ],
   [
-   "(?<!\\w)dtcat(?!\\w)",
-   "dicat"
+   "(?<![\\w-])posiaviš(?![\\w-])",
+   "postaviš"
   ],
   [
-   "(?<!\\w)supertus(?!\\w)",
-   "superius"
+   "(?<![\\w-])Posiaviš(?![\\w-])",
+   "Postaviš"
   ],
   [
-   "(?<!\\w)diseumbas(?!\\w)",
-   "discumbas"
+   "(?<![\\w-])ohratih(?![\\w-])",
+   "obratih"
   ],
   [
-   "(?<!\\w)humiliahitur(?!\\w)",
-   "humiliabitur"
+   "(?<![\\w-])Ohratih(?![\\w-])",
+   "Obratih"
   ],
   [
-   "(?<!\\w)exaltahitur(?!\\w)",
-   "exaltabitur"
+   "(?<![\\w-])aliier(?![\\w-])",
+   "aliter"
   ],
   [
-   "(?<!\\w)superhia(?!\\w)",
-   "superbia"
+   "(?<![\\w-])Aliier(?![\\w-])",
+   "Aliter"
   ],
   [
-   "(?<!\\w)ejeeit(?!\\w)",
-   "ejecit"
+   "(?<![\\w-])morafu(?![\\w-])",
+   "moraju"
   ],
   [
-   "(?<!\\w)Superhia(?!\\w)",
-   "Superbia"
+   "(?<![\\w-])Morafu(?![\\w-])",
+   "Moraju"
   ],
   [
-   "(?<!\\w)gigantuni(?!\\w)",
-   "gigantum"
+   "(?<![\\w-])poniznii(?![\\w-])",
+   "poniznu"
   ],
   [
-   "(?<!\\w)cunetas(?!\\w)",
-   "cunctas"
+   "(?<![\\w-])Poniznii(?![\\w-])",
+   "Poniznu"
   ],
   [
-   "(?<!\\w)Nahuchodonosor(?!\\w)",
-   "Nabuchodonosor"
+   "(?<![\\w-])vivimuš(?![\\w-])",
+   "vivimus"
   ],
   [
-   "(?<!\\w)hestiam(?!\\w)",
-   "bestiam"
+   "(?<![\\w-])Vivimuš(?![\\w-])",
+   "Vivimus"
   ],
   [
-   "(?<!\\w)ammabus(?!\\w)",
-   "animabus"
+   "(?<![\\w-])obifju(?![\\w-])",
+   "obilju"
   ],
   [
-   "(?<!\\w)vestns(?!\\w)",
-   "vestris"
+   "(?<![\\w-])Obifju(?![\\w-])",
+   "Obilju"
   ],
   [
-   "(?<!\\w)Jfelicitas(?!\\w)",
-   "Infelicitas"
+   "(?<![\\w-])svijej(?![\\w-])",
+   "svijet"
   ],
   [
-   "(?<!\\w)diaholus(?!\\w)",
-   "diabolus"
+   "(?<![\\w-])Svijej(?![\\w-])",
+   "Svijet"
   ],
   [
-   "(?<!\\w)haheam(?!\\w)",
-   "habeam"
+   "(?<![\\w-])pariier(?![\\w-])",
+   "pariter"
   ],
   [
-   "(?<!\\w)hahere(?!\\w)",
-   "habere"
+   "(?<![\\w-])Pariier(?![\\w-])",
+   "Pariter"
   ],
   [
-   "(?<!\\w)guamdiu(?!\\w)",
-   "quamdiu"
-  ],
-  [
-   "(?<!\\w)guiescere(?!\\w)",
-   "quiescere"
-  ],
-  [
-   "(?<!\\w)dehetis(?!\\w)",
-   "debetis"
-  ],
-  [
-   "(?<!\\w)guando(?!\\w)",
-   "quando"
-  ],
-  [
-   "(?<!\\w)mvicem(?!\\w)",
-   "invicem"
-  ],
-  [
-   "(?<!\\w)superhus(?!\\w)",
-   "superbus"
-  ],
-  [
-   "(?<!\\w)mentitiir(?!\\w)",
-   "mentitur"
-  ],
-  [
-   "(?<!\\w)Bomini(?!\\w)",
-   "Homini"
-  ],
-  [
-   "(?<!\\w)cognatioms(?!\\w)",
-   "cognationis"
-  ],
-  [
-   "(?<!\\w)ertraneus(?!\\w)",
-   "extraneus"
-  ],
-  [
-   "(?<!\\w)dehemus(?!\\w)",
-   "debemus"
-  ],
-  [
-   "(?<!\\w)alioguin(?!\\w)",
-   "alioquin"
-  ],
-  [
-   "(?<!\\w)excusanđas(?!\\w)",
-   "excusandas"
-  ],
-  [
-   "(?<!\\w)dedtt(?!\\w)",
-   "dedit"
-  ],
-  [
-   "(?<!\\w)guaerere(?!\\w)",
-   "quaerere"
-  ],
-  [
-   "(?<!\\w)guaero(?!\\w)",
-   "quaero"
-  ],
-  [
-   "(?<!\\w)profeeto(?!\\w)",
-   "profecto"
-  ],
-  [
-   "(?<!\\w)exsuUavit(?!\\w)",
-   "exsultavit"
-  ],
-  [
-   "(?<!\\w)salutan(?!\\w)",
-   "salutari"
-  ],
-  [
-   "(?<!\\w)acciper(?!\\w)",
-   "accipere"
-  ],
-  [
-   "(?<!\\w)hahes(?!\\w)",
-   "habes"
-  ],
-  [
-   "(?<!\\w)ezaltati(?!\\w)",
-   "exaltati"
-  ],
-  [
-   "(?<!\\w)fmvus(?!\\w)",
-   "fumus"
-  ],
-  [
-   "(?<!\\w)acceptmus(?!\\w)",
-   "accepimus"
-  ],
-  [
-   "(?<!\\w)aceepisti(?!\\w)",
-   "accepisti"
-  ],
-  [
-   "(?<!\\w)fldelis(?!\\w)",
-   "fidelis"
-  ],
-  [
-   "(?<!\\w)hahitasset(?!\\w)",
-   "habitasset"
-  ],
-  [
-   "(?<!\\w)quormn(?!\\w)",
-   "quorum"
-  ],
-  [
-   "(?<!\\w)lionore(?!\\w)",
-   "honore"
-  ],
-  [
-   "(?<!\\w)Exceisi(?!\\w)",
-   "Excelsi"
-  ],
-  [
-   "(?<!\\w)pellihus(?!\\w)",
-   "pellibus"
-  ],
-  [
-   "(?<!\\w)persegueris(?!\\w)",
-   "persequeris"
-  ],
-  [
-   "(?<!\\w)deltriis(?!\\w)",
-   "deliciis"
-  ],
-  [
-   "(?<!\\w)mrtutem(?!\\w)",
-   "virtutem"
-  ],
-  [
-   "(?<!\\w)imiversa(?!\\w)",
-   "universa"
-  ],
-  [
-   "(?<!\\w)guaecumgue(?!\\w)",
-   "quaecumque"
-  ],
-  [
-   "(?<!\\w)faeie(?!\\w)",
-   "facie"
-  ],
-  [
-   "(?<!\\w)ahundare(?!\\w)",
-   "abundare"
-  ],
-  [
-   "(?<!\\w)mstitutus(?!\\w)",
-   "institutus"
-  ],
-  [
-   "(?<!\\w)esurzre(?!\\w)",
-   "esurire"
-  ],
-  [
-   "(?<!\\w)cogmti(?!\\w)",
-   "cogniti"
-  ],
-  [
-   "(?<!\\w)vospera(?!\\w)",
-   "vespera"
-  ],
-  [
-   "(?<!\\w)remmiscaris(?!\\w)",
-   "reminiscaris"
-  ],
-  [
-   "(?<!\\w)Aeggpti(?!\\w)",
-   "Aegypti"
-  ],
-  [
-   "(?<!\\w)guaerelur(?!\\w)",
-   "quaeretur"
-  ],
-  [
-   "(?<!\\w)commendaverunl(?!\\w)",
-   "commendaverunt"
-  ],
-  [
-   "(?<!\\w)conlritum(?!\\w)",
-   "contritum"
-  ],
-  [
-   "(?<!\\w)respidam(?!\\w)",
-   "respiciam"
-  ],
-  [
-   "(?<!\\w)superhorum(?!\\w)",
-   "superborum"
-  ],
-  [
-   "(?<!\\w)humiliahitiir(?!\\w)",
-   "humiliabitur"
-  ],
-  [
-   "(?<!\\w)fictilihus(?!\\w)",
-   "fictilibus"
-  ],
-  [
-   "(?<!\\w)suhlimitas(?!\\w)",
-   "sublimitas"
-  ],
-  [
-   "(?<!\\w)liumilitate(?!\\w)",
-   "humilitate"
-  ],
-  [
-   "(?<!\\w)conseguamur(?!\\w)",
-   "consequamur"
-  ],
-  [
-   "(?<!\\w)lantj(?!\\w)",
-   "tanti"
-  ],
-  [
-   "(?<!\\w)mininia(?!\\w)",
-   "minima"
-  ],
-  [
-   "(?<!\\w)agltur(?!\\w)",
-   "agitur"
-  ],
-  [
-   "(?<!\\w)guondam(?!\\w)",
-   "quondam"
-  ],
-  [
-   "(?<!\\w)nors(?!\\w)",
-   "mors"
-  ],
-  [
-   "(?<!\\w)Ecee(?!\\w)",
-   "Ecce"
-  ],
-  [
-   "(?<!\\w)iniguitatibus(?!\\w)",
-   "iniquitatibus"
-  ],
-  [
-   "(?<!\\w)aliguem(?!\\w)",
-   "aliquem"
-  ],
-  [
-   "(?<!\\w)guaerens(?!\\w)",
-   "quaerens"
-  ],
-  [
-   "(?<!\\w)divitibtis(?!\\w)",
-   "divitibus"
-  ],
-  [
-   "(?<!\\w)insidiahtr(?!\\w)",
-   "insidiatur"
-  ],
-  [
-   "(?<!\\w)adversuni(?!\\w)",
-   "adversum"
-  ],
-  [
-   "(?<!\\w)maanis(?!\\w)",
-   "magnis"
-  ],
-  [
-   "(?<!\\w)obscondi(?!\\w)",
-   "abscondi"
-  ],
-  [
-   "(?<!\\w)aertare(?!\\w)",
-   "certare"
-  ],
-  [
-   "(?<!\\w)probafus(?!\\w)",
-   "probatus"
-  ],
-  [
-   "(?<!\\w)proharet(?!\\w)",
-   "probaret"
-  ],
-  [
-   "(?<!\\w)factoren(?!\\w)",
-   "factorem"
-  ],
-  [
-   "(?<!\\w)oceideret(?!\\w)",
-   "occideret"
-  ],
-  [
-   "(?<!\\w)guibus(?!\\w)",
-   "quibus"
-  ],
-  [
-   "(?<!\\w)humihasti(?!\\w)",
-   "humiliasti"
-  ],
-  [
-   "(?<!\\w)auglus(?!\\w)",
-   "angelus"
-  ],
-  [
-   "(?<!\\w)aguila(?!\\w)",
-   "aquila"
-  ],
-  [
-   "(?<!\\w)relinguit(?!\\w)",
-   "relinquit"
-  ],
-  [
-   "(?<!\\w)nohiscum(?!\\w)",
+   "(?<![\\w-])nobiseum(?![\\w-])",
    "nobiscum"
   ],
   [
-   "(?<!\\w)seoriam(?!\\w)",
-   "scoriam"
+   "(?<![\\w-])Nobiseum(?![\\w-])",
+   "Nobiscum"
   ],
   [
-   "(?<!\\w)peceator(?!\\w)",
-   "peccator"
+   "(?<![\\w-])pritjeće(?![\\w-])",
+   "pritječe"
   ],
   [
-   "(?<!\\w)aguae(?!\\w)",
-   "aquae"
+   "(?<![\\w-])Pritjeće(?![\\w-])",
+   "Pritječe"
   ],
   [
-   "(?<!\\w)purgahit(?!\\w)",
-   "purgabit"
+   "(?<![\\w-])oholostf(?![\\w-])",
+   "oholosti"
   ],
   [
-   "(?<!\\w)infirmltate(?!\\w)",
-   "infirmitate"
+   "(?<![\\w-])Oholostf(?![\\w-])",
+   "Oholosti"
   ],
   [
-   "(?<!\\w)propferea(?!\\w)",
-   "propterea"
+   "(?<![\\w-])tentatioiiem(?![\\w-])",
+   "tentationem"
   ],
   [
-   "(?<!\\w)guantum(?!\\w)",
-   "quantum"
+   "(?<![\\w-])Tentatioiiem(?![\\w-])",
+   "Tentationem"
   ],
   [
-   "(?<!\\w)derelinguit(?!\\w)",
-   "derelinquit"
+   "(?<![\\w-])frafer(?![\\w-])",
+   "frater"
   ],
   [
-   "(?<!\\w)vartas(?!\\w)",
-   "varias"
+   "(?<![\\w-])Frafer(?![\\w-])",
+   "Frater"
   ],
   [
-   "(?<!\\w)iribulationibus(?!\\w)",
-   "tribulationibus"
+   "(?<![\\w-])izlomivsi(?![\\w-])",
+   "izlomivši"
   ],
   [
-   "(?<!\\w)prohationem(?!\\w)",
-   "probationem"
+   "(?<![\\w-])Izlomivsi(?![\\w-])",
+   "Izlomivši"
   ],
   [
-   "(?<!\\w)prohatio(?!\\w)",
-   "probatio"
+   "(?<![\\w-])ojiraše(?![\\w-])",
+   "otiraše"
   ],
   [
-   "(?<!\\w)poBsitis(?!\\w)",
-   "possitis"
+   "(?<![\\w-])Ojiraše(?![\\w-])",
+   "Otiraše"
   ],
   [
-   "(?<!\\w)dracoiem(?!\\w)",
-   "draconem"
+   "(?<![\\w-])sotonm(?![\\w-])",
+   "sotonin"
   ],
   [
-   "(?<!\\w)Ugavit(?!\\w)",
-   "Ligavit"
+   "(?<![\\w-])Sotonm(?![\\w-])",
+   "Sotonin"
   ],
   [
-   "(?<!\\w)iille(?!\\w)",
-   "mille"
+   "(?<![\\w-])pobugjnje(?![\\w-])",
+   "pobugjuje"
   ],
   [
-   "(?<!\\w)amplim(?!\\w)",
-   "amplius"
+   "(?<![\\w-])Pobugjnje(?![\\w-])",
+   "Pobugjuje"
   ],
   [
-   "(?<!\\w)claveni(?!\\w)",
-   "clavem"
+   "(?<![\\w-])gaiidium(?![\\w-])",
+   "gaudium"
   ],
   [
-   "(?<!\\w)maiu(?!\\w)",
-   "manu"
+   "(?<![\\w-])Gaiidium(?![\\w-])",
+   "Gaudium"
   ],
   [
-   "(?<!\\w)Dominv(?!\\w)",
-   "Domini"
+   "(?<![\\w-])sažaljivaji(?![\\w-])",
+   "sažaljivati"
   ],
   [
-   "(?<!\\w)glorificettir(?!\\w)",
-   "glorificetur"
+   "(?<![\\w-])Sažaljivaji(?![\\w-])",
+   "Sažaljivati"
   ],
   [
-   "(?<!\\w)hlandientur(?!\\w)",
-   "blandientur"
+   "(?<![\\w-])jakest(?![\\w-])",
+   "jakost"
   ],
   [
-   "(?<!\\w)beneplacitim(?!\\w)",
-   "beneplacitum"
+   "(?<![\\w-])Jakest(?![\\w-])",
+   "Jakost"
   ],
   [
-   "(?<!\\w)beneplacztum(?!\\w)",
-   "beneplacitum"
+   "(?<![\\w-])apasaše(?![\\w-])",
+   "opasaše"
   ],
   [
-   "(?<!\\w)aceineti(?!\\w)",
-   "accincti"
+   "(?<![\\w-])Apasaše(?![\\w-])",
+   "Opasaše"
   ],
   [
-   "(?<!\\w)rohore(?!\\w)",
-   "robore"
+   "(?<![\\w-])profundls(?![\\w-])",
+   "profundis"
   ],
   [
-   "(?<!\\w)lagueo(?!\\w)",
-   "laqueo"
+   "(?<![\\w-])Profundls(?![\\w-])",
+   "Profundis"
   ],
   [
-   "(?<!\\w)guare(?!\\w)",
-   "quare"
+   "(?<![\\w-])spaiiš(?![\\w-])",
+   "spališ"
   ],
   [
-   "(?<!\\w)Bespice(?!\\w)",
-   "Respice"
+   "(?<![\\w-])Spaiiš(?![\\w-])",
+   "Spališ"
   ],
   [
-   "(?<!\\w)lllumina(?!\\w)",
-   "illumina"
+   "(?<![\\w-])pohogjaju(?![\\w-])",
+   "pohagjaju"
   ],
   [
-   "(?<!\\w)demolumtur(?!\\w)",
-   "demoliuntur"
+   "(?<![\\w-])Pohogjaju(?![\\w-])",
+   "Pohagjaju"
   ],
   [
-   "(?<!\\w)amhulaham(?!\\w)",
-   "ambulabam"
+   "(?<![\\w-])manuin(?![\\w-])",
+   "manum"
   ],
   [
-   "(?<!\\w)honi(?!\\w)",
-   "boni"
+   "(?<![\\w-])Manuin(?![\\w-])",
+   "Manum"
   ],
   [
-   "(?<!\\w)contemnalis(?!\\w)",
-   "contemnatis"
+   "(?<![\\w-])nioljca(?![\\w-])",
+   "moljca"
   ],
   [
-   "(?<!\\w)unmn(?!\\w)",
-   "unum"
+   "(?<![\\w-])Nioljca(?![\\w-])",
+   "Moljca"
   ],
   [
-   "(?<!\\w)pusilliSf(?!\\w)",
-   "pusilliS"
+   "(?<![\\w-])iierum(?![\\w-])",
+   "iterum"
   ],
   [
-   "(?<!\\w)habeblt(?!\\w)",
-   "habebit"
+   "(?<![\\w-])Iierum(?![\\w-])",
+   "Iterum"
   ],
   [
-   "(?<!\\w)foraminihus(?!\\w)",
-   "foraminibus"
+   "(?<![\\w-])rastuzeni(?![\\w-])",
+   "rastuženi"
   ],
   [
-   "(?<!\\w)ahscondas(?!\\w)",
-   "abscondas"
+   "(?<![\\w-])Rastuzeni(?![\\w-])",
+   "Rastuženi"
   ],
   [
-   "(?<!\\w)homOy(?!\\w)",
-   "homo"
+   "(?<![\\w-])sJaboće(?![\\w-])",
+   "slaboće"
   ],
   [
-   "(?<!\\w)istOy(?!\\w)",
-   "isto"
+   "(?<![\\w-])SJaboće(?![\\w-])",
+   "Slaboće"
   ],
   [
-   "(?<!\\w)ahsconderunt(?!\\w)",
-   "absconderunt"
+   "(?<![\\w-])hahent(?![\\w-])",
+   "habent"
   ],
   [
-   "(?<!\\w)lagueum(?!\\w)",
-   "laqueum"
+   "(?<![\\w-])Hahent(?![\\w-])",
+   "Habent"
   ],
   [
-   "(?<!\\w)iniguitas(?!\\w)",
-   "iniquitas"
+   "(?<![\\w-])lzjede(?![\\w-])",
+   "izjede"
   ],
   [
-   "(?<!\\w)insiiper(?!\\w)",
-   "insuper"
+   "(?<![\\w-])Lzjede(?![\\w-])",
+   "Izjede"
   ],
   [
-   "(?<!\\w)oceasiones(?!\\w)",
-   "occasiones"
+   "(?<![\\w-])oplaćemo(?![\\w-])",
+   "oplačemo"
   ],
   [
-   "(?<!\\w)eormi(?!\\w)",
-   "eorum"
+   "(?<![\\w-])Oplaćemo(?![\\w-])",
+   "Oplačemo"
   ],
   [
-   "(?<!\\w)scandalumJ(?!\\w)",
-   "scandalum"
+   "(?<![\\w-])revuuju(?![\\w-])",
+   "revnuju"
   ],
   [
-   "(?<!\\w)necessitatern(?!\\w)",
-   "necessitatem"
+   "(?<![\\w-])Revuuju(?![\\w-])",
+   "Revnuju"
   ],
   [
-   "(?<!\\w)inguinaho(?!\\w)",
-   "inquinabo"
+   "(?<![\\w-])spases(?![\\w-])",
+   "spaseš"
   ],
   [
-   "(?<!\\w)guomodo(?!\\w)",
-   "quomodo"
+   "(?<![\\w-])Spases(?![\\w-])",
+   "Spaseš"
   ],
   [
-   "(?<!\\w)illu(?!\\w)",
-   "illa"
+   "(?<![\\w-])hibere(?![\\w-])",
+   "bibere"
   ],
   [
-   "(?<!\\w)animan(?!\\w)",
-   "animam"
+   "(?<![\\w-])Hibere(?![\\w-])",
+   "Bibere"
   ],
   [
-   "(?<!\\w)guaerebatis(?!\\w)",
-   "quaerebatis"
+   "(?<![\\w-])poiakšice(?![\\w-])",
+   "polakšice"
   ],
   [
-   "(?<!\\w)costituit(?!\\w)",
-   "constituit"
+   "(?<![\\w-])Poiakšice(?![\\w-])",
+   "Polakšice"
   ],
   [
-   "(?<!\\w)fratrihus(?!\\w)",
-   "fratribus"
+   "(?<![\\w-])očistise(?![\\w-])",
+   "očistiše"
   ],
   [
-   "(?<!\\w)filtos(?!\\w)",
-   "filios"
+   "(?<![\\w-])Očistise(?![\\w-])",
+   "Očistiše"
   ],
   [
-   "(?<!\\w)eloguium(?!\\w)",
-   "eloquium"
+   "(?<![\\w-])dtlexit(?![\\w-])",
+   "dilexit"
   ],
   [
-   "(?<!\\w)turhis(?!\\w)",
-   "turbis"
+   "(?<![\\w-])Dtlexit(?![\\w-])",
+   "Dilexit"
   ],
   [
-   "(?<!\\w)decorern(?!\\w)",
-   "decorem"
+   "(?<![\\w-])ovvšio(?![\\w-])",
+   "ovršio"
   ],
   [
-   "(?<!\\w)propinguo(?!\\w)",
-   "propinquo"
+   "(?<![\\w-])Ovvšio(?![\\w-])",
+   "Ovršio"
   ],
   [
-   "(?<!\\w)tenehras(?!\\w)",
-   "tenebras"
+   "(?<![\\w-])utjesena(?![\\w-])",
+   "utješena"
   ],
   [
-   "(?<!\\w)đolore(?!\\w)",
-   "dolore"
+   "(?<![\\w-])Utjesena(?![\\w-])",
+   "Utješena"
   ],
   [
-   "(?<!\\w)guaerunt(?!\\w)",
-   "quaerunt"
+   "(?<![\\w-])saeculL(?![\\w-])",
+   "saeculi"
   ],
   [
-   "(?<!\\w)sermte(?!\\w)",
-   "servite"
+   "(?<![\\w-])SaeculL(?![\\w-])",
+   "Saeculi"
   ],
   [
-   "(?<!\\w)laborahunt(?!\\w)",
-   "laborabunt"
+   "(?<![\\w-])pvetvorbu(?![\\w-])",
+   "pretvorbu"
   ],
   [
-   "(?<!\\w)amhulahunt(?!\\w)",
-   "ambulabunt"
+   "(?<![\\w-])Pvetvorbu(?![\\w-])",
+   "Pretvorbu"
   ],
   [
-   "(?<!\\w)lugubrih(?!\\w)",
-   "lugubri"
+   "(?<![\\w-])grozgja(?![\\w-])",
+   "grožgja"
   ],
   [
-   "(?<!\\w)hahui(?!\\w)",
-   "habui"
+   "(?<![\\w-])Grozgja(?![\\w-])",
+   "Grožgja"
   ],
   [
-   "(?<!\\w)iniguitates(?!\\w)",
-   "iniquitates"
+   "(?<![\\w-])iscjeljivase(?![\\w-])",
+   "iscjeljivaše"
   ],
   [
-   "(?<!\\w)mišertus(?!\\w)",
-   "misertus"
+   "(?<![\\w-])Iscjeljivase(?![\\w-])",
+   "Iscjeljivaše"
   ],
   [
-   "(?<!\\w)iigmentum(?!\\w)",
-   "figmentum"
+   "(?<![\\w-])upotrijebiji(?![\\w-])",
+   "upotrijebiti"
   ],
   [
-   "(?<!\\w)illucgue(?!\\w)",
-   "illucque"
+   "(?<![\\w-])Upotrijebiji(?![\\w-])",
+   "Upotrijebiti"
   ],
   [
-   "(?<!\\w)Deij(?!\\w)",
-   "Dei"
+   "(?<![\\w-])cutilima(?![\\w-])",
+   "ćutilima"
   ],
   [
-   "(?<!\\w)guiesceret(?!\\w)",
-   "quiesceret"
+   "(?<![\\w-])Cutilima(?![\\w-])",
+   "Ćutilima"
   ],
   [
-   "(?<!\\w)intas(?!\\w)",
-   "intus"
+   "(?<![\\w-])uzđisala(?![\\w-])",
+   "uzdisala"
   ],
   [
-   "(?<!\\w)dolorihus(?!\\w)",
-   "doloribus"
+   "(?<![\\w-])Uzđisala(?![\\w-])",
+   "Uzdisala"
   ],
   [
-   "(?<!\\w)pravurn(?!\\w)",
-   "pravum"
+   "(?<![\\w-])uijehi(?![\\w-])",
+   "utjehi"
   ],
   [
-   "(?<!\\w)desiderahilia(?!\\w)",
-   "desiderabilia"
+   "(?<![\\w-])Uijehi(?![\\w-])",
+   "Utjehi"
   ],
   [
-   "(?<!\\w)anrum(?!\\w)",
-   "aurum"
+   "(?<![\\w-])nirtvio(?![\\w-])",
+   "mrtvio"
   ],
   [
-   "(?<!\\w)lapidein(?!\\w)",
-   "lapidem"
+   "(?<![\\w-])Nirtvio(?![\\w-])",
+   "Mrtvio"
   ],
   [
-   "(?<!\\w)signuni(?!\\w)",
-   "signum"
+   "(?<![\\w-])bezbrižnošcu(?![\\w-])",
+   "bezbrižnošću"
   ],
   [
-   "(?<!\\w)paois(?!\\w)",
-   "pacis"
+   "(?<![\\w-])Bezbrižnošcu(?![\\w-])",
+   "Bezbrižnošću"
   ],
   [
-   "(?<!\\w)eognoverunt(?!\\w)",
-   "cognoverunt"
+   "(?<![\\w-])svoiol(?![\\w-])",
+   "svojoj"
   ],
   [
-   "(?<!\\w)exsidtate(?!\\w)",
-   "exsultate"
+   "(?<![\\w-])Svoiol(?![\\w-])",
+   "Svojoj"
   ],
   [
-   "(?<!\\w)contristeminif(?!\\w)",
-   "contristemini"
+   "(?<![\\w-])sveceništvu(?![\\w-])",
+   "svećeništvu"
   ],
   [
-   "(?<!\\w)Beum(?!\\w)",
-   "Deum"
+   "(?<![\\w-])Sveceništvu(?![\\w-])",
+   "Svećeništvu"
   ],
   [
-   "(?<!\\w)oblitl(?!\\w)",
-   "obliti"
+   "(?<![\\w-])ublažinio(?![\\w-])",
+   "ublažimo"
   ],
   [
-   "(?<!\\w)inimid(?!\\w)",
-   "inimici"
+   "(?<![\\w-])Ublažinio(?![\\w-])",
+   "Ublažimo"
   ],
   [
-   "(?<!\\w)tahescebam(?!\\w)",
-   "tabescebam"
+   "(?<![\\w-])kalezem(?![\\w-])",
+   "kaležem"
   ],
   [
-   "(?<!\\w)p'tolongatus(?!\\w)",
-   "prolongatus"
+   "(?<![\\w-])Kalezem(?![\\w-])",
+   "Kaležem"
   ],
   [
-   "(?<!\\w)muhere(?!\\w)",
-   "muliere"
+   "(?<![\\w-])fjudskoga(?![\\w-])",
+   "ljudskoga"
   ],
   [
-   "(?<!\\w)adoptioneni(?!\\w)",
-   "adoptionem"
+   "(?<![\\w-])Fjudskoga(?![\\w-])",
+   "Ljudskoga"
   ],
   [
-   "(?<!\\w)prlnceps(?!\\w)",
-   "princeps"
+   "(?<![\\w-])pokajavsi(?![\\w-])",
+   "pokajavši"
   ],
   [
-   "(?<!\\w)TJtinam(?!\\w)",
-   "Utinam"
+   "(?<![\\w-])Pokajavsi(?![\\w-])",
+   "Pokajavši"
   ],
   [
-   "(?<!\\w)exspeđamus(?!\\w)",
-   "exspectamus"
+   "(?<![\\w-])prolomiU(?![\\w-])",
+   "prolomiti"
   ],
   [
-   "(?<!\\w)tuan(?!\\w)",
-   "tuam"
+   "(?<![\\w-])ProlomiU(?![\\w-])",
+   "Prolomiti"
   ],
   [
-   "(?<!\\w)dipitorum(?!\\w)",
-   "digitorum"
+   "(?<![\\w-])zavikuu(?![\\w-])",
+   "zaviknu"
   ],
   [
-   "(?<!\\w)fuorum(?!\\w)",
-   "tuorum"
+   "(?<![\\w-])Zavikuu(?![\\w-])",
+   "Zaviknu"
   ],
   [
-   "(?<!\\w)miilierem(?!\\w)",
-   "mulierem"
+   "(?<![\\w-])baljom(?![\\w-])",
+   "boljom"
   ],
   [
-   "(?<!\\w)evangehzare(?!\\w)",
-   "evangelizare"
+   "(?<![\\w-])Baljom(?![\\w-])",
+   "Boljom"
   ],
   [
-   "(?<!\\w)dileetio(?!\\w)",
-   "dilectio"
+   "(?<![\\w-])tijeto(?![\\w-])",
+   "tijelo"
   ],
   [
-   "(?<!\\w)tuim(?!\\w)",
-   "tuum"
+   "(?<![\\w-])Tijeto(?![\\w-])",
+   "Tijelo"
   ],
   [
-   "(?<!\\w)causani(?!\\w)",
-   "causam"
+   "(?<![\\w-])stvark\\ A(?![\\w-])",
+   "stvari. A"
   ],
   [
-   "(?<!\\w)peceetis(?!\\w)",
-   "peccetis"
+   "(?<![\\w-])Stvark\\ A(?![\\w-])",
+   "Stvari. A"
   ],
   [
-   "(?<!\\w)peceaverit(?!\\w)",
-   "peccaverit"
+   "(?<![\\w-])Suštine(?![\\w-])",
+   "Sustine"
   ],
   [
-   "(?<!\\w)advocaium(?!\\w)",
-   "advocatum"
+   "(?<![\\w-])rad\\ kake\\ nasladice(?![\\w-])",
+   "radi kake nasladice"
   ],
   [
-   "(?<!\\w)faciunL(?!\\w)",
-   "faciunt"
+   "(?<![\\w-])Rad\\ kake\\ nasladice(?![\\w-])",
+   "Radi kake nasladice"
   ],
   [
-   "(?<!\\w)iniguitate(?!\\w)",
-   "iniquitate"
+   "(?<![\\w-])rad\\ kake(?![\\w-])",
+   "radi kake"
   ],
   [
-   "(?<!\\w)guaeris(?!\\w)",
-   "quaeris"
+   "(?<![\\w-])Rad\\ kake(?![\\w-])",
+   "Radi kake"
   ],
   [
-   "(?<!\\w)guaesivit(?!\\w)",
-   "quaesivit"
+   "(?<![\\w-])propišera(?![\\w-])",
+   "propišem"
   ],
   [
-   "(?<!\\w)fluetibus(?!\\w)",
-   "fluctibus"
+   "(?<![\\w-])Propišera(?![\\w-])",
+   "Propišem"
   ],
   [
-   "(?<!\\w)scienfiae(?!\\w)",
-   "scientiae"
+   "(?<![\\w-])revnovst(?![\\w-])",
+   "revnost"
   ],
   [
-   "(?<!\\w)eleetum(?!\\w)",
-   "electum"
+   "(?<![\\w-])Revnovst(?![\\w-])",
+   "Revnost"
   ],
   [
-   "(?<!\\w)dileeto(?!\\w)",
-   "dilecto"
+   "(?<![\\w-])izvanjkim(?![\\w-])",
+   "izvanjskim"
   ],
   [
-   "(?<!\\w)thronuin(?!\\w)",
-   "thronum"
+   "(?<![\\w-])Izvanjkim(?![\\w-])",
+   "Izvanjskim"
   ],
   [
-   "(?<!\\w)inveniajnus(?!\\w)",
-   "inveniamus"
+   "(?<![\\w-])da\\ ornaš(?![\\w-])",
+   "da imaš"
   ],
   [
-   "(?<!\\w)guotidie(?!\\w)",
-   "quotidie"
+   "(?<![\\w-])Da\\ ornaš(?![\\w-])",
+   "Da imaš"
   ],
   [
-   "(?<!\\w)vumerum(?!\\w)",
-   "numerum"
+   "(?<![\\w-])urnrtvenu(?![\\w-])",
+   "umrtvenu"
   ],
   [
-   "(?<!\\w)filiij(?!\\w)",
-   "filii"
+   "(?<![\\w-])Urnrtvenu(?![\\w-])",
+   "Umrtvenu"
   ],
   [
-   "(?<!\\w)videie(?!\\w)",
-   "videte"
+   "(?<![\\w-])noslu(?![\\w-])",
+   "poslu"
   ],
   [
-   "(?<!\\w)memn(?!\\w)",
-   "meum"
+   "(?<![\\w-])Noslu(?![\\w-])",
+   "Poslu"
   ],
   [
-   "(?<!\\w)loguebantur(?!\\w)",
-   "loquebantur"
+   "(?<![\\w-])pto\\ hoće(?![\\w-])",
+   "što hoće"
   ],
   [
-   "(?<!\\w)dicehant(?!\\w)",
-   "dicebant"
+   "(?<![\\w-])Pto\\ hoće(?![\\w-])",
+   "Što hoće"
   ],
   [
-   "(?<!\\w)peceatores(?!\\w)",
-   "peccatores"
+   "(?<![\\w-])njegu\\)emo(?![\\w-])",
+   "njegujemo"
   ],
   [
-   "(?<!\\w)mandavtt(?!\\w)",
-   "mandavit"
+   "(?<![\\w-])Njegu\\)emo(?![\\w-])",
+   "Njegujemo"
   ],
   [
-   "(?<!\\w)novfm(?!\\w)",
-   "novem"
+   "(?<![\\w-])ovimprigodama(?![\\w-])",
+   "ovim prigodama"
   ],
   [
-   "(?<!\\w)tnventus(?!\\w)",
-   "inventus"
+   "(?<![\\w-])Ovimprigodama(?![\\w-])",
+   "Ovim prigodama"
   ],
   [
-   "(?<!\\w)obhviscaris(?!\\w)",
-   "obliviscaris"
+   "(?<![\\w-])t'oijega(?![\\w-])",
+   "tvojega"
   ],
   [
-   "(?<!\\w)hostiani(?!\\w)",
-   "hostiam"
+   "(?<![\\w-])T'oijega(?![\\w-])",
+   "Tvojega"
   ],
   [
-   "(?<!\\w)inguit(?!\\w)",
-   "inquit"
+   "(?<![\\w-])prieodi(?![\\w-])",
+   "prigodi"
   ],
   [
-   "(?<!\\w)vinđicabor(?!\\w)",
-   "vindicabor"
+   "(?<![\\w-])Prieodi(?![\\w-])",
+   "Prigodi"
   ],
   [
-   "(?<!\\w)paraut(?!\\w)",
-   "paravit"
+   "(?<![\\w-])ćutimOj(?![\\w-])",
+   "ćutimo,"
   ],
   [
-   "(?<!\\w)dileeti(?!\\w)",
-   "dilecti"
+   "(?<![\\w-])ĆutimOj(?![\\w-])",
+   "Ćutimo,"
   ],
   [
-   "(?<!\\w)DeuSy(?!\\w)",
-   "Deus"
+   "(?<![\\w-])zatajujuči(?![\\w-])",
+   "zatajujući"
   ],
   [
-   "(?<!\\w)reliuquens(?!\\w)",
-   "relinquens"
+   "(?<![\\w-])Zatajujuči(?![\\w-])",
+   "Zatajujući"
   ],
   [
-   "(?<!\\w)henedicimus(?!\\w)",
-   "benedicimus"
+   "(?<![\\w-])ilitrpiš,»",
+   "ili trpiš,»"
   ],
   [
-   "(?<!\\w)đimisit(?!\\w)",
-   "dimisit"
+   "(?<![\\w-])Ilitrpiš,»",
+   "Ili trpiš,»"
   ],
   [
-   "(?<!\\w)appropinguabit(?!\\w)",
-   "appropinquabit"
+   "(?<![\\w-])savršenoscu(?![\\w-])",
+   "savršenošću"
   ],
   [
-   "(?<!\\w)tmentibus(?!\\w)",
-   "timentibus"
+   "(?<![\\w-])Savršenoscu(?![\\w-])",
+   "Savršenošću"
   ],
   [
-   "(?<!\\w)relinguo(?!\\w)",
-   "relinquo"
+   "(?<![\\w-])topremo(?![\\w-])",
+   "dopremo"
   ],
   [
-   "(?<!\\w)haheat(?!\\w)",
-   "habeat"
+   "(?<![\\w-])Topremo(?![\\w-])",
+   "Dopremo"
   ],
   [
-   "(?<!\\w)appropinguantes(?!\\w)",
-   "appropinquantes"
+   "(?<![\\w-])knž(?![\\w-])",
+   "križ"
   ],
   [
-   "(?<!\\w)cunetis(?!\\w)",
-   "cunctis"
+   "(?<![\\w-])jnjština(?![\\w-])",
+   "vanjština"
   ],
   [
-   "(?<!\\w)vesiri(?!\\w)",
-   "vestri"
+   "(?<![\\w-])Jnjština(?![\\w-])",
+   "Vanjština"
   ],
   [
-   "(?<!\\w)sensibiis(?!\\w)",
-   "sensibus"
+   "(?<![\\w-])i\\ nii(?![\\w-])",
+   "i mi"
   ],
   [
-   "(?<!\\w)eonfractus(?!\\w)",
-   "confractus"
+   "(?<![\\w-])I\\ nii(?![\\w-])",
+   "I mi"
   ],
   [
-   "(?<!\\w)alltlia(?!\\w)",
-   "altilia"
+   "(?<![\\w-])intolerahile(?![\\w-])",
+   "intolerabile"
   ],
   [
-   "(?<!\\w)Coluninae(?!\\w)",
-   "Columnae"
+   "(?<![\\w-])Intolerahile(?![\\w-])",
+   "Intolerabile"
   ],
   [
-   "(?<!\\w)tectim(?!\\w)",
-   "tectum"
+   "(?<![\\w-])samosan(?![\\w-])",
+   "samostan"
   ],
   [
-   "(?<!\\w)vespexisii(?!\\w)",
-   "respexisti"
+   "(?<![\\w-])Samosan(?![\\w-])",
+   "Samostan"
   ],
   [
-   "(?<!\\w)jnirabilis(?!\\w)",
-   "mirabilis"
+   "(?<![\\w-])pametibaš(?![\\w-])",
+   "pameti baš"
   ],
   [
-   "(?<!\\w)Manđucat(?!\\w)",
-   "Manducat"
+   "(?<![\\w-])Pametibaš(?![\\w-])",
+   "Pameti baš"
   ],
   [
-   "(?<!\\w)hibetis(?!\\w)",
-   "bibetis"
+   "(?<![\\w-])pnpovijeda(?![\\w-])",
+   "pripovijeda"
   ],
   [
-   "(?<!\\w)praehehit(?!\\w)",
-   "praebebit"
+   "(?<![\\w-])Pnpovijeda(?![\\w-])",
+   "Pripovijeda"
   ],
   [
-   "(?<!\\w)trihulant(?!\\w)",
-   "tribulant"
+   "(?<![\\w-])boiPči\\ se,\\ ’da(?![\\w-])",
+   "bojeći se, da"
   ],
   [
-   "(?<!\\w)diaholo(?!\\w)",
-   "diabolo"
+   "(?<![\\w-])BoiPči\\ se,\\ ’da(?![\\w-])",
+   "Bojeći se, da"
   ],
   [
-   "(?<!\\w)mentls(?!\\w)",
-   "mentis"
+   "(?<![\\w-])konsma(?![\\w-])",
+   "korisna"
   ],
   [
-   "(?<!\\w)sancfuis(?!\\w)",
-   "sanguis"
+   "(?<![\\w-])Konsma(?![\\w-])",
+   "Korisna"
   ],
   [
-   "(?<!\\w)sanguinemy(?!\\w)",
-   "sanguinem"
+   "(?<![\\w-])ine\\ aora'se(?![\\w-])",
+   "ne mora se"
   ],
   [
-   "(?<!\\w)Cihus(?!\\w)",
-   "Cibus"
+   "(?<![\\w-])Ine\\ aora'se(?![\\w-])",
+   "Ne mora se"
   ],
   [
-   "(?<!\\w)manducahis(?!\\w)",
-   "manducabis"
+   "(?<![\\w-])ine\\ aora(?![\\w-])",
+   "ne mora"
   ],
   [
-   "(?<!\\w)inehrians(?!\\w)",
-   "inebrians"
+   "(?<![\\w-])Ine\\ aora(?![\\w-])",
+   "Ne mora"
   ],
   [
-   "(?<!\\w)retrihuam(?!\\w)",
-   "retribuam"
+   "(?<![\\w-])oalavarom(?![\\w-])",
+   "poglavarom"
   ],
   [
-   "(?<!\\w)guaerit(?!\\w)",
-   "quaerit"
+   "(?<![\\w-])Oalavarom(?![\\w-])",
+   "Poglavarom"
   ],
   [
-   "(?<!\\w)cowedit(?!\\w)",
-   "comedit"
+   "(?<![\\w-])grjesnikul(?![\\w-])",
+   "grješniku!"
   ],
   [
-   "(?<!\\w)Christns(?!\\w)",
-   "Christus"
+   "(?<![\\w-])Grjesnikul(?![\\w-])",
+   "Grješniku!"
   ],
   [
-   "(?<!\\w)ohlationem(?!\\w)",
-   "oblationem"
+   "(?<![\\w-])poni\\ znošću(?![\\w-])",
+   "poniznošću"
   ],
   [
-   "(?<!\\w)dixz(?!\\w)",
-   "dixi"
+   "(?<![\\w-])Poni\\ znošću(?![\\w-])",
+   "Poniznošću"
   ],
   [
-   "(?<!\\w)lihri(?!\\w)",
-   "libri"
+   "(?<![\\w-])neeo\\ moramo(?![\\w-])",
+   "nego moramo"
   ],
   [
-   "(?<!\\w)eademgue(?!\\w)",
-   "eademque"
+   "(?<![\\w-])Neeo\\ moramo(?![\\w-])",
+   "Nego moramo"
   ],
   [
-   "(?<!\\w)saeerdotum(?!\\w)",
-   "sacerdotum"
+   "(?<![\\w-])fiU\\ hominis(?![\\w-])",
+   "fili hominis"
   ],
   [
-   "(?<!\\w)ohtulit(?!\\w)",
-   "obtulit"
+   "(?<![\\w-])FiU\\ hominis(?![\\w-])",
+   "Fili hominis"
   ],
   [
-   "(?<!\\w)fuissemiis(?!\\w)",
-   "fuissemus"
+   "(?<![\\w-])oponainje(?![\\w-])",
+   "opominje"
   ],
   [
-   "(?<!\\w)gentimn(?!\\w)",
-   "gentium"
+   "(?<![\\w-])Oponainje(?![\\w-])",
+   "Opominje"
   ],
   [
-   "(?<!\\w)gloricm(?!\\w)",
-   "gloriam"
+   "(?<![\\w-])krivnh(?![\\w-])",
+   "krivih"
   ],
   [
-   "(?<!\\w)plehis(?!\\w)",
-   "plebis"
+   "(?<![\\w-])Krivnh(?![\\w-])",
+   "Krivih"
   ],
   [
-   "(?<!\\w)IsraeU(?!\\w)",
-   "Israel"
+   "(?<![\\w-])ako\\ jgdaš(?![\\w-])",
+   "ako gledaš"
   ],
   [
-   "(?<!\\w)iinplebo(?!\\w)",
-   "implebo"
+   "(?<![\\w-])Ako\\ jgdaš(?![\\w-])",
+   "Ako gledaš"
   ],
   [
-   "(?<!\\w)tantufn(?!\\w)",
-   "tantum"
+   "(?<![\\w-])ovođimo(?![\\w-])",
+   "povodimo"
+  ],
+  [
+   "(?<![\\w-])Ovođimo(?![\\w-])",
+   "Povodimo"
+  ],
+  [
+   "(?<![\\w-])casćeni(?![\\w-])",
+   "čašćeni"
+  ],
+  [
+   "(?<![\\w-])Casćeni(?![\\w-])",
+   "Čašćeni"
+  ],
+  [
+   "(?<![\\w-])doMegod(?![\\w-])",
+   "dokle god"
+  ],
+  [
+   "(?<![\\w-])DoMegod(?![\\w-])",
+   "Dokle god"
+  ],
+  [
+   "(?<![\\w-])uGovoIjiti(?![\\w-])",
+   "ugovoljiti"
+  ],
+  [
+   "(?<![\\w-])UGovoIjiti(?![\\w-])",
+   "Ugovoljiti"
+  ],
+  [
+   "\"ajglavnije(?![\\w-])",
+   "najglavnije"
+  ],
+  [
+   "(?<![\\w-])nred\\ svima(?![\\w-])",
+   "pred svima"
+  ],
+  [
+   "(?<![\\w-])Nred\\ svima(?![\\w-])",
+   "Pred svima"
+  ],
+  [
+   "(?<![\\w-])todobro(?![\\w-])",
+   "to dobro"
+  ],
+  [
+   "(?<![\\w-])Todobro(?![\\w-])",
+   "To dobro"
+  ],
+  [
+   "(?<![\\w-])znanostidapače(?![\\w-])",
+   "znanosti dapače"
+  ],
+  [
+   "(?<![\\w-])Znanostidapače(?![\\w-])",
+   "Znanosti dapače"
+  ],
+  [
+   "(?<![\\w-])na\\ samotmja(?![\\w-])",
+   "na samotnija"
+  ],
+  [
+   "(?<![\\w-])Na\\ samotmja(?![\\w-])",
+   "Na samotnija"
+  ],
+  [
+   "(?<![\\w-])staležirna(?![\\w-])",
+   "staležima"
+  ],
+  [
+   "(?<![\\w-])Staležirna(?![\\w-])",
+   "Staležima"
+  ],
+  [
+   "(?<![\\w-])tiebamo(?![\\w-])",
+   "trebamo"
+  ],
+  [
+   "(?<![\\w-])Tiebamo(?![\\w-])",
+   "Trebamo"
+  ],
+  [
+   "(?<![\\w-])prinno(?![\\w-])",
+   "primio"
+  ],
+  [
+   "(?<![\\w-])Prinno(?![\\w-])",
+   "Primio"
+  ],
+  [
+   "(?<![\\w-])d'a\\ i(?![\\w-])",
+   "da i"
+  ],
+  [
+   "(?<![\\w-])D'a\\ i(?![\\w-])",
+   "Da i"
+  ],
+  [
+   "(?<![\\w-])vidjejin(?![\\w-])",
+   "vidjeti"
+  ],
+  [
+   "(?<![\\w-])Vidjejin(?![\\w-])",
+   "Vidjeti"
+  ],
+  [
+   "(?<![\\w-])liic(?![\\w-])",
+   "hic"
+  ],
+  [
+   "(?<![\\w-])svkdao(?![\\w-])",
+   "svladao"
+  ],
+  [
+   "(?<![\\w-])Svkdao(?![\\w-])",
+   "Svladao"
+  ],
+  [
+   "(?<![\\w-])os\\]obod\\|\\ ovih(?![\\w-])",
+   "oslobodi ovih"
+  ],
+  [
+   "(?<![\\w-])Os\\]obod\\|\\ ovih(?![\\w-])",
+   "Oslobodi ovih"
+  ],
+  [
+   "\\*nijesmo(?![\\w-])",
+   "nijesmo"
+  ],
+  [
+   "(?<![\\w-])Ž<“liu(?![\\w-])",
+   "želju"
+  ],
+  [
+   "(?<![\\w-])všto(?![\\w-])",
+   "što"
+  ],
+  [
+   "(?<![\\w-])poniz'mo(?![\\w-])",
+   "ponizimo"
+  ],
+  [
+   "(?<![\\w-])Poniz'mo(?![\\w-])",
+   "Ponizimo"
+  ],
+  [
+   "(?<![\\w-])M\\.ilitia(?![\\w-])",
+   "Militia"
+  ],
+  [
+   "(?<![\\w-])zdvojC(?![\\w-])",
+   "zdvoje"
+  ],
+  [
+   "(?<![\\w-])ZdvojC(?![\\w-])",
+   "Zdvoje"
+  ],
+  [
+   "(?<![\\w-])proslavhno(?![\\w-])",
+   "proslavimo"
+  ],
+  [
+   "(?<![\\w-])Proslavhno(?![\\w-])",
+   "Proslavimo"
+  ],
+  [
+   "(?<![\\w-])uzrastose(?![\\w-])",
+   "uzrastoše"
+  ],
+  [
+   "(?<![\\w-])Uzrastose(?![\\w-])",
+   "Uzrastoše"
+  ],
+  [
+   "\\\\o\\ više(?![\\w-])",
+   "što više"
+  ],
+  [
+   "(?<![\\w-])Carihago(?![\\w-])",
+   "Carthago"
+  ],
+  [
+   "(?<![\\w-])bježat\\ ee(?![\\w-])",
+   "bježat će"
+  ],
+  [
+   "(?<![\\w-])Bježat\\ ee(?![\\w-])",
+   "Bježat će"
+  ],
+  [
+   "(?<![\\w-])0pirite(?![\\w-])",
+   "Opirite"
+  ],
+  [
+   "(?<![\\w-])uzniaknemo(?![\\w-])",
+   "uzmaknemo"
+  ],
+  [
+   "(?<![\\w-])Uzniaknemo(?![\\w-])",
+   "Uzmaknemo"
+  ],
+  [
+   "(?<![\\w-])sustmere(?![\\w-])",
+   "sustinere"
+  ],
+  [
+   "(?<![\\w-])Sustmere(?![\\w-])",
+   "Sustinere"
+  ],
+  [
+   "(?<![\\w-])dormiehat(?![\\w-])",
+   "dormiebat"
+  ],
+  [
+   "(?<![\\w-])Dormiehat(?![\\w-])",
+   "Dormiebat"
+  ],
+  [
+   "(?<![\\w-])više\\ puja(?![\\w-])",
+   "više puta"
+  ],
+  [
+   "(?<![\\w-])Više\\ puja(?![\\w-])",
+   "Više puta"
+  ],
+  [
+   "(?<![\\w-])crnio\\}",
+   "činio?"
+  ],
+  [
+   "(?<![\\w-])Crnio\\}",
+   "Činio?"
+  ],
+  [
+   "(?<![\\w-])tvo’oj(?![\\w-])",
+   "tvojoj"
+  ],
+  [
+   "(?<![\\w-])Tvo’oj(?![\\w-])",
+   "Tvojoj"
+  ],
+  [
+   "(?<![\\w-])duhovno\\ t'uzje(?![\\w-])",
+   "duhovno oružje"
+  ],
+  [
+   "(?<![\\w-])Duhovno\\ t'uzje(?![\\w-])",
+   "Duhovno oružje"
+  ],
+  [
+   "(?<![\\w-])što\\ nožemo(?![\\w-])",
+   "što možemo"
+  ],
+  [
+   "(?<![\\w-])Što\\ nožemo(?![\\w-])",
+   "Što možemo"
+  ],
+  [
+   "(?<![\\w-])ne'pohagjaš(?![\\w-])",
+   "ne pohagjaš"
+  ],
+  [
+   "(?<![\\w-])Ne'pohagjaš(?![\\w-])",
+   "Ne pohagjaš"
+  ],
+  [
+   "(?<![\\w-])neznahoscima(?![\\w-])",
+   "neznabošcima"
+  ],
+  [
+   "(?<![\\w-])Neznahoscima(?![\\w-])",
+   "Neznabošcima"
+  ],
+  [
+   "(?<![\\w-])Pgo(?![\\w-])",
+   "Ego"
+  ],
+  [
+   "(?<![\\w-])odlcč’",
+   "odluči"
+  ],
+  [
+   "(?<![\\w-])Odlcč’",
+   "Odluči"
+  ],
+  [
+   "(?<![\\w-])megjutfrn(?![\\w-])",
+   "megjutim"
+  ],
+  [
+   "(?<![\\w-])Megjutfrn(?![\\w-])",
+   "Megjutim"
+  ],
+  [
+   "(?<![\\w-])dovnesUci(?![\\w-])",
+   "domestici"
+  ],
+  [
+   "(?<![\\w-])DovnesUci(?![\\w-])",
+   "Domestici"
+  ],
+  [
+   "(?<![\\w-])mimici\\ Jiominis(?![\\w-])",
+   "inimici hominis"
+  ],
+  [
+   "(?<![\\w-])Mimici\\ Jiominis(?![\\w-])",
+   "Inimici hominis"
+  ],
+  [
+   "(?<![\\w-])pajda(?![\\w-])",
+   "pada"
+  ],
+  [
+   "(?<![\\w-])Pajda(?![\\w-])",
+   "Pada"
+  ],
+  [
+   "(?<![\\w-])enifu(?![\\w-])",
+   "enim"
+  ],
+  [
+   "(?<![\\w-])Enifu(?![\\w-])",
+   "Enim"
+  ],
+  [
+   "(?<![\\w-])Mattl\\}\\.",
+   "Matth."
+  ],
+  [
+   "(?<![\\w-])umr'o(?![\\w-])",
+   "umro"
+  ],
+  [
+   "(?<![\\w-])Umr'o(?![\\w-])",
+   "Umro"
+  ],
+  [
+   "(?<![\\w-])if\\ ropstva(?![\\w-])",
+   "iz ropstva"
+  ],
+  [
+   "(?<![\\w-])If\\ ropstva(?![\\w-])",
+   "Iz ropstva"
+  ],
+  [
+   "(?<![\\w-])čovjekj(?![\\w-])",
+   "čovjek,"
+  ],
+  [
+   "(?<![\\w-])Čovjekj(?![\\w-])",
+   "Čovjek,"
+  ],
+  [
+   "(?<![\\w-])potpuim(?![\\w-])",
+   "potpunim"
+  ],
+  [
+   "(?<![\\w-])Potpuim(?![\\w-])",
+   "Potpunim"
+  ],
+  [
+   "(?<![\\w-])mgrijesio(?![\\w-])",
+   "sagriješio"
+  ],
+  [
+   "(?<![\\w-])Mgrijesio(?![\\w-])",
+   "Sagriješio"
+  ],
+  [
+   "(?<![\\w-])t'ismo(?![\\w-])",
+   "Pismo"
+  ],
+  [
+   "(?<![\\w-])T'ismo(?![\\w-])",
+   "Pismo"
+  ],
+  [
+   "(?<![\\w-])recvgiens(?![\\w-])",
+   "recipiens"
+  ],
+  [
+   "(?<![\\w-])Recvgiens(?![\\w-])",
+   "Recipiens"
+  ],
+  [
+   "(?<![\\w-])cructfixvs(?![\\w-])",
+   "crucifixus"
+  ],
+  [
+   "(?<![\\w-])Cructfixvs(?![\\w-])",
+   "Crucifixus"
+  ],
+  [
+   "(?<![\\w-])gdvori(?![\\w-])",
+   "govori"
+  ],
+  [
+   "(?<![\\w-])Gdvori(?![\\w-])",
+   "Govori"
+  ],
+  [
+   "(?<![\\w-])Nam\\]esttt(?![\\w-])",
+   "Namjestit"
+  ],
+  [
+   "(?<![\\w-])fEx(?![\\w-])",
+   "(Ex"
+  ],
+  [
+   "(?<![\\w-])in\\ qmbus(?![\\w-])",
+   "in quibus"
+  ],
+  [
+   "(?<![\\w-])In\\ qmbus(?![\\w-])",
+   "In quibus"
+  ],
+  [
+   "(?<![\\w-])pripiavu(?![\\w-])",
+   "pripravu"
+  ],
+  [
+   "(?<![\\w-])Pripiavu(?![\\w-])",
+   "Pripravu"
+  ],
+  [
+   "(?<![\\w-])aguarmn(?![\\w-])",
+   "aquarum"
+  ],
+  [
+   "(?<![\\w-])Aguarmn(?![\\w-])",
+   "Aquarum"
+  ],
+  [
+   "(?<![\\w-])sahis(?![\\w-])",
+   "salus"
+  ],
+  [
+   "(?<![\\w-])Sahis(?![\\w-])",
+   "Salus"
+  ],
+  [
+   "(?<![\\w-])nijesu\\ upotrijebiji(?![\\w-])",
+   "nijesu upotrijebili"
+  ],
+  [
+   "(?<![\\w-])Nijesu\\ upotrijebiji(?![\\w-])",
+   "Nijesu upotrijebili"
+  ],
+  [
+   "(?<![\\w-])Ili\\ initiantur(?![\\w-])",
+   "hi initiantur"
+  ],
+  [
+   "(?<![\\w-])megj\\ pozvanim(?![\\w-])",
+   "megju pozvanim"
+  ],
+  [
+   "(?<![\\w-])Megj\\ pozvanim(?![\\w-])",
+   "Megju pozvanim"
+  ],
+  [
+   "(?<![\\w-])mej\\ pozvanim(?![\\w-])",
+   "megju pozvanim"
+  ],
+  [
+   "(?<![\\w-])Mej\\ pozvanim(?![\\w-])",
+   "Megju pozvanim"
+  ],
+  [
+   "(?<![\\w-])cibmn(?![\\w-])",
+   "cibum"
+  ],
+  [
+   "(?<![\\w-])Cibmn(?![\\w-])",
+   "Cibum"
+  ],
+  [
+   "(?<![\\w-])ublažinio(?![\\w-])",
+   "ublažimo"
+  ],
+  [
+   "(?<![\\w-])Ublažinio(?![\\w-])",
+   "Ublažimo"
+  ],
+  [
+   "(?<![\\w-])cistihstu(?![\\w-])",
+   "čistilištu"
+  ],
+  [
+   "(?<![\\w-])Cistihstu(?![\\w-])",
+   "Čistilištu"
+  ],
+  [
+   "(?<![\\w-])najzapustenije(?![\\w-])",
+   "najzapuštenije"
+  ],
+  [
+   "(?<![\\w-])Najzapustenije(?![\\w-])",
+   "Najzapuštenije"
+  ],
+  [
+   "(?<![\\w-])dostojam(?![\\w-])",
+   "dostojan"
+  ],
+  [
+   "(?<![\\w-])Dostojam(?![\\w-])",
+   "Dostojan"
+  ],
+  [
+   "(?<![\\w-])po\\-\\ crju(?![\\w-])",
+   "pogju"
+  ],
+  [
+   "(?<![\\w-])Po\\-\\ crju(?![\\w-])",
+   "Pogju"
+  ],
+  [
+   "(?<![\\w-])govdri(?![\\w-])",
+   "govori"
+  ],
+  [
+   "(?<![\\w-])Govdri(?![\\w-])",
+   "Govori"
+  ],
+  [
+   "(?<![\\w-])obdjeiava(?![\\w-])",
+   "obdjelava"
+  ],
+  [
+   "(?<![\\w-])Obdjeiava(?![\\w-])",
+   "Obdjelava"
+  ],
+  [
+   "(?<![\\w-])čekjć(?![\\w-])",
+   "čekić"
+  ],
+  [
+   "(?<![\\w-])Čekjć(?![\\w-])",
+   "Čekić"
+  ],
+  [
+   "(?<![\\w-])izbavik(?![\\w-])",
+   "izbavih"
+  ],
+  [
+   "(?<![\\w-])Izbavik(?![\\w-])",
+   "Izbavih"
+  ],
+  [
+   "(?<![\\w-])ijepimo(?![\\w-])",
+   "lijepimo"
+  ],
+  [
+   "(?<![\\w-])Ijepimo(?![\\w-])",
+   "Lijepimo"
+  ],
+  [
+   "(?<![\\w-])iože\\ reći(?![\\w-])",
+   "može reći"
+  ],
+  [
+   "(?<![\\w-])Iože\\ reći(?![\\w-])",
+   "Može reći"
+  ],
+  [
+   "(?<![\\w-])hahe(?![\\w-])",
+   "habe"
+  ],
+  [
+   "(?<![\\w-])trahi\\-",
+   "trahi."
+  ],
+  [
+   "(?<![\\w-])Trahi\\-",
+   "Trahi."
+  ],
+  [
+   "(?<![\\w-])Tecum\\ hahita(?![\\w-])",
+   "Tecum habita"
+  ],
+  [
+   "(?<![\\w-])podlazem(?![\\w-])",
+   "podlažem"
+  ],
+  [
+   "(?<![\\w-])Podlazem(?![\\w-])",
+   "Podlažem"
   ]
  ],
  "names": [
-  "abjectione",
-  "ablactationis",
-  "ablactatos",
-  "ablactatus",
-  "abneget",
-  "abominatio",
-  "abscondas",
-  "absconderunt",
-  "abscondi",
-  "abscondisti",
-  "abscondita",
-  "absconditi",
-  "abscondito",
-  "absit",
-  "absque",
-  "abstinere",
-  "abundantia",
-  "abundantius",
-  "abundare",
-  "accedet",
-  "accepimus",
-  "accepisti",
-  "acceptus",
-  "accidentia",
-  "accincti",
-  "accipere",
-  "accipiant",
-  "accipitis",
-  "accipitur",
-  "accuratius",
-  "accuset",
-  "acrius",
-  "actibus",
-  "actuum",
-  "acutus",
-  "adae",
-  "adagnitionem",
-  "adducite",
-  "adesi",
-  "adest",
-  "adii",
-  "adinventiones",
-  "adinventionibus",
-  "adjuvit",
-  "administrat",
-  "adoptionem",
-  "adoraverunt",
-  "adulatione",
-  "advenas",
-  "advenientes",
-  "adversa",
-  "adversantur",
-  "adversario",
-  "adversum",
-  "advesperascit",
-  "advocatum",
-  "aedificant",
-  "aedificare",
-  "aedificaret",
-  "aedificaretur",
-  "aedificas",
-  "aedificaverit",
-  "aedificii",
-  "aegypti",
-  "aegyptiorum",
-  "aegyptum",
-  "aemulatio",
-  "aequo",
-  "aerem",
-  "aereum",
-  "aerumna",
-  "aestimans",
-  "aestimant",
-  "aestuas",
-  "affectus",
-  "afferat",
-  "afficiant",
-  "affirmationes",
-  "afflictio",
-  "affligi",
-  "affligitur",
-  "affluens",
-  "aggravat",
-  "agitat",
-  "agitur",
-  "agnitione",
-  "agrestem",
-  "aguntur",
-  "alacritate",
-  "alacriter",
-  "alarum",
-  "alienae",
-  "alienas",
-  "alienigena",
-  "alienus",
-  "alimenta",
-  "alimentum",
-  "alioquin",
-  "aliquem",
-  "aliquibus",
-  "aliquid",
-  "aliquod",
-  "aliud",
-  "allidet",
-  "alternantium",
-  "altilia",
-  "altitudinem",
-  "altitudo",
-  "altius",
-  "amabit",
-  "amando",
-  "amant",
-  "amantes",
-  "amaritudinem",
-  "amaritudinis",
-  "amaritudo",
-  "amasti",
-  "amaveris",
-  "ambitu",
-  "ambulabam",
-  "ambulabo",
-  "ambulabunt",
-  "ambulantes",
-  "ambulare",
-  "ambulaveris",
-  "ambulavero",
-  "ambvlate",
-  "amicae",
-  "amicam",
-  "amice",
-  "amicis",
-  "amictus",
-  "amittantur",
-  "amittat",
-  "amplexus",
-  "amplius",
-  "ancillam",
-  "ancillari",
-  "anethum",
-  "angelum",
-  "angelus",
-  "angustia",
-  "angustiis",
-  "animabus",
-  "animam",
-  "animis",
-  "animum",
-  "annuit",
-  "annuntiabitis",
-  "aperiatur",
-  "aperiret",
-  "apertum",
-  "apostolo",
-  "appareas",
-  "appares",
-  "appetentiam",
-  "appetit",
-  "appetitores",
-  "applicitum",
-  "apponat",
-  "apprehendant",
-  "apprehendat",
-  "apprehende",
-  "apprehendit",
-  "appropinquabit",
-  "appropinquantes",
-  "aptasti",
-  "aptus",
-  "aquae",
-  "aquarum",
-  "aquila",
-  "aquilonis",
-  "aratrum",
-  "arbitratus",
-  "arbor",
-  "arcam",
-  "arcana",
-  "arctius",
-  "arcus",
-  "ardebit",
-  "ardentius",
-  "ardet",
-  "arentia",
-  "arescet",
-  "areum",
-  "argenteis",
-  "argento",
-  "argentum",
-  "argumentum",
-  "arietibus",
-  "armatus",
-  "armentorum",
-  "aromatibus",
-  "arrogans",
-  "arrogat",
-  "ascendam",
-  "ascende",
-  "ascendente",
-  "aspectum",
-  "asperitate",
-  "asperum",
-  "aspice",
-  "aspiciat",
-  "aspiciebat",
-  "aspicientes",
-  "assecuti",
-  "asserentes",
-  "asserere",
-  "assidue",
-  "assuefacere",
-  "attendissem",
-  "attendito",
-  "attulerit",
-  "audeant",
-  "audeo",
-  "audes",
-  "audias",
-  "audiat",
-  "audiendum",
-  "audientes",
-  "audientibus",
-  "audieritis",
-  "audirent",
-  "audiri",
-  "audita",
-  "auditum",
-  "auem",
-  "aufer",
-  "auferam",
-  "auferantur",
-  "auia",
-  "auibus",
-  "aureae",
-  "auris",
-  "aurum",
-  "avertatur",
-  "avertere",
-  "avertis",
-  "avertisti",
-  "avulsos",
-  "baculus",
-  "barbarus",
-  "beate",
-  "beatitudini",
-  "beatius",
-  "bella",
-  "bellatores",
-  "bellum",
-  "benedicimus",
-  "benedixeris",
-  "beneficii",
-  "beneplacitum",
-  "bestiam",
-  "beuum",
-  "biberet",
-  "bibetis",
-  "bibitis",
-  "blandiatur",
-  "blandientur",
-  "blasphemiae",
-  "blasphemus",
-  "bonam",
-  "boni",
-  "bono",
-  "boves",
-  "brachia",
-  "cadam",
-  "cadentem",
-  "cadere",
-  "calamo",
-  "calcas",
-  "calice",
-  "calicis",
-  "camino",
-  "canem",
-  "canos",
-  "cantus",
-  "cape",
-  "capientes",
-  "captivantem",
-  "carcer",
-  "carere",
-  "caritatem",
-  "carnalibus",
-  "carnes",
-  "carnibus",
-  "castigasti",
-  "castigati",
-  "castigo",
-  "catenam",
-  "cato",
-  "causam",
-  "caverna",
-  "cecidimus",
-  "celsitudinis",
-  "certamen",
-  "certandum",
-  "certare",
-  "certaverit",
-  "certissimum",
-  "certius",
-  "certum",
-  "cervices",
-  "cervorum",
-  "ceteri",
-  "cetero",
-  "ceterorum",
-  "chordarum",
-  "christi",
-  "christo",
-  "christum",
-  "christus",
-  "cibus",
-  "ciliciis",
-  "circuit",
-  "circumcisio",
-  "circumdabor",
-  "circumferentes",
-  "clamas",
-  "clamet",
-  "clauso",
-  "clavem",
-  "coecus",
-  "coelestia",
-  "coenam",
-  "coepit",
-  "cogimur",
-  "cogita",
-  "cogitabam",
-  "cogitabit",
-  "cogitandus",
-  "cogitare",
-  "cogitas",
-  "cogitatio",
-  "cogitationum",
-  "cogitatur",
-  "cogitemus",
-  "cognationis",
-  "cognatis",
-  "cognatorum",
-  "cognatos",
-  "cogniti",
-  "cognoscant",
-  "cognoscitur",
-  "cognoverunt",
-  "cognovi",
-  "cohaeredes",
-  "cohibere",
-  "colligent",
-  "colliguntur",
-  "colorant",
-  "columnae",
-  "combureris",
-  "comedam",
-  "comedi",
-  "comedit",
-  "comitetur",
-  "commendans",
-  "commendat",
-  "commendaverunt",
-  "commoriatur",
-  "commovear",
-  "communicatione",
-  "commutatione",
-  "comparare",
-  "comparatus",
-  "compassionem",
-  "compellunt",
-  "competens",
-  "complacuit",
-  "completurus",
-  "comprehensus",
-  "concidit",
-  "concisus",
-  "concremamini",
-  "concubitus",
-  "concupi",
-  "concupiscentiae",
-  "concupiscentias",
-  "concupiscentiis",
-  "concupiscere",
-  "concupiscet",
-  "concupiscit",
-  "condemnat",
-  "condidisti",
-  "condignae",
-  "conditae",
-  "confessionis",
-  "confidentiam",
-  "confidit",
-  "confidite",
-  "confirmat",
-  "confirmatur",
-  "conflatorio",
-  "confortamini",
-  "confortat",
-  "confractus",
-  "confringet",
-  "confudit",
-  "confugere",
-  "confugias",
-  "confundat",
-  "confunditur",
-  "confusio",
-  "confusus",
-  "conglorificentur",
-  "congregabo",
-  "congregavi",
-  "congregavit",
-  "conscendam",
-  "conscius",
-  "consecrasti",
-  "consecuta",
-  "consentiat",
-  "consequamur",
-  "considerans",
-  "consideravit",
-  "consiliarius",
-  "consolabitur",
-  "consolabor",
-  "consolabuntur",
-  "consolari",
-  "consolata",
-  "conspectu",
-  "conspecturi",
-  "constituam",
-  "constituis",
-  "constituit",
-  "construere",
-  "consuetudinem",
-  "consumare",
-  "consumens",
-  "consumitur",
-  "consummatorem",
-  "consurgam",
-  "contemnatis",
-  "contemplantur",
-  "contemplationis",
-  "contemptibilia",
-  "contemptor",
-  "contemptores",
-  "contemptu",
-  "contenti",
-  "contentionem",
-  "conteratur",
-  "continens",
-  "continentis",
-  "contineris",
-  "continuo",
-  "contrarius",
-  "contristati",
-  "contristemini",
-  "contritio",
-  "contritum",
-  "contumacem",
-  "contumelia",
-  "contumeliis",
-  "contumeliosus",
-  "conturbatus",
-  "convallibus",
-  "convenientibus",
-  "convenit",
-  "conversari",
-  "conversationem",
-  "conversatur",
-  "conversi",
-  "convertatur",
-  "coquum",
-  "cornuta",
-  "coronasti",
-  "corporale",
-  "corpori",
-  "correspondentes",
-  "corripi",
-  "corrumpitur",
-  "corruptibilem",
-  "creare",
-  "creavi",
-  "credebatur",
-  "crederet",
-  "crediderunt",
-  "crescas",
-  "cresce",
-  "crescit",
-  "crescitur",
-  "crucifigentes",
-  "crucifixum",
-  "cruore",
-  "cubiculo",
-  "cubiculum",
-  "cucurri",
-  "cuiusquam",
-  "culum",
-  "cuncta",
-  "cunctas",
-  "cunctis",
-  "cupidi",
-  "cupiditate",
-  "curanda",
-  "curare",
-  "curat",
-  "curet",
-  "current",
-  "curro",
-  "custodiam",
-  "custodiendam",
-  "custodient",
-  "custodierit",
-  "custodierunt",
-  "custosque",
-  "cyminum",
-  "damnat",
-  "damnemur",
-  "daret",
-  "datorem",
-  "dealbaverunt",
-  "debemus",
-  "debetis",
-  "debilis",
-  "deceat",
-  "decepit",
-  "deceptus",
-  "decimatis",
-  "declinat",
-  "decore",
-  "decorem",
-  "dedignationem",
-  "dedit",
-  "deducet",
-  "deducetis",
-  "deducit",
-  "deesset",
-  "defatiget",
-  "deficient",
-  "deficiet",
-  "deforis",
-  "defrauderis",
-  "deglutiret",
-  "dei",
-  "dejicitur",
-  "delebo",
-  "delectat",
-  "delectatur",
-  "delectatus",
-  "delendam",
-  "delicate",
-  "delicatum",
-  "delicias",
-  "deliciis",
-  "delinquam",
-  "deliqui",
-  "demoliti",
-  "demoliuntur",
-  "demus",
-  "denegatur",
-  "dentium",
-  "denuo",
-  "deorsum",
-  "deosculer",
-  "deperire",
-  "deprime",
-  "deputatum",
-  "derelicta",
-  "derelinquentibus",
-  "derelinquit",
-  "dereliqui",
-  "descendens",
-  "descendentem",
-  "descenderes",
-  "deserto",
-  "desertum",
-  "desiderabilia",
-  "desideras",
-  "desideretur",
-  "desideriis",
-  "destrueret",
-  "destruxisti",
-  "desursum",
-  "det",
-  "deterior",
-  "deterius",
-  "detractor",
-  "detrahentem",
-  "deum",
-  "deus",
-  "devorare",
-  "devoret",
-  "dexterae",
-  "diaboli",
-  "diabolicam",
-  "diabolo",
-  "diabolus",
-  "dicam",
-  "dicamus",
-  "dicat",
-  "dicatur",
-  "dicebant",
-  "dicens",
-  "dicitis",
-  "didicerunt",
-  "diebus",
-  "digitorum",
-  "dignus",
-  "dilatasti",
-  "dilatatus",
-  "dilecti",
-  "dilectio",
-  "dilectionem",
-  "dilecto",
-  "dilectum",
-  "dilexerunt",
-  "diligamus",
-  "diligatis",
-  "diligentia",
-  "diminutio",
-  "dimisi",
-  "dimisit",
-  "dimittas",
-  "dimittite",
-  "dinumerare",
-  "dirumpet",
-  "discam",
-  "discamus",
-  "discat",
-  "discedens",
-  "discederet",
-  "discedes",
-  "discedet",
-  "discenda",
-  "discerent",
-  "disceret",
-  "discerpserat",
-  "discerpsit",
-  "disci",
-  "discimus",
-  "discipuli",
-  "discipulus",
-  "discretio",
-  "discretionem",
-  "discumbas",
-  "disperdere",
-  "dispersas",
-  "displiceres",
-  "displicet",
-  "disponit",
-  "disputaverunt",
-  "disrumperes",
-  "dissimulas",
-  "dissipat",
-  "dissipentur",
-  "dius",
-  "diutius",
-  "dividite",
-  "divisorem",
-  "divisus",
-  "divitiae",
-  "divitias",
-  "divitibus",
-  "dixi",
-  "dixisse",
-  "docebit",
-  "doceboque",
-  "docentis",
-  "docturus",
-  "docui",
-  "dolo",
-  "dolore",
-  "doloribus",
-  "dominaberis",
-  "dominari",
-  "dominatorem",
-  "dominatur",
-  "domini",
-  "dormientibus",
-  "draconem",
-  "duae",
-  "dubitationis",
-  "ducat",
-  "ducitur",
-  "dulcedini",
-  "dulciora",
-  "dulcissima",
-  "dulcius",
-  "duplicitas",
-  "eademque",
-  "ebria",
-  "ebrietate",
-  "ecce",
-  "edat",
-  "edocti",
-  "educam",
-  "eduxit",
-  "effugata",
-  "effundunt",
-  "egeris",
-  "eges",
-  "egredietur",
-  "ei",
-  "ejecit",
-  "ejicietur",
-  "ejusmodi",
-  "elati",
-  "elationis",
-  "electorum",
-  "electum",
-  "elevando",
-  "elevantem",
-  "elevatum",
-  "elevaverunt",
-  "elevet",
-  "elevetur",
-  "eligens",
-  "eligitur",
-  "eloquia",
-  "eloquium",
-  "emergit",
-  "emite",
-  "emittis",
-  "enarrant",
-  "entes",
-  "enumerat",
-  "enuntiant",
-  "eorum",
-  "eousque",
-  "ephraim",
-  "equi",
-  "equis",
-  "equus",
-  "eremo",
-  "erigis",
-  "erigit",
-  "errante",
-  "erras",
-  "erubescant",
-  "erubescerem",
-  "eruca",
-  "eructant",
-  "erudiret",
-  "eruditam",
-  "eruditus",
-  "esau",
-  "esaum",
-  "escam",
-  "essemus",
-  "estj",
-  "esurientem",
-  "esurire",
-  "evacuavi",
-  "evacuetur",
-  "evangelizare",
-  "evanuerunt",
-  "evellet",
-  "exactores",
-  "exactoris",
-  "exaltabitur",
-  "exaltabo",
-  "exaltans",
-  "exaltat",
-  "exaltati",
-  "exaltatur",
-  "exaltetur",
-  "exaltor",
-  "examinasti",
-  "examinatur",
-  "exarentur",
-  "excelsa",
-  "excelsi",
-  "excelso",
-  "excelsus",
-  "excessum",
-  "excita",
-  "excitantur",
-  "excolenda",
-  "excusandas",
-  "excusationes",
-  "exercet",
-  "exercetur",
-  "exercitii",
-  "exercituum",
-  "exhibeo",
-  "exibat",
-  "exiens",
-  "existimat",
-  "existimet",
-  "expedit",
-  "experiretur",
-  "experiuntur",
-  "expertus",
-  "exponit",
-  "exprimamus",
-  "expugnatore",
-  "exsecra",
-  "exsiccans",
-  "exspecta",
-  "exspectabo",
-  "exspectamus",
-  "exspectatio",
-  "exstinguit",
-  "exsultate",
-  "exsultatione",
-  "exsultave",
-  "exsultavit",
-  "exsurgat",
-  "exsurge",
-  "exteriorum",
-  "exterminari",
-  "exto",
-  "extollat",
-  "extolli",
-  "extorquet",
-  "extraneus",
-  "extrema",
-  "fabricam",
-  "fabulas",
-  "facerem",
-  "faciamus",
-  "facias",
-  "facie",
-  "faciebat",
-  "faciei",
-  "faciendas",
-  "facientes",
-  "facies",
-  "facilitatem",
-  "facilius",
-  "facio",
-  "facis",
-  "facit",
-  "facitis",
-  "facito",
-  "faciunt",
-  "factet",
-  "factor",
-  "factorem",
-  "fascem",
-  "fasciculum",
-  "fastu",
-  "fateamur",
-  "fatentur",
-  "fatere",
-  "fatigat",
-  "fatigemini",
-  "fatiget",
-  "fatuorum",
-  "fatuus",
-  "favores",
-  "fax",
-  "febribus",
-  "feceritis",
-  "fecitque",
-  "femineum",
-  "femori",
-  "feror",
-  "ferramentum",
-  "ferreo",
-  "fervens",
-  "fervoris",
-  "festinantes",
-  "fiam",
-  "fictilibus",
-  "fidelis",
-  "fidens",
-  "fiducia",
-  "fiduciam",
-  "figmentum",
-  "filiae",
-  "filii",
-  "filios",
-  "firmiores",
-  "fiuo",
-  "flevimus",
-  "fluctibus",
-  "fluenta",
-  "fodit",
-  "foedius",
-  "foenore",
-  "foetidum",
-  "folium",
-  "foraminibus",
-  "forensibus",
-  "foribus",
-  "formasti",
-  "formica",
-  "formidat",
-  "fornace",
-  "fortassis",
-  "forti",
-  "fortia",
-  "fortitudinem",
-  "fortium",
-  "fovea",
-  "fracta",
-  "fractione",
-  "fractionis",
-  "fractura",
-  "frangere",
-  "frangeris",
-  "franguntur",
-  "fratribus",
-  "frequens",
-  "frondes",
-  "frugi",
-  "frumentum",
-  "frusta",
-  "fueris",
-  "fueritis",
-  "fugiamus",
-  "fugiant",
-  "fugiens",
-  "fugientes",
-  "fugiet",
-  "fugis",
-  "fugit",
-  "fuissemus",
-  "fulgeret",
-  "fumi",
-  "fumus",
-  "fundasti",
-  "fundatur",
-  "funduntur",
-  "fungimur",
-  "futurae",
-  "futurus",
-  "gaudent",
-  "gaudete",
-  "gemitus",
-  "generum",
-  "gentilis",
-  "gentium",
-  "geramus",
-  "germinans",
-  "germinatur",
-  "germinet",
-  "gestis",
-  "gestum",
-  "gestus",
-  "gigantes",
-  "gigantum",
-  "gloriabor",
-  "gloriam",
-  "gloriamini",
-  "gloriandum",
-  "gloriantur",
-  "gloriari",
-  "gloriaris",
-  "gloriatur",
-  "glorientur",
-  "glorietur",
-  "glorificaverunt",
-  "glorificetur",
-  "gomorrha",
-  "graditur",
-  "gradus",
-  "graecis",
-  "grandem",
-  "grandis",
-  "grandium",
-  "gratuitis",
-  "gravaris",
-  "graventur",
-  "gravia",
-  "graviora",
-  "graviores",
-  "gregibus",
-  "grex",
-  "guomam",
-  "habeam",
-  "habeas",
-  "habeat",
-  "habebit",
-  "habebitis",
-  "habere",
-  "habes",
-  "habetis",
-  "habitasset",
-  "habitum",
-  "habui",
-  "haeredes",
-  "haereditarium",
-  "haereditati",
-  "hieron",
-  "hilarem",
-  "hircorum",
-  "holocautomata",
-  "homini",
-  "homo",
-  "honestare",
-  "honestatis",
-  "honestissima",
-  "honoratior",
-  "honore",
-  "honorificati",
-  "honorificetur",
-  "hortatio",
-  "hostiam",
-  "hostibus",
-  "humi",
-  "humilem",
-  "humilia",
-  "humiliabis",
-  "humiliabitur",
-  "humiliari",
-  "humilias",
-  "humiliasti",
-  "humiliat",
-  "humiliatio",
-  "humiliatus",
-  "humiliemus",
-  "humilieris",
-  "humilis",
-  "humilitas",
-  "humilitate",
-  "humilium",
-  "hyacinthis",
-  "hypocritae",
-  "ibunt",
-  "idest",
-  "iesum",
-  "ignobilia",
-  "ignobilitatem",
-  "ignominia",
-  "ignominiae",
-  "ignorare",
-  "ignoro",
-  "ignoti",
-  "iit",
-  "illa",
-  "illae",
-  "illicitas",
-  "illicitum",
-  "illucque",
-  "illudendum",
-  "illumina",
-  "imbecillitatem",
-  "imbecillitates",
-  "imine",
-  "imitandam",
-  "imitari",
-  "immineat",
-  "immortali",
-  "immunditia",
-  "immunditiam",
-  "immundum",
-  "impeditioris",
-  "imperfectione",
-  "imperium",
-  "impinguatus",
-  "implebo",
-  "improperium",
-  "imprudens",
-  "impudentia",
-  "impugnari",
-  "impugnet",
-  "incarnavit",
-  "incedentem",
-  "incertum",
-  "incideritis",
-  "incidet",
-  "incipe",
-  "incipias",
-  "incitent",
-  "inclinabit",
-  "inclinata",
-  "inclinatur",
-  "incorruptam",
-  "incrassatus",
-  "incrementum",
-  "indecorum",
-  "indiarum",
-  "indiges",
-  "indignationis",
-  "indignum",
-  "indomitus",
-  "induite",
-  "inebrians",
-  "infamiam",
-  "infantis",
-  "infelicitas",
-  "infesti",
-  "infietur",
-  "infinitis",
-  "infirmata",
-  "infirmitas",
-  "infirmitate",
-  "infirmitatibus",
-  "infixa",
-  "inflatur",
-  "infractum",
-  "infrunitae",
-  "ingerant",
-  "inhabitet",
-  "inhiare",
-  "inimici",
-  "inimicitia",
-  "inique",
-  "iniquitas",
-  "iniquitate",
-  "iniquitates",
-  "iniquitatibus",
-  "innitaris",
-  "innitentes",
-  "innixa",
-  "innocentem",
-  "inobedienti",
-  "inopiae",
-  "inquietas",
-  "inquinabo",
-  "inquinentur",
-  "inquit",
-  "insidiatur",
-  "insidiis",
-  "insipientibus",
-  "insolens",
-  "inspector",
-  "instabilis",
-  "instabunt",
-  "instantia",
-  "instantius",
-  "institutus",
-  "insuper",
-  "insurgat",
-  "integra",
-  "intellexit",
-  "interfice",
-  "interficiat",
-  "interficit",
-  "interiora",
-  "interiori",
-  "interitum",
-  "interitus",
-  "interpretis",
-  "interroga",
-  "interroget",
-  "intolerabilis",
-  "intrandi",
-  "intretis",
-  "intrinsecus",
-  "introite",
-  "intuleris",
-  "intus",
-  "inuncta",
-  "inutilem",
-  "inutiles",
-  "inutilis",
-  "invaluere",
-  "inveniam",
-  "inveniamus",
-  "inveniat",
-  "inveniet",
-  "invenietis",
-  "invenisset",
-  "inventus",
-  "inversis",
-  "investigare",
-  "invicem",
-  "invidere",
-  "invisibili",
-  "invisibilia",
-  "invitatus",
-  "invitavit",
-  "invito",
-  "invocavero",
-  "involuti",
-  "ioniam",
-  "ios",
-  "iotis",
-  "ioue",
-  "irascitur",
-  "irascor",
-  "iratus",
-  "irreverenti",
-  "irruet",
-  "israel",
-  "istae",
-  "isto",
-  "iui",
-  "iumentis",
-  "iustitiam",
-  "jacitur",
-  "jactator",
-  "jactent",
-  "jejunans",
-  "jejunas",
-  "jocari",
-  "jonam",
-  "jubes",
-  "jucunditatem",
-  "judaeum",
-  "judaeus",
-  "jurgia",
-  "jurgiis",
-  "justificata",
-  "justificationes",
-  "justificationibus",
-  "justificatus",
-  "justo",
-  "juvenculus",
-  "labiis",
-  "laborabunt",
-  "laborare",
-  "labores",
-  "laboris",
-  "labruscas",
-  "lacrimam",
-  "lacte",
-  "laedet",
-  "laetati",
-  "laetatum",
-  "laetius",
-  "languerent",
-  "laniatur",
-  "lapidem",
-  "lapidibus",
-  "laqueo",
-  "laqueum",
-  "lateat",
-  "lateribus",
-  "latronem",
-  "laudabantur",
-  "laudantis",
-  "lavare",
-  "laverunt",
-  "lectio",
-  "lectis",
-  "lectulus",
-  "legatione",
-  "legatum",
-  "lendes",
-  "levia",
-  "libavit",
-  "liberatus",
-  "liberis",
-  "libet",
-  "libri",
-  "licuit",
-  "ligavit",
-  "lilium",
-  "linguae",
-  "lites",
-  "locupletatus",
-  "locusta",
-  "longas",
-  "loqu",
-  "loquar",
-  "loquaris",
-  "loquebantur",
-  "loquebar",
-  "loquendo",
-  "loquendum",
-  "loquimini",
-  "loquitur",
-  "lorum",
-  "lucens",
-  "luciferum",
-  "ludus",
-  "lugubri",
-  "lumbricos",
-  "maceriae",
-  "magnatorum",
-  "magnificare",
-  "magnificas",
-  "magnis",
-  "magnitudine",
-  "magnopere",
-  "maiori",
-  "majestas",
-  "malachias",
-  "malleus",
-  "mancipium",
-  "mandatum",
-  "mandavero",
-  "mandavit",
-  "manducabis",
-  "manducandum",
-  "manducare",
-  "manducari",
-  "manducat",
-  "manens",
-  "manentem",
-  "manhu",
-  "manifestes",
-  "manifestumque",
-  "manserit",
-  "mansi",
-  "manu",
-  "mardochaeum",
-  "masticare",
-  "materialem",
-  "matrisque",
-  "matthaei",
-  "maxillas",
-  "mediocrum",
-  "meditari",
-  "meditetur",
-  "melini",
-  "membris",
-  "membrum",
-  "memoriale",
-  "menstruate",
-  "mentes",
-  "mentis",
-  "mentitur",
-  "mercenarii",
-  "merebatur",
-  "merentur",
-  "meretur",
-  "metuit",
-  "meum",
-  "michol",
-  "migret",
-  "milii",
-  "militant",
-  "mille",
-  "milvus",
-  "minima",
-  "minime",
-  "ministerium",
-  "ministrat",
-  "ministrator",
-  "mirabilis",
-  "mirabilium",
-  "mirabilius",
-  "miserabilis",
-  "miserationibus",
-  "miserentur",
-  "miseri",
-  "misertus",
+  "bezazleni",
+  "blagosivljaj",
+  "bogopsovcem",
+  "boležljivosti",
+  "brblješ",
+  "dangubiš",
+  "džilitanju",
+  "groziše",
+  "hvalevrijednije",
+  "ismjehava",
+  "ismjehivajući",
+  "iznašašća",
   "mislena",
   "mislene",
   "mislenoj",
   "mislenu",
-  "mitibus",
-  "mittam",
-  "mittantur",
-  "mittent",
-  "mittet",
-  "mittetur",
-  "mittite",
-  "modica",
-  "modico",
-  "modos",
-  "momentaneum",
-  "monachorum",
-  "monasticos",
-  "mordere",
-  "morientes",
-  "morientis",
-  "mors",
-  "mortalibus",
-  "mortiferos",
-  "mortificat",
-  "mortificationem",
-  "mortuum",
-  "moveantur",
-  "movebor",
-  "moveret",
-  "moveris",
-  "moves",
-  "muliere",
-  "mulierem",
-  "multiplicat",
-  "multiplicatae",
-  "multiplicatio",
-  "mundana",
-  "mundati",
-  "murorum",
-  "mutaberis",
-  "mutabis",
-  "mutem",
-  "mutiles",
-  "mutos",
-  "nabuchodonosor",
-  "nationes",
-  "nativitatis",
-  "navicula",
-  "naviculam",
-  "necat",
-  "necessitatem",
-  "negabo",
-  "negationes",
-  "negavit",
-  "neglexit",
-  "negligimus",
-  "negligit",
-  "nesciebas",
-  "nesciebatis",
-  "nescierunt",
-  "nesciri",
-  "nescis",
+  "nakvasuje",
+  "nedonoščetom",
+  "neumrtvene",
+  "neumrtvenih",
+  "neumrtveno",
   "neumrtvenost",
   "neumrtvenosti",
-  "nidum",
-  "nihilum",
-  "nititur",
-  "nobiscum",
-  "nocet",
-  "nocuere",
-  "nolis",
-  "nolo",
-  "noluisti",
-  "nominat",
-  "nominemur",
-  "norum",
-  "notos",
   "novaštva",
   "novaštvo",
   "novaštvu",
-  "novem",
-  "noverim",
-  "noverit",
-  "novissimis",
-  "novissimum",
-  "novissimus",
-  "nubes",
-  "nubium",
-  "nudetur",
-  "nuditas",
-  "nugae",
-  "nullius",
-  "numerum",
-  "nummi",
-  "nunc",
-  "nuntiabo",
-  "nuptias",
-  "nutricibus",
-  "nutritius",
-  "nutum",
-  "obdormiam",
-  "obdormis",
-  "obediatur",
-  "oblationem",
-  "oblatus",
-  "oblectatur",
-  "obliti",
-  "oblivionem",
-  "obliviscaris",
-  "obliviscere",
-  "obscuro",
-  "obsecrationibus",
-  "obsonii",
-  "obtemperes",
-  "obteritur",
-  "obtulit",
-  "occasiones",
-  "occideret",
-  "occiderit",
-  "occisa",
-  "occursu",
-  "octoginta",
-  "offendat",
-  "offendit",
-  "offeramus",
-  "offerendi",
-  "olei",
-  "oleum",
+  "nusput",
+  "odmekne",
+  "oduravao",
+  "olahkoćuju",
+  "olakoćujemo",
   "omalovaživan",
   "omalovaživani",
-  "omittere",
-  "omnium",
-  "operculum",
-  "operient",
-  "operiretur",
-  "operor",
-  "opinione",
-  "oppidum",
-  "opportuno",
-  "oppugnaris",
-  "opter",
-  "optima",
-  "optimis",
-  "opulentas",
-  "oramus",
-  "oraveris",
-  "ordinare",
-  "osculantur",
-  "osculentur",
-  "ostendis",
-  "ostensione",
-  "otio",
-  "otiosa",
-  "otiose",
-  "otium",
-  "pacis",
-  "pacto",
-  "pactum",
-  "palam",
-  "palliare",
-  "palmes",
-  "palmites",
-  "pannus",
-  "paradisus",
-  "paratum",
-  "paratur",
-  "paravit",
-  "parentis",
-  "pariat",
-  "paropsidis",
-  "participamus",
-  "particula",
-  "partus",
-  "parumper",
-  "parvulas",
-  "parvulus",
-  "pater",
-  "patiaris",
-  "patrem",
-  "pauca",
-  "paulisper",
-  "paulominus",
-  "pavent",
-  "pavidus",
-  "peccarem",
-  "peccasti",
-  "peccator",
-  "peccatore",
-  "peccatores",
-  "peccaverit",
-  "peccavit",
-  "peccetis",
-  "pedes",
-  "pedibus",
-  "pediculos",
-  "pellibus",
-  "pendeamus",
-  "penetralibus",
-  "penetravit",
-  "pennam",
-  "pensant",
-  "penuriam",
-  "pepercit",
-  "percipit",
-  "perdant",
-  "perdas",
-  "perdat",
-  "perdet",
-  "perdiderit",
-  "perdiderunt",
-  "perdidisti",
-  "perdurare",
-  "pereant",
-  "peregrinari",
-  "peregrinationis",
-  "peregrinos",
-  "peregrinus",
-  "perfecisti",
-  "perfectionem",
-  "perficere",
-  "perficietis",
-  "periculosa",
-  "permanebit",
-  "permansistis",
-  "permittas",
-  "permittit",
-  "persecutor",
-  "persecutus",
-  "persequeris",
-  "persuasibilibus",
-  "perterret",
-  "pertrahit",
-  "pertranseat",
-  "pertransibunt",
-  "pertransire",
-  "pervenerit",
-  "pervenit",
-  "petieritis",
-  "petrae",
-  "petunt",
-  "pharaonem",
-  "pharaonis",
-  "pharetra",
-  "pharisaei",
-  "philisthinorum",
-  "pietatique",
-  "pincernarum",
-  "pinguissimus",
-  "piscator",
-  "piscatore",
-  "piscatorem",
-  "placebis",
-  "placere",
-  "placeres",
-  "placuerunt",
-  "plantat",
-  "plebis",
-  "plurima",
-  "pluviam",
-  "pluvias",
-  "poeniteret",
-  "poenituit",
-  "polluit",
-  "ponat",
-  "ponderatio",
-  "ponis",
-  "ponitur",
-  "portabimini",
-  "portabit",
-  "portis",
-  "positus",
-  "possem",
-  "possidere",
-  "possitis",
+  "osebnosti",
+  "osokoliti",
+  "oćutljivom",
+  "podnešamo",
+  "popravljeno",
   "postidimo",
-  "posuisti",
-  "potabo",
-  "potentatibus",
-  "potentior",
-  "poteris",
-  "potestas",
-  "praebebit",
-  "praebent",
-  "praebere",
-  "praebet",
-  "praebuit",
-  "praecepta",
-  "praecepti",
-  "praeceptorum",
-  "praecesserit",
-  "praecessor",
-  "praeclarus",
-  "praecordia",
-  "praecordiis",
-  "praedicari",
-  "praefer",
-  "praemii",
-  "praepara",
-  "praeparationem",
-  "praeparatur",
-  "praeponas",
-  "praepositus",
-  "praeputia",
-  "praeputium",
-  "praestes",
-  "praesumas",
-  "praetendunt",
-  "praevalui",
-  "pravum",
-  "premunt",
-  "presbyterorum",
-  "princeps",
-  "priusquam",
-  "privaret",
-  "probaret",
-  "probatio",
-  "probationem",
-  "probatur",
-  "probatus",
-  "procedant",
-  "prodigia",
-  "producunt",
-  "proeliabantur",
-  "proeliandi",
-  "profeceris",
-  "profecisse",
-  "profecit",
-  "profecto",
-  "proferatur",
-  "proficere",
-  "proficit",
-  "profunda",
-  "profundissimo",
-  "prolongatus",
-  "promamus",
-  "promissa",
-  "promissum",
-  "promovet",
-  "propinquo",
-  "proposuit",
-  "propterea",
-  "prosperis",
-  "prospicientium",
-  "prosternimus",
-  "protector",
-  "protegas",
-  "protegat",
-  "protegis",
-  "proventum",
-  "provocat",
-  "provocent",
-  "proximorum",
-  "prudentiae",
-  "prudentibus",
-  "pruinam",
-  "psallite",
-  "psaltem",
-  "psalterio",
-  "publicanum",
-  "pudet",
-  "puer",
-  "pueritia",
-  "pugna",
-  "pugnam",
-  "pugnantem",
-  "pugno",
-  "pulcherrimum",
-  "pullos",
-  "punctum",
-  "purae",
-  "purgabit",
-  "purgandam",
-  "purum",
-  "pusillis",
-  "putabatur",
-  "putari",
-  "putas",
-  "putasse",
-  "putat",
-  "putata",
-  "putemus",
-  "putet",
-  "putetur",
-  "quaecumque",
-  "quaerat",
-  "quaerebant",
-  "quaerebatis",
-  "quaerens",
-  "quaerent",
-  "quaerere",
-  "quaeretur",
-  "quaeris",
-  "quaerit",
-  "quaeritis",
-  "quaero",
-  "quaerunt",
-  "quaesivit",
-  "quaestionibus",
-  "quamdiu",
-  "quando",
-  "quantum",
-  "quantumlibet",
-  "quare",
-  "quasi",
-  "quei",
-  "quem",
-  "quibus",
-  "quidem",
-  "quidpiam",
-  "quidquid",
-  "quidve",
-  "quies",
-  "quiescere",
-  "quiesceret",
-  "quietem",
-  "quieto",
-  "quis",
-  "quisnam",
-  "quoadusque",
-  "quocumque",
-  "quod",
-  "quomodo",
-  "quondam",
-  "quoniam",
-  "quorum",
-  "quotidie",
-  "rapinam",
-  "rapitur",
-  "raptatur",
-  "recalcitravit",
-  "recedamus",
-  "recepi",
-  "recessit",
-  "recogitabit",
-  "reconciliationis",
-  "recordaremur",
-  "recordatio",
-  "recte",
-  "recti",
-  "rectis",
-  "rectorum",
-  "rectos",
-  "rectus",
-  "recumbe",
-  "reddita",
-  "redeamus",
-  "redemi",
-  "redemptor",
-  "redigo",
-  "redimeres",
-  "redimeret",
-  "rediret",
-  "reducit",
-  "refrenans",
-  "refutantes",
-  "regias",
-  "regrediuntur",
-  "religio",
-  "religioni",
-  "religiosum",
-  "religiosus",
-  "relinquens",
-  "relinquit",
-  "relinquitur",
-  "relinquo",
-  "reliquistis",
-  "remedia",
-  "remedium",
-  "reminiscaris",
-  "remissa",
-  "remunerationem",
-  "renitenti",
-  "repellas",
-  "replemus",
-  "reprehenderit",
-  "reprobabitur",
-  "reprobum",
-  "repugnantem",
-  "repugnantes",
-  "repullulant",
-  "reputatae",
-  "reputet",
-  "requiescat",
-  "requirent",
-  "reservans",
-  "resilientes",
-  "resistentem",
-  "respexissem",
-  "respexisti",
-  "respice",
-  "respiciam",
-  "respiciens",
-  "respiciunt",
-  "resplendent",
-  "respondeas",
-  "restaurantur",
-  "restitistis",
-  "resurgens",
-  "rete",
-  "retribuam",
-  "retributionem",
-  "revelabitur",
-  "revelasti",
-  "revelationum",
-  "revertebantur",
-  "reverteretur",
-  "ridicula",
-  "ridiculis",
-  "ridiculum",
-  "risus",
-  "roborando",
-  "roboratus",
-  "robore",
-  "robur",
-  "rorem",
-  "rubiginem",
-  "rubigo",
-  "rubore",
-  "rugiens",
-  "rumperis",
-  "rusticum",
-  "rutilat",
-  "rutilent",
-  "sacerdotis",
-  "sacerdotum",
-  "sacrilegium",
-  "saecularium",
-  "sagittent",
-  "saltando",
-  "saltantem",
-  "salutari",
-  "salvat",
-  "salvavit",
-  "salvos",
-  "sanabitur",
-  "sanctas",
-  "sanguinem",
-  "sanguis",
-  "sanitas",
-  "sanum",
-  "sapiebam",
-  "sapientiam",
-  "sapientibus",
-  "sapientum",
-  "satanas",
-  "satiari",
-  "satiavit",
-  "sato",
-  "saturabuntur",
-  "saulus",
-  "scandalizati",
-  "scandalum",
-  "sciam",
-  "sciamus",
-  "sciant",
-  "scidum",
-  "sciendum",
-  "scientes",
-  "scientiae",
-  "scies",
-  "scissura",
-  "scitis",
-  "sciunt",
-  "scj",
-  "scoriam",
-  "scribae",
-  "scribo",
-  "scripturis",
-  "sculpantur",
-  "scurrile",
-  "scurris",
-  "scuto",
-  "secat",
-  "secesseris",
-  "sectantur",
-  "securum",
-  "sedeas",
-  "sedebo",
-  "sedentem",
-  "sedimus",
-  "seducat",
-  "seducens",
-  "seducit",
-  "seductores",
-  "segregabis",
-  "semetipsis",
-  "semetipso",
-  "semetipsum",
-  "seminis",
-  "semitas",
-  "sempiternum",
-  "sensatus",
-  "sensibus",
-  "sentiant",
-  "sentiatur",
-  "sentiet",
-  "sentio",
-  "sentit",
-  "separabit",
-  "separare",
-  "sepelire",
-  "sepultos",
-  "sequamini",
-  "sequitur",
-  "serenitate",
-  "sermonum",
-  "sero",
-  "serpentem",
-  "serpentibus",
-  "serpentium",
-  "servabunt",
-  "servanda",
-  "servimus",
-  "servite",
-  "servitutem",
-  "sibimetipsis",
-  "signaculum",
-  "signavit",
-  "significationem",
-  "signum",
-  "silentia",
-  "silentio",
-  "silentium",
-  "silere",
-  "similem",
-  "simulati",
-  "simulatione",
-  "sinebas",
-  "singuli",
-  "sitiens",
+  "potreboćama",
+  "preuzetniji",
+  "samomilja",
+  "sazigjuje",
+  "sazigjujemo",
+  "skrupulogan",
+  "skrupulozan",
   "slavohleplja",
   "slavohleplje",
   "slavohlepljem",
   "slavohleplju",
-  "sociam",
-  "solet",
-  "solidissima",
-  "solitudine",
-  "solitudinem",
-  "solium",
-  "sollum",
-  "solummodo",
-  "solvi",
-  "sonans",
-  "sonat",
-  "sororem",
-  "sorores",
-  "sortes",
-  "spectaculum",
-  "spelunca",
-  "sperant",
-  "sperantium",
-  "spinarum",
-  "spinis",
-  "spinoso",
-  "spirant",
-  "spirantes",
-  "spoliatus",
-  "sponsalia",
-  "stabilis",
-  "stannum",
-  "statuae",
-  "stercore",
-  "stercus",
-  "sterquilinium",
-  "steteris",
-  "steterit",
-  "stimulis",
-  "stimulo",
-  "stipitem",
-  "stolas",
-  "strepitu",
-  "stringat",
-  "studeamus",
-  "studeas",
-  "stulta",
-  "stultitiam",
-  "stultum",
-  "suaviter",
-  "subdidit",
-  "subjugari",
-  "sublimes",
-  "sublimitas",
-  "sublimitate",
-  "submersit",
-  "subversio",
-  "succedentibus",
-  "sufficientes",
-  "sufficientia",
-  "suffocatur",
-  "sugentem",
-  "superabat",
-  "superabundo",
-  "superatur",
-  "superatus",
-  "superbi",
-  "superbia",
-  "superbiam",
-  "superbire",
-  "superbis",
-  "superbit",
-  "superborum",
-  "superbos",
-  "superbus",
-  "superimponere",
-  "superiores",
-  "superius",
-  "suppetunt",
-  "suppleat",
-  "supremum",
-  "surda",
-  "surgere",
-  "suscitare",
-  "suspirare",
-  "sustentare",
-  "sustine",
-  "sustinendi",
-  "sustinere",
-  "tabescant",
-  "tabescebam",
-  "tacebit",
-  "taciti",
-  "taciturnitas",
-  "taciturnus",
-  "tacuisse",
-  "taedio",
-  "taedium",
-  "talibus",
-  "tamquam",
-  "tanti",
-  "tantum",
-  "tantummodo",
-  "tardioris",
-  "tardus",
-  "tauri",
-  "taurorum",
-  "tectum",
-  "tegamur",
-  "tegitur",
-  "tegue",
-  "teipsum",
-  "tempestas",
-  "tempestate",
-  "temporali",
-  "temporalis",
-  "tenebat",
-  "tenebras",
-  "tenebrosa",
-  "teneri",
-  "tenta",
-  "tentare",
-  "tentari",
-  "tentat",
-  "tentatio",
-  "tentatione",
-  "tentationes",
-  "tentationibus",
-  "tentaverit",
-  "tentavit",
-  "tente",
-  "tentetis",
-  "tenuis",
-  "terit",
-  "terram",
-  "terrenis",
-  "terrere",
-  "tetendit",
-  "texere",
-  "texuerunt",
-  "thesauri",
-  "thronum",
-  "thuris",
-  "tibiis",
-  "timebo",
-  "timenda",
-  "timentes",
-  "timentibus",
-  "tione",
-  "titubaret",
-  "tolerare",
-  "tollat",
-  "tornatiles",
-  "torpore",
-  "torporem",
-  "tractanda",
-  "tractat",
-  "tradas",
-  "tradetur",
-  "tradunt",
-  "tranquillitas",
-  "transeat",
-  "transfigit",
-  "transgressorem",
-  "transieris",
-  "transigimus",
-  "transitis",
-  "trementem",
-  "trepidabo",
-  "trepidat",
-  "tribuat",
-  "tribulant",
-  "tribulatio",
-  "tribulatione",
-  "tribulationes",
-  "tribulationibus",
-  "tribulationis",
-  "tuam",
-  "tumet",
-  "tuorum",
-  "turbatus",
-  "turbis",
-  "turpe",
-  "turtur",
-  "tuum",
-  "uberibus",
-  "ubertatis",
-  "ulla",
-  "ultio",
-  "umbrae",
-  "umbram",
-  "unge",
-  "unguam",
-  "uniendo",
-  "universa",
-  "universae",
-  "universam",
-  "universis",
-  "unum",
+  "supstancije",
+  "trideseterostrukim",
+  "ublažimo",
+  "ukorenila",
+  "ukoreniti",
+  "umirene",
+  "umrtvena",
+  "umrtvene",
+  "umrtveni",
+  "umrtvenih",
+  "umrtveno",
+  "umrtvenu",
+  "umrtvivši",
   "upotrebljeno",
-  "urbanive",
-  "urbium",
-  "urens",
-  "urinam",
-  "uritur",
-  "usque",
-  "utar",
-  "utas",
-  "utes",
-  "utiles",
-  "utilis",
-  "utinam",
-  "uvas",
-  "uxorem",
-  "valeant",
-  "vanae",
-  "vanas",
-  "varias",
-  "varios",
-  "vasis",
-  "vehementer",
-  "velamento",
-  "velox",
-  "veniant",
-  "veniebant",
-  "ventatis",
-  "vento",
-  "ventum",
-  "veraces",
-  "verax",
-  "verberans",
-  "verbis",
-  "verborum",
-  "verbosus",
-  "verbum",
-  "verecundia",
-  "vermibus",
-  "vermiculus",
-  "vermium",
-  "vertatur",
-  "verticem",
-  "vespera",
-  "vestibus",
-  "vestimento",
-  "vestri",
-  "vestris",
-  "vestros",
-  "veterem",
-  "vetitam",
-  "vicissim",
-  "vicisti",
-  "victores",
-  "victus",
-  "videamini",
-  "videbitur",
-  "videnda",
-  "videntur",
-  "videres",
-  "viderimus",
-  "viderint",
-  "vides",
-  "videte",
-  "vidisset",
-  "vidisti",
-  "vieti",
-  "vigilat",
-  "vilior",
-  "vilis",
-  "vilissima",
-  "vincentem",
-  "vincere",
-  "vinces",
-  "vindicabor",
-  "vineas",
-  "violenter",
-  "violentis",
-  "virgula",
-  "virilem",
-  "virtutem",
-  "virtuti",
-  "visibilia",
-  "visitas",
-  "visurus",
-  "vitate",
-  "vivamus",
-  "vivant",
-  "vivebat",
-  "vivendi",
-  "viverent",
-  "vivificat",
-  "vivificavit",
-  "vllis",
-  "vocat",
-  "vocatis",
-  "vocatus",
-  "vocavi",
-  "volandum",
-  "volenti",
-  "voluerunt",
-  "voluntariam",
-  "volvitur",
-  "vta",
-  "vulnere",
-  "vulpes",
-  "vultis",
-  "vultui",
-  "vultum",
-  "vulva"
+  "znaličnim",
+  "ćutljivom",
+  "čarkanju",
+  "čudovitoga",
+  "čudovitoj",
+  "šalidžije",
+  "šezdeseterostrukim",
+  "škrcem"
  ]
 }

@@ -1,0 +1,2853 @@
+{
+ "importer": "bible",
+ "layout": "stadler",
+ "title": "Sveto evangjelje Gospodina našega Isusa Krista i Djela apostolska",
+ "author": "Sveto pismo",
+ "dates": "",
+ "about": "Četiri evanđelja i Djela apostolska u prijevodu prvoga vrhbosanskog nadbiskupa (1843. – 1918.)",
+ "translator": "dr. Josip Stadler",
+ "edition": "Sarajevo, Kaptol vrhbosanski, 1912.",
+ "written": "",
+ "shelf": "scripture",
+ "order": 1,
+ "short": "Stadler",
+ "twin": "douay-rheims-bible",
+ "vulgate": true,
+ "evidence": "Sveto Evangjelje G. N. Isusa Krista i Djela Apostolska. Najnoviji hrvatski prijevod s bilješkama. Prvo izdanje 55.000. Sarajevo, 1912. Naklada kaptola vrhbosanskoga. Tiskara Vogler i dr., Sarajevo. Imprimatur: 25. ožujka 1911., Dr. Josephus Stadler.",
+ "rights": "Prijevod je tiskan 1912.; dr. Josip Stadler † 8. prosinca 1918.",
+ "ia": "sveto_evangjelje_g_n_isusa_krista_1912-josip_stadler",
+ "volumes": [
+  [
+   0,
+   [
+    "Matthew",
+    "Mark",
+    "Luke",
+    "John",
+    "Acts"
+   ]
+  ]
+ ],
+ "books": {
+  "Matthew": "Matej",
+  "Mark": "Marko",
+  "Luke": "Luka",
+  "John": "Ivan",
+  "Acts": "Djela apostolska"
+ },
+ "lines": [
+  757,
+  26240
+ ],
+ "titles": [
+  "Bijeg u Egipat.",
+  "Ivan krsti Isusa.",
+  "Isus očisti gubavca.",
+  "Priča o sijaču.",
+  "Bratska opomena.",
+  "Kršćansko praštanje.",
+  "Bogati mladić.",
+  "Kraljevska svadba.",
+  "Glavna zapovijest.",
+  "Farisejski grijesi.",
+  "Kazan Jerusalemu.",
+  "Priprava.",
+  "Isus šalje svoje apostole po svem svijetu.",
+  "Isus počinje propovijedati i izabira prve apostole.",
+  "Suha ruka.",
+  "Druga čudesa Isusova.",
+  "Isus umnožava drugi put hljebove.",
+  "Pitanje o krštenju Ivanovu.",
+  "Prva zapovijest.",
+  "«Prilog udovičin.",
+  "Prilog udovičin.",
+  "Rogjenje Ivanovo.",
+  "Isus propovijeda u Kafarnaumu.",
+  "Blaženstva.",
+  "Sluga satnikov.",
+  "Farisej i grješnica.",
+  "Mišljenje Herodovo o Isusu.",
+  "Apostoli opet kod Isusa.",
+  "Kršćanska molitva.",
+  "Znak Jonin.",
+  "Lakomsitvo i opaki bogataš.",
+  "Potreba pokore.",
+  "Rasipni sin.",
+  "Bratsko karanje.",
+  "Isus proriče svoju muku.",
+  "Opaki vinogradari.",
+  "«: Križni put.",
+  "Križni put.",
+  "Isus iscjeljuje sina jednoga kraljeva čovjeka.",
+  "Sablazan i rasap nekih od učenika.",
+  "Razna mnijenja megju Židovima o Isusu.",
+  "Isus iscijeli čovjeka slijepa od rogjenja.",
+  "Čokot i loze.",
+  "Obećanie Duha Svetoga.",
+  "Povratak Isusov.",
+  "Isus pred velikim vijećem.",
+  "Pošljednji časovi i smrt Isusova.",
+  "Došašće Duha Svetoga.",
+  "Gjakon Stjepan pred velikim vijećem.",
+  "Filip u Samariji.",
+  "Glad i ljubav kršćanska.",
+  "Pavao propovijeda u Antiohiji Pisidijskoj.",
+  "U Listri.",
+  "Povratak u Antiohiju.",
+  "Pavao u Ateni.",
+  "Židovi zaklinju gjavole.",
+  "Pavao u Maćedoniji i u Grčkoj.",
+  "Fariseji i stari običaji.",
+  "Isus iscijeli čovjeka, koji je imao gjavla.",
+  "Farisejsko licemjerstvo.",
+  "Kršćani u Antiohiji.",
+  "Isusa meću u grob.",
+  "Pavao gragjanin",
+  "Iscjeljenje u subotu."
+ ],
+ "fix": {
+  "Matthew 1:5": [
+   [
+    "Boza s Rahabom, a Bez",
+    "Boza s Rahabom, a Boz"
+   ]
+  ],
+  "Matthew 1:6": [
+   [
+    "Salomozna",
+    "Salomona"
+   ]
+  ],
+  "Matthew 2:12": [
+   [
+    "puem",
+    "putem"
+   ]
+  ],
+  "Matthew 3:14": [
+   [
+    "doaziš",
+    "dolaziš"
+   ]
+  ],
+  "Matthew 4:4": [
+   [
+    "Ne Žživičovjek",
+    "Ne živi čovjek"
+   ],
+   [
+    "ista: Božjih",
+    "usta Božjih"
+   ]
+  ],
+  "Matthew 4:14": [
+   [
+    "što. je",
+    "što je"
+   ]
+  ],
+  "Matthew 4:18": [
+   [
+    "Pear",
+    "Petar"
+   ],
+   [
+    "brata njegova; gdje",
+    "brata njegova, gdje"
+   ]
+  ],
+  "Matthew 5:5": [
+   [
+    "jjerćese utješiti",
+    "jer će se utješiti."
+   ]
+  ],
+  "Matthew 5:7": [
+   [
+    "pomiaslovani",
+    "pomilovani"
+   ]
+  ],
+  "Matthew 5:11": [
+   [
+    "sve. zlo",
+    "sve zlo"
+   ]
+  ],
+  "Matthew 5:17": [
+   [
+    "ukinuti. zakon",
+    "ukinuti zakon"
+   ]
+  ],
+  "Matthew 5:21": [
+   [
+    "N e ubij",
+    "Ne ubij"
+   ]
+  ],
+  "Matthew 5:35": [
+   [
+    "ve- likoga",
+    "velikoga"
+   ]
+  ],
+  "Matthew 6:3": [
+   [
+    "čiani",
+    "čini"
+   ]
+  ],
+  "Matthew 7:15": [
+   [
+    "doaze",
+    "dolaze"
+   ]
+  ],
+  "Matthew 7:16": [
+   [
+    "njihovm",
+    "njihovim"
+   ]
+  ],
+  "Matthew 7:18": [
+   [
+    "2lo",
+    "zlo"
+   ]
+  ],
+  "Matthew 7:23": [
+   [
+    "nijesan",
+    "nijesam"
+   ],
+   [
+    "bez:- konje",
+    "bezakonje"
+   ]
+  ],
+  "Matthew 7:24": [
+   [
+    "kanenu",
+    "kamenu"
+   ]
+  ],
+  "Matthew 7:25": [
+   [
+    "vod€",
+    "vode"
+   ],
+   [
+    "kućuvnu",
+    "kuću onu"
+   ]
+  ],
+  "Matthew 8:10": [
+   [
+    "[sraelu",
+    "Israelu"
+   ]
+  ],
+  "Matthew 8:12": [
+   [
+    "zaba",
+    "zuba"
+   ]
+  ],
+  "Matthew 8:23": [
+   [
+    "njim. učenici",
+    "njim učenici"
+   ]
+  ],
+  "Matthew 9:16": [
+   [
+    "hajinu",
+    "haljinu"
+   ]
+  ],
+  "Matthew 9:17": [
+   [
+    "nove, i i oboje",
+    "nove, i oboje"
+   ]
+  ],
+  "Matthew 10:25": [
+   [
+    "gospodar, njegov",
+    "gospodar njegov"
+   ],
+   [
+    "njego- ve",
+    "njegove"
+   ]
+  ],
+  "Matthew 10:27": [
+   [
+    "svjeosti",
+    "svjetlosti"
+   ]
+  ],
+  "Matthew 11:7": [
+   [
+    "TA kad",
+    "A kad"
+   ]
+  ],
+  "Matthew 11:8": [
+   [
+    "hajine",
+    "haljine"
+   ]
+  ],
+  "Matthew 11:25": [
+   [
+    "razumnih EE objavio",
+    "razumnih i objavio"
+   ]
+  ],
+  "Matthew 12:18": [
+   [
+    "sud wće",
+    "sud će"
+   ]
+  ],
+  "Matthew 12:42": [
+   [
+    "Krajica",
+    "Kraljica"
+   ]
+  ],
+  "Matthew 13:43": [
+   [
+    "svo- jega",
+    "svojega"
+   ],
+   [
+    "svo- h jega",
+    "svojega"
+   ]
+  ],
+  "Matthew 14:11": [
+   [
+    "djevoj- :ci",
+    "djevojci"
+   ],
+   [
+    "djevoj- ci",
+    "djevojci"
+   ]
+  ],
+  "Matthew 14:25": [
+   [
+    "čevrtu",
+    "četvrtu"
+   ]
+  ],
+  "Matthew 14:27": [
+   [
+    "A ]Isus",
+    "A Isus"
+   ]
+  ],
+  "Matthew 15:8": [
+   [
+    "Narodovaj",
+    "Narod ovaj"
+   ],
+   [
+    "njeogovo",
+    "njegovo"
+   ]
+  ],
+  "Matthew 15:29": [
+   [
+    "Qalilejskomu",
+    "Galilejskomu"
+   ],
+   [
+    "gotu sjede",
+    "goru sjede"
+   ]
+  ],
+  "Matthew 16:8": [
+   [
+    "hljeoba",
+    "hljeba"
+   ]
+  ],
+  "Matthew 16:10": [
+   [
+    "ljuudi",
+    "ljudi"
+   ]
+  ],
+  "Matthew 16:20": [
+   [
+    "Isus Krist. isus proriče svoju muku.",
+    "Isus Krist."
+   ]
+  ],
+  "Matthew 16:25": [
+   [
+    "izgubit če",
+    "izgubit će"
+   ],
+   [
+    "iz gubi",
+    "izgubi"
+   ],
+   [
+    "naćći",
+    "naći"
+   ]
+  ],
+  "Matthew 17:2": [
+   [
+    "hajine",
+    "haljine"
+   ]
+  ],
+  "Matthew 18:3": [
+   [
+    "kraaljevstvo",
+    "kraljevstvo"
+   ]
+  ],
+  "Matthew 18:4": [
+   [
+    "nebesskom",
+    "nebeskom"
+   ]
+  ],
+  "Matthew 18:18": [
+   [
+    "wi na",
+    "i na"
+   ]
+  ],
+  "Matthew 18:32": [
+   [
+    "g0- spodar",
+    "gospodar"
+   ]
+  ],
+  "Matthew 18:33": [
+   [
+    "kao i ja ma te što",
+    "kao i ja na te što"
+   ]
+  ],
+  "Matthew 19:14": [
+   [
+    "nebesk:",
+    "nebesko."
+   ]
+  ],
+  "Matthew 19:17": [
+   [
+    "hoćeš dx ugješ",
+    "hoćeš da ugješ"
+   ]
+  ],
+  "Matthew 20:21": [
+   [
+    "jedan. s lijeve",
+    "jedan s lijeve"
+   ]
+  ],
+  "Matthew 23:7": [
+   [
+    "i da $ ih",
+    "i da ih"
+   ],
+   [
+    "da $ ih",
+    "da ih"
+   ]
+  ],
+  "Matthew 23:18": [
+   [
+    "žrvenikom",
+    "žrtvenikom"
+   ]
+  ],
+  "Matthew 25:20": [
+   [
+    "taenata",
+    "talenata"
+   ]
+  ],
+  "Matthew 25:24": [
+   [
+    "kiipiš",
+    "kupiš"
+   ]
+  ],
+  "Matthew 25:26": [
+   [
+    "kiipim",
+    "kupim"
+   ]
+  ],
+  "Matthew 25:37": [
+   [
+    "nahra- - nismo",
+    "nahranismo"
+   ]
+  ],
+  "Matthew 25:41": [
+   [
+    "gjavlu Ri angjelima",
+    "gjavlu i angjelima"
+   ]
+  ],
+  "Mark 1:3": [
+   [
+    "staze njegove! kids!",
+    "staze njegove!"
+   ]
+  ],
+  "Mark 1:9": [
+   [
+    "Iuto vrijeme",
+    "I u to vrijeme"
+   ],
+   [
+    "Naza- oreta",
+    "Nazareta"
+   ]
+  ],
+  "Mark 1:16": [
+   [
+    "GQalilejskoga",
+    "Galilejskoga"
+   ]
+  ],
+  "Mark 1:19": [
+   [
+    "odande. ugleda",
+    "odande ugleda"
+   ]
+  ],
+  "Mark 1:36": [
+   [
+    "1I za",
+    "I za"
+   ]
+  ],
+  "Mark 2:6": [
+   [
+    "književnizka",
+    "književnika"
+   ]
+  ],
+  "Mark 3:10": [
+   [
+    "ko. jigod",
+    "kojigod"
+   ],
+   [
+    "dotak- \"onu.",
+    "dotaknu."
+   ]
+  ],
+  "Mark 3:15": [
+   [
+    "dade. im",
+    "dade im"
+   ]
+  ],
+  "Mark 5:39": [
+   [
+    "ššta",
+    "šta"
+   ]
+  ],
+  "Mark 6:10": [
+   [
+    "izli gjete",
+    "izigjete"
+   ]
+  ],
+  "Mark 6:43": [
+   [
+    "pu- «nih",
+    "punih"
+   ]
+  ],
+  "Mark 6:48": [
+   [
+    "ih. gdje",
+    "ih gdje"
+   ]
+  ],
+  "Mark 6:50": [
+   [
+    "s njimai reče",
+    "s njima i reče"
+   ]
+  ],
+  "Mark 6:51": [
+   [
+    "vjear",
+    "vjetar"
+   ]
+  ],
+  "Mark 6:54": [
+   [
+    "po- # znaše",
+    "poznaše"
+   ]
+  ],
+  "Mark 7:6": [
+   [
+    "daletko",
+    "daleko"
+   ]
+  ],
+  "Mark 7:9": [
+   [
+    "1I reče",
+    "I reče"
+   ]
+  ],
+  "Mark 8:3": [
+   [
+    "ođ njih",
+    "od njih"
+   ]
+  ],
+  "Mark 8:35": [
+   [
+    "evangje- lja",
+    "evangjelja"
+   ]
+  ],
+  "Mark 9:17": [
+   [
+    "tvolim",
+    "tvojim"
+   ]
+  ],
+  "Mark 9:42": [
+   [
+    "odsijeci je ;. bolje",
+    "odsijeci je; bolje"
+   ]
+  ],
+  "Mark 9:43": [
+   [
+    "ne u- «mire",
+    "ne umire"
+   ]
+  ],
+  "Mark 9:47": [
+   [
+    "se sne gasi",
+    "se ne gasi"
+   ]
+  ],
+  "Mark 10:6": [
+   [
+    "zženu",
+    "ženu"
+   ]
+  ],
+  "Mark 10:30": [
+   [
+    "sestaa",
+    "sestara"
+   ]
+  ],
+  "Mark 10:39": [
+   [
+    "Aoni mu",
+    "A oni mu"
+   ]
+  ],
+  "Mark 10:43": [
+   [
+    "u ego koji",
+    "nego koji"
+   ],
+   [
+    "ne- “ka",
+    "neka"
+   ]
+  ],
+  "Mark 10:45": [
+   [
+    "jerisin",
+    "jer i Sin"
+   ]
+  ],
+  "Mark 11:6": [
+   [
+    "; -i ostaviše",
+    "; i ostaviše"
+   ]
+  ],
+  "Mark 11:8": [
+   [
+    "hajine",
+    "haljine"
+   ]
+  ],
+  "Mark 11:15": [
+   [
+    "I jušavši",
+    "I ušavši"
+   ]
+  ],
+  "Mark 11:25": [
+   [
+    "Ootac",
+    "Otac"
+   ],
+   [
+    "o- prosti",
+    "oprosti"
+   ]
+  ],
+  "Mark 11:26": [
+   [
+    "Aoko li",
+    "Ako li"
+   ]
+  ],
+  "Mark 12:19": [
+   [
+    "komubratumrei",
+    "komu brat umre i"
+   ]
+  ],
+  "Mark 12:36": [
+   [
+    "nogama sztvojim",
+    "nogama tvojim"
+   ]
+  ],
+  "Mark 13:14": [
+   [
+    "Kkađ",
+    "Kad"
+   ]
+  ],
+  "Mark 13:25": [
+   [
+    "Zzvijezde",
+    "Zvijezde"
+   ]
+  ],
+  "Mark 14:22": [
+   [
+    "U zmite",
+    "Uzmite"
+   ]
+  ],
+  "Mark 14:36": [
+   [
+    "čašu -ovu",
+    "čašu ovu"
+   ]
+  ],
+  "Mark 15:4": [
+   [
+    "odgovarašr",
+    "odgovaraš?"
+   ]
+  ],
+  "Mark 15:21": [
+   [
+    "poljax da",
+    "polja, da"
+   ]
+  ],
+  "Mark 15:34": [
+   [
+    "sabaktani?, što",
+    "sabaktani? što"
+   ]
+  ],
+  "Mark 16:6": [
+   [
+    "Isusa Glava 1 Vidi gl. 28. kod Mateja s bilješkama. tražite",
+    "Isusa tražite"
+   ]
+  ],
+  "Mark 16:15": [
+   [
+    "evangjew&lje",
+    "evangjelje"
+   ]
+  ],
+  "Mark 16:17": [
+   [
+    "govoriti;j",
+    "govoriti;"
+   ]
+  ],
+  "Luke 1:9": [
+   [
+    "Gospodnji i. da",
+    "Gospodnji i da"
+   ]
+  ],
+  "Luke 1:16": [
+   [
+    "0- bratiti",
+    "obratiti"
+   ]
+  ],
+  "Luke 1:17": [
+   [
+    "Iijinoj",
+    "Ilijinoj"
+   ]
+  ],
+  "Luke 1:29": [
+   [
+    "GA ona",
+    "A ona"
+   ]
+  ],
+  "Luke 1:32": [
+   [
+    "uvijek,y",
+    "uvijek,"
+   ]
+  ],
+  "Luke 1:39": [
+   [
+    "žur- “ono",
+    "žurno"
+   ]
+  ],
+  "Luke 1:59": [
+   [
+    "PO imenu",
+    "po imenu"
+   ],
+   [
+    "osmi dan, dogjoše",
+    "osmi dan dogjoše"
+   ]
+  ],
+  "Luke 2:13": [
+   [
+    "lujedan put",
+    "I u jedan put"
+   ]
+  ],
+  "Luke 2:24": [
+   [
+    "golubića. vas",
+    "golubića."
+   ]
+  ],
+  "Luke 2:36": [
+   [
+    "-ostarjela",
+    "ostarjela"
+   ]
+  ],
+  "Luke 2:42": [
+   [
+    "4221 kad",
+    "I kad"
+   ]
+  ],
+  "Luke 3:8": [
+   [
+    "oca-Abrahama",
+    "oca Abrahama"
+   ]
+  ],
+  "Luke 3:20": [
+   [
+    "Herod; —isvrh",
+    "Herod; i svrh"
+   ]
+  ],
+  "Luke 3:24": [
+   [
+    "Ja- nina",
+    "Janina"
+   ]
+  ],
+  "Luke 3:30": [
+   [
+    "Eliai kimova",
+    "Eliakimova"
+   ]
+  ],
+  "Luke 4:10": [
+   [
+    "A ngjelima",
+    "Angjelima"
+   ]
+  ],
+  "Luke 4:18": [
+   [
+    "za-. to",
+    "zato"
+   ]
+  ],
+  "Luke 4:22": [
+   [
+    "1Isvi",
+    "I svi"
+   ]
+  ],
+  "Luke 4:29": [
+   [
+    "da “bi ga",
+    "da bi ga"
+   ]
+  ],
+  "Luke 4:44": [
+   [
+    "Galiejskim",
+    "Galilejskim"
+   ]
+  ],
+  "Luke 5:5": [
+   [
+    "odgovaraući Simos",
+    "odgovarajući Simon"
+   ]
+  ],
+  "Luke 5:18": [
+   [
+    "traže- hu",
+    "tražahu"
+   ]
+  ],
+  "Luke 6:2": [
+   [
+    "fari. seja",
+    "fariseja"
+   ]
+  ],
+  "Luke 6:6": [
+   [
+    "čotvjek",
+    "čovjek"
+   ]
+  ],
+  "Luke 6:10": [
+   [
+    "ezdratl vi",
+    "ozdravi"
+   ]
+  ],
+  "Luke 6:13": [
+   [
+    "dvanaešstoricu",
+    "dvanaestoricu"
+   ]
+  ],
+  "Luke 6:15": [
+   [
+    "Simoić na",
+    "Simona"
+   ]
+  ],
+  "Luke 6:19": [
+   [
+    "izažaše",
+    "izlažaše"
+   ]
+  ],
+  "Luke 6:20": [
+   [
+    "Ion podignuvši",
+    "I on podignuvši"
+   ]
+  ],
+  "Luke 6:21": [
+   [
+    "vamia",
+    "vama"
+   ]
+  ],
+  "Luke 6:31": [
+   [
+    "vinjima",
+    "vi njima"
+   ]
+  ],
+  "Luke 7:10": [
+   [
+    "kući. oni",
+    "kući oni"
+   ]
+  ],
+  "Luke 7:22": [
+   [
+    "reče. im",
+    "reče im"
+   ]
+  ],
+  "Luke 7:27": [
+   [
+    "pred li ocem",
+    "pred licem"
+   ],
+   [
+    "tvojim,koji",
+    "tvojim, koji"
+   ],
+   [
+    "put voj",
+    "put tvoj"
+   ]
+  ],
+  "Luke 7:30": [
+   [
+    "odhbaciše",
+    "odbaciše"
+   ]
+  ],
+  "Luke 7:37": [
+   [
+    "sjede za stol. —.I gle",
+    "sjede za stol. I gle"
+   ]
+  ],
+  "Luke 8:18": [
+   [
+    "njega. ono",
+    "njega ono"
+   ]
+  ],
+  "Luke 8:21": [
+   [
+    "Mati oja",
+    "Mati moja"
+   ]
+  ],
+  "Luke 8:25": [
+   [
+    "uplašivši. se. čugjahu. se. govoreći.jedan",
+    "uplašivši se čugjahu se govoreći jedan"
+   ]
+  ],
+  "Luke 8:28": [
+   [
+    "k. njemu",
+    "k njemu"
+   ],
+   [
+    "ja imam, s tobom",
+    "ja imam s tobom"
+   ],
+   [
+    "molim: te",
+    "molim te"
+   ]
+  ],
+  "Luke 8:40": [
+   [
+    "nai rod",
+    "narod"
+   ]
+  ],
+  "Luke 8:41": [
+   [
+    "[susovim",
+    "Isusovim"
+   ]
+  ],
+  "Luke 8:52": [
+   [
+    "nego “spava",
+    "nego spava"
+   ]
+  ],
+  "Luke 9:7": [
+   [
+    "Herod. četverovlasnik",
+    "Herod četverovlasnik"
+   ]
+  ],
+  "Luke 9:11": [
+   [
+    "isejeljivaše",
+    "iscjeljivaše"
+   ]
+  ],
+  "Luke 9:26": [
+   [
+    "menei",
+    "mene i"
+   ],
+   [
+    "došle",
+    "dogje"
+   ]
+  ],
+  "Luke 9:32": [
+   [
+    "Pear i",
+    "Petar i"
+   ]
+  ],
+  "Luke 10:9": [
+   [
+    "iscjejujte",
+    "iscjeljujte"
+   ]
+  ],
+  "Luke 10:17": [
+   [
+    "tvoje. |:: I reče im: Ja vidjeh sotonu gdje spao s neba kao munja.",
+    "tvoje."
+   ]
+  ],
+  "Luke 10:30": [
+   [
+    "pola mri tva",
+    "pola mrtva"
+   ]
+  ],
+  "Luke 10:42": [
+   [
+    "porebno",
+    "potrebno"
+   ]
+  ],
+  "Luke 11:4": [
+   [
+    "jer # mi",
+    "jer i mi"
+   ]
+  ],
+  "Luke 11:13": [
+   [
+    "dobrogaonima",
+    "dobroga onima"
+   ]
+  ],
+  "Luke 11:26": [
+   [
+    "g0- rih",
+    "gorih"
+   ],
+   [
+    "gčra",
+    "gora"
+   ]
+  ],
+  "Luke 11:27": [
+   [
+    "ĆA dogodi",
+    "A dogodi"
+   ]
+  ],
+  "Luke 11:30": [
+   [
+    "Ni. nivljanima",
+    "Ninivljanima"
+   ],
+   [
+    "roi du",
+    "rodu"
+   ]
+  ],
+  "Luke 11:32": [
+   [
+    "Jominim)",
+    "Joninim"
+   ]
+  ],
+  "Luke 11:51": [
+   [
+    "aharijine",
+    "Zaharijine"
+   ]
+  ],
+  "Luke 11:52": [
+   [
+    "zabraniste. INATA TT TETE DNO o PD Moda 21%)",
+    "zabraniste."
+   ]
+  ],
+  "Luke 12:8": [
+   [
+    "opredangjelima",
+    "i pred angjelima"
+   ]
+  ],
+  "Luke 12:9": [
+   [
+    "angjeliima",
+    "angjelima"
+   ]
+  ],
+  "Luke 12:10": [
+   [
+    "mu se 0- I prostiti",
+    "mu se oprostiti"
+   ]
+  ],
+  "Luke 12:31": [
+   [
+    "njegovu, i. ovo",
+    "njegovu, i ovo"
+   ]
+  ],
+  "Luke 12:32": [
+   [
+    "da. kraljevstvo",
+    "da kraljevstvo"
+   ]
+  ],
+  "Luke 12:50": [
+   [
+    "zapali? —-A",
+    "zapali? A"
+   ]
+  ],
+  "Luke 12:52": [
+   [
+    "od- - sele",
+    "odsele"
+   ],
+   [
+    "tri ma dva, i dva na tr,",
+    "tri na dva, i dva na tri,"
+   ]
+  ],
+  "Luke 13:2": [
+   [
+    "Qalilejaca",
+    "Galilejaca"
+   ]
+  ],
+  "Luke 13:17": [
+   [
+    "protivnici. njegovi",
+    "protivnici njegovi"
+   ],
+   [
+    "radovaše. se",
+    "radovaše se"
+   ]
+  ],
+  "Luke 13:24": [
+   [
+    "jer »vam",
+    "jer vam"
+   ]
+  ],
+  "Luke 13:33": [
+   [
+    "prekosjutra: treba: mi",
+    "prekosjutra treba mi"
+   ]
+  ],
+  "Luke 14:1": [
+   [
+    "kneza. farisejskoga",
+    "kneza farisejskoga"
+   ]
+  ],
+  "Luke 14:5": [
+   [
+    "odgovarajući “reče",
+    "odgovarajući reče"
+   ]
+  ],
+  "Luke 14:26": [
+   [
+    "ane mrzi",
+    "a ne mrzi"
+   ],
+   [
+    "na Ženu",
+    "na ženu"
+   ],
+   [
+    "ne moi že",
+    "ne može"
+   ]
+  ],
+  "Luke 15:1": [
+   [
+    "1[ približavahu",
+    "I približavahu"
+   ]
+  ],
+  "Luke 15:4": [
+   [
+    "izguibljenom",
+    "izgubljenom"
+   ]
+  ],
+  "Mark 14:53": [
+   [
+    "knjiš ževnici",
+    "književnici"
+   ]
+  ],
+  "Luke 3:25": [
+   [
+    "Nabumova",
+    "Nahumova"
+   ]
+  ],
+  "Luke 3:32": [
+   [
+    "Obeđova",
+    "Obedova"
+   ]
+  ],
+  "Luke 6:3": [
+   [
+    "reče. im",
+    "reče im"
+   ]
+  ],
+  "Luke 15:8": [
+   [
+    "drama, -ako",
+    "drama, ako"
+   ]
+  ],
+  "Luke 16:1": [
+   [
+    "ozloglašeu",
+    "ozloglašen"
+   ]
+  ],
+  "Luke 16:2": [
+   [
+    "jer “više ne možeš: biti: upravitelj",
+    "jer više ne možeš biti upravitelj"
+   ],
+   [
+    "Sta ovo",
+    "Šta ovo"
+   ]
+  ],
+  "Luke 16:13": [
+   [
+    "bogatstvu. diviti.",
+    "bogatstvu."
+   ]
+  ],
+  "Luke 16:18": [
+   [
+    "preljubu. m. Bogatun i prosjak Lazar.",
+    "preljubu."
+   ]
+  ],
+  "Luke 16:19": [
+   [
+    "0- oblačio",
+    "oblačio"
+   ]
+  ],
+  "Luke 16:20": [
+   [
+    "ččirova",
+    "čirova"
+   ]
+  ],
+  "Luke 16:21": [
+   [
+    "ai želio",
+    "a i želio"
+   ],
+   [
+    "ne-davaše",
+    "ne davaše"
+   ]
+  ],
+  "Luke 17:2": [
+   [
+    "vođenični",
+    "vodenični"
+   ]
+  ],
+  "Luke 17:15": [
+   [
+    "povrati se ić hvaleći",
+    "povrati se hvaleći"
+   ]
+  ],
+  "Luke 17:25": [
+   [
+    "treba. mnogo",
+    "treba mnogo"
+   ]
+  ],
+  "Luke 17:37": [
+   [
+    "A onim reče",
+    "A on im reče"
+   ],
+   [
+    "će sei orlovi",
+    "će se i orlovi"
+   ]
+  ],
+  "Luke 18:14": [
+   [
+    "otide.opravdan, kući",
+    "otide opravdan kući"
+   ]
+  ],
+  "Luke 18:16": [
+   [
+    "ih Rao Vidi Mat. 5, 46. Bili. str. 24. reče",
+    "ih reče"
+   ]
+  ],
+  "Luke 18:21": [
+   [
+    "držao. od",
+    "držao od"
+   ]
+  ],
+  "Luke 18:22": [
+   [
+    "imaširazdajsiromasima;i",
+    "imaš i razdaj siromasima; i"
+   ]
+  ],
+  "Luke 18:31": [
+   [
+    "i. reče",
+    "i reče"
+   ]
+  ],
+  "Luke 19:12": [
+   [
+    "zemlju đa primi",
+    "zemlju da primi"
+   ]
+  ],
+  "Luke 19:20": [
+   [
+    "čui vao",
+    "čuvao"
+   ]
+  ],
+  "Luke 19:21": [
+   [
+    "bojao. tebe",
+    "bojao tebe"
+   ]
+  ],
+  "Luke 19:22": [
+   [
+    "umajući",
+    "uzimajući"
+   ]
+  ],
+  "Luke 19:27": [
+   [
+    "krajujem",
+    "kraljujem"
+   ]
+  ],
+  "Luke 19:29": [
+   [
+    "Betlazi",
+    "Betfazi"
+   ]
+  ],
+  "Luke 19:32": [
+   [
+    "na- - gjoše",
+    "nagjoše"
+   ],
+   [
+    "magare. gdje",
+    "magare gdje"
+   ]
+  ],
+  "Luke 19:43": [
+   [
+    "tebe,-i",
+    "tebe, i"
+   ]
+  ],
+  "Luke 19:48": [
+   [
+    "naažahu",
+    "nalažahu"
+   ]
+  ],
+  "Luke 20:10": [
+   [
+    "vi- -. nogradskoga",
+    "vinogradskoga"
+   ]
+  ],
+  "Luke 20:11": [
+   [
+    "poglaše",
+    "poslaše"
+   ]
+  ],
+  "Luke 20:35": [
+   [
+    "žegiti",
+    "ženiti"
+   ]
+  ],
+  "Luke 20:38": [
+   [
+    "živi. d A neki od književnika odgovarajući rekoše: Učitelju! dobro si kazao.",
+    "živi."
+   ]
+  ],
+  "Luke 20:43": [
+   [
+    "no- «gama",
+    "nogama"
+   ]
+  ],
+  "Luke 21:10": [
+   [
+    "U stat će",
+    "Ustat će"
+   ],
+   [
+    "krauljevstvo",
+    "kraljevstvo"
+   ]
+  ],
+  "Luke 21:34": [
+   [
+    "0- težaju",
+    "otežaju"
+   ],
+   [
+    "života, ida",
+    "života, i da"
+   ]
+  ],
+  "Luke 21:35": [
+   [
+    "po. svoj",
+    "po svoj"
+   ]
+  ],
+  "Luke 22:12": [
+   [
+    "Ion će",
+    "I on će"
+   ]
+  ],
+  "Luke 22:13": [
+   [
+    "pashu. Ustanova presv. euharistije.",
+    "pashu."
+   ]
+  ],
+  "Luke 22:25": [
+   [
+    "Kraljevi. neznabožački",
+    "Kraljevi neznabožački"
+   ]
+  ],
+  "Luke 22:41": [
+   [
+    "Ion odstupi",
+    "I on odstupi"
+   ]
+  ],
+  "Luke 22:60": [
+   [
+    "zapjeć1 va",
+    "zapjeva"
+   ]
+  ],
+  "Luke 22:67": [
+   [
+    "ćee",
+    "ćete"
+   ]
+  ],
+  "Luke 23:14": [
+   [
+    "i.eto",
+    "i eto"
+   ],
+   [
+    "pred-vama",
+    "pred vama"
+   ]
+  ],
+  "Luke 23:15": [
+   [
+    "naazi",
+    "nalazi"
+   ]
+  ],
+  "Luke 23:17": [
+   [
+    "pusti. po",
+    "pusti po"
+   ]
+  ],
+  "Luke 23:19": [
+   [
+    "i-za",
+    "i za"
+   ]
+  ],
+  "Luke 23:27": [
+   [
+    "i “žena",
+    "i žena"
+   ]
+  ],
+  "Luke 23:28": [
+   [
+    "Kće-: ri",
+    "Kćeri"
+   ],
+   [
+    "ne-, go",
+    "nego"
+   ]
+  ],
+  "Luke 23:29": [
+   [
+    "Bla- - go",
+    "Blago"
+   ]
+  ],
+  "Luke 23:32": [
+   [
+    "pogube.:",
+    "pogube."
+   ]
+  ],
+  "John 1:8": [
+   [
+    "svjedooči",
+    "svjedoči"
+   ]
+  ],
+  "John 1:12": [
+   [
+    "rijegovo",
+    "njegovo"
+   ]
+  ],
+  "John 1:31": [
+   [
+    "]Israelu",
+    "Israelu"
+   ]
+  ],
+  "John 1:48": [
+   [
+    "Filip,.kad",
+    "Filip, kad"
+   ]
+  ],
+  "John 2:3": [
+   [
+    "nemaju. doka",
+    "nemaju."
+   ]
+  ],
+  "John 2:17": [
+   [
+    "“da je",
+    "da je"
+   ]
+  ],
+  "John 2:19": [
+   [
+    "oooisus",
+    "Isus"
+   ],
+   [
+    "ga, podignuti",
+    "ga podignuti"
+   ]
+  ],
+  "John 3:1": [
+   [
+    "iarisejima",
+    "farisejima"
+   ]
+  ],
+  "John 3:3": [
+   [
+    "Ako se. ko",
+    "Ako se ko"
+   ]
+  ],
+  "John 3:4": [
+   [
+    "opet se zoditi",
+    "opet se roditi"
+   ]
+  ],
+  "John 3:8": [
+   [
+    "doazi",
+    "dolazi"
+   ]
+  ],
+  "John 3:33": [
+   [
+    "svjedočansveto evangielie po Ivanu gl. 3. 4. stvo",
+    "svjedočanstvo"
+   ]
+  ],
+  "John 4:27": [
+   [
+    "ali. nijedan",
+    "ali nijedan"
+   ]
+  ],
+  "John 4:34": [
+   [
+    "da. izvršim",
+    "da izvršim"
+   ]
+  ],
+  "John 4:42": [
+   [
+    "pozna- “smo",
+    "poznasmo"
+   ]
+  ],
+  "John 4:46": [
+   [
+    "GQalilejsku",
+    "Galilejsku"
+   ]
+  ],
+  "John 4:48": [
+   [
+    "čudćs4",
+    "čudesa"
+   ]
+  ],
+  "John 5:3": [
+   [
+    "bole-. snika",
+    "bolesnika"
+   ]
+  ],
+  "John 5:5": [
+   [
+    "godina. bolestan",
+    "godina bolestan"
+   ]
+  ],
+  "John 5:16": [
+   [
+    "činjasveto evangielje po Ivanu gl. 5 še",
+    "činjaše"
+   ]
+  ],
+  "John 5:39": [
+   [
+    "svje- doče",
+    "svjedoče"
+   ]
+  ],
+  "John 6:5": [
+   [
+    "podiuvši",
+    "podignuvši"
+   ],
+   [
+    "mnogo: naroda",
+    "mnogo naroda"
+   ],
+   [
+    "Odakle: ćemo",
+    "Odakle ćemo"
+   ]
+  ],
+  "John 6:9": [
+   [
+    "ječmenih -i",
+    "ječmenih i"
+   ]
+  ],
+  "John 6:17": [
+   [
+    "njiiš ma",
+    "njima"
+   ]
+  ],
+  "John 6:26": [
+   [
+    "zaista. vam",
+    "zaista vam"
+   ]
+  ],
+  "John 6:27": [
+   [
+    "Bog..",
+    "Bog."
+   ]
+  ],
+  "John 6:41": [
+   [
+    "reoče",
+    "reče"
+   ]
+  ],
+  "John 6:42": [
+   [
+    "Jo- sipov",
+    "Josipov"
+   ]
+  ],
+  "John 6:45": [
+   [
+    "od -Boga. -Svaki",
+    "od Boga. Svaki"
+   ]
+  ],
+  "John 6:52": [
+   [
+    "mrojs",
+    "moje"
+   ],
+   [
+    "svijeta:",
+    "svijeta."
+   ]
+  ],
+  "John 6:58": [
+   [
+    "i koj jede",
+    "i koji jede"
+   ]
+  ],
+  "John 6:59": [
+   [
+    "sigje;.ne",
+    "sigje; ne"
+   ],
+   [
+    "pomriješše",
+    "pomriješe"
+   ],
+   [
+    "kao što oa vaši",
+    "kao što oci vaši"
+   ]
+  ],
+  "John 6:60": [
+   [
+    "Kai farnaumu",
+    "Kafarnaumu"
+   ]
+  ],
+  "John 6:72": [
+   [
+    "ovaj. šćaše",
+    "ovaj šćaše"
+   ]
+  ],
+  "John 7:3": [
+   [
+    "Judeju,, da",
+    "Judeju, da"
+   ],
+   [
+    "koja. činiš;",
+    "koja činiš;"
+   ]
+  ],
+  "John 7:13": [
+   [
+    "nj-od",
+    "nj od"
+   ]
+  ],
+  "John 7:14": [
+   [
+    "hram,,i",
+    "hram, i"
+   ]
+  ],
+  "John 7:21": [
+   [
+    "dje- 2210 učinih",
+    "djelo učinih"
+   ]
+  ],
+  "John 7:30": [
+   [
+    "doi šao",
+    "došao"
+   ]
+  ],
+  "John 7:39": [
+   [
+    "u mj;",
+    "u nj;"
+   ]
+  ],
+  "John 7:40": [
+   [
+    "“riječi",
+    "riječi"
+   ]
+  ],
+  "John 8:12": [
+   [
+    "života. Sv. evarigielje po Ivanu gl.",
+    "života."
+   ]
+  ],
+  "John 8:15": [
+   [
+    "po. tijelu",
+    "po tijelu"
+   ]
+  ],
+  "John 8:16": [
+   [
+    "jai Otac",
+    "ja i Otac"
+   ]
+  ],
+  "John 8:19": [
+   [
+    "mojega ;- kad “biste",
+    "mojega; kad biste"
+   ]
+  ],
+  "John 8:21": [
+   [
+    "Isus.im",
+    "Isus im"
+   ],
+   [
+    "ćete m& i",
+    "ćete me i"
+   ]
+  ],
+  "John 8:26": [
+   [
+    "isnit",
+    "istinit"
+   ]
+  ],
+  "John 8:30": [
+   [
+    "vjeroi vaše",
+    "vjerovaše"
+   ]
+  ],
+  "John 8:39": [
+   [
+    "Abraham. nereg Reče",
+    "Abraham. Reče"
+   ]
+  ],
+  "John 8:43": [
+   [
+    "mojega? -jer",
+    "mojega? jer"
+   ]
+  ],
+  "John 8:52": [
+   [
+    "Sad. vidimo",
+    "Sad vidimo"
+   ]
+  ],
+  "John 8:54": [
+   [
+    "ja sim slavim",
+    "ja sam slavim"
+   ],
+   [
+    "Otac-je. moj",
+    "Otac je moj"
+   ]
+  ],
+  "John 8:55": [
+   [
+    "a ja. ga. znam",
+    "a ja ga znam"
+   ]
+  ],
+  "John 9:7": [
+   [
+    "njegove, —i reče",
+    "njegove, i reče"
+   ]
+  ],
+  "John 9:8": [
+   [
+    "susjedi. i koji su: ga",
+    "susjedi i koji su ga"
+   ]
+  ],
+  "John 9:14": [
+   [
+    "načini Isus kak",
+    "načini Isus kal"
+   ]
+  ],
+  "John 9:17": [
+   [
+    "opet. slijepcu",
+    "opet slijepcu"
+   ]
+  ],
+  "John 9:19": [
+   [
+    "govoreći:. Je",
+    "govoreći: Je"
+   ]
+  ],
+  "John 9:24": [
+   [
+    "grješnik. homo",
+    "grješnik."
+   ]
+  ],
+  "John 9:25": [
+   [
+    "sad. vidim",
+    "sad vidim"
+   ]
+  ],
+  "John 9:34": [
+   [
+    "grijesima “si",
+    "grijesima si"
+   ],
+   [
+    "učiš? “ I",
+    "učiš? I"
+   ]
+  ],
+  "John 10:3": [
+   [
+    "vraar",
+    "vratar"
+   ]
+  ],
+  "John 10:24": [
+   [
+    "nam “otvoreno",
+    "nam otvoreno"
+   ],
+   [
+    "Akosi",
+    "Ako si"
+   ]
+  ],
+  "John 11:1": [
+   [
+    "Marte,? sestre",
+    "Marte, sestre"
+   ]
+  ],
+  "John 11:16": [
+   [
+    "Blianac",
+    "Blizanac"
+   ]
+  ],
+  "John 11:20": [
+   [
+    "sjegjlai še",
+    "sjegjaše"
+   ]
+  ],
+  "John 11:26": [
+   [
+    "mene,.ne",
+    "mene, ne"
+   ]
+  ],
+  "John 12:1": [
+   [
+    "pa- “she",
+    "pashe"
+   ]
+  ],
+  "John 12:7": [
+   [
+    "to. čini",
+    "to čini"
+   ]
+  ],
+  "John 12:12": [
+   [
+    "đa Isus",
+    "da Isus"
+   ]
+  ],
+  "John 12:19": [
+   [
+    "iariseji",
+    "fariseji"
+   ]
+  ],
+  "John 12:25": [
+   [
+    "mrzina",
+    "mrzi na"
+   ],
+   [
+    "svojuna",
+    "svoju na"
+   ],
+   [
+    "vjlečni",
+    "vječni"
+   ]
+  ],
+  "John 12:31": [
+   [
+    "mapolje",
+    "napolje"
+   ]
+  ],
+  "John 12:38": [
+   [
+    "Gospod- «nje",
+    "Gospodnje"
+   ]
+  ],
+  "John 12:44": [
+   [
+    "nego & u",
+    "nego u"
+   ]
+  ],
+  "John 12:47": [
+   [
+    "svijeu",
+    "svijetu"
+   ]
+  ],
+  "John 13:34": [
+   [
+    "da sei vi",
+    "da se i vi"
+   ]
+  ],
+  "John 14:6": [
+   [
+    "puti istina",
+    "put i istina"
+   ],
+   [
+    "Ozcu",
+    "Ocu"
+   ]
+  ],
+  "John 14:10": [
+   [
+    "\"on tvori",
+    "on tvori"
+   ]
+  ],
+  "John 14:13": [
+   [
+    "zaišteteu",
+    "zaištete u"
+   ]
+  ],
+  "John 14:25": [
+   [
+    "S vama",
+    "s vama"
+   ]
+  ],
+  "John 15:15": [
+   [
+    "Viševasnenazivamslugama",
+    "Više vas ne nazivam slugama"
+   ]
+  ],
+  "John 15:20": [
+   [
+    "moi ju",
+    "moju"
+   ]
+  ],
+  "John 15:23": [
+   [
+    "na A mene",
+    "na mene"
+   ]
+  ],
+  "John 16:1": [
+   [
+    "da:'se",
+    "da se"
+   ]
+  ],
+  "John 16:27": [
+   [
+    "Bo- ga",
+    "Boga"
+   ]
+  ],
+  "John 16:28": [
+   [
+    "ddogjoh",
+    "dogjoh"
+   ]
+  ],
+  "John 16:30": [
+   [
+    "vjerujemo,. da",
+    "vjerujemo, da"
+   ]
+  ],
+  "John 17:8": [
+   [
+    "i. vjerovaše",
+    "i vjerovaše"
+   ]
+  ],
+  "John 17:21": [
+   [
+    "ija u tebi",
+    "i ja u tebi"
+   ]
+  ],
+  "John 18:17": [
+   [
+    "vraarica",
+    "vratarica"
+   ],
+   [
+    "Onreče",
+    "On reče"
+   ]
+  ],
+  "John 18:31": [
+   [
+    "mu!: A",
+    "mu! A"
+   ]
+  ],
+  "John 18:36": [
+   [
+    "kraljevstvo. moje",
+    "kraljevstvo moje"
+   ]
+  ],
+  "John 19:4": [
+   [
+    "imikakve",
+    "nikakve"
+   ]
+  ],
+  "John 19:9": [
+   [
+    "WA Isus",
+    "A Isus"
+   ]
+  ],
+  "John 19:14": [
+   [
+    "pa- - she",
+    "pashe"
+   ]
+  ],
+  "John 19:15": [
+   [
+    "raspnem?: Odgovoriše",
+    "raspnem? Odgovoriše"
+   ]
+  ],
+  "John 19:19": [
+   [
+    "matpis",
+    "natpis"
+   ]
+  ],
+  "John 19:23": [
+   [
+    "izatkana. sva",
+    "izatkana sva"
+   ]
+  ],
+  "John 19:28": [
+   [
+    "vćć",
+    "već"
+   ],
+   [
+    "Zedan",
+    "Žedan"
+   ]
+  ],
+  "John 20:2": [
+   [
+    "porča idogjek",
+    "potrča i dogje k"
+   ]
+  ],
+  "John 20:9": [
+   [
+    "jerjoš",
+    "jer još"
+   ],
+   [
+    "muje valjalo",
+    "mu je valjalo"
+   ]
+  ],
+  "John 21:2": [
+   [
+    "Galejske",
+    "Galilejske"
+   ]
+  ],
+  "John 21:25": [
+   [
+    "ni sim svijet",
+    "ni sam svijet"
+   ]
+  ],
+  "Acts 2:7": [
+   [
+    "GQalilejci",
+    "Galilejci"
+   ]
+  ],
+  "Acts 2:21": [
+   [
+    "Qospodnje",
+    "Gospodnje"
+   ]
+  ],
+  "Acts 2:30": [
+   [
+    "bedara. njegovih",
+    "bedara njegovih"
+   ]
+  ],
+  "Acts 2:43": [
+   [
+    "činiše. apostoli",
+    "činiše apostoli"
+   ]
+  ],
+  "Acts 3:10": [
+   [
+    "doi godi",
+    "dogodi"
+   ]
+  ],
+  "Acts 5:6": [
+   [
+    "gaiiznesoše",
+    "ga i iznesoše"
+   ]
+  ],
+  "Acts 5:10": [
+   [
+    "izdainu",
+    "izdahnu"
+   ]
+  ],
+  "Acts 5:28": [
+   [
+    "u ovo imi",
+    "u ovo ime"
+   ]
+  ],
+  "Acts 6:1": [
+   [
+    "Qrci",
+    "Grci"
+   ]
+  ],
+  "Acts 7:17": [
+   [
+    "naiš rod",
+    "naš rod"
+   ]
+  ],
+  "Acts 7:36": [
+   [
+    "g0- dina",
+    "godina"
+   ]
+  ],
+  "Acts 7:38": [
+   [
+    "pustinjli",
+    "pustinji"
+   ]
+  ],
+  "Acts 7:39": [
+   [
+    "oo krenuše",
+    "okrenuše"
+   ]
+  ],
+  "Acts 7:42": [
+   [
+    "pror&ka",
+    "proroka"
+   ]
+  ],
+  "Acts 7:50": [
+   [
+    "sve OVO?",
+    "sve ovo?"
+   ]
+  ],
+  "Acts 8:30": [
+   [
+    "čiaš",
+    "čitaš"
+   ]
+  ],
+  "Acts 8:33": [
+   [
+    "ži vot",
+    "život"
+   ]
+  ],
+  "Acts 9:2": [
+   [
+    "oi izmoli",
+    "i izmoli"
+   ],
+   [
+    "žćna",
+    "žena"
+   ]
+  ],
+  "Acts 9:6": [
+   [
+    "činiti..",
+    "činiti."
+   ]
+  ],
+  "Acts 9:38": [
+   [
+    "Li- «da",
+    "Lida"
+   ]
+  ],
+  "Acts 9:39": [
+   [
+    "im. je",
+    "im je"
+   ]
+  ],
+  "Acts 9:40": [
+   [
+    "Pe. I tra",
+    "Petra"
+   ]
+  ],
+  "Acts 10:17": [
+   [
+    "vratiiš ma",
+    "vratima"
+   ]
+  ],
+  "Acts 10:23": [
+   [
+    "s. njim",
+    "s njim"
+   ]
+  ],
+  "Acts 10:35": [
+   [
+    "rijemu",
+    "njemu"
+   ]
+  ],
+  "Acts 10:39": [
+   [
+    "Židovskoji",
+    "Židovskoj i"
+   ]
+  ],
+  "Acts 10:45": [
+   [
+    "-izli",
+    "izli"
+   ]
+  ],
+  "Acts 11:6": [
+   [
+    "\"što gamižu",
+    "što gamižu"
+   ]
+  ],
+  "Acts 11:13": [
+   [
+    "kojli",
+    "koji"
+   ]
+  ],
+  "Luke 6:4": [
+   [
+    "jede € dade",
+    "jede i dade"
+   ]
+  ],
+  "Luke 14:10": [
+   [
+    "i: za stolom",
+    "i za stolom"
+   ]
+  ],
+  "Luke 22:61": [
+   [
+    "I. Petar",
+    "I Petar"
+   ]
+  ],
+  "John 12:48": [
+   [
+    "mu € suditi",
+    "mu suditi"
+   ]
+  ],
+  "John 18:25": [
+   [
+    "njegovih? € A",
+    "njegovih? A"
+   ]
+  ]
+ },
+ "strict": true,
+ "leave": [
+  "Matthew 2:16",
+  "Matthew 2:17",
+  "Matthew 2:18",
+  "Matthew 12:7",
+  "Matthew 15:12",
+  "Matthew 15:13",
+  "Matthew 20:15",
+  "Matthew 20:16",
+  "Matthew 21:38",
+  "Matthew 21:39",
+  "Matthew 22:24",
+  "Matthew 22:25",
+  "Matthew 22:26",
+  "Matthew 22:27",
+  "Matthew 22:28",
+  "Mark 5:20",
+  "Mark 5:21",
+  "Mark 5:22",
+  "Mark 5:23",
+  "Mark 5:24",
+  "Mark 6:56",
+  "Mark 10:49",
+  "Mark 10:50",
+  "Mark 10:51",
+  "Mark 15:2",
+  "Mark 15:3",
+  "Luke 8:4",
+  "Luke 8:5",
+  "Luke 8:6",
+  "Luke 8:7",
+  "Luke 8:8",
+  "Luke 8:48",
+  "Luke 8:49",
+  "Luke 8:50",
+  "Luke 8:51",
+  "Luke 9:12",
+  "Luke 9:13",
+  "Luke 9:14",
+  "Luke 9:30",
+  "Luke 10:3",
+  "Luke 10:19",
+  "Luke 12:49",
+  "Luke 19:35",
+  "Luke 20:21",
+  "Luke 20:22",
+  "Luke 20:23",
+  "Luke 20:24",
+  "John 3:6",
+  "John 3:7",
+  "John 3:12",
+  "John 3:13",
+  "John 4:28",
+  "John 4:29",
+  "John 4:30",
+  "John 4:31",
+  "John 4:32",
+  "John 4:33",
+  "John 6:7",
+  "John 6:8",
+  "John 7:20",
+  "John 11:28",
+  "John 11:29",
+  "John 11:30",
+  "John 11:31",
+  "John 14:21",
+  "Acts 4:8",
+  "Acts 8:7",
+  "Acts 8:8",
+  "Acts 9:7",
+  "Acts 9:21",
+  "Acts 9:22",
+  "Acts 11:21",
+  "Acts 13:30",
+  "Acts 13:31",
+  "Acts 21:38",
+  "Acts 21:39",
+  "Acts 25:9",
+  "Acts 25:10",
+  "Acts 25:11",
+  "Acts 25:12",
+  "Acts 25:13",
+  "Acts 25:14",
+  "Acts 25:15",
+  "Acts 25:16",
+  "Acts 25:17",
+  "Acts 25:18",
+  "Acts 25:19",
+  "Acts 25:20",
+  "Acts 25:21",
+  "Acts 25:22",
+  "Acts 26:16",
+  "Acts 26:17"
+ ],
+ "names": [
+  "črknje",
+  "sažeći",
+  "mladetu",
+  "uzovnicima",
+  "uzovnici",
+  "slijepoci",
+  "ocjegjujete",
+  "odocni",
+  "razlaziti",
+  "jedajući",
+  "neugašljivim",
+  "poklekavši",
+  "Aminadaba",
+  "Aminadab",
+  "Nasona",
+  "Nason",
+  "Salmona",
+  "Jesa",
+  "Jesu",
+  "Urijinicom",
+  "Ezehiju",
+  "Ezehija",
+  "Magedanske",
+  "Neftalijevoj",
+  "zatvorate",
+  "žbanova",
+  "blugjenja",
+  "neznabožica",
+  "šćadijaše",
+  "raspusna",
+  "potpomaga",
+  "Abijina",
+  "izvršivaše",
+  "čem",
+  "Cirinova",
+  "bdijahu",
+  "očišćavanju",
+  "Itureji",
+  "Trahonitskom",
+  "Heslijeva",
+  "Nagina",
+  "Mahatova",
+  "Joanina",
+  "Resina",
+  "Salatielova",
+  "Nerijeva",
+  "Adijeva",
+  "Elmadamova",
+  "Herova",
+  "Jesujeva",
+  "Eliezerova",
+  "Jorimova",
+  "Eliakimova",
+  "Meleina",
+  "Matatina",
+  "Bozova",
+  "Salmonova",
+  "Nasonova",
+  "Aramova",
+  "Esronova",
+  "Tarina",
+  "Sarugova",
+  "Ragaujeva",
+  "Heberova",
+  "Arfaksadova",
+  "Lamehova",
+  "Matusalina",
+  "Henohova",
+  "Jaredova",
+  "Malaleelova",
+  "Henosova",
+  "mio",
+  "Sirijanina",
+  "zaprećivaše",
+  "razlažaše",
+  "pivši",
+  "drugoprvu",
+  "preopunu",
+  "farisejevu",
+  "rukodavcu",
+  "otr",
+  "Huse",
+  "Gerasenskomu",
+  "turkaše",
+  "turkali",
+  "turkahu",
+  "Hananejina",
+  "jedinica",
+  "dodijevate",
+  "ovetšati",
+  "Siloju",
+  "uskisnu",
+  "prekosjutra",
+  "Joninim",
+  "Zaharijine",
+  "priugotovio",
+  "suvišku",
+  "kradljivac",
+  "natpisan",
+  "ćušati",
+  "Nahumova",
+  "Obedova",
+  "slijepcu",
+  "stigjaše",
+  "siromašicu",
+  "noćivaše",
+  "cjelivom",
+  "nadvlagjivaše",
+  "carinički",
+  "Megjani",
+  "požidovljenici",
+  "bezakoničkih",
+  "propovjegjen",
+  "postojanstvo",
+  "Cipranin",
+  "Nikolaja",
+  "Libertinačka",
+  "Cirenačka",
+  "Aleksandrinačka",
+  "hulne",
+  "spoljašnjosti",
+  "Galilejin",
+  "škrabije",
+  "pljuvanke",
+  "svjetionicama",
+  "Cefa",
+  "komađahu",
+  "roglja",
+  "navjećujem",
+  "nerotkinjama"
+ ],
+ "parted": {
+  "gaibaci": "ga i baci",
+  "pustiženusvoju": "pusti ženu svoju",
+  "podnožjenogamanjegovim": "podnožje nogama njegovim",
+  "iotac": "i otac",
+  "cariniciigrješnici": "carinici i grješnici",
+  "klasjei": "klasje i",
+  "poganičovjeka": "pogani čovjeka",
+  "križsvojinekaidezamnom": "križ svoj i neka ide za mnom",
+  "dijeteuime": "dijete u ime",
+  "recilažnoga": "reci lažnoga",
+  "iljubibližnjega": "i ljubi bližnjega",
+  "Jerusalemuidogjoše": "Jerusalemu i dogjoše",
+  "uzmebratnjegov": "uzme brat njegov",
+  "naroduiučenicima": "narodu i učenicima",
+  "jespolja": "je spolja",
+  "Hoditeblagoslovenioca": "Hodite blagosloveni oca",
+  "postanjasvijeta": "postanja svijeta",
+  "kadneučinistejednomuodovih": "kad ne učiniste jednomu od ovih",
+  "uhvatii": "uhvati i",
+  "okrvmojanovogazavjeta": "o krv moja novoga zavjeta",
+  "padneteunapast": "padnete u napast",
+  "jeistina": "je istina",
+  "Hoditei": "Hodite i",
+  "ikrsti": "i krsti",
+  "glasai": "glasa i",
+  "Simonikoji": "Simon i koji",
+  "Iotide": "I otide",
+  "vidjenarod": "vidje narod",
+  "Irečeim": "I reče im",
+  "dogjeuslavi": "dogje u slavi",
+  "budesvima": "bude svima",
+  "ijakobov": "i Jakobov",
+  "svjetlostisvoje": "svjetlosti svoje",
+  "Iotišavši": "I otišavši",
+  "Stražitei": "Stražite i",
+  "književnicimarugahu": "književnicima rugahu",
+  "Ineki": "I neki",
+  "bratnjegov": "brat njegov",
+  "Glasonoga": "Glas onoga",
+  "činitei": "činite i",
+  "Negoljubiteneprijateljesvoje": "Nego ljubite neprijatelje svoje",
+  "jerkakvom": "jer kakvom",
+  "idvojicu": "i dvojicu",
+  "ičuste": "i čuste",
+  "liocemtvojim": "li ocem tvojim",
+  "kojićepripravitiput": "koji će pripraviti put",
+  "jeditei": "jedite i",
+  "kojiištuunjega": "koji ištu u njega",
+  "ičuvajte": "i čuvajte",
+  "inarodu": "i narodu",
+  "Aonimreče": "A on im reče",
+  "štosmobili": "što smo bili",
+  "iimat": "i imat",
+  "iljudi": "i ljudi",
+  "ičekanja": "i čekanja",
+  "kazaim": "kaza im",
+  "mačevimaisa": "mačevima i sa",
+  "haljinenjegove": "haljine njegove",
+  "Sjutradannamisli": "Sjutradan namisli",
+  "gavidjeti": "ga vidjeti",
+  "ibješe": "i bješe",
+  "Otacje": "Otac je",
+  "iostajem": "i ostajem",
+  "mirimate": "mir imate",
+  "Inoseći": "I noseći",
+  "Aovoreče": "A ovo reče",
+  "ustajukraljevizemaljskii": "ustaju kraljevi zemaljski i",
+  "idigoše": "i digoše",
+  "vašekao": "vaše kao",
+  "Idršćući": "I dršćući",
+  "dvojicuod": "dvojicu od",
+  "pakizigje": "pak izigje",
+  "ičesto": "i često",
+  "Ion": "I on",
+  "Aonim": "A on im",
+  "Ionisaslušavši": "I oni saslušavši",
+  "poravnitestaze": "poravnite staze",
+  "imirekavši": "im i rekavši",
+  "Alsusim": "A Isus im",
+  "Petraijakobailvana": "Petra i Jakoba i Ivana",
+  "zamjenudatičovjekzadušusvoju": "zamjenu dati čovjek za dušu svoju",
+  "Aonreče": "A on reče",
+  "kojijepripravljen": "koji je pripravljen",
+  "ćereći": "će reći",
+  "pravduimilosrgjeivjeru": "pravdu i milosrgje i vjeru",
+  "čašui": "čašu i",
+  "Abrahamovi": "Abrahamov i",
+  "Isakovi": "Isakov i",
+  "duhnečisti": "duh nečisti",
+  "uzetćemuseiono": "uzet će mu se i ono"
+ }
+}

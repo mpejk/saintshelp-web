@@ -1,7 +1,7 @@
 {
  "author": "Franjo Spirago",
  "dates": "1862. – 1942.",
- "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten, jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Izostavljeno je i poglavlje o vjerskim društvima",
+ "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten, jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena s […]. Izostavljeno je i poglavlje o vjerskim društvima",
  "translator": "Stjepan Butura",
  "written": "",
  "shelf": "sermons",
@@ -2213,6 +2213,22 @@
    "se previše"
   ],
   [
+   "\\bsmirti Judine\\b",
+   "smrti Judine"
+  ],
+  [
+   "\\bsvoj“ prilici\\b",
+   "svoj prilici"
+  ],
+  [
+   "\\bU Ženidbena rastava\\b",
+   "Ženidbena rastava"
+  ],
+  [
+   "\\bU Zenidbena rastava\\b",
+   "Ženidbena rastava"
+  ],
+  [
    "—? ?\\.? ?Za pokojnike inovjernike, kao pogane, židove.*$",
    " […] "
   ],
@@ -2231,6 +2247,210 @@
   [
    "Mnogoženstvo još opstoji kod Muham.*?napustili mnogoženstvo\\. ?",
    " […] "
+  ],
+  [
+   "Još i danas imade takovih megju poganima.*?bez kršćanske religije!",
+   " […] "
+  ],
+  [
+   "\\bsadržana diljka\\b",
+   "sadržana biljka"
+  ],
+  [
+   "\\bljuobavi\\b",
+   "ljubavi"
+  ],
+  [
+   "\\b1\\.0 četvrtu\\b",
+   "O četvrtu"
+  ],
+  [
+   "\\bi\\. Mi Boga\\b",
+   "1. Mi Boga"
+  ],
+  [
+   "\\btako: nas štiti",
+   "tako nas štiti"
+  ],
+  [
+   "\\bprama: tome",
+   "prama tome"
+  ],
+  [
+   "^, (?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bih i d\\. Ham\\b",
+   "ih i t. d. Ham"
+  ],
+  [
+   "-——",
+   "—"
+  ],
+  [
+   "\\bsnu istinu\\b",
+   "su u istinu"
+  ],
+  [
+   "\\bbit čemu oprošteni",
+   "bit će mu oprošteni"
+  ],
+  [
+   "\\bmeka čovjek ne rastavlja",
+   "neka čovjek ne rastavlja"
+  ],
+  [
+   "\\bda-grijehe\\b",
+   "da grijehe"
+  ],
+  [
+   "\\bMat\\. Io,",
+   "Mat. 10,"
+  ],
+  [
+   "(?<=[ (])I(?=\\d\\b)",
+   "1"
+  ],
+  [
+   "^\\.(?=\\d\\. )",
+   ""
+  ],
+  [
+   "\\bpred\\. sudište",
+   "pred sudište"
+  ],
+  [
+   "\\bpreko\\. Labe",
+   "preko Labe"
+  ],
+  [
+   "\\bmora-'iznajprije",
+   "mora iznajprije"
+  ],
+  [
+   "\\bobje trane\\b",
+   "obje strane"
+  ],
+  [
+   "\\bčistija; tuko\\b",
+   "čistija; tako"
+  ],
+  [
+   "\\bna udica;",
+   "na udicu;"
+  ],
+  [
+   "\\b([Gg]od)\\. 1\\.0(?=\\d\\d\\b)",
+   "\\1. 10"
+  ],
+  [
+   "(?<= )\\.(?=Što je dakle Bog)",
+   ""
+  ],
+  [
+   "\\bi Potpuni, a\\b",
+   "i potpuni, a"
+  ],
+  [
+   "\\bZidov(?=(?:i|a|ima)\\b)(?!i grada|i i oruž)",
+   "Židov"
+  ],
+  [
+   "\\bSto:? lica\\b",
+   "Stolica"
+  ],
+  [
+   "\\bToje\\b",
+   "To je"
+  ],
+  [
+   "\\bštoje\\b",
+   "što je"
+  ],
+  [
+   "^r\\. (?=[A-ZČĆŽŠĐ])",
+   "1. "
+  ],
+  [
+   "^HI\\. ",
+   "III. "
+  ],
+  [
+   "\\bIL (?=Crkv)",
+   "II. "
+  ],
+  [
+   "\\bZen(?=[aeiou]\\b)",
+   "Žen"
+  ],
+  [
+   "\\bCist(?=[aeio]\\b|oć)",
+   "Čist"
+  ],
+  [
+   "\\bSehiller",
+   "Schiller"
+  ],
+  [
+   "\\(Lik\\. ",
+   "(Lk. "
+  ],
+  [
+   "\\bgod\\. 1\\.0(?=\\d\\d\\b)",
+   "god. 10"
+  ],
+  [
+   "\\bjer\\. je\\b",
+   "jer je"
+  ],
+  [
+   "(?<=[.!?)] )i: (?=[A-ZČĆŽŠĐ])",
+   ""
+  ],
+  [
+   "\\b(on|ona|oni): (?=ne \\w)",
+   "\\1 "
+  ],
+  [
+   ", A Tko\\b",
+   ". Tko"
+  ],
+  [
+   "\\bbo gubi\\b",
+   "gubi"
+  ],
+  [
+   "\\bs» (?=za)",
+   "se "
+  ],
+  [
+   "\\bjer\\. (?=[a-zčćžšđ])",
+   "jer "
+  ],
+  [
+   "\\bime ime\\b",
+   "ime"
+  ],
+  [
+   "\\b(do|mu|du|izra|pred|za|po|pro|prizna|oko|drvo|milo|dužno|osta)- (puštate|brom|stinja|stima|vladalo|hovne|mete|voditi|vati|vima|djelju|sipanom)\\b",
+   "\\1\\2"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{3})- (?=(?:dana|bez|puta|nikada|svijeća|opet|jakost|Božansko|tijela|ustanovljena|strogo|propuste|djece|sakupljeni|iskusne|Crkva|Bog)\\b)",
+   " "
+  ],
+  [
+   "(?<=\\d)- dana",
+   " dana"
+  ],
+  [
+   " i- ",
+   " i "
+  ],
+  [
+   "\\bzakrilji- vali",
+   "zakriljivali"
   ],
   [
    "\\b([Tt]a|[Dd]a|[Nn]a|[Zz]a)i\\b(?= )",
@@ -2713,6 +2933,10 @@
    " "
   ],
   [
+   "\"",
+   ""
+  ],
+  [
    "\\s*\\[…\\](?:\\s*\\[…\\])*\\s*",
    " […] "
   ],
@@ -2757,7 +2981,7 @@
    " […] "
   ],
   [
-   "^To činite na moj spomen“.{88}le prilike kruha i vina\\.$",
+   "^To činite na moj spomen“.{87}le prilike kruha i vina\\.$",
    " […] "
   ],
   [
@@ -2818,6 +3042,10 @@
   ],
   [
    "U svemu učini svećenik k.{189}zmatraju misne tajne \\(S\\.",
+   " […] "
+  ],
+  [
+   "SAA\\.",
    " […] "
   ],
   [
@@ -3013,7 +3241,7 @@
    " […] "
   ],
   [
-   "Još se manje smije dogod.{131} tiše \\#%\\] sa \"I molitve\\.",
+   "Još se manje smije dogod.{130}; tiše \\#%\\] sa I molitve\\.",
    " […] "
   ],
   [
@@ -3105,7 +3333,7 @@
    " […] "
   ],
   [
-   "Najshodnije ju primiti p.{60}dgagja preko I4\\. godine\\.",
+   "Najshodnije ju primiti p.{60}dgagja preko 14\\. godine\\.",
    " […] "
   ],
   [
@@ -3121,7 +3349,7 @@
    " […] "
   ],
   [
-   "^« Krist je Zidovima u Ka.{96}osvoju krv\\. \\(Iv\\. 6, 26\\.\\)$",
+   "^« Krist je Židovima u Ka.{96}osvoju krv\\. \\(Iv\\. 6, 26\\.\\)$",
    " […] "
   ],
   [
@@ -3326,6 +3554,10 @@
   ],
   [
    "„Plači sam nad sobom, on.{47}lakivati“ \\(sv\\. Ambroz\\.\\)\\.",
+   " […] "
+  ],
+  [
+   "Da, kad probugjujemo sav.{176}ti i u životnoj pogibli\\.",
    " […] "
   ],
   [

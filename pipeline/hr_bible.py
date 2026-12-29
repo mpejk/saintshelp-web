@@ -20,6 +20,7 @@ Settings: pipeline/hr/<slug>.json with "importer": "bible", the catalogue fields
   strict     true: a verse with a word that no list and no other scan knows is left out
   lines      [first, last]: where in the file the text stands (layout stadler)
   accents    true: the edition prints accented vowels (rečè, nè, pùt) that the scanner did not know: the plain vowel is put back
+  parted     {"gaibaci": "ga i baci"}: words the scanner ran together, parted by hand (layout stadler)
   text       [lines]: a line or two standing alone under the notes that belong to the verses (layout zagoda)
   mend       {line: text}: a chapter heading the scan garbled, put right by hand (layout zagoda); drop: [[first, last]]: lines of notes standing in the text
   pages      [["2-9", "12-15L", "20-28", "12-15R"]]: columns that the scanner put in a wrong order, named in the right one (L, R: the left or right part of lines read across)
@@ -623,7 +624,14 @@ def clean(s, W, o, hand=False, E=None):
         s = re.sub(r"(?<=[" + L_ + r"])[«»\"](?= [a-zčćžšđ])", ",", s); s = re.sub(r" [|■•^*~](?= )|\\", "", s); s = re.sub(r"\((?=srael)", "I", s)
     if o.get("layout") == "stadler":
         s = re.sub(r"(?:^|(?<= ))\S{0,5} ?(?:Sveto evang\w+ po \w+|Djela apostolska) gl\b.*$", "", s); s = re.sub(r"(?<=[.!?] )[a-z]{1,2} (?=[A-ZČĆŠŽĐ])", "", s)
+        s = re.sub(r"(?<=[a-zčćžšđ,;]) (?:I|[bcdfghjlmnprtvxyzčćžšđ]|\d|[|\[\]!<>*•■^~]+)(?= [a-zčćžšđ])", "", s)      # the line in the margin and other scraps: no word can be meant
+        s = re.sub(r"([" + L_ + r"]+)- (?=([a-zčćžšđ]+))", lambda m: m.group(1) if W.known(m.group(1) + m.group(2)) and len(m.group(1) + m.group(2)) > 4 and not (W.known(m.group(2)) and len(m.group(1)) == 1 and m.group(1) in "iau") else m.group(), s)
         s = re.sub(r"^[^\w„»(]+", "", s); s = re.sub(r"^[1|\]\[] ?(?=[a-zčćžšđ])", "I ", s); s = re.sub(r"(?<=[.!?:;,] )[1|\]\[] (?=[a-zčćžšđ])", "I ", s); s = re.sub(r" [%<>=+|](?= )", "", s)
+        if E:
+            s = re.sub(r"\b([" + L_ + r"]+)[iI] ([a-zčćžšđ]+)", lambda m: m.group(1) + m.group(2) if not W.known(m.group(1) + "i") and W.known(m.group(1) + m.group(2)) and len(m.group(1) + m.group(2)) > 5 else m.group(), s)      # “pro| ročku”: the line in the margin between the halves of a word
+            s = re.sub(r"[" + L_ + r"]{4,}", lambda m: o.get("parted", {}).get(m.group(), m.group()), s)
+        s = re.sub(r"(?<=[a-zčćžšđ])\.(?=[a-zčćžšđ])", " ", s); s = re.sub(r"(?<=[a-zčćžšđ][,;:])(?=[A-Za-zčćžšđČĆŽŠĐ])", " ", s)      # a speck between two words (“da.ti”); no space after a comma
+        s = re.sub(r"(?<= )[.:'’;,](?=[" + L_ + r"])", "", s); s = re.sub(r"([.!?])[.:;,]+$|([;,])[.:]+$", lambda m: m.group(1) or m.group(2), s)
     if o.get("layout") == "zagoda":                       # the marks of the notes behind the words
         Q = r"\w\s,.;:!?()»«\0\-"; K = W.known; C = "a-zčćžšđ"
         s = re.sub(r"[" + L_ + r"]+[|>][" + L_ + r"|>]+", lambda m: next((x for x in (m.group().replace("|", "j").replace(">", ""), m.group().replace("|", "l"), m.group().replace("|", "i")) if K(x)), m.group()), s)
@@ -640,6 +648,7 @@ def clean(s, W, o, hand=False, E=None):
         s = re.sub(r"\s+([,;:.!?])(?=\s|$)", r"\1", s); s = re.sub(r"([.!?;:,])\.(?=\s|$)", r"\1", s); s = re.sub(r"^[^\w»„(\0]+", "", s)
     for t in o.get("titles", []):
         if s.endswith(" " + t): s = s[:-len(t)].rstrip()
+        if s.startswith(t + " "): s = s[len(t):].lstrip()
     for a, b in o.get("sub", []): s = re.sub(a, b, s)
     s = re.sub(r"(?<=[.;:!?,]) (?:\S?\d\S{0,2}|[A-ZČŠŽ]{1,3}|i[A-Z]|[b-hj-np-rtvxyz])$", "", s.strip())               # sheet marks at the foot of a page
     s = re.sub(r"(?<=[.!?])((?: \S{1,4}){1,9})$", lambda m: "" if not any(len(x) > 2 and W.known(x) for x in WORD.findall(m.group(1))) or re.search(r"[^\w\s.,]", m.group(1)) else m.group(), s)      # scraps of the note that stood below
@@ -652,6 +661,7 @@ ODD = re.compile(r"[\d|_~■•^*°§†‡$%#@{}\[\]<>=\\/+&£®©™»▼□¥
 def near(b, c, v, got):                                   # the edition parts its verses otherwise: then the three together are as long as in the Douay Bible
     vs = [u for u in (v - 1, v, v + 1) if (b, c, u) in LONG]
     return len(vs) > 1 and len(got.get(v, "")) > 24 and all(u in got for u in vs) and any(all(u in got for u in x) and .84 < sum(len(got[u]) + 15 for u in x) / sum(LONG[b, c, u] + 15 for u in x) / .87 < 1.2 for x in ((v - 1, v), (v, v + 1), (v - 1, v, v + 1)) if all((b, c, u) in LONG for u in x))
+MIXED = re.compile(r"[a-zčćžšđ]-|-[a-zčćžšđ]| [,.;:!?]|(?<= )[.;:!?]\w|\b(\w{1,2}) \1\b|(?<=[a-zčćžšđ,;] )[A-ZČĆŠŽĐ](?= )|[.!?:;,]{2}|\b\w+[A-ZČĆŠŽĐ]|(?<![\w.])[^\w\s„(«»]\w|\. [a-zčćžšđ]")      # pieces of the margin or of a note among the words (layout stadler)
 LINK = set("i a ali da jer ako u na o od do iz sa s k ka za po pri pred nad pod koji koja koje kojega kojemu što kao kako ni niti ili li te pa se je su sam si smo ste ću ćeš će ćemo ćete ne nego gdje kad dok neka svoj svoju svoje svoga njegov njegova njegovu".split())
 def doubtful(s, W): return [x for x in WORD.findall(s) if len(x) > 2 and x[0].islower() and not W.known(x)]
 
@@ -681,6 +691,8 @@ def bible(root, o, W):
                     elif "\0" in s: log.append((key, v, "columns read across"))
                     elif (m := ODD.search(re.sub(r"\bt\. ?j\.", "", re.sub(r"»([^»«]+)«", r"\1", s)) if o["layout"] == "stadler" else re.sub(r"[»«]|\bt\. ?j\.", "", s) if o["layout"] == "zagoda" else s)): log.append((key, v, "a strange sign inside: …" + s[max(0, m.start() - 25):m.end() + 25]))
                     elif o["layout"] != "skaric" and (b, c, v) in LONG and not .5 < (len(s) + 15) / (LONG[b, c, v] + 15) / .87 < 1.75 and not near(b, c, v, got): log.append((key, v, "far shorter or longer than in the Douay Bible: …" + s[:60]))
+                    elif o["layout"] == "stadler" and (m := MIXED.search(s)): log.append((key, v, "a strange sign inside: …" + s[max(0, m.start() - 25):m.end() + 25]))
+                    elif o["layout"] == "stadler" and (g := [w for w in WORD.findall(s) if len(w) < 4 and w[0].islower() and w not in W.dict and E.n[w] < 6] + [w for w in re.findall(r"(?<=[" + L_ + r",] )[A-ZČĆŠŽĐ][" + L_ + "]+|^[" + L_ + "]+", s) if w[:3] in ("Ion", "Aon", "Iis") or not W.known(w) and E.n[w.lower()] < 2 and W.cf.get(w.lower(), 0) < 3]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
                     elif o["layout"] == "stadler" and sum(W.known(w.replace("i", "j", 1)) or W.known(re.sub("i(?=[aeou])", "j", w)) for w in WORD.findall(s) if "i" in w and w not in W.dict and not W.known(w)) > 1: log.append((key, v, "a piece of a note inside: …" + s[:60]))
                     elif o.get("strict") and (g := [w for w in WORD.findall(s) if w[0].islower() and len(w) > 2 and not W.known(w) and W.cf.get(w, 0) < 3]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
                     elif o["layout"] == "skaric" and (g := [w for w in re.findall(r"[" + L_ + r"]+", s) if E.spoilt(w)]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))

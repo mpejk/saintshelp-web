@@ -5085,6 +5085,46 @@
    ""
   ],
   [
+   "(?<![^\\W\\d_])U ioj(?![^\\W\\d_])",
+   "U toj"
+  ],
+  [
+   "(?<![^\\W\\d_])me ćete samnom(?![^\\W\\d_])",
+   "ne ćete samnom"
+  ],
+  [
+   "(?<![^\\W\\d_])Io se je dogodilo(?![^\\W\\d_])",
+   "To se je dogodilo"
+  ],
+  [
+   "(?<![^\\W\\d_])iako\\-i vi(?![^\\W\\d_])",
+   "tako i vi"
+  ],
+  [
+   "(?<![^\\W\\d_])vreve biti k izvoru(?![^\\W\\d_])",
+   "vreve hiti k izvoru"
+  ],
+  [
+   "(?<![^\\W\\d_])kamo ie je(?![^\\W\\d_])",
+   "kamo te je"
+  ],
+  [
+   "(?<![^\\W\\d_])ući nas moliti(?![^\\W\\d_])",
+   "uči nas moliti"
+  ],
+  [
+   "(?<![^\\W\\d_])nego ili „sili“(?![^\\W\\d_])",
+   "nego ih „sili“"
+  ],
+  [
+   "(?<![^\\W\\d_])la ću svoje hambare(?![^\\W\\d_])",
+   "Ja ću svoje hambare"
+  ],
+  [
+   "(?<![^\\W\\d_])Šio se pako(?![^\\W\\d_])",
+   "Što se pako"
+  ],
+  [
    "(?<![^\\W\\d_])cim(?![^\\W\\d_])",
    "čim"
   ],

@@ -1,0 +1,1274 @@
+{
+ "title": "Bogoljubnost za Petak Veliki",
+ "author": "Petar Messia",
+ "dates": "† 1732.",
+ "about": "Isusovac u Limi u Peruu, začetnik pobožnosti triju ura",
+ "translator": "P. Pimo Trosani; godine života nisu nađene",
+ "edition": "VI. izdanje, Dubrovnik, D. Pretner, 1897. Latinske molitve, dvojezični zaziv Duha Svetoga i upute o redu pobožnosti ovdje su ispušteni",
+ "written": "18. stoljeće",
+ "shelf": "classics",
+ "order": 61,
+ "ia": "bogoljubnost_za_petak_veliki_1897-simo_trosani",
+ "file": 0,
+ "evidence": "Naslovna strana: „Pobogoljubnost za Petak Veliki na uspomenu … Jezusa na križu. Preveo P. Pimo Trosani. Dodatkom Muke Gospodinove ili plača Gospina u pjesmi. VI. izdanje. U Dubrovniku, nakladom D. Pretnera, 1897.“ Predgovor prevoditelja: pobožnost je počela u Limi „upravljenjem … Otac Petar Messia Družbe Jezusove“. Knjiga ne navodi izrijekom pisca samih razmatranja.",
+ "rights": "Prevedeno potkraj 18. stoljeća (prevoditeljev predgovor spominje papu Pija VI.), VI. izdanje 1897.; sve prije 1915.",
+ "start": "^§1 Početna",
+ "stop": "^Svibanj posve",
+ "heads": [
+  [
+   1,
+   "^§1 "
+  ],
+  [
+   2,
+   "^§2 "
+  ]
+ ],
+ "titled": false,
+ "poems": 40,
+ "text": [
+  [
+   "^Zatijem će se rijeti slijedeća\\n+2\\n+18\\n+MOLITVA\\.(?=\\n+Pribolesna Djevice Marijo !)",
+   "\n§1 Početna molitva Djevici Mariji\n"
+  ],
+  [
+   "^Po tom se dospije ova moli\\-\\n+tva, pjeva hor što slijedi\\.\\n+Blizu Križa s tobom stati,\\n+Tebe žudim združivati\\n+I u plaču ja sljediti\\.\\n+Na što puk odgovara\\n+Sveta Majko čin da ćutim\\n+U bolesti srca moga\\n+Rane i bolest Sinka tvoga\\.\\n+20\\n+V\\. Ora pro nobis virgo dolo\\-\\n+rosissima\\.\\n+R\\. Ut digni efficiamur promis\\-\\n+sionibus Christi\\.\\n+OREMUS\\.\\n+Deus in cujus passione se\\-\\n+cundum Simeonis Prophetiam dul\\-\\n+cissimam animam gloriose virgi\\-\\n+nis, et matris Marie doloris gla\\-\\n+dius pertransivit; concede propi\\-\\n+tius, ut ejus gloriosis meritis, et\\n+precibus omnium Sanctorum cruci\\n+fideliter_ adstantium intercedenti\\-\\n+bus, passionis tue effectum feli\\-\\n+cem consequamur\\. Per Christum\\n+Dom\\. nostrum\\. Amen\\.\\n+\\(1 hoće rijeti\\.\\)\\n+21\\n+V\\. Moli za nas djevice pribo\\-\\n+lesna\\.\\n+R\\. Da se dostojni učinimo o\\-\\n+bećanja Isukrstovijeh\\.\\n+MOLIMO\\.(?=\\n+Bože, u koga muci po pro\\-)",
+   "\n[…]\n\n§2 Molimo\n"
+  ],
+  [
+   "^Svak sjedi, a uputitelj to\\n+jest Otac duhovni na nogama, \\+\\n+gologlav u sve glase govori\\.\\n+22\\n+PRVA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Oče, prosti njima jer ne zna\\-\\n+du što čine\\.\\n+Za tim štije tl čini štiti\\n+slijedeće\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Prva riječ koju reče Jezus na Križu. Oče, prosti njima jer ne znadu što čine\n"
+  ],
+  [
+   "^DRUGA RIJEČ\\n+koju reče Jezus na Križu\\. \\-\\n+Danas ćeš biti sa mnom u\\n+raju,\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Druga riječ koju reče Jezus na Križu. Danas ćeš biti sa mnom u raju\n"
+  ],
+  [
+   "^Pet Očenaša, jedna Zdrava\\n+Marija € jedan pjesan od Stabat\\n+Mater\\. :\\n+TREĆA RIJEČ\\.\\n+koju reče Jezus na križu Majci\\n+Presvetoj\\n+Ženo eto sina tvoga\\.\\n+43\\n+Pak reče učeniku Ivanu\\n+Eto Majke tvoje\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Treća riječ koju reče Jezus na križu Majci Presvetoj: Ženo eto sina tvoga. Pak reče učeniku Ivanu: Eto Majke tvoje\n"
+  ],
+  [
+   "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat Mater\\.\\n+ČETVRTA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Bože moj, Bože moj, čemu\\n+gi mo ostavio\\.\\n+RAZMIŠLJANJE\\.(?=\\n+\\. POGLAVJE I\\.)",
+   "\n§1 Četvrta riječ koju reče Jezus na Križu. Bože moj, Bože moj, čemu si me ostavio\n"
+  ],
+  [
+   "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat\\. Mater\\.\\n+60\\n+PETA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Žedan sam\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Peta riječ koju reče Jezus na Križu. Žedan sam\n"
+  ],
+  [
+   "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat Mater\\.\\n+ŠESTA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Jur je sve dovršeno\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Šesta riječ koju reče Jezus na Križu. Jur je sve dovršeno\n"
+  ],
+  [
+   "^Pet Očenaša, jedna Zdrava\\n+Marija € pjesan od Stabat Mater\\.\\n+SEDMA I NAJPOSLJEDNA\\n+RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Oče, u ruko tvoje priporu\\-\\n+čivam duh moj\\. \\|\\n+TT\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
+   "\n§1 Sedma i najposljedna riječ koju reče Jezus na Križu. Oče, u ruke tvoje priporučivam duh moj\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+\\| Viseći o Križu Jesus Isukrst)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE II\\.(?=\\n+Reče najprvo: Oče, da uka\\-)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE III\\.(?=\\n+Razmislimo prvi plod ove)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Božanstveni vjekuvječni Sin,)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE II\\.,(?=\\n+Obraćen pak Jezusu dobri)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE IT\\.(?=\\n+Odgovori Jezus pokajanu lu\\-)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Kako pravi biljeg ljubavi)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Budući Jezus ondi zamjerio\\- \\|)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE III\\.(?=\\n+Zatim obraćen Jezus k Iva\\-)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^\\. POGLAVJE I\\.(?=\\n+Od ure šeste, to jest u po\\-)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE II\\.(?=\\n+Oko: ure devete zavapi Jezus)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE III\\. \\|(?=\\n+Stojeći pod Križem Marija)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Znajući Jezus, govori Van\\-)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE TI\\.(?=\\n+Izvan žegje naravne podne\\-)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE III\\.(?=\\n+Budući ondi jedan sud osta\\.)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Tri stvari zamjeri Jezus, go\\-)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE IL\\.(?=\\n+S druge strane razgleda \\.Je\\-)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE \\. IE\\.(?=\\n+Od više razgleda: Jezus sva“)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^POGLAVJE I\\.(?=\\n+Jezus prije nego je izdaho\\.\\.)",
+   "\n§2 Poglavje I\n"
+  ],
+  [
+   "^POGLAVJE II\\.(?=\\n+Riječi ovdi rečene od Isukr\\-\\-)",
+   "\n§2 Poglavje II\n"
+  ],
+  [
+   "^POGLAVJE III\\.(?=\\n+Netom ovo bješe reko Je\\-)",
+   "\n§2 Poglavje III\n"
+  ],
+  [
+   "^MOLITVA\\.(?=\\n+O Majko milosrgja! Akonas)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^MOLITVA\\.(?=\\n+Prisveta Majko Jezusova! A\\-)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^MOLITVA(?=\\n+O Majko naša priljubežljiva!)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^MOLITVA\\.(?=\\n+O Čeri Božija, Marijo prisve\\-)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^MOLITVA(?=\\n+\\| Primilostiva Marijo! Ti sa—)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^MOLITVA\\.(?=\\n+O uzdano ufanje grešnika!)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^tava Prisvetoj Djevici Mariji ri\\-\\n+jet će se pet Očenaša 2 jedna zdra\\-\\n+va Marija, govoreći sama tri O\\-\\n+čenaša iza najposlijedne molitve,\\n+da svrši tako broj tridesti \\+ tri,\\n+na čast i slavu\\. godišta Božan\\-\\n+stvenoga Otkupitelja; % moće se\\n+pristaviti svaki put jedan pjesan\\n+od Stabat Mater, na koju puk će\\n+odgovorit, kako gori:\\n+Sveta Majko čin da ćutim\\n+U bolesti itd,\\n+82\\n+Sjede se, \\# prohodi se na\\n+drugu riječ, u kojoj, kako u svi\\-\\n+jem ostalijem, opsluživa se isti red\\n+i način, kako \\+ u prvoj\\.$",
+   "\n"
+  ],
+  [
+   "^Čim ovo dospije, sjestiće svak,\\n+a Otac Duhovni učiniće jedan go\\-\\n+rući razgovor više smrti Jeguso\\-\\n+ve, vladajući se vremenom, koje\\n+izostaje da se dovrše tri ure, a\\n+paka zaglavit će klečeći s moli\\-\\n+tvom, koja slijede\\.\\n+MOLITVA(?=\\n+Pribolesna Djevice! za ono)",
+   "\n§1 Zaključna molitva\n"
+  ],
+  [
+   "^Tri Očenaša, jedna Zdrava\\n+\\. Marija, i redci od Stabat Mater\\n+koji ostaju do svrhe\\. Sve se ima\\n+dopjevat, ako vrijeme dopušta\\.\\n+MOLIMO(?=\\n+Pogledaj, molimo te Gospo\\-)",
+   "\n§2 Molimo\n"
+  ],
+  [
+   "^da i i dn i šao:\\n+\\+88\\n+i prač Blažene Gospe\\.(?=\\n+Stašo Majka\\. boležljiva)",
+   "\n§1 Plač Blažene Gospe\n"
+  ],
+  [
+   "^Tako budi\\.\\n+Ne budući se još ispunile u\\-\\n+re da se potpuno dovrši družba\\n+propetomu Spasitelju u njegovu\\n+smrtnomu rvanju, slijediće se bo\\-\\n+goljubno činiti\\.\\n+POKLON\\.\\n+Ranam prisvetijem Gospodina\\n+Našega Isukrsta\\.$",
+   "\n§1 Poklon ranam prisvetijem Gospodina našega Isukrsta\n"
+  ],
+  [
+   "^RANI NOGE LIJEVE\\.(?=\\n+Pozdravljam te, klanjam ti)",
+   "\n§2 Rani noge lijeve\n"
+  ],
+  [
+   "^RANI NOGE DESNE\\.(?=\\n+Pozdravljam te i klanjam ti)",
+   "\n§2 Rani noge desne\n"
+  ],
+  [
+   "^RANI RUKE LIJEVE\\.(?=\\n+Pozdravljam te i klanjam ti)",
+   "\n§2 Rani ruke lijeve\n"
+  ],
+  [
+   "^RANI RUKE DESNE\\.(?=\\n+Pozdravljam te, i klanjam ti)",
+   "\n§2 Rani ruke desne\n"
+  ],
+  [
+   "^RANI SVETIJEH PRSI\\.(?=\\n+Pozdravljam te, i klanjam ti)",
+   "\n§2 Rani svetijeh prsi\n"
+  ],
+  [
+   "^Tri Zdrave Marije, \\# jedno:\\n+Slava Ocu Mariji Prisvetoj u po\\-\\-\\n+štovanje onoga što ona podne\\-\\n+se u ove tri ure\\.\\n+MOLITVA PRISVETOJ DJEVICI\\n+MARIJI\\.(?=\\n+Prižalosna Majko i Gospo,)",
+   "\n§2 Molitva Prisvetoj Djevici Mariji\n"
+  ],
+  [
+   "^pd\\n+\\(KD\\n+PUT op KRIŽA\\.\\n+FE\\n+“MOLITVA\\.(?=\\n+S tobom danas, Gospodine, ,)",
+   "\n§1 Put od križa\n"
+  ],
+  [
+   "^PRISTALIŠTE I\\.\\n+Jezus osugjen na smrt\\.(?=\\n+V\\. Klanjamo ti se Isukrste, i bla\\-)",
+   "\n§2 Pristalište I. Jezus osugjen na smrt\n"
+  ],
+  [
+   "^PRISTALIŠTE II\\.\\n+Jezusu postavljaju priteški Križ\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište II. Jezusu postavljaju priteški Križ\n"
+  ],
+  [
+   "^PRISTALISTE III\\.\\n+Jezus pada prvi put pod Križem\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište III. Jezus pada prvi put pod Križem\n"
+  ],
+  [
+   "^PRISTALIŠTE\\. IV\\. \\-\\-\\.\\.\\n+Jezus sreta svoju prižalosnu\\n+Majku\\. '(?=\\n+V\\. Klanjamo ti se ke 1 ME)",
+   "\n§2 Pristalište IV. Jezus sreta svoju prižalosnu Majku\n"
+  ],
+  [
+   "^PRISTALIŠTE V\\.\\n+Jezus pomožen od Čirinea\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište V. Jezus pomožen od Čirinea\n"
+  ],
+  [
+   "^PRISTALIŠTE VI\\.\\n+Jezusa otire S\\. Veronika\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište VI. Jezusa otire S. Veronika\n"
+  ],
+  [
+   "^PRISTALIŠTE VII\\.\\n+Jezus pada drugi put\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište VII. Jezus pada drugi put\n"
+  ],
+  [
+   "^> PRISTALIŠTE: vini\\.\\n+Jezus govori ženami\\. \\.(?=\\n+V\\. Klanjamo ti se Isukrste, ita\\. ')",
+   "\n§2 Pristalište VIII. Jezus govori ženami\n"
+  ],
+  [
+   "^PRISTALIŠTE\\. IX\\.\\.\\.\\n+\\.Jezus pada treći put\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište IX. Jezus pada treći put\n"
+  ],
+  [
+   "^PRISTALIŠTE X\\.\\n+> Jezussvučenje iz svojijeh haljina\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište X. Jezus svučen iz svojijeh haljina\n"
+  ],
+  [
+   "^PRISTALIŠTE XI\\.\\n+Jezus položen je, i pribjen čavlima\\n+na Križu\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište XI. Jezus položen je, i pribjen čavlima na Križu\n"
+  ],
+  [
+   "^PRISTALIŠTE XII\\.\\n+Mre Jezus na Križu\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište XII. Mre Jezus na Križu\n"
+  ],
+  [
+   "^S“ PRISTALIŠTE\\. XIII\\. >:\\n+Jezus skinut s Križa i podat n\\.\\n+skut Prisvetoj Majci\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd\\.)",
+   "\n§2 Pristalište XIII. Jezus skinut s Križa i podat na skut Prisvetoj Majci\n"
+  ],
+  [
+   "^PRISTALIŠTE\\. XIV\\.\\n+Jezus postavljen u grob\\.(?=\\n+V\\. Klanjamo ti se Isukrste, itd_)",
+   "\n§2 Pristalište XIV. Jezus postavljen u grob\n"
+  ],
+  [
+   "^Uzdasi k Mariji“ Majei »\\n+k: boležljivaj ia(?=\\n+:S tobom, Majko ljabežljiva \\*)",
+   "\n§1 Uzdasi k Mariji Majci boležljivoj\n"
+  ],
+  [
+   "^Er EEA PES N pgi gi rakan—\\n+y\\n+' \\| 118(?=\\n+Isukrst učinio se je za nas)",
+   "\n"
+  ],
+  [
+   "^MOLIMO\\.(?=\\n+> Pogledaj, molimo te Gospo\\-)",
+   "\n§2 Molimo\n"
+  ],
+  [
+   "^a4\\n+B\\-\\n+o aa maa mome “sms see onossni\\n+a\\n+114\\n+ISUKRSTOVA MUKA\\.\\n+NE o\\n+PLAČ B\\. DJEVICE MARIJE \\.\\n+što se obično pjeva u Veliki Petak\\.(?=\\n+Muka gorka Gospodina)",
+   "\n§1 Isukrstova muka. Plač B. Djevice Marije, što se obično pjeva u Veliki Petak\n"
+  ]
+ ],
+ "sub": [
+  [
+   "^.{0,10}Digiti.*$",
+   ""
+  ],
+  [
+   "^\\W{0,4}\\S{1,3}\\W{0,3}$",
+   ""
+  ],
+  [
+   "^.{0,4}Oče ?naš.{0,3} Zdr\\w*[.: ].*$",
+   ""
+  ],
+  [
+   "^(Jesus .autem|magna expirav).*$",
+   ""
+  ],
+  [
+   "^===.*$",
+   ""
+  ],
+  [
+   "^\\W{0,3}(RR ii|110 #7|pj gana|epa).*$",
+   ""
+  ],
+  [
+   "^[Aov]{1,2}R?\\. (?=Er svet)",
+   "R. "
+  ],
+  [
+   "^AR\\. ",
+   "R. "
+  ],
+  [
+   "^[.:;_=>“\"|, ]+(?=\\w)",
+   ""
+  ],
+  [
+   "([.,;:!?]) ?[.:;|'“,_><* ]+$",
+   "\\1"
+  ],
+  [
+   " [|*]+[- ]*$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "(?<=[a-zčćžšđ])\\. (?!itd|Slav)(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ!,;]) [«»<>.“”\"]+(?=\\w)",
+   " "
+  ],
+  [
+   "-+ [«»<>.“”\"-]+(?=[a-zčćžšđ])",
+   "-"
+  ],
+  [
+   "\\b0- (?=[a-zčćžšđ])",
+   "o"
+  ],
+  [
+   "\\bod govarajući",
+   "odgovarajući"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{2})-- (?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<![\\w])G0ospodinu(?!\\w)",
+   "Gospodinu"
+  ],
+  [
+   "(?<![\\w])Cajko(?!\\w)",
+   "Ćajko"
+  ],
+  [
+   "(?<![\\w])jedinorogje ni(?!\\w)",
+   "jedinorogjeni"
+  ],
+  [
+   "(?<![\\w])sag'ješenja(?!\\w)",
+   "sagr'ješenja"
+  ],
+  [
+   "(?<![\\w])iosugjenijem(?!\\w)",
+   "i osugjenijem"
+  ],
+  [
+   "(?<![\\w])dnovato(?!\\w)",
+   "dnovato"
+  ],
+  [
+   "(?<![\\w])časosmrti(?!\\w)",
+   "čas smrti"
+  ],
+  [
+   "(?<![\\w])jene ucvijeli(?!\\w)",
+   "je ne ucvijeli"
+  ],
+  [
+   "(?<![\\w])kakojoš(?!\\w)",
+   "kako još"
+  ],
+  [
+   "(?<![\\w])pra\\+\\- vovijernijem(?!\\w)",
+   "pravovijernijem"
+  ],
+  [
+   "(?<![\\w])Gos\\-\\- pedine(?!\\w)",
+   "Gospodine"
+  ],
+  [
+   "(?<![\\w])je dmro(?!\\w)",
+   "je umro"
+  ],
+  [
+   "(?<![\\w])vj'ek(?!\\w)",
+   "v'jek"
+  ],
+  [
+   "(?<![\\w])krepostkako(?!\\w)",
+   "krepost kako"
+  ],
+  [
+   "(?<![\\w])su\\-\\. jecaše(?!\\w)",
+   "sujecaše"
+  ],
+  [
+   "(?<![\\w])zahvaliivam(?!\\w)",
+   "zahvaljivam"
+  ],
+  [
+   "(?<![\\w])po tebš(?!\\w)",
+   "po tebi"
+  ],
+  [
+   "(?<![\\w])za uene(?!\\w)",
+   "za mene"
+  ],
+  [
+   "(?<![\\w])uimiraše(?!\\w)",
+   "umiraše"
+  ],
+  [
+   "(?<![\\w])izdahnnu(?!\\w)",
+   "izdahnu"
+  ],
+  [
+   "(?<![\\w])Stašo Majka(?!\\w)",
+   "Staše Majka"
+  ],
+  [
+   "(?<![\\w])ne mila(?!\\w)",
+   "nemila"
+  ],
+  [
+   "(?<![\\w])Ijevam(?!\\w)",
+   "ljevam"
+  ],
+  [
+   "(?<![\\w])svijemmojijem(?!\\w)",
+   "svijem mojijem"
+  ],
+  [
+   "(?<![\\w])vladanje(?!\\w)",
+   "vladanje"
+  ],
+  [
+   "(?<![\\w])očimai sinijem(?!\\w)",
+   "očima i sinijem"
+  ],
+  [
+   "(?<![\\w])sinijem mojijem(?!\\w)",
+   "svijem mojijem"
+  ],
+  [
+   "(?<![\\w])bla\\- gosivljamo(?!\\w)",
+   "blagosivljamo"
+  ],
+  [
+   "(?<![\\w])gosivljamo(?!\\w)",
+   "goslivljamo"
+  ],
+  [
+   "(?<![\\w])gr'jeli(?!\\w)",
+   "gr'jeh"
+  ],
+  [
+   "(?<![\\w])mnog'jeli(?!\\w)",
+   "mnog'jeh"
+  ],
+  [
+   "(?<![\\w])tešk'jeli(?!\\w)",
+   "tešk'jeh"
+  ],
+  [
+   "(?<![\\w])Vjepu(?!\\w)",
+   "l'jepu"
+  ],
+  [
+   "(?<![\\w])hije ozgor(?!\\w)",
+   "nije ozgor"
+  ],
+  [
+   "(?<![\\w])ne\\-evilite(?!\\w)",
+   "ne cvilite"
+  ],
+  [
+   "(?<![\\w])evilite(?!\\w)",
+   "cvilite"
+  ],
+  [
+   "(?<![\\w])evili\\.(?!\\w)",
+   "cvili."
+  ],
+  [
+   "(?<![\\w])i ti evili(?!\\w)",
+   "i ti cvili"
+  ],
+  [
+   "(?<![\\w])evileći(?!\\w)",
+   "cvileći"
+  ],
+  [
+   "(?<![\\w])teško uevili(?!\\w)",
+   "teško ucvili"
+  ],
+  [
+   "(?<![\\w])čestvtin(?!\\w)",
+   "četvrtin"
+  ],
+  [
+   "(?<![\\w])gsukrsta(?!\\w)",
+   "Isukrsta"
+  ],
+  [
+   "(?<![\\w])ljabežljiva(?!\\w)",
+   "ljubežljiva"
+  ],
+  [
+   "(?<![\\w])sužzam(?!\\w)",
+   "suzam"
+  ],
+  [
+   "(?<![\\w])Neg' Ćesara(?!\\w)",
+   "Neg' Ćesara"
+  ],
+  [
+   "(?<![\\w])Hitje Pilato(?!\\w)",
+   "Htje Pilato"
+  ],
+  [
+   "(?<![\\w])Ucu(?!\\w)",
+   "Ocu"
+  ],
+  [
+   "(?<![\\w])Vladaj Ti(?!\\w)",
+   "Vladaj Ti"
+  ],
+  [
+   "(?<![\\w])pitiskaše(?!\\w)",
+   "pritiskaše"
+  ],
+  [
+   "(?<![\\w])razuiiše(?!\\w)",
+   "razumiše"
+  ],
+  [
+   "(?<![\\w])svete pričesti(?!\\w)",
+   "svete pričesti"
+  ],
+  [
+   "(?<![\\w])u ruko tvoje(?!\\w)",
+   "u ruke tvoje"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{2}): ?(?=(?:dakle|vrlo|djelovati|riječima|toliko|ure|u'?nju|komu|dobro|sat|nenadanom)\\b)",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ,;:] )[-:'.&](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^Vrhu svega česa razmislimo\\n?čim se pjeva, što slijedi:\\n",
+   ""
+  ],
+  [
+   "\\nKlečeći pak svak[\\s\\S]*$",
+   ""
+  ],
+  [
+   "^Za svakom od ovijeh moli-$",
+   ""
+  ],
+  [
+   "^Ne 6T\"\\n[\\s\\S]*?\\n(?=Ko Fjer)",
+   ""
+  ],
+  [
+   "^\\(KK Nd.*$",
+   ""
+  ],
+  [
+   "\\bBoga-: ubojstvu",
+   "Bogaubojstvu"
+  ],
+  [
+   "Bo-- gu",
+   "Bogu"
+  ],
+  [
+   "moji- Jjem",
+   "mojijem"
+  ],
+  [
+   "Oko: ure",
+   "Oko ure"
+  ],
+  [
+   "pre-stolju",
+   "prestolju"
+  ],
+  [
+   "Božanstve- na",
+   "Božanstvena"
+  ],
+  [
+   "Kralje-stvu",
+   "Kraljestvu"
+  ],
+  [
+   "\\bza-: zvat",
+   "zazvat"
+  ],
+  [
+   "I-- vana",
+   "Ivana"
+  ],
+  [
+   "spovije-dam",
+   "spovijedam"
+  ],
+  [
+   "je-dnoga",
+   "jednoga"
+  ],
+  [
+   "\\bt nas\\. Nu",
+   "i nas. Nu"
+  ],
+  [
+   "u:'nju",
+   "u nju"
+  ],
+  [
+   "ne samoograd",
+   "ne samo"
+  ],
+  [
+   "(?<![\\w])zamjerioi svoju(?!\\w)",
+   "zamjerio i svoju"
+  ],
+  [
+   "(?<![\\w])ein Sina troga(?!\\w)",
+   "eto Sina tvoga"
+  ],
+  [
+   "(?<![\\w])Sina troga(?!\\w)",
+   "Sina tvoga"
+  ],
+  [
+   "(?<![\\w])seod nje(?!\\w)",
+   "se od nje"
+  ],
+  [
+   "(?<![\\w])ostalesvoje(?!\\w)",
+   "ostale svoje"
+  ],
+  [
+   "(?<![\\w])najpogljedna(?!\\w)",
+   "najposljedna"
+  ],
+  [
+   "(?<![\\w])pomaga(?!\\w)",
+   "pomago"
+  ],
+  [
+   "(?<![\\w])koli ko je(?!\\w)",
+   "koliko je"
+  ],
+  [
+   "(?<![\\w])za za:zvat(?!\\w)",
+   "zazvat"
+  ],
+  [
+   "(?<![\\w])pris \\-\\&orkijem(?!\\w)",
+   "prigorkijem"
+  ],
+  [
+   "(?<![\\w])anožeš(?!\\w)",
+   "možeš"
+  ],
+  [
+   "(?<![\\w])OUtjeho(?!\\w)",
+   "O Utjeho"
+  ],
+  [
+   "(?<![\\w])Gospedine(?!\\w)",
+   "Gospodine"
+  ],
+  [
+   "(?<![\\w])oni, koji ragjajući(?!\\w)",
+   "oni, koji ragjajući"
+  ],
+  [
+   "(?<![\\w])ku, zašto(?!\\w)",
+   "ku, zašto"
+  ],
+  [
+   "(?<![\\w])nebanoga(?!\\w)",
+   "neharnoga"
+  ],
+  [
+   "(?<![\\w])ida očituje(?!\\w)",
+   "i da očituje"
+  ],
+  [
+   "(?<![\\w])plaču smrt njihova(?!\\w)",
+   "plaču smrt njihova"
+  ],
+  [
+   "(?<![\\w])bunai vreva(?!\\w)",
+   "buna i vreva"
+  ],
+  [
+   "(?<![\\w])Božanstvu(?!\\w)",
+   "Božanstvu"
+  ],
+  [
+   "(?<![\\w])razirile(?!\\w)",
+   "razdrle"
+  ],
+  [
+   "(?<![\\w])nećutljivau(?!\\w)",
+   "nećutljiva u"
+  ],
+  [
+   "(?<![\\w])Ito ne za(?!\\w)",
+   "I to ne za"
+  ],
+  [
+   "(?<![\\w])iu našijem(?!\\w)",
+   "i u našijem"
+  ],
+  [
+   "(?<![\\w])Ćaćko(?!\\w)",
+   "Ćajko"
+  ],
+  [
+   "(?<![\\w])Čeri Božija(?!\\w)",
+   "Ćeri Božija"
+  ],
+  [
+   "(?<![\\w])Narijecajuči(?!\\w)",
+   "Narijecajući"
+  ],
+  [
+   "(?<![\\w])proda moje(?!\\w)",
+   "proda moje"
+  ],
+  [
+   "(?<![\\w])bi mu: do malahnu(?!\\w)",
+   "bi mu do malahnu"
+  ],
+  [
+   "(?<![\\w])njegoru krv(?!\\w)",
+   "njegovu krv"
+  ],
+  [
+   "(?<![\\w])kapljevode(?!\\w)",
+   "kaplje vode"
+  ],
+  [
+   "(?<![\\w])oćuti težu(?!\\w)",
+   "oćuti težu"
+  ],
+  [
+   "(?<![\\w])ITako(?!\\w)",
+   "I tako"
+  ],
+  [
+   "(?<![\\w])mabniti(?!\\w)",
+   "mahniti"
+  ],
+  [
+   "(?<![\\w])prema\\. Jezusu(?!\\w)",
+   "prema Jezusu"
+  ],
+  [
+   "(?<![\\w])naorešen(?!\\w)",
+   "naurešen"
+  ],
+  [
+   "(?<![\\w])Sitio(?!\\w)",
+   "Sitio"
+  ],
+  [
+   "(?<![\\w])i\\.koji(?!\\w)",
+   "i koji"
+  ],
+  [
+   "(?<![\\w])viječni Otac(?!\\w)",
+   "vječni Otac"
+  ],
+  [
+   "(?<![\\w])ispuno podnio(?!\\w)",
+   "ispuno podnio"
+  ],
+  [
+   "(?<![\\w])koje st me(?!\\w)",
+   "koje si me"
+  ],
+  [
+   "(?<![\\w])Akonas(?!\\w)",
+   "Ako nas"
+  ],
+  [
+   "(?<![\\w])Mariu, ova pro(?!\\w)",
+   "Maria, ora pro"
+  ],
+  [
+   "(?<![\\w])vele što(?!\\w)",
+   "vele što"
+  ],
+  [
+   "(?<![\\w])muje ostalo(?!\\w)",
+   "mu je ostalo"
+  ],
+  [
+   "(?<![\\w])ti čas uslobodi(?!\\w)",
+   "ti čas uslobodi"
+  ],
+  [
+   "(?<![\\w])uodluci(?!\\w)",
+   "u odluci"
+  ],
+  [
+   "(?<![\\w])koliko:je: ona, dostojna(?!\\w)",
+   "koliko je ona dostojna"
+  ],
+  [
+   "(?<![\\w])ana drugomu(?!\\w)",
+   "a na drugomu"
+  ],
+  [
+   "(?<![\\w])to: drugo(?!\\w)",
+   "to drugo"
+  ],
+  [
+   "(?<![\\w])Gospodine ti(?!\\w)",
+   "Gospodine ti"
+  ],
+  [
+   "(?<![\\w])na tvoje naj vijernije(?!\\w)",
+   "na tvoje najvijernije"
+  ],
+  [
+   "(?<![\\w])Svetomu\\. Ivanu(?!\\w)",
+   "Svetomu Ivanu"
+  ],
+  [
+   "(?<![\\w])ona\\. da(?!\\w)",
+   "ona, da"
+  ],
+  [
+   "(?<![\\w])Jesus Isukrst(?!\\w)",
+   "Jezus Isukrst"
+  ],
+  [
+   "(?<![\\w])upado griješeći(?!\\w)",
+   "upado griješeći"
+  ],
+  [
+   "(?<![\\w])u koju sam\\.(?!\\w)",
+   "u koju sam"
+  ],
+  [
+   "(?<![\\w])Er tla hora(?!\\w)",
+   "Ex illa hora"
+  ],
+  [
+   "\\n(Ka 5% pot|ž Dj.*|2\\. g.*|š\\.?)(?=\\n|$)",
+   ""
+  ],
+  [
+   "(?<=nami\\.)[ +<,:;i odlsbk]+(?=\\n|$)",
+   ""
+  ],
+  [
+   "K£ ste",
+   "Ke ste"
+  ],
+  [
+   "\\.—\\(eaas",
+   ""
+  ],
+  [
+   "; >\"",
+   ""
+  ],
+  [
+   "(?<![\\w])dmoje smrti(?!\\w)",
+   "moje smrti"
+  ],
+  [
+   "(?<![\\w])vijekuvječni(?!\\w)",
+   "vjekuvječni"
+  ],
+  [
+   "(?<![\\w])zapovijedii hoćenstva(?!\\w)",
+   "zapovijedi i hoćenstva"
+  ],
+  [
+   "(?<![\\w])potrebitv(?!\\w)",
+   "potrebito"
+  ],
+  [
+   "(?<![\\w])imoijaove(?!\\w)",
+   "imo i ja ove"
+  ],
+  [
+   "(?<![\\w])vje=\\- kuvječnom(?!\\w)",
+   "vjekuvječnom"
+  ],
+  [
+   "(?<![\\w])prvoda(?!\\w)",
+   "prvo da"
+  ],
+  [
+   "(?<![\\w])naravro(?!\\w)",
+   "naravno"
+  ],
+  [
+   "(?<![\\w])kojeimaše(?!\\w)",
+   "koje imaše"
+  ],
+  [
+   "(?<![\\w])svijedoći(?!\\w)",
+   "svjedoči"
+  ],
+  [
+   "(?<![\\w])vjećnijem(?!\\w)",
+   "vječnijem"
+  ],
+  [
+   "(?<![\\w])pravdei(?!\\w)",
+   "pravde i"
+  ],
+  [
+   "(?<![\\w])jahoću(?!\\w)",
+   "ja hoću"
+  ],
+  [
+   "(?<![\\w])sli'edih(?!\\w)",
+   "slijedih"
+  ],
+  [
+   "(?<![\\w])ita\\.(?!\\w)",
+   "itd."
+  ],
+  [
+   "(?<![\\w])dai ja(?!\\w)",
+   "da i ja"
+  ],
+  [
+   "(?<=\\S)[\\^~■•♦►*\\\\}{|_®]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(^| )[\\^~■•♦►*\\\\}{|_®<>#£]+(?= |$)",
+   ""
+  ],
+  [
+   "(^|(?<= ))[\\^~■•♦►*\\\\}{|_®£]+(?=\\w)",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ]
+ ],
+ "names": [
+  "ćajka",
+  "ćajko",
+  "joštera",
+  "hotjet",
+  "onadar",
+  "vigjet",
+  "tadar",
+  "mraju",
+  "dostojo",
+  "kljuto",
+  "izrijeti",
+  "ovijeh",
+  "priljubežljivo",
+  "najposljednijeh",
+  "umirajućega",
+  "suzeće",
+  "vjekuvječnoga",
+  "vjekuvječni",
+  "vjekuvječnu",
+  "vjekuvječnim",
+  "vjekuvječnomu",
+  "vjekuvječnome",
+  "vjekuvječne",
+  "ispunjivajući",
+  "ljuvenijem",
+  "opovigjela",
+  "sasve",
+  "nareko",
+  "nedospjetnu",
+  "upado",
+  "neizbrojnijeh",
+  "imo",
+  "nedospjetnijeh",
+  "sagr'ješenja",
+  "pedepsans",
+  "pedepsana",
+  "sidjet",
+  "osugjenijem",
+  "narugo",
+  "podniženstvom",
+  "podniženstvo",
+  "ustrpjenstvom",
+  "opakijem",
+  "uzopačit",
+  "zlijeh",
+  "odlučivam",
+  "obećanja",
+  "ufo",
+  "rvanju",
+  "zlopaćenju",
+  "ljubiše",
+  "ćućela",
+  "mrzeća",
+  "ucvijeli",
+  "ljubežljivijem",
+  "pravovijernijem",
+  "vigjeti",
+  "prilaga",
+  "prisrećni",
+  "kijeh",
+  "v'jek",
+  "priljubežljiva",
+  "podnižene",
+  "takijem",
+  "ćućenstvo",
+  "ćućenstvom",
+  "ćućenstvima",
+  "nećućenstva",
+  "ostavljenja",
+  "nedohitnijeh",
+  "suprotivu",
+  "bjegućih",
+  "bjeguće",
+  "sagr'ješit",
+  "pogibno",
+  "objetovanje",
+  "pogibjam",
+  "izviraju",
+  "hladenci",
+  "sakratio",
+  "sakrati",
+  "daž",
+  "otidemo",
+  "pakljenom",
+  "pakljene",
+  "zadovoljio",
+  "zahvaljivam",
+  "ud'jeli",
+  "ud'jeliš",
+  "mreći",
+  "prikaživam",
+  "unutrnjim",
+  "erbo",
+  "rijet",
+  "priporučivam",
+  "pastijeru",
+  "gr'jehu",
+  "gr'jeh",
+  "st'jene",
+  "priljubjena",
+  "priljubjeni",
+  "priporučivamo",
+  "pogibni",
+  "najposljedne",
+  "najposljedna",
+  "suzljiva",
+  "uzdišeću",
+  "boleću",
+  "cjeć",
+  "priljubećega",
+  "stupaje",
+  "nedospjetno",
+  "blagosivljamo",
+  "r'jet",
+  "podpomogo",
+  "kr'jepit",
+  "tešk'jeh",
+  "zapr'ječite",
+  "mnog'jeh",
+  "smrtn'jem",
+  "rjet",
+  "prol'jevati",
+  "gork'jem",
+  "poštovni",
+  "umr'jet",
+  "umr'jeti",
+  "kčerke",
+  "znojijaše",
+  "pokr'jepjen",
+  "sl'jepost",
+  "tužice",
+  "ispr'ječane",
+  "str'jele",
+  "tjecahu",
+  "slišahu",
+  "r'ječ",
+  "r'ječi",
+  "b'jahu",
+  "ispr'ječi",
+  "ushodeći",
+  "tolen",
+  "četvrtin",
+  "r'jeti",
+  "šlišamo",
+  "zapr'jetiše",
+  "don'jet",
+  "mjenjujem",
+  "želijaše",
+  "gredijahu",
+  "napr'jed",
+  "dračnu",
+  "grediše",
+  "prinemagaš",
+  "skupjen",
+  "povr'jediše",
+  "slišaše",
+  "uzmnažaše",
+  "pol'jevaše",
+  "sagr'ješih",
+  "pritiskaše",
+  "podn'jeli",
+  "sljediše",
+  "udrio",
+  "razd'jeliše",
+  "celivaše",
+  "t'jelo",
+  "procviliše",
+  "pob'jedilo",
+  "ljubjene",
+  "očim",
+  "nasitjeo",
+  "srdno",
+  "nosijaše",
+  "od'jeliše",
+  "v'jeke",
+  "er",
+  "hoćenjem",
+  "hodijaše",
+  "potrebito",
+  "sinijem",
+  "svijem",
+  "pravednijem",
+  "mogo",
+  "izdat",
+  "zatajat",
+  "prostrti",
+  "uzmobudem",
+  "hotjenje",
+  "priljubljenoga",
+  "ispunjivajući",
+  "podniženijeh",
+  "pripodniženoga",
+  "uslišuje",
+  "rasrčenom",
+  "ckne",
+  "ino",
+  "mio",
+  "stećem",
+  "dostojijeh",
+  "boležljiva",
+  "boležljivoj",
+  "tecijaše",
+  "rajskoj",
+  "prižalosna",
+  "gledo",
+  "ustjebudemo",
+  "inokupnoga",
+  "inokupno",
+  "potamjen",
+  "rasrčbu",
+  "uzmobude",
+  "prikomjernu",
+  "podniženo",
+  "sadružim",
+  "inijeh",
+  "pridgleda",
+  "oćutnu",
+  "ostavljenje",
+  "nenasitna",
+  "drugovgdje",
+  "pritrpi",
+  "ogrknutu",
+  "udijelivat",
+  "pohoćenstva",
+  "onadara",
+  "zavapi",
+  "l'jepu",
+  "očita",
+  "utaženje",
+  "proždrlosti",
+  "unutrnjega",
+  "hrabreno",
+  "najsličnija",
+  "najsvetije",
+  "sukrivac",
+  "sipanta",
+  "razirile",
+  "pristanoviti",
+  "nedobitnom",
+  "najsličnija",
+  "nepritrpljiva",
+  "prineredne",
+  "sladokusnosti",
+  "obilnijem",
+  "daždom",
+  "natapaš",
+  "napajaš",
+  "malahnu",
+  "telesnu",
+  "hotjenja",
+  "iščupati",
+  "pogrgjen",
+  "nepokojan",
+  "želeći",
+  "naurešen",
+  "ukrijepi",
+  "spovijedam",
+  "prišo",
+  "hoćenstva",
+  "izdaho",
+  "sujecaše",
+  "uzdigo",
+  "priporučivajući",
+  "poručivam",
+  "sjedilišta",
+  "pospiješan",
+  "priljubežljivoga",
+  "primrzeće",
+  "najposljednoj",
+  "goslivljamo",
+  "iradom",
+  "ljubovne",
+  "pomago",
+  "neodrješljivijem",
+  "triđesti",
+  "hoćenje"
+ ],
+ "notes": "^\\*+\\)"
+}

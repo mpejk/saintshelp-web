@@ -2,7 +2,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { loadText, loadCatalog } from "../site/passages.mjs";
-import { library, SHELVES } from "../site/library.mjs";
+import { library, SHELVES, passageText } from "../site/library.mjs";
+import { situations, answers } from "../site/situations.mjs";
+import fs from "node:fs";
+const THEMES = JSON.parse(fs.readFileSync(new URL("../site/themes.json", import.meta.url), "utf8")).groups.flatMap((g) => g.themes.map((t) => t.id));
 
 for (const lang of ["en", "hr"]) {
 const { books, total } = library(lang);
@@ -44,3 +47,12 @@ test(lang + ": passages are a readable size", () => {
   assert.equal(n.length, total); assert(n.filter((x) => x > 260).length / total < 0.002, `${n.filter((x) => x > 260).length} very long passages`);
 });
 }
+
+// Everyday situations (site/situations*.txt) and the passages chosen for them by hand.
+for (const lang of ["en", "hr"]) test(lang + ": every everyday situation is complete, and its chosen passages are in the books", () => {
+  const list = situations(lang), ids = new Set(list.map((x) => x.id)), themes = new Set(THEMES), by = new Map(library(lang).books.map((b) => [b.slug, b.sections.flatMap((s) => s.passages)]));
+  assert(list.length >= 1000); assert.equal(ids.size, list.length, "each situation has a first question of its own");
+  for (const x of list) { assert(x.ask.length && x.other.length && x.say.length, x.id); assert(x.theme === "" || x.theme === "off" || themes.has(x.theme), `${x.id}: ${x.theme}`); }
+  const all = Object.entries(answers(lang)); assert(all.length > 800, `${all.length} situations have passages`);
+  for (const [id, l] of all) { assert(ids.has(id), id); assert(l.length <= 4, id); for (const [b, n, open] of l) { const p = by.get(b)?.[n]; assert(p, `${id}: ${b} ${n}`); assert(passageText(p).startsWith(open), `${id}: ${b} ${n}`); } }
+});

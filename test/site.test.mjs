@@ -54,10 +54,10 @@ test("public addresses follow SITE", () => {
   assert(fs.readFileSync(path.join(DIR, "about/index.html"), "utf8").includes(`rel="canonical" href="${SITE}/about/"`)); assert(fs.readFileSync(path.join(DIR, "robots.txt"), "utf8").includes(`${SITE}/sitemap.txt`));
   for (const u of fs.readFileSync(path.join(DIR, "sitemap.txt"), "utf8").trim().split("\n")) assert(u.startsWith(SITE + "/") && fs.existsSync(path.join(DIR, u.slice(SITE.length), "index.html")), u);
 });
-test("there is a saying for each day of the year", () => {
-  for (const [f, least, feast] of files.filter((x) => x.endsWith("days.json")).map((x) => { const j = JSON.parse(fs.readFileSync(x, "utf8")); return j.feasts["12-28"] === "The Holy Innocents, Martyrs" ? [j, 360, 1] : [j, 330, 0]; })) {
+test("there are sayings for the whole year; a missing day keeps the one before", () => {
+  for (const [f, least, feast] of files.filter((x) => x.endsWith("days.json")).map((x) => { const j = JSON.parse(fs.readFileSync(x, "utf8")); return j.feasts["12-28"] === "The Holy Innocents, Martyrs" ? [j, 360, 1] : [j, 250, 0]; })) {
     const d = f.days; if (!feast) assert.equal(f.feasts["12-28"], "Nevina dječica, mučenici"); assert(Object.values(f.feasts).every(Boolean)); assert(Object.keys(d).length >= least, `${Object.keys(d).length}`);
-    for (let m = 1; m <= 12; m++) assert(d[`${m}-1`], "the first of a month stands in for a missing day"); for (const [t, who] of Object.values(d)) assert(t.length > 15 && t.length < 700 && who.length > 2 && who.length < 60, `${who}: ${t}`);
+    for (let m = 1; m <= 12; m++) assert(Object.keys(d).filter((k) => k.startsWith(`${m}-`)).length >= 10, `month ${m}`); for (const [t, who] of Object.values(d)) assert(t.length > 15 && t.length < 700 && who.length > 2 && who.length < 60, `${who}: ${t}`);
   }
 });
 test("every page is in one language and knows its twin", () => {
