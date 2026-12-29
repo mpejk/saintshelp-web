@@ -88,6 +88,7 @@ def skaric(root, slug, reads, lines, back, W, LONG, write):
             if not count[x] and not W.known(x):
                 for k in range(2, len(x) - 1):
                     if re.fullmatch(CLITIC, x[k:]) and count[x[:k]] > 5: return w[:k] + "-" + w[k:]
+        if count[x] < 2 and len(x) > 4 and (y := max((x[:i] + v + x[i + 1:] for i, c in enumerate(x) for v in {"c": "čć", "s": "š", "z": "ž"}.get(c, "")), key=lambda z: count[z], default="")) and count[y] > 5: k = next(i for i, c in enumerate(x) if y[i] != c); return w[:k] + (y[k].upper() if w[k].isupper() else y[k]) + w[k + 1:]      # "cinjeni": a hook the reader passed over
         if re.search(r"[bdghjklmnprstvzžš]č$", x) and not count[x] and (count[x[:-1] + "e"] or W.known(x[:-1] + "e")): return w[:-1] + "e"
         return w
     def tidy(t): t = re.sub(r" ?Poglavje [IVXLC1l]+\.(?: ?\d{1,3}(?!\d))?", "", t); t = re.sub(r",(?=[a-zčćžšđ])", ", ", t); return re.sub(rf"[{L}]+(?:-[{L}]+)*", print_, t).strip()
