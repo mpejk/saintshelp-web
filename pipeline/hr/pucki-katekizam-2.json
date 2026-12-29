@@ -4909,7 +4909,7 @@
    " […] "
   ],
   [
-   "Srdit je nerazuman; jer .{33}, štoih je počimo drugi\\.",
+   "Srdit je nerazuman; jer .{33}, što ?ih je počimo drugi\\.",
    " […] "
   ],
   [
@@ -6086,5 +6086,23 @@
   "upravljatelju",
   "vigilija",
   "vračanja"
+ ],
+ "text": [
+  [
+   "A\\s+tugje\\s+vlasništvo:\\s+valja",
+   "A tugje vlasništvo valja"
+  ],
+  [
+   "da\\s+uzdrži\\s+život:\\s+\\(sv\\.",
+   "da uzdrži život. (sv."
+  ],
+  [
+   "Glad\\.\\s+mu\\s+je",
+   "Glad mu je"
+  ],
+  [
+   "„Ii\\s+ne\\s+ljubiš\\s+svojega",
+   "„Ti ne ljubiš svojega"
+  ]
  ]
 }

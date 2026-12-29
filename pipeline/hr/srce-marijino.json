@@ -2087,6 +2087,18 @@
   [
    "  +",
    " "
+  ],
+  [
+   "^Iti kršćanski čitatelju!",
+   "I ti kršćanski čitatelju!"
+  ],
+  [
+   "\\bzahvalnost regi dušu\\b",
+   "zahvalnost resi dušu"
+  ],
+  [
+   "\\bnebi si\\. gurno\\b",
+   "nebi sigurno"
   ]
  ],
  "names": [

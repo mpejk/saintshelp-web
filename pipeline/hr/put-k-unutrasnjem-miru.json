@@ -4,7 +4,7 @@
  "dates": "",
  "about": "Isusovac, francuski duhovni pisac 19. stoljeća",
  "translator": "Stjepan Gjanić",
- "edition": "Drugo izdanje, Asketska knjižnica, Zagreb, Nadbiskupska tiskara, 1919.",
+ "edition": "Drugo izdanje, Asketska knjižnica, Zagreb, Nadbiskupska tiskara, 1919. Dvadeset odlomaka, koji su u snimci nečitljivi, označeno je s […].",
  "written": "",
  "shelf": "classics",
  "order": 52,
@@ -13235,6 +13235,170 @@
   [
    "\\bmoj?oj su vršeno\\w+",
    "mojoj savršenosti"
+  ],
+  [
+   "\\bčini, da ie sve\\b",
+   "čini, da je sve"
+  ],
+  [
+   "\\bBog h oče\\b",
+   "Bog hoće"
+  ],
+  [
+   "\\brodi same nemogućnosti\\b",
+   "radi same nemogućnosti"
+  ],
+  [
+   "\\bpa stoga našu korist\\b",
+   "pa stoga naša korist"
+  ],
+  [
+   "\\buzdržavamo\\? Istinu je\\b",
+   "uzdržavamo? Istina je"
+  ],
+  [
+   "\\bdušo od nje odbijamo\\b",
+   "duše od nje odbijamo"
+  ],
+  [
+   "\\bHoćeš u imati\\b",
+   "Hoćeš li imati"
+  ],
+  [
+   "\\bnogo deset\\b",
+   "nego deset"
+  ],
+  [
+   "\\bprestao “",
+   "prestao“"
+  ],
+  [
+   "\\bs nebu; urani je\\b",
+   "s neba; hrani je"
+  ],
+  [
+   "\\bne klonimo dubom\\b",
+   "ne klonimo duhom"
+  ],
+  [
+   "\\bmalodušnost samo oi dokazali\\b",
+   "malodušnost samo bi dokazali"
+  ],
+  [
+   "\\bnajsrdačniji«, najiskrenije pokajanje, u ipak\\b",
+   "najsrdačnije, najiskrenije pokajanje, a ipak"
+  ],
+  [
+   "\\bmr/\\.iti slaboću\\b",
+   "mrziti slaboću"
+  ],
+  [
+   "\\bsvladati svake nagnuće\\b",
+   "svladati svako nagnuće"
+  ],
+  [
+   "\\bte borbo preuzeti\\b",
+   "te borbe preuzeti"
+  ],
+  [
+   "\\bpripravi ža uru\\b",
+   "pripravi za uru"
+  ],
+  [
+   "\\boslobogjen ud svoje\\b",
+   "oslobogjen od svoje"
+  ],
+  [
+   "\\bto, sto je ona\\b",
+   "to, što je ona"
+  ],
+  [
+   "\\biskuša “",
+   "iskuša“"
+  ],
+  [
+   "\\bprema na čelima\\b",
+   "prema načelima"
+  ],
+  [
+   "^ZnsUi\\ na\\ ni\\ k\\ ><m\\ 1\\ v\\ rjr«▼«\\ t\\ i\\ volji\\ llo/\\.n[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^nalili\\ k\\ lloi/a,\\ ako\\ sam\\ /mii\\ a\\ laki\\ i/rijrli[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Vježbanje\\ razuma\\ stoji\\ u\\ razmišljanju\\ i\\ pri\\ m[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Dušu,\\ koju\\ ovdje\\-\\ m\\ traži\\ ništa\\ ne\\-gei\\ progan[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Malodušnost\\ je\\ liaj\\|K\\)g\\|l»eljllij\\.l\\ IKIpHHt\\ l[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Priprmra\\ na\\ imrL\\ svoje\\ srce\\ privežem\\ a\\ zemalj[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Fenelon\\ voli:\\ „Bolje\\ je\\ čekati\\ i\\ ključem\\ otvo[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^2\\.\\ Kaiamaojkejn\\ prave\\ riječi,\\ razmatrajn\\ se\\ u[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Ko<i\\ drugih\\ napasti\\ poznaju\\ se\\ njegove\\ zamko;[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Skrupuli\\ iliojnuiiK\\ sebe\\ no\\ činimo\\ jošte\\ ništ[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^9rsH\\*tv«,\\ tla\\ \\*<\\*\\ Mčnvs\\ mir\\.\\ 25o\\ smrt\\ svojega[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Signa\\.i\\ nogom\\ stii\\|>a\\ Petar\\ po\\ uzburkanim\\ val[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Ovdje\\ uuiii\\ je\\ i\\ na\\ to\\ upozoriti,\\ kako\\ je\\ Isu[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Nastojat\\ ću\\.\\ da\\ bojazljivosti\\ svedeni\\ na\\ neke[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Sve,\\ čini\\ možemo\\ izgubiti\\ duh\\ molitve,\\ ima\\ na[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^lioja/\\.ljivosti\\ dovedu\\ čovjeka\\ dolio,\\ da\\ su\\ z[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^«A\\ ako\\ ti\\ u\\ prcmiglosti\\ izmakne\\ koji\\ odviše\\ n[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^Zašto\\ malodušnost\\ proizvodi\\ u\\ dušama\\ takove\\ z[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^l\\.i\\ je\\ 14ig\\ naš\\ otac,\\ a\\ Isus\\ Krist\\ naš\\ posred[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   "^A\\ ako\\ si\\ se\\ već\\ priviknuo\\ pužnju\\ svraćati\\ na\\ [\\s\\S]*$",
+   "[…]"
   ]
  ],
  "names": [

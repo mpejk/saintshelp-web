@@ -163,7 +163,7 @@ page("library/", {
 <nav class="jump">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<a href="#${id}">${T(en, hr)}</a>`).join("")}</nav>${first}${shelfHtml}`,
 });
 const gaps = new Set(books.filter((b) => b.sections.some((x) => x.passages.some((p) => passageText(p).includes("[…]")))).map((b) => b.slug));
-const rough = new Set(); { let i = 0; for (const b of books) { let all = 0, off = 0; for (const x of b.sections) for (const _ of x.passages) { all++; off += prior[i++] === 0; } if (b.source.scan && off / all > 0.45) rough.add(b.slug); } }      // scans in which about half the passages hold a doubtful word
+const rough = new Set(); { let i = 0; for (const b of books) { let all = 0, off = 0; for (const x of b.sections) for (const _ of x.passages) { all++; off += prior[i++] === 0; } if (b.source.scan && b.shelf !== "scripture" && off / all > 0.45) rough.add(b.slug); } }      // scans in which about half the passages hold a doubtful word; in the old Bibles most of those are only old words
 for (const b of books) {
   const groups = []; const seen = new Set();
   b.pages.forEach((pg, k) => pg.forEach((x) => {

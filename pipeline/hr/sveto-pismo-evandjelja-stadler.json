@@ -2551,17 +2551,29 @@
    [
     "kozna",
     "ko zna"
+   ],
+   [
+    "kazna",
+    "ko zna"
    ]
   ],
   "Mark 2:26": [
    [
     "gla vara",
     "glavara"
+   ],
+   [
+    "gle vara",
+    "glavara"
    ]
   ],
   "Luke 11:50": [
    [
     "postai nja",
+    "postanja"
+   ],
+   [
+    "postai nje",
     "postanja"
    ]
   ],
@@ -3221,6 +3233,10 @@
    [
     "T če im",
     "reče im"
+   ],
+   [
+    "T€- če im",
+    "reče im"
    ]
   ],
   "Mark 7:2": [
@@ -3295,11 +3311,19 @@
    [
     "r A oni",
     "A oni"
+   ],
+   [
+    "? R A oni",
+    "? A oni"
    ]
   ],
   "John 1:39": [
    [
     "! x I",
+    "! I"
+   ],
+   [
+    "! X I",
     "! I"
    ]
   ],
@@ -3330,6 +3354,10 @@
   "John 14:23": [
    [
     "ai u njega",
+    "i u njega"
+   ],
+   [
+    "Ai u njega",
     "i u njega"
    ]
   ],
@@ -3499,6 +3527,10 @@
    [
     "oTovo",
     "I ovo"
+   ],
+   [
+    "olovo",
+    "I ovo"
    ]
   ],
   "Acts 23:18": [
@@ -3557,6 +3589,12 @@
    [
     "dolažahu, — aiu",
     "dolažahu,"
+   ]
+  ],
+  "Matthew 7:2": [
+   [
+    "nije: rom",
+    "mjerom"
    ]
   ]
  },

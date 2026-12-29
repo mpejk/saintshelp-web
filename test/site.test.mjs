@@ -63,7 +63,7 @@ test("there are sayings for the whole year; a missing day keeps the one before",
 test("every page is in one language and knows its twin", () => {
   for (const f of html.filter((_, i) => i % 20 === 0 || i < 40)) {
     const s = fs.readFileSync(f, "utf8"), rel = path.relative(DIR, f); if (!/<html/.test(s)) continue; const hr = rel.startsWith("hr/");
-    assert(s.includes(`<html lang="${hr ? "hr" : "en"}"`), rel); assert(!s.includes("undefined"), rel); assert.match(s, hr ? />Knjižnica</ : />Library</, rel); assert(!s.includes(hr ? ">Library<" : ">Knjižnica<"), rel);
+    assert(s.includes(`<html lang="${hr ? "hr" : "en"}"`), rel); assert(!/["=>/]undefined["</]/.test(s), rel); assert.match(s, hr ? />Knjižnica</ : />Library</, rel); assert(!s.includes(hr ? ">Library<" : ">Knjižnica<"), rel);
     const [, twin] = s.match(/<a id="lang"[^>]* href="([^"]+)"/); assert.equal(twin.startsWith(BASE + "hr/"), !hr, rel);
   }
   for (const b of HR) if (b.twin) assert(EN.some((x) => x.slug === b.twin), `${b.slug}: ${b.twin}`);

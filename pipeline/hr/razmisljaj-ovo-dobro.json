@@ -1942,6 +1942,18 @@
   [
    "  +",
    " "
+  ],
+  [
+   "\\bpatnjah\\.Bog čovjek\\b",
+   "patnjah. Bog čovjek"
+  ],
+  [
+   "\\bpočeti i činili, prvo\\b",
+   "početi i činiti, prvo"
+  ],
+  [
+   "\\bovako, ii ovomu\\b",
+   "ovako, ili ovomu"
   ]
  ],
  "names": [

@@ -47,7 +47,7 @@ def pack(V, out, bits=2):                               # normalised vectors →
     dim = V.shape[1]; os.makedirs(out, exist_ok=True)
     lv = 1 << bits; step = {1: 0, 2: 0.98, 4: 0.335, 8: 0.03}[bits] / np.sqrt(dim)          # step for a roughly normal spread
     q = (V > 0).astype(np.uint8) if bits == 1 else np.clip(np.floor(V / step + lv / 2), 0, lv - 1).astype(np.uint8)
-    r = (q - (lv - 1) / 2).astype(np.float32); scale = float(((r * V).sum(1) / (r * r).sum(1)).mean())
+    r = (q - (lv - 1) / 2).astype(np.float32); scale = float(((r * V).sum(1) / (r * r).sum(1))[(V != 0).any(1)].mean())      # rows of zeros are passages that are never shown
     per = 8 // bits; packed = np.zeros((len(V), dim // per), np.uint8)
     for k in range(per): packed |= q[:, k::per] << (k * bits)
     packed.tofile(os.path.join(out, "vectors.bin"))

@@ -900,6 +900,18 @@
   [
    "(?<= )[—–]$",
    "— "
+  ],
+  [
+   "\"Vi\\s+ne\\s+zahtijevaš,\\s+da\\s+se\\s+prema\\s+bis\\s+svojim",
+   "Ti ne zahtijevaš, da se prema svojim"
+  ],
+  [
+   "buci\\s+jim\\s+ti\\s+otac",
+   "budi jim ti otac"
+  ],
+  [
+   "navlastito\\s+ove\\s+noći,\\s+Sada\\s+ću\\s+si",
+   "navlastito ove noći. Sada ću si"
   ]
  ],
  "fix": [

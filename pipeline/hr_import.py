@@ -49,16 +49,20 @@ letters = lambda s: re.sub(r"[^\W\d_]", "", s) != s and re.sub(r"[\W\d_]", "", s
 key = lambda s: re.sub(r"[\W\d_]", "", s).lower()[:16]
 upper = lambda s: (lambda L: sum(c.isupper() for c in L) / max(1, len(L)))([c for c in s if c.isalpha()])
 
-def dash(out, a, n, W):                                   # is the sign at the end of the line a dash and not a hyphen? "svećeniku —": yes (unless only the joined word is a word: "krunis —"); "svećeniku -": only when the joined word is no word and both halves are
-    b = re.match(r"[^\W\d_]+", n); w = W.known(a + b.group()) if b else False; both = bool(b) and W.known(a) and W.known(b.group())
-    if out.endswith(" —"): return both or not w
-    return out.endswith(" -") and both and not w and a.lower() not in ("rimo", "duhovno", "vjersko")
+PREFIX = "rimo duhovno vjersko bez do iz na nad ne o ob od po pod pre pred pri raz s su u uz za".split()
+def dash(out, a, n, W):                                   # what stands at the end of the line? "" a hyphen: the word goes on; " —" a dash; " " a speck behind a whole word
+    b = re.match(r"[^\W\d_]+", n); b = b.group() if b else ""; w = b and W.known(a + b); both = b and W.known(a) and W.known(b)
+    if out.endswith(" —"): return " —" if not w or both and a.lower() not in PREFIX else ""        # "svećeniku — odgagjali"; but "krunis — ana"
+    if not out.endswith(" -") or not b or w or a.lower() in PREFIX or b[0].isupper() and not a.isupper(): return ""
+    return " " if all(x.lower() in SMALL if len(x) < 3 else x.lower() in W.dict and W.cf.get(x.lower(), 0) >= 9 for x in (a, b)) else ""        # "padne - ničice": two common words that make no word together
+SMALL = "a i u o s k da ga je ju mu mi ti si se su sa za ne ni li na no te pa po od do iz ih im ni ja on".split()
 
 def join(ls, W):                                          # lines of one paragraph, with the words cut at line ends made whole
     out = ls[0]
     for n in ls[1:]:
         a = re.search(r"([^\W\d_]+) ?[-—=]$", out)
-        if a and dash(out, a.group(1), n, W): a = None
+        d = a and dash(out, a.group(1), n, W)
+        if d: out = out[:a.end(1)] + d.rstrip(); a = None
         if a and not a.group(1).isupper():                 # after a hyphen a capital is a misread small letter: "boga- Ijubno", "umje- Štine"
             n = re.sub(r"^[I1](?=j)", "l", n); m = re.match(r"[^\W\d_]+", n)
             if m and m.group()[0].isupper() and not m.group().isupper() and W.known(a.group(1) + m.group()): n = n[0].lower() + n[1:]

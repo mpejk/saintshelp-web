@@ -836,6 +836,10 @@
   [
    "\\b(valja|može|mogu)(\\s+)(uvaži|uzbija|tvori|razvija|bi|upravlja|umudri)li\\b",
    "\\1\\2\\3ti"
+  ],
+  [
+   "Ampćre",
+   "Ampère"
   ]
  ],
  "heads": [

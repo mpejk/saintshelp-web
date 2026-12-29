@@ -219,6 +219,10 @@
   [
    "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XV\\.\\ nedjelju\\ po\\ Duhovima\\.$",
    "\nPROPOVIJED BR 51\n"
+  ],
+  [
+   "a\\s+istina\\s+se\\s+vjerzka\\s+ne\\s+može",
+   "a istina se vjerska ne može"
   ]
  ],
  "heads": [

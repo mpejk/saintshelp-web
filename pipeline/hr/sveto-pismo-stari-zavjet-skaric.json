@@ -7831,16 +7831,8 @@
     "sladkost"
    ],
    [
-    "koju-ai ti ahranio",
-    "koju-si ti shranio"
-   ],
-   [
-    "koji-ae",
-    "koji-se"
-   ],
-   [
-    "koju-ai ti",
-    "koju-si ti"
+    "ti ahranio",
+    "ti shranio"
    ]
   ],
   "Psalms 30:21": [
@@ -8513,12 +8505,12 @@
   ],
   "Psalms 71:13": [
    [
-    "On-de biti milodudan",
-    "On-će biti miloćudan"
+    "biti milodudan",
+    "biti miloćudan"
    ],
    [
-    "on-de potribnim ahraniti",
-    "on-će potribnim shraniti"
+    "potribnim ahraniti",
+    "potribnim shraniti"
    ]
   ],
   "Psalms 71:15": [
@@ -9536,6 +9528,78 @@
     "ra?lučiše",
     "razlučiše"
    ]
+  ],
+  "Ecclesiasticus 38:17": [
+   [
+    "žalujga",
+    "žaluj-ga"
+   ],
+   [
+    "zatimse",
+    "zatim-se"
+   ]
+  ],
+  "Tobias 8:10": [
+   [
+    "smilujnam-se",
+    "smiluj-nam-se"
+   ]
+  ],
+  "Judith 7:20": [
+   [
+    "smilujnam-se",
+    "smiluj-nam-se"
+   ]
+  ],
+  "Isaias 40:31": [
+   [
+    "neumorivsise",
+    "neumorivši-se"
+   ],
+   [
+    "nesustavsi",
+    "nesustavši"
+   ]
+  ],
+  "Isaias 41:10": [
+   [
+    "teukripiti",
+    "te ukripiti"
+   ]
+  ],
+  "Isaias 53:3": [
+   [
+    "nemočih",
+    "nemoćih"
+   ],
+   [
+    "necinismo",
+    "nečinismo"
+   ]
+  ],
+  "Ecclesiasticus 6:17": [
+   [
+    "stećiće",
+    "steći-će"
+   ]
+  ],
+  "Ecclesiasticus 7:38": [
+   [
+    "neutiširši",
+    "neutišivši"
+   ]
+  ],
+  "Ecclesiasticus 40:28": [
+   [
+    "lipse",
+    "lipše"
+   ]
+  ],
+  "Psalms 114:3": [
+   [
+    "obkruzile",
+    "obkružile"
+   ]
   ]
  },
  "sub": [
@@ -9606,6 +9670,10 @@
   [
    "\\bSveto[cć](?=in)",
    "Svetoč"
+  ],
+  [
+   "\\bpdt(?=[aeiou])",
+   "put"
   ]
  ],
  "starts": {
@@ -9647,7 +9715,9 @@
   "Psalms 118:114",
   "Psalms 121:4",
   "Psalms 121:5",
-  "Psalms 123:7"
+  "Psalms 123:7",
+  "2 Thessalonians 3:10",
+  "James 1:14"
  ],
  "names": [
   "Aarone",

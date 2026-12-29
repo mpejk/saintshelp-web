@@ -53,9 +53,20 @@ NOT_AN_ANSWER = {
     "pucke-propoviedi-2": ["Ako imadeš sinovah, govori duh", "Bijaše u njekome mjestu vrlo zlo", "Juda znajuć", "Oh Bože, velike sramote"],
     "pucke-propoviedi-3": ["Zato crkva naredjuje i vrlo preporučuje", "No najviše zla ovakovimi nauci", "čuvajmo se dakle svih prevarah", "Tri su dužnosti ženah napram", "ako ćete u srčbi"],
     "homilije-za-sve-nedjelje": ["prorekao sv. Simeon o Židovih", "Oni se do duše mogu neko vrieme", "Čujte žalostim poviest", "Kakva se tu svetogrdja", "Blanka, pobožna francuzka kraljica", "da Bog grešnike ne sluša"],
+    "sv-jeronim-poslanice-1": ["Nego oh grdobe", "Hvalim ženidbu, hvalim", "Eva u raju bi djevica", "Slušaj, kćeri, i gledaj", "Pa smiješ kuditi ženidbu", "ovaj dar uzdržljivosti", "koje mršaju od posta", "I samome meni, kad bijah u pustinji", "Ne mogu se nahvaliti otajstva", "biti jad naše Blezile", "Koliko neprilika ima za posljedicu"],
+    "sv-jeronim-poslanice-2": ["Nije meni sad potrebe voditi potočić"],
+    "srce-marijino": ["Kršćanska ušo, već ti je dosta", "Taj čovjek rodio se u nekom pruskom", "Mi znademo toliko, da nam je najprije", "gdje kršćanska vjera nije jošte"],
+    "razmisljaj-ovo-dobro": ["medju najgorjimi možda"],
+    "miomirisni-cvjetici": ["Jedan brat htjede da to sam prokuša"],
 }
 # Known by the heading.
 NOT_IN_ANSWERS = {
+    "sv-jeronim-poslanice-1": r"Inocenciju|Heliodoru|Onasu",
+    "sv-jeronim-poslanice-2": r"Sabinijanu",
+    "put-k-unutrasnjem-miru": r"Četvrti dio.*Glava sedma|Priprava na smrt",
+    "razmisljaj-ovo-dobro": r"^Grieh|^Smrt|Vječnost|Odgadjanje pokore|Smrt griešnikova|Strahoviti sudovi",
+    "kanizlic-promisljanja": r"Dan (šesti|dvadeseti|dvadeset i)|[Ss]ud",
+    "miomirisni-cvjetici": r"^(1|24|26|29|38|40)\b",
     "pucke-propoviedi-1": r"Nauk XXXVII\b",
     "pucke-propoviedi-2": r"Nauk (XVIII|XIX|XX|XXI|XXII)\b",
     "pucke-propoviedi-3": r"Nauk (X|XXXI)\b",

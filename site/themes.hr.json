@@ -1,0 +1,778 @@
+{
+ "groups": [
+  {
+   "en": "God, prayer and the sacraments",
+   "hr": "Bog, molitva i sakramenti",
+   "themes": [
+    {
+     "id": "how-to-pray",
+     "en": "How to pray",
+     "hr": "Kako moliti",
+     "q": "How should I pray?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 30, "[8] Vi dakle ne budite kao oni; jer"],
+      ["filotea", 123, "5. Kad se Bogu počneš moliti to srcem"],
+      ["neven-cvijece", 31, "Kada treba da se moliš? „Molite bez prestanka,\""],
+      ["zivot-gospodina-nasega-isusa-krista", 1097, "Ne molimo se Bogu zato, kao da on"],
+      ["pouka-o-molitvi", 7, "Molitva, veli sv. Ivan Damaščanin, jest uzdignuće duše"]
+     ]
+    },
+    {
+     "id": "dryness",
+     "en": "Dryness in prayer",
+     "hr": "Suhoća u molitvi",
+     "q": "I feel nothing when I pray, dryness in prayer",
+     "passages": [
+      ["duhovni-dnevnik", 851, "Kada na dušu padne mrtvilo i neplodnost, onda"],
+      ["filotea", 150, "Dogodi li ti se, Bogomilo, da razmatrajući ne"],
+      ["nasljeduj-hrista", 233, "Nije samo u tome napredak duhovnoga života, kad"],
+      ["vjezbaj-se-u-savrsenosti-1", 981, "I zato, akoprem tko ne ćuti u molitvi"],
+      ["filotea", 652, "Što nam je više svladati zapreka to nutarnjih"]
+     ]
+    },
+    {
+     "id": "distractions",
+     "en": "Distractions in prayer",
+     "hr": "Rastresenost u molitvi",
+     "q": "I am distracted by wandering thoughts in prayer",
+     "passages": [
+      ["otce-budi-volja-tvoja", 7, "Raztrešenosti u molitvi, koja je i proti mojoj"],
+      ["duhovni-dnevnik", 856, "Sv. Ivana Franciska davala je svojim kćerima ovaj"],
+      ["iskrice-ljubavi", 305, "Gdjekada si tu i tamo zaista začudan. Kada"],
+      ["kateheticke-propovijedi-8", 1027, "Kao što se u razgovoru, što ga s"],
+      ["duhovni-dnevnik", 949, "On isti, kad se netko preporučivao njegovim molitvam,"]
+     ]
+    },
+    {
+     "id": "gods-presence",
+     "en": "God’s presence",
+     "hr": "Božja prisutnost",
+     "q": "Living always in the presence of God",
+     "passages": [
+      ["duhovni-dnevnik", 895, "Ima jedna vrst molitve, koja je vrlo laka"],
+      ["duhovni-boj", 482, "Možeš sebi Boga učiniti prisutna promatrajući stvorenja; ostavi"],
+      ["razmatranja-za-svaki-dan", 1354, "Razmatranje. Pomisli, koje sredstvo valja upotrebiti, da ostaneš"],
+      ["kateheticke-propovijedi-1", 471, "Pravom kaže sv. Laurencije Justinijan: »Ja držim, da"]
+     ]
+    },
+    {
+     "id": "trust",
+     "en": "Trust in God",
+     "hr": "Pouzdanje u Boga",
+     "q": "Trusting in divine providence, abandonment to God",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
+      ["duhovni-dnevnik", 958, "Postavimo svoje pouzdanje u Boga i odlučimo tvrdo,"],
+      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"],
+      ["nasljeduj-hrista", 343, "3. Po navadi je ljudskoj takvim se utvarama"]
+     ]
+    },
+    {
+     "id": "gods-will",
+     "en": "God’s will",
+     "hr": "Božja volja",
+     "q": "Conforming my will to the will of God",
+     "passages": [
+      ["nasljeduj-hrista", 379, "1. Sinko, povjeri mi uvijek svoju stvar; ja"],
+      ["duhovni-dnevnik", 15, "Savršenost stoji u jedinoj stvari, a ta jest"],
+      ["nasljeduj-hrista", 269, "Teško je pravo rasuditi, je li dobar duh"],
+      ["zivot-i-nauka-isusa-krista-2", 1185, "»Evo dolazim, da učinim volju tvoju, Bože!« (Hebr."],
+      ["filotea", 252, "Kad te snađe bolest, upotrijebi lijekove, što su"]
+     ]
+    },
+    {
+     "id": "love-of-god",
+     "en": "The love of God",
+     "hr": "Ljubav prema Bogu",
+     "q": "How do I love God with my whole heart?",
+     "passages": [
+      ["ljubav-isusova", 269, "3. Sveti Augustin govori: Ljubite Boga, pa činite"],
+      ["nasljeduj-hrista", 219, "Ljubav hoće biti slobodna i prosta od svake"],
+      ["zivot-katolicke-crkve", 1117, "Napokon ljubiti ga moramo svom snagom, t.j. da"],
+      ["duhovni-dnevnik", 1035, "Znak najstalniji, da poznamo, da li tko ljubi"],
+      ["nasljeduj-hrista", 221, "Ljubav ne osjeća bremena i ne mari za"]
+     ]
+    },
+    {
+     "id": "mercy",
+     "en": "God’s mercy",
+     "hr": "Božje milosrđe",
+     "q": "The mercy of God towards sinners who return",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["povijest-jedne-duse", 714, "»Ta kad bi on jasno vidio i znao"],
+      ["duhovni-dnevnik", 980, "I nek je tko učinio ili čini mnogo"],
+      ["sveto-pismo-evandjelja-stadler", 478, "[7] Kažem vam, da će tako biti radost"]
+     ]
+    },
+    {
+     "id": "confession",
+     "en": "Confession",
+     "hr": "Ispovijed",
+     "q": "Why should I confess my sins to a priest?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 735, "[20] I ovo rekavši pokaza im ruke i"],
+      ["kateheticke-propovijedi-8", 227, "Vilelm, vojvoda od Akvitanije, pogje na neko vrijeme"],
+      ["vjecno-klanjanje", 669, "Ti mi govoriš: Dogji k meni ti, koji"],
+      ["zivot-i-nauka-isusa-krista-3", 812, "Promisli neizmjernu sreću, što ti dade Isus u"],
+      ["filotea", 96, "To su eto, draga Bogomilo, razmatranja po našoj"]
+     ]
+    },
+    {
+     "id": "communion",
+     "en": "Holy Communion",
+     "hr": "Sveta pričest",
+     "q": "Receiving Holy Communion worthily and with devotion",
+     "passages": [
+      ["put-k-unutrasnjem-miru", 266, "Uvijek te je strah približiti se k svetom"],
+      ["ljubav-isusova", 36, "11. Ništa nije toliko korisno za spas duše,"],
+      ["nasljeduj-hrista", 590, "Budi mi milostiv, Isuse dobri, slatki i blagi;"],
+      ["iskrice-ljubavi", 324, "Srcu, koje doista ljubi, ne treba mnogo da"],
+      ["razmatranja-za-svaki-dan", 1720, "Ko da se ne divi motreći dar, što"]
+     ]
+    },
+    {
+     "id": "faith-and-doubt",
+     "en": "Temptations against faith",
+     "hr": "Napasti protiv vjere",
+     "q": "I have doubts against the faith",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 99, "[26] I vidjevši ga gdje ide po moru"],
+      ["razmatranja-za-svaki-dan", 23, "Pokajanje. Tisuću Te puta molim, oprosti mi nevjeru"],
+      ["kateheticke-propovijedi-1", 152, "Tako čvrsto moramo i mi vjerovati u istine"],
+      ["razmatranja-za-svaki-dan", 908, "Čuvstva. Vjera. Bože moj, podvrgavam Ti se u"],
+      ["sveto-pismo-evandjelja-stadler", 105, "[23] A on joj ne odgovori ni riječi."]
+     ]
+    },
+    {
+     "id": "humility",
+     "en": "Humility",
+     "hr": "Poniznost",
+     "q": "What is humility and how do I become humble?",
+     "passages": [
+      ["nasljeduj-hrista", 132, "Poniznoga Bog brani i oslobagja, poniznoga ljubi i"],
+      ["neven-cvijece", 143, "Poniznost je najljepši ures čovjeka, ona stvara mir"],
+      ["duhovni-dnevnik", 114, "Ponizne osobe, koje se u sebi nizkima drže,"],
+      ["nasljeduj-hrista", 25, "Ne uznesi se dobrim djelima svojim, jer su"],
+      ["sveto-pismo-evandjelja-stadler", 471, "[10] Nego kad te ko pozove, došavši sjedni"]
+     ]
+    },
+    {
+     "id": "our-lady",
+     "en": "Our Lady",
+     "hr": "Majka Božja",
+     "q": "Confidence in the intercession of the Blessed Virgin Mary",
+     "passages": [
+      ["filotea", 190, "Poštuj, časti i s posebnom ljubavi slavi svetu"],
+      ["marijino-cvijece", 344, "Spomeni se, predobrostiva djevice Marijo, da se nije"],
+      ["razgovor-s-bogom", 215, "Sveta Marijo, majko Božja! moli se za me"],
+      ["zivot-i-nauka-isusa-krista-1", 654, "Štujmo od srca Majku Božju i imajmo veliko"],
+      ["molitvenica-balenovic", 340, "Ali, ti si i kao nebeska kraljica svim"]
+     ]
+    },
+    {
+     "id": "heaven",
+     "en": "Heaven",
+     "hr": "Nebo",
+     "q": "What will the happiness of heaven be like?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["iskrice-ljubavi", 846, "Prepusti dakle bezutješno tugovanje onima, koji nemaju nikakva"],
+      ["nasljeduj-hrista", 417, "Zato podigni lice svoje k nebu. Evo ja"],
+      ["pomoc-u-bolesti", 369, "Ako bolesnik često diže svoje srce k Bogu"],
+      ["ljubav-isusova", 347, "11. S toga predmet naših misli, naših želja"]
+     ]
+    },
+    {
+     "id": "starting-again",
+     "en": "Rising after a fall",
+     "hr": "Ustajanje nakon pada",
+     "q": "Beginning again after falling, conversion without delay",
+     "passages": [
+      ["filotea", 39, "Čišćenje se naše duše ne može i ne"],
+      ["filotea", 318, "Pridigni dakle blago srce, kad ti padne, ponizi"],
+      ["vjezbaj-se-u-savrsenosti-2", 615, "Kad bi ostali kod promatranja svoje slaboće i"],
+      ["ljubav-isusova", 115, "11. Ako učinimo kakvu pogriješku, moramo da budemo"],
+      ["duhovni-boj", 188, "Sredstvo, da sebi povratiš ovaj mir, jest ovo,"]
+     ]
+    },
+    {
+     "id": "perseverance",
+     "en": "Perseverance",
+     "hr": "Ustrajnost",
+     "q": "Persevering to the end in the spiritual life",
+     "passages": [
+      ["zivot-i-nauka-isusa-krista-3", 1527, "Ne kloni duhom, ako odmah ne dobiješ, što"],
+      ["sveto-pismo-evandjelja-stadler", 694, "[1] Ja sam pravi čokot, i Otac je"],
+      ["zivot-i-nauka-isusa-krista-3", 1625, "Divi se neustrašivosti Isusovoj, i uči se od"],
+      ["nasljeduj-hrista", 35, "Trebalo bi da revnost naša i napredak naš"],
+      ["pouka-o-molitvi", 42, "Bog često ne uslišava odmah naših molitava, jer"]
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Virtues and passions",
+   "hr": "Kreposti i strasti",
+   "themes": [
+    {
+     "id": "anxiety",
+     "en": "Worry",
+     "hr": "Zabrinutost",
+     "q": "How do I stop being anxious and worrying about the future?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["nasljeduj-hrista", 379, "1. Sinko, povjeri mi uvijek svoju stvar; ja"],
+      ["kateheticke-propovijedi-1", 963, "Ne treba se dakle bojati, kako ćete u"],
+      ["duhovni-dnevnik", 951, "Kada se bavimo svagdanjim poslovima i potrebama, ne"],
+      ["duhovni-dnevnik", 976, "Tko se podpuno izruči u krilo Providnosti i"]
+     ]
+    },
+    {
+     "id": "anger",
+     "en": "Anger",
+     "hr": "Ljutnja",
+     "q": "How do I overcome my anger and bad temper?",
+     "passages": [
+      ["filotea", 304, "Sveti i slavni patrijar Josip, šaljući braću iz"],
+      ["ljubav-isusova", 258, "6. Kad je čovjek uzrujan od srčbe, misli,"],
+      ["duhovni-dnevnik", 545, "Mudrac velik ovako posavjetova Cesara Augusta: Kad budeš"],
+      ["duhovni-dnevnik", 530, "Znajte i držite za stalno, da sve misli,"],
+      ["pucki-katekizam-2", 507, "Mržnju valja što prije potisnuti. „Sunce neka ne"]
+     ]
+    },
+    {
+     "id": "sadness",
+     "en": "Sadness",
+     "hr": "Tuga",
+     "q": "What helps against sadness and dejection of spirit?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["nasljeduj-hrista", 341, "I zato se dogagja, da sve malo koristi,"],
+      ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
+      ["ljubav-isusova", 387, "26. Ne mučite se uzalud i ne umnažajte"],
+      ["otce-budi-volja-tvoja", 11, "U potrebah i tugah ištem u tebe utjehu"]
+     ]
+    },
+    {
+     "id": "discouragement",
+     "en": "Discouragement",
+     "hr": "Obeshrabrenost",
+     "q": "I keep falling and feel discouraged about my faults",
+     "passages": [
+      ["filotea", 318, "Pridigni dakle blago srce, kad ti padne, ponizi"],
+      ["vjezbaj-se-u-savrsenosti-2", 615, "Kad bi ostali kod promatranja svoje slaboće i"],
+      ["ljubav-isusova", 263, "10. Tu krotkost moramo uporabiti osobito tada, kad"],
+      ["duhovni-boj", 188, "Sredstvo, da sebi povratiš ovaj mir, jest ovo,"],
+      ["zivot-i-nauka-isusa-krista-3", 757, "Promisli dobro neizmjernu dobrotu Božju, kojom svakoga od"]
+     ]
+    },
+    {
+     "id": "fear",
+     "en": "Fear",
+     "hr": "Strah",
+     "q": "I am afraid, how do I find courage in God?",
+     "passages": [
+      ["nasljeduj-hrista", 343, "3. Po navadi je ljudskoj takvim se utvarama"],
+      ["sveto-pismo-evandjelja-stadler", 99, "[26] I vidjevši ga gdje ide po moru"],
+      ["duhovni-dnevnik", 958, "Postavimo svoje pouzdanje u Boga i odlučimo tvrdo,"],
+      ["duhovni-dnevnik", 978, "Božji sluga nema se ničega bojati i malo"],
+      ["otce-budi-volja-tvoja", 303, "Bože moj! kako si dobar! ti šalješ s"]
+     ]
+    },
+    {
+     "id": "loneliness",
+     "en": "Loneliness",
+     "hr": "Usamljenost",
+     "q": "I feel alone and abandoned by everyone",
+     "passages": [
+      ["isus-krist", 2774, "Mi tako rado pohađamo svoje prijatelje i znance,"],
+      ["sveto-pismo-evandjelja-stadler", 696, "[10] Ako zapovijesti moje uzdržite, ostat ćete u"],
+      ["iskrice-ljubavi", 308, "Možda si rastresen, jer te što uvrijedilo i"],
+      ["duhovni-dnevnik", 930, "Sv. Tereza jednom reče: Sad bistro poznajem, da"],
+      ["otce-budi-volja-tvoja", 11, "U potrebah i tugah ištem u tebe utjehu"]
+     ]
+    },
+    {
+     "id": "envy",
+     "en": "Envy",
+     "hr": "Zavist",
+     "q": "I am jealous of the good fortune of others",
+     "passages": [
+      ["vjezbaj-se-u-savrsenosti-1", 548, "Sveci, da bolje rastumače svojstvo i učinak ove"],
+      ["nasljeduj-hrista", 246, "Unigje li ti u dušu milost nebeska i"],
+      ["neven-cvijece", 88, "Budi zadovoljna, moja draga djevojko, sa svim što"],
+      ["zivot-i-nauka-isusa-krista-3", 1622, "Oduravaj gadnu strast zavisti. Bdij nad srcem svojim."],
+      ["nasljeduj-hrista", 307, "3. A onaj, tko je manje primio, ne"]
+     ]
+    },
+    {
+     "id": "pride",
+     "en": "Pride and vanity",
+     "hr": "Oholost i taština",
+     "q": "How do I recognise pride and vainglory in myself?",
+     "passages": [
+      ["nasljeduj-hrista", 6, "Da i vidiš drugoga, gdje javno griješi, te"],
+      ["vjezbaj-se-u-savrsenosti-2", 928, "A katkada se ušulja u nas ova oholost"],
+      ["neven-cvijece", 143, "Poniznost je najljepši ures čovjeka, ona stvara mir"],
+      ["duhovni-dnevnik", 114, "Ponizne osobe, koje se u sebi nizkima drže,"],
+      ["nasljeduj-hrista", 3, "1. Već od prirode svaki je čovjek željan"]
+     ]
+    },
+    {
+     "id": "guilt",
+     "en": "Guilt and scruples",
+     "hr": "Krivnja i skrupule",
+     "q": "I am troubled by scruples and guilt for past sins already confessed",
+     "passages": [
+      ["povijest-jedne-duse", 914, "O moj brate, otkad je i meni dano"],
+      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["duhovni-boj", 188, "Sredstvo, da sebi povratiš ovaj mir, jest ovo,"],
+      ["povijest-jedne-duse", 898, "O moja mala Marijo, pomisli, da je ovaj"],
+      ["ljubav-isusova", 387, "26. Ne mučite se uzalud i ne umnažajte"]
+     ]
+    },
+    {
+     "id": "peace",
+     "en": "Peace of soul",
+     "hr": "Mir duše",
+     "q": "How do I keep peace of heart in all things?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"],
+      ["nasljeduj-hrista", 319, "1. Sinko, ja sam rekao: Mir vam ostavljam,"],
+      ["nasljeduj-hrista", 133, "1. Najprije sebe smiri, pak ćeš moći smiriti"],
+      ["duhovni-dnevnik", 532, "Ponizna blagost, to je krepost nad svim krepostima,"],
+      ["filotea", 606, "„Duša mi je uvijek u rukama, Gospode, pa"]
+     ]
+    },
+    {
+     "id": "joy",
+     "en": "Joy",
+     "hr": "Radost",
+     "q": "Serving God with joy and cheerfulness",
+     "passages": [
+      ["nasljeduj-hrista", 141, "1. Slava dobra čovjeka svjedočanstvo je dobre savjesti."],
+      ["slava-presvetoj-krvi", 7, "Ah, Bože moj, kako li ova misao napunja"],
+      ["sveto-pismo-evandjelja-stadler", 706, "[23] I u onaj dan ne ćete me"],
+      ["kateheticke-propovijedi-1", 56, "Oni izkuse, kako je Gospodin sladak onima, koji"],
+      ["duhovni-dnevnik", 528, "Nalazi se pisano o svetom Tomi Akvinskom u"]
+     ]
+    },
+    {
+     "id": "gratitude",
+     "en": "Gratitude",
+     "hr": "Zahvalnost",
+     "q": "Giving thanks to God for everything",
+     "passages": [
+      ["iskrice-ljubavi", 697, "Znaš li dakle sada, što je tvoja dužnost:"],
+      ["nasljeduj-hrista", 173, "Tko želi Božju milost zadržati, neka bude zahvalan"],
+      ["covjecje-duznosti", 222, "Onaj je samo dobar, tko je za sva"],
+      ["sveto-pismo-evandjelja-stadler", 492, "[11] I kad igjaše u Jerusalem, prolažaše posred"],
+      ["razmatranja-za-svaki-dan", 254, "Zahvala. O dobri Bože, kako da ti posvjedočim"]
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Our neighbour",
+   "hr": "Bližnji",
+   "themes": [
+    {
+     "id": "forgiveness",
+     "en": "Forgiving someone",
+     "hr": "Opraštanje",
+     "q": "How do I forgive someone who has hurt me?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 27, "[40] I ko hoće da se sudi s"],
+      ["zivot-katolicke-crkve", 1249, "Učimo se, da moramo svojim uvrediteljima i neprijateljima"],
+      ["isus-krist", 551, "Uvrijeđenom srcu teško je ljubiti neprijatelja. Da ga"],
+      ["pucki-katekizam-2", 507, "Mržnju valja što prije potisnuti. „Sunce neka ne"],
+      ["duhovni-boj", 563, "Čineći im dobro, što se tiče duševnoga dobra,"]
+     ]
+    },
+    {
+     "id": "difficult-people",
+     "en": "Bearing with others",
+     "hr": "Podnošenje bližnjega",
+     "q": "How to bear patiently with difficult and annoying people",
+     "passages": [
+      ["nasljeduj-hrista", 54, "2. Ako se tko ne smiri opomenut jednom"],
+      ["covjecje-duznosti", 216, "Znamenita je čest uljudnosti neprestanim smiehom podnositi bezbrojno"],
+      ["duhovni-boj", 114, "Ako pak taj nemir ne dolazi zbog koje"],
+      ["duhovni-dnevnik", 437, "Pošto nije moguće u ovom našem romarenju, da"],
+      ["duhovni-dnevnik", 446, "Kad vam treba miriti pravde, pogadjati stranke, ili"]
+     ]
+    },
+    {
+     "id": "marriage",
+     "en": "Husband and wife",
+     "hr": "Muž i žena",
+     "q": "How should husband and wife love one another?",
+     "passages": [
+      ["filotea", 515, "Prvi je učinak ove ljubavi nerazdrješljivo jedinstvo vaših"],
+      ["covjecje-duznosti", 163, "Ako te vuče sklonost tvoga srdca i okolnosti,"],
+      ["filotea", 532, "Uostalom se među se tako moraju podnositi, da"],
+      ["katolicka-moralka", 553, "Muž neka ne bude kao kakav oštar i"],
+      ["zdrav-razum-i-posteno-srdce", 568, "Sveti Vjekoslav kralj Francezki kroz duge godine i"],
+      ["dobro-dijete-dobar-mladic-dobar-muz", 311, "Kućne svečanosti. Svaka važnija kućna svečanost treba da"]
+     ]
+    },
+    {
+     "id": "children",
+     "en": "The duties of parents",
+     "hr": "Dužnosti roditelja",
+     "q": "How should parents bring up their children?",
+     "passages": [
+      ["krscanski-uzgoj-poroda", 51, "Daleko od vas svaka pretjeranost u dobroti i"],
+      ["kako-ces-uzgajati-djecu", 207, "O tom smo već mnogo govorili. Nu još"],
+      ["covjecje-duznosti", 178, "Djeca se već od naravi rada za svačim"],
+      ["krscanski-uzgoj-poroda", 82, "Molite dakle, kršćanske majke, za vašu djecu, eda"],
+      ["kako-ces-uzgajati-djecu", 119, "Prvo je dakle primjer! A zatim treba, da"]
+     ]
+    },
+    {
+     "id": "friendship",
+     "en": "Friendship",
+     "hr": "Prijateljstvo",
+     "q": "What is true friendship?",
+     "passages": [
+      ["pomoc-u-bolesti", 322, "Koli je dragocjeno ovakvo prijateljstvo, prokušano u vatri"],
+      ["filotea", 386, "Ne govorim ovdje o prostoj i običnoj ljubavi,"],
+      ["sveto-pismo-evandjelja-stadler", 696, "[10] Ako zapovijesti moje uzdržite, ostat ćete u"],
+      ["filotea", 407, "I mi vidimo, gdje muževi, žene, djeca, prijatelji,"],
+      ["neven-cvijece", 73, "Je li prijateljstvo dozvoljeno? Jest! Sam sv. Toma"]
+     ]
+    },
+    {
+     "id": "gossip",
+     "en": "Detraction and the tongue",
+     "hr": "Ogovaranje i jezik",
+     "q": "Speaking ill of others, detraction and gossip",
+     "passages": [
+      ["filotea", 463, "Zaklinjem te dakle, predraga Bogomilo, ne opadaj ni"],
+      ["zivot-i-nauka-isusa-krista-2", 218, "Pazi strogo na jezik, jer nikada ne ćeš"],
+      ["pucki-katekizam-2", 615, "Sv. oci drže, da bi za trećinu bilo"],
+      ["duhovni-boj", 172, "Da se priučiš mučati, često pomisli na štete"],
+      ["o-pristojnom-ponasanju-i-o-cistoci", 85, "Kada želiš biti u društvu razgovoran i zabavan,"]
+     ]
+    },
+    {
+     "id": "judging",
+     "en": "Rash judgment",
+     "hr": "Nepromišljen sud",
+     "q": "Do not judge rashly the faults of your neighbour",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 396, "[41] A zašto vidiš trun u oku brata"],
+      ["nasljeduj-hrista", 46, "1. Gledaj sam na sebe, a čuvaj se"],
+      ["filotea", 459, "Napokon oni, koji se mnogo brinu za svoju"],
+      ["nasljeduj-hrista", 6, "Da i vidiš drugoga, gdje javno griješi, te"],
+      ["duhovni-boj", 296, "Budi uz to osvjedočen, da je sve ono"]
+     ]
+    },
+    {
+     "id": "insults",
+     "en": "Insults and contempt",
+     "hr": "Uvrede i prezir",
+     "q": "How to accept insults, criticism and contempt",
+     "passages": [
+      ["nasljeduj-hrista", 368, "1. Sinko, postavi svoje srce krepko u Gospoda,"],
+      ["ljubav-isusova", 397, "Ustrpljivo i mirno podnesimo prezir i uvrijede. Blago"],
+      ["filotea", 300, "Gledajmo vazda raspetoga Isukrsta, služimo mu s pouzdanjem"],
+      ["nasljeduj-hrista", 337, "2. Neka ti ne bude mira na ustima"],
+      ["katolicka-moralka", 300, "Treba li doista uzbiti napadanja i obraniti poštenje,"],
+      ["duhovni-dnevnik", 431, "Kad je sveti Ignacij sa svojim drugom jednom"]
+     ]
+    },
+    {
+     "id": "the-poor",
+     "en": "Almsgiving",
+     "hr": "Milostinja",
+     "q": "Giving alms and caring for the poor",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 28, "[1] Pazite, da pravdu svoju ne činite pred"],
+      ["covjecje-duznosti", 196, "Budi podašan i priteci u pomoć onomu, koj"],
+      ["covjecje-duznosti", 193, "Tko živi bez sredstvah i mučeći se, a"],
+      ["zdrav-razum-i-posteno-srdce", 722, "Tko tudje pravo štuje, pravedan je. Nego to"],
+      ["sveto-pismo-evandjelja-stadler", 522, "[1] Pogledavši pak vidje bogate, gdje meću dare"]
+     ]
+    },
+    {
+     "id": "gentleness",
+     "en": "Meekness",
+     "hr": "Krotkost",
+     "q": "Meekness and gentleness towards others",
+     "passages": [
+      ["ljubav-isusova", 398, "Budimo blagi i prijatni sa cijelim svijetom, sa"],
+      ["duhovni-dnevnik", 441, "Ima nekakovih ćudi, koje izgledaju kao vrlo krotke,"],
+      ["zivot-i-nauka-isusa-krista-1", 719, "»Jer će naslijediti zemlju«. (Mat. 5, 4.) Koja"],
+      ["duhovni-dnevnik", 432, "Treba se sa svakim ponašati ljubezno i onim"],
+      ["filotea", 305, "Istina, treba se zlu opirati i ispravljati mane"]
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Duties of our state",
+   "hr": "Staleške dužnosti",
+   "themes": [
+    {
+     "id": "work",
+     "en": "Daily work",
+     "hr": "Svakodnevni posao",
+     "q": "Doing ordinary daily work for the love of God",
+     "passages": [
+      ["duhovni-dnevnik", 796, "Pazite, da u vrieme svojih posala ne zaboravite"],
+      ["filotea", 322, "Muhe nam ne dođijavaju svojom žestinom, nego svojom"],
+      ["razgovor-s-bogom", 5, "Bože moj! ti hoćeš, da radim. Idem, pa"],
+      ["duhovni-dnevnik", 951, "Kada se bavimo svagdanjim poslovima i potrebama, ne"],
+      ["pucki-katekizam-3", 729, "Naše načelo neka bude: „Ruka kod posla, a"],
+      ["filotea", 27, "Ne, Bogomilo, pobožnost ne kvari ništa, već sve"]
+     ]
+    },
+    {
+     "id": "money",
+     "en": "Riches",
+     "hr": "Bogatstvo",
+     "q": "Riches, greed and trusting in money",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["filotea", 352, "Ne želi dakle živo ni očito dobra, što"],
+      ["covjecje-duznosti", 187, "Slobodno je nastojati, da se blago pomnoža, ali"],
+      ["nasljeduj-hrista", 331, "3. Ne pomaže ti dakle, ako koju stvar"],
+      ["covjecje-duznosti", 189, "Sjeti se kadikad, da bi, što nedao Bog,"]
+     ]
+    },
+    {
+     "id": "time",
+     "en": "Sloth and the use of time",
+     "hr": "Lijenost i korištenje vremena",
+     "q": "Wasting time, idleness and putting off what is good",
+     "passages": [
+      ["zdrav-razum-i-posteno-srdce", 356, "Tužakaš da je život kratak, ali je vrieme"],
+      ["nasljeduj-hrista", 98, "5. Ne uzdaj se u prijatelje i rogjake"],
+      ["filotea", 154, "1. Pokloni se duboko Bogu i zahvali mu"],
+      ["duhovni-dnevnik", 751, "Nemoj biti od onih, kojima je savršenstvo prihvatit"],
+      ["duhovni-boj", 130, "Nemoj oklijevati ama ni časa, jer odgodiš oli"]
+     ]
+    },
+    {
+     "id": "simplicity",
+     "en": "Simplicity",
+     "hr": "Jednostavnost",
+     "q": "Living simply and content with little",
+     "passages": [
+      ["nasljeduj-hrista", 136, "1. Dvojima se krilima čovjek diže nad zemljom:"],
+      ["duhovni-dnevnik", 734, "Bog je biće najjednostavnije, u kom ne može"],
+      ["sveto-pismo-evandjelja-stadler", 120, "[1] U onaj čas pristupiše učenici k Isusu"],
+      ["duhovni-dnevnik", 640, "Medju onima, koji su se zavjetovali sliediti Krstov"]
+     ]
+    },
+    {
+     "id": "decisions",
+     "en": "Vocation and good counsel",
+     "hr": "Poziv i dobar savjet",
+     "q": "How do I know what God wants me to do?",
+     "passages": [
+      ["covjecje-duznosti", 104, "Od prevelike je važnosti izbor staleža. U naših"],
+      ["covjecje-duznosti", 105, "Ako osjetiš u srdcu glas božji, koj će"],
+      ["zivoti-svetaca-1", 805, "Ako nepromišljeno radiš ne pitavši nikoga za savjet,"],
+      ["duhovni-dnevnik", 838, "Kad bi tko opata Pamba pitao za savjet,"],
+      ["duhovni-dnevnik", 703, "Tko izbira stališ življenja, pa želi znati, što"]
+     ]
+    },
+    {
+     "id": "silence",
+     "en": "Silence",
+     "hr": "Tišina",
+     "q": "The value of silence and solitude",
+     "passages": [
+      ["nasljeduj-hrista", 78, "Digni oči svoje k Bogu na visini, te"],
+      ["zdrav-razum-i-posteno-srdce", 315, "Iskrenost nas pak neduži, da opet svašta kažemo."],
+      ["duhovni-boj", 172, "Da se priučiš mučati, često pomisli na štete"],
+      ["ljubav-isusova", 162, "23. Razmišljanje porađa želju za samoćom, da se"],
+      ["iskrice-ljubavi", 259, "Ja Te hoću da ljubim u zatišju i"]
+     ]
+    },
+    {
+     "id": "food-and-fasting",
+     "en": "Fasting",
+     "hr": "Post",
+     "q": "Why should we fast, and overcome gluttony?",
+     "passages": [
+      ["isus-krist", 565, "Težnja za svjetskom hvalom učinila je od njihova"],
+      ["zivot-i-nauka-isusa-krista-1", 924, "Uči nas Isus ovom prigodom, kako nam treba"],
+      ["razgovor-s-bogom", 8, "Dobri Oče! blagoslovi mi jelo i pilo, da"],
+      ["otce-budi-volja-tvoja", 261, "„Obratite se k meni sa svim srdcem svojim"],
+      ["pucki-katekizam-2", 706, "Molitva, post i milostinja vode najvećma do savršenosti,"]
+     ]
+    },
+    {
+     "id": "small-things",
+     "en": "Fidelity in little things",
+     "hr": "Vjernost u malim stvarima",
+     "q": "Doing little things with great love",
+     "passages": [
+      ["duhovni-dnevnik", 791, "I mala djela postanu velika, kad su dobro"],
+      ["povijest-jedne-duse", 330, "S osobitom sam se ljubavlju vježbala u malim"],
+      ["duhovni-dnevnik", 37, "Najgora bolest onih, koji su dobre volje, jest,"],
+      ["povijest-jedne-duse", 291, "Kad govorim o strogom životu, tada ne mislim"],
+      ["zivot-i-nauka-isusa-krista-3", 53, "Znamo, da nijedno srce ljudsko nije toliko gorkosti,"]
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Trials and temptations",
+   "hr": "Kušnje i napasti",
+   "themes": [
+    {
+     "id": "suffering",
+     "en": "Suffering",
+     "hr": "Patnja",
+     "q": "Why does God allow suffering?",
+     "passages": [
+      ["sveto-pismo-evandjelja-stadler", 391, "[20] I on podignuvši oči na učenike svoje"],
+      ["pomoc-u-bolesti", 118, "Ako smo čvrsto, kako i treba, uvjereni, da"],
+      ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
+      ["pomoc-u-bolesti", 117, "Snagje li te kakva bol, stani i pitaj:"],
+      ["duhovni-dnevnik", 678, "Nemojte mudrovati nad žalostima i protivštinama, nego ih"]
+     ]
+    },
+    {
+     "id": "illness",
+     "en": "Illness",
+     "hr": "Bolest",
+     "q": "How to bear sickness and pain",
+     "passages": [
+      ["filotea", 252, "Kad te snađe bolest, upotrijebi lijekove, što su"],
+      ["pomoc-u-bolesti", 465, "5. Ako ti bolest ide na gore, ne"],
+      ["duhovni-dnevnik", 385, "Sv. Vinko Pavlov, kad je ležao težko bolestan,"],
+      ["otce-budi-volja-tvoja", 353, "Isuse, Gospodine i Bože moj! sluga tvoj, koga"],
+      ["pomoc-u-bolesti", 121, "Ne treba mnogo knjiga, ne treba poučavanja niti"]
+     ]
+    },
+    {
+     "id": "grief",
+     "en": "Mourning the dead",
+     "hr": "Žalost za pokojnima",
+     "q": "Someone I love has died, how can I bear the grief?",
+     "passages": [
+      ["iskrice-ljubavi", 496, "Moj Spasitelju, da li je zlo, što ja"],
+      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["iskrice-ljubavi", 500, "I tako dalje živim sa svojim milim pokojnicima..."],
+      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"],
+      ["put-k-unutrasnjem-miru", 176, "Kakovu razliku nalazimo sada megju dvjema osobama, koje"]
+     ]
+    },
+    {
+     "id": "prayer-for-the-dead",
+     "en": "Prayer for the dead",
+     "hr": "Molitva za pokojne",
+     "q": "Praying for the souls in purgatory",
+     "passages": [
+      ["iskrice-ljubavi", 838, "Da ima čistilište, to je stalno, kakogod je"],
+      ["otce-budi-volja-tvoja", 425, "O Bože! ti si nam zapovjedio, da svoje"],
+      ["vjecno-klanjanje", 182, "O moj raspeti Isuse, s poniznošću pozdravljam i"],
+      ["zivot-katolicke-crkve", 1227, "Možemo im pomoći 1. svetom misom; s toga"],
+      ["razgovor-s-bogom", 237, "Bože! koliko je utjehe u evangjelju Sina tvoga"]
+     ]
+    },
+    {
+     "id": "death",
+     "en": "Death",
+     "hr": "Smrt",
+     "q": "Preparing for death without fear",
+     "passages": [
+      ["isus-krist", 2442, "»Oče, u ruke Tvoje predajem dušu svoju.« To"],
+      ["nasljeduj-hrista", 417, "Zato podigni lice svoje k nebu. Evo ja"],
+      ["pomoc-u-bolesti", 535, "Molitva. O Isuse, pomozi nam, da se hrabro"],
+      ["nasljeduj-hrista", 96, "Kad dodje onaj krajnji čas, o svemu ćeš"]
+     ]
+    },
+    {
+     "id": "temptation",
+     "en": "Temptation",
+     "hr": "Napast",
+     "q": "How to resist temptation",
+     "passages": [
+      ["filotea", 586, "Čim opaziš kakvu napast, radi poput male djece,"],
+      ["nasljeduj-hrista", 43, "Neke dosta slabo napasti snalaze, kako već odredi"],
+      ["duhovni-dnevnik", 984, "Nemojmo misliti, pošto smo mučeni od napastovanja, da"],
+      ["ljubav-isusova", 362, "7. Razmotrimo sada sredstva, koja moramo uporabiti, da"],
+      ["duhovni-dnevnik", 229, "Ovo treba da je naš poglaviti posao: predobiti"]
+     ]
+    },
+    {
+     "id": "lust",
+     "en": "Purity",
+     "hr": "Čistoća",
+     "q": "Overcoming lust and guarding chastity",
+     "passages": [
+      ["filotea", 588, "Nu dok ovako obećavaš i opireš se, ne"],
+      ["zvoncec-nebeski", 78, "Sveta Marijo Majko Božja i neoskvrnuta Djevice! Evo"],
+      ["nasljeduj-hrista", 42, "Treba ipak da smo na oprezu, osobito čim"],
+      ["sveti-antun-padovanski", 128, "Sveti Antune, koji si za veliku čistoću svog"]
+     ]
+    },
+    {
+     "id": "bad-habits",
+     "en": "Habits of sin",
+     "hr": "Grešne navike",
+     "q": "How to break a bad habit of sin",
+     "passages": [
+      ["filotea", 318, "Pridigni dakle blago srce, kad ti padne, ponizi"],
+      ["duhovni-dnevnik", 805, "Djela se Božja ponajviše čine malo po malo,"],
+      ["nasljeduj-hrista", 35, "Trebalo bi da revnost naša i napredak naš"],
+      ["duhovni-dnevnik", 30, "Pamtite, da savršenost ne ćemo steći prekrštenih ruku,"],
+      ["nasljeduj-hrista", 259, "5. Ako se hoćeš zaisto radovati i obilnije"]
+     ]
+    },
+    {
+     "id": "the-cross",
+     "en": "Carrying the cross",
+     "hr": "Nošenje križa",
+     "q": "Taking up the cross with patience",
+     "passages": [
+      ["nasljeduj-hrista", 183, "Okreni se gore, okreni se dolje; okreni se"],
+      ["pomoc-u-bolesti", 266, "Kad naši kajkavci hoće reći: „Bog nas kuša“,"],
+      ["ljubav-isusova", 84, "5. Ništa nije Bogu milije, nego duša, koja"],
+      ["pomoc-u-bolesti", 277, "Uvijek treba da nam je na pameti: ljubav"],
+      ["nasljeduj-hrista", 185, "I što tko više napreduje duhom, s tim"]
+     ]
+    },
+    {
+     "id": "patience",
+     "en": "Patience",
+     "hr": "Strpljivost",
+     "q": "How to grow in patience under affliction",
+     "passages": [
+      ["nasljeduj-hrista", 54, "2. Ako se tko ne smiri opomenut jednom"],
+      ["duhovni-boj", 114, "Ako pak taj nemir ne dolazi zbog koje"],
+      ["ljubav-isusova", 258, "6. Kad je čovjek uzrujan od srčbe, misli,"],
+      ["duhovni-dnevnik", 441, "Ima nekakovih ćudi, koje izgledaju kao vrlo krotke,"],
+      ["duhovni-dnevnik", 437, "Pošto nije moguće u ovom našem romarenju, da"]
+     ]
+    },
+    {
+     "id": "despair",
+     "en": "Despair",
+     "hr": "Očaj",
+     "q": "Do not despair of the mercy of God",
+     "passages": [
+      ["povijest-jedne-duse", 914, "O moj brate, otkad je i meni dano"],
+      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["iskrice-ljubavi", 242, "Često me muči ova misao: »kako sam nedostojan,"],
+      ["ljubav-isusova", 57, "14. Ništa nas ne može da uznemiri toliko"],
+      ["isus-krist", 2113, "Isusov pogled bio je Petra više zabolio, nego"]
+     ]
+    }
+   ]
+  }
+ ],
+ "care": [
+  ["sveto-pismo-stari-zavjet-skaric", 4622, "[11] A ja-ću napraviti pute po svih svojih"],
+  ["iskrice-ljubavi", 281, "Tišina vlada u tebi i oko tebe. Nigdje"],
+  ["iskrice-ljubavi", 7, "Jest, On je tu, koji me gleda nebeskom"]
+ ]
+}
