@@ -1,0 +1,1988 @@
+{
+ "title": "Sveti Ćirilo i Metod",
+ "author": "Dominik Bartolini",
+ "dates": "1813. – 1887.",
+ "about": "Kardinal Rimske Crkve (Domenico Bartolini), prestojnik Svetoga zbora obreda. Ovdje su prva tri poglavlja njegove knjige: cijeli život svete braće, od poslanstva među Kozare do smrti i ukopa svetoga Metoda",
+ "translator": "pop Ivan Danilo",
+ "edition": "Zadar, Brzotiskom „Narodnoga lista“, 1885. Izostavljeni su predgovori, okružnica Grande munus, bilješke pod crtom, četvrto poglavlje (o grobovima i svetim moćima) i dodatak; na mjestu izostavljene skrižaljke kozarskih pokrajina stoji […].",
+ "written": "",
+ "shelf": "lives",
+ "order": 63,
+ "ia": "sveti_cirilo_i_metod_1885-dominik_bartolini",
+ "text_file": "ocr_sveti_cirilo_i_metod_1885-dominik_bartolini",
+ "evidence": "SVETI ĆIRILO I METOD. Povjesne crte njihova života i apostolovanja u slavenskim narodima. Pisao DOMINIK BARTOLINI, pop pod naslovom s. Marka, stožernik svete Rimske Crkve … Preveo i izdao POP IVAN DANILO. U ZADRU, Brzotiskom „Narodnoga lista“, 1885. (Tekst: vlastito čitanje snimke.)",
+ "rights": "Tiskano 1885. u Zadru; pisac kardinal Domenico Bartolini umro 2. listopada 1887. (Catholic-Hierarchy, GCatholic). Godina smrti prevoditelja popa Ivana Danila nije nađena; knjiga je tiskana prije 1915.",
+ "twin": "",
+ "fix": [
+  [
+   "\\bNikola i (?=pozvao|preminu)",
+   "Nikola I "
+  ]
+ ],
+ "text": [
+  [
+   "(^harač i knjaza prednje Bugarske, koji ga je njima\\n+plaćao još za vremena istoga Teophana '\\. Ovomu je)$\\n[\\s\\S]*?(?=^piscu dostojno vjerovati, jer je bio dopisao svoj lje-\\n+topis do XI godišta carevanja Kostantina Poganjenja,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^našo bi da su oni zahvaćali u današnjoj Rusiji gu-\\n+bernije u ovoj skrižaljci naznačene\\.)$\\n[\\s\\S]*?(?=^Odovle se vidi da od 52 gubernije, na koje je\\n+razdieljena Ruska jevropska strana, dvadeset i četiri$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^patrijarha Ignjatije, kad bi se za njegova vremena iz\\n+Mmudroznanačkih mudrolija, pojavila kakva jeres, jer)$\\n[\\s\\S]*?(?=^da on ne može podnieti ljude svjetovne znanosti: ali\\n+ja nisam znao da bi, podržeći ovo mnenje, mogo štete$)",
+   "\\1\\n"
+  ],
+  [
+   "(^s Photijem nikakova posla\\. One iste godine Kostantin\\n+krene u Kozare navješćivat njima vječnje spasenje\\.)$\\n[\\s\\S]*?(?=^Pri koncu svoga života, kako će se na svom mjestu\\n+kazati, Kostantin nadjene sebi ime ,Cirilo“, iz časti$)",
+   "\\1\\n"
+  ],
+  [
+   "(^nisu sposobne bile da svaku stvar naznače, jer su im\\n+odgovarali glasovi neizvjesni, bez stanovita pravila\\.)$\\n[\\s\\S]*?(?=^Baveći se Čirilo ovim trudnim učenjem, morao je ne-\\n+koliko doba ostati u Kersonu; te mu je medjutim$)",
+   "\\1\\n"
+  ],
+  [
+   "(^trećoj knjizi, kako u svom posvetnom predgovoru\\n+kaže, izložio je on uspomene koje je po pismima i)$\\n[\\s\\S]*?(?=^po usmenim predajama sakupio o patnjama i o muci\\n+svetoga Pape; pa onda pripovieda povratak moćiju$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Cirilo zajedno s bratom Metodom sve do Cirilove smrti\\n+u Rimu i do povratka Metodova u Moravsku\\. ' Sve su)$\\n[\\s\\S]*?(?=^ovo Goderiku Veletrinskomu biskupu pripovjedili gla-\\n+vom Cirilo i Metod\\. Dakle iz ovoga vjerodostojna$)",
+   "\\1\\n"
+  ],
+  [
+   "(^dalek, te, podžižući njihova srca pripovjedanjem žitja\\n+svetoga mučenika i njegovih čudesa; i gorućim moli-)$\\n[\\s\\S]*?(?=^tvama zazivljući božiju pomoć, dodjoše na mjesto gdje\\n+su scienili da je ono sveto tielo_ pokopano\\. Stadoše$)",
+   "\\1\\n"
+  ],
+  [
+   "(^roda, i pred večer ih unesu u crkvu s\\. Sozontija,\\n+van onoga grada, pa onda u crkvu s\\. Leontija; na-)$\\n[\\s\\S]*?(?=^pokon, pokle ih bogoljubno pronesoše kroz cio grad,\\n+namjeste ih u veliku Crkvu\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^vjere, proslaviše njegovo sveto ime, zahvališe Cirilu\\n+na izućem blagu, kojim je njih obogatio, i Caru koji)$\\n[\\s\\S]*?(?=^je njega poslao\\. Kako smo gore prikazali u skrižaljci\\n+zemljopisne prispodobe, rek bi da je u Kozarskoj$)",
+   "\\1\\n"
+  ],
+  [
+   "(^slobodne, one hristjane inostrance, koje oni sužnjima\\n+držahu, što su Kozari namah i učinili '\\.)$\\n[\\s\\S]*?(?=^\\. Pokle se Ćirilo povratio u Carigrad, zatvori se\\n+u manastir Polikronski, gdje mu opatom bijaše stariji$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^radi svojega srca i dike svoga ponašanja, vele je\\n+čašćen bio u Carigradu pred boljarima i gradjanima\\.)$\\n[\\s\\S]*?(?=^Pripoznavši Car njegovu mudrost, kao sluteći na bu-\\n+dućnost, povjeri njemu poglavarstvo nad nekim Sla-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^onizih, kojima je jednom morao postati učiteljem i\\n+pastirom\\. Pokle je Metod nekoliko godina prošo u)$\\n[\\s\\S]*?(?=^teškoj skrbi toga zapovjedništva, dodiju mu svjetovni\\n+mimohodni posli, te svoje misli obrati k nebesnomu$)",
+   "\\1\\n"
+  ],
+  [
+   "(^odreče se on svoga poglavarstva, i podje u Svetugoru\\n+u kaludjere s\\. Vasilija\\. Ondje se postriže, oblači crnu)$\\n[\\s\\S]*?(?=^rizu, zakaludjeri se, te\\. nastojaše na molitvu i na\\n+štenje svetih knjiga\\. Udivljeni, Patrijarha i Car, Me-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^na koju odličnu stolicu\\. Nu on ne htjede visoke časti,\\n+ipak bi prisiljen primiti se uprave bogatoga i glaso-)$\\n[\\s\\S]*?(?=^vitoga manastira Polikrenskoga, komu postade opatom\\n+iliti igumanom\\. U mirnoći i tišini toga manastira,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^domisli, koliko bi to koristno bilo i po svoj narod\\.\\n+Posla on u Carigrad svoje poslanike Caru Mihajlu)$\\n[\\s\\S]*?(?=^javljajući mu, da je njegov narod gotov ostaviti po-\\n+ganstvo i da su mu došli razni hristjanski učitelji iz$)",
+   "\\1\\n"
+  ],
+  [
+   "(^starijim bratom Metodom, obilno ih oskrbivši potre-\\n+bitim troškom na put\\. ' Dva sveta brata na molitvi)$\\n[\\s\\S]*?(?=^poznaše da ih glas božiji zove na ono poslanstvo, te\\n+godine 862 ili 868 izadjoše iz manastira Polikron-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^pri drugom boju, upane sužnjicom u Grke, i zadr-\\n+žana bje na carskom dvoru u Carigradu, gdje je)$\\n[\\s\\S]*?(?=^Carica Teodora dala nju izučiti u hristjanskoj vjeri;\\n+pa onda bi povraćena slobodna svojoj kući, gdje nije$)",
+   "\\1\\n"
+  ],
+  [
+   "(^jer je bio to došć iz Rima jedan od onih grčkih ka-\\n+lugjera, koji od slikobornoga progoristva bijaše onamo)$\\n[\\s\\S]*?(?=^pobjegli, a sada ga odonle poslaše da pripovieda svetu \\|\\n+vjeru Bugarima, koji se onda pokazivahu gotovi da$)",
+   "\\1\\n"
+  ],
+  [
+   "(^svetih Apostola\\. Neki učćni pisci sciene da su sveti\\n+Cirilo i Metod samo mimogred pripoviedali Vangjelje)$\\n[\\s\\S]*?(?=^Bugarima, jer je njihovo poslanstvo išlo na Moravšku,\\n+i jer Bugari, ako i blagonakloni svetoj vjeri, još ne$)",
+   "\\1\\n"
+  ],
+  [
+   "(^kada su njihovi učenici Klimenat, Gorazda, Naum,\\n+Angjelar i Sava, prognati iz Moravske, pribjegli u)$\\n[\\s\\S]*?(?=^Bugarsku\\. ' Napokon starinski rukopisani Časoslov u\\n+Olomucu, glavnom gradu Moravske, spominje da je s\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Kada su sveta dva Apostola stigla u Moravsku\\n+zemlju, Moravljani se njima veoma uzradovaše, jer)$\\n[\\s\\S]*?(?=^su čuli da sobom nose moći s\\. Klimenta Pape i Van-\\n+gjelje, koje su preveli u Slavenski jezik; što su oni$)",
+   "\\1\\n"
+  ],
+  [
+   "(^molitve kojima se služaše sveto Posvetilište, uvedoše\\n+slavenski jezik, napisan slovima koja su oni izumjeli, u)$\\n[\\s\\S]*?(?=^svetu Liturgiju i inu božiju slušbu; i kušnja je njima\\n+pokazala, koliko je koristi iz toga bilo, što su oni$)",
+   "\\1\\n"
+  ],
+  [
+   "(^božijoj službi; te apostolskom poslanicom pozove njih\\n+da imaju doći u Rim, obavjestit njega o narodima)$\\n[\\s\\S]*?(?=^pridobivenim Crkvi svetoj Isukrstovoj\\. Čim su dva\\n+sveta Apostola doznala za tu želju S\\. 0\\. Pape, vesela,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^na stolici s\\. Petra zasjednuta S\\. 0\\. Papu Hadrijana II\\.\\n+nasljednika Nikoli I\\. ')$\\n[\\s\\S]*?(?=^Novi S\\. 0\\. Papa Hadrijan II veoma se obeseli\\n+svetoj Braći, i znajući da sobom nose časne moći s\\.$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^šnjemu što ga je održao u životu i dostojna učinio,\\n+da u Rimu dočeka svete moći takova Pape i Muče-)$\\n[\\s\\S]*?(?=^nika, učenika poglavice Apostolskoga, velikom slavom\\n+unese ih i položi u Crkvu, zgradjenu još pod Carem$)",
+   "\\1\\n"
+  ],
+  [
+   "(^opravdavši se kralja Davida Psaltirom, u kom se\\n+štije: ,omnis spiritus laudet Dominum;“ te otole iz-)$\\n[\\s\\S]*?(?=^vedoše, ako je svaki duh dužan hvaliti Gospoda, nije\\n+moglo njima biti zabranjeno pjevati Misu u Slaven-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^dopustio da se sveta Liturgija pjeva onim jezikom,\\n+koji ste vi uveli\\. Onda Cirilo istakne opet božanstvenu)$\\n[\\s\\S]*?(?=^milost iz Davidove pjesni: ,omnis spiritus laudet Do-\\n+minum“, ponavljajući, ako svaki duh svojom pohva-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^u pope i djakone razne njihove učenike, koje bijaše\\n+oni sobom u Rim doveli\\. ')$\\n[\\s\\S]*?(?=^Neki pisci, a medju njima gdjekoji od najnovi-\\n+Jih, oslanjajući se na žitja, Moravsko, Bugarsko i Pa-$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^nicu Ivana VIII, koja započimlje: ,Dilecto filio Sfen-\\n+topulcho“, a o kojoj će biti rieč na svom mjestu, u)$\\n[\\s\\S]*?(?=^kojoj nazivlje Metoda ,reverendissimo archiepiscopo\\n+Sanctae Ecclesiae Marabensis“ ; a niže o Slavenskom$)",
+   "\\1\\n"
+  ],
+  [
+   "(^ako Papa Ivan VIII ynaznačuje Metoda biskupskim naslo-\\n+vom, a Kostantina mudroslovskim, scieniti se ima da)$\\n[\\s\\S]*?(?=^ovaj nije bio biskup, inače bi to Papa izrečito kazao\\.\\n+Ali to nije tvrd razlog; jer što ga je nazvao samo$)",
+   "\\1\\n"
+  ],
+  [
+   "(^privela Hristovoj vjeri Slavenske narode i njihove\\n+Kralje\\. ' Suviše u samim Slavenskim narodima žive)$\\n[\\s\\S]*?(?=^predaja Ćrkve Rimske, da je Cirilo bio biskup; jer\\n+u Antologiju Rusinskom, Asemanom navedenu\\. štije$)",
+   "\\1\\n"
+  ],
+  [
+   "(^komu je naslov ,Žitje s\\. Cirila Biskupa i kalugjera\\n+i s\\. Metoda Biskupa brata njegova, koja su obratila)$\\n[\\s\\S]*?(?=^na Hristovu vjeru Moravsku i Česku\\.“! To potvrdjuje\\n+i predaja, koju su Česi sačuvali; jer Dubravsky u po-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^onoga naroda\\. Na prvoj slici, kada je Ćirilo_ primio\\n+poslanstvo, naslikan je samo svećeničkim obilježjem,)$\\n[\\s\\S]*?(?=^a đa sć nebi posumnjalo o njegovoj osobi, uzanj na-\\n+pis, okomično ragredjenim slovima, kaže da je ono$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»pobudivši veledušne zatočnike, koji će braniti isti-\\n+»nitost prave tvoje vjere, i čisto nje ispoviedanje ; i)$\\n[\\s\\S]*?(?=^»udahnuvši u njihova srca rieč moći tvoje; jer\\.je tvoj\\n+»dar Gospode, što si primio u broj vjestnika Van-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^u Rimu nahodjahu, da svjećama i miomirisnim kadi-\\n+lom pjevaju pjesni oko odra\\. \\* Iza sprovoda pokojni-)$\\n[\\s\\S]*?(?=^kov brat Metod klekne na koljena pred S\\. 0\\. Papu,\\n+kažući mu, kako su ona dva, prie nego su pošla na$)",
+   "\\1\\n"
+  ],
+  [
+   "(^ska plemenita gospoda, medju sobom se posavjetovaše\\n+i zamoliše S\\. 0\\. Papu, da po ništa ne dopušta, da)$\\n[\\s\\S]*?(?=^se u koju mu drago stranu svieta odnese mrtvo tielo\\n+ovoga sveta i izvrsna muža, po kom su grad Rim i$)",
+   "\\1\\n"
+  ],
+  [
+   "(^sahranjeno u Vatikanski hram s\\. Petra, u grobnicu\\n+koju je on sam sebi pripravio\\. ')$\\n[\\s\\S]*?(?=^Videći Metod da mu želja nije uslišana, povrati\\n+se k S\\. 0\\. Papi i zamoli ga, da bi tielo brata mu$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^čkomu sprovodu, \\$\\. 0\\. Papa, Hadrijan M, po običaju\\n+onoga vremena, božijih ugodnika čast Cirilu pripisa\\. ')$\\n[\\s\\S]*?(?=^Pak evo još jedan spomenik one dobe potvrdjuje viernu,\\n+istinitu_ pripoviest Rimskoga Žitja i postavlja ga van$)",
+   "\\1\\n"
+  ],
+  [
+   "(^u Rimu, obmanjen starinskim prislonima i ogradama,\\n+kojima je pjevalište okruženo, i na njima namještenim)$\\n[\\s\\S]*?(?=^propoviedaonicama; koje su stvari prenesene iz donje\\n+starinske Crkve u sadašnju gornju, sagradjenu u XII\"$)",
+   "\\1\\n"
+  ],
+  [
+   "(^biskupskom strukom ili palijem, koja mu sramena\\n+salazi sprieda, a noge su obuvene plesnicama\\. Slavni)$\\n[\\s\\S]*?(?=^Povelitelj Ivan Krstitelj De Rossi u ,Bolletino di\\n+Archeologia Cristiana, seconda serie, anno primo“,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^kojim se častijaše tielo jednoga sveca\\. Dolje navedeni\\n+natpis uzdrži ob onom svetom obredu vremenoslovnu)$\\n[\\s\\S]*?(?=^bludnju, što pripisuje Nikoli 1\\. a ne Hadrijanu II, da\\n+ga je naredio :$)",
+   "\\1\\n"
+  ],
+  [
+   "(^s\\. Klimenta protegne se i na premještaj: tiela s\\. Ci-\\n+rila, koji je umr6 malo potle nego je došo u Rim,)$\\n[\\s\\S]*?(?=^i tako je zabilježeno da je njegovo tielo preneseno\\n+iz Vatikana u hram s\\. Klimenta ,Papa Nicolao“\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^dviju prijašnjih, jer pokazuju već prve, slabe crte oži-\\n+vljivanja slikarstva u Taliji\\.)$\\n[\\s\\S]*?(?=^POGLAVJE II\\.\\n+S, Metod izabran Poklisarom ,a latere“ k Slavenima povraća se u Moravsku -$)",
+   "\\1\\n\\n\\n"
+  ],
+  [
+   "(^zaznao za smrt Cirilovu i pisao S\\. 0\\. Papi, moleći ga\\n+da mu povrati njegova naučitelja i vodju u vjeri Me-)$\\n[\\s\\S]*?(?=^toda\\. Hadrijan II željase zadovoljiti Koceljevoj žudnji\\n+na korist Panonskoga naroda, nu javi mu, da će po-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^bi kao biskup preuzeo vladanje nove Crkve, predade\\n+njemu poslanicu na dva Knjaza ovako glaseću: \\*)$\\n[\\s\\S]*?(?=^»Hadrijan Biskup sluga Božiji Rastislavu i Kocelju\\.\\n+»Slava va višnjih Bogu i na zemlji mir$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^»Vašega radi spasenja, kako je Gospod uzbudio srca\\n+»Vaša da ga potražite, i pokazao vam da je njemu)$\\n[\\s\\S]*?(?=^»Služiti ne samo vjerom, nego i dobrim djelima\\. Vjera\\n+»bo je bez dobrih diela mrtva, i varaju se oni, koji$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»lima odalečuju\\. Vi bo ne samo u ove Svete Stolice\\n+»Zaprosiste naučitelja, nego i u bogoljubnoga Cara)$\\n[\\s\\S]*?(?=^»Mihajla, a ovi vam je poslao blaženoga Mudroslova\\n+»Kostantina zajedno s bratom, još prie nego smo se$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»daju po pravu u baštinu Apostolske Stolice, ništa\\n+»nisu protiva zakonima učinili, nego su došli knama,)$\\n[\\s\\S]*?(?=^»noseći suviše moći s\\. Klimenta\\. Mi pak napunjeni\\n+»neizmiernom radošću, pomnjivim promišljanjem odlu-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»svetili, zajedno snjegovim učenicima, koje smo\\n+»redili, neka vas on uči, kako ste zaprosili, tuma-)$\\n[\\s\\S]*?(?=^»čeći svete knjige u vaš jezik po naredbi crkovnoj,\\n+»skupa naime sLiturgijom svete mise i krštenjem\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^ostali u duhu; pa otidje sa svojim učenicima iz Rima\\n+i zaputi se u one strane\\. ')$\\n[\\s\\S]*?(?=^Kada je onamo stigo, po nauku Apostola Pavla\\n+svojim učenicima Timotiju i Titu, nije držao zakopan$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^se toliko rasprostre vangjelski nauk, da se po sva-\\n+čijim ustima glasilo ime Isusa Hrista\\. ' Ne samo što je)$\\n[\\s\\S]*?(?=^Moravskoga knjaza Rastislava ili Rastića nutkovao\\n+neprestano na izvršivanje božijih zapoviedi po nauku$)",
+   "\\1\\n"
+  ],
+  [
+   "(^mu: Poštovani oče, spomeni se svedjer u tvojim mo-\\n+litvama od mene\\. \\*)$\\n[\\s\\S]*?(?=^Nije iz svoje skrbi Metod ispustio ni Bugare\\n+s njihovim kraljem Bogorisom; koji se g\\. 865 pokrstio$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^stadu Hristovu prilučenu\\. Apostol sveti, naukom sve-\\n+toga Pisma i svetih Otaca, pobijaše one Sotonske)$\\n[\\s\\S]*?(?=^zamke, što su djavolski sinovi napinjali, da \\. njemu\\n+prkose i odvrate one, koje on bijaše Bogu pridobio\\. !$)",
+   "\\1\\n"
+  ],
+  [
+   "(^timenicu postavi i osliepi\\. Svetopluk se pope na kra-\\n+ljevstvo g\\. 870, te sonima koji su mu pomogli u)$\\n[\\s\\S]*?(?=^izdajstvu protiva stricu, stane psovati Božiji nauk\\n+kao isprazan i nevaljao, a na Metoda i na ostale$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Povrati se ovaj k Moravljanima, i dodjoše mu na susret\\n+radujući se i Boga hvaleći boljari i gradjani svake)$\\n[\\s\\S]*?(?=^ruke; pjevajući: Pohodio si, Gospode, zemlju našu, 1\\n+ispunio nju veselja, povrativši nam pastira duš&$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Na omaku g\\. 871, vršeći poslanstvo u Slavene,\\n+povjereno mu S\\. 0\\. Papom Hadrijanom II, otide)$\\n[\\s\\S]*?(?=^Metod pohoditi Korutanske strane i ine predjelje\\n+izmedju Drave i Save, ponajviše podložne Solno-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^skrblju s\\. Rudberta biskupa Solnograckoga bijahu\\n+primili sjeme rieči božije, pa kašnje usplodi to sjeme)$\\n[\\s\\S]*?(?=^pastirskom pomnjom s\\. Virgilija, takodjer Solnograo-\\n+koga biskupa, i trudom Irskoga kalugjera Modesta,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^znali ubrati u onom narodu, kako su tužili pred S\\.\\n+O\\. Papom njihov nauk i porabu Slavenskoga jezika)$\\n[\\s\\S]*?(?=^u Liturgiji\\. Ovo se revnovanje sada do kraja raspalilo,\\n+kada se prikaza Metod pod oblašću Nadbiskupa svih$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Moravsku\\. Ali će se iz sadržaja poslanice bolje raza-\\n+znati, kako je ovi poso prošo\\. \\*)$\\n[\\s\\S]*?(?=^»li znaš, slavni Kralju, \\(ovako piše Ivan VIII\\) da\\n+»je Panonska biskupija podložna Apostolskoj Stolici,$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^»mena, neškodi crkovnomu pravu\\. — Reći ćes dakle\\n+»njemu \\(Ljudevitu\\): Ja sam odredjen da povratim)$\\n[\\s\\S]*?(?=^»stolicu onomu, koji je tri godine pod silom bio, a\\n+»ne da se pravdam o biskupiji\\. I doisto po ustano-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»bez Apostolske Stolice\\. Jasam dakle zato poslan, da\\n+»uklonim vas od božije službe onoliko vremena, ko-)$\\n[\\s\\S]*?(?=^»liko ste vi prisilili onoga poštovanoga muža, da bez\\n+»nje ostane; a on neka toliko doba mirno uživa svoje$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Stolicom Apostolskom, i kako su bila oštre i okrutne\\n+naravi, da bi se i prostak toga sramovao\\. ')$\\n[\\s\\S]*?(?=^»Da bi se tvoja zloba oprala \\(piše Ivan VIII\\n+»Himrici Pasovskomu biskupu\\), s prorokom Jeremijom$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^»Ss ovim Pavlom poštovanim biskupom, ili sa samim\\n+»presvetim bratom našim Metodom ne dodješ u Rim,)$\\n[\\s\\S]*?(?=^»da tebe s njim saslušamo, neće izostati pravedna\\n+»osuda, gdje se bude takva i tolika ukazala smionost,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»Si više samosilno nego zakonito, ne scieneći ga do-\\n+»Sstojnim ni zbora svećenika onih, koji se uza te na-)$\\n[\\s\\S]*?(?=^»hode, a to si počinio na uvredu stolice apostolske\\.\\n+»Izim toga što na njegovu prošnju nisi mu po nauku$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»sta dostojno da ti, koji si ga činio izagnati, budeš\\n+»i uzrok povratka na njemu povjerenu čast“\\.)$\\n[\\s\\S]*?(?=^Stroge su i oštre svakako ove poslanice, ali je\\n+i preteška bila uvreda, koju su počinili svetoj Stolici$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^u svojoj poslanici\\. Još su dva biskupa umrla, koja\\n+su dionika bila one žalostne zgode '\\.)$\\n[\\s\\S]*?(?=^Metod ostade nekoliko vremena u Panoniji, a\\n+Ivan, VIIL, brižljiv za pravom Apostolske stolice nad$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^sreten općenitim veseljem i velikom čašću\\. Naredi\\n+oni Knjaz da sve svećenstvo i cio narod njegove)$\\n[\\s\\S]*?(?=^zemlje budu podložni apostolskoj skrbi nadbiskupa\\n+Metoda, i od onoga časa sve se toviše rasprostiraše$)",
+   "\\1\\n"
+  ],
+  [
+   "(^krepke obrane za Metoda, Ivan VIII dade mu nare-\\n+diti preko Apostolskoga Poklisara u Nemačkoj Pavla)$\\n[\\s\\S]*?(?=^Jakinskoga biskupa, da prestane služiti svetu Litur-\\n+giju i ostalu božiju službu u Slavenskom jeziku, a$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»gledaš namah da k nama dodješ, neka iz tvojih ustiju\\n+»čujemo i doznamo, vjeruješ li i pripovjedaš li onako,)$\\n[\\s\\S]*?(?=^»kako si naustice i pismeno obetao svetoj Rimskoj\\n+»Crkvi, ili ne, i da u istinu poznamo tvoj nauk\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^po nalogu Moravskoga knjaza, potvrdila je pred S\\.\\n+0\\. Papom kao istinite osvade protiva tobož krivomu)$\\n[\\s\\S]*?(?=^nauku Metodovu; te on pisa i na Svetopluka pod\\n+istim danom 14 lipnja 879 ovu poslanicu !\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»našemu, priporučamo, svedjer za vas moleći, da\\n+»svemogi Bog, koji je srca vaša prosvietlio i na put)$\\n[\\s\\S]*?(?=^»istine priveo, vas u dobrim djelima potvrdi, i do\\n+»kraja se dostoji provesti u pravoj vjeri, dobrim či-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^su zemlje naseljene bile Slavenskim plemenom, pri-\\n+došlim u VII vieku pod Vizantinskim Carem Hera-)$\\n[\\s\\S]*?(?=^kliom \\(610-640\\) na obalu Jadranskoga mora, i ste-\\n+rahu se sve do Save i Dunava\\. Na zapit hrvackoga$)",
+   "\\1\\n"
+  ],
+  [
+   "(^knjaz obnovio u svom narodu opsluživanje vangjel-\\n+skoga zakona i prognao one zle crkovnjake, koji su)$\\n[\\s\\S]*?(?=^narod sablažnjivali; u poslanici Papi pisanoj izra-\\n+zivao je svoju odanost s\\. Petru i Papi Rimskomu,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^latinskoga jezika; a da je Papa sa svojim poštova-\\n+nim zborom potvrdio, neka u narodima koje su 0-)$\\n[\\s\\S]*?(?=^bratili na svetu vjeru svejednako služe sveto Posve-\\n+tilište i ostalu božiju službu u Slavenskom jeziku\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^pogrdu Rimske Crkve, i da je to znak njegova od\\n+nje odmetništva\\.)$\\n[\\s\\S]*?(?=^POGLAVJE III\\.\\n+9\\. Metod pohvaljen Ivanom VIII povraća se u Moravsku - Obrati na Hristovu$)",
+   "\\1\\n\\n\\n"
+  ],
+  [
+   "(^prikazati '\\.\\n+»Poljubljenomu sinu, slavnomu knezu Svetopluku\\.)$\\n[\\s\\S]*?(?=^»Dajemo na znanje nastojanju tvojemu, kako došavsi\\n+»na toprag ss\\. Apostola Petra i Pavla i pred naše$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»Apostolstva našega tebe kao jedinoga sina velikom\\n+vljubavi grlimo; i sa svim viernim tvojim u krilo o-)$\\n[\\s\\S]*?(?=^»Činstva svoga kao Gospodnje ovce nama povjerene\\n+»primamo, i želimo životnom pašom blagostivo pitati,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»Vovierna i prospješna, vama njega na trag poslasmo\\n+»da vlada sebi povjerenom Božijom Crkvom, a vama)$\\n[\\s\\S]*?(?=^»naredjujemo, da ga kao vlastitoga svoga pastira\\n+»dostojnom čašću, poštovanjem i veselim srcem pri-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»korisna popa ili djakona poslješ, koga ćemo tako-\\n+»djer za drugu crkvu, u kojoj budeš cienio da je)$\\n[\\s\\S]*?(?=^»biskupska skrb nužna, biskupom posvetiti; neka re-\\n+»čeni nadbiskup vaš, po apostolskoj naredbi i s ovim$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»nim Mudroslovom izumljena, kojima da se Bogu\\n+»dužne hvale glase, pravedno hvalimo; i zapovie-)$\\n[\\s\\S]*?(?=^»damo da u istom jeziku budu propoviedani slava i\\n+»djela Hrista Gospoda našega\\. Nije bo samo u tri,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»poglavita jezika, židovski to jest, grčki i latinski,\\n+»taj jest i sve ine stvorio na hvalu i slavu svoju\\.)$\\n[\\s\\S]*?(?=^»Ipak naredjujemo da po svim crkvama vaše zemlje\\n+»na veću čast bude Vangjelje proštiveno latinski, pa$)",
+   "\\1\\n"
+  ],
+  [
+   "(^jazni knjaz Svetopluk i njegov narod, kakono je S\\.\\n+O\\. Papa želio; a on služeći se najvišom vlašću, od i-)$\\n[\\s\\S]*?(?=^stoga Pape njemu udjeljenom, od boka Poklisara\\n+Apostolske Stolice, nastojaše svejednako da razpro-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Svetopluka s Metodom pušti po narodu glas da je S\\.\\n+O\\. Papa potajno knjazu pisao poslanicu, različitu od)$\\n[\\s\\S]*?(?=^one koju mu je donio Metod, u kojoj je bilo nešto\\n+odredjeno protiva ovomu nadbiskupu; a da se Papa$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»spodu Bogu našemu i videći da siti hrabri štovalac\\n+»pravoslavne vjere, vele se u istom Gospodu radu-)$\\n[\\s\\S]*?(?=^»jemo i njemu neizmiernu hvalu i slavu uzdavati ne\\n+»prestajemo, neka tebe sve toviše u svojim zapovie-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»Vanje pravoslavne vjere, neka od truda tvoje borbe\\n+»prineseš obilan plod Gospodu Isusu Hristu, i milo-)$\\n[\\s\\S]*?(?=^»šću njegovom nadaren dobiješ pristojnu platu\\. U o-\\n+»stalom nemoj se žalostiti nad inim iskušajima,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^sjesti na tle, kako je poganima bio običaj, dabi mu\\n+tim pokazao, koliko on prezire njegovo biće\\. Ražali se)$\\n[\\s\\S]*?(?=^Metodu, koji je bio u gostima za objedom, nada tom\\n+uvredom Vojvodi učinjenom, te lativši tu prigodu$)",
+   "\\1\\n"
+  ],
+  [
+   "(^ravsku, i od onda ostade mirno na vladanju svoje\\n+države\\. ' Za Brzivojem nasljedova sin mu Vratislav\\.)$\\n[\\s\\S]*?(?=^rodjen od Ludmile, oženjen s Dragomirom\\. Od ove\\n+zločeste poganske žene imao je Vratislav dva sina:$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Slavenima naseljenim, Metod stupi u: Galičku ili ti\\n+Rusinsku, crnom ili malom Rusijom nazvanu, te kada)$\\n[\\s\\S]*?(?=^je znatan broj već hristjana bio, ustanovi biskupsku\\n+stolicu u Haliču ili Galiču\\. Premda je S\\. 0\\. Papa$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Mjestne predaje brž su najtvrdji dokaz onim zgodama,\\n+koje nije povjestnica zapisala; i kašnje našasti spo-)$\\n[\\s\\S]*?(?=^menici obično potvrdjuju starinske predaje\\. Samo\\n+nadrimudrice zabacuju predaju\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^licu, kako su to svedjer činili Apostoli i njihovi na-\\n+sljednici, nego je samo ostavio svećenika; a može li)$\\n[\\s\\S]*?(?=^bii da je on svoje prve duhovne sinove zaboravio,\\n+da se nije pobrinuo da dobiju svoga pastira\\? Kada$)",
+   "\\1\\n"
+  ],
+  [
+   "(^laneis rerum ecelesiastici statusin Magno\\n+Ducatu Lituaniae, str\\. 42\\) potvrdjuje starinsku)$\\n[\\s\\S]*?(?=^predaju, prenesenu u ruske ljetopise, to jest, u slav-\\n+nom građu Kievu na Dnieperu, negda glavnom ciele$)",
+   "\\1\\n"
+  ],
+  [
+   "(^selila i poganska bila\\. Bijaše još tu većim dielom\\n+stari katolički naseljenici sa svojim biskupima, koji)$\\n[\\s\\S]*?(?=^su počeli podučavati u hristjanskoj vjeri novonaseljene,\\n+ali se nisu snjima razumievali, a trudno je bilo njihov$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»\\.\\.\\.\\. Iza njega \\(Hosvalda\\) prošlo nekoliko vremena,\\n+»kada dodje neki Slaven iz strana Istre i Dalmacije, po)$\\n[\\s\\S]*?(?=^»imenu Metod, koji je iznašć Slavenska slova, i\\n+»Slavenski je obavljao božiju službu, a latinsku uči-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^su časoslovu Vele litanije sjedinjene s činom čiste\\n+sriede, u kojim Litanijama napomenut je s\\. Cirilo o-)$\\n[\\s\\S]*?(?=^vako: Sveti Kurile; kako je ovi Slavenski Ape-\\n+stol u starim liturgičnim knjigama Slavenskim svedjer$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Leonarad Rettel u svom cienjenom djelu Cyryl i Me-\\n+tody — Streszezenie najnowszych poszukivan\\. Paris)$\\n[\\s\\S]*?(?=^1871 — \\(str\\. 127\\)! vjerojatno scieni da je s\\. Metod\\n+krstio Knjaza Visličkoga\\. Opstoji suviše tamo stara$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»slavimo, njihovu se takodjer vjekovječnu slavu dosti-\\n+»gnuti udostojimo“ \\*\\)\\.)$\\n[\\s\\S]*?(?=^Ako ih Poljska nazivlje svojim Apostolima i Po-\\n+kroviteljima, to se ne dade sumnjati o predaji da su$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^Koruškoj, Krajnskoj i brž po cielom Slavenskom\\n+svjetu\\. ')$\\n[\\s\\S]*?(?=^Svemogi je Bog uresio Metoda onim čudnovatim\\n+darovima, koji su znakovi apostolstva\\. U Panonskom$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^Visli\\. Njemu Metod poruči: dobro bi tebi bilo, sine,\\n+da se dadeš pokrstiti namah u svojoj zemlji, neka)$\\n[\\s\\S]*?(?=^te nebi zasužnjena pokrstili na silu u tudjoj, gdje ćeš\\n+se od mene spomenuti; što se i dogodilo\\. Jedan put$)",
+   "\\1\\n"
+  ],
+  [
+   "(^zika u Slavenski sve knjige Svetoga Pisma izim\\n+Makabejskih\\. Kada \\.je dovršio to djelo uzdade hvale)$\\n[\\s\\S]*?(?=^Bogu, koji mu je dao milost, da dospije u svom\\n+poduzeću, i proslavi Boga skupa sa svojim sve-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^ožalošćeni zapitaše ga, da odredi svoga nasljedni-\\n+ka; a onim pokaza izmedju najvjernijih svojih uče-)$\\n[\\s\\S]*?(?=^nika jednoga, po imenu Gorazdu, govoreći njima: ovaj\\n+je vaš domorodac, iskren nasljednik prave vjere\\.i$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»braće ; jer ćete posred zamčica stupatii po krovo-\\n+»vima gradova hoditi, iza moje će bo smrti doći u)$\\n[\\s\\S]*?(?=^»vas vuci grabežljivi, koji ne štede stado, da zavedu\\n+»narod za sobom: njima odaljajte tvrdi u vjeri\\. S\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^svieta, govoreći: Gospode, u ruke tvoje priporučam\\n+duh moj, na rukama svojih svećenika povrati dušu)$\\n[\\s\\S]*?(?=^Bogu, i Angjeli koji su njega pomagali i čuvali po\\n+svim stazama njegovim otpratiše nju u raj\\. Bijaše$)",
+   "\\1\\n"
+  ],
+  [
+   "(^sjajno ga sprovodiše, pjevajući mu zadušnice i Li-\\n+turgično Posvetilište grčki, latinski i slavenski\\. Spro-)$\\n[\\s\\S]*?(?=^vodu se pridruži neizbrojna množina naroda, muška\\n+i ženska, boljari i prostak4, bogataca i siromaha,$)",
+   "\\1\\n"
+  ],
+  [
+   "(^opaža sl\\. d\\.r Rački \\(,Viek i djelovanje s\\. Cirila i\\n+Metodu“ knj\\. II str\\. 365 g\\. 1862\\), kada bi se re-)$\\n[\\s\\S]*?(?=^klo da je zborna Crkva bila u stolnom gradu Sve-\\n+toplukovu, jer se ne zna ni to, gdje je bila prestolj-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»gledajući ona sveta mjesta, gdje je hristjanstvo\\n+»započelo, istim Ugrima onda poganima poharana i)$\\n[\\s\\S]*?(?=^»razorena i u ruševinama zakopana, asve Crkve do\\n+»cigle u onim stranama naše zemlje oplienjene i$)",
+   "\\1\\n"
+  ],
+  [
+   "(^poznijega, to jest g\\. 1080, koje je takodjer pismo\\n+Vojvode Briaćislava u kom se štije: ,Briaćislav Mo-)$\\n[\\s\\S]*?(?=^»ravski Vojvoda, predade Crkvi, koju je sjajnom\\n+»Sradnjom sagradio na mjestu gdje će namjestiti$)",
+   "\\1\\n"
+  ],
+  [
+   "(^nonske zemlje, namjestio svoju stolicu u Velegrad,\\n+onda prestoljinicu Velike Moravske, gdje je stolovao)$\\n[\\s\\S]*?(?=^iu Knjaz Svetopluk ; i i da je ovi glasoviti grad bio po-\\n+ji ložen u granicama sadašnje župe Hradištinske Olo-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^sio Mariji, koja bijaše Ecclesia synodalis, zboma\\n+mi \\| Crkva, u koju je pokopan s\\. Metod\\.)$[\\s\\S]*\\Z",
+   "\\1\\n\\nKRAJ TEKSTA"
+  ],
+  [
+   "(^jezik\\. Uzam grčka slova, njima doda ih nekoliko, što)\\n+(?=^je sam izmislio, i tako složi bukvicu vlastitoga svoga$)",
+   "\\1\\n"
+  ],
+  [
+   "(^je sam izmislio, i tako složi bukvicu vlastitoga svoga)\\n+(?=^izuma, kojom nadomjestivši one neotesane slike i crte$)",
+   "\\1\\n"
+  ],
+  [
+   "(^i Apostolske poslanice i one strane crkovnoga čina,)\\n+(?=^koje se njima činjaše sposobnije obuci Slavena\\.$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^S, Metod izabran Poklisarom ,a latere“ k Slavenima povraća se u Moravsku -)\\n+(?=^Suprotivštine \\| patnje pretrpljene - Osvadjen, opet se povraća u Rim na$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Suprotivštine \\| patnje pretrpljene - Osvadjen, opet se povraća u Rim na)\\n+(?=^poziv Ivana VII - Pripoznat je zdravim \\| katoličkim njegov nauk - Odobrena$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»Hadrijan Biskup sluga Božiji Rastislavu i Kocelju\\.)\\n+(?=^»Slava va višnjih Bogu i na zemlji mir$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^se toliko rasprostre vangjelski nauk, da se po sva-)\\n+(?=^čijim ustima glasilo ime Isusa Hrista\\. ' Ne samo što je$)",
+   "\\1\\n"
+  ],
+  [
+   "(^prkose i odvrate one, koje on bijaše Bogu pridobio\\. !)\\n+(?=^Uspješno je napredovalo apostolsko djelo Meto-$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^- _rukt dopane, te ga predade Karlomanu, a ovi ga u)\\n+(?=^timenicu postavi i osliepi\\. Svetopluk se pope na kra-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^stiže u one strane s\\. Metod\\. ' \\.)\\n+(?=^Kada su još prvi put Metod i brat mu Cirilo$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^»gdje se dokaže tako preteško breme opačine“\\.)\\n+(?=^Evo treće poslanice Anonu Frisinskomu biskupu\\. '$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^Evo treće poslanice Anonu Frisinskomu biskupu\\. ')\\n+(?=^»Drzovitost i smionost tvoja, ne samo što oblake,$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^bjedjeni ostaše njezini neprijatelji, kako to sami Mo-)\\n+(?=^ravljani svjedoče '\\.$)",
+   "\\1\\n"
+  ],
+  [
+   "(^Ivan VIII svojom poslanicom ovako mu pisa ':)\\n+(?=^»Ivan biskup, sluga slug\\? Božijih Prepoštovanomu$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^slanica nije očuvala, ali se iz odgovara S\\. 0\\. Pape)\\n+(?=^Ivana VIII poznaje nje sadržaj\\. Pod dnevom 28 o-$)",
+   "\\1\\n"
+  ],
+  [
+   "(^»pokorimo\\. Dano dne 23 ožujka Uroka XIII \\*,)\\n+(?=^Nakon tuge utješitelj Bog izvoli nadariti Metoda$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^raširenu\\. m\\. ' E)\\n+(?=^Prosliedujući svojim poslanstvom po zemljama$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^njezin Poklisar Metod utemeljio u Slavenima\\.)\\n+(?=^Bolandiste u primjedbama k žitju svetih Cirila$)",
+   "\\1\\n\\n"
+  ],
+  [
+   "(^»Svemogi premilostivi Bože, koji se nas, po bla-)\\n+(?=^»ženim biskupima i ispovjednicima tvojim\\. a našim$)",
+   "\\1\\n"
+  ],
+  [
+   "^- Moravljana - Dolazak u Rim - Smrt i pogreb s\\. Girila:$",
+   "Moravljana - Dolazak u Rim - Smrt i pogreb s. Ćirila."
+  ],
+  [
+   "^bernije u ovoj skrižaljci naznačene\\.$",
+   "bernije u ovoj skrižaljci naznačene. […]"
+  ],
+  [
+   "^Kada je Carica javila želju Kozar4 patrijarhi I-$",
+   "Kada je Carica javila želju Kozarâ patrijarhi I-"
+  ],
+  [
+   "^iz Soluna, koji jeimao brata Metoda, a obojici otac$",
+   "iz Soluna, koji je imao brata Metoda, a obojici otac"
+  ],
+  [
+   "^»Što si toliko duša pogubio, prosipljući tu laž po$",
+   "»Što si toliko dušâ pogubio, prosipljući tu laž po"
+  ],
+  [
+   "^harodu“\\? On mu odgovori: ,Nisam ja tu nauku iznio$",
+   "narodu“? On mu odgovori: ,Nisam ja tu nauku iznio"
+  ],
+  [
+   "^patrijarha Ignjatije, kad bi se za njegova vremena iz$",
+   "patrijarhâ Ignjatije, kad bi se za njegova vremena iz"
+  ],
+  [
+   "^Mmudroznanačkih mudrolija, pojavila kakva jeres, jer$",
+   "mudroznanačkih mudrolija, pojavila kakva jeres, jer"
+  ],
+  [
+   "^8\\. Cirilu; našašća tiela s\\. Klimenta u Kersonu, i o-$",
+   "s. Cirilu; našašća tiela s. Klimenta u Kersonu, i o-"
+  ],
+  [
+   "^staloga apostolskoga truda u Sleven4, što je podnio$",
+   "staloga apostolskoga truda u Slevenâ, što je podnio"
+  ],
+  [
+   "^su scienili da je ono sveto tielo_ pokopano\\. Stadoše$",
+   "su scienili da je ono sveto tielo pokopano. Stadoše"
+  ],
+  [
+   "^njeno blago skriveno; u istinu razlije se otole_mio-$",
+   "njeno blago skriveno; u istinu razlije se otole mio-"
+  ],
+  [
+   "^je kašnje izgladio u' izvrsni jezik, uzam sobom časne$",
+   "je kašnje izgladio u izvrsni jezik, uzam sobom časne"
+  ],
+  [
+   "^gradom po imenu Kijev\\. Cirilo nije mogć tu uteme-$",
+   "gradom po imenu Kijev. Cirilo nije mogô tu uteme-"
+  ],
+  [
+   "^se kašnje Kijevom prozvalo; i dase iz ovoga mjesta$",
+   "se kašnje Kijevom prozvalo; i da se iz ovoga mjesta"
+  ],
+  [
+   "^upravu onih hristjana ostavi Uirilo nekoliko svećenika,$",
+   "upravu onih hristjana ostavi Ćirilo nekoliko svećenika,"
+  ],
+  [
+   "^\\. Pokle se Ćirilo povratio u Carigrad, zatvori se$",
+   "Pokle se Ćirilo povratio u Carigrad, zatvori se"
+  ],
+  [
+   "^rizu, zakaludjeri se, te\\. nastojaše na molitvu i na$",
+   "rizu, zakaludjeri se, te nastojaše na molitvu i na"
+  ],
+  [
+   "^život ostalih naroda\\. \"Potom njih dvojica prevedoše u$",
+   "život ostalih naroda. Potom njih dvojica prevedoše u"
+  ],
+  [
+   "^ljanih, a po koji je došć iiz gornje Talije\\. Onda Car$",
+   "ljanih, a po koji je došô iz gornje Talije. Onda Car"
+  ],
+  [
+   "^godine 862 ili 868 izadjoše iz manastira Polikron-$",
+   "godine 862 ili 863 izadjoše iz manastira Polikron-"
+  ],
+  [
+   "^jer je bio to došć iz Rima jedan od onih grčkih ka-$",
+   "jer je bio to došô iz Rima jedan od onih grčkih ka-"
+  ],
+  [
+   "^pobjegli, a sada ga odonle poslaše da pripovieda svetu \\|$",
+   "pobjegli, a sada ga odonle poslaše da pripovieda svetu"
+  ],
+  [
+   "^poznade ga kralj Bogoris, snjim se razgovarajući o$",
+   "poznade ga kralj Bogoris, s njim se razgovarajući o"
+  ],
+  [
+   "^sta toyiše raširi medju Bugare, i mnozi od ovih što$",
+   "sta toviše raširi medju Bugare, i mnozi od ovih što"
+  ],
+  [
+   "^su se pokrstili, o kojima napominje s\\. Nikola Iu po-$",
+   "su se pokrstili, o kojima napominje s. Nikola I u po-"
+  ],
+  [
+   "^svetih Apostola\\. Neki učćni pisci sciene da su sveti$",
+   "svetih Apostola. Neki učeni pisci sciene da su sveti"
+  ],
+  [
+   "^Bugarima, jer je njihovo poslanstvo išlo na Moravšku,$",
+   "Bugarima, jer je njihovo poslanstvo išlo na Moravsku,"
+  ],
+  [
+   "^869, tojest ' dva godišta pokle su Ciriloi Metod pošli$",
+   "869, tojest dva godišta pokle su Cirilo i Metod pošli"
+  ],
+  [
+   "^ćeni\\. Zaista Moravsko žitje kaže, da oni, krenuvsi put$",
+   "ćeni. Zaista Moravsko žitje kaže, da oni, krenuvši put"
+  ],
+  [
+   "^Moravške, podjoše prie u Bugare, koje pomoću božije$",
+   "Moravske, podjoše prie u Bugare, koje pomoću božije"
+  ],
+  [
+   "^Česko žitje, s\\. Čirilo, isvrsno izučen u grčkoj i latin-$",
+   "Česko žitje, s. Čirilo, izvrsno izučen u grčkoj i latin-"
+  ],
+  [
+   "^vjeru, da je u ime svete i nerazdieljene Trojice _ ušo$",
+   "vjeru, da je u ime svete i nerazdieljene Trojice ušo"
+  ],
+  [
+   "^pristanka gradove, selai varoše; obavljajući svude ra-$",
+   "pristanka gradove, sela i varoše; obavljajući svude ra-"
+  ],
+  [
+   "^svetoj želji\\. Onda kralja i narod umiše vođama sve-$",
+   "svetoj želji. Onda kralja i narod umiše vodama sve-"
+  ],
+  [
+   "^kralja na dar\\. Novim pokrštenjacima prikazivahu i$",
+   "kralja na dar. Novim pokrštenjacima prikazivahu"
+  ],
+  [
+   "^i tumačahu sveti Apostoli velim ibudnim nastojanjem$",
+   "i tumačahu sveti Apostoli velim i budnim nastojanjem"
+  ],
+  [
+   "^sveto Pismo staroga i novoga Zavjeta i ine knjige, -$",
+   "sveto Pismo staroga i novoga Zavjeta i ine knjige,"
+  ],
+  [
+   "^koje su preveli iz grčkoga i latmskoga u Slavenski$",
+   "koje su preveli iz grčkoga i latinskoga u Slavenski"
+  ],
+  [
+   "^svetu Liturgiju i inu božiju slušbu; i kušnja je njima$",
+   "svetu Liturgiju i inu božiju službu; i kušnja je njima"
+  ],
+  [
+   "^Nemački svećenici, pridošli is Solnogracke mitro-$",
+   "Nemački svećenici, pridošli iz Solnogracke mitro-"
+  ],
+  [
+   "^uveden u svetu Liturgiju\\. Njihovu: su zlovolju podja-$",
+   "uveden u svetu Liturgiju. Njihovu su zlovolju podja-"
+  ],
+  [
+   "^venski\\. Veliki Papa Nikola\\. I, dočuvši s jedne strane$",
+   "venski. Veliki Papa Nikola I, dočuvši s jedne strane"
+  ],
+  [
+   "^867\\. Kada oni dakle u slavni grad prispiju_ koncem$",
+   "867. Kada oni dakle u slavni grad prispiju koncem"
+  ],
+  [
+   "^na stolici s\\. Petra zasjednuta S\\. 0\\. Papu Hadrijana II\\.$",
+   "na stolici s. Petra zasjednuta S. 0. Papu Hadrijana II,"
+  ],
+  [
+   "^započe svemoguća desnica Božija djelovali velika ču-$",
+   "započe svemoguća desnica Božija djelovati velika ču-"
+  ],
+  [
+   "^Liturgiji; zato Papa Hadrijan _1II i ostali svećenici,$",
+   "Liturgiji; zato Papa Hadrijan II i ostali svećenici,"
+  ],
+  [
+   "^dva brata, što su to učinila: protiva propisima svetih$",
+   "dva brata, što su to učinila protiva propisima svetih"
+  ],
+  [
+   "^jezici; i opazivši koliko su oni ovim li&kom duša spa-$",
+   "jezici; i opazivši koliko su oni ovim liekom dušâ spa-"
+  ],
+  [
+   "^sili, ni najmanje ne sumnjahu, da _su te po Božijem$",
+   "sili, ni najmanje ne sumnjahu, da su to po Božijem"
+  ],
+  [
+   "^su vršili nauku veloga Naučitelja narod&, s\\. Pavla u$",
+   "su vršili nauku veloga Naučitelja narodâ, s. Pavla u"
+  ],
+  [
+   "^bere“; i ako su se udivii zhamenju, Bogom danu$",
+   "bere“; i ako su se udivili znamenju, Bogom danu"
+  ],
+  [
+   "^viedanjem i hvaljenjeh Boga u sve jezike\\. Nu, od-$",
+   "viedanjem i hvaljenjem Boga u sve jezike. Nu, od-"
+  ],
+  [
+   "^\\.lom veliča Gospoda, ni njima ne može biti zabra-$",
+   "lom veliča Gospoda, ni njima ne može biti zabra-"
+  ],
+  [
+   "^Jih, oslanjajući se na žitja, Moravsko, Bugarsko i Pa-$",
+   "jih, oslanjajući se na žitja, Moravsko, Bugarsko i Pa-"
+  ],
+  [
+   "^debite resonant, iure laudamus“\\. ' On ovako ra zloži:$",
+   "debite resonant, iure laudamus“. ' On ovako razloži:"
+  ],
+  [
+   "^ako Papa Ivan VIII ynaznačuje Metoda biskupskim naslo-$",
+   "ako Papa Ivan VIII naznačuje Metoda biskupskim naslo-"
+  ],
+  [
+   "^»mudroslovom“ glede slova Slavenske bukvice,: koju$",
+   "»mudroslovom“ glede slovâ Slavenske bukvice, koju"
+  ],
+  [
+   "^to ne isključuje\\. da je kašnje biskupom posvećen\\. Nu$",
+   "to ne isključuje, da je kašnje biskupom posvećen. Nu"
+  ],
+  [
+   "^i Asemani i ostali ti pisci imadđijahu i imaju u ru-$",
+   "i Asemani i ostali ti pisci imadijahu i imaju u ru-"
+  ],
+  [
+   "^ik bolje Rimsko, ,da Papa Hadrijan II, skupa sa sve-$",
+   "ili bolje Rimsko, ,da Papa Hadrijan II, skupa sa sve-"
+  ],
+  [
+   "^u Rimskoj Crkvi\\. kako svjedoči Mukoslovnik rimski, u$",
+   "u Rimskoj Crkvi, kako svjedoči Mukoslovnik rimski, u"
+  ],
+  [
+   "^predaja Ćrkve Rimske, da je Cirilo bio biskup; jer$",
+   "predaja Crkve Rimske, da je Cirilo bio biskup; jer"
+  ],
+  [
+   "^u Antologiju Rusinskom, Asemanom navedenu\\. štije$",
+   "u Antologiju Rusinskom, Asemanom navedenu, štije"
+  ],
+  [
+   "^se dne 14 veljače: ,Prepodobni Otac naš Cirilo_bi-$",
+   "se dne 14 veljače: ,Prepodobni Otac naš Cirilo bi-"
+  ],
+  [
+   "^skup, Apostol Moravski, Slavenski i Bugarski, kojije$",
+   "skup, Apostol Moravski, Slavenski i Bugarski, koji je"
+  ],
+  [
+   "^Cirila_mudroslova, Apostola slavenskoga i obrjetelja$",
+   "Cirila mudroslova, Apostola slavenskoga i obrjetelja"
+  ],
+  [
+   "^slavenskih slova\\.“ ' U rukopisnom Proslovu, XIII: ili$",
+   "slavenskih slova.“ ' U rukopisnom Proslovu, XIII ili"
+  ],
+  [
+   "^početkom XIV\\* vieka kako se scieni u Srbiji pisanu, pod$",
+   "početkom XIV vieka kako se scieni u Srbiji pisanu, pod"
+  ],
+  [
+   "^Metoda brata njegova, Naučitelja Slavenskoga naroda\\.“ \\*$",
+   "Metoda brata njegova, Naučiteljâ Slavenskoga naroda.“ *"
+  ],
+  [
+   "^na Hristovu vjeru Moravsku i Česku\\.“! To potvrdjuje$",
+   "na Hristovu vjeru Moravsku i Česku.“ To potvrdjuje"
+  ],
+  [
+   "^Nu svemu dokazivanju Čirilova biskupstva dodaju$",
+   "Nu svemu dokazivanju Ćirilova biskupstva dodaju"
+  ],
+  [
+   "^onoga naroda\\. Na prvoj slici, kada je Ćirilo_ primio$",
+   "onoga naroda. Na prvoj slici, kada je Ćirilo primio"
+  ],
+  [
+   "^a đa sć nebi posumnjalo o njegovoj osobi, uzanj na-$",
+   "a da se nebi posumnjalo o njegovoj osobi, uzanj na-"
+  ],
+  [
+   "^pis, okomično ragredjenim slovima, kaže da je ono$",
+   "pis, okomično razredjenim slovima, kaže da je ono"
+  ],
+  [
+   "^»Oytillus;“ kada pak on Rastića krsti, ona ista osoba$",
+   "»Cyrillus;“ kada pak on Rastića krsti, ona ista osoba"
+  ],
+  [
+   "^ožfištččna imenom ,Lyrillus\\.“ ima na sebi povrh sta-$",
+   "označena imenom ,Cyrillus.“ ima na sebi povrh sta-"
+  ],
+  [
+   "^riiske planite, palij, obilježje kojim su se odlikovali$",
+   "rinske planite, palij, obilježje kojim su se odlikovali"
+  ],
+  [
+   "^stitio S\\. O\\. Papa i Nadbiskupi\\. Ovako spomenik po-$",
+   "samo S. O. Papa i Nadbiskupi. Ovako spomenik po-"
+  ],
+  [
+   "^tvrđjiuje povjesnicu, te na onoj slici Cirilo glavom$",
+   "tvrdjuje povjesnicu, te na onoj slici Cirilo glavom"
+  ],
+  [
+   "^Badrijanu II zajedno s bratom Metodom, kako kaže$",
+   "Hadrijanu II zajedno s bratom Metodom, kako kaže"
+  ],
+  [
+   "^»đio zemlju, koji si bitja pozvao iz nebiti da budu,$",
+   "»dio zemlju, koji si bitja pozvao iz nebiti da budu,"
+  ],
+  [
+   "^skoji slušaš svedjer, ko tvoju volju vrši, ko te se$",
+   "»koji slušaš svedjer, ko tvoju volju vrši, ko te se"
+  ],
+  [
+   "^»Boji i tvoje zapoviedi ispunjuje, ti, ej! prikloni uho:$",
+   "»boji i tvoje zapoviedi ispunjuje, ti, ej! prikloni uho"
+  ],
+  [
+   "^»itiolehju mojemu, i spasi stado i viernike, kojima si$",
+   "»molenju mojemu, i spasi stado i viernike, kojima si"
+  ],
+  [
+   "^»Spasi ga ti od zlobne nevjere i od poganske gnu-$",
+   "»spasi ga ti od zlobne nevjere i od poganske gnu-"
+  ],
+  [
+   "^»urinoži Crkvu tvoju, okupivši svih u jedinstvo duha,$",
+   "»umnoži Crkvu tvoju, okupivši svih u jedinstvo duha,"
+  ],
+  [
+   "^»udahnuvši u njihova srca rieč moći tvoje; jer\\.je tvoj$",
+   "»udahnuvši u njihova srca rieč moći tvoje; jer je tvoj"
+  ],
+  [
+   "^»dar Gospode, što si primio u broj vjestnika Van-$",
+   "»dar Gospode, što si primio u broj vjestnikâ Van-"
+  ],
+  [
+   "^“gjelja Hrista tvoga nas nedostojne, neka bi se$",
+   "»gjelja Hrista tvoga nas nedostojne, neka bi se"
+  ],
+  [
+   "^«bavili milostivim djelima, i djelovali što je tebi ugo-$",
+   "»bavili milostivim djelima, i djelovali što je tebi ugo-"
+  ],
+  [
+   "^»Svi hvale i slave ime tvoje, Oiče, Sine i Sveti Duše\\.“$",
+   "»svi hvale i slave ime tvoje, Otče, Sine i Sveti Duše.“"
+  ],
+  [
+   "^»stoji izbaviti nas, da nas vrazi naši ne ugrabe, i\\.$",
+   "»stoji izbaviti nas, da nas vrazi naši ne ugrabe, i"
+  ],
+  [
+   "^869 \"\\.$",
+   "869."
+  ],
+  [
+   "^tilo u mramornoj raki zatvoreno prenesu, pjevajući$",
+   "tielo u mramornoj raki zatvoreno prenesu, pjevajući"
+  ],
+  [
+   "^čkomu sprovodu, \\$\\. 0\\. Papa, Hadrijan M, po običaju$",
+   "čkomu sprovodu, S. O. Papa, Hadrijan II, po običaju"
+  ],
+  [
+   "^istinitu_ pripoviest Rimskoga Žitja i postavlja ga van$",
+   "istinitu pripoviest Rimskoga Žitja i postavlja ga van"
+  ],
+  [
+   "^Skrblju 0\\. Josipa Mulloolya_ sl usp\\. Prvara$",
+   "Skrblju 0. Josipa Mulloolya sl. usp. Prvara"
+  ],
+  [
+   "^slovjem\\. komu je bio članom pisac ovih uspomena,$",
+   "slovjem, komu je bio članom pisac ovih uspomena,"
+  ],
+  [
+   "^skoga\\. Car Mihajlo sjedi odjeven carskim plaštom; ,$",
+   "skoga. Car Mihajlo sjedi odjeven carskim plaštom;"
+  ],
+  [
+   "^krštenju vas go u vodi; a Cirilo je obučen kasulom ili$",
+   "krštenju vas gô u vodi; a Cirilo je obučen kasulom ili"
+  ],
+  [
+   "^biskupskom strukom ili palijem, koja mu sramena$",
+   "biskupskom strukom ili palijem, koja mu s ramena"
+  ],
+  [
+   "^Zine strane i slike\\. Medju ovima se nahodi jedna,$",
+   "zine strane i slike. Medju ovima se nahodi jedna,"
+  ],
+  [
+   "^koje je godine umri, a s\\. Cirilo se prestavi g\\. 869,$",
+   "koje je godine umrô, a s. Cirilo se prestavi g. 869,"
+  ],
+  [
+   "^Života s\\. Lava IV, dosljedno se mora sa sl\\. De Ros-$",
+   "života s. Lava IV, dosljedno se mora sa sl. De Ros-"
+  ],
+  [
+   "^bludnju, što pripisuje Nikoli 1\\. a ne Hadrijanu II, da$",
+   "bludnju, što pripisuje Nikoli I. a ne Hadrijanu II, da"
+  ],
+  [
+   "^A _VATICANO FERTR PP\\. NICOLAO IMNIS DIVINIS$",
+   "A VATICANO FERTR PP. NICOLAO IMNIS DIVINIS"
+  ],
+  [
+   "^jana I, koji je za njim neposredno nasliedovao\\. Rim-$",
+   "jana II, koji je za njim neposredno nasliedovao. Rim-"
+  ],
+  [
+   "^colao primo Pontifice Romano translatum in Feclesiam,$",
+   "colao primo Pontifice Romano translatum in Ecclesiam,"
+  ],
+  [
+   "^ničara, o Kostantinu Mudroslovu ,sub Hadriano Tuniore$",
+   "ničara, o Kostantinu Mudroslovu ,sub Hadriano Iuniore"
+  ],
+  [
+   "^s\\. Klimenta protegne se i na premještaj: tiela s\\. Ci-$",
+   "s. Klimenta protegne se i na premještaj tiela s. Ci-"
+  ],
+  [
+   "^rila, koji je umr6 malo potle nego je došo u Rim,$",
+   "rila, koji je umrô malo potle nego je došô u Rim,"
+  ],
+  [
+   "^S, Metod izabran Poklisarom ,a latere“ k Slavenima povraća se u Moravsku -$",
+   "S. Metod izabran Poklisarom ,a latere“ k Slavenima povraća se u Moravsku -"
+  ],
+  [
+   "^Suprotivštine \\| patnje pretrpljene - Osvadjen, opet se povraća u Rim na$",
+   "Suprotivštine i patnje pretrpljene - Osvadjen, opet se povraća u Rim na"
+  ],
+  [
+   "^poziv Ivana VII - Pripoznat je zdravim \\| katoličkim njegov nauk - Odobrena$",
+   "poziv Ivana VIII - Pripoznat je zdravim i katoličkim njegov nauk - Odobrena"
+  ],
+  [
+   "^Ako je Metod sjedne strane vele žalostan i bie-$",
+   "Ako je Metod s jedne strane vele žalostan i bie-"
+  ],
+  [
+   "^službe, s druge strane se tješio uhvanjem da je steko$",
+   "službe, s druge strane se tješio uhvanjem da je stekô"
+  ],
+  [
+   "^toda\\. Hadrijan II željase zadovoljiti Koceljevoj žudnji$",
+   "toda. Hadrijan II željaše zadovoljiti Koceljevoj žudnji"
+  ],
+  [
+   "^radi\\. nego za cieli Slavenski rod\\. kao učitelja poslana$",
+   "radi, nego za cieli Slavenski rod, kao učitelja poslana"
+  ],
+  [
+   "^»Vašega radi spasenja, kako je Gospod uzbudio srca$",
+   "»vašega radi spasenja, kako je Gospod uzbudio srca"
+  ],
+  [
+   "^»Vaša da ga potražite, i pokazao vam da je njemu$",
+   "»vaša da ga potražite, i pokazao vam da je njemu"
+  ],
+  [
+   "^»Služiti ne samo vjerom, nego i dobrim djelima\\. Vjera$",
+   "»služiti ne samo vjerom, nego i dobrim djelima. Vjera"
+  ],
+  [
+   "^»Sciene da Boga poznaju, a od njega se svojim dje-$",
+   "»sciene da Boga poznaju, a od njega se svojim dje-"
+  ],
+  [
+   "^»Zaprosiste naučitelja, nego i u bogoljubnoga Cara$",
+   "»zaprosiste naučitelja, nego i u bogoljubnoga Cara"
+  ],
+  [
+   "^»nisu protiva zakonima učinili, nego su došli knama,$",
+   "»nisu protiva zakonima učinili, nego su došli k nama,"
+  ],
+  [
+   "^»Kkatoličkoga i izvrsna uma muža, pokle smo ga po-$",
+   "»katoličkoga i izvrsna uma muža, pokle smo ga po-"
+  ],
+  [
+   "^»svetili, zajedno snjegovim učenicima, koje smo$",
+   "»svetili, zajedno s njegovim učenicima, koje smo"
+  ],
+  [
+   "^»skupa naime sLiturgijom svete mise i krštenjem\\.$",
+   "»skupa naime s Liturgijom svete mise i krštenjem."
+  ],
+  [
+   "^»tako ako koji drugi bude mogo dostojno i pravo-$",
+   "»tako ako koji drugi bude mogô dostojno i pravo-"
+  ],
+  [
+   "^»Vjerno učiti i tumačiti, to će biti sveta stvar, ugo-$",
+   "»vjerno učiti i tumačiti, to će biti sveta stvar, ugo-"
+  ],
+  [
+   "^»Običaj imate držati, da se na Misi prie proštije Pi-$",
+   "»običaj imate držati, da se na Misi prie proštije Pi-"
+  ],
+  [
+   "^Kada je onamo stigo, po nauku Apostola Pavla$",
+   "Kada je onamo stigô, po nauku Apostola Pavla"
+  ],
+  [
+   "^revnošću preuzme svoje poslanstvo, \\.sjajući kao svieća$",
+   "revnošću preuzme svoje poslanstvo, sjajući kao svieća"
+  ],
+  [
+   "^Hristova Vandjelja, nego je svoju skrb obraćao i na$",
+   "Hristova Vangjelja, nego je svoju skrb obraćao i na"
+  ],
+  [
+   "^zamke, što su djavolski sinovi napinjali, da \\. njemu$",
+   "zamke, što su djavolski sinovi napinjali, da njemu"
+  ],
+  [
+   "^\\. sinovac, željan gospostva, s nekim zlikovcima u dogo-$",
+   "sinovac, željan gospostva, s nekim zlikovcima u dogo-"
+  ],
+  [
+   "^da ga otruje, ali Bog ne dopusti damu čemerna časa$",
+   "da ga otruje, ali Bog ne dopusti da mu čemerna časa"
+  ],
+  [
+   "^ako mu pomogne do gospostva u Moravskoj\\. -Rasti-$",
+   "ako mu pomogne do gospostva u Moravskoj. Rasti-"
+  ],
+  [
+   "^slav gledaše da uhiti nevjernoga sinovca, i da: ga$",
+   "slav gledaše da uhiti nevjernoga sinovca, i da ga"
+  ],
+  [
+   "^- _rukt dopane, te ga predade Karlomanu, a ovi ga u$",
+   "rukû dopane, te ga predade Karlomanu, a ovi ga u"
+  ],
+  [
+   "^timenicu postavi i osliepi\\. Svetopluk se pope na kra-$",
+   "tamnicu postavi i osliepi. Svetopluk se pope na kra-"
+  ],
+  [
+   "^ljevstvo g\\. 870, te sonima koji su mu pomogli u$",
+   "ljevstvo g. 870, te s onima koji su mu pomogli u"
+  ],
+  [
+   "^ruke; pjevajući: Pohodio si, Gospode, zemlju našu, 1$",
+   "ruke; pjevajući: Pohodio si, Gospode, zemlju našu, i"
+  ],
+  [
+   "^ispunio nju veselja, povrativši nam pastira duš&$",
+   "ispunio nju veselja, povrativši nam pastira dušâ"
+  ],
+  [
+   "^naših\\. ' :$",
+   "naših."
+  ],
+  [
+   "^pastirskom pomnjom s\\. Virgilija, takodjer Solnograo-$",
+   "pastirskom pomnjom s. Virgilija, takodjer Solnograc-"
+  ],
+  [
+   "^stiže u one strane s\\. Metod\\. ' \\.$",
+   "stiže u one strane s. Metod."
+  ],
+  [
+   "^na svoj sud, nakom snjim zasjednu kao sudije, Him-$",
+   "na svoj sud, na kom s njim zasjednu kao sudije, Him-"
+  ],
+  [
+   "^kojoj erkovni zakon jedino pridržava sud u onom$",
+   "kojoj crkovni zakon jedino pridržava sud u onom"
+  ],
+  [
+   "^poslu\\. -Ali oni biskupi, ne osvraćajući se na Metodom$",
+   "poslu. Ali oni biskupi, ne osvraćajući se na Metodom"
+  ],
+  [
+   "^dvie godine i po, a nije mogo naći, kako bi S\\. 0\\.$",
+   "dvie godine i po, a nije mogô naći, kako bi S. 0."
+  ],
+  [
+   "^»li znaš, slavni Kralju, \\(ovako piše Ivan VIII\\) da$",
+   "»Ti znaš, slavni Kralju, (ovako piše Ivan VIII) da"
+  ],
+  [
+   "^»ako joj i jest nju za nekoliko vremena nemili rat i -$",
+   "»ako joj i jest nju za nekoliko vremena nemili rat i"
+  ],
+  [
+   "^»povratio, morala su se snjim povratiti i ona prava,$",
+   "»povratio, morala su se s njim povratiti i ona prava,"
+  ],
+  [
+   "^»koja je samosilni gnjiev komu ugrabio\\. Ovo je reko$",
+   "»koja je samosilni gnjiev komu ugrabio. Ovo je rekô"
+  ],
+  [
+   "^»0 iscieljenju bračne pogodbe: kada su uklonjena zla$",
+   "»o iscieljenju bračne pogodbe: kada su uklonjena zla"
+  ],
+  [
+   "^»0 broju godišta, neka znade kralj Ljudevit, da je$",
+   "»o broju godišta, neka znade kralj Ljudevit, da je"
+  ],
+  [
+   "^»Koji su iste vjere\\. Ali gdje se umieša poganski i$",
+   "»koji su iste vjere. Ali gdje se umieša poganski i"
+  ],
+  [
+   "^»nevjernički gnjiev, tu prošlo koliko mu drago\\. vre-$",
+   "»nevjernički gnjiev, tu prošlo koliko mu drago vre-"
+  ],
+  [
+   "^»mena, neškodi crkovnomu pravu\\. — Reći ćes dakle$",
+   "»mena, neškodi crkovnomu pravu. — Reći ćeš dakle"
+  ],
+  [
+   "^»Za godinu i pć na svoja prava povraćen, neka se pri-$",
+   "»za godinu i pô na svoja prava povraćen, neka se pri-"
+  ],
+  [
+   "^»htjeđu na sudu stati protiva biskupu našemu Metodu,$",
+   "»htjedu na sudu stati protiva biskupu našemu Metodu,"
+  ],
+  [
+   "^»poslanicama i vjestnicima prituživaše Apostolskoj -$",
+   "»poslanicama i vjestnicima prituživaše Apostolskoj"
+  ],
+  [
+   "^»bez Apostolske Stolice\\. Jasam dakle zato poslan, da$",
+   "»bez Apostolske Stolice. Ja sam dakle zato poslan, da"
+  ],
+  [
+   "^»Se, i pred Stolicom Apostolskom neka obe strane$",
+   "»se, i pred Stolicom Apostolskom neka obe strane"
+  ],
+  [
+   "^»bpudu saslušane i sudjene\\. Navlastito pokle je par-$",
+   "»budu saslušane i sudjene. Navlastito pokle je par-"
+  ],
+  [
+   "^» oblasti, odašiljaju stranke pred onu stolicu gdje je viša$",
+   "»oblasti, odašiljaju stranke pred onu stolicu gdje je viša"
+  ],
+  [
+   "^»Vlast\\. Ne primaj nikakve prigode izgovora, koja bi tebi$",
+   "»vlast. Ne primaj nikakve prigode izgovora, koja bi tebi"
+  ],
+  [
+   "^vili bratu našemu Metodu priečila poći k Svetopluku,$",
+   "»ili bratu našemu Metodu priečila poći k Svetopluku,"
+  ],
+  [
+   "^»svoga bližnjega\\.\\.\\. \\.“\\. \\| \\|$",
+   "»svoga bližnjega....“."
+  ],
+  [
+   "^»Scienimo, da bi se potok suzi hotio\\. Koga bo, da ne$",
+   "»scienimo, da bi se potok suzi hotio. Koga bo, da ne"
+  ],
+  [
+   "^»rečemo biskupa ili svjetovnjaka\\. nego koga samo-$",
+   "»rečemo biskupa ili svjetovnjaka, nego koga samo-"
+  ],
+  [
+   "^»Silnika okrutnost ili zviersku nemilost nije nadašla$",
+   "»silnika okrutnost ili zviersku nemilost nije nadašla"
+  ],
+  [
+   "^»došo, da si ga pred biskupski zbor dovukć, i tute$",
+   "»došo, da si ga pred biskupski zbor dovukô, i tute"
+  ],
+  [
+   "^»Konjskim bičem htio biti, da ga ostali nisu zaštitili!$",
+   "»konjskim bičem htio biti, da ga ostali nisu zaštitili!"
+  ],
+  [
+   "^»ćemo sada to više pretresati, dane budemo prisiljeni$",
+   "»ćemo sada to više pretresati, da ne budemo prisiljeni"
+  ],
+  [
+   "^»Ss ovim Pavlom poštovanim biskupom, ili sa samim$",
+   "»s ovim Pavlom poštovanim biskupom, ili sa samim"
+  ],
+  [
+   "^»Svojim bratom Metodom nadbiskupom, poklisarstvom$",
+   "»svojim bratom Metodom nadbiskupom, poklisarstvom"
+  ],
+  [
+   "^»Si više samosilno nego zakonito, ne scieneći ga do-$",
+   "»si više samosilno nego zakonito, ne scieneći ga do-"
+  ],
+  [
+   "^»Sstojnim ni zbora svećenika onih, koji se uza te na-$",
+   "»stojnim ni zbora svećenika onih, koji se uza te na-"
+  ],
+  [
+   "^»svete \\(rimske\\) stolice; nego stvojim pristašama i$",
+   "»svete (rimske) stolice; nego s tvojim pristašama i"
+  ],
+  [
+   "^»drugovima izreko si protiva njemu nekakvu osudu,$",
+   "»drugovima izrekô si protiva njemu nekakvu osudu,"
+  ],
+  [
+   "^»l obustavivši njega od božije službe, zatvorio si ga$",
+   "»i obustavivši njega od božije službe, zatvorio si ga"
+  ],
+  [
+   "^»Yjekom, svetomu Petru vlastito privrženim, da vladaš$",
+   "»vjekom, svetomu Petru vlastito privrženim, da vladaš"
+  ],
+  [
+   "^»Vierno naviestio, tebi brat i u biskupstvu drug, da-$",
+   "»vierno naviestio, tebi brat i u biskupstvu drug, da-"
+  ],
+  [
+   "^»njem u Rimu upitan, lažući si reko, da ga ne po-$",
+   "»njem u Rimu upitan, lažući si rekô, da ga ne po-"
+  ],
+  [
+   "^»Znaješ, dočim si ti glavom bio poticatelj, nagovaratelj,$",
+   "»znaješ, dočim si ti glavom bio poticatelj, nagovaratelj,"
+  ],
+  [
+   "^»Kako u Rim dodji da račun dadeš\\. Inače, nakon$",
+   "»kako u Rim dodji da račun dadeš. Inače, nakon"
+  ],
+  [
+   "^Slavenskomu rodu, da napreduje u obraćavanju i 0-$",
+   "Slavenskomu rodu, da napreduje u obraćavanju i o-"
+  ],
+  [
+   "^kazni, od kojih ga lako nebi odriešil\\. Ali je Bog$",
+   "kazni, od kojih ga lako nebi odriešili. Ali je Bog"
+  ],
+  [
+   "^Ivan, VIIL, brižljiv za pravom Apostolske stolice nad$",
+   "Ivan VIII, brižljiv za pravom Apostolske stolice nad"
+  ],
+  [
+   "^»stolsekom Stolicom za one narode, slobodno obavljati$",
+   "»stolskom Stolicom za one narode, slobodno obavljati"
+  ],
+  [
+   "^bez izgovora rata ili vražđe, povratiti Metoda slobo-$",
+   "bez izgovora rata ili vražde, povratiti Metoda slobo-"
+  ],
+  [
+   "^neprijateljima protiva njemu: naredi zato da budu\\.$",
+   "neprijateljima protiva njemu: naredi zato da budu"
+  ],
+  [
+   "^»Ivan biskup, sluga slug\\? Božijih Prepoštovanomu$",
+   "»Ivan biskup, sluga slug' Božijih Prepoštovanomu"
+  ],
+  [
+   "^simao pripoviedanjem tvoje nauke učiti i spasavati puk$",
+   "»imao pripoviedanjem tvoje nauke učiti i spasavati puk"
+  ],
+  [
+   "^»svedjer_pripovieda; nego da isti puk u bludnju za-$",
+   "»svedjer pripovieda; nego da isti puk u bludnju za-"
+  ],
+  [
+   "^»Zzabranismo da u onom jeziku ne služiš svetu misu,$",
+   "»zabranismo da u onom jeziku ne služiš svetu misu,"
+  ],
+  [
+   "^Ono isto vrieme Knjaz Svetopluk bijaše poslo$",
+   "Ono isto vrieme Knjaz Svetopluk bijaše poslô"
+  ],
+  [
+   "^»Ivan biskup, slugajslug' Božijih Svetopluku Mo-$",
+   "»Ivan biskup, sluga slug' Božijih Svetopluku Mo-"
+  ],
+  [
+   "^»0o vjeri, o kojoj smo doznali po izvještaju vašega$",
+   "»o vjeri, o kojoj smo doznali po izvještaju vašega"
+  ],
+  [
+   "^»Vice naučila, te drži i do konca će vieka držati; i$",
+   "»vice naučila, te drži i do konca će vieka držati; i"
+  ],
+  [
+   "^»pripoviedanja sjeme sije; i kako znate da su vasiz$",
+   "»pripoviedanja sjeme sije; i kako znate da su vas iz"
+  ],
+  [
+   "^»Ostajući i održeći se u predaji Apostolske Stolice\\.$",
+   "»ostajući i održeći se u predaji Apostolske Stolice."
+  ],
+  [
+   "^»Što smo pak čuli da Metod\\.vaš nadbiskup, preša-$",
+   "»Što smo pak čuli da Metod vaš nadbiskup, preša-"
+  ],
+  [
+   "^»Je začudilo\\. Stoga pače pisasmo njemu, da osta-$",
+   "»je začudilo. Stoga pače pisasmo njemu, da osta-"
+  ],
+  [
+   "^»Vivši svaki poso, gleda do nas da dodje, kako bi-$",
+   "»vivši svaki poso, gleda do nas da dodje, kako bi-"
+  ],
+  [
+   "^»Smo iz njegovih ustiju čuli, jeda li drži i vjeruje$",
+   "»smo iz njegovih ustiju čuli, jeda li drži i vjeruje"
+  ],
+  [
+   "^»Ka XII“\\.$",
+   "»ka XII“."
+  ],
+  [
+   "^Po sličnim “spletkama Solnograckoga svećeništva$",
+   "Po sličnim spletkama Solnograckoga svećeništva"
+  ],
+  [
+   "^sjedne a photijanaca s druge, Mutimir ili Mučimir,$",
+   "s jedne a photijanaca s druge, Mutimir ili Mučimir,"
+  ],
+  [
+   "^1, polazeći iz Moravske prodjoše preko Panonije, gdje$",
+   "I, polazeći iz Moravske prodjoše preko Panonije, gdje"
+  ],
+  [
+   "^neke u vjeri potvrdiše, neke na svetu vjeru obratiše \"\\.$",
+   "neke u vjeri potvrdiše, neke na svetu vjeru obratiše."
+  ],
+  [
+   "^»Zločine Bogu mrske“, Savjetovaše ga zato, da se$",
+   "»zločine Bogu mrske“, Savjetovaše ga zato, da se"
+  ],
+  [
+   "^Apostolskoga, na koji je prisego kada ga je bisku-$",
+   "Apostolskoga, na koji je prisegô kada ga je bisku-"
+  ],
+  [
+   "^nim zborom potvrdio, neka u narodima koje su 0-$",
+   "nim zborom potvrdio, neka u narodima koje su o-"
+  ],
+  [
+   "^nauka, nego 1 novoga obreda, kao da ga je on uveo na$",
+   "nauka, nego i novoga obreda, kao da ga je on uveo na"
+  ],
+  [
+   "^9\\. Metod pohvaljen Ivanom VIII povraća se u Moravsku - Obrati na Hristovu$",
+   "S. Metod pohvaljen Ivanom VIII povraća se u Moravsku - Obrati na Hristovu"
+  ],
+  [
+   "^vjeru Česki narod \\+ Naviesti s\\. Vangjelje mnogim Slavenskim plemenima i$",
+   "vjeru Česki narod - Naviesti s. Vangjelje mnogim Slavenskim plemenima i"
+  ],
+  [
+   "^»Dajemo na znanje nastojanju tvojemu, kako došavsi$",
+   "»Dajemo na znanje nastojanju tvojemu, kako došavši"
+  ],
+  [
+   "^»misinom, upoznasmo iskrenost odanosti tvoje iželju$",
+   "»misinom, upoznasmo iskrenost odanosti tvoje i želju"
+  ],
+  [
+   "^»skoga reda Poglavicu i njegova Namjesnika;i pod-$",
+   "»skoga reda Poglavicu i njegova Namjesnika; i pod-"
+  ],
+  [
+   "^vljubavi grlimo; i sa svim viernim tvojim u krilo o-$",
+   "»ljubavi grlimo; i sa svim viernim tvojim u krilo o-"
+  ],
+  [
+   "^»Činstva svoga kao Gospodnje ovce nama povjerene$",
+   "»činstva svoga kao Gospodnje ovce nama povjerene"
+  ],
+  [
+   "^»l nastojimo neprestanim svojim molitvama tebe Go-$",
+   "»i nastojimo neprestanim svojim molitvama tebe Go-"
+  ],
+  [
+   "^»poštola mogo ti i na ovom svietu suprotivštinu svaku$",
+   "»poštola mogô ti i na ovom svietu suprotivštinu svaku"
+  ],
+  [
+   "^»sveti Oci na šest sveselenskih svetih Sabora, po 0-$",
+   "»sveti Oci na šest sveselenskih svetih Sabora, po o-"
+  ],
+  [
+   "^»Vovierna i prospješna, vama njega na trag poslasmo$",
+   "»vovierna i prospješna, vama njega na trag poslasmo"
+  ],
+  [
+   "^»Mite; jerbo zapoviedju svoje apostolske oblasti po-$",
+   "»mite; jerbo zapoviedju svoje apostolske oblasti po-"
+  ],
+  [
+   "^»Vismo pomoću Boga, na vieke tvrdo da ostane;$",
+   "»vismo pomoću Boga, na vieke tvrdo da ostane;"
+  ],
+  [
+   "^»Svih božijih Crkava ustanovljeni i utvrdjeni ostaju,$",
+   "»svih božijih Crkava ustanovljeni i utvrdjeni ostaju,"
+  ],
+  [
+   "^»Svomu nadbiskupu poslušan, kako to sveti crkovni$",
+   "»svomu nadbiskupu poslušan, kako to sveti crkovni"
+  ],
+  [
+   "^»dvama biskupima po nam posvećenim, bude mogo$",
+   "»dvama biskupima po nam posvećenim, bude mogô"
+  ],
+  [
+   "^»gova znanja da ne djeluju\\. Da ako se uzdrznu, 0-$",
+   "»gova znanja da ne djeluju. Da ako se uzdrznu, o-"
+  ],
+  [
+   "^vili raskol, i po prvoj se i drugoj opomeni ne po-$",
+   "»ili raskol, i po prvoj se i drugoj opomeni ne po-"
+  ],
+  [
+   "^»Zik neka spovieda, da je Gospod naš Isus$",
+   "»zik neka spovieda, da je Gospod naš Isus"
+  ],
+  [
+   "^»u prvoj poslanici Kgrintijancima krepko i očito nas$",
+   "»u prvoj poslanici Korintijancima krepko i očito nas"
+  ],
+  [
+   "^»misa pjevana\\. Dano mjeseca lipnja, Uroka XIII“:$",
+   "»misa pjevana. Dano mjeseca lipnja, Uroka XIII“."
+  ],
+  [
+   "^kovnjak\\. i pokle se u Moravsku povrati zadade njemu$",
+   "kovnjak, i pokle se u Moravsku povrati zadade njemu"
+  ],
+  [
+   "^jade i žalosti, koje u raznim prilikama i zgodoma 0-$",
+   "jade i žalosti, koje u raznim prilikama i zgodoma o-"
+  ],
+  [
+   "^Ivana VIII poznaje nje sadržaj\\. Pod dnevom 28 o-$",
+   "Ivana VIII poznaje nje sadržaj. Pod dnevom 23 o-"
+  ],
+  [
+   "^slanicu\\. \\?$",
+   "slanicu."
+  ],
+  [
+   "^»Skrbi, koje pokazuješ u dobivanju duša viernih Go-$",
+   "»skrbi, koje pokazuješ u dobivanju duša viernih Go-"
+  ],
+  [
+   "^»spodu Bogu našemu i videći da siti hrabri štovalac$",
+   "»spodu Bogu našemu i videći da si ti hrabri štovalac"
+  ],
+  [
+   "^»Slanici doznali razne slučaje i zgode tvoje, odovle$",
+   "»slanici doznali razne slučaje i zgode tvoje, odovle"
+  ],
+  [
+   "^»Ni najmanje rieči rekli, i zato neka prestane u tebi$",
+   "»ni najmanje rieči rekli, i zato neka prestane u tebi"
+  ],
+  [
+   "^\\.»i apostolski nauk, svim pravoviernima priporučaj što-$",
+   "»i apostolski nauk, svim pravoviernima priporučaj što-"
+  ],
+  [
+   "^»Vanje pravoslavne vjere, neka od truda tvoje borbe$",
+   "»vanje pravoslavne vjere, neka od truda tvoje borbe"
+  ],
+  [
+   "^»Koje si raznim načinom podnio, da pače po Apo-$",
+   "»koje si raznim načinom podnio, da pače po Apo-"
+  ],
+  [
+   "^»Nio, saslušavši pred nama obe strane, pomoću Boga,$",
+   "»nio, saslušavši pred nama obe strane, pomoću Boga,"
+  ],
+  [
+   "^»po zakonu ćemo na konac izvesti,i nećemo propu-$",
+   "»po zakonu ćemo na konac izvesti, i nećemo propu-"
+  ],
+  [
+   "^»pokorimo\\. Dano dne 23 ožujka Uroka XIII \\*,$",
+   "»pokorimo. Dano dne 23 ožujka Uroka XIII.“"
+  ],
+  [
+   "^sjesti na tle, kako je poganima bio običaj, dabi mu$",
+   "sjesti na tle, kako je poganima bio običaj, da bi mu"
+  ],
+  [
+   "^o \\.njem razmislivši, zapita od njega sveto krštenje\\.$",
+   "o njem razmislivši, zapita od njega sveto krštenje."
+  ],
+  [
+   "^Dlavjanka, po imenu Ludmila, liepo nadarena umom$",
+   "Slavjanka, po imenu Ludmila, liepo nadarena umom"
+  ],
+  [
+   "^Ipak Božija rieč posijanau nje srce onim svećenicima,$",
+   "Ipak Božija rieč posijana u nje srce onim svećenicima,"
+  ],
+  [
+   "^mienila se u njoju najvruće ispoviedanje zakona hri-$",
+   "mienila se u njoj u najvruće ispoviedanje zakona hri-"
+  ],
+  [
+   "^države\\. ' Za Brzivojem nasljedova sin mu Vratislav\\.$",
+   "države. ' Za Brzivojem nasljedova sin mu Vratislav,"
+  ],
+  [
+   "^tim njegovim vladanjem, mati ga ibrat pozovu k sebi$",
+   "tim njegovim vladanjem, mati ga i brat pozovu k sebi"
+  ],
+  [
+   "^više u Ceskoj hristjansku vjeru, Metodom uvedenu i$",
+   "više u Českoj hristjansku vjeru, Metodom uvedenu i"
+  ],
+  [
+   "^raširenu\\. m\\. ' E$",
+   "raširenu."
+  ],
+  [
+   "^Slavenima naseljenim, Metod stupi u: Galičku ili ti$",
+   "Slavenima naseljenim, Metod stupi u Galičku ili ti"
+  ],
+  [
+   "^da je Metod podig6 biskupsku stolicu u Haliču, onda$",
+   "da je Metod podigô biskupsku stolicu u Haliču, onda"
+  ],
+  [
+   "^čeh u Slavenskim stvarma, premda priznaje da nema$",
+   "čen u Slavenskim stvarma, premda priznaje da nema"
+  ],
+  [
+   "^Aleksaadrinske Stolice s\\. Petrom kroz s\\. Marka usta-$",
+   "Aleksandrinske Stolice s. Petrom kroz s. Marka usta-"
+  ],
+  [
+   "^višenu u pravoj Rusiji i o biskupskoj stolici Kiev-$",
+   "vršenu u pravoj Rusiji i o biskupskoj stolici Kiev-"
+  ],
+  [
+   "^kada \\.ge povratio u Carigrad, ostavio ondje nekoliko$",
+   "kada se povratio u Carigrad, ostavio ondje nekoliko"
+  ],
+  [
+   "^je Kiev osnovao g\\. 861 Kio, Ruski knjaz, i da jena$",
+   "je Kiev osnovao g. 861 Kio, Ruski knjaz, i da je na"
+  ],
+  [
+   "^drugo, u Moravsko poslanstvo g\\. 862 ili 868, onda$",
+   "drugo, u Moravsko poslanstvo g. 862 ili 863, onda"
+  ],
+  [
+   "^bijaše povratio iz Kozara u Carigrad, te je “svakako$",
+   "bijaše povratio iz Kozara u Carigrad, te je svakako"
+  ],
+  [
+   "^onda nije bio biskup, te nije ni mogo ustanoviti sto-$",
+   "onda nije bio biskup, te nije ni mogô ustanoviti sto-"
+  ],
+  [
+   "^bii da je on svoje prve duhovne sinove zaboravio,$",
+   "biti da je on svoje prve duhovne sinove zaboravio,"
+  ],
+  [
+   "^i umre\\. Sada je Metod od S\\. 0\\. Pape Hadrijana II\\.$",
+   "i umre. Sada je Metod od S. 0. Pape Hadrijana II"
+  ],
+  [
+   "^podigo\\. Ovo je mnenje i tim potvrdjeno\\. što je Kiev$",
+   "podigô. Ovo je mnenje i tim potvrdjeno, što je Kiev"
+  ],
+  [
+   "^laneis rerum ecelesiastici statusin Magno$",
+   "laneis rerum ecclesiastici status in Magno"
+  ],
+  [
+   "^nom građu Kievu na Dnieperu, negda glavnom ciele$",
+   "nom gradu Kievu na Dnieperu, negda glavnom ciele"
+  ],
+  [
+   "^Čirilo_ pripoviedao vjeru Hristovu Kozarima, noseći$",
+   "Ćirilo pripoviedao vjeru Hristovu Kozarima, noseći"
+  ],
+  [
+   "^gova apostolovanja u onoj strani\\. !$",
+   "gova apostolovanja u onoj strani."
+  ],
+  [
+   "^o čenika\\. Ali od V do VII vicka dolazahu narodi raz-$",
+   "čenika. Ali od V do VII vieka dolazahu narodi raz-"
+  ],
+  [
+   "^ličiti od onih koje su Rimljani podložili, navlastito \\|$",
+   "ličiti od onih koje su Rimljani podložili, navlastito"
+  ],
+  [
+   "^ali se nisu snjima razumievali, a trudno je bilo njihov$",
+   "ali se nisu s njima razumievali, a trudno je bilo njihov"
+  ],
+  [
+   "^nije samo mimohode naviestio Slavenima rieč boziju,$",
+   "nije samo mimohode naviestio Slavenima rieč božiju,"
+  ],
+  [
+   "^uzdržana očinskom skrbi SS\\. 00\\. Papi, ' i biskupa,$",
+   "uzdržana očinskom skrbi SS. OO. Papi, i biskupa,"
+  ],
+  [
+   "^Carantanorum gori navedene\\. gdje je rieč bila o$",
+   "Carantanorum gori navedene, gdje je rieč bila o"
+  ],
+  [
+   "^»imenu Metod, koji je iznašć Slavenska slova, i$",
+   "»imenu Metod, koji je iznašô Slavenska slova, i"
+  ],
+  [
+   "^»Slavenski je obavljao božiju službu, a latinsku uči-$",
+   "»slavenski je obavljao božiju službu, a latinsku uči-"
+  ],
+  [
+   "^»strana prognat udje u Moravsku, i ondje je umr0“\\.!$",
+   "»strana prognat udje u Moravsku, i ondje je umrô“."
+  ],
+  [
+   "^naso u starom pismu, još g\\. 1860 pregledanu i raz-$",
+   "nasô u starom pismu, još g. 1860 pregledanu i raz-"
+  ],
+  [
+   "^cama u Zagrebačkom , Katoličkom Listu“\\. Ovo Slaven-$",
+   "cama u Zagrebačkom „Katoličkom Listu“. Ovo Slaven-"
+  ],
+  [
+   "^»Višim poštovanjem časte puci u Iliriku i da ih drže$",
+   "»višim poštovanjem časte puci u Iliriku i da ih drže"
+  ],
+  [
+   "^»poglavitim pokroviteljima cieloga naroda\\.“ “$",
+   "»poglavitim pokroviteljima cieloga naroda.“"
+  ],
+  [
+   "^tody — Streszezenie najnowszych poszukivan\\. Paris$",
+   "tody — Streszczenie najnowszych poszukiwań. Paris"
+  ],
+  [
+   "^1871 — \\(str\\. 127\\)! vjerojatno scieni da je s\\. Metod$",
+   "1871 — (str. 127) vjerojatno scieni da je s. Metod"
+  ],
+  [
+   "^čast uzdržanu u litirgičnom rukopisu XIV ili XV vieka,$",
+   "čast uzdržanu u liturgičnom rukopisu XIV ili XV vieka,"
+  ],
+  [
+   "^Poljskoga proishoda, koji se danas nahodiu knjižnici$",
+   "Poljskoga proishoda, koji se danas nahodi u knjižnici"
+  ],
+  [
+   "^»ženim biskupima i ispovjednicima tvojim\\. a našim$",
+   "»ženim biskupima i ispovjednicima tvojim, a našim"
+  ],
+  [
+   "^»gnuti udostojimo“ \\*\\)\\.$",
+   "»gnuti udostojimo“."
+  ],
+  [
+   "^svete braće, a to u Moravskoj, \\| Českoj, Sleskoj, Ko-$",
+   "svete braće, a to u Moravskoj, Českoj, Sleskoj, Ko-"
+  ],
+  [
+   "^svjetu\\. '$",
+   "svjetu."
+  ],
+  [
+   "^tvoje ruke\\. kako se i zbilo\\. Jedan bogataš, kraljev$",
+   "tvoje ruke, kako se i zbilo. Jedan bogataš, kraljev"
+  ],
+  [
+   "^Makabejskih\\. Kada \\.je dovršio to djelo uzdade hvale$",
+   "Makabejskih. Kada je dovršio to djelo uzdade hvale"
+  ],
+  [
+   "^Dmitra\\. koji se časti oni dan 26 listopada\\. Potom je$",
+   "Dmitra, koji se časti oni dan 26 listopada. Potom je"
+  ],
+  [
+   "^preveo Nomokanon; što je crkovni zakon, i Žitja 0-$",
+   "preveo Nomokanon; što je crkovni zakon, i Žitja o-"
+  ],
+  [
+   "^na prelazak u vjekovejčnost sve do počeika mjeseca$",
+   "na prelazak u vjekovječnost sve do početka mjeseca"
+  ],
+  [
+   "^je vaš domorodac, iskren nasljednik prave vjere\\.i$",
+   "je vaš domorodac, iskren nasljednik prave vjere i"
+  ],
+  [
+   "^i vama kao i meni\\. Zatim se s njima na dugo\\. za-$",
+   "i vama kao i meni. Zatim se s njima na dugo za-"
+  ],
+  [
+   "^» dvaju načina vaše duše zdrave sačuvaju\\. Vas bo neće oni$",
+   "»dvaju načina vaše duše zdrave sačuvaju. Vas bo neće oni"
+  ],
+  [
+   "^»primili prie od Apostoli, potom od svetih Otaca, a$",
+   "»primili prie od Apostolâ, potom od svetih Otaca, a"
+  ],
+  [
+   "^»nom pod grieh obvezao, jer da nisam došo, reče$",
+   "»nom pod grieh obvezao, jer da nisam došô, reče"
+  ],
+  [
+   "^-omučao da vam ne rečem, nego sam po Jezekielu$",
+   "»omučao da vam ne rečem, nego sam po Jezekielu"
+  ],
+  [
+   "^»braće ; jer ćete posred zamčica stupatii po krovo-$",
+   "»braće ; jer ćete posred zamčica stupati i po krovo-"
+  ],
+  [
+   "^»narod za sobom: njima odaljajte tvrdi u vjeri\\. S\\.$",
+   "»narod za sobom: njima odoljajte tvrdi u vjeri. S."
+  ],
+  [
+   "^»Otac i od njega prvo vieka rodjen bestrastivi Sini$",
+   "»Otac i od njega prvo vieka rodjen bestrastivi Sin i"
+  ],
+  [
+   "^vistinu, i neokrivljene će vas sačuvati za moju slavu$",
+   "»istinu, i neokrivljene će vas sačuvati za moju slavu"
+  ],
+  [
+   "^»na dan Hristov\\. !'“$",
+   "»na dan Hristov.“"
+  ],
+  [
+   "^ruku: ,CČuvajte me, sinci, do trećega dana“; tako bje$",
+   "ruku: ,Čuvajte me, sinci, do trećega dana“; tako bje"
+  ],
+  [
+   "^misli\\. Ova ne nasitiva nakana da se učini svakomu$",
+   "misli. Ova nenasitiva nakana da se učini svakomu"
+  ],
+  [
+   "^i ženska, boljari i prostak4, bogataca i siromaha,$",
+   "i ženska, boljari i prostakâ, bogatacâ i siromahâ,"
+  ],
+  [
+   "^gospar4 i sluga, udovica i siroticA, domaći i stranih\\.$",
+   "gosparâ i slugâ, udovicâ i siroticâ, domaći i stranih,"
+  ],
+  [
+   "^bje u zbornu Crkvu\\. '\\. :$",
+   "bje u zbornu Crkvu."
+  ],
+  [
+   "^hranjenu Veliku Crkvu Moravsku blizu o-$",
+   "hranjen u Veliku Crkvu Moravsku blizu o-"
+  ],
+  [
+   "^viae, tom 1, n\\. OXXVII, str\\. 112\\)\\. Ondje Briaćislav$",
+   "viae, tom 1, n. CXXVII, str. 112). Ondje Briaćislav"
+  ],
+  [
+   "^»razorena i u ruševinama zakopana, asve Crkve do$",
+   "»razorena i u ruševinama zakopana, a sve Crkve do"
+  ],
+  [
+   "^»očkvrnjene, te sam se zavjetovao onda bogoljubnom$",
+   "»ockvrnjene, te sam se zavjetovao onda bogoljubnom"
+  ],
+  [
+   "^,»oteto i od koga se znade da ga je pomogao pre-$",
+   "»oteto i od koga se znade da ga je pomogao pre-"
+  ],
+  [
+   "^poznijega, to jest g\\. 1080, koje je takodjer pismo$",
+   "poznijega, to jest g. 1030, koje je takodjer pismo"
+  ],
+  [
+   "^»Sradnjom sagradio na mjestu gdje će namjestiti$",
+   "»gradnjom sagradio na mjestu gdje će namjestiti"
+  ],
+  [
+   "^»Novi grad Spitigna na uspomenu svoje pobjede$",
+   "»novi grad Spitigna na uspomenu svoje pobjede"
+  ],
+  [
+   "^sl\\. Josipa Bodijanskoga,\\. naučitelja na Moskovskom$",
+   "sl. Josipa Bodijanskoga, naučitelja na Moskovskom"
+  ],
+  [
+   "^»koja posjeduje časno tvoje tielo,i Panonska$",
+   "»koja posjeduje časno tvoje tielo, i Panonska"
+  ],
+  [
+   "^muckih, iz kojih se doznaje, dajes\\. Metod, Stolicom$",
+   "muckih, iz kojih se doznaje, da je s. Metod, Stolicom"
+  ],
+  [
+   "^iu Knjaz Svetopluk ; i i da je ovi glasoviti grad bio po-$",
+   "Knjaz Svetopluk; i da je ovi glasoviti grad bio po-"
+  ],
+  [
+   "^ji ložen u granicama sadašnje župe Hradištinske Olo-$",
+   "ložen u granicama sadašnje župe Hradištinske Olo-"
+  ],
+  [
+   "^ki mucke nadbiskupije, gdje je bila starinska, veličan-$",
+   "mucke nadbiskupije, gdje je bila starinska, veličan-"
+  ],
+  [
+   "^'i stvena, katolička Crkva, posvećena Blaženoj Dievi$",
+   "stvena, katolička Crkva, posvećena Blaženoj Dievi"
+  ],
+  [
+   "^sio Mariji, koja bijaše Ecclesia synodalis, zboma$",
+   "Mariji, koja bijaše Ecclesia synodalis, zborna"
+  ],
+  [
+   "^mi \\| Crkva, u koju je pokopan s\\. Metod\\.$",
+   "Crkva, u koju je pokopan s. Metod."
+  ],
+  [
+   "\\b[CČ]iril(?=[aoiue]|\\b(?!\\.))",
+   "Ćiril"
+  ],
+  [
+   "(?<=S\\. )0\\.|(?<=s\\. )0\\.|^0\\.(?= Pap)|(?<=k )0\\.(?= Papi)|\\b0\\.(?= (?:Josipa|Papa|Pape|Papom|Vasilija))",
+   "O."
+  ],
+  [
+   " ['\\\"!*?](?=[ .,:;]|$)",
+   ""
+  ],
+  [
+   "(?<=[“.\\\"])['*!](?= |$)",
+   ""
+  ],
+  [
+   "(^|[\\s(])[,»](?=[^\\W\\d_])(?<!\\n[,»])",
+   "\\1„"
+  ],
+  [
+   "(^(?!»).*\\n+)»",
+   "\\1„"
+  ],
+  [
+   "^» ?",
+   ""
+  ],
+  [
+   "^(POGLAVJE [IVX]+\\.)$",
+   "• \\1"
+  ],
+  [
+   "(?<=ubilježeno: ), Uspomena",
+   "„Uspomena"
+  ],
+  [
+   "(?<=molitvu: ), Gospodi",
+   "„Gospodi"
+  ],
+  [
+   "\\bu XII\"$",
+   "u XII"
+  ],
+  [
+   "dvorca VEremitage",
+   "dvorca l’Eremitage"
+  ],
+  [
+   "^I sama dva sveta-$|(?<=I sama dva )sveta-$",
+   "sveta"
+  ],
+  [
+   "(„[^“„]*\\n)„",
+   "\\1"
+  ],
+  [
+   "^• POGLAVJE I\\.\\n+(Početak svetih) (?:Ćirila i Metoda) - (Njihovo apostolovanje u Kozara, Bugara i)\\n+(Moravljana) - (Dolazak u Rim) - (Smrt i pogreb s\\. Ćirila)\\.$",
+   "• Poglavje I. \\1 Ćirila i Metoda. \\2 \\3. \\4. \\5"
+  ],
+  [
+   "^• POGLAVJE II\\.\\n+(S\\. Metod izabran[^\\n]*Moravsku) -\\n+(Suprotivštine[^\\n]*) - (Osvadjen[^\\n]*)\\n+(poziv Ivana VIII) - ([^\\n]*) - (Odobrena)\\n+([^\\n]*)\\.$",
+   "• Poglavje II. \\1. \\2. \\3 \\4. \\5. \\6 \\7"
+  ],
+  [
+   "^• POGLAVJE III\\.\\n+(S\\. Metod[^\\n]*Moravsku) - (Obrati[^\\n]*)\\n+([^\\n]*narod) - ([^\\n]*)\\n+([^\\n]*Crkve) - (Povrati[^\\n]*Moravsku) - ([^\\n]*)\\.$",
+   "• Poglavje III. \\1. \\2 \\3. \\4 \\5. \\6. \\7"
+  ]
+ ],
+ "start": "^• Poglavje I\\.",
+ "stop": "^KRAJ TEKSTA",
+ "heads": [
+  [
+   1,
+   "^• "
+  ]
+ ],
+ "titled": false,
+ "names": [
+  "velo",
+  "otole",
+  "skrinju",
+  "rediše",
+  "svećanim",
+  "svećana",
+  "svećanoj",
+  "milošt",
+  "pušti",
+  "propuštiti",
+  "dolazahu",
+  "odnošiti",
+  "dušâ",
+  "patrijarhâ",
+  "narodâ",
+  "slovâ",
+  "naučiteljâ",
+  "apostolâ",
+  "siromahâ",
+  "slugâ",
+  "udovicâ"
+ ],
+ "rename": {
+  "Poglavje II. S. Metod izabran Poklisarom „a latere“ k Slavenima povraća se u Moravsku. Suprotivštine i patnje pretrpljene. Osvadjen, opet se povraća u": "Poglavje II. S. Metod izabran Poklisarom „a latere“ k Slavenima povraća se u Moravsku. Suprotivštine i patnje pretrpljene. Osvadjen, opet se povraća u Rim na poziv Ivana VIII. Pripoznat je zdravim i katoličkim njegov nauk. Odobrena je liturgija u Slavenskom jeziku",
+  "Poglavje III. S. Metod pohvaljen Ivanom VIII povraća se u Moravsku. Obrati na Hristovu vjeru Česki narod. Naviesti s. Vangjelje mnogim Slavenskim plem": "Poglavje III. S. Metod pohvaljen Ivanom VIII povraća se u Moravsku. Obrati na Hristovu vjeru Česki narod. Naviesti s. Vangjelje mnogim Slavenskim plemenima i osnuje Crkve. Povrati se u Moravsku. Njegova smrt i pogreb"
+ }
+}

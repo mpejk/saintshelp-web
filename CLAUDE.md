@@ -10,7 +10,7 @@ SaintsHelp finds passages from Scripture and Catholic spiritual books that speak
 
 - **Never write, shorten, merge or translate a quotation.** Every quoted word comes from `library/texts/` or, in the Croatian edition, `library/hr/texts/`. The Croatian books are old Croatian prints, never translations made for the site. No generated answers, summaries or "reflections" anywhere on the site.
 - **Never guess a source.** Author, translator, edition and year come from the edition itself. If the translator is unknown, say so.
-- **Books:** Catholic, printed before 1930 (ideally 19th century or earlier), public domain, no machine translations, no silently modernised web texts.
+- **Books:** Catholic, printed before 1930 (ideally 19th century or earlier; Croatian also 1930–1945 when every named author, editor and translator died before 1946, or none is named), public domain, no machine translations, no silently modernised web texts.
 - "St." and "Bl." only for the canonised and the beatified.
 - An honest empty result is better than a weak passage.
 - Questions never leave the visitor's device. No analytics, no external requests.
@@ -44,8 +44,9 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 - `site/answers.json`, `site/answers.hr.json`: the passages chosen for each situation, `{"first English question": [[book, passage number, "opening words"], …]}`, the most helpful first. When the question is clearly about that situation, only these are shown first; the rest wait behind “Three more”. No entry means that nothing fitting was found.
 - Croatian search: `croatian.js` (spelling, ikavian forms and stems; `test/croatian.test.mjs`), `question-hr.js` (modern to old words, English to Croatian words). The library's own words restore missing accents (`letters.txt`).
 - `library/hr/days.txt`: the Croatian sayings for the days; a day without one keeps the one before.
+- `NAMES` in `search.js`: a question that names an author or a saint is answered from their books; “Who was …?” from the saint's Life. After adding the Life of a saint, add the name there.
 - `site/src/saved.js`: the notebook, with the questions asked and the passages saved.
-- `site/src/spelling.js`: a misspelled question is read with the nearest known words (`site/words/*.txt`, made by `pipeline/words.mjs`); the page says what was searched for and offers the exact words. Quotations are never touched.
+- `site/src/spelling.js`: a misspelled question is read with the nearest known words (`site/words/*.txt`, made by `pipeline/words.mjs`); the page says what was searched for and offers the exact words. Quotations are never touched. `write()` in it gives the question its accents, capitals and question mark for the list of last questions and the notebook (`t` in the stored question; `q` stays as typed).
 - `far` in `site/src/search.js`: nothing answers the question well, but it is about life, so the closest passages are shown and called that. Questions about other things (weather, recipes) still get the empty answer.
 - `.edge` (`site/html.mjs`, `style.css`): a plain strip fixed to the top of every page. Without it iOS 26 and later blurs the logo behind the clock. Keep it a real element, full width, over 10 px high and of one solid colour.
 - `site/calendar.txt`: the fixed feasts of the Roman calendar of 1954, shown under the date on the home page.
@@ -58,6 +59,8 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 ### Croatian books
 
 `pipeline/hr_import.py` reads scans by the settings in `pipeline/hr/<slug>.json` (documented at the top of the script), `pipeline/hr_bible.py` the Scriptures; `pipeline/hr_words.py` knows the words and the usual misreadings. Only certain misreadings are corrected; the old spelling stays. A passage with a doubtful word gets prior 0 (`pipeline/hr_pack.py`, which also holds the Croatian lists of passages kept out of the answers).
+
+When a book was read from the page pictures by ourselves, `text_file` in its settings names the raw text, and `ia` stays the scan it comes from. With `second`, the finished text is held against a second, independent reading of the same pages (`pipeline/hr_second.py`): where our word is unknown and the other reading has a common word of almost the same letters in its place, that word is taken; an unknown word which both have was really printed and is remembered in `pipeline/hr-seen.json`, so that its passage may be an answer. Nothing else is changed. `python3 pipeline/hr_second.py RAW slug READING` shows what it would do. `pipeline/hr-out.json` lists passages that are kept out of the answers (threats, polemics, tortures, dedications); `pipeline/hr_out.py` writes it from lists of opening words.
 
 ### Search weights
 

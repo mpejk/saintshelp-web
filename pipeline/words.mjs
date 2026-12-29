@@ -26,5 +26,8 @@ for (const lang of ["hr", "en"]) {
   const known = new Set(names.length ? names : []), list = all.filter((w) => !parts.has(w) && w.length > 1 && (known.has(w) || !bad.has(w) || ours.has(w)) && good(w) && !split(w)).map((w) => [w, value(w)]).concat(short.map((w) => [w, 14])).sort((a, b) => b[1] - a[1]);
   // A word no dictionary has, one letter away from a far commoner one ("teh", "gde"), is a slip of the pen and not a word.
   const sure = list.filter(([w]) => !bad.has(w)), usual = new Map(sure), sp = new Speller(sure.slice(0, 6000).map((x) => x[0]).join("\n"), lang), slip = (w) => bad.has(w) && !(books.get(w) > 200) && !short.includes(w) && !(ours.get(w) > 0) && w.length < 9 && sp.nearest(w, 1).some(([x, c]) => (x.includes(" ") ? lang === "en" : (usual.get(x) || 0) > value(w) + 3 && Math.abs(x.length - w.length) < 2));
-  const out = [...new Set(list.map((x) => x[0]))].filter((w) => !slip(w)).slice(0, MOST[lang]); fs.writeFileSync(path.join(ROOT, "site/words", `${lang}.txt`), out.join("\n") + "\n"); console.log(lang, list.length, "→", out.length, out.slice(0, 40).join(" "), "…", out.slice(-15).join(" "));
+  const out = [...new Set(list.map((x) => x[0]))].filter((w) => !slip(w)).slice(0, MOST[lang]), has = new Set(out);
+  // names on the title pages: "Assisi", "Ars", "Križevčanin"
+  for (const w of of(library(lang).books.flatMap((b) => `${b.title} ${b.author}`.match(/\p{Lu}[\p{L}\p{M}]+/gu) || []).join(" "))) if (w.length > 2 && !has.has(w)) { has.add(w); out.push(w); }
+  fs.writeFileSync(path.join(ROOT, "site/words", `${lang}.txt`), out.join("\n") + "\n"); console.log(lang, list.length, "→", out.length, out.slice(0, 40).join(" "), "…", out.slice(-15).join(" "));
 }

@@ -1,7 +1,7 @@
 {
  "title": "Razgovor o Bogu",
- "author": "Kvirin Broz",
- "dates": "",
+ "author": "Ferdo Rožić",
+ "dates": "1877–1949",
  "about": "Razgovor kapelana Frane Draginića i Nike Malkovića o Božjem opstojanju; iz zbornika „Poučni razgovori“",
  "translator": "",
  "edition": "Zagreb, Društvo sv. Jeronima, „Poučni razgovori“ IV, 1909.",
@@ -10,14 +10,18 @@
  "order": 72,
  "ia": "poucni_razgovori_iv_1909-drustvo_sv.jeronima",
  "file": 0,
- "evidence": "POUČNI RAZGOVORI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. U ZAGREBU. 1909. Razgovor o Bogu. Potpis na kraju: Kvirin Broz.",
- "rights": "Tiskano 1909.; pisac Kvirin Broz, godina smrti nije nađena.",
+ "evidence": "POUČNI RAZGOVORI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. U ZAGREBU. 1909. Razgovor o Bogu. Sadržaj: 1. Razgovor o Bogu. — Napisao Ferdo Rožić. Potpis na kraju: Ferdo Rožić.",
+ "rights": "Tiskano 1909.; pisac Ferdo Rožić, 1877.–1949.",
  "start": "^@@Prvi|^Razgovor o Bogu\\.$",
- "stop": "^Kvirin Broz\\.$",
+ "stop": "^Marko Klarić ne pravi",
  "text": [
   [
    "^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi) [dđ]io razgovora\\.$",
    "@@\\1 dio razgovora"
+  ],
+  [
+   "^.{0,3}F ?e ?r ?d ?[0o] R ?[0o] ?ž ?i ?ć\\. ?$",
+   ""
   ]
  ],
  "heads": [

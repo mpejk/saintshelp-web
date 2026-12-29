@@ -43,7 +43,7 @@ small-things: little things | small things | ordinary life | male stvari | malim
 patience: patien* | impatien* | strpljen* | strpljiv* | nestrpljiv*
 suffering: why .{0,20}suffer* | allow* (suffering|evil|pain) | suffering | patnj* | patim | zasto bog dopusta
 temptation: tempt* | napast* | kusnj* | iskusenj*
-the-cross: my cross | carry .{0,10}cross | the cross | kriz*
+the-cross: my cross | carry .{0,10}cross | the cross | (?!krizev(c|ac))kriz*
 despair: despair* | hopeless* | no hope | can god forgive | god can't forgive | too sinful | ocaj* | beznad* | nema nade
 distractions: distract* | wandering thoughts | mind wanders | rastres* | odlutaju
 dryness: feel nothing .{0,20}pray* | dryness | arid* | god is silent | god feels far | far from god | ne osjecam .{0,20}moli* | suhoc* | bog suti

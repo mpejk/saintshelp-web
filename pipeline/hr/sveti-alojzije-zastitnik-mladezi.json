@@ -289,7 +289,6 @@
  ],
  "titled": false,
  "skip": "Družba sv|Litanije|Spomendani|Promatranje o [^>]*$|> Odluka|Vježbe za",
- "alike": false,
  "notes": "^\\*+\\)",
  "run": "Digitized by|^\\W*Google\\W*$",
  "sub": [

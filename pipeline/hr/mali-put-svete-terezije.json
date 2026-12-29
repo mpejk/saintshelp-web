@@ -1,0 +1,464 @@
+{
+ "title": "Mali put svete Terezije Maloga Isusa",
+ "author": "F. K. (samo početna slova)",
+ "dates": "",
+ "about": "Pod tim je početnim slovima prema francuskom priređen kratak izvadak iz „Povijesti jedne duše“; svetičine su riječi u tiskanoj knjizi kosim slovima. Cijela je „Povijest jedne duše“ u ovoj knjižnici",
+ "translator": "F. K. (puno ime nije navedeno)",
+ "edition": "Drugo izdanje. Zagreb, Glasnik Srdca Isusova, 1945.",
+ "written": "1939.",
+ "shelf": "lives",
+ "order": 63,
+ "ia": "mali_put_sv.terezije_malog_isusa_1945",
+ "file": 0,
+ "evidence": "MALI PUT SV. TEREZIJE MALOG ISUSA. PREMA FRANCUZKOM PRIREDIO F. K. GLASNIK SRDCA ISUSOVA, ZAGREB 1945. — S dopuštenjem Nadbiskupskog duhovnog stola, Zagreb, 22. I. 1945. broj 168. Drugo izdanje — tiskano u ožujku 1945. Tiskara „Glasnik“ (Ivan Nikolić), Zagreb. Prvo izdanje: „Poziv malim dušama da ljube Boga“, preveo s francuskoga F. K., imprimatur Zagreb 10. VI. 1939.",
+ "rights": "Tiskano 1945. (prvi put 1939.); priređivač se potpisao samo slovima F. K., puno ime nije navedeno. Slučaj: bez imena, tiskano do 1945.",
+ "text": [
+  [
+   "novak i\\-\\n+n j a",
+   "novakinja"
+  ],
+  [
+   "l j u\\-\\n+bili",
+   "ljubili"
+  ],
+  [
+   "postu\\-\\n+pa p o miloj v o 1 j i",
+   "postupa po miloj volji"
+  ],
+  [
+   "u v i e k\\n+sam radostna: i kad p o dl e g\\-\\n+nem i kad pobiedim",
+   "uviek sam radostna: i kad podlegnem i kad pobiedim"
+  ],
+  [
+   "D i z a l o f koje treba da me d i g\\-\\n+rt e do neba",
+   "Dizalo, koje treba da me digne do neba"
+  ],
+  [
+   "sr d c u C r k v e f moje Majke",
+   "srdcu Crkve, moje Majke"
+  ],
+  [
+   "c v i e ć e",
+   "cvieće"
+  ],
+  [
+   "cv i e ć e",
+   "cvieće"
+  ],
+  [
+   "žr t v i c a",
+   "žrtvica"
+  ],
+  [
+   "r i e č",
+   "rieč"
+  ],
+  [
+   "svr ni",
+   "svrni"
+  ],
+  [
+   "s v i e t u",
+   "svietu"
+  ],
+  [
+   "v r i e d ni h",
+   "vriednih"
+  ],
+  [
+   "v r i e m e",
+   "vrieme"
+  ],
+  [
+   "žr\\-\\n+tava, pre dobiti ga milova\\-\\n+njem",
+   "žrtava, predobiti ga milovanjem"
+  ],
+  [
+   "slabi / i i bjedniji ,",
+   "slabiji i bjedniji,"
+  ],
+  [
+   "apostolat a rieči",
+   "apostolata rieči"
+  ],
+  [
+   "uz\\-\\n+višenij i od",
+   "uzvišeniji od"
+  ],
+  [
+   "biela za\\n+žetvu\\. \\. \\.",
+   "biela za žetvu..."
+  ],
+  [
+   "srdeu",
+   "srdcu"
+  ],
+  [
+   "\\bBI\\. ?(?=Dj)",
+   "Bl. "
+  ],
+  [
+   "^\\d{1,2}$|^4 Mali pui$|^2 Mali put$|^s$|^n$|^to$|^£0$|^5 \\*$|^4\\?$|^4$|^13$|^r$|^\\*$",
+   ""
+  ],
+  [
+   "^7 ?[.,] ?ISUSOVA.*$",
+   "\n@@7. ISUSOVA ZARUČNICA\n"
+  ],
+  [
+   "^(\\d{1,2}\\. [A-ZČĆŽŠĐ3»«, ]{8,})$",
+   "\\n@@\\1\\n"
+  ],
+  [
+   "^([^\\n]*)9onu, \\(čitaj",
+   "\\1çonu, (čitaj"
+  ],
+  [
+   "Alen-\\n9 ?on(?=[au])",
+   "Alençon"
+  ],
+  [
+   "Alen-\\nçon",
+   "Alençon"
+  ],
+  [
+   "Alentpon",
+   "Alençon"
+  ],
+  [
+   "u Normandiji 2\\. L$",
+   "u Normandiji 2. I."
+  ],
+  [
+   "(?<=[a-zčćžšđ]) f (?=[a-zčćžšđ])",
+   ", "
+  ],
+  [
+   "(?<= )t (?=govorila bih)",
+   ", "
+  ],
+  [
+   "^0 (?=[a-zčćžšđI])",
+   "O "
+  ],
+  [
+   "^(1|7) (?=(ovdje|mene) )",
+   "I "
+  ],
+  [
+   "(?<=[ .(])0 (?=(moj|Isuse|htjela|sjajni|ne!))",
+   "O "
+  ],
+  [
+   "— 0 kako",
+   "— O kako"
+  ],
+  [
+   "^A sada, mila golubice",
+   "A sada, mila golubice"
+  ]
+ ],
+ "start": "^@@1\\.",
+ "stop": "^SADRŽA[DJ]",
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "titled": false,
+ "rename": {
+  "@@1. Proljeće maloga cvieta": "1. Proljeće Maloga Cvieta",
+  "@@2. Osmjeh nebeske majke": "2. Osmjeh nebeske Majke",
+  "@@3. Prvi susret s Isusom": "3. Prvi susret s Isusom",
+  "@@4. Dozrievan3e u kušnji": "4. Dozrievanje u kušnji",
+  "@@5. Prosipanje cvieća Isusu": "5. Prosipanje cvieća Isusu",
+  "@@6. Borbom do Isusa": "6. Borbom do Isusa",
+  "@@7. Isusova zaručnica": "7. Isusova zaručnica",
+  "@@8. Svatbeni darovi": "8. Svatbeni darovi",
+  "@@9. »malim putem« do svetosti": "9. »Malim putem« do svetosti",
+  "@@10. U školi milosrdne ljubavi": "10. U školi milosrdne ljubavi",
+  "@@11. Žrtva ljubavi": "11. Žrtva ljubavi",
+  "@@12. Učiteljica svetosti": "12. Učiteljica svetosti",
+  "@@13. Mučeničtvo duše": "13. Mučeničtvo duše",
+  "@@14. Tajna »maloga puta«": "14. Tajna »maloga puta«",
+  "@@15. Životna svrha": "15. Životna svrha",
+  "@@16. Pjesma ljubavi": "16. Pjesma ljubavi",
+  "@@17. Izgaranje u ljubavi": "17. Izgaranje u ljubavi",
+  "@@18. U v3ečnu radost": "18. U vječnu radost"
+ },
+ "names": [
+  "blagoslovenoj",
+  "bonbona",
+  "božičnoj",
+  "dražestnim",
+  "dražestnom",
+  "gospojice",
+  "izčekuje",
+  "karmelski",
+  "neizporedivi",
+  "nekrepostnom",
+  "novozavjetovane",
+  "nuđam",
+  "odrazivala",
+  "poređujem",
+  "poređujući",
+  "preuzv",
+  "saobćujem",
+  "sirotčetom",
+  "tmastnih",
+  "ubistava",
+  "uvidila",
+  "uzhićenjem",
+  "vjestnike",
+  "zaklinjajući",
+  "žanjite",
+  "žrtvica",
+  "žrtvicu"
+ ],
+ "whole": true,
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "’",
+   "'"
+  ],
+  [
+   "(\\w) ,(?= )",
+   "\\1,"
+  ],
+  [
+   "\\. \\. ?\\.",
+   "..."
+  ],
+  [
+   "« ,",
+   "«,"
+  ],
+  [
+   "\\bda ga čovjek",
+   "da ga čovjek"
+  ],
+  [
+   "o- ovako",
+   "ovako"
+  ],
+  [
+   "pri' jašnji",
+   "prijašnji"
+  ],
+  [
+   "izdovoljavala",
+   "zadovoljavala"
+  ],
+  [
+   "sad uveće",
+   "sad uveče"
+  ],
+  [
+   "Isusu\\. Zar",
+   "Isusu. Zar"
+  ],
+  [
+   "odkinuii",
+   "odkinuti"
+  ],
+  [
+   "htjeha",
+   "htjela"
+  ],
+  [
+   "razsvjetl\\] jenja|razsvjetl jenja",
+   "razsvjetljenja"
+  ],
+  [
+   "mućenićtvo",
+   "mučeničtvo"
+  ],
+  [
+   "spriećiti",
+   "spriečiti"
+  ],
+  [
+   "uvidila, aa su",
+   "uvidila, da su"
+  ],
+  [
+   "bttde",
+   "bude"
+  ],
+  [
+   "pravedani",
+   "pravedan"
+  ],
+  [
+   "sretnijei",
+   "sretnije"
+  ],
+  [
+   "od jih obratio",
+   "od njih obratio"
+  ],
+  [
+   "grješniču",
+   "grješnicu"
+  ],
+  [
+   "otmkova",
+   "orlova"
+  ],
+  [
+   "pomozii",
+   "pomozi"
+  ],
+  [
+   "nebesa «, r",
+   "nebesa«, r"
+  ],
+  [
+   "od i Duha",
+   "od Duha"
+  ],
+  [
+   "Terezi (?=ja\\b)",
+   "Terezi"
+  ],
+  [
+   "p o d p u n o",
+   "podpuno"
+  ],
+  [
+   "doskora 3 Mali put",
+   "doskora"
+  ],
+  [
+   "\\b0, koliko",
+   "O, koliko"
+  ],
+  [
+   "srdačni je",
+   "srdačnije"
+  ],
+  [
+   "nadmasu je",
+   "nadmašuje"
+  ],
+  [
+   "vatreno j naravi",
+   "vatrenoj naravi"
+  ],
+  [
+   "Zarućniće",
+   "Zaručniče"
+  ],
+  [
+   "počiva\\. Dobri(.*?), zuri se",
+   "počiva. Dobri\\1, žuri se"
+  ],
+  [
+   "ne sluzi kao",
+   "ne služi kao"
+  ],
+  [
+   "gledaj uči je",
+   "gledajući je"
+  ],
+  [
+   "časa bez cara",
+   "časa bez čara"
+  ],
+  [
+   "srdce\\. zadrhtalo",
+   "srdce zadrhtalo"
+  ],
+  [
+   "Karmela, Vidjevši",
+   "Karmela. Vidjevši"
+  ],
+  [
+   "Bogu ,\\.$",
+   "Bogu."
+  ],
+  [
+   "9 travnja 1888,",
+   "9. travnja 1888."
+  ],
+  [
+   "bozansko",
+   "božansko"
+  ],
+  [
+   "liepo\\. primiti",
+   "liepo primiti"
+  ],
+  [
+   "tako\\. liepo",
+   "tako liepo"
+  ],
+  [
+   "odkrivene tajne Njegove Ljubavi, Sveta",
+   "odkrivene tajne Njegove Ljubavi. Sveta"
+  ],
+  [
+   "Hoču",
+   "Hoću"
+  ],
+  [
+   "što če bodljike",
+   "što će bodljike"
+  ],
+  [
+   "zaključuje oovako",
+   "zaključuje ovako"
+  ],
+  [
+   "mjeseci ii nebeski",
+   "mjeseci i nebeski"
+  ],
+  [
+   "veli ona, d moje",
+   "veli ona, a moje"
+  ],
+  [
+   "reče: 0/\\.\\.\\.",
+   "reče: O!..."
+  ],
+  [
+   "druge zelje",
+   "druge želje"
+  ],
+  [
+   "^7 mene",
+   "I mene"
+  ]
+ ]
+}

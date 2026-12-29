@@ -2,7 +2,7 @@
 
 **The counsel of the saints, in their own words.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written, translated or summarised by AI.
 
-The site is two complete editions: English at `/` and Croatian at `/hr/`. Each has its own books, printed in that language before 1930, and its own search. Nothing is translated from one to the other.
+The site is two complete editions: English at `/` and Croatian at `/hr/`. Each has its own books, printed in that language (English before 1930, Croatian up to 1945 where everyone named in the book died before 1946), and its own search. Nothing is translated from one to the other.
 
 Live: [www.saintshelp.com](https://www.saintshelp.com/)
 

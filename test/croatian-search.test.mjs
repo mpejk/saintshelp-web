@@ -27,3 +27,8 @@ test("a misspelled Croatian question is read rightly", async () => {
 test("a Croatian question written rightly, with or without its marks, is left as it is", () => {
   for (const q of ["Kako oprostiti onome tko me povrijedio?", "sto da radim danas", "Zasto me prijatelji ne razumiju", "imam tjeskobu zbog posla", "smijem li gledati Netflix", "idem u teretanu", "andjeo cuvar", "Sveti Augustin o prijateljstvu", "moj sin igra igrice", "how to forgive"]) assert.equal(e.read(q), q);
 });
+test("a question about a saint opens that saint's own book", async () => {
+  for (const [q, book] of [["Tko je bio Marko Križevčanin", /krizevcanin/], ["Sveti Franjo i siromaštvo", /franje-asisk|miomirisni/], ["Sveti Franjo Ksaverski u Indiji", /ksaver/], ["Robert Bellarmin i poniznost", /bellarmin/], ["Tko je sveta Bernardica", /bernardic/], ["Tko je bio sveti Vlaho", /vlaho/], ["Tko su bili Ćiril i Metod", /ciril|koledar|zivoti|solunsk|krista-4/], ["Sveti Franjo Saleški o strpljivosti", /filotea/]]) {
+    const r = await e.search(q); assert(r.ids.length, `${q}: nothing found`); assert.match(e.bookOf(r.ids[0]).slug, book, q);
+  }
+});

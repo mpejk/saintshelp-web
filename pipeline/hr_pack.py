@@ -98,12 +98,15 @@ NOT_IN_ANSWERS = {
     "kateheticke-propovijedi-8": r"^(XLIII|XLIV|XLVI)\. ",                    # a wife must bear everything: not for someone who is mistreated
 }
 
+for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hr-out.json"), encoding="utf8")).items():   # lists made with the books, see hr_out.py
+    NOT_AN_ANSWER[k] = NOT_AN_ANSWER.get(k, []) + v
+
 def doubtful(t, W, names):
     if re.search(r"[^\W\d_][0-9]|(?<![\d:])[0-9][^\W\d_]{2}|[|{}<>=^~\\_■•¢§£€©®™$+*]|\b[b-hjl-np-rt-tv-zč-žB-HJL-NP-RT-TV-ZČ-Ž]\b(?![.'’)])|[a-zčćšžđ][A-ZČĆŠŽĐ]|\[…\]|[a-z]\.[a-z]{3}|[,;:]{2}|(?<!\.)\.\.(?!\.)|[.,][a-zčćšžđ]{3}|\s[;:!?]\s?[;:!?,.]", t): return True
     return any(len(x) > 2 and x[0].islower() and x.lower() not in names and not W.known(x) for x in WORD.findall(t))
 
 def hidden(rows, root):                                # which passages are never shown; they need no vector either (hr_embed.py)
-    W = Words(root); S = settings(); names = {k: {n.lower() for n in o.get("names", [])} for k, o in S.items()}; holy = {k for k, o in S.items() if o.get("shelf") == "scripture"}
+    W = Words(root); S = settings(); seen = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hr-seen.json"), encoding="utf8")); names = {k: {n.lower() for n in o.get("names", [])} | set(seen.get(k, "").split()) for k, o in S.items()}; holy = {k for k, o in S.items() if o.get("shelf") == "scripture"}
     never = np.array([x["b"] not in holy and bool(NEVER.search(x["t"])) for x in rows])
     for k, v in NOT_AN_ANSWER.items():
         for w in v:

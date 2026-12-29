@@ -34,7 +34,7 @@ export function shell({ base, home, site, v, title, desc, body, page, cls = "", 
 <main id="main">
 ${body}
 </main>
-<footer class="foot"><p>${T("Quoted word for word from Catholic books printed before 1930.", "Navedeno od riječi do riječi iz katoličkih knjiga tiskanih prije 1930.")} <a href="${home}about/">${T("Sources and method", "Izvori i način rada")}</a></p></footer>
+<footer class="foot"><p>${T("Quoted word for word from Catholic books printed before 1930.", "Navedeno od riječi do riječi iz katoličkih knjiga tiskanih do 1945.")} <a href="${home}about/">${T("Sources and method", "Izvori i način rada")}</a></p></footer>
 <script type="module" src="${base}js/${script || "app"}.js?${v.site}"></script>
 </body>
 </html>

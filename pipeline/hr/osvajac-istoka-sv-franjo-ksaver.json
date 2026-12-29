@@ -1,0 +1,607 @@
+{
+ "title": "Osvajač istoka, apostol Indije i Japana sv. Franjo Ksaver",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Kratak životopis u slikama, prilog časopisa „Katoličke misije“. Knjižica je u snimci oštećena: nečitljiva mjesta označena su s „[…]“, nekoliko nečitljivih gesala nad poglavljima je ispušteno, a kraj nedostaje",
+ "translator": "",
+ "edition": "Prilog „Katoličkih misija“, 1936.",
+ "written": "",
+ "shelf": "lives",
+ "order": 72,
+ "ia": "osvajac_istoka_apostol_indije_i_kine_sv.franjo_ksaver-katolicke_misije_1936",
+ "file": 0,
+ "evidence": "Prilog „Katoličkih Misija“, prosinac 193[6] (u čitanju arhiva „1930“, u opisu primjerka 1936.). OSVAJAČ ISTOKA, APOSTOL INDIJE I JAPANA SV. FRANJO KSAVER. Primjerak je oštećen, bez korica.",
+ "rights": "Slučaj: u knjižici nije naveden ni pisac ni prevoditelj, izdanje samih „Katoličkih misija“, tiskano do 1945. Korice primjerka nedostaju, pa ime na koricama nije moglo biti provjereno.",
+ "start": "^Ljudska povijest ne poznaje",
+ "text": [
+  [
+   "^Tko lio \\.o[^\\n]*$",
+   ""
+  ],
+  [
+   "nosili Gospinu\\n+lr nini o\\.ii, a",
+   "nosili Gospinu\n[…], a"
+  ],
+  [
+   "Japa\\^ *$",
+   "Japa-"
+  ],
+  [
+   "vrlo nar¬? *$",
+   "vrlo na-"
+  ],
+  [
+   "sada za>- *$",
+   "sada za-"
+  ],
+  [
+   "Fra\\* *$",
+   "Fra-"
+  ],
+  [
+   "bijaše srčani junak: Manoel \\*\\n",
+   "bijaše srčani junak: Manoel iz\n"
+  ],
+  [
+   "malo\\n+znade\\. 1$",
+   "malo\nznade."
+  ],
+  [
+   "prijateljstvo\\. ,$",
+   "prijateljstvo."
+  ],
+  [
+   "Bassein,,",
+   "Bassein,"
+  ],
+  [
+   "Tematesa",
+   "Ternatesa"
+  ],
+  [
+   "Tematesu",
+   "Ternatesu"
+  ],
+  [
+   "u Temate\\.",
+   "u Ternate."
+  ],
+  [
+   "da propovijeda\\.\\.",
+   "da propovijeda."
+  ],
+  [
+   "prijestolja\\. -\\n+Lk\\. 1, 51 - 52\\.",
+   "prijestolja. - Lk. 1, 51 - 52."
+  ],
+  [
+   "Crkvorrj$",
+   "Crkvom."
+  ],
+  [
+   "mi upoznarr\\n+velikana svijeta bar u nekoliko redak\\? oprosti\\n+a put Pa-\\n+V$",
+   "mi upoznamo\nvelikana svijeta bar u nekoliko redaka.\n"
+  ],
+  [
+   "^i se\\n+bo „,[^\\n]*\\n+\\. I\\. Kor\\. 9\\. 25\\.\\n+mi$",
+   ""
+  ],
+  [
+   "^a\\. ton„i[^\\n]*\\n",
+   ""
+  ],
+  [
+   "^svojoj naudi\\? - Mat\\. 16, 26\\.$",
+   ""
+  ],
+  [
+   "^Ti a r\\.i«[^\\n]*$",
+   ""
+  ],
+  [
+   "^Koji uzvjeruje i P okr[^\\n]*\\n+ne uzvjeruje , osudi# ce\\*\\n+• a koji\\n+»$",
+   ""
+  ],
+  [
+   "^, c „i ćete tako iz&~\\n+Ako ne budete činili pokore,\\n+nuli- - Lk\\. 13, 3\\.$",
+   ""
+  ],
+  [
+   "^Kn„ na • —[^\\n]*$",
+   ""
+  ],
+  [
+   "Franjo je isprva\\n+dfi, sjeme Božjih riječi pade;\\?\\n+ie se više moliti i napo\\| r[^\\n]*\\n+pozivu\\. t\\* »»$",
+   "Franjo je isprva […]"
+  ],
+  [
+   "^Luk\\. 5 , tt$",
+   "Luk. 5, 11."
+  ],
+  [
+   "Osim\\n+ft S ! et i krst 1[^\\n]*\\n+bvitala je",
+   "[…]\nSvitala je"
+  ],
+  [
+   "^•i POP 3 -!® crkve",
+   "[…] crkve"
+  ],
+  [
+   "^ik 3 \" Bunt",
+   "ika. Bunt"
+  ],
+  [
+   "sobom bar\\n+\\^\\^ U[^\\n]*pouzdanje u Boga",
+   "sobom bar\n[…] pouzdanje u Boga"
+  ],
+  [
+   "^Godinu dana putovao je sv\\. Franjo Ksaver\\n+morem i 3 542\\. stiže",
+   "••• [naslov u snimci nečitljiv]\n\nGodinu dana putovao je sv. Franjo Ksaver\nmorem i 1542. stiže"
+  ],
+  [
+   "^Marcel izvrši svoj zavjet i ode u indijske\\n+p- [^\\n]*$",
+   "Marcel izvrši svoj zavjet i ode u indijske […]"
+  ],
+  [
+   "^HODOČAŠĆE\\. 1536\\.$",
+   "\n••• Hodočašće, 1536\n"
+  ],
+  [
+   "^IETINJSTVO, 1512 \\.$",
+   "\n••• Djetinjstvo, 1512\n"
+  ],
+  [
+   "^OBRAĆENJE, 1533\\.$",
+   "\n••• Obraćenje, 1533\n"
+  ],
+  [
+   "^ZAVJET, 1534\\.$",
+   "\n••• Zavjet, 1534\n"
+  ],
+  [
+   "^POSLANJE, 1540\\.$",
+   "\n••• Poslanje, 1540\n"
+  ],
+  [
+   "^OPROŠTAJ, 1541$",
+   "\n••• Oproštaj, 1541\n"
+  ],
+  [
+   "^s nusLinnNon, 1542\\.$",
+   "\n••• S muslimanom, 1542\n"
+  ],
+  [
+   "^ČUDOTVORAC, 1543\\.$",
+   "\n••• Čudotvorac, 1543\n"
+  ],
+  [
+   "^ŽIVINE SLUGE, 1543\\.$",
+   "\n••• Živine sluge, 1543\n"
+  ],
+  [
+   "^VELIKA iETVA, 1544\\.$",
+   "\n••• Velika žetva, 1544\n"
+  ],
+  [
+   "^GREŠNIK, 1545\\.$",
+   "\n••• Grešnik, 1545\n"
+  ],
+  [
+   "^U NOĆNOJ nOLlTVI, 1545\\.$",
+   "\n••• U noćnoj molitvi, 1545\n"
+  ],
+  [
+   "^NR OTOKU nnBOINI, 1546\\.$",
+   "\n••• Na otoku Amboini, 1546\n"
+  ],
+  [
+   "^IZGUBLJENO RASPELO, 1546$",
+   "\n••• Izgubljeno raspelo, 1546\n"
+  ],
+  [
+   "^Nfl OTOKU NUSm-flUT\\. 1546\\.$",
+   "\n••• Na otoku Nusalaut, 1546\n"
+  ],
+  [
+   "^Nfl OBALI TERNflTESfl, 1546$",
+   "\n••• Na obali Ternatesa, 1546\n"
+  ],
+  [
+   "^NA MORO OTOCIMA, 1546\\.$",
+   "\n••• Na Moro otocima, 1546\n"
+  ],
+  [
+   "^aČINSKO ČUUO, 1547\\.$",
+   "\n••• Ačinsko čudo, 1547\n"
+  ],
+  [
+   "^PROPOVIJEDA U JAPANU, 1549\\.$",
+   "\n••• Propovijeda u Japanu, 1549\n"
+  ],
+  [
+   "^KSfiVER I NINŠIT, »550\\.$",
+   "\n••• Ksaver i Ninšit, 1550\n"
+  ],
+  [
+   "^POVRATAK IZ MITAKA, 1551\\.$",
+   "\n••• Povratak iz Mijaka, 1551\n"
+  ],
+  [
+   "^IDE KRALJU OD BUNGfl, 1551\\.$",
+   "\n••• Ide kralju od Bunga, 1551\n"
+  ],
+  [
+   "^SHRT, 1552\\.$",
+   "\n••• Smrt, 1552\n"
+  ],
+  [
+   "^MOĆNI ZAGOVORNIK$",
+   "\n••• Moćni zagovornik\n"
+  ],
+  [
+   "^(\\W|\\d{1,2}|[a-zA-Z]|[^\\w\\n]{1,5}|\\W*[a-z]\\W*)$",
+   ""
+  ]
+ ],
+ "heads": [
+  [
+   2,
+   "^•••"
+  ]
+ ],
+ "titled": false,
+ "first": "Uvod",
+ "skip": "S muslimanom",
+ "whole": false,
+ "sub": [
+  [
+   "^• ",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "s\\\\ oca",
+   "sveca"
+  ],
+  [
+   "strahopoeitanje",
+   "strahopočitanje"
+  ],
+  [
+   "krivovjemici",
+   "krivovjernici"
+  ],
+  [
+   "je l Ignacije",
+   "je i Ignacije"
+  ],
+  [
+   "ispite lz",
+   "ispite iz"
+  ],
+  [
+   "nšs noćnih",
+   "na noćnih"
+  ],
+  [
+   "prema dogovora",
+   "prema dogovoru"
+  ],
+  [
+   "Par riz",
+   "Pariz"
+  ],
+  [
+   "\\bbi\\. Petra",
+   "bl. Petra"
+  ],
+  [
+   "njegova brata Juana\\. On",
+   "njegova brata Juana. On"
+  ],
+  [
+   "izmaoe očima",
+   "izmače očima"
+  ],
+  [
+   "zapo cima",
+   "započima"
+  ],
+  [
+   "Ivan IH\\.",
+   "Ivan III."
+  ],
+  [
+   "Idile i naučavajte",
+   "Idite i naučavajte"
+  ],
+  [
+   "polagali ruke, i ozdravljal ce",
+   "polagati ruke, i ozdravljat će"
+  ],
+  [
+   "raža-?; ?rao",
+   "razarao"
+  ],
+  [
+   "ih pouci,",
+   "ih pouči,"
+  ],
+  [
+   "Makua iribari",
+   "Makua ribari"
+  ],
+  [
+   "\\boejlonskim",
+   "cejlonskim"
+  ],
+  [
+   "jednu kajh ?pelu",
+   "jednu kapelu"
+  ],
+  [
+   "istrgnemu bič",
+   "istrgne mu bič"
+  ],
+  [
+   "zaldrža",
+   "zadrža"
+  ],
+  [
+   "đađnete",
+   "dadnete"
+  ],
+  [
+   "ponuđise",
+   "ponudiše"
+  ],
+  [
+   "đuš ?manina",
+   "dušmanina"
+  ],
+  [
+   "vojnika i grar ?dana",
+   "vojnika i građana"
+  ],
+  [
+   "zlatno simce",
+   "zlatno sunce"
+  ],
+  [
+   "ođazva",
+   "odazva"
+  ],
+  [
+   "obrasćenia",
+   "obraćenja"
+  ],
+  [
+   "pružatjući",
+   "pružajući"
+  ],
+  [
+   "SMarcel",
+   "Marcel"
+  ],
+  [
+   "opet došao j zatražio",
+   "opet došao i zatražio"
+  ],
+  [
+   "Fra\\* njo",
+   "Franjo"
+  ],
+  [
+   "\\* ?Hative",
+   "iz Hative"
+  ],
+  [
+   "Manoel iz Hative\\.",
+   "Manoel iz Hative."
+  ],
+  [
+   "slijepcima\\. '",
+   "slijepcima."
+  ],
+  [
+   "Slijepci sa i vođe",
+   "Slijepci su i vođe"
+  ],
+  [
+   "ovdje svetae",
+   "ovdje svetac"
+  ],
+  [
+   "\\bsvetae\\b",
+   "svetac"
+  ],
+  [
+   "pute vi Božji",
+   "putevi Božji"
+  ],
+  [
+   "Ksav?Ver|KsaVer",
+   "Ksaver"
+  ],
+  [
+   "svojoj dusi",
+   "svojoj duši"
+  ],
+  [
+   "Ali budini mu",
+   "Ali budini mu"
+  ],
+  [
+   "tim građom",
+   "tim gradom"
+  ],
+  [
+   "Bogu,' Stv",
+   "Bogu, Stv"
+  ],
+  [
+   "Tn se mjeseca",
+   "Tri se mjeseca"
+  ],
+  [
+   "Svagdjie",
+   "Svagdje"
+  ],
+  [
+   "ni jesu",
+   "nijesu"
+  ],
+  [
+   "on ta-mo|on ta mo",
+   "on tamo"
+  ],
+  [
+   "raspravu\\* na",
+   "raspravu, na"
+  ],
+  [
+   "Braćoi",
+   "Braćo"
+  ],
+  [
+   "Otokom",
+   "Otokom"
+  ],
+  [
+   "Malovjemi",
+   "Malovjerni"
+  ],
+  [
+   "Iza, svečanosti",
+   "Iza svečanosti"
+  ],
+  [
+   "da, vodi brigu",
+   "da vodi brigu"
+  ],
+  [
+   "Mastrilli D\\. L,",
+   "Mastrilli D. I.,"
+  ],
+  [
+   "prs ma",
+   "prsima"
+  ],
+  [
+   "Pranju i nabacivao",
+   "Franju i nabacivao"
+  ],
+  [
+   "staram dvorcu",
+   "starom dvorcu"
+  ],
+  [
+   "dozvoliti da propovijeda, i tada će bn",
+   "dozvoliti da propovijeda, i tada će on"
+  ],
+  [
+   "vrlo nar ?klono",
+   "vrlo naklono"
+  ],
+  [
+   "\\bc\\(ar,",
+   "car,"
+  ],
+  [
+   "urođeničkoj|'urođeničkoj",
+   "urođeničkoj"
+  ],
+  [
+   "Ne đ",
+   "Ne d"
+  ],
+  [
+   "umre \\.\\.,",
+   "umre..."
+  ],
+  [
+   "na\\* me",
+   "na me"
+  ],
+  [
+   "Gospe.nBIN",
+   "Gospe"
+  ],
+  [
+   "s\\\\ eca",
+   "sveca"
+  ],
+  [
+   "organizatomom",
+   "organizatornom"
+  ],
+  [
+   "Na\\. čelu",
+   "Na čelu"
+  ],
+  [
+   "sada za>-puti|sada za>puti",
+   "sada zaputi"
+  ],
+  [
+   "nemu dar de odmah",
+   "nemu dade odmah"
+  ],
+  [
+   "revnošću dar ?de",
+   "revnošću dade"
+  ],
+  [
+   "Fm a Istoku",
+   "Na Istoku"
+  ],
+  [
+   "Par a veri",
+   "Paraveri"
+  ],
+  [
+   "slijepcima\\. '",
+   "slijepcima."
+  ],
+  [
+   "ni s\\\\ eca",
+   "ni sveca"
+  ],
+  [
+   "raspetoga\\. ■ Mk",
+   "raspetoga. - Mk"
+  ],
+  [
+   "16 „ 9",
+   "16, 9"
+  ]
+ ],
+ "names": [
+  "Paravera",
+  "Paraveri",
+  "Paraverima",
+  "Paraveru",
+  "Hanširu",
+  "Hanširovom",
+  "Ninšit",
+  "Ninšita",
+  "bonce",
+  "bonceva",
+  "bončeva",
+  "boncima",
+  "ačinski",
+  "amboinskih",
+  "Alfurima",
+  "molučkih",
+  "cejlonskim",
+  "cejlonski",
+  "kantonski",
+  "kantonskog",
+  "madurskih",
+  "morojskim",
+  "morojskih",
+  "melindijskih",
+  "navariski"
+ ]
+}

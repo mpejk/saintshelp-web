@@ -1,0 +1,871 @@
+{
+ "title": "Kita ruža na čast svete Terezije Maloga Isusa",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Iz molitvenika su uzete molitve svetoj Tereziji, devetnica, trodnevnica za bolesnike i molitve koje je sama sastavila; misa, pričesne molitve, blagoslov ruža i pjesme nisu",
+ "translator": "",
+ "edition": "Split, 1941.",
+ "written": "1941.",
+ "shelf": "classics",
+ "order": 60,
+ "ia": "kita_ruza_na_cast_sv_terezije_maloga_isusa_1941",
+ "file": 0,
+ "evidence": "Kita ruža na čast sv. Terezije Maloga Isusa. Pretiskano s dopuštenjem Biskupskog Ordinarijata u Splitu od 16. V. 1941. br. 1393/41. U sadržaju je od osoba naveden samo Mil. Pavelić uz pjesmu, koja ovdje nije uzeta.",
+ "rights": "Tiskano 1941.; ni sastavljač ni prevoditelj nisu navedeni. Slučaj: bez imena, tiskano do 1945.",
+ "text": [
+  [
+   "^\\s*[—-]? ?\\.?(\\d{1,3}|1B|B8) ?[—-]?( [—-] \\d{1,3} [—-]?)?\\s*$",
+   ""
+  ],
+  [
+   "^[;,. ]*\\(? ?1? ?— \\d+ —$",
+   ""
+  ],
+  [
+   "^— ?'?\\.?\\d+ ?—?$|^\\d+ —$",
+   ""
+  ],
+  [
+   "^[a-zA-Z.(|t^ X{}■•1]{1,3}$",
+   ""
+  ],
+  [
+   "^UVOD\\s*$",
+   "\n@@Uvod\n"
+  ],
+  [
+   "^PRVI DAN\\s*\\n+DEVETNICA\\s*\\n+Sv\\. TEREZI\\] I M\\. I\\.\\s*\\n+PRIPRAVNA MOLITVA\\s*$",
+   "\n@@Devetnica svetoj Tereziji\n\n##Pripravna molitva\n"
+  ],
+  [
+   "^(Spasitelju! Amen\\.)\\s*\\n+(?=Slavna sv\\. Terezijo Maloga Isusa,\\s*\\n+isprosi mi, molim)",
+   "\\1\\n\\n##Prvi dan\\n\\n"
+  ],
+  [
+   "^LITANIJE\\s*\\n+u čast\\s*\\n+Sv\\. TEREZIJE M\\. I\\.\\s*$",
+   "\n@@Litanije u čast svete Terezije\n"
+  ],
+  [
+   "^Trodnevnica za bolesnike\\s*$",
+   "\n@@Trodnevnica za bolesnike\n"
+  ],
+  [
+   "^Devetnica Presu- Trojstvu\\s*$",
+   "\n@@Devetnica Presvetom Trojstvu\n"
+  ],
+  [
+   "^Vjenčić Svetoj Tereziji\\s*\\n+koji može služiti za devetnicu\\s*$",
+   "\n@@Vjenčić svetoj Tereziji\n"
+  ],
+  [
+   "^Trodnevna zahvala\\s*$",
+   "\n@@Trodnevna zahvala\n"
+  ],
+  [
+   "^Blagoslov' ruža\\s*$",
+   "\n@@Blagoslov ruža\n"
+  ],
+  [
+   "^Duhovno hodočašće u Lisieux\\s*\\n+da s ?e postignu milosti\\s*$",
+   "\n@@Duhovno hodočašće u Lisieux\n"
+  ],
+  [
+   "^Molitva Božanskom Djetešcu Isusu\\s*\\n+Molitva Božanskom Djetešcu Isusu\\s*\\n+za postignuće milosti\\s*$",
+   "\n@@Molitva Božanskom Djetešcu Isusu\n"
+  ],
+  [
+   "^Molitva Bezgriješnom Začeću\\s*$",
+   "\n@@Molitva Bezgrješnom Začeću\n"
+  ],
+  [
+   "^Molitva za svaki dan\\s*$",
+   "\n@@Molitva za svaki dan\n"
+  ],
+  [
+   "^RAZNE MOLITVE\\s*\\n+Sv\\. TEREZI ?JI M\\. I\\.\\s*\\n+MOLITVA\\s*\\n+SV\\. TEREZI ?JI MALOGA ISUSA\\s*$",
+   "\n@@Molitva svetoj Tereziji Maloga Isusa\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA USTRAJNOST U DOBRU\\s*$",
+   "\n@@Molitva za ustrajnost u dobru\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+KOJOM ODABIREŠ SV\\. TEREZIJU\\s*\\n+SVOJOM ZAŠTITNICOM\\s*$",
+   "\n@@Molitva kojom odabireš svetu Tereziju svojom zaštitnicom\n"
+  ],
+  [
+   "^MOLITVA RODITELJA\\s*\\n+ZA SVOJU DJECU\\s*$",
+   "\n@@Molitva roditelja za svoju djecu\n"
+  ],
+  [
+   "^MOLITVA DJECE\\s*\\n+ZA SVOJE RODITELJE\\s*$",
+   "\n@@Molitva djece za svoje roditelje\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA OBRAĆENJE DRAGE OSOBE\\s*$",
+   "\n@@Molitva za obraćenje drage osobe\n"
+  ],
+  [
+   "^MOLITVA ZA MIR U OBITELJI\\s*$",
+   "\n@@Molitva za mir u obitelji\n"
+  ],
+  [
+   "^MOLITVA ZA ONE KOJI SE\\s*\\n+PREPORUČUJU U NAŠIM\\s*\\n+MOLITVAMA\\s*$",
+   "\n@@Molitva za one koji se preporučuju u našim molitvama\n"
+  ],
+  [
+   "^MOLITVA ZA MLADEŽ\\s*$",
+   "\n@@Molitva za mladež\n"
+  ],
+  [
+   "^MOLITVA ZA IZBOR ZVANJA\\s*$",
+   "\n@@Molitva za izbor zvanja\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA SVEĆENIČKA ZVANJA\\s*$",
+   "\n@@Molitva za svećenička zvanja\n"
+  ],
+  [
+   "^MOLITVA ZA MISIJE\\s*$",
+   "\n@@Molitva za misije\n"
+  ],
+  [
+   "^MOLITVA REDOV NIL.E\\s*$",
+   "\n@@Molitva redovnice\n"
+  ],
+  [
+   "^MOLITVA NOVAKINJA\\s*$",
+   "\n@@Molitva novakinja\n"
+  ],
+  [
+   "^MOLITVA DJEVOJKE\\s*$",
+   "\n@@Molitva djevojke\n"
+  ],
+  [
+   "^MOLITVA ZA UMIRUĆE\\s*$",
+   "\n@@Molitva za umiruće\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA DRAGOG POKOJNIKA\\s*$",
+   "\n@@Molitva za dragog pokojnika\n"
+  ],
+  [
+   "^MOLITVA SV\\. OCA PAPE\\s*\\n+BENEDIKTA XV\\.\\s*$",
+   "\n@@Molitva svetog Oca Pape Benedikta XV.\n"
+  ],
+  [
+   "^Molitve\\s*\\n+koje je sastavila sv\\. Terezija M\\. I\\.\\s*\\n+DJELO PREDAJE\\s*\\n+kao žrtva paljenica milostive ljubavi\\s*$",
+   "\n@@Molitve koje je sastavila sveta Terezija Maloga Isusa\n\n##Djelo predaje kao žrtva paljenica milostive ljubavi\n"
+  ],
+  [
+   "^MOLITVA NEBESKOME OCU\\s*$",
+   "\n##Molitva Nebeskome Ocu\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA BOGU POSVEĆENE DUŠE\\s*$",
+   "\n##Molitva za Bogu posvećene duše\n"
+  ],
+  [
+   "^MOLITVA DJETEŠCU ISUSU\\s*$",
+   "\n##Molitva Djetešcu Isusu\n"
+  ],
+  [
+   "^MOLITVA SVETOM [OL][CI][UC][UE]?\\s*$",
+   "\n##Molitva Svetom Licu\n"
+  ],
+  [
+   "^MOLITVA\\s*\\n+ZA POSTIGNUĆE PONIZNOSTI\\s*$",
+   "\n##Molitva za postignuće poniznosti\n"
+  ],
+  [
+   "^PRVI DAN\\s*$",
+   "\n##Prvi dan\n"
+  ],
+  [
+   "^DRUGI DAN\\s*$",
+   "\n##Drugi dan\n"
+  ],
+  [
+   "^TREĆI DAN\\s*$",
+   "\n##Treći dan\n"
+  ],
+  [
+   "^ČETVRTI DAN\\s*$",
+   "\n##Četvrti dan\n"
+  ],
+  [
+   "^PETI DAN\\s*$",
+   "\n##Peti dan\n"
+  ],
+  [
+   "^ŠESTI DAN\\s*$",
+   "\n##Šesti dan\n"
+  ],
+  [
+   "^SEDMI DAN\\s*$",
+   "\n##Sedmi dan\n"
+  ],
+  [
+   "^OSMI DAN\\s*$",
+   "\n##Osmi dan\n"
+  ],
+  [
+   "^DEVETI DAN\\s*$",
+   "\n##Deveti dan\n"
+  ],
+  [
+   "^(\\([^()\\n]*)\\n+([^()\\n]*\\))\\s*$",
+   "\\1 \\2"
+  ],
+  [
+   "^moli za me!$|^[Ii] ?moli za me!$",
+   "moli za me!"
+  ],
+  [
+   "^\\(Samo za[^)]*\\)$",
+   ""
+  ],
+  [
+   "^\\(Svaki dan ista\\.\\)$",
+   ""
+  ],
+  [
+   "^\\(Ostalo kao prvi da.\\.\\)$",
+   "\n(Ostalo kao prvi dan.)\n"
+  ],
+  [
+   "^(Slavna sv\\. Terezijo Maloga Isusa,)[' !]*\\n+(?=moli)",
+   "\n\\1 "
+  ],
+  [
+   "^\\((?:300 dana|Svaki put)[^)]*\\)\\s*$",
+   ""
+  ],
+  [
+   "^(Razmatranje|Molitva)\\s*$",
+   "\\n\\1\\n"
+  ],
+  [
+   "^(\\d)\\. — ",
+   "\\n\\1. — "
+  ],
+  [
+   "m a-\\s*\\n+1 o m put u,",
+   "malom putu,"
+  ],
+  [
+   "m a 1 u,",
+   "malu,"
+  ],
+  [
+   "r uža i svojih",
+   "ruža i svojih"
+  ],
+  [
+   "IVrežija",
+   "Terezija"
+  ],
+  [
+   "^8vrn\\\\?\\\\? sv",
+   "Svrni, sv"
+  ],
+  [
+   "^(Sv\\. Terezijo \\.\\.\\. ?i ,?t\\. d\\.)\\s*$",
+   "\\n\\1\\n"
+  ],
+  [
+   "^\\(((?:Oče|Oč©|Zdravo|Zatim|Ostalo)[^)]*)\\)\\.?:?",
+   "\\n\\n(\\1)\\n\\n"
+  ],
+  [
+   "^Zaziv: ",
+   "\nZaziv: "
+  ],
+  [
+   "^0 (?=[a-zA-ZčćžšđČĆŽŠĐ])",
+   "O "
+  ],
+  [
+   "([ .])0,? (?=(kad|kojim) )",
+   "\\1O "
+  ],
+  [
+   "^Vječni (Oče|Duše)",
+   "\\nVječni \\1"
+  ],
+  [
+   "^(?=Neka bude slavljen i hvaljen)",
+   "\n"
+  ],
+  [
+   "^(?=Božansko Djetešce, Ti si)",
+   "\n"
+  ],
+  [
+   "^[‘'; ]+(?=[A-ZČĆŽŠĐ(])",
+   ""
+  ]
+ ],
+ "start": "^@@Uvod",
+ "stop": "^(Sv\\. Maloj|SV\\. MALOJ|SVETOJ MALOJ|MALOJ)",
+ "heads": [
+  [
+   1,
+   "^@@"
+  ],
+  [
+   2,
+   "^##"
+  ]
+ ],
+ "titled": false,
+ "rename": {
+  "@@Uvod": "Uvod",
+  "@@Devetnica svetoj Tereziji": "Devetnica svetoj Tereziji",
+  "##Pripravna molitva": "Pripravna molitva",
+  "##Prvi dan": "Prvi dan",
+  "##Drugi dan": "Drugi dan",
+  "##Treći dan": "Treći dan",
+  "##Četvrti dan": "Četvrti dan",
+  "##Peti dan": "Peti dan",
+  "##Šesti dan": "Šesti dan",
+  "##Sedmi dan": "Sedmi dan",
+  "##Osmi dan": "Osmi dan",
+  "##Deveti dan": "Deveti dan",
+  "@@Litanije u čast svete Terezije": "Litanije u čast svete Terezije",
+  "@@Trodnevnica za bolesnike": "Trodnevnica za bolesnike",
+  "@@Vjenčić svetoj Tereziji": "Vjenčić svetoj Tereziji",
+  "@@Trodnevna zahvala": "Trodnevna zahvala",
+  "@@Duhovno hodočašće u Lisieux": "Duhovno hodočašće u Lisieux",
+  "@@Molitva Božanskom Djetešcu Isusu": "Molitva Božanskom Djetešcu Isusu",
+  "@@Molitva Bezgrješnom Začeću": "Molitva Bezgrješnom Začeću",
+  "@@Molitva za svaki dan": "Molitva za svaki dan",
+  "@@Molitva svetoj Tereziji Maloga Isusa": "Molitva svetoj Tereziji Maloga Isusa",
+  "@@Molitva za ustrajnost u dobru": "Molitva za ustrajnost u dobru",
+  "@@Molitva kojom odabireš svetu Tereziju svojom zaštitnicom": "Molitva kojom odabireš svetu Tereziju svojom zaštitnicom",
+  "@@Molitva roditelja za svoju djecu": "Molitva roditelja za svoju djecu",
+  "@@Molitva djece za svoje roditelje": "Molitva djece za svoje roditelje",
+  "@@Molitva za obraćenje drage osobe": "Molitva za obraćenje drage osobe",
+  "@@Molitva za mir u obitelji": "Molitva za mir u obitelji",
+  "@@Molitva za one koji se preporučuju u našim molitvama": "Molitva za one koji se preporučuju u našim molitvama",
+  "@@Molitva za mladež": "Molitva za mladež",
+  "@@Molitva za izbor zvanja": "Molitva za izbor zvanja",
+  "@@Molitva za svećenička zvanja": "Molitva za svećenička zvanja",
+  "@@Molitva za misije": "Molitva za misije",
+  "@@Molitva redovnice": "Molitva redovnice",
+  "@@Molitva novakinja": "Molitva novakinja",
+  "@@Molitva djevojke": "Molitva djevojke",
+  "@@Molitva za umiruće": "Molitva za umiruće",
+  "@@Molitva za dragog pokojnika": "Molitva za dragog pokojnika",
+  "@@Molitva svetog Oca Pape Benedikta XV": "Molitva svetog Oca Pape Benedikta XV",
+  "@@Molitve koje je sastavila sveta Terezija Maloga Isusa": "Molitve koje je sastavila sveta Terezija Maloga Isusa",
+  "##Djelo predaje kao žrtva paljenica milostive ljubavi": "Djelo predaje kao žrtva paljenica milostive ljubavi",
+  "##Molitva Nebeskome Ocu": "Molitva Nebeskome Ocu",
+  "##Molitva za Bogu posvećene duše": "Molitva za Bogu posvećene duše",
+  "##Molitva Djetešcu Isusu": "Molitva Djetešcu Isusu",
+  "##Molitva Svetom Licu": "Molitva Svetom Licu",
+  "##Molitva za postignuće poniznosti": "Molitva za postignuće poniznosti"
+ },
+ "names": [],
+ "whole": true,
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "cuts": [
+  [
+   "^SVETA MISA",
+   "^@@Devetnica svetoj"
+  ]
+ ],
+ "keep": "(?i)(sv\\.|sveta) terezijo|^(\\d\\. —|Sveta|Sveti|Isusa|moli za me|Gospodine|Krste|Jaganjče|Zaziv|Vječni)|^ti si|^\\(",
+ "skip": "^@@(Blagoslov ruža|Devetnica Presvetom)",
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "« ,",
+   "«,"
+  ],
+  [
+   "’",
+   "'"
+  ],
+  [
+   "^Slavna sv\\. Terezijo Maloga Isusa,! moli za nas! I$",
+   "Slavna sv. Terezijo Maloga Isusa, moli za nas!"
+  ],
+  [
+   "se\\.najgorom",
+   "se najgorom"
+  ],
+  [
+   "premda\\. si",
+   "premda si"
+  ],
+  [
+   "Isprosi, i meni",
+   "Isprosi i meni"
+  ],
+  [
+   "prošle \\( grijehe",
+   "prošle grijehe"
+  ],
+  [
+   "Terezijo 1, anđ",
+   "Terezijo, anđ"
+  ],
+  [
+   "mučeništva, a Sv",
+   "mučeništva, Sv"
+  ],
+  [
+   "bolesnih, g Sv,",
+   "bolesnih, Sv."
+  ],
+  [
+   "u Božju Sv\\.",
+   "u Božju […], Sv."
+  ],
+  [
+   "Pomolimo +[©]? ?e !|Pomolimo +e!",
+   "Pomolimo se!"
+  ],
+  [
+   "Ajnen",
+   "Amen"
+  ],
+  [
+   "preporucam",
+   "preporučam"
+  ],
+  [
+   "zdušni je",
+   "zdušnije"
+  ],
+  [
+   "koja\\. im",
+   "koja im"
+  ],
+  [
+   "ruža\\.«;",
+   "ruža«;"
+  ],
+  [
+   "Malenog put a«",
+   "Malenog puta«"
+  ],
+  [
+   ", (?=(Sv\\. Terezijo,|Sveta [MBD]|Sine, Otk|Duše Sveti, Bože|Sveto Troj|Jaganjče Božji, koji od))",
+   ", ⏎ "
+  ],
+  [
+   " (?=Moli za nas!$)",
+   ", ⏎ "
+  ],
+  [
+   "Gospodine! (?=Jaganjče)",
+   "Gospodine! ⏎ "
+  ],
+  [
+   "Pomolimo\\W+e ?!",
+   "Pomolimo se!"
+  ],
+  [
+   "pouzdan 3 e u",
+   "pouzdanje u"
+  ],
+  [
+   "usliši » moju",
+   "usliši moju"
+  ],
+  [
+   "vjerni 1\\. št",
+   "vjerni št"
+  ],
+  [
+   "moli za nas! I$",
+   "moli za nas!"
+  ],
+  [
+   "potrebama\\. 1 Ona",
+   "potrebama. I Ona"
+  ],
+  [
+   "zaštitu!\\. \\.\\.",
+   "zaštitu!..."
+  ],
+  [
+   "mi- ■ ?losrđni",
+   "milosrdni"
+  ],
+  [
+   "pouzdaj e u",
+   "pouzdaje u"
+  ],
+  [
+   "k Tebi r milos",
+   "k Tebi, milos"
+  ],
+  [
+   "za- j govorom,\\.da",
+   "zagovorom, da"
+  ],
+  [
+   "prezreti 1': odb",
+   "prezreti i odb"
+  ],
+  [
+   "uzljubim\\. jed",
+   "uzljubim jed"
+  ],
+  [
+   ",, ",
+   ", "
+  ],
+  [
+   "žalosti r \\( adi",
+   "žalosti radi"
+  ],
+  [
+   "spasenja! ti si",
+   "spasenja! Ti si"
+  ],
+  [
+   "me\\. slavna",
+   "me, slavna"
+  ],
+  [
+   "u\\?\\$a\\.-u: -samostan",
+   "ušla u samostan"
+  ],
+  [
+   "kršćanske i\\.redovničke sa-\\?- vršeno",
+   "kršćanske i redovničke savršeno"
+  ],
+  [
+   "kao\\. nasip",
+   "kao nasip"
+  ],
+  [
+   "krejjosti",
+   "kreposti"
+  ],
+  [
+   "mi- ■ losrđni",
+   "milosrdni"
+  ],
+  [
+   " \\bise\\b",
+   " se"
+  ],
+  [
+   "p-uti",
+   "puti"
+  ],
+  [
+   "preporueam",
+   "preporučam"
+  ],
+  [
+   "zaštinice",
+   "zaštitnice"
+  ],
+  [
+   "tserafskom",
+   "serafskom"
+  ],
+  [
+   "mr- tvenju",
+   "mrtvenju"
+  ],
+  [
+   "— reda, ®",
+   "reda,"
+  ],
+  [
+   " [®~S]( |$)",
+   " "
+  ],
+  [
+   "grijeh©",
+   "grijehe"
+  ],
+  [
+   "zađobivši",
+   "zadobivši"
+  ],
+  [
+   "vrijeđnija",
+   "vrjednija"
+  ],
+  [
+   "očima\\. Božjim",
+   "očima Božjim"
+  ],
+  [
+   "[■©]",
+   ""
+  ],
+  [
+   "po\\^? ?novno",
+   "ponovno"
+  ],
+  [
+   "svetaca, dijeli",
+   "svetaca, dijeli"
+  ],
+  [
+   "naredbama,$",
+   "naredbama."
+  ],
+  [
+   "us liši",
+   "usliši"
+  ],
+  [
+   "potrebujeml",
+   "potrebujem!"
+  ],
+  [
+   "u Boga\\.\\.\\. Pomozi",
+   "u Boga... Pomozi"
+  ],
+  [
+   "utjeeem",
+   "utječem"
+  ],
+  [
+   "ispunie",
+   "ispunio"
+  ],
+  [
+   "pobožrnosti",
+   "pobožnosti"
+  ],
+  [
+   "jđodom",
+   "plodom"
+  ],
+  [
+   "nađahnjuj",
+   "nadahnjuj"
+  ],
+  [
+   "Bo,g",
+   "Bog"
+  ],
+  [
+   "dru,g",
+   "drug"
+  ],
+  [
+   "dragoeijenjenu",
+   "dragocijenjenu"
+  ],
+  [
+   "if'\\.ihov",
+   "njihov"
+  ],
+  [
+   "Preči ?sto\\. Dje\\.ietr",
+   "Prečistu Djevicu"
+  ],
+  [
+   "ušla u: -samostan|u\\?\\$a\\.-u : -samostan",
+   "ušla u samostan"
+  ],
+  [
+   "evanđebskoj\\. savr",
+   "evanđeoskoj savr"
+  ],
+  [
+   "redovnici-?,? ?ka",
+   "redovnička"
+  ],
+  [
+   "duhovkv\\|v",
+   "duhovne"
+  ],
+  [
+   "iebiA",
+   "tebi,"
+  ],
+  [
+   "tako\\. postanem",
+   "tako postanem"
+  ],
+  [
+   "zavjete' i",
+   "zavjete i"
+  ],
+  [
+   "cistilišnik",
+   "čistilišnih"
+  ],
+  [
+   "jeđinoro\\.đeni Sin\\.",
+   "jedinorođeni Sin,"
+  ],
+  [
+   "m'losti",
+   "milosti"
+  ],
+  [
+   "kakobih",
+   "kako bih"
+  ],
+  [
+   "svetiSine",
+   "svetičine"
+  ],
+  [
+   "Isuse,, ",
+   "Isuse, "
+  ],
+  [
+   "napast da! post",
+   "napast da post"
+  ],
+  [
+   "Ti si' uvijek",
+   "Ti si uvijek"
+  ],
+  [
+   "uzdam!$",
+   "uzdam!"
+  ],
+  [
+   "pred Tobom kao",
+   "pred Tobom kao"
+  ],
+  [
+   " t$",
+   ""
+  ],
+  [
+   "Nc možemo u- par redaka",
+   "Ne možemo u par redaka"
+  ],
+  [
+   "Svetice, \\. a",
+   "Svetice, a"
+  ],
+  [
+   "Tcrezij",
+   "Terezij"
+  ],
+  [
+   "Ona jc sama",
+   "Ona je sama"
+  ],
+  [
+   "^>Tkogod",
+   "»Tkogod"
+  ],
+  [
+   "on žalost mlaki|na žalost mlaki",
+   "na žalost - mlaki"
+  ],
+  [
+   "upravo n šta",
+   "upravo ništa"
+  ],
+  [
+   "8y, 4",
+   "89, 4"
+  ],
+  [
+   "posjed Tebe",
+   "posjed Tebe"
+  ],
+  [
+   "kao\\.lice",
+   "kao lice"
+  ],
+  [
+   "spas duša, nego",
+   "spas duša, nego"
+  ],
+  [
+   "Beci za me",
+   "Reci za me"
+  ],
+  [
+   "Kađujem",
+   "Radujem"
+  ],
+  [
+   "Ti Bi se puna",
+   "Ti si se puna"
+  ],
+  [
+   "uživati, u nebu",
+   "uživati u nebu"
+  ],
+  [
+   "pomozi ?mi, da",
+   "pomozi mi, da"
+  ],
+  [
+   "^[Ii] moli za me",
+   "moli za me"
+  ],
+  [
+   "najtišeg!«;?",
+   "najvišeg"
+  ],
+  [
+   "u, meni",
+   "u meni"
+  ],
+  [
+   "samo- staj",
+   "samostaj"
+  ],
+  [
+   "uđostoj",
+   "udostoj"
+  ],
+  [
+   "za- ?[jI]? ?•govorom,\\.da",
+   "zagovorom, da"
+  ],
+  [
+   "zahvaljuje(?= tvojoj)",
+   "zahvaljuje"
+  ],
+  [
+   "srcu\\. uspomena",
+   "srcu uspomena"
+  ],
+  [
+   "prozirnije moju dušu\\. ustr",
+   "prožimlje moju dušu, ustr"
+  ]
+ ]
+}

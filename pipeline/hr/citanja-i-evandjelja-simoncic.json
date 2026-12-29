@@ -1,0 +1,2194 @@
+{
+ "title": "Čitanja i evanđelja za nedjelje i blagdane crkvenoga godišta, s tumačenjem i poučenjem",
+ "author": "Đuro Šimončić",
+ "dates": "",
+ "about": "Župnik u Gracu kod Vrbovca. Uz svako evanđelje kratko tumačenje i poučenje; raspored čitanja je onaj prije liturgijske obnove 1969.",
+ "translator": "",
+ "written": "",
+ "shelf": "sermons",
+ "ia": "citanja_i_evandjelja_za_sve_nedjelje_i_blagdane_crkvenoga_godista_1904-djuro_simoncic",
+ "order": 65,
+ "titled": false,
+ "edition": "Zagreb, Ignjat Granitz, 1904.; stranice, kojih u primjerku nema, dodane su iz starijega izdanja iste knjige (stariji pravopis). Čitanja, evanđelja i poučenja tiskana su redom, kako je u knjizi; oznake poglavlja i redaka ispuštene su, a nečitljiva mjesta označena su s […].",
+ "rights": "Tiskano 1904. (prije 1915.); godina smrti Đure Šimončića, župnika u Gracu kod Vrbovca, nije utvrđena.",
+ "evidence": "Čitanja i evanđelja za nedjelje i blagdane crkvenoga godišta. Za niže pučke škole u Hrvatskoj i Slavoniji sastavio Đuro Šimončić, župnik u Gracu kod Vrbovca. Odobrila duhovna oblast nadbiskupska u Zagrebu. Tisak Ign. Granitza u Zagrebu. — „Čitanja i evanđelja od Šimončića. 1904.“ na dnu arka.",
+ "start": "^•••• O čitanjima",
+ "stop": "^vike$",
+ "sub": [],
+ "notes": "^zzzz",
+ "words": {
+  "korjćn": "korjen",
+  "mjegova": "njegova",
+  "gavršeno": "savršeno",
+  "nagitiše": "nasitiše",
+  "mmogo": "mnogo",
+  "ovalco": "ovako",
+  "gvećeničkoga": "svećeničkoga",
+  "naimi": "naime",
+  "učemika": "učenika",
+  "gvećenički": "svećenički",
+  "ogudu": "osudu",
+  "girote": "sirote",
+  "vječaomu": "vječnomu",
+  "hrepost": "krepost",
+  "trmja": "trnja",
+  "ogobito": "osobito",
+  "mečistoga": "nečistoga",
+  "mebeskoga": "nebeskoga",
+  "gažali": "sažali",
+  "gabraše": "sabraše",
+  "mjih": "njih",
+  "jedmoć": "jednoć",
+  "mebeskomu": "nebeskomu",
+  "njewovim": "njegovim",
+  "četifi": "četiri",
+  "trpljivošću": "trpljivošću",
+  "neznabošcći": "neznabošci",
+  "prvpovijeda": "pripovijeda",
+  "nslili": "mislili",
+  "pripovijela": "pripovijeda",
+  "lvusov": "Isusov",
+  "polelonite": "poklonite",
+  "fivanđelje": "evanđelje",
+  "razmičljajući": "razmišljajući",
+  "krivovjeret": "krivovjerci",
+  "isvijet": "i svijet",
+  "licemjeret": "licemjerci",
+  "prolivr": "protivi",
+  "rvaseviljeti": "rascviljeti",
+  "zaporjelio": "zapovjedio",
+  "fođako": "ovako",
+  "ggwršili": "svršili",
+  "lijubav": "ljubav",
+  "vokoše": "rekoše",
+  "rđavije": "rđavije",
+  "svjedoč": "svjedoč",
+  "genezavetskoga": "genezaretskoga",
+  "oidljivoj": "vidljivoj",
+  "orkvi": "crkvi",
+  "gvežite": "svežite",
+  "gtlješili": "griješili",
+  "blašen": "blažen",
+  "natmao": "najmao",
+  "svršavalt": "svršavali",
+  "maviještao": "naviještao",
+  "praboga": "pravoga",
+  "koristolo": "koristilo",
+  "vnače": "inače",
+  "ferstio": "krstio",
+  "ovalo": "ovako",
+  "lrazuje": "kazuje",
+  "doyodilo": "dogodilo",
+  "trebuo": "trebao",
+  "bogohuljeem": "bogohulcem",
+  "mnabrzo": "nabrzo",
+  "uskerišenoga": "uskrišenoga",
+  "htuo": "htio",
+  "povigi": "povisi",
+  "goćas": "noćas",
+  "došavči": "došavši",
+  "gvjetini": "svjetini",
+  "bakeldama": "Hakeldama",
+  "goravo": "Zdravo",
+  "govorali": "govorili",
+  "uslersnuo": "uskrsnuo",
+  "kršćunska": "kršćanska",
+  "učenvovma": "učenicima",
+  "šiljem": "šaljem",
+  "ojrašta": "oprašta",
+  "prispodobto": "prispodobio",
+  "nevjenja": "nevjerja",
+  "jarizeji": "farizeji",
+  "došrom": "dobrom",
+  "guvišak": "suvišak",
+  "potvrđi": "potvrdi",
+  "mnapolak": "napolak",
+  "vječhi": "vječni",
+  "kvjigod": "kojigod",
+  "huljada": "hiljada",
+  "natranto": "nahranio",
+  "uslerisiti": "uskrisiti",
+  "fijelovskoga": "tijelovskoga",
+  "napiatilo": "naplatilo",
+  "pozvamik": "pozvanik",
+  "dolra": "dobra",
+  "hkrivičnosti": "krivičnosti",
+  "omuljelo": "omiljelo",
+  "zamwziše": "zamrziše",
+  "datnašnje": "današnje",
+  "okoliin": "okolini",
+  "genezareiskom": "genezaretskom",
+  "uljezavši": "uljezavši",
+  "bgjati": "bojati",
+  "rcditelje": "roditelje",
+  "došuo": "došao",
+  "pokvamlt": "pokvarili",
+  "bogoljupeem": "bogoljupcem",
+  "qledaju": "gledaju",
+  "sumo": "samo",
+  "dioniima": "dionicima",
+  "blaženstvd": "blaženstva",
+  "lažijivom": "lažljivom",
+  "cariniči": "carinici",
+  "vazjašnjenje": "razjašnjenje",
+  "jerustlemsku": "jerusalemsku",
+  "rasvlakao": "rasplakao",
+  "isojeljuje": "iscjeljuje",
+  "usitrajne": "ustrajne",
+  "prevelive": "prevelike",
+  "meodlučni": "neodlučni",
+  "žimota": "života",
+  "kojr": "koji",
+  "zantjekali": "zanijekali",
+  "zabaćili": "zabacili",
+  "mitvih": "mrtvih",
+  "fapizeje": "farizeje",
+  "mušljahu": "mišljahu",
+  "počelv": "počeli",
+  "fojekakovih": "kojekakovih",
+  "jarizejsko": "farizejsko",
+  "kuščajući": "kušajući",
+  "genegaretskom": "genezaretskom",
+  "tzbječio": "izliječio",
+  "glaare": "glavare",
+  "diugim": "drugim",
+  "prtmuše": "primiše",
+  "dlobro": "dobro",
+  "bumt": "buni",
+  "teličanstveni": "veličanstveni",
+  "kucenuvši": "kucnuvši",
+  "žedovskomu": "židovskomu",
+  "kojdn": "kojem",
+  "buti": "biti",
+  "prpravljeni": "pripravljeni",
+  "djevkom": "djevicom",
+  "kraljevsto": "kraljevstvo",
+  "tvbja": "tvoja",
+  "letra": "Petra",
+  "zavoditelia": "zavoditelja",
+  "vodoslovljem": "rodoslovljem",
+  "evieće": "cvieće",
+  "medđenoga": "medenoga",
+  "fimljanima": "Rimljanima",
+  "jerusolima": "Jerusolima",
+  "prepušla": "prepušta",
+  "fartseja": "Farizeja",
+  "betamiju": "Betaniju",
+  "savjesli": "savjesti",
+  "zidova": "Židova",
+  "zidovi": "Židovi",
+  "gospodima": "Gospodina",
+  "spasuelj": "Spasitelj",
+  "droreče": "proreče",
+  "ocevima": "ocevima",
+  "užanje": "ufanje"
+ },
+ "names": [
+  "aleksandrijanačka",
+  "aleksandrijanska",
+  "bičovat",
+  "bjeljarska",
+  "bogoljublja",
+  "bratoljubivi",
+  "breg",
+  "carinički",
+  "cirenačka",
+  "crkvin",
+  "damašćanski",
+  "djelnik",
+  "dobrosrdnosti",
+  "docije",
+  "dočinje",
+  "hoćahu",
+  "hramarinu",
+  "imadoste",
+  "imađijahu",
+  "ismjehavati",
+  "izbrajaju",
+  "izgiboše",
+  "iznutrašnjega",
+  "jagnjetom",
+  "jarčja",
+  "jarčju",
+  "jedinorođenca",
+  "kafarnaumskoj",
+  "kupelju",
+  "libertinska",
+  "mamonu",
+  "misirske",
+  "misirskoj",
+  "mnapolak",
+  "mnogovećma",
+  "možebitu",
+  "napolak",
+  "navijestio",
+  "neistražljivi",
+  "neznabošćima",
+  "ocevima",
+  "oprosnim",
+  "oprosnoga",
+  "oprosnom",
+  "očišćavanju",
+  "partske",
+  "pohađuj",
+  "posvedba",
+  "posvedbu",
+  "potpomaga",
+  "pošćenju",
+  "požidovljenici",
+  "prekrilit",
+  "preopunu",
+  "prepadoče",
+  "pretsupaka",
+  "priestolom",
+  "probotka",
+  "proštirahu",
+  "razglašivahu",
+  "rđavije",
+  "saučenicima",
+  "saučeniku",
+  "sažežem",
+  "snosljiv",
+  "spočitujući",
+  "srdnja",
+  "srdnje",
+  "svađbeno",
+  "svršivati",
+  "takmenja",
+  "tijelovskoj",
+  "trpljivosti",
+  "trpljivošću",
+  "tvrdosrdnosti",
+  "ubistvom",
+  "uljezavši",
+  "uspropovijeda",
+  "uzovnici",
+  "uzovnicima",
+  "veleznamenite",
+  "vremenoslovnim",
+  "zakonoznancima",
+  "zbudu",
+  "zgodiše",
+  "znađemo",
+  "četverovlasnik",
+  "četvrtnika",
+  "škripnja",
+  "špulji",
+  "žanjući"
+ ],
+ "fix": [
+  [
+   "^\\(oj: (?=Ne plači)",
+   "joj: "
+  ],
+  [
+   "(?<= )ge(?=[ ,.;!]|$)",
+   "se"
+  ],
+  [
+   "\\b(?:[iíl]|\\[)sus(?=[aue]?\\b|ov)",
+   "Isus"
+  ],
+  [
+   "(?<= )hk(?= )",
+   "k"
+  ],
+  [
+   "(?<= )mije(?= )",
+   "nije"
+  ],
+  [
+   "(?<= )ma (?=jez|nj|to |mjest|zemlj|križu)",
+   "na "
+  ],
+  [
+   "umr'o",
+   "umr’o"
+  ],
+  [
+   "(?<= )[+€](?= )",
+   "i"
+  ],
+  [
+   "(?<=[a-zčćšđž,] )t(?= [a-zčćšđž])",
+   "i"
+  ],
+  [
+   "^\\W{0,3}\\*\\W{0,2}",
+   ""
+  ],
+  [
+   "(?<= )1(?= [a-zčćšđž])",
+   "i"
+  ],
+  [
+   "^1(?= [a-zčćšđž])",
+   "I"
+  ],
+  [
+   " [_|~\\\\^*#•°<>■®}{£¥€%]+(?= |$|[,.;])",
+   ""
+  ],
+  [
+   "(?<=\\w)[_|~\\\\^*#•°<>■®}{]+(?= |$|[,.;:!?])",
+   ""
+  ],
+  [
+   "(?<= )[_|~\\\\^*#•°<>■®}{£]+(?=\\w)",
+   ""
+  ],
+  [
+   ",(?=[a-zčćšđž]+[“‘])",
+   "„"
+  ],
+  [
+   "^sE B ske e X Kk F\\. R \\.\\. llerod, sin",
+   "Herod, sin"
+  ],
+  [
+   "^ed št osa ja, oš$",
+   ""
+  ],
+  [
+   "^glavlj$",
+   ""
+  ],
+  [
+   "^Po j (?=Da možemo)",
+   ""
+  ],
+  [
+   " j mmm$",
+   ""
+  ],
+  [
+   "^\\W{0,2}itanj[ea] (?:prve poslanice|i evan).*$",
+   ""
+  ],
+  [
+   "^\\(?Poglavlje?šX.*$",
+   ""
+  ],
+  [
+   " g Bor:$",
+   ""
+  ],
+  [
+   "^< ",
+   ""
+  ],
+  [
+   " w:$",
+   ""
+  ],
+  [
+   "kojim uči\\. Naui Mek, kojim uči\\. Naulke \\) sisav s gore",
+   "kojim uči. […] s gore"
+  ],
+  [
+   "^Isus jen \\\"pokraj 1 E Je na gori",
+   "[…] na gori"
+  ],
+  [
+   "dođe i klaz a: a 2 mu se govoreći",
+   "dođe i […] govoreći"
+  ],
+  [
+   "dohvati pa ge govoreći: Hoću, očisti se! isti ol To ih, očisti se! I odmah očist KM su se",
+   "dohvati […] govoreći: Hoću, očisti se! I odmah […] se"
+  ],
+  [
+   "reče mu s edaj, nikomu",
+   "reče mu […], nikomu"
+  ],
+  [
+   "pokaži se sve\\.\\.\\.\\. \\.\\.\\.; ćeniku",
+   "pokaži se […]"
+  ],
+  [
+   "radi svjedoč “nji i dao\\) S \\] anstva",
+   "radi […]"
+  ],
+  [
+   "Kafarnaum rist x\\.\\.\\.\\. I upi k njemu",
+   "Kafarnaum […] k njemu"
+  ],
+  [
+   "Gospodine oa vo\\.::; moj ia doma gubom udaren",
+   "Gospodine […]"
+  ],
+  [
+   "vrlo če mu s\\.{3,} s Pio sus: Ja",
+   "vrlo […]: Ja"
+  ],
+  [
+   "^Nemoj time zlo upotrebljavati žj ji zlo: irebljavati Božju",
+   "[…] Božju"
+  ],
+  [
+   "pokoru\\. a 5\\. Opominji se če žj i u \\$ sto suda",
+   "pokoru. 5. Opominji se […] suda"
+  ],
+  [
+   "ne ćeš ni o Š nikada griješili\\. 3 sa 6\\.",
+   "ne ćeš nikada griješiti. 6."
+  ],
+  [
+   "^5\\. Kad je Isus bio ponizan i oholosti.*$",
+   "5. Kad je Isus bio ponizan i […]"
+  ],
+  [
+   "^4\\. Održavaj rado i tačno nal.*$",
+   "4. Održavaj rado i tačno […]"
+  ],
+  [
+   "^ai alone Joj Krist",
+   "[…] Krist"
+  ],
+  [
+   "I o ovetajuGiKTh ad reče",
+   "I […] reče"
+  ],
+  [
+   "u dan š\\. bolni",
+   "u dan […]"
+  ],
+  [
+   "svadbu, ne a začelje",
+   "svadbu, ne […] začelje"
+  ],
+  [
+   " Zo (?=3\\. Tko)",
+   " "
+  ],
+  [
+   "\\. Ž 4: Pomozi",
+   ". 4. Pomozi"
+  ],
+  [
+   "zamoli\\. do?a?k sa 5\\.",
+   "zamoli. 5."
+  ],
+  [
+   "ispovijedaj se i mou\\. pohađaj",
+   "ispovijedaj se i […] pohađaj"
+  ],
+  [
+   "^i da: znate, Sin čovječji ima vlast na zemlji ki .*$",
+   "[…] Sin čovječji ima vlast na zemlji […]"
+  ],
+  [
+   "^i rai u Bog, koji zna i najtajnije naše misli.*$",
+   "[…] Bog, koji zna i najtajnije naše misli […]"
+  ],
+  [
+   "^(?:I|1) a GQ a\\. .*?6\\. (Ako si po nesreći sagriješio, traži odmah lijeka).*$",
+   "6. \\1 […]"
+  ],
+  [
+   "^bolesnoga saučenika, pohađuj ga\\. aku.*$",
+   ""
+  ],
+  [
+   "farizeje za sve mu Šu učinili o i što bi također omi nona učinili",
+   "farizeje […]"
+  ],
+  [
+   "kaza im priču ad koji dade",
+   "kaza im priču […], koji dade"
+  ],
+  [
+   "vinogradarima,, ki ei ge gore sluge, koji bijahu u vrijeme barve ab p g od a naposlije",
+   "vinogradarima […] a naposlije"
+  ],
+  [
+   "gospodareva\\. Zv \\\"a a navijesti",
+   "gospodareva. […] navijesti"
+  ],
+  [
+   "uzeti pjevaca: Je i dati",
+   "uzeti […] i dati"
+  ],
+  [
+   "Glavari svećenički i ah Z ji mjesto.*$",
+   "Glavari svećenički […]"
+  ],
+  [
+   "kraljev čovjek: \\(ap sttoo\\. siđi",
+   "kraljev čovjek: […] siđi"
+  ],
+  [
+   "umr’o gin moj\\. Reče mu Isug: Idi ma živi",
+   "umr’o […] Reče mu Isus: Idi, […] živi"
+  ],
+  [
+   "jer bijaše na Cdi Reče \\.mu",
+   "jer bijaše […] Reče mu"
+  ],
+  [
+   "^1 1 Bog Je\\. posvudan",
+   "1. Bog je posvudan"
+  ],
+  [
+   "da ljudi vjeruj j A; sa Tla i S\\. \\\" I i; da ljudi",
+   "da ljudi"
+  ],
+  [
+   "djece\\. I 4\\.",
+   "djece. 4."
+  ],
+  [
+   "^f 140 5\\.",
+   "5."
+  ],
+  [
+   "jači era, da je",
+   "jači […], da je"
+  ],
+  [
+   "^tješi vj susti nikada.*$",
+   "6. […] nikada moliti Boga za svoje bolesne […]"
+  ],
+  [
+   "da se m savršeni odruzmožete protiviti u zli dan, i u sve žati go\\. Stanite",
+   "da se […] protiviti u zli dan, i […]. Stanite"
+  ],
+  [
+   "učenike, emu samomu 080- da je nebeskomu njegovu Ocu, a i nj bilo mila",
+   "učenike, da je nebeskomu njegovu Ocu […] mila"
+  ],
+  [
+   "što bolje raz: A kT x =: 8 zašto treba tako često i vazi jasni i zajedno obrazloži, desno oprostiti",
+   "što bolje […] i zajedno obrazloži, […] oprostiti"
+  ],
+  [
+   "sveto evanđelje Be odvio ž priču:\\.",
+   "sveto evanđelje […]:"
+  ],
+  [
+   "čim plaim zapovjedi",
+   "čim […] zapovjedi"
+  ],
+  [
+   "da mu se mu No sluga",
+   "da mu se […]. No sluga"
+  ],
+  [
+   "govoreći: Ni sa mnom",
+   "govoreći: […] sa mnom"
+  ],
+  [
+   "A M: se sažali za tim slugom, pusti ga, dug ad prosti Kad",
+   "A […] se sažali za tim slugom, pusti ga, […] Kad"
+  ],
+  [
+   "od svojih ila: gora, koji",
+   "od svojih […], koji"
+  ],
+  [
+   "Pomislite dobi\\) da je već",
+   "[…] da je već"
+  ],
+  [
+   "koji Minos gri ehe tako bezobzivce kori i očito\\. kazuje",
+   "koji […] kori i očito kazuje"
+  ],
+  [
+   "nebesko, a si Su mo da ih omo već me može minuti\\. Stadoše se dakle A “ varat",
+   "nebesko, […]. Stadoše se dakle […]"
+  ],
+  [
+   "da ga tlu omraze",
+   "da ga […] omraze"
+  ],
+  [
+   "im lak: posao",
+   "im lak posao"
+  ],
+  [
+   "da E okloveću kao čovjeka, koji buni narod Mi rimskomu bj Kako",
+   "da […] kao čovjeka, koji […] narod […]. Kako"
+  ],
+  [
+   "namjeru osnovu Md bio",
+   "namjeru […]"
+  ],
+  [
+   "ovako: i$",
+   "ovako:"
+  ],
+  [
+   "poslaše k Aha učenike",
+   "poslaše […] učenike"
+  ],
+  [
+   "učiš, i m de ni za koga",
+   "učiš, i […] ni za koga"
+  ],
+  [
+   "cesaru ii a A razum",
+   "cesaru […] A razum"
+  ],
+  [
+   "Što st kušate",
+   "Što […] kušate"
+  ],
+  [
+   "^A Mao je sveznajući, on zna i naše -najtajnije misli\\. .*? 4\\. (?=Ne pretvaraj)",
+   "[…] je sveznajući, on zna i naše najtajnije misli. […] 4. "
+  ],
+  [
+   "^Jarizeji|(?<= )Jarizej",
+   "Farizej"
+  ],
+  [
+   "Peijajelju! pomakni",
+   "[…] pomakni"
+  ],
+  [
+   "pred onima, ion sjede",
+   "pred onima, […] sjede"
+  ],
+  [
+   "iz koje druge ie: sv\\.\\\\pisma",
+   "iz koje druge […] sv. pisma"
+  ],
+  [
+   "spasonosni nande",
+   "spasonosni […]"
+  ],
+  [
+   "^2, (?=I)",
+   "2. "
+  ],
+  [
+   "\\bIsvjesno\\b",
+   "Izvjesno"
+  ],
+  [
+   "«lavom",
+   "slavom"
+  ],
+  [
+   "dao vara, da",
+   "dao vam, da"
+  ],
+  [
+   "u kućama “ su",
+   "u kućama su"
+  ],
+  [
+   "^\\./ razasuti",
+   "i razasuti"
+  ],
+  [
+   "vremena 12 grada",
+   "vremena iz grada"
+  ],
+  [
+   "Zidov(?=[aie]\\b)",
+   "Židov"
+  ],
+  [
+   "\\bCuvaj",
+   "Čuvaj"
+  ],
+  [
+   "^\\. (?=Isus|Čuvaj)",
+   ""
+  ],
+  [
+   "svojem ki aljevstvu",
+   "svojem kraljevstvu"
+  ],
+  [
+   "opomene th gajedno",
+   "opomene ih zajedno"
+  ],
+  [
+   "s nekoliko hljebova 4 riba",
+   "s nekoliko hljebova i riba"
+  ],
+  [
+   "pozna'o",
+   "poznato"
+  ],
+  [
+   "sve'o",
+   "sveto"
+  ],
+  [
+   "pravedn'ci",
+   "pravednici"
+  ],
+  [
+   "narod Požji",
+   "narod Božji"
+  ],
+  [
+   "kako je lus Krist",
+   "kako je Isus Krist"
+  ],
+  [
+   "svjema lez razlike",
+   "svjema bez razlike"
+  ],
+  [
+   "Po rodgvima nji- J hovima",
+   "Po rodovima njihovim"
+  ],
+  [
+   "da še me srdi",
+   "da se ne srdi"
+  ],
+  [
+   "^U \\.ono",
+   "U ono"
+  ],
+  [
+   "sa stilom morao",
+   "sa stidom morao"
+  ],
+  [
+   "znamo: da si",
+   "znamo, da si"
+  ],
+  [
+   "da\\*sudi",
+   "da sudi"
+  ],
+  [
+   "djevit Mariji",
+   "djevici Mariji"
+  ],
+  [
+   "Do zvavši",
+   "Dozvavši"
+  ],
+  [
+   "što_su",
+   "što su"
+  ],
+  [
+   "baciše_kocke",
+   "baciše kocke"
+  ],
+  [
+   "“_;; da ovi",
+   "da ovi"
+  ],
+  [
+   "sv\\. evanđe je pripovijeda",
+   "sv. evanđelje pripovijeda"
+  ],
+  [
+   "spužvu, i naput octa",
+   "spužvu, i napuni octa"
+  ],
+  [
+   "može i 1oće pomoći",
+   "može i hoće pomoći"
+  ],
+  [
+   ",lIsuse",
+   "Isuse"
+  ],
+  [
+   "2\\. rjehota",
+   "2. Grjehota"
+  ],
+  [
+   "^\\\\ ",
+   ""
+  ],
+  [
+   "^1\\.\\\\Bog",
+   "1. Bog"
+  ],
+  [
+   "od\\\"četiri",
+   "od četiri"
+  ],
+  [
+   "Amina- - doba",
+   "Aminadaba"
+  ],
+  [
+   "Jesej d rodi",
+   "Jesej rodi"
+  ],
+  [
+   "Ja- kova",
+   "Jakova"
+  ],
+  [
+   "Rzekija",
+   "Ezekija"
+  ],
+  [
+   "prozvan ' Krist",
+   "prozvan Krist"
+  ],
+  [
+   "mu se lano pravomu",
+   "mu se kano pravomu"
+  ],
+  [
+   "smo se tru- dili",
+   "smo se trudili"
+  ],
+  [
+   " ['‘’\\\"^»«]$",
+   ""
+  ],
+  [
+   "(?<=[.!?:]) ['‘’\\\"«…]{1,2}$",
+   ""
+  ]
+ ],
+ "keep": "^\\W*(\\d )?(U ono:? vrijeme|U one dane|U dane one|Braćo|Ljubazni|Predragi|Ovo je evanđelje nastavak)",
+ "text": [
+  [
+   "9, Nauk Isusov je pravi božanski nauk\\.",
+   "2. Nauk Isusov je pravi božanski nauk."
+  ],
+  [
+   "A\\. Pomozi i ti, koliko možeš, svojemu bližnjemu, da što \"",
+   "4. Pomozi i ti, koliko možeš, svojemu bližnjemu, da što \""
+  ],
+  [
+   "A\\. Ne misli nikada bez dovoljna razloga, da je bližnji \\|",
+   "4. Ne misli nikada bez dovoljna razloga, da je bližnji |"
+  ],
+  [
+   "9, Isus je nedostiživi izgled krotkosti, pa poziva i nas,",
+   "2. Isus je nedostiživi izgled krotkosti, pa poziva i nas,"
+  ],
+  [
+   "9\\. Molitva je svakomu, koji je došao k razumu, za spa\\-",
+   "2. Molitva je svakomu, koji je došao k razumu, za spa-"
+  ],
+  [
+   "A\\. Priuči se tomu, da se u svakoj suprotivštini moliš",
+   "4. Priuči se tomu, da se u svakoj suprotivštini moliš"
+  ],
+  [
+   "9\\. Anđeli imadu nas rado i oni se vesele, kad se grje\\-",
+   "2. Anđeli imadu nas rado i oni se vesele, kad se grje-"
+  ],
+  [
+   "9\\. Igus će Krist na koncu svijeta opet doći s velikom",
+   "2. Igus će Krist na koncu svijeta opet doći s velikom"
+  ],
+  [
+   "9\\. Krotkost i miroljubivost nas čini sinovi Božjimi\\.",
+   "2. Krotkost i miroljubivost nas čini sinovi Božjimi."
+  ],
+  [
+   "A\\. Podnosi rado i strpljivo, ako te tko za to progoni,",
+   "4. Podnosi rado i strpljivo, ako te tko za to progoni,"
+  ],
+  [
+   "“e spasti, a ta je crkva",
+   "[…] spasti, a ta je crkva"
+  ],
+  [
+   "Iziđi od mene, 1\\n+tral\\n+spodine",
+   "Iziđi od mene, Go-\nspodine"
+  ],
+  [
+   "^1\\. Što znači riječ ,čitanje“\\?\\n+(?=Riječ ,čitanje“ znači )",
+   "\n\n•••• O čitanjima i evanđeljima\n\n•••••• Što znači riječ „čitanje“?\n\n"
+  ],
+  [
+   "^Na prvu nedjelju adventa ili dolaska\\n+\\| Gospodnjega\\.\\n+(?=kv s \\\\ 3 \\.)",
+   "\n\n•••• Na prvu nedjelju adventa ili dolaska Gospodnjega\n\n"
+  ],
+  [
+   "^Na drugu nedjelju adventa ili dolaska\\n+Gospodnjega\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na drugu nedjelju adventa ili dolaska Gospodnjega\n\n"
+  ],
+  [
+   "^Na treću nedjelju adventa ili dolaska\\n+Gospodnjega\\.\\n+(?=X SR < Pob)",
+   "\n\n•••• Na treću nedjelju adventa ili dolaska Gospodnjega\n\n"
+  ],
+  [
+   "^Na četvrtu nedjelju adventa ili dolaska\\n+Gospodnjega\\. \\|\\n+(?=\")",
+   "\n\n•••• Na četvrtu nedjelju adventa ili dolaska Gospodnjega\n\n"
+  ],
+  [
+   "^Na Božić ili rođenje Gospodina našega Isusa\\n+Krista\\.\\n+(?=Kod prve svete mise\\.)",
+   "\n\n•••• Na Božić ili rođenje Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Na isti dan kod druge svete mise\\.\\n+(?=Crtanje poslanice sv\\. )",
+   "\n\n•••• Na isti dan kod druge svete mise\n\n"
+  ],
+  [
+   "^Na isti dan kod treće sv\\. mise\\.\\n+(?=Čitanje Moslanice_ sv\\.)",
+   "\n\n•••• Na isti dan kod treće sv. mise\n\n"
+  ],
+  [
+   "^Na dan sv\\. Stjepana, prvoga mučenika\\.\\n+(?=Čitanje Djela Apostols)",
+   "\n\n•••• Na dan sv. Stjepana, prvoga mučenika\n\n"
+  ],
+  [
+   "^Na prvu nedjelju po Božiću\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na prvu nedjelju po Božiću\n\n"
+  ],
+  [
+   "^Na mladu godinu ili na blagdan obrezanja\\n+Gospodina našega Isusa Krista\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na mladu godinu ili na blagdan obrezanja Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Na drugu nedjelju po Božiću ili na nedjelju\\.\\n+poslije obrezanja Gospodnjega\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na drugu nedjelju po Božiću ili na nedjelju. poslije obrezanja Gospodnjega\n\n"
+  ],
+  [
+   "^Na Bogojavljenje ili na blagdan sv\\. triju kralja\\.\\n+(?=Poslanica Isaije proro)",
+   "\n\n•••• Na Bogojavljenje ili na blagdan sv. triju kralja\n\n"
+  ],
+  [
+   "^Na prvu nedjelju po Bogojavljenju\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na prvu nedjelju po Bogojavljenju\n\n"
+  ],
+  [
+   "^\\.Na drugu nedjelju po Bogojavljenju\\.\\n+(?=Citanje poslanice sv, )",
+   "\n\n•••• Na drugu nedjelju po Bogojavljenju\n\n"
+  ],
+  [
+   "^Na blagdan preslavnoga imena Isusova,\\n+(?=\\(Slavi se drugu nedjel)",
+   "\n\n•••• Na blagdan preslavnoga imena Isusova\n\n"
+  ],
+  [
+   "^Na treću nedjelju po Bogojavljenju\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na treću nedjelju po Bogojavljenju\n\n"
+  ],
+  [
+   "^Na nedjelju četvrtu po Bogojavljenju\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na nedjelju četvrtu po Bogojavljenju\n\n"
+  ],
+  [
+   "^Na nedjelju petu po Bogojavljenju\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na nedjelju petu po Bogojavljenju\n\n"
+  ],
+  [
+   "^Na nedjelju šestu po Bogojavljenju\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na nedjelju šestu po Bogojavljenju\n\n"
+  ],
+  [
+   "^Na nedjelju seđamđesetnicu\\.\\n+(?=fi tanje prve poslanic)",
+   "\n\n•••• Na nedjelju seđamđesetnicu\n\n"
+  ],
+  [
+   "^Na nedjelju šezdesetnicu\\.\\n+(?=Čitanje druge poslanic)",
+   "\n\n•••• Na nedjelju šezdesetnicu\n\n"
+  ],
+  [
+   "^Na nedjelju pedesetnicu\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na nedjelju pedesetnicu\n\n"
+  ],
+  [
+   "^Na nedjelju prvu u korizmi\\.\\n+(?=Čitanje druge poslanic)",
+   "\n\n•••• Na nedjelju prvu u korizmi\n\n"
+  ],
+  [
+   "^Na nedjelju drugu u korizmi\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na nedjelju drugu u korizmi\n\n"
+  ],
+  [
+   "^Na nedjelju treću u korizmi\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na nedjelju treću u korizmi\n\n"
+  ],
+  [
+   "^Na nedjelju četvrtu u korizmi\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na nedjelju četvrtu u korizmi\n\n"
+  ],
+  [
+   "^Na nedjelju petu u korizmi ili nedjelju gluhu\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na nedjelju petu u korizmi ili nedjelju gluhu\n\n"
+  ],
+  [
+   "^Na nedjelju šestu u korizmi ili nedjelju evjetnu\\.\\n+(?=\\(Kad se blagosiljaju p)",
+   "\n\n•••• Na nedjelju šestu u korizmi ili nedjelju cvjetnu\n\n"
+  ],
+  [
+   "^Na Uskrs\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na Uskrs\n\n"
+  ],
+  [
+   "^Na uskrsni ponedjeljak\\.\\n+(?=Citanje Djela Apostols)",
+   "\n\n•••• Na uskrsni ponedjeljak\n\n"
+  ],
+  [
+   "^Na prvu nedjelju poslije Uskrsa ili nedjelju ž\\n+bijelu\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na prvu nedjelju poslije Uskrsa ili nedjelju ž bijelu\n\n"
+  ],
+  [
+   "^Na drugu nedjelju poslije Uskrsa\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na drugu nedjelju poslije Uskrsa\n\n"
+  ],
+  [
+   "^Na treću nedjelju poslije Uskrsa\\.\\n+(?=Citanje prve poslanice)",
+   "\n\n•••• Na treću nedjelju poslije Uskrsa\n\n"
+  ],
+  [
+   "^Na četvrtu nedjelju poslije Uskrsa\\.\\n+(?=Citanje poslamice sv\\. )",
+   "\n\n•••• Na četvrtu nedjelju poslije Uskrsa\n\n"
+  ],
+  [
+   "^Na petu nedjelju poslije Uskrsa\\.\\n+(?=Čitanje pos'anice sv\\. )",
+   "\n\n•••• Na petu nedjelju poslije Uskrsa\n\n"
+  ],
+  [
+   "^Na Spasovo ili na blagdan uzašašća Gospodina\\n+našega Isusa Krista\\.\\n+(?=Čitanje Djela Apostols)",
+   "\n\n•••• Na Spasovo ili na blagdan uzašašća Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Na šestu nedjelju poslije Uskrsa\\.\\n+(?=\\. Citanje poslanice sv)",
+   "\n\n•••• Na šestu nedjelju poslije Uskrsa\n\n"
+  ],
+  [
+   "^Na Duhove ili Trojake\\.\\n+(?=Čitanje Djela Apostols)",
+   "\n\n•••• Na Duhove ili Trojake\n\n"
+  ],
+  [
+   "^Na duhovski ili trojački ponedjeljak\\.\\n+(?=Čitanje Djela Apostols)",
+   "\n\n•••• Na duhovski ili trojački ponedjeljak\n\n"
+  ],
+  [
+   "^Na blagdan presvetoga Trojstva\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na blagdan presvetoga Trojstva\n\n"
+  ],
+  [
+   "^Na prvu nedjelju po Duhovima\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na prvu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na Tijelovo ili Brašančevo\\. \\*\\n+(?=v)",
+   "\n\n•••• Na Tijelovo ili Brašančevo\n\n"
+  ],
+  [
+   "^Na drugu nedjelju po Duhovima\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na drugu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na treću nedjelju po Duhovima\\.\\n+(?=Citanje prve poslanice)",
+   "\n\n•••• Na treću nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na četvrtu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na četvrtu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na petu nedjelju po Duhovima\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na petu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na šestu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na šestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na sedmu nedjelju po Duhovima\\.\\n+(?=Citanje poslanice sv\\. )",
+   "\n\n•••• Na sedmu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na osmu nedjelju po Duhovima\\.\\n+(?=Čitavje poslanice sv\\. )",
+   "\n\n•••• Na osmu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^\\\\Na devetu nedjelju po Duhovima\\.\\n+(?=Čitanje\\\\prve poslanice)",
+   "\n\n•••• Na devetu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na desetu nedjelju po Duhovima\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na desetu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na jedanaestu nedjelju po Duhovima\\.\\n+(?=Čitanje druge poslanic)",
+   "\n\n•••• Na jedanaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvanaestu nedjelju po Duhovima\\.\\n+(?=Čitanje druge poslanic)",
+   "\n\n•••• Na dvanaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na trinaestu nedjelju po Duhorima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na trinaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na četrnacstu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na četrnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na petnaestu nedjelju po Duhovima\\.\\n+(?=Citanje poslanice sv\\. )",
+   "\n\n•••• Na petnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na šesnaestu nedjelju po Duhovima,\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na šesnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na seđamnaestu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na seđamnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na osamnaestu nedjelju po Duhovima\\.\\n+(?=Čitanje prve poslanice)",
+   "\n\n•••• Na osamnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na devetnaestu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na devetnaestu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvađesetu nedjelju po Duhovim»\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na dvadesetu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvađeset i prvu nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na dvadeset i prvu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvađeset i drugu nedjelju po Duhovima\\.\\n+(?=Čitanje \\. poslanice sv)",
+   "\n\n•••• Na dvadeset i drugu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvadset i treću nedjelju po Duhovima\\.\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na dvadeset i treću nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na dvadeset i četvrtu nedjelju po Duhovima\\.\\n+(?=Citanje poslanice sv\\. )",
+   "\n\n•••• Na dvadeset i četvrtu nedjelju po Duhovima\n\n"
+  ],
+  [
+   "^Na posvetilo crkveno\\.\\n+(?=Čitanje knjige Otkrive)",
+   "\n\n•••• Na posvetilo crkveno\n\n"
+  ],
+  [
+   "^Na blagdan bezgrješnoga začetka bl\\. dj\\. Marije\\.\\n+(?=Čitanje knjige Mudrost)",
+   "\n\n•••• Na blagdan bezgrješnoga začetka bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na Svijećnicu ili blagđan očišćavanja bl\\. dj\\.\\n+Marije\\.\\n+(?=Čitanje Malahije proro)",
+   "\n\n•••• Na Svijećnicu ili blagdan očišćavanja bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na blagdan navještenja bl\\. dj\\. Marije\\.\\n+(?=Čitanje Isaije proroka)",
+   "\n\n•••• Na blagdan navještenja bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na blagdan svetih apostola Petra i Pavla\\.\\n+(?=Čitanje Djela Apostols)",
+   "\n\n•••• Na blagdan svetih apostola Petra i Pavla\n\n"
+  ],
+  [
+   "^Na blagdan svetih Cirila i Metoda, slovjenskih \\|\\n+apostola\\. ji\\n+(?=Čitanje poslanice sv\\. )",
+   "\n\n•••• Na blagdan svetih Cirila i Metoda, slovjenskih apostola. ji\n\n"
+  ],
+  [
+   "^Na veliku Gospu ili na blagdan u nebo uzeća \\|\\n+bl\\. dj\\. Marije\\.\\n+(?=Čitanje knjige Mudrost)",
+   "\n\n•••• Na veliku Gospu ili na blagdan u nebo uzeća bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na blagdan svetoga Stjepana, kralja ugarskoga\\.\\n+(?=Čitanje knjige Mudrost)",
+   "\n\n•••• Na blagdan svetoga Stjepana, kralja ugarskoga\n\n"
+  ],
+  [
+   "^Na blagdan svetih anđela čuvara\\.\\n+(?=Čitanje knjige Izlaska)",
+   "\n\n•••• Na blagdan svetih anđela čuvara\n\n"
+  ],
+  [
+   "^Na Malu Gospu ili blagđan rođenja bi\\. dj\\.\\n+Marije\\.\\n+(?=Čitanje knjige Mudrost)",
+   "\n\n•••• Na Malu Gospu ili blagdan rođenja bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na dan preslavnoga imena bl\\. dj\\. Marije\\.\\n+(?=Čitanje knjige Mudrost)",
+   "\n\n•••• Na dan preslavnoga imena bl. dj. Marije\n\n"
+  ],
+  [
+   "^Na blagdan svih svetih\\.\\n+(?=Čitanja knjige Odkrive)",
+   "\n\n•••• Na blagdan svih svetih\n\n"
+  ],
+  [
+   "^2\\. Što znači riječ ,evanđelje“\\?\\n+(?=Riječ ,evanđelje“ grčk)",
+   "\n\n•••••• Što znači riječ „evanđelje“?\n\n"
+  ],
+  [
+   "^3\\. Što znađemo o sv\\. Mateju i o njegovu\\n+evanđelju\\?\\n+(?=Sv\\. Matej zvao se je p)",
+   "\n\n•••••• Što znađemo o sv. Mateju i o njegovu evanđelju?\n\n"
+  ],
+  [
+   "^4\\. Što znamo o sv\\. Marku i o njegovu evanđeljn\\?\\n+(?=Sv\\. Marko bijaše sin n)",
+   "\n\n•••••• Što znamo o sv. Marku i o njegovu evanđelju?\n\n"
+  ],
+  [
+   "^5\\. Sto znamo o sv\\. Luki i o njegovu evanđelju \\?\\n+(?=Sv\\. Luka bijaše rođen )",
+   "\n\n•••••• Što znamo o sv. Luki i o njegovu evanđelju?\n\n"
+  ],
+  [
+   "^g\\. Što znamo o sv\\. Ivanu i o njegovu, evanđelju\\?\\n+(?=Sv\\. Ivan bijaše sin Ze)",
+   "\n\n•••••• Što znamo o sv. Ivanu i o njegovu evanđelju?\n\n"
+  ],
+  [
+   "^7\\. Kako se razdjeljuje sv\\. evanđelje\\?\\n+(?=Da se lakše nađu i zap)",
+   "\n\n•••••• Kako se razdjeljuje sv. evanđelje?\n\n"
+  ],
+  [
+   "^8\\. Sto je potrebno, da možemo evanđelja dobro\\n+m razumjeti\\?\\n+(?=Po j)",
+   "\n\n•••••• Što je potrebno, da možemo evanđelja dobro razumjeti?\n\n"
+  ],
+  [
+   "^9\\. Kakovu ćemo korist erpsti iz ovih evanđelja \\?\\n+(?=Ova će nas evanđelja n)",
+   "\n\n•••••• Kakovu ćemo korist crpsti iz ovih evanđelja?\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke,\\n+(?=\\(Poglavlje XXI\\. od 25\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje\\.\\n+(?=1\\. Isus Krist doći će )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. apostola Pavla fimljanima\\.\\n+(?=\\(Poglavlje XV\\. od 4\\.—1)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XI\\. od 2\\.—1)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poušen\\]e\\.\\n+(?=1\\. Čudesa Isusova doka)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv\\. apostola FParla fimljanima\\.\\n+(?=\\(Poglavlje IV\\. od 4\\.—7)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje I\\. od 19\\.—2)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje\\.\\n+(?=1\\. Isus je Krist, Sin )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje III\\. od 1\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=M Već je u starom zavj)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv\\. Pavla apostola Titu\\.\\n+(?=\\(Poglavlje II\\. od 11,—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Titu\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. od 1\\.—1)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^PomMiBnje:\\n+(?=1\\. Providnost Božja br)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Crtanje poslanice sv\\. Pavla apostola 1itu\\.\\n+(?=\\(Poglavlje 11\\. od 4\\.—7)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Titu\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. od 15\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Dijete rođeno u Bet)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Moslanice_ sv\\. Pavla apostola ZTebrejima\\.\\n+(?=\\(Poglavlje T\\. od 1\\.—12)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Hebrejima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje 1\\. od 1\\.—14)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus Krist, Riječ B)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolskih\\.\\n+(?=\\(Poglavlje IV\\. od 8\\.—1)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XXIII\\. od 8)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučeni e:\\n+(?=1\\. Isus Krist sjedi o )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Galaćanima\\.\\n+(?=\\(Poglavlje IV\\. od 1\\.—7)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. od 33\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus Krist je obeća)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Titu\\.\\n+(?=\\(Poglavlje II\\. od 11\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Titu\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. 21\\. red)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Ime »Isus« veliko j)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Galaćanima\\.\\n+(?=\\(Poglavlje IV\\. od 1\\.—7)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje II\\. od 19\\.\\-)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^PoRtčenje:\\n+(?=1\\. Bog je premudar, on)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Poslanica Isaije proroka,\\n+(?=\\(Poglavlje LX\\. od 1\\.—6)",
+   "\n\n•••••• Poslanica Isaije proroka\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje II\\. od 1\\.—1)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=\\| 1\\. Bog je već u star)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola fimljanima,\\n+(?=\\(Poglavlje XIII\\. od 1\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. od 42\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=' 1\\. Isus Krist sam sv)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv, Pavla apostola Rimljanima\\.\\n+(?=\\(Poglavlje XII\\. od 6\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje IL od 1\\.—11)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Sve na ovom svijetu)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolskih\\.\\n+(?=\\(Poglavlje IV\\. od 9\\.—1)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje II\\. redak 2)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Rimljanima\\.\\n+(?=\\(Poglavlje XII\\. od 16\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=, \\(Poglavlje VIII\\. od )",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus Krist je svemo)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Rimljanima,\\n+(?=\\(Poglavlje XIII\\. od 8\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje VIII\\. od 23)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=L Isus Je Krist pravi )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Kološanima\\.\\n+(?=\\(Poglavlje TIT\\. od 12\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Kološanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\. š\\n+(?=\\(Poglavlje XIII\\. od 24)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=ij Bog je milosrdan i )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv, Pavla apostola Solunjanima,\\n+(?=\\(Poglavlje I\\. od 2\\.—10)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Solunjanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XIII\\. od 31)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Prava crkva Isusova)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^fi tanje prve poslanice sv\\. Pavla opostola Korinćanima\\.\\n+(?=\\(Poglavlje IX\\. od 24\\.—)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=Poglavlje XX\\. od 1\\.—16)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog hoće, da ga sav)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje druge poslanice sv\\. Pavla apostola\\. Korinćanima\\.\\n+(?=\\(Poglavlje XI\\. od 19\\.—)",
+   "\n\n•••••• Čitanje druge poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje VIII\\. 4\\.—15)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Samo čisto i dobro )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola Korinćanima\\.\\n+(?=\\(Poglavlje XIII\\. od 1\\.)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XVIII\\. od 3)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=\\. \\. \\. ,\\. po , mae \\.)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje druge poslanice sv\\. Pavla apostola Korinćanima,\\n+(?=\\(Poglavlje VI\\. od 1\\.—1)",
+   "\n\n•••••• Čitanje druge poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje IV\\. od 1\\.—1)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=k lb Isus je Krist bio)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola Solunjanima\\.\\n+(?=\\(Poglavlje IV\\. od 1\\.—7)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Solunjanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XVII\\. od 1\\.)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus Krist je pravi)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Hfežanima\\.\\n+(?=\\(Poglavlje V\\. od 1\\.—9\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efežanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XI\\. od 14\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Duh Isusov protivan)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Galaćanima\\.\\n+(?=\\(Poglavlje IV\\. od 29,—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje VI\\. od 1\\.—1)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus Krist je svemo)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola FZebrejima\\.\\n+(?=\\(Poglavlje IX\\. od 11\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Hebrejima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje VIII\\. od 46)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist bio n)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Izlaska\\.\\n+(?=\\(Poglavlje XV\\. 26\\. i p)",
+   "\n\n•••••• Čitanje knjige Izlaska\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XXI\\. od 1\\.—)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist naš n)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Oitanje poslanice sv\\. Pavla apostola Foilipljanima\\.\\n+(?=\\(Poglavlje II\\. od 5\\.—1)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Filipljanima\n\n"
+  ],
+  [
+   "^Muka Gospodina našega Isusa Krista\\.\\n+(?=\\(Kako ju je opisao sv\\.)",
+   "\n\n•••••• Muka Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola Kormćanima,\\n+(?=\\. \\(Poglavlje V\\. od 7\\.—)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Marka\\.\\n+(?=\\(Poglavlje XVI\\. od 1\\.—)",
+   "\n\n•••••• Evanđelje sv. Marka\n\n"
+  ],
+  [
+   "^\\#4 Poučenje:\\n+(?=I Isusova duša združil)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje Djela Apostolskih\\.\\n+(?=\\(Poglavlje X\\. od 37\\.—4)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XXIV\\. od 18)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Neka nas ne sablažn)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv, Ivana apostola,\\n+(?=\\(Poglavlje V\\. od 4\\.—10)",
+   "\n\n•••••• Čitanje prve poslanice sv. Ivana apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XX\\. od 19\\.—)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Petra apostola,\\n+(?=Poglavlje II\\. od 21\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Petra apostola\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist pun l)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje X\\. od 19\\.—8)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Citanje prve poslanice sv\\. Petra apostola\\. I\\n+(?=\\(Poglavlje IL od 11\\.—1)",
+   "\n\n•••••• Čitanje prve poslanice sv. Petra apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XVI\\. od 16\\.)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog pripušta nesreć)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslamice sv\\. Jakova apostola\\.\\n+(?=\\(Poglavlje I\\. od 17\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Jakova apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XVI\\. od 5\\.—)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Tri su osobe u Bogu)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje pos'anice sv\\. Jakova apostola,\\n+(?=\\(Poglavlje I\\. od 22\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Jakova apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XVI\\. od 28\\.)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog je dobrostiv i )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolskih\\.\\n+(?=\\(Poglavlje 1\\. od 1\\.—11)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Marka\\.\\n+(?=\\(Poglavlje XVI\\. od 14 )",
+   "\n\n•••••• Evanđelje sv. Marka\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist zaist)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^\\. Citanje poslanice sv\\. Pavla apostola\\.\\n+(?=\\(Poglavlje VI\\. od 7,\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XV\\. od 25\\.—)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Duh Sveti je treća )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolskih,\\n+(?=\\(Poglavlje II\\. od 1\\.—1)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje XIV\\. od 28\\.)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Onaj samo ljubi Bog)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolskih\\.\\n+(?=\\(Poglavlje X\\. od 40\\.—4)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^i Evanđelje sv\\. Ivana\\.\\n+(?== \\(Poglavlje II\\. od 16)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog je nas prije lj)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Rimljanima\\.\\n+(?=Poglavlje XI\\. od 33\\.—3)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XXVIII\\. od )",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog je dao svu vlas)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Ivana apostola,\\n+(?=\\(Poglavlje IV\\. od 8\\.—2)",
+   "\n\n•••••• Čitanje prve poslanice sv. Ivana apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje VI\\. od 36\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Tko nemilo sudi, i )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje prve poslanice sv\\. Pavla apostola Korinćanima\\.\\n+(?=\\(Poglavlje XI, od 283\\.)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje VI\\. od 56\\.—)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=i\\. Isus je Krist u pre)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Ivana apostola\\.\\n+(?=\\(Poglavlje TII\\. od 18\\.)",
+   "\n\n•••••• Čitanje prve poslanice sv. Ivana apostola\n\n"
+  ],
+  [
+   "^Ka sv\\. Luke\\.\\n+(?=\\(Poglagjgi XIV\\. od 16\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Svi smo pozvani u c)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje prve poslanice sv\\. Petra apostola\\.\\n+(?=\\(Poglavlje V, od 6\\.—11)",
+   "\n\n•••••• Čitanje prve poslanice sv. Petra apostola\n\n"
+  ],
+  [
+   "^E\\. sv\\. Luke\\.\\n+(?=\\(Poglavlje XV\\. od 1\\.—1)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. apostola Pavla Rimljanima\\.\\n+(?=\\(Poglavlje VIII\\. od 18)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje V\\. od 1\\.—11)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog hoće, da se spa)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je svojim čude)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola,\\n+(?=\\(Poglavlje III\\. od 8\\.—)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje V\\. od 20\\.—2)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^\\\\ Poučenje:\\n+(?=1\\.\\\\Bog ne gleda toliko)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. apostola Pavla Rimljanima\\.\\n+(?=\\(Poglavlje VI\\. od 3\\.—1)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Marka\\. /\\n+(?=\\(Poglavlje VIIL\\. od 1\\.)",
+   "\n\n•••••• Evanđelje sv. Marka\n\n"
+  ],
+  [
+   "^\\\\ Poučenje:\\n+(?=1\\. \\\\Božja providnost s)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv\\. Puvla apostola Iomljanima\\.\\n+(?=\\(Poglavlje VI\\. od 19\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje VII\\. od 15\\.)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Svaki kršćanin mora)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitavje poslanice sv\\. Pavla apostola Rimljanima,\\n+(?=\\\\ \\(Poglavlje VIII\\. od )",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Rimljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XVI\\. od 1\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Svijel ovaj i dobra)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje\\\\prve poslanice sv\\. Pavla apostola Korinćanima\\.\\n+(?=\\| \\(Poglavlje X\\. od 6\\.—)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XIX\\. cd 41\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=hE Isus je Krist pokaz)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola Korinćanima\\.\\n+(?=\\(Poglavlje XII\\. od 2\\.—)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XVIII\\. od 9)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Oholost je glavni g)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje druge poslanice sv\\. Pavla aposto'a Korinćanima\\.\\n+(?=\\(Poglavlje XV\\. od 2\\.—1)",
+   "\n\n•••••• Čitanje druge poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Marka\\.\\n+(?=\\(Poglavlje VII\\. od 381)",
+   "\n\n•••••• Evanđelje sv. Marka\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Grijeh prvih ljudi )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje druge poslanice sv, Pavla apostola Korinćanima\\.\\n+(?=\\(Poglavlje II\\. od 4\\.—9)",
+   "\n\n•••••• Čitanje druge poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(PoglavlješX, od 23\\.—3)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus nije dokinuo M)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola \\(da'aćanima\\.\\n+(?=\\(Poglavlje III\\. od 16\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje XVIL od 11\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je tvorio boža)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Galaćanima\\.\\n+(?=\\(Poglavlje V\\. od 16\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje VI\\. od 24\\.\\-)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=Š le Zato smo ra svije)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv\\. Pavla apostola \\(ralaćanima\\.\\n+(?=\\(Poglavlje V\\. od 25\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Galaćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje VII\\. od 11\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist pravi)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Hfešanima\\.\\n+(?=\\(Poglavlje III\\. od 183)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efešanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=, > \\(Poglavlje XIV\\. od)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^a Poučenje:\\n+(?=1\\. Isus je Krist mnogi)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Hfešanima\\.\\n+(?=\\(Poglavlje IV\\. od 1\\.—6)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efešanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XX\\. od 34\\.—)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Stari i novi zavjet)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje prve poslanice sv\\. Pavla apostola Korinćanima,\\n+(?=\\(Poglavlje I\\. od 4\\.—8\\.)",
+   "\n\n•••••• Čitanje prve poslanice sv. Pavla apostola Korinćanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje IX\\. od 1\\.—8)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^No Poučenje:\\n+(?=i rai u Bog, koji zna )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Bfešanima\\.\\n+(?=\\(Poglavlje IV\\. od 23\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efešanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\. DŠ\\n+(?=\\(Poglavlje XXI\\. od 1\\.—)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog zove sve ljude )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Bješanima\\.\\n+(?=\\(Poglavlje V\\. od 19\\.—2)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efešanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje IV\\. od 46\\.—)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1 1 Bog Je\\. posvudan, )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Efešantma\\.\\n+(?=\\(Poglavlje VI\\. od 10\\.—)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Efešanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XVIII\\. od 2)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=po i: Bog je milosrdan)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje \\. poslanice sv\\. Pavla apostola Filipljanima\\.\\n+(?=\\(Poglavlje 1\\. od 6\\.—11)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Filipljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XVI\\. od 14\\.)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=A Mao je sveznajući, o)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Filipljanima\\.\\n+(?=\\(Poglavlje III\\. od 17\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Filipljanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Marka\\.\\n+(?=\\(Poglavlje IX\\. od 18\\.—)",
+   "\n\n•••••• Evanđelje sv. Marka\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog je gospodar živ)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Citanje poslanice sv\\. Pavla apostola Kološanima\\.\\n+(?=\\(Poglavlje 1\\. od 9\\.—14)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Kološanima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XXIV\\. od 15)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Isus je Krist svezn)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Otkrivenja svetoga Ivana apostola\\.\\n+(?=\\(Poglavlje XXI\\. od 2\\.—)",
+   "\n\n•••••• Čitanje knjige Otkrivenja svetoga Ivana apostola\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog daje svakomu čo)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Mudrosti\\.\\n+(?=\\(Poglavlje VIII\\. od 22)",
+   "\n\n•••••• Čitanje knjige Mudrosti\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje I\\. od 26\\.\\-—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Čitanje Malahije proroka\\.\\n+(?=\\(Poglavlje TIL\\. od 1\\.—)",
+   "\n\n•••••• Čitanje Malahije proroka\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje 11\\. od 22\\.—)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Vjeru svoju moramo )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Isaije proroka\\.\\n+(?=\\(Poglavlje VII\\. od 10\\.)",
+   "\n\n•••••• Čitanje Isaije proroka\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje 1\\. od 26\\.—2)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Bog je naš najveći,)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje Djela Apostolsleih\\.\\n+(?=\\(Poglavlje XII\\. od 1\\.—)",
+   "\n\n•••••• Čitanje Djela Apostolskih\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XVI\\. od 13\\.)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=p 1\\. Nije dosta samo s)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje poslanice sv\\. Pavla apostola Hebrejima\\.\\n+(?=\\(Poglavlje VII\\. od 23\\.)",
+   "\n\n•••••• Čitanje poslanice sv. Pavla apostola Hebrejima\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XXIV\\. od 42)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Tko Boga poznaje, l)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Mudrosti\\.\\n+(?=\\(Poglavlje XXIV\\. od 11)",
+   "\n\n•••••• Čitanje knjige Mudrosti\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\.\\n+(?=\\(Poglavlje V\\. od 38\\.—4)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Prva Koa dužnost čo)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Mudrosti\\.\\n+(?=\\(Poglavlje XXXI\\. od 8\\.)",
+   "\n\n•••••• Čitanje knjige Mudrosti\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Luke\\. — ,\\n+(?=\\(Poglavlje XXI\\. od 25\\.)",
+   "\n\n•••••• Evanđelje sv. Luke\n\n"
+  ],
+  [
+   "^Poučenije:\\n+(?=1\\. Svaki čovjek morat )",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Izlaska\\.\\n+(?=\\(Poglavlje XXIII\\. od 1)",
+   "\n\n•••••• Čitanje knjige Izlaska\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje XVIII\\. od 1)",
+   "\n\n•••••• Evanđelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje:\\n+(?=1\\. Svaki čovjek ima sv)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Mudrosti\\.\\n+(?=\\(Poglavlje VIII\\. od 22)",
+   "\n\n•••••• Čitanje knjige Mudrosti\n\n"
+  ],
+  [
+   "^Evanđelje sv\\. Ivana\\.\\n+(?=\\(Poglavlje I\\. od 1\\.—16)",
+   "\n\n•••••• Evanđelje sv. Ivana\n\n"
+  ],
+  [
+   "^Poučenje\\.\\n+(?=1\\. Isus je Krist pravi)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "^Čitanje knjige Mudrosti\\.\\n+(?=\\(Poglavlje XXIV\\. od 28)",
+   "\n\n•••••• Čitanje knjige Mudrosti\n\n"
+  ],
+  [
+   "^Evangjelje svetoga Luke\\.\\n+(?=\\(Poglavlje 1 od 26 — 3)",
+   "\n\n•••••• Evangjelje sv. Luke\n\n"
+  ],
+  [
+   "^Čitanja knjige Odkrivenja svetoga Ivana apostola\\.\\n+(?=\\(Poglavlje VIL\\. od 2 —)",
+   "\n\n•••••• Čitanja knjige Odkrivenja svetoga Ivana apostola\n\n"
+  ],
+  [
+   "^Evangjelje sv\\. Mateja\\.\\n+(?=\\(Poglavlje V, od 1 — 1)",
+   "\n\n•••••• Evangjelje sv. Mateja\n\n"
+  ],
+  [
+   "^Poučenje\\.\\n+(?=1\\. Bog naplaćuje u vje)",
+   "\n\n•••••• Poučenje\n\n"
+  ],
+  [
+   "I ako bih! *\\n+(?=razdao za hranu)",
+   "I ako bih "
+  ],
+  [
+   "po polju, koja \\. *\\n+(?=danas jest)",
+   "po polju, koja "
+  ],
+  [
+   "i re[čćc]e *\\n+(?:\\W*\\d{3}\\W*\\n+)?\\(oj: (?=Ne plači)",
+   "i reče joj: "
+  ],
+  [
+   "\\n80 tei[\\s\\S]*?(?:•+ )?Poučenje:?\\s+(ona hila[\\s\\S]*?jedan pastir\\.)\\n+(1\\. Isus je čudesima[\\s\\S]*?duša svojih\\.)\\n+(•+ Poučenje\\n+1\\. Isus je Krist pun[\\s\\S]*?)(•+ Evanđelje sv\\. Ivana[\\s\\S]*?jerbo je\\.)\\n+1?\\n*E 2\\.",
+   "\n\n•••••• Poučenje\n\n\\2\\n\\n\\4 \\1\\n\\n\\3\\n\\n2."
+  ],
+  [
+   "(•+ Na četvrtu nedjelju po Duhovima[\\s\\S]*?jednom riječju)\\s*(•+ Poučenje\\n+1\\. Bog hoće, da se spasu[\\s\\S]*?)\\n106\\n[\\s\\S]{0,200}?(punicu|punieu)",
+   "\\2\\n\\n\\1\\npunicu"
+  ],
+  [
+   "Salomona i\\n(?:.{0,12}\\n)*?162\\n+Na malu Gospu[\\s\\S]*?rodi Salomona\\n+163\\n+s Urijimicom",
+   "Salomona\ns Urijinicom"
+  ],
+  [
+   "^\\W{0,3}\\(?.{0,2}Pogla[a-z]{2,6} [^\\n]{4,60}(?:\\n[^\\n]{0,30}redk?t?ka\\.?\\)?)?$",
+   ""
+  ],
+  [
+   "^\\W{0,3}Čitanja i? ?evan.elja od Šim.*$",
+   ""
+  ],
+  [
+   "^\\W{0,3}\\d{1,3}\\W{0,3}$",
+   ""
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•••• "
+  ],
+  [
+   2,
+   "^•••••• "
+  ]
+ ]
+}

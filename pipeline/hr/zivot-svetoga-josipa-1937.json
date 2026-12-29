@@ -1,0 +1,558 @@
+{
+ "title": "Život sv. Josipa",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Knjižica Glasnika Srca Isusova: kratak život sv. Josipa po Svetom pismu i predaji, te sv. Josip kao uzor i pomoć",
+ "translator": "",
+ "edition": "Naklada Glasnika Srca Isusova, Zagreb 1937. Izostavljene su litanije i molitve sv. Josipu na kraju knjižice.",
+ "written": "",
+ "shelf": "lives",
+ "order": 66,
+ "ia": "sveti_josip1937",
+ "text_file": "ocr_sveti_josip1937",
+ "file": 0,
+ "twin": "",
+ "evidence": "SVETI JOSIP. Zagreb 1937. Unutarnji naslov: Život sv. Josipa. Naklada Glasnika Srca Isusova, Zagreb 1937. Dozvolom Nadbiskupskog Duhovnog stola u Zagrebu 2. 3. 1937. br. 1967. i Starješinstva Družbe Isusove u Zagrebu 1. 3. 1937. br. 201. Tiskara Glasnika Srca Isusova u Zagrebu. (Vlastito čitanje snimke.)",
+ "rights": "Tiskano u Zagrebu 1937. Pisac nije nigdje naveden: izdanje Glasnika Srca Isusova s odobrenjem Nadbiskupskog duhovnog stola i Starješinstva Družbe Isusove 1937.",
+ "start": "^••• Život",
+ "stop": "^Litan[lij]je sv\\. Josipa",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ]
+ ],
+ "titled": false,
+ "run": "^\\W*\\d{1,3}\\W*$",
+ "text": [
+  [
+   "(?m)^ŽIVOT SV\\. JOSIPA(?=\\n+\\s*1\\. Dom)$",
+   "\n\n••• Život sv. Josipa\n\n"
+  ],
+  [
+   "(?m)^1\\. Dom, rod i krepost sv\\. Josipa\\.$",
+   "\n\n•••• 1. Dom, rod i krepost sv. Josipa\n\n"
+  ],
+  [
+   "(?m)^2\\. Zaruke sv\\. Josipa\\.$",
+   "\n\n•••• 2. Zaruke sv. Josipa\n\n"
+  ],
+  [
+   "(?m)^3\\. Sv\\. Josip u Betlehemu\\.$",
+   "\n\n•••• 3. Sv. Josip u Betlehemu\n\n"
+  ],
+  [
+   "(?m)^4\\. Sv\\. Josip s Isusom i Marijom\\s*\\n+u hramu jerusalemskom\\.$",
+   "\n\n•••• 4. Sv. Josip s Isusom i Marijom u hramu jerusalemskom\n\n"
+  ],
+  [
+   "(?m)^9\\. Dolazak svetih triju Kraljeva\\.$",
+   "\n\n•••• 5. Dolazak svetih triju Kraljeva\n\n"
+  ],
+  [
+   "(?m)^6\\. Sv\\. Josip bježi u Egipat\\.$",
+   "\n\n•••• 6. Sv. Josip bježi u Egipat\n\n"
+  ],
+  [
+   "(?m)^7\\. Sv\\. Josip izgubi Isusa\\.$",
+   "\n\n•••• 7. Sv. Josip izgubi Isusa\n\n"
+  ],
+  [
+   "(?m)^8\\. Josipov život u Nazaretu\\.$",
+   "\n\n•••• 8. Josipov život u Nazaretu\n\n"
+  ],
+  [
+   "(?m)^9\\. Smrt sv\\. Josipa\\.$",
+   "\n\n•••• 9. Smrt sv. Josipa\n\n"
+  ],
+  [
+   "(?m)^SV\\. JOSIP — UZOR I POMOČ$",
+   "\n\n••• Sv. Josip — uzor i pomoć\n\n"
+  ],
+  [
+   "(?m)^1\\. Zastupnik Oca nebeskog\\.$",
+   "\n\n•••• 1. Zastupnik Oca nebeskog\n\n"
+  ],
+  [
+   "(?m)^2\\. Zaštitnik Majke Božje\\.$",
+   "\n\n•••• 2. Zaštitnik Majke Božje\n\n"
+  ],
+  [
+   "(?m)^3\\. SV\\. Josip uzor nutarnjeg i\\s*\\n+vanjskog života\\.$",
+   "\n\n•••• 3. Sv. Josip uzor nutarnjeg i vanjskog života\n\n"
+  ],
+  [
+   "(?m)^4\\. Sv\\. Josip odvjetnik ohitelji,\\s*\\n+države i sv\\. Crkve\\.$",
+   "\n\n•••• 4. Sv. Josip odvjetnik obitelji, države i sv. Crkve\n\n"
+  ],
+  [
+   "(?m)^5\\. Sv\\. Josip zaštitnik u kušnja-\\s*\\n+ma i na času smrti\\.$",
+   "\n\n•••• 5. Sv. Josip zaštitnik u kušnjama i na času smrti\n\n"
+  ],
+  [
+   "(?m)^Marija i Josip putuju u Betlehem\\.\\n",
+   ""
+  ],
+  [
+   "(?m)^Rođenje Isusovo\\.\\n",
+   ""
+  ],
+  [
+   "(?m)^Iodišg m nšafiq.*\\n",
+   ""
+  ],
+  [
+   "(?m)^Sv\\. Obitelj\\.\\n",
+   ""
+  ],
+  [
+   "(?m)^Sv\\. Josip umire,\\n",
+   ""
+  ],
+  [
+   "(?m)^ta\\.\\s*\\n+živo\\s*\\n+Sv\\. Josip, uzor nutarnjeg\\n",
+   ""
+  ],
+  [
+   "(?m)^o m\\n",
+   ""
+  ],
+  [
+   "(?m)^T2\\n",
+   ""
+  ],
+  [
+   "(?m)^A1\\n",
+   ""
+  ],
+  [
+   "(?m)^D\\n",
+   ""
+  ],
+  [
+   "(?m)^26 ein i:\\n",
+   ""
+  ],
+  [
+   "(Pra|Jerusa|proživ|sret|utočiš|Ma)«-?\\s*\\n+",
+   "\\1-\n"
+  ],
+  [
+   "zadovolje\\s*\\n+stva",
+   "zadovolj-\nstva"
+  ],
+  [
+   "sabra«\\.\\s*\\n+nog",
+   "sabra-\nnog"
+  ],
+  [
+   "neugod\\.\\s*\\n+no",
+   "neugod-\nno"
+  ],
+  [
+   "ilovače, Pri\\.\\s*\\n+zemno",
+   "ilovače. Pri-\nzemno"
+  ],
+  [
+   "poziv\\.\\s*\\n+: Sv\\. Josip",
+   "poziv.\n\nSv. Josip"
+  ],
+  [
+   "glavne svetkovine,",
+   "glavne svetkovine."
+  ],
+  [
+   "tužne tješi,",
+   "tužne tješi.\n\n"
+  ],
+  [
+   "(?m)^Po prilici preseli",
+   "po prilici preseli"
+  ],
+  [
+   "(?m)^lsus kod kuće",
+   "Isus kod kuće"
+  ],
+  [
+   "roda\\. 1 Marija",
+   "roda. I Marija"
+  ],
+  [
+   "kad ie\\s*\\n+s visine",
+   "kad je\ns visine"
+  ],
+  [
+   "što -se",
+   "što se"
+  ],
+  [
+   "tu\\.nema",
+   "tu nema"
+  ],
+  [
+   "Isus\\. je gledao",
+   "Isus je gledao"
+  ],
+  [
+   "(?m)^otac\\. morao",
+   "otac morao"
+  ],
+  [
+   "roditelja \\.\\s*\\n+ostao",
+   "roditelja\nostao"
+  ],
+  [
+   "A _ mi",
+   "A mi"
+  ],
+  [
+   "rano\\. Josip i",
+   "rano Josip i"
+  ],
+  [
+   "svojoj\\.kući",
+   "svojoj kući"
+  ],
+  [
+   "\\(Mt\\.\\s*\\n+LEŽI",
+   "(Mt. 1, 21)."
+  ],
+  [
+   "Gabrijela _»k",
+   "Gabrijela »k"
+  ],
+  [
+   "tri dana i\\s*\\n+po\\. Oni",
+   "tri dana i\npô. Oni"
+  ],
+  [
+   "između pogana\\. Iza",
+   "između poganâ. Iza"
+  ],
+  [
+   "(?m)^i pe Krenuše istim putem kojim su bili\\s*\\n+ošli\\.",
+   "od Egipta. Krenuše istim putem kojim su bili došli."
+  ],
+  [
+   "(?m)^\\[aj tren",
+   "Taj tren"
+  ],
+  [
+   "(?m)^oli se svaki dan",
+   "Moli se svaki dan"
+  ],
+  [
+   "oduševljenje-putnik&",
+   "oduševljenje putnikâ"
+  ],
+  [
+   "pjev anđela\\.",
+   "pjev anđelâ."
+  ],
+  [
+   "(?m)^Papirusi",
+   "papirusi"
+  ],
+  [
+   "Josip upozna: koje",
+   "Josip upozna koje"
+  ],
+  [
+   "pruža ga lsusu",
+   "pruža ga Isusu"
+  ],
+  [
+   "nebe-\\s*\\n+skog\\. lo je",
+   "nebe-\nskog. To je"
+  ],
+  [
+   "njemu\\. \\[ Josip",
+   "njemu. I Josip"
+  ],
+  [
+   "(?m)^lu (se|Marija)",
+   "Tu \\1"
+  ],
+  [
+   "zakon\\. lu se",
+   "zakon. Tu se"
+  ]
+ ],
+ "sub": [],
+ "words": {},
+ "fix": [
+  [
+   "\\(Lk\\. 2,, to možemo",
+   "(Lk. 2, 19), to možemo"
+  ],
+  [
+   "\\(Lk\\. 2, 19\\), to",
+   "(Lk. 2, 19), to"
+  ],
+  [
+   "— i ime »",
+   "— I ime »"
+  ],
+  [
+   "pogibelji sa stra",
+   "pogibelj sa stra"
+  ],
+  [
+   "(\\d)\\. ije",
+   "\\1. je"
+  ],
+  [
+   "«Notre « Dame",
+   "Notre-Dame"
+  ],
+  [
+   "Notre « Dame",
+   "Notre-Dame"
+  ],
+  [
+   "Kriste\\b(?!,)",
+   "Krist«."
+  ],
+  [
+   "Kristova? *$",
+   "\\g<0>"
+  ],
+  [
+   "ustručaje",
+   "ustručaje"
+  ],
+  [
+   "\\(Lk\\. 2, 59\\)",
+   "(Lk. 2, 39)"
+  ],
+  [
+   "Obitelj 530 dana",
+   "Obitelj 30 dana"
+  ],
+  [
+   "ime Isus; 5\\. neka",
+   "ime Isus; 3. neka"
+  ],
+  [
+   "\\(Mat\\. 1, 10\\)",
+   "(Mat. 1, 16)"
+  ],
+  [
+   "tra\\s?žiliž",
+   "tražili?"
+  ],
+  [
+   "što je Oca mogat«",
+   "što je Oca moga?«"
+  ],
+  [
+   "(poganima|ljubavi|otac|Kamo|Josipa|Egiptu|Mudraci)t (?=[A-ZŠČ—])",
+   "\\1? "
+  ],
+  [
+   "Zato ije",
+   "Zato je"
+  ],
+  [
+   "mu ie Bog",
+   "mu je Bog"
+  ],
+  [
+   "Što ie koje",
+   "Što je koje"
+  ],
+  [
+   "Šine, šta",
+   "Sine, šta"
+  ],
+  [
+   "Lk\\. T, 27",
+   "Lk. 1, 27"
+  ],
+  [
+   "posvetio\\?",
+   "posvetio?"
+  ],
+  [
+   "glas , da",
+   "glas, da"
+  ],
+  [
+   "štitnikom \\. Tako",
+   "štitnikom. Tako"
+  ],
+  [
+   "tri šatoral«",
+   "tri šatora!«"
+  ],
+  [
+   "Eccli 7",
+   "Eccli 7"
+  ],
+  [
+   "u svom srcu« Lk",
+   "u svom srcu« (Lk"
+  ],
+  [
+   "jane znam",
+   "ja ne znam"
+  ],
+  [
+   "opet je podignut,$",
+   "opet je podignut."
+  ],
+  [
+   "moj Sin« Dakle",
+   "moj Sin«. Dakle"
+  ],
+  [
+   "»jedinorođeni« Marija",
+   "»jedinorođeni«. Marija"
+  ],
+  [
+   "\\(Sermo 51\\) On",
+   "(Sermo 51). On"
+  ],
+  [
+   "\\bIri Kralja",
+   "Tri Kralja"
+  ],
+  [
+   "ps\\. 118—138",
+   "ps. 118—138"
+  ],
+  [
+   "tužne tješi,$",
+   "tužne tješi."
+  ],
+  [
+   "tri stvari; 1",
+   "tri stvari: 1"
+  ],
+  [
+   "(?<![\\w])andelovu(?![\\w])",
+   "anđelovu"
+  ],
+  [
+   "(?<![\\w])mlad(?![\\w])",
+   "mlađ"
+  ],
+  [
+   "(?<![\\w])Pvanđeliste(?![\\w])",
+   "Evanđeliste"
+  ],
+  [
+   "(?<![\\w])Flizabetu(?![\\w])",
+   "Elizabetu"
+  ],
+  [
+   "(?<![\\w])Pzdrelon(?![\\w])",
+   "Ezdrelon"
+  ],
+  [
+   "(?<![\\w])Bzdrelon(?![\\w])",
+   "Ezdrelon"
+  ],
+  [
+   "(?<![\\w])Ptanu(?![\\w])",
+   "Etanu"
+  ],
+  [
+   "(?<![\\w])Iu(?![\\w])",
+   "Tu"
+  ],
+  [
+   "(?<![\\w])Ia(?![\\w])",
+   "Ta"
+  ],
+  [
+   "(?<![\\w])ohitelji(?![\\w])",
+   "obitelji"
+  ],
+  [
+   "(?<![\\w])prdu(?![\\w])",
+   "brdu"
+  ],
+  [
+   "(?<![\\w])tainu(?![\\w])",
+   "tajnu"
+  ],
+  [
+   "(?<![\\w])Maika(?![\\w])",
+   "Majka"
+  ],
+  [
+   "(?<![\\w])Maikom(?![\\w])",
+   "Majkom"
+  ],
+  [
+   "(?<![\\w])Dietetu(?![\\w])",
+   "Djetetu"
+  ],
+  [
+   "(?<![\\w])čovieku(?![\\w])",
+   "čovjeku"
+  ],
+  [
+   "(?<![\\w])viere(?![\\w])",
+   "vjere"
+  ],
+  [
+   "(?<![\\w])ustrpliivosti(?![\\w])",
+   "ustrpljivosti"
+  ],
+  [
+   "(?<![\\w])liudima(?![\\w])",
+   "ljudima"
+  ],
+  [
+   "(?<![\\w])odgojitelj(?![\\w])",
+   "odgojitelj"
+  ],
+  [
+   "(?<![\\w])othraniteli(?![\\w])",
+   "othranitelj"
+  ],
+  [
+   "(?<![\\w])raraona(?![\\w])",
+   "Faraona"
+  ],
+  [
+   "(?<![\\w])isusove(?![\\w])",
+   "Isusove"
+  ],
+  [
+   "(?<![\\w])1lsus(?![\\w])",
+   "Isus"
+  ],
+  [
+   "(?<![\\w])lsus(?![\\w])",
+   "Isus"
+  ],
+  [
+   "(?<![\\w])lsusu(?![\\w])",
+   "Isusu"
+  ],
+  [
+   "(?<![\\w])1a(?![\\w])",
+   "Ta"
+  ],
+  [
+   "(?<![\\w])iu(?![\\w])",
+   "Tu"
+  ],
+  [
+   "(?<![\\w])zogovornik(?![\\w])",
+   "zagovornik"
+  ],
+  [
+   "(?<![\\w])neugod\\.no(?![\\w])",
+   "neugodno"
+  ]
+ ],
+ "names": []
+}

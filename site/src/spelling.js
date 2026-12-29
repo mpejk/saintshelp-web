@@ -31,6 +31,11 @@ function apart(a, b, max) {
 
 const SMALL = { hr: new Set("ne da se na za u s sa i a od do ni o po pri bi je me te ga mi ti bez kad što kako".split(" ")), en: new Set("a i to of in on at is my me the and be am do for it so no not".split(" ")) };
 
+// for write(): short forms typed without the apostrophe, words with a capital, and how a question begins
+const SHORT = Object.fromEntries("i'm i've don't can't won't didn't doesn't isn't aren't wasn't weren't couldn't shouldn't wouldn't haven't hasn't hadn't that's what's who's how's there's let's you're they're".split(" ").map((w) => [w.replace("'", ""), w.replace("'", "’")]).concat([["i", "I"]]));
+const HOLY = { en: /^(i|i[’'](m|ve|ll|d)|god([’']s)?|jesus|christ([’']s)?|christmas|easter|mary|joseph|bible|catholics?|christians?|satan|(sun|mon|tues|wednes|thurs|fri|satur)days?)$/, hr: /^(bog(a|u|om)?|bož(e|j(i|a|e|u|oj|om|eg|ega|em|emu|im|ih|ima)|ić(a|u|em)?)|isus(e|a|u|om|ov\p{L}*)?|krist(e|a|u|om|ov\p{L}*)?|marij(a|e|i|u|o|om|in\p{L}*)|josip(a|u|e|om|ov\p{L}*)?|gosp(a|e|i|u|om|in\p{L}*)|uskrs(a|u|om)?|biblij(a|e|i|u|om))$/u };
+const ASKS = { en: /^(how|what|why|who|whom|whose|which|where|(when|if .*,) (do|does|did|is|are|am|was|should|can|could|will|would|must|may)|is|are|am|do(?! not)|does|did|can|could|should|will|would|must|may|have i|has)\b/i, hr: /^(kako|što|šta|zašto|zbog čega|čemu|tko|gdje|kamo|odakle|koliko|koj[aei]|kojim?|čij[aei]|zar|smijem|smije|(kad|kada) (treba|trebam|da|je|smijem|mogu|bih|bi|se treba)|da li|je li|\p{L}+ li)(?!\p{L})/iu };
+
 export class Speller {
   constructor(text, lang) {
     this.lang = lang; this.list = text.trim().split("\n"); this.key = this.list.map(plain); this.rank = new Map(); this.of = new Map();
@@ -71,7 +76,21 @@ export class Speller {
     const write = (pick) => { let out = "", at = 0; guess.forEach(([i, w, near], k) => { let x = (near[pick(k)] || near[0])[0]; if (this.lang === "hr" && !marks) x = x.replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); if (w[0] !== w[0].toLowerCase()) x = x[0].toUpperCase() + x.slice(1); out += q.slice(at, i) + x; at = i + w.length; }); return out + q.slice(at); };
     const wrong = guess.filter((g) => !g[3]), text = write(() => 0), others = [];
     guess.forEach((g, k) => { if (!g[3]) for (let j = 1; j < g[2].length; j++) if (g[2][j][1] < g[2][0][1] + 2.2) others.push(write((i) => (i === k ? j : 0))); });
-    return { text, changed: wrong.length > 0, words: all.length, known, others };
+    return { text, changed: wrong.length > 0, words: all.length, known, others, lang: this.lang };
+  }
+  // The question as it should be written, for the list of questions: "sto da jedem" → "Što da jedem?" The words are not changed, only č, ć, š, ž, đ, apostrophes, capitals and the mark at the end.
+  write(q) {
+    const hr = this.lang === "hr", marks = hr && /[čćšžđ]/i.test(q); let t = q.replace(/\s+/g, " ").trim(); if (!t) return t;
+    if (t.length > 3 && t === t.toUpperCase()) t = t.toLowerCase();
+    t = t.replace(/[\p{L}\p{M}]+(?:[’'`][\p{L}\p{M}]+)*/gu, (w, at) => {
+      const low = w.normalize("NFC").toLowerCase(), up = w[0] !== w[0].toLowerCase(); let x = low;
+      if (!hr) x = SHORT[low] || low;
+      else if (!marks && (low !== "reci" || at)) { const i = this.of.get(plain(low)), own = this.rank.get(low); if (i !== undefined && (own === undefined || i * 4 < own)) x = this.list[i]; }      // "sto" is a hundred, but seldom
+      return x === low && !HOLY[this.lang].test(low) ? w : up || HOLY[this.lang].test(x) ? x[0].toUpperCase() + x.slice(1) : x;
+    });
+    if (!hr) t = t.replace(/\b(st\.?|saint) (\p{Ll})/giu, (_, a, b) => `${a[0].toUpperCase()}${a.slice(1)} ${b.toUpperCase()}`);
+    t = t[0].toUpperCase() + t.slice(1);
+    return /[\p{L}\p{N}]$/u.test(t) && ASKS[this.lang].test(t) ? t + "?" : t;
   }
 }
 
@@ -80,6 +99,8 @@ export function reading(q, spellers, first) {
   const all = [first, first === "hr" ? "en" : "hr"].map((l) => spellers[l]?.read(q)).filter(Boolean); if (!all.length) return { text: q, changed: false, others: [] };
   return all[1] && all[1].known > all[0].known ? all[1] : all[0];
 }
+// The same question written properly, for the list on the front page and in the notebook. exact: typed so on purpose
+export function title(q, spellers, first, exact) { const r = reading(q, spellers, first), s = spellers[r.lang]; return s ? s.write(exact ? q : r.text) : null; }
 // Between two guesses that are equally near ("deth": death, depth) the one that makes sense as a question wins.
 export function likeliest(r, search, embed) {
   if (!r.changed || !r.others.length) return r.text;

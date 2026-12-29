@@ -1,0 +1,1698 @@
+{
+ "author": "Sv. Terezija od Isusa",
+ "dates": "1515. – 1582.",
+ "about": "Karmelićanka iz Avile, obnoviteljica karmelskoga reda",
+ "translator": "Dr. Fran Binički",
+ "edition": "Zagreb, Istina, 1933. (Djela sv. Terezije od Isusa, svezak II.)",
+ "shelf": "saints",
+ "ia": "Djela_svete_terezije_od_isusasvezak_1-fran_binicki",
+ "file": 1,
+ "rights": "Sv. Terezija od Isusa † 1582. Dr. Fran Binički † 1945.; prijevod objavljen 1933.",
+ "twin": "teresa-way-of-perfection",
+ "title": "Put savršenosti",
+ "written": "",
+ "order": 8,
+ "evidence": "DJELA SV. TEREZIJE OD ISUSA. SVEZAK II. PUT SAVRŠENOSTI, DUŠEVNI GRAD ILI STANOVI, MISLI O LJUBAVI BOŽJOJ, VAPAJI DUŠE K BOGU. PREVEO DR. FRAN BINIČKI. ZAGREB 1933. Nrus. 3956. Imprimatur, Zagrebiae, 13. VI. 1933. Naslov spisa: „Knjiga prozvana Put savršenosti, koju je napisala Terezija od Isusa, redovnica Reda Naše Gospe od Karmela“. ",
+ "start": "^•Sadržaj$",
+ "stop": "^Svršetak\\ »Puta\\ savršenosti«\\.",
+ "text": [
+  [
+   "^KNJIGA\\ PROZVANA\\ PUT\\ SAVRŠENOSTI,\\ KOJU\\ JE\\ NAPISALA\\ TEREZIJA$(?:\\n.*){6}",
+   "\n•Sadržaj\n"
+  ],
+  [
+   "^IZJAVA\\.$",
+   "\n•Izjava\n"
+  ],
+  [
+   "^PROSLOV$",
+   "\n•Proslov\n"
+  ],
+  [
+   "^GLAVA\\ I\\.\\n\\n\\nUzrok,\\ koji\\ me\\ je\\ sklonio,\\ da\\ u\\ ovom\\ samostanu\\ uvedem\\ ovakvu\\ stegu\\.$",
+   "\n•Glava I\n"
+  ],
+  [
+   "^GLAVA\\ II\\.\\n\\n\\nRaspreda,\\ kako\\ se\\ moraju\\ riješiti\\ briga\\ za\\ tjelesne\\ potrebe,\\ te\\ o\\ dobru,\\ što\\ je\\ u\\ siromaštvu\\.$",
+   "\n•Glava II\n"
+  ],
+  [
+   "^GLAVA\\ III\\.\\n\\n\\nNastavlja\\ ono,\\ što\\ je\\ započela\\ u\\ prvoj\\ glavi\\.\\ Opominje\\ sestre,\\ neka\\ se\\ svagda\\ mole\\ Bogu,\\ da$(?:\\n.*){1}",
+   "\n•Glava III\n"
+  ],
+  [
+   "^GLAVA\\ IV\\.\\n\\n\\nU\\ njoj\\ nagovara\\ na\\ obdržavanje\\ Pravila\\ i\\ triju\\ točaka\\ znamenitih\\ za\\ duhovni\\ život\\.\\ Razlaže$(?:\\n.*){1}",
+   "\n•Glava IV\n"
+  ],
+  [
+   "^GLAVA\\ V\\.\\n\\n\\nNastavlja\\ o\\ ispovjednicima\\.\\ Ističe,\\ koliko\\ je\\ do\\ toga,\\ da\\ budu\\ učeni\\.$",
+   "\n•Glava V\n"
+  ],
+  [
+   "^GLAVA\\ VI\\.\\n\\n\\nVraća\\ se\\ na\\ započeto\\ gradivo\\ o\\ savršenoj\\ ljubavi\\.$",
+   "\n•Glava VI\n"
+  ],
+  [
+   "^GLAVA\\ VII\\.\\n\\n\\nV\\ njoj\\ se\\ raspreda\\ o\\ istom\\ gradivu,\\ o\\ duhovnoj\\ ljubavi\\.\\ A\\ daje\\ se\\ i\\ nekoliko\\ uputa,\\ da\\ se$(?:\\n.*){2}",
+   "\n•Glava VII\n"
+  ],
+  [
+   "^GLAVA\\ VIII\\.\\n\\n\\nRaspreda\\ o\\ velikom\\ dobru,\\ ako\\ se\\ iznutra\\ i\\ izvana\\ otkinemo\\ od\\ svega\\ stvorenoga\\.$",
+   "\n•Glava VIII\n"
+  ],
+  [
+   "^GLAVA\\ IX\\.\\n\\n\\nRaspravlja\\ se,\\ koliko\\ je\\ dobro,\\ da\\ izbjegavaju\\ rođake\\ oni,\\ koji\\ su\\ ostavili\\ svijet,\\ i\\ koliko$(?:\\n.*){2}",
+   "\n•Glava IX\n"
+  ],
+  [
+   "^GLAVA\\ X\\.\\n\\n\\nRaspreda,\\ da\\ se\\ nije\\ dosta\\ otresti\\ rođaka,\\ ako\\ se\\ ne\\ otresemo\\ same\\ sebe,\\ te\\ kako\\ je\\ spojena$(?:\\n.*){2}",
+   "\n•Glava X\n"
+  ],
+  [
+   "^GLAVA\\ XI\\.\\n\\n\\nNastavlja\\ se\\ o\\ morenju\\.\\ Razlaže\\ se,\\ kako\\ se\\ ima\\ vršiti\\ u\\ bolestima\\.$",
+   "\n•Glava XI\n"
+  ],
+  [
+   "^GLAVA\\ XII\\.$(?:\\n.*){3}",
+   "\n•Glava XII\n"
+  ],
+  [
+   "^GLAVA\\ XIII\\.$(?:\\n.*){5}",
+   "\n•Glava XIII\n"
+  ],
+  [
+   "^GLAVA\\ XIV\\.$(?:\\n.*){5}",
+   "\n•Glava XIV\n"
+  ],
+  [
+   "^GLAVA\\ XV\\.$(?:\\n.*){5}",
+   "\n•Glava XV\n"
+  ],
+  [
+   "^GLAVA\\ XVI\\.$(?:\\n.*){7}",
+   "\n•Glava XVI\n"
+  ],
+  [
+   "^GLAVA\\ XVII\\.$(?:\\n.*){4}",
+   "\n•Glava XVII\n"
+  ],
+  [
+   "^GLAVA\\ XVIII\\.$(?:\\n.*){5}",
+   "\n•Glava XVIII\n"
+  ],
+  [
+   "^GLAVA\\ XIX\\.$(?:\\n.*){3}",
+   "\n•Glava XIX\n"
+  ],
+  [
+   "^GLAVA\\ XX\\.$(?:\\n.*){4}",
+   "\n•Glava XX\n"
+  ],
+  [
+   "^GLAVA\\ XXI\\.$(?:\\n.*){5}",
+   "\n•Glava XXI\n"
+  ],
+  [
+   "^GLAVA\\ XXII\\.$(?:\\n.*){3}",
+   "\n•Glava XXII\n"
+  ],
+  [
+   "^GLAVA\\ XXIII\\.$(?:\\n.*){5}",
+   "\n•Glava XXIII\n"
+  ],
+  [
+   "^GLAVA\\ XXIV\\.$(?:\\n.*){5}",
+   "\n•Glava XXIV\n"
+  ],
+  [
+   "^GLAVA\\ XXV\\.$(?:\\n.*){5}",
+   "\n•Glava XXV\n"
+  ],
+  [
+   "^GLAVA\\ XXVI\\.$(?:\\n.*){5}",
+   "\n•Glava XXVI\n"
+  ],
+  [
+   "^GLAVA\\ XXVII\\.$(?:\\n.*){6}",
+   "\n•Glava XXVII\n"
+  ],
+  [
+   "^GLAVA\\ XXVIII\\.$(?:\\n.*){5}",
+   "\n•Glava XXVIII\n"
+  ],
+  [
+   "^GLAVA\\ XXIX\\.$(?:\\n.*){5}",
+   "\n•Glava XXIX\n"
+  ],
+  [
+   "^GLAVA\\ XXX\\.$(?:\\n.*){4}",
+   "\n•Glava XXX\n"
+  ],
+  [
+   "^GLAVA\\ XXXI\\.$(?:\\n.*){5}",
+   "\n•Glava XXXI\n"
+  ],
+  [
+   "^GLAVA\\ XXXII\\.$(?:\\n.*){4}",
+   "\n•Glava XXXII\n"
+  ],
+  [
+   "^GLAVA\\ XXXIII\\.$(?:\\n.*){4}",
+   "\n•Glava XXXIII\n"
+  ],
+  [
+   "^GLAVA\\ XXXIV\\.$(?:\\n.*){3}",
+   "\n•Glava XXXIV\n"
+  ],
+  [
+   "^GLAVA\\ XXXV\\.$(?:\\n.*){3}",
+   "\n•Glava XXXV\n"
+  ],
+  [
+   "^GLAVA\\ XXXVI\\.$(?:\\n.*){3}",
+   "\n•Glava XXXVI\n"
+  ],
+  [
+   "^GLAVA\\ XXXVII\\.$(?:\\n.*){3}",
+   "\n•Glava XXXVII\n"
+  ],
+  [
+   "^GLAVA\\ XXXVIII\\.$(?:\\n.*){5}",
+   "\n•Glava XXXVIII\n"
+  ],
+  [
+   "^GLAVA\\ XXXIX\\.$(?:\\n.*){5}",
+   "\n•Glava XXXIX\n"
+  ],
+  [
+   "^GLAVA\\ XL\\.$(?:\\n.*){5}",
+   "\n•Glava XL\n"
+  ],
+  [
+   "^GLAVA\\ XLI\\.$(?:\\n.*){3}",
+   "\n•Glava XLI\n"
+  ],
+  [
+   "^GLAVA\\ XLII\\.$(?:\\n.*){5}",
+   "\n•Glava XLII\n"
+  ],
+  [
+   "^1\\ Ovaj\\ je\\ naslov\\ napisala\\ Svetica\\ na\\ prvom\\ listu\\ valjadolitskoga\\ svojeručnog\\ pisma$(?:\\n.*){10}",
+   ""
+  ],
+  [
+   "^IHS\\.$",
+   ""
+  ],
+  [
+   "^1\\ Precrtao\\ je\\ riječi\\ fra\\ Dominik\\ Banjez\\ po\\ svoj\\ prilici\\ sam\\ o\\.\\ Banjez\\ kao\\ što\\ je\\ učinio$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Govori\\ o\\ samostanu\\ sv\\.\\ Josipa\\ Avilskoga\\.\\ Vidi\\ Život\\ gl\\.\\ XXXII\\.\\ —\\ XXXIV\\.$(?:\\n.*){8}",
+   ""
+  ],
+  [
+   "^4\\ U\\ Sv\\.\\ Josipu\\ dodaje\\ u\\ Putu\\ savršenosti\\ ekskorijalskom\\.$",
+   ""
+  ],
+  [
+   "^1\\ Ne\\ kani\\ Svetica\\ reći,\\ da\\ siromasi\\ nisu\\ dobri\\ i\\ dostojni\\ časti,\\ nego\\ da\\ je\\ rijetko$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^osama,\\ kamo\\ bi\\ se\\ često\\ povlačila,\\ da\\ se\\ nasamo\\ razgovara\\ s\\ Bogom\\.$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^1\\ Treba\\ razumjeti:\\ bogoslovci\\ i\\ propovjednici,\\ što\\ ih\\ je\\ baš\\ spomenula\\ Svetica,$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^2\\ Samostan\\ sv\\.\\ Josipa\\ u\\ Avili\\.$",
+   ""
+  ],
+  [
+   "^3\\ J\\ G\\.\\ Alvaro\\ de\\ Mendoza,\\ biskup\\ avilski\\.\\ V\\.\\ Život\\ gl\\.\\ XXXIII\\.\\ br\\.\\ 16\\.$",
+   ""
+  ],
+  [
+   "^1\\ Vidjet\\ ćemo\\ iz\\ bilješke\\ na\\ slijedećoj\\ strani,\\ da\\ su\\ prema\\ uputi\\ same\\ Svetice$(?:\\n.*){12}",
+   ""
+  ],
+  [
+   "^3\\ Svetica\\ je\\ kasnije\\ ublažila\\ to\\ svoje\\ mišljenje,\\ kako\\ je\\ rečeno\\ u\\ bilješci\\ gl\\.\\ XXXVI\\.$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^premda\\ za\\ odmora\\ rade\\ u\\ isto\\ doba,\\ dok\\ razgaljuju\\ dušu\\ svetim\\ razgovorima\\.$",
+   ""
+  ],
+  [
+   "^1\\ Ovdje\\ kudi\\ Svetica\\ upletanje\\ ispovjednika\\ u\\ stvari,\\ koje\\ ga\\ se\\ ne\\ tiču;\\ te\\ ne\\ želi,\\ da$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^1\\ U\\ eskorijalskom\\ rukopisu\\ razvija\\ još\\ umnije\\ tu\\ misao\\.\\ Ondje\\ piše:\\ »Ne\\ drže\\ ni$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^1\\ Ovdje\\ je\\ Svetica\\ ispustila\\ nekoliko\\ odsjeka\\ veoma\\ dobrih\\ i\\ poučnih,\\ što\\ ih\\ je\\ bila$(?:\\n.*){31}",
+   ""
+  ],
+  [
+   "^1\\ Iz\\ prvotnih\\ se\\ knjiga\\ o\\ zavjetovanju,\\ koje\\ se\\ i\\ sada\\ čuvaju\\ u\\ samostanima,\\ što\\ ih\\ je$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Prva\\ su\\ četiri\\ odsjeku\\ ove\\ glave\\ sačinjavala\\ gl\\.\\ XVII\\.\\ u\\ valjadolidskom\\ rukopisu\\.$(?:\\n.*){18}",
+   ""
+  ],
+  [
+   "^4\\ Ovdje\\ se\\ svršuje\\ ono,\\ što\\ je\\ precrtala\\ Svetica\\.\\ U\\ narednom\\ se\\ odsjeku\\ započinje$(?:\\n.*){17}",
+   ""
+  ],
+  [
+   "^naslova\\ ove\\ glave,\\ u\\ kojem\\ obećava,\\ da\\ će\\ raspravljati,\\ kako\\ je\\ moguće,\\ da\\ Bog$(?:\\n.*){4}",
+   ""
+  ],
+  [
+   "^1\\ Sv\\.\\ Josip\\ od\\ Avile\\.$",
+   ""
+  ],
+  [
+   "^2\\ Knjiga\\ o\\ Životu\\ gl\\.\\ XVII\\.\\ XIX\\.\\ i\\ XXVIII\\.$",
+   ""
+  ],
+  [
+   "^1\\ Ovdje\\ Svetica\\ smjera\\ na\\ rasprave\\ o\\ molitvi\\ br\\.\\ Luja\\ Granadskoga\\ i\\ na\\ onu,\\ što\\ se$(?:\\n.*){5}",
+   ""
+  ],
+  [
+   "^2\\ Knjiga\\ o\\ Životu\\ gl\\.\\ XIX\\.$",
+   ""
+  ],
+  [
+   "^3\\ Govori\\ prikriveno\\ sama\\ o\\ sebi\\.\\ Gledaj\\ glavu\\ XX\\.\\ Života\\ te\\ Duhovne\\ izvještaje$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^4\\ Pripovijeda\\ doista\\ Kasijan\\ u\\ svojim\\ Sastancima\\ \\(konferencijama\\ II\\.\\ gl\\.\\ V\\.\\)\\ o$(?:\\n.*){5}",
+   ""
+  ],
+  [
+   "^1\\ Bila\\ je\\ to\\ vrst\\ ružarij\\ a,\\ kojemu\\ su\\ pape\\ dopuštali\\ izvjesne\\ milosti\\ dabome,\\ kadgod$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Na\\ ovom\\ istom\\ mjestu\\ eskorijalski\\ rukopis\\ donosi\\ dragušan\\ prizor\\ o\\ takvim$(?:\\n.*){7}",
+   ""
+  ],
+  [
+   "^2\\ Fra\\ Luis\\ de\\ Leon\\ u\\ svojem\\ izdanju\\ u\\ Salamanci\\ dodade\\ riječi\\ u\\ zagradi:\\ »da\\ ne$(?:\\n.*){2}",
+   ""
+  ],
+  [
+   "^1\\ »Priora«\\.\\ Kad\\ je\\ prvi\\ put\\ napisala\\ ovu\\ knjigu,\\ bila\\ ie\\ starješica\\ sv\\.\\ Josipa$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Na\\ rubu\\ napisa\\ o\\.\\ Banez:\\ Ako\\ se\\ ne\\ pripravimo\\ molitvom\\.\\ Tc\\ bilješke\\ nema\\ ni\\ u$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ U\\ ovoj\\ glavi\\ govori\\ Svetica\\ o\\ načinu,\\ kako\\ će\\ se\\ sabrati\\ misao\\ i\\ daje\\ veoma$(?:\\n.*){8}",
+   ""
+  ],
+  [
+   "^2\\ Descomedidas\\ se\\ čita\\ u\\ svim\\ rukopisima\\ i\\ prijepisima,\\ što\\ ih\\ je\\ ispravila\\ Svetica\\.$",
+   ""
+  ],
+  [
+   "^Fra\\ Luis\\ Leon\\ natiska\\ descomedimientos\\.\\ Po\\ svoj\\ prilici\\ Svetica\\ proteže\\ na\\ riječi:$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Tako\\ je\\ Svetica\\ čula\\ ih\\ čitala\\ u\\ starinskim\\ knjigama\\.\\ 0\\ toj\\ se\\ predaji\\ može\\ čitati\\ u$(?:\\n.*){2}",
+   ""
+  ],
+  [
+   "^1\\ Tri\\ naredna\\ odsjeka\\ sadržava\\ samo\\ valjadolidski\\ rukopis\\.\\ Eskorijalski\\ nakon$(?:\\n.*){2}",
+   ""
+  ],
+  [
+   "^2\\ Fra\\ Luis\\ Leon\\ dodade\\ te\\ riječi\\ držeći,\\ da\\ je\\ rečenica\\ nepotpuna$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^1\\ Piše\\ o\\.\\ Banez\\ sa\\ strane:\\ Hoće\\ da\\ kaže\\ nadnaravsko\\ ih\\ što\\ nije\\ u\\ našoj$(?:\\n.*){2}",
+   ""
+  ],
+  [
+   "^1\\ U\\ eskorijalskom\\ rukopisu\\ kaže,\\ da\\ je\\ bila\\ redovnica\\.$",
+   ""
+  ],
+  [
+   "^1\\ Na\\ rubu\\ te\\ stranice\\ zabilježi\\ Svetica\\ u\\ toledskom\\ rukopisu,\\ da\\ je\\ to\\ bio\\ o\\.\\ Franjo$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^3\\ To\\ znači,\\ da\\ se\\ radeći\\ tako\\ odvraćaju\\ od\\ molitve\\ mira,\\ što\\ im\\ daje\\ Cospodin\\.$",
+   ""
+  ],
+  [
+   "^1\\ Tako\\ je\\ u\\ rukopisu\\ valjadolidskom\\ i\\ u\\ prijepisima,\\ što\\ ih\\ je\\ odobrila\\ i\\ ispravila$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^2\\ Dodaje\\ o\\.\\ Dominik\\ Banez:\\ Čim\\ bismo\\ mi\\ svojom\\ vještinom\\ i\\ spretnošću\\ htjeli$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ Govori\\ sama\\ o\\ sebi\\.\\n\\n2\\ Svetica\\ hoće\\ da\\ kaže,\\ da\\ je\\ gledanje\\ proslavljenog\\ našeg\\ Gospodina,\\ kao\\ što\\ je$(?:\\n.*){7}",
+   ""
+  ],
+  [
+   "^1\\ Tako\\ je\\ nadopunila\\ Svelica\\ smisao\\ te\\ rečenice\\ a\\ toledskom\\ rukopisu\\.$",
+   ""
+  ],
+  [
+   "^1\\ To\\ je\\ dodao\\ fra\\ Luis\\ Leon\\.\\ Bez\\ toga\\ dodatka\\ ostaje\\ nesvršena\\.\\ rečenica\\.\\ Kasnija$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^2\\ Nehotična\\ kretnja\\ prije\\ promišljanja\\.\\ U\\ skolastici\\ se\\ zovu\\ takvi\\ čini\\ motus\\ primo$(?:\\n.*){1}",
+   ""
+  ],
+  [
+   "^1\\ U\\ eskorijalskom\\ rukopisu\\ piše\\ još\\ nekoliko\\ crta,\\ što\\ ih\\ je\\ objelodanio\\ već\\ fra\\ Luis$(?:\\n.*){8}",
+   ""
+  ],
+  [
+   "^1\\ Izdavači\\ su\\ ispustili\\ ovo\\ i\\ slično\\ ponavljanje\\ u\\ ovim\\ spisima\\.\\ Nisu\\ dobro\\ učinili,\\ jer$(?:\\n.*){3}",
+   ""
+  ],
+  [
+   "^1\\ Eskorijalski\\ rukopis\\ donosi\\ ovdje\\ odsjek,\\ koji\\ glasi:\\ »Ne\\ daj\\ Bože,\\ da\\ odem\\ iz\\ ovoga$(?:\\n.*){11}",
+   ""
+  ],
+  [
+   "^1\\ Ovdje\\ je\\ izbrisala\\ Svetica\\ rečenicu,\\ koja\\ glasi:\\ Dopušteno\\ je,\\ sestre,\\ misliti,\\ dok\\ —$(?:\\n.*){19}",
+   ""
+  ],
+  [
+   "^2\\ Premda\\ Svetica\\ ovdje\\ ne\\ spominje,\\ željela\\ je\\ protumačiti\\ Zdravo\\ Marijo,\\ kao\\ što\\ je$(?:\\n.*){8}",
+   ""
+  ],
+  [
+   "^prvi,\\ gdje\\ je\\ bila\\ starješica,\\ kad\\ je\\ napisala\\ ovu\\ knjigu\\ \\.\\ 1\\ 2$",
+   "prvi, gdje je bila starješica, kad je napisala ovu knjigu ."
+  ],
+  [
+   "^sam\\ je\\ veoma\\ nedostojna\\ \\.\\ 3$",
+   "sam je veoma nedostojna ."
+  ],
+  [
+   "^1\\.\\ Sadašnji\\ mi\\ moj\\ ispovjednik\\ o\\.\\ presentat\\ fra\\ Dominik\\ Banjez\\ 1\\ Reda$",
+   "1. Sadašnji mi moj ispovjednik o. presentat fra Dominik Banjez Reda"
+  ],
+  [
+   "^štetom\\.\\ Neću\\ kazati\\ ništa,\\ što\\ nisam\\ iskusila\\ na\\ sebi\\ ih\\ na\\ drugima,\\ što\\ sam\\ ih$",
+   "štetom. Neću kazati ništa, što nisam iskusila na sebi ili na drugima, što sam ih"
+  ],
+  [
+   "^'promatrala\\.$",
+   "promatrala."
+  ],
+  [
+   "^1\\.\\ U\\ knjizi\\ što\\ je\\ napisah,\\ 1\\ uz\\ druge\\ razloge,\\ koji\\ me\\ potakoše,\\ da$",
+   "1. U knjizi što je napisah, uz druge razloge, koji me potakoše, da"
+  ],
+  [
+   "^u\\ Francuskoj,\\ i\\ kako\\ se\\ sve\\ više\\ širi\\ ta\\ prenesrećna\\ sljedba\\.\\ 2\\ To\\ me\\ uvelike$",
+   "u Francuskoj, i kako se sve više širi ta prenesrećna sljedba. To me uvelike"
+  ],
+  [
+   "^rado\\ opet\\ raspeti\\ na\\ križ\\ i\\ ne\\ priuštiti\\ mu\\ mjesta,\\ gdje\\ bi\\ naslonio\\ glavu\\.\\ 3$",
+   "rado opet raspeti na križ i ne priuštiti mu mjesta, gdje bi naslonio glavu."
+  ],
+  [
+   "^3\\.\\ 0\\ moj\\ Otkupitelju,\\ moje\\ srce\\ ne\\ može\\ na\\ to\\ misliti,\\ da\\ se\\ uvelike\\ ne$",
+   "3. O moj Otkupitelju, moje srce ne može na to misliti, da se uvelike ne"
+  ],
+  [
+   "^ražalosti\\.\\ Sta\\ to\\ rade\\ danas\\ kršćani\\?\\ Ta\\ moraju\\ li\\ te\\ baš\\ oni\\ mučiti\\ vazda,\\ koji\\ ti$",
+   "ražalosti. Šta to rade danas kršćani? Ta moraju li te baš oni mučiti vazda, koji ti"
+  ],
+  [
+   "^5\\.\\ 0\\ moje\\ sestre\\ u\\ Kristu,\\ pomozite\\ mi\\ se\\ zato\\ moliti\\ Gospodinu,\\ koji\\ vas$",
+   "5. O moje sestre u Kristu, pomozite mi se zato moliti Gospodinu, koji vas"
+  ],
+  [
+   "^pomoći\\ u\\ svakoj\\ potrebi\\ —\\ a\\ to\\ bi\\ i\\ bilo,\\ kad\\ bismo\\ što\\ mogli\\ —\\ \\-\\ radovala\\ bih\\ se,$",
+   "pomoći u svakoj potrebi — a to bi i bilo, kad bismo što mogli — radovala bih se,"
+  ],
+  [
+   "^kad\\ bi\\ se\\ znalo,\\ da\\ to\\ nisu\\ stvari,\\ za\\ koje\\ se\\ treba\\ tako\\ revno\\ moliti\\ Bogu\\.\\ 4$",
+   "kad bi se znalo, da to nisu stvari, za koje se treba tako revno moliti Bogu."
+  ],
+  [
+   "^iskustva,\\ da\\ to\\ uvelike\\ koristi\\.\\ Sto\\ manje\\ imam,\\ to\\ sam\\ bezbrižnija\\.\\ A\\ Gospodin$",
+   "iskustva, da to uvelike koristi. Što manje imam, to sam bezbrižnija. A Gospodin"
+  ],
+  [
+   "^gospodar\\ je\\ svim\\ dobrima\\ na\\ svijetu\\ onaj,\\ kojemu\\ nije\\ stalo\\ za\\ njih\\ ništa\\.\\ Sto\\ je$",
+   "gospodar je svim dobrima na svijetu onaj, kojemu nije stalo za njih ništa. Što je"
+  ],
+  [
+   "^što\\ ja\\ marim\\ za\\ njihove\\ časti,\\ kad\\ sam\\ jednom\\ upoznala,\\ u\\ čemu\\ je\\ največa\\ čast$",
+   "što ja marim za njihove časti, kad sam jednom upoznala, u čemu je najveća čast"
+  ],
+  [
+   "^novac,\\ jer\\ se\\ začudo\\ malo\\ časti\\ u\\ svijetu\\ čovjek,\\ koji\\ je\\ siromašan,\\ 1\\ već\\ ga\\ ni\\ za$",
+   "novac, jer se začudo malo časti u svijetu čovjek, koji je siromašan, već ga ni za"
+  ],
+  [
+   "^pobožnost,\\ pa\\ u\\ ime\\ Božje!\\ 2\\ Ali\\ ni\\ čuti\\ o\\ velikim\\ i\\ sjajnim\\ zgradama\\ i\\ kući\\.\\ Bože$",
+   "pobožnost, pa u ime Božje! Ali ni čuti o velikim i sjajnim zgradama i kući. Bože"
+  ],
+  [
+   "^molite\\ za\\ duše\\)\\ 3\\ neprestance,\\ budući\\ da\\ vam\\ daju\\ hranu\\.\\ Doduše\\ hrana\\ dolazi$",
+   "molite za duše) neprestance, budući da vam daju hranu. Doduše hrana dolazi"
+  ],
+  [
+   "^milost\\.\\ A\\ ne\\ uživaju\\ je\\ oni,\\ o\\ kojima\\ govorim\\.\\ 1\\ A\\ i\\ ne\\ bi\\ bilo\\ dobro,\\ da\\ to\\ budu$",
+   "milost. A ne uživaju je oni, o kojima govorim. A i ne bi bilo dobro, da to budu"
+  ],
+  [
+   "^malene\\.\\ Lijepi\\ bi\\ bih\\ vojnici\\ bez\\ vojvoda!\\ Oni\\ moraju\\ živjeti\\ među\\ ljudima\\ i$",
+   "malene. Lijepi bi bili vojnici bez vojvoda! Oni moraju živjeti među ljudima i"
+  ],
+  [
+   "^progonstvu\\ te\\ napokon\\ ne\\ biti\\ ljudi\\ nego\\ anđeli\\?\\ Jer\\ kad\\ ne\\ bi\\ bih\\ takvi,\\ ne\\ bi\\ ni$",
+   "progonstvu te napokon ne biti ljudi nego anđeli? Jer kad ne bi bili takvi, ne bi ni zasluživali"
+  ],
+  [
+   "^zasluživah\\ ime\\ vojvode,\\ a\\ onda\\ ne\\ daj\\ Bože,\\ da\\ iziđu\\ iz\\ svojih\\ sobica,\\ jer\\ bi\\ više$",
+   "ime vojvode, a onda ne daj Bože, da iziđu iz svojih sobica, jer bi više"
+  ],
+  [
+   "^boj,\\ u\\ koji\\ srcu\\.$",
+   "boj, u koji srnu."
+  ],
+  [
+   "^muku,\\ što\\ sam\\ podnijela,\\ da\\ podignem\\ ovaj\\ zakutak,\\ 2\\ gdje\\ sam\\ uznastojala,\\ da$",
+   "muku, što sam podnijela, da podignem ovaj zakutak, gdje sam uznastojala, da"
+  ],
+  [
+   "^8\\.\\ 0\\ vječni\\ Oče!\\ Pogledaj\\ toliko\\ bičeva\\ i\\ nepravda\\ i\\ preteške\\ muke,\\ što\\ se$",
+   "8. O vječni Oče! Pogledaj toliko bičeva i nepravda i preteške muke, što se"
+  ],
+  [
+   "^ljubavi\\ prema\\ nama\\ i\\ da\\ više\\ ugodi\\ Tebi,\\ koji\\ si\\ mu\\ zapovjedio,\\ da\\ na«\\ ljubi\\?\\ Ta$",
+   "ljubavi prema nama i da više ugodi Tebi, koji si mu zapovjedio, da nas ljubi? Ta"
+  ],
+  [
+   "^drsku\\?\\ Ta\\ bilo\\ hi\\ to\\ posve\\ pravo\\ i\\ pravedno!\\ Ali\\ gle,\\ Gospodine,\\ Ti\\ si\\ još\\ Bog$",
+   "drsku? Ta bilo bi to posve pravo i pravedno! Ali gle, Gospodine, Ti si još Bog"
+  ],
+  [
+   "^Ne\\ nalažem\\ vam\\ posebice,\\ da\\ se\\ molite\\ za\\ kraljeve\\ i\\ za\\ našega\\ Biskupa\\.\\ 3\\ Znam,$",
+   "Ne nalažem vam posebice, da se molite za kraljeve i za našega Biskupa. Znam,"
+  ],
+  [
+   "^čitate\\.\\ Prije\\ nego\\ stanem\\ govoriti\\ o\\ unutarnjem\\ \\.putu,\\ to\\ jest\\ o\\ molitvi,\\ reći\\ ću$",
+   "čitate. Prije nego stanem govoriti o unutarnjem putu, to jest o molitvi, reći ću"
+  ],
+  [
+   "^Neka\\ Gospodin\\ dade,\\ da\\ činimo\\ ono,\\ što\\ su\\ naši\\ aveti\\ Oci\\ naredili\\ i\\ obdržavali;$",
+   "Neka Gospodin dade, da činimo ono, što su naši sveti Oci naredili i obdržavali;"
+  ],
+  [
+   "^treća\\ je\\ prava\\ poniznost;\\ a\\ prerada\\ nju\\ spominjem\\ najposlije,\\ ipak\\ je$",
+   "treća je prava poniznost; a premda nju spominjem najposlije, ipak je"
+  ],
+  [
+   "^najglavnija,\\ te\\ obuhvata\\ sve\\ druge\\.\\ 2$",
+   "najglavnija, te obuhvata sve druge."
+  ],
+  [
+   "^ovom\\ samostanu,\\ gdje\\ ih\\ nema\\ i\\ ne\\ smije\\ biti\\ više\\ od\\ trinaest,\\ 3\\ moraju\\ sve\\ biti$",
+   "ovom samostanu, gdje ih nema i ne smije biti više od trinaest, moraju sve biti"
+  ],
+  [
+   "^svojoj\\ sobici\\.\\ Zato\\ u\\ Svetom\\ Josipu\\ ne\\ smiju\\ imati\\ radničke\\ kuće\\.\\ 4\\ Premda\\ je\\ to$",
+   "svojoj sobici. Zato u Svetom Josipu ne smiju imati radničke kuće. Premda je to"
+  ],
+  [
+   "^kuče,\\ moramo\\ nastojati\\ zavoljeti\\ ono,\\ što\\ nam\\ u\\ tom\\ vise\\ pomaže\\.$",
+   "kuće, moramo nastojati zavoljeti ono, što nam u tom više pomaže."
+  ],
+  [
+   "^preporučujem\\.\\ Ta\\ gdjesu\\ tako\\ surovi\\ ljudi,\\ koji\\ se\\ ne\\ bi\\ ljubili\\ uzajamno,\\ ako\\ se$",
+   "preporučujem. Ta gdje su tako surovi ljudi, koji se ne bi ljubili uzajamno, ako se"
+  ],
+  [
+   "^vazda\\ druže,\\ žive\\ u\\ zajednici,\\ ne\\ opče\\ niti\\ se\\ razgovaraju\\ ni\\ zabavljaju\\ s\\ onima,$",
+   "vazda druže, žive u zajednici, ne opće niti se razgovaraju ni zabavljaju s onima,"
+  ],
+  [
+   "^koji\\ su\\ izvan\\ kuče,\\ a\\ vjeruju,\\ da\\ Bog\\ ljubi\\ njih\\ i\\ oni\\ Njega,\\ jer\\ su\\ sve\\ ostavili$",
+   "koji su izvan kuće, a vjeruju, da Bog ljubi njih i oni Njega, jer su sve ostavili"
+  ],
+  [
+   "^ljubimo\\.\\ A\\ uzdam\\ se\\ u\\ Njegovo\\ Veličanstvo,\\ da\\ če\\ kreposti\\ vazda\\ biti\\ s\\ pomoću$",
+   "ljubimo. A uzdam se u Njegovo Veličanstvo, da će kreposti vazda biti s pomoću"
+  ],
+  [
+   "^rođacima\\ i\\ prijateljima\\.\\ 0\\ njoj\\ je\\ već\\ nešto\\ rečeno\\.$",
+   "rođacima i prijateljima. O njoj je već nešto rečeno."
+  ],
+  [
+   "^mora\\ upotrebiti\\ neko\\ sredstvo,\\ moglo\\ bi\\ se\\ lako\\ pogriješiti\\ u\\ izboru\\ sredstva\\.\\ 0$",
+   "mora upotrebiti neko sredstvo, moglo bi se lako pogriješiti u izboru sredstva. O"
+  ],
+  [
+   "^6\\.\\ Sto\\ sam\\ ovdje\\ rekla,\\ sama\\ sam\\ vidjela\\ i\\ iskusila\\ te\\ raspredala\\ s\\ učenim$",
+   "6. Što sam ovdje rekla, sama sam vidjela i iskusila te raspredala s učenim"
+  ],
+  [
+   "^nedostatak\\.\\ A\\ sami\\ oni\\ ne\\ smiju\\ biti\\ starješine\\.\\ 1$",
+   "nedostatak. A sami oni ne smiju biti starješine."
+  ],
+  [
+   "^ljubav\\ na\\ svake\\ ruke\\.\\ 2\\ Zato\\ je\\ i\\ sazvao\\ učene\\ ljude,\\ odane\\ duhovnom\\ životu\\ i$",
+   "ljubav na svake ruke. Zato je i sazvao učene ljude, odane duhovnom životu i"
+  ],
+  [
+   "^dobra\\.\\ Sto\\ se\\ tiče\\ čisto\\ duhovne\\ ljubavi,\\ ne\\ znam,\\ razumijem\\ li\\ sama,\\ što\\ kažem\\.$",
+   "dobra. Što se tiče čisto duhovne ljubavi, ne znam, razumijem li sama, što kažem."
+  ],
+  [
+   "^0\\ njoj\\.\\ Jer\\ ne\\ držim,\\ da\\ znam,\\ koja\\ je\\ ljubav\\ \\(čisto\\)\\ duhovna,\\ ni\\ kad\\ je\\ s\\ njom$",
+   "o njoj. Jer ne držim, da znam, koja je ljubav (čisto) duhovna, ni kad je s njom pomiješana"
+  ],
+  [
+   "^\\.pomiješana\\ sjetilnost,\\ kao\\ što\\ uopće\\ ne\\ znam,\\ kako\\ se\\ usuđujemo\\ o\\ tom\\ i$",
+   "sjetilnost, kao što uopće ne znam, kako se usuđujemo o tom i"
+  ],
+  [
+   "^1\\ meni\\ može\\ gdjekad\\ desiti,\\ jer\\ ne\\ razumijem,\\ što\\ govorim\\.\\ Ali\\ me\\ Gospodin\\ vodi$",
+   "I meni može gdjekad desiti, jer ne razumijem, što govorim. Ali me Gospodin vodi"
+  ],
+  [
+   "^Tisuće\\ bi\\ života\\ dale\\ za\\ njezino\\ malo\\ dobro\\.\\ 0\\ dragocjena\\ ljubavi,\\ koja$",
+   "Tisuće bi života dale za njezino malo dobro. O dragocjena ljubavi, koja"
+  ],
+  [
+   "^sasvim\\ primjeniti\\ i\\ zaslugu\\ i\\ dobitak\\ od\\ trpljenja\\.\\ No\\ zato\\ se\\ ne\\ uzrujava\\ i\\ ne$",
+   "sasvim primijeniti i zaslugu i dobitak od trpljenja. No zato se ne uzrujava i ne"
+  ],
+  [
+   "^prijatelj\\ evati\\ s\\ njima\\ ili\\ će\\ postići\\ od\\ našega\\ Gospodina,\\ da\\ upere\\ njihovim$",
+   "prijateljevati s njima ili će postići od našega Gospodina, da upere njihovim"
+  ],
+  [
+   "^kadikad\\ ćuti\\ koja\\ sestra\\ laku\\ patnju\\ isto\\ tako\\.\\ bolno\\ kao\\ i\\ druga\\ veliku\\.\\ A\\ ima$",
+   "kadikad ćuti koja sestra laku patnju isto tako bolno kao i druga veliku. A ima"
+  ],
+  [
+   "^8\\.\\ 0\\ kako\\ će\\ dobra\\ i\\ prava\\ ljubav\\ biti\\ u\\ sestre,\\ koja\\ više\\ cijeni\\ korist$",
+   "8. O kako će dobra i prava ljubav biti u sestre, koja više cijeni korist"
+  ],
+  [
+   "^Njegovo\\ Veličanstvo,\\ da\\ vazda\\ ostane\\ tako\\.\\ Jer\\ bi\\ bilo\\ strasno,\\ kad\\ bi\\ bilo$",
+   "Njegovo Veličanstvo, da vazda ostane tako. Jer bi bilo strašno, kad bi bilo"
+  ],
+  [
+   "^takve\\ nesloge\\ potraj\\ ale\\ dulje\\ ih\\ nastali\\ razdori\\ ih\\ ako\\ bi\\ se\\ pojavila\\ među\\ vama$",
+   "takve nesloge potrajale dulje ili nastali razdori ili ako bi se pojavila među vama"
+  ],
+  [
+   "^želja,\\ da\\ koja\\ bude\\ nešto\\ više\\ ih\\ da\\ se\\ osobito\\ štuje\\.\\ Čini\\ mi\\ se,\\ da\\ mi\\ se\\ ledi\\ krv,$",
+   "želja, da koja bude nešto više ili da se osobito štuje. Čini mi se, da mi se ledi krv,"
+  ],
+  [
+   "^kojega\\ neće\\ više\\ izaći\\.\\ To\\ je\\ mnogo\\ bolje,\\ nego\\ da\\ takva\\ zaraza\\ sve\\ zarazi\\.\\ 0,$",
+   "kojega neće više izaći. To je mnogo bolje, nego da takva zaraza sve zarazi. O,"
+  ],
+  [
+   "^trsimo,\\ da\\ radimo\\ ono,\\ što\\ je\\ do\\ nas\\.\\ Sam\\ će\\ Gospodin\\ \\.podići\\ raku\\ te\\ nas\\ braniti$",
+   "trsimo, da radimo ono, što je do nas. Sam će Gospodin podići ruku te nas braniti"
+  ],
+  [
+   "^2\\.\\ Sto\\ je\\ do\\ vanjštine,\\ već\\ se\\ znade,\\ koliko\\ smo\\ ovdje\\ odijeljene\\ od\\ svega\\.$",
+   "2. Što je do vanjštine, već se znade, koliko smo ovdje odijeljene od svega."
+  ],
+  [
+   "^0\\ sestre,\\ za\\ ljubav\\ Božju\\ upoznajte\\ veliku\\ milost,\\ što\\ vam\\ je\\ Gospodin\\ dao$",
+   "O sestre, za ljubav Božju upoznajte veliku milost, što vam je Gospodin dao"
+  ],
+  [
+   "^1\\.\\ 0\\ kad\\ bismo\\ mi\\ redovnice\\ upoznale\\ štetu,\\ što\\ nam\\ nastaje\\ iz\\ čestoga$",
+   "1. O kad bismo mi redovnice upoznale štetu, što nam nastaje iz čestoga"
+  ],
+  [
+   "^ostalih\\ rođaka,\\ ako\\ su\\ me\\ i\\ vidjeh\\ u\\ nevolji,\\ manje\\ su\\ mi\\ pomagali\\.\\ Više\\ su$",
+   "ostalih rođaka, ako su me i vidjeli u nevolji, manje su mi pomagali. Više su"
+  ],
+  [
+   "^4\\.\\ Vjerujte\\ mi\\.\\ sestre,\\ služite\\ li\\ Bogu,\\ kako\\ treba,\\ nećete\\ naći\\ boljih$",
+   "4. Vjerujte mi, sestre, služite li Bogu, kako treba, nećete naći boljih"
+  ],
+  [
+   "^posvuda,\\ ah\\ se\\ tako\\ sada\\ radi\\ po\\ svijetu\\.\\ A\\ svijet\\ vazda\\ ostaje\\ svijetom\\.\\ Ko\\ bi$",
+   "posvuda, ali se tako sada radi po svijetu. A svijet vazda ostaje svijetom. Ko bi"
+  ],
+  [
+   "^su\\ o\\ tom\\ pisah\\ i\\ drugi,\\ koji\\ bolje\\ znadu,\\ što\\ kažu,\\ neka\\ bude\\ dosta,\\ što\\ je\\ rečeno\\.$",
+   "su o tom pisali i drugi, koji bolje znadu, što kažu, neka bude dosta, što je rečeno."
+  ],
+  [
+   "^1\\.\\ Kad\\ amo\\ se\\ rastale\\ sa\\ svijetom\\ i\\ s\\ rođacima\\ i\\ ovdje\\ zatvorile,\\ kao\\ što\\ je$",
+   "1. Kad smo se rastale sa svijetom i s rođacima i ovdje zatvorile, kao što je"
+  ],
+  [
+   "^čim\\ boriti\\.\\ 0\\ moje\\ sestre,\\ ne\\ držite\\ se\\ bezbjednima\\ i\\ ne\\ lijegajte\\ spavati\\.\\ Inače\\ bi$",
+   "čim boriti. O moje sestre, ne držite se bezbjednima i ne lijegajte spavati. Inače bi"
+  ],
+  [
+   "^zaključao\\ svoja\\ vrata\\ od\\ straha\\ pred\\ razbojnicima,\\ a\\ kad\\ tamo,\\ razbojnici\\ su\\ več$",
+   "zaključao svoja vrata od straha pred razbojnicima, a kad tamo, razbojnici su već"
+  ],
+  [
+   "^izbjegavamo\\.\\ Sto\\ više,\\ moramo\\ ih\\ zagrliti\\ i\\ ljubiti,\\ pa\\ nikad\\ ne\\ smijemo\\ biti\\ bez$",
+   "izbjegavamo. Što više, moramo ih zagrliti i ljubiti, pa nikad ne smijemo biti bez"
+  ],
+  [
+   "^njih\\.\\ 0\\ uzvišene\\ kreposti,\\ gospođe\\ svega\\ stvorenoga,\\ vladarice\\ svijeta!\\ Vi\\ nas$",
+   "njih. O uzvišene kreposti, gospođe svega stvorenoga, vladarice svijeta! Vi nas"
+  ],
+  [
+   "^pa\\ ne\\ izvršujemo\\ ni\\ jednih\\ ni\\ drugih\\.\\ 1\\ Gdjekad\\ je\\ samo\\ mala\\ nevoljkost,\\ radi$",
+   "pa ne izvršujemo ni jednih ni drugih. Gdjekad je samo mala nevoljkost, radi"
+  ],
+  [
+   "^putem\\ \\.Amen\\.$",
+   "putem. Amen."
+  ],
+  [
+   "^tražeći\\ ni\\ od\\ koga\\ utjehe,\\ jer\\ se\\ boji,\\ da\\ ne\\ dozna\\ njezin\\ muž,\\ ako\\ što\\ rekne\\ ih\\ se$",
+   "tražeći ni od koga utjehe, jer se boji, da ne dozna njezin muž, ako što rekne ili se potuži."
+  ],
+  [
+   "^potuži\\.\\ A\\ mi\\ da\\ podnosimo\\ kakvu\\ nevolju,\\ što\\ nam\\ je\\ Bog\\ dade\\ za\\ naše\\ grijehe,\\ i$",
+   "A mi da podnosimo kakvu nevolju, što nam je Bog dade za naše grijehe, i"
+  ],
+  [
+   "^bilo,\\ da\\ se\\ ovo\\ čita\\ izvan\\ ove\\ kuće\\?\\ Sto\\ bi\\ rekle\\ o\\ meni\\ sve\\ redovnice\\?\\ Oj,\\ kako$",
+   "bilo, da se ovo čita izvan ove kuće? Što bi rekle o meni sve redovnice? Oj, kako"
+  ],
+  [
+   "^žegu,\\ nemajući\\ se\\ komu\\ potužiti\\ van\\ jedinom\\ Bogu\\?\\ Mislite\\ li,\\ da\\ su\\ oni\\ bih\\ od$",
+   "žegu, nemajući se komu potužiti van jedinom Bogu? Mislite li, da su oni bili od željeza?"
+  ],
+  [
+   "^željeza\\?\\ Ne,\\ bih\\ su\\ slabi\\ kao\\ i\\ mi\\.\\ I\\ vjerujte\\ mi,\\ kćeri\\ moje,\\ počnemo\\ li\\ jednom$",
+   "Ne, bili su slabi kao i mi. I vjerujte mi, kćeri moje, počnemo li jednom"
+  ],
+  [
+   "^nego\\ možemo\\ shvatiti\\.\\ Jer\\ ako\\ to\\ činimo\\ često,\\ zadobit\\ čemo\\ s\\ pomoću\\ Božjom$",
+   "nego možemo shvatiti. Jer ako to činimo često, zadobit ćemo s pomoću Božjom"
+  ],
+  [
+   "^u\\ nezatnim\\ stvarima\\ radimo\\ protiv\\ svoje\\ volje\\ i\\ želje,\\ dok\\ napokon\\ tijelo\\ posve$",
+   "u neznatnim stvarima radimo protiv svoje volje i želje, dok napokon tijelo posve"
+  ],
+  [
+   "^mnogo\\ godina\\ proživio\\ u\\ molitvi\\ ih\\ bolje\\ rečeno\\ u\\ razmišljanju,\\ jer\\ savršena$",
+   "mnogo godina proživio u molitvi ili bolje rečeno u razmišljanju, jer savršena"
+  ],
+  [
+   "^živina\\?\\ Ta\\ takva\\ se\\ stvar\\ ipak\\ mora\\ ćutjeti\\.\\ 0\\ moje\\ sestre,\\ neka\\ se\\ za\\ ljubav$",
+   "živina? Ta takva se stvar ipak mora ćutjeti. O moje sestre, neka se za ljubav"
+  ],
+  [
+   "^2\\.\\ Kad\\ nam\\ iskazuju\\ kakvu\\ čast\\ ih\\ nas\\ darivaju\\ ih\\ inače\\ dobro\\ s\\ nama$",
+   "2. Kad nam iskazuju kakvu čast ih nas darivaju ili inače dobro s nama"
+  ],
+  [
+   "^nam\\ se\\ tim\\ ne\\ čini\\ nepravda,\\ ne\\ znam,\\ što\\ imamo\\ protiv\\ toga\\ kazati\\.\\ Ih\\ smo$",
+   "nam se tim ne čini nepravda, ne znam, što imamo protiv toga kazati. Ili smo zaručnice"
+  ],
+  [
+   "^zaručnice\\ tako\\ velikoga\\ Kralja\\ ih\\ nismo\\.\\ Ako\\ jesmo,\\ pitam\\ ja:\\ gdje\\ je\\ poštena$",
+   "tako velikoga Kralja ili nismo. Ako jesmo, pitam ja: gdje je poštena"
+  ],
+  [
+   "^5\\.\\ 0\\ koliku\\ bi\\ preveliku\\ ljubav\\ učinila\\ i\\ koliku\\ bi\\ veliku\\ službu\\ iskazala$",
+   "5. O koliku bi preveliku ljubav učinila i koliku bi veliku službu iskazala"
+  ],
+  [
+   "^kojih\\ možda\\ neće\\ upoznati\\ ni\\ ona\\ ni\\ druge,\\ kao\\ što\\ ih\\ poznajem\\ ja\\.\\ 1$",
+   "kojih možda neće upoznati ni ona ni druge, kao što ih poznajem ja."
+  ],
+  [
+   "^savršenosti,\\ koje\\ ovdje\\ ne\\ može\\ podnositi,\\ jer\\ se\\ zahtijeva\\ najednom\\.\\ Sto\\ je\\ do$",
+   "savršenosti, koje ovdje ne može podnositi, jer se zahtijeva najednom. Što je do"
+  ],
+  [
+   "^iskušavati,\\ prije\\ nego\\ se\\ puste\\ na\\ zavjete\\.\\ 1\\ Neka\\ svijet\\ jednom\\ razumije,\\ da\\ nam$",
+   "iskušavati, prije nego se puste na zavjete. Neka svijet jednom razumije, da nam"
+  ],
+  [
+   "^iskusiti,\\ jer\\ ne\\ čuh,\\ da\\ se\\ o\\ meni\\ govori\\ kakvo\\ zlo,\\ za\\ koje\\ ne\\ bih\\ vidjela,\\ da\\ «e$",
+   "iskusiti, jer ne čuh, da se o meni govori kakvo zlo, za koje ne bih vidjela, da se govori"
+  ],
+  [
+   "^govori\\ samo\\ premalo\\.\\ Jer\\ ako\\ sam\\ bila\\ i\\ nevina\\ u\\ onom\\ \\(zbog\\ čega\\ su\\ me$",
+   "samo premalo. Jer ako sam bila i nevina u onom (zbog čega su me"
+  ],
+  [
+   "^5\\.\\ 0\\ Gospodine\\ moj!\\ Kad\\ promislim,\\ kako\\ si\\ na\\ mnogo\\ načina\\ Ti\\ trpio,\\ a$",
+   "5. O Gospodine moj! Kad promislim, kako si na mnogo načina Ti trpio, a"
+  ],
+  [
+   "^nisam\\ htjela\\ trpjeti,\\ ih\\ gdje\\ mi\\ je\\ onda,\\ kad\\ se\\ ispričavam\\.\\ Znadeš\\ Ti,\\ moje$",
+   "nisam htjela trpjeti, ili gdje mi je onda, kad se ispričavam. Znadeš Ti, moje"
+  ],
+  [
+   "^šta\\ je\\ Tebi\\ do\\ toga,\\ Gospodine,\\ daješ\\ li\\ mnogo\\ ih\\ malo\\?\\ Daješ\\ li\\ malo\\ radi\\ malih$",
+   "šta je Tebi do toga, Gospodine, daješ li mnogo ili malo? Daješ li malo radi malih"
+  ],
+  [
+   "^još\\ mogu\\ zahtijevati,\\ da\\ iko\\ misli\\ dobro\\ o\\ tako\\ zlu\\ biću,\\ kao\\ bio\\ sam\\ ja,\\ kad\\ sam$",
+   "još mogu zahtijevati, da iko misli dobro o tako zlu biću, kao što sam ja, kad sam"
+  ],
+  [
+   "^nije\\ moguće!\\ Ne\\ bih\\ rado,\\ da\\ na\\ svojoj\\ službenici\\ podnosiš\\ isto,\\ što\\ se\\ ne\\ sviđa$",
+   "nije moguće! Ne bih rado, da na svojoj službenici podnosiš išto, što se ne sviđa"
+  ],
+  [
+   "^6\\.\\ Pa\\ što\\ mi\\ mislimo\\ postići,\\ moj\\ Bože,\\ ako\\ se\\ sviđamo\\ stvorovima\\?\\ Sto\\ se$",
+   "6. Pa što mi mislimo postići, moj Bože, ako se sviđamo stvorovima? Što se"
+  ],
+  [
+   "^nas\\ tiče,\\ ako\\ nas\\ svi\\ stvorovi\\ okrivljuju,\\ a\\ bez\\ grijeha\\ smo\\ pred\\ Gospodinom\\?\\ 0$",
+   "nas tiče, ako nas svi stvorovi okrivljuju, a bez grijeha smo pred Gospodinom? O"
+  ],
+  [
+   "^na\\ koje\\ se\\ ja\\ pozivam,\\ kakvu\\ ćete\\ korist\\ vidjeti\\ u\\ svojoj\\ dusi\\.\\ Jer\\ se\\ počne$",
+   "na koje se ja pozivam, kakvu ćete korist vidjeti u svojoj duši. Jer se počne"
+  ],
+  [
+   "^početku\\ molitve\\.\\ Premda\\ Bog,\\ kčeri\\ moje,\\ nije\\ sa\\ mnom\\ tako\\ počeo,\\ jer\\ možda$",
+   "početku molitve. Premda Bog, kćeri moje, nije sa mnom tako počeo, jer možda"
+  ],
+  [
+   "^postaviti,\\ on\\ če\\ znati\\ slabo\\ igrati\\.\\ A\\ ko\\ ne\\ zna\\ navijestiti\\ šah,\\ neče\\ znati\\ dati$",
+   "postaviti, on će znati slabo igrati. A ko ne zna navijestiti šah, neće znati dati"
+  ],
+  [
+   "^mat\\.\\ 2\\ Možda\\ ćete\\ me\\ prekoriti,\\ što\\ govorim\\ o\\ igri,\\ koje\\ nema\\ u\\ ovoj\\ kući\\ i\\ ne$",
+   "mat. Možda ćete me prekoriti, što govorim o igri, koje nema u ovoj kući i ne"
+  ],
+  [
+   "^likovi\\ podupiru\\.\\ 3\\ A\\ nebeskog\\ Kralja\\ ne\\ može\\ nijedna\\ kraljica\\ tako\\ prisiliti\\ na$",
+   "likovi podupiru. A nebeskog Kralja ne može nijedna kraljica tako prisiliti na"
+  ],
+  [
+   "^potakne\\.\\ 0\\ tom\\ sam\\ već\\ pisala\\ drugdje\\.\\ A\\ pisalo\\ je\\ i\\ mnogo\\ drugih,\\ koji\\ su\\ znali,$",
+   "potakne. O tom sam već pisala drugdje. A pisalo je i mnogo drugih, koji su znali,"
+  ],
+  [
+   "^\\(nebeski\\)\\ preda\\ ikome,\\ ko\\ se\\ sasvim\\ ne\\ preda\\ njemu«\\.\\ 4$",
+   "(nebeski) preda ikome, ko se sasvim ne preda njemu«."
+  ],
+  [
+   "^motrenja\\ i\\ onima,\\ što\\ su\\ u\\ zlu\\ stanju,\\ da\\ ih\\ tim\\ sredstvom\\ otme\\ iz\\ vražjih\\ ruku\\.\\ 5$",
+   "motrenja i onima, što su u zlu stanju, da ih tim sredstvom otme iz vražjih ruku."
+  ],
+  [
+   "^7\\.\\ 0\\ Gospodine\\ moj,\\ koliko\\ te\\ puta\\ silimo,\\ da\\ se\\ porveš\\ s\\ nečastivim!\\ Nije$",
+   "7. O Gospodine moj, koliko te puta silimo, da se porveš s nečastivim! Nije"
+  ],
+  [
+   "^drugi\\ lijek\\.\\ 0\\ Bože\\ moj!\\ Kad\\ bi\\ ti\\ meni\\ pružio\\ takav\\ lijek\\ u\\ svemu,\\ što\\ mi\\ je$",
+   "drugi lijek. O Bože moj! Kad bi ti meni pružio takav lijek u svemu, što mi je"
+  ],
+  [
+   "^rastaje\\ s\\ njima,\\ jer\\ se\\ ni\\ oni\\ ne\\ žele\\ rastati\\ s\\ njim\\.\\ On\\ ih\\ posadu\\ je\\ za\\ svoj\\ eto,$",
+   "rastaje s njima, jer se ni oni ne žele rastati s njim. On ih posaduje za svoj sto,"
+  ],
+  [
+   "^10\\.\\ 0\\ srećne\\ skrbi,\\ moje\\ kćeri!\\ 0\\ blaženog\\ ostavljanja\\ tako\\ neznatnih\\ i$",
+   "10. O srećne skrbi, moje kćeri! O blaženog ostavljanja tako neznatnih i"
+  ],
+  [
+   "^11\\.\\ 0\\ Gospodine!\\ Sva\\ nas\\ šteta\\ snalazi\\ stoga,\\ jer\\ ne\\ upiremo\\ u\\ Tebe\\ svoje$",
+   "11. O Gospodine! Sva nas šteta snalazi stoga, jer ne upiremo u Tebe svoje"
+  ],
+  [
+   "^s\\ njegovom\\ milošću\\ izvršimo\\.\\ Željela\\ bih\\ vazda\\ gledati\\ u\\ ovoj\\ kući\\ ovu\\ obi\\ jest$",
+   "s njegovom milošću izvršimo. Željela bih vazda gledati u ovoj kući ovu obijest"
+  ],
+  [
+   "^je\\ veoma\\ znamenito\\.\\ Tiče\\ se\\ poniznosti,\\ a\\ potrebno\\ je\\ u\\ ovoj\\ kući,\\ 1\\ jer\\ je$",
+   "je veoma znamenito. Tiče se poniznosti, a potrebno je u ovoj kući, jer je"
+  ],
+  [
+   "^nikako\\ doprijeti\\ do\\ unutarnje\\ molitve\\ \\(razmatranja\\)\\.\\ Sto\\ može\\ najviše,\\ moleći$",
+   "nikako doprijeti do unutarnje molitve (razmatranja). Što može najviše, moleći"
+  ],
+  [
+   "^Boga\\ utjehe,\\ što\\ ih\\ dobivamo,\\ ih\\ ih\\ nudi\\ zloduh\\.\\ Ako\\ nisu\\ od\\ Boga,\\ veća\\ je$",
+   "Boga utjehe, što ih dobivamo, ili ih nudi zloduh. Ako nisu od Boga, veća je"
+  ],
+  [
+   "^drugoj\\ knjizi\\.\\ 2$",
+   "drugoj knjizi."
+  ],
+  [
+   "^motrenjem\\.\\ Sto\\ ćete\\ više\\ vi\\ moći\\ poželjeti,\\ van\\ da\\ budete\\ jednaki\\ toj\\ srećnici,$",
+   "motrenjem. Što ćete više vi moći poželjeti, van da budete jednaki toj srećnici,"
+  ],
+  [
+   "^Gospodina,\\ da\\ mu\\ nudi\\ jelo,\\ dvori\\ ga\\ i\\ blaguje\\ a\\ njim\\ za\\ istim\\ stolom\\?\\ Da\\ je$",
+   "Gospodina, da mu nudi jelo, dvori ga i blaguje s njim za istim stolom? Da je"
+  ],
+  [
+   "^podaje\\ više\\ spokojnosti,\\ pa\\ bi\\ se\\ dale\\ odmah\\ na\\ motrenje\\.\\ 0\\ veliki\\ je\\ dobitak\\ ne$",
+   "podaje više spokojnosti, pa bi se dale odmah na motrenje. O veliki je dobitak ne"
+  ],
+  [
+   "^viđenja\\ ih\\ milosti,\\ što\\ joj\\ daje\\ Gospodin\\.\\ Jer\\ moramo\\ čekati\\ do\\ drugoga\\ svijeta,$",
+   "viđenja ili milosti, što joj daje Gospodin. Jer moramo čekati do drugoga svijeta,"
+  ],
+  [
+   "^on\\ zapovijeda\\.\\ 0\\ posluhu\\ bih\\ vam\\ imala\\ reći\\ mnogo\\ više\\.\\ No\\ čini\\ mi\\ se,\\ da\\ nisu$",
+   "on zapovijeda. O posluhu bih vam imala reći mnogo više. No čini mi se, da nisu"
+  ],
+  [
+   "^brižljivošću\\ ne\\ nastoji,\\ da\\ taj\\ zavjet\\ izvrši\\ naj\\ savršenije,\\ ne\\ znam,\\ zašto\\ je\\ u$",
+   "brižljivošću ne nastoji, da taj zavjet izvrši najsavršenije, ne znam, zašto je u"
+  ],
+  [
+   "^ojačat\\ će\\ ga\\ Njegovo\\ Veličanstvo\\.\\ Za\\ one,\\ kojima\\ ne\\ da\\ \\(motrenje\\),\\ napisali$",
+   "ojačat će ga Njegovo Veličanstvo. Za one, kojima ne da (motrenje), napisah radosno"
+  ],
+  [
+   "^radosno\\ ove\\ pouke,\\ da\\ se\\ i\\ motrioci\\ ponize\\.\\ Neka\\ nam\\ Gospodin,\\ za\\ koga\\ je\\ ovo,$",
+   "ove pouke, da se i motrioci ponize. Neka nam Gospodin, za koga je ovo,"
+  ],
+  [
+   "^Tu\\ je\\ i\\ izvrsna\\ pouka\\ i\\ red\\ za\\ početak\\ i\\ završetak\\ molitve\\.\\ 1\\ Ko\\ bi\\ mogao\\ i$",
+   "Tu je i izvrsna pouka i red za početak i završetak molitve. Ko bi mogao i"
+  ],
+  [
+   "^jer\\ ga\\ onda\\ voda\\ još\\ raspiruje\\.\\ 0\\ Bože\\ moj,\\ kako\\ je\\ čudno,\\ kad\\ se\\ raspali\\ vodom$",
+   "jer ga onda voda još raspiruje. O Bože moj, kako je čudno, kad se raspali vodom"
+  ],
+  [
+   "^će\\ ah\\ ugasiti\\ svaki\\ događaj\\.\\ Ali\\ ovoga\\ nikako\\.\\ Da\\ navali\\ i\\ cijelo\\ more\\ napasti,\\ ne$",
+   "će ih ugasiti svaki događaj. Ali ovoga nikako. Da navali i cijelo more napasti, ne"
+  ],
+  [
+   "^raspaliti\\ oganj\\ i\\ čini,\\ da\\ potraje\\.\\ A\\ oganj\\ pomaže\\ vodi,\\ da\\ rashlađuje\\.\\ 0\\ Bože$",
+   "raspaliti oganj i čini, da potraje. A oganj pomaže vodi, da rashlađuje. O Bože"
+  ],
+  [
+   "^kako\\ napisah\\ već\\ na\\ drugom\\ mjestu,\\ 2\\ da\\ duša\\ pije\\ te\\ vode,\\ a\\ da\\ se\\ ne\\ očisti,\\ te$",
+   "kako napisah već na drugom mjestu, da duša pije te vode, a da se ne očisti, te"
+  ],
+  [
+   "^blatnih\\ stvari,\\ koje\\ prihvata,\\ pa\\ nije\\ tako\\ čista\\ i\\ bistra\\.\\ Molitvu,\\ kod\\ koje\\ se\\.$",
+   "blatnih stvari, koje prihvata, pa nije tako čista i bistra. Molitvu, kod koje se, kako"
+  ],
+  [
+   "^kako\\ rekoh,\\ promišlja\\ razumom,\\ ne\\ zovem\\ vodom\\ živom,\\ kako\\ ja\\ shvatam\\.\\ Jer$",
+   "rekoh, promišlja razumom, ne zovem vodom živom, kako ja shvatam. Jer"
+  ],
+  [
+   "^što\\ se\\ vidi\\ kod\\ mnogo\\ utopljenika\\.\\ 0\\ Gospodine\\ moj!\\ \\(Kako\\ bih\\ bila\\ srećna\\),\\ kad$",
+   "što se vidi kod mnogo utopljenika. O Gospodine moj! (Kako bih bila srećna), kad"
+  ],
+  [
+   "^biće\\.\\ Stoga\\ je\\ i\\ bilo\\ ljudi,\\ koji\\ su\\ \\(zbog\\ toga\\)\\ umrli\\.\\ Ja\\ znam\\ za\\ jednu,\\ 3\\ koja\\ je$",
+   "biće. Stoga je i bilo ljudi, koji su (zbog toga) umrli. Ja znam za jednu, koja je"
+  ],
+  [
+   "^11\\.\\ Reći\\ ću\\ nešto,\\ da\\ me\\ bolje\\ razumijete\\.\\ Znalazi\\ nas\\ kao\\ nekad\\ sv\\.\\ Pavla$",
+   "11. Reći ću nešto, da me bolje razumijete. Snalazi nas kao nekad sv. Pavla"
+  ],
+  [
+   "^zaslijepljen\\ u\\ tako\\ očevidnoj\\ stvari\\.\\ 4\\ No\\ jasno\\ je,\\ kad\\ bi\\ ta\\ želja\\ bila\\ od\\ Boga,\\ da$",
+   "zaslijepljen u tako očevidnoj stvari. No jasno je, kad bi ta želja bila od Boga, da"
+  ],
+  [
+   "^3\\.\\ A\\ da\\ udarimo\\ tim\\ putem\\ tako\\.\\ te\\ ne\\ zalutamo\\ odmah\\ na\\ početku,$",
+   "3. A da udarimo tim putem tako, te ne zalutamo odmah na početku,"
+  ],
+  [
+   "^bojati,\\ recimo,\\ kao\\ da\\ neko\\ ima\\ račun\\ oprosta\\.\\ 1\\ Moli\\ li\\ jednom,\\ dobije\\ oproste\\.\\ A$",
+   "bojati, recimo, kao da neko ima račun oprosta. Moli li jednom, dobije oproste. A"
+  ],
+  [
+   "^neumorno\\ im\\ to\\ kazujte,\\ ah\\ pobožno,\\ s\\ ljubavlju\\ i\\ s\\ molitvom,\\ da\\ bude\\ od\\ koristi$",
+   "neumorno im to kazujte, ali pobožno, s ljubavlju i s molitvom, da bude od koristi"
+  ],
+  [
+   "^zgodno\\ da\\ ovdje\\ \\(na\\ Očenašu\\)\\ osnuj\\ em\\ neke\\ pouke\\ o\\ početku,\\ sredini\\ i\\ svršetku$",
+   "zgodno da ovdje (na Očenašu) osnujem neke pouke o početku, sredini i svršetku"
+  ],
+  [
+   "^Pa\\ kad\\ ih\\ i\\ ne\\ bi\\ bilo\\.\\ bilo\\ bi\\ ludo\\ od\\ mene\\ \\(da\\ pišem\\)\\.\\ Sastavit\\ ću\\ samo$",
+   "Pa kad ih i ne bi bilo, bilo bi ludo od mene (da pišem). Sastavit ću samo"
+  ],
+  [
+   "^6\\.\\ 0\\ moje\\ kćeri,\\ oni\\ su\\ kud\\ i\\ kamo\\ većim\\ \\(pogiblima\\ izloženi\\)\\.\\ Ali\\ ih\\ oni$",
+   "6. O moje kćeri, oni su kud i kamo većim (pogiblima izloženi). Ali ih oni"
+  ],
+  [
+   "^7\\.\\ Ne\\ govorim\\ sada,\\ da\\ je\\ unutarnja\\ ili\\ usmena\\ molitva\\ za\\ sve\\.\\ Sto\\ je\\ do$",
+   "7. Ne govorim sada, da je unutarnja ili usmena molitva za sve. Što je do"
+  ],
+  [
+   "^zla\\.\\ Nikad\\ ne\\ vidjeh\\ tako\\ zla\\ iznašašća;\\ pravo\\ se\\ čini,\\ da\\ je\\ đavolsko\\.\\ 0$",
+   "zla. Nikad ne vidjeh tako zla iznašašća; pravo se čini, da je đavolsko. O"
+  ],
+  [
+   "^ako\\ molite\\ Očenaš,\\ a\\ pritom\\ mislite\\ na\\ svijet\\.\\ 0\\ tome\\ šutim\\.\\ Ako\\ hoćete\\ da$",
+   "ako molite Očenaš, a pritom mislite na svijet. O tome šutim. Ako hoćete da"
+  ],
+  [
+   "^obaviti\\ ništa\\.\\ 1\\ Ta\\ što\\ je\\ to,\\ Gospodine\\ moj\\?\\ Što\\ je\\ to,\\ Vladaru\\ moj\\?\\ Kako\\ se\\ to$",
+   "obaviti ništa. Ta što je to, Gospodine moj? Što je to, Vladaru moj? Kako se to"
+  ],
+  [
+   "^Ko\\ može\\ reći,\\ da\\ je\\ zlo,\\ počnemo\\ li\\ moliti\\ časove\\ \\(hore\\)\\ ih\\ čislo\\ \\(ružarij\\)\\ tim,\\ da$",
+   "Ko može reći, da je zlo, počnemo li moliti časove (hore) ili čislo (ružarij) tim, da"
+  ],
+  [
+   "^govorimo\\ s\\ knezom\\ kao\\ sa\\ seljakom\\ ih\\ kao\\ sa\\ siromahom\\ kao\\ što\\ smo\\ i\\ mi,\\ pa$",
+   "govorimo s knezom kao sa seljakom ili kao sa siromahom kao što smo i mi, pa"
+  ],
+  [
+   "^kakve\\ ima\\ dohotke\\ i\\ naslov\\ časti\\ ih\\ dostojanstva,\\ ne\\ treba\\ nam\\ više\\ znati\\.\\ Jer\\ se$",
+   "kakve ima dohotke i naslov časti ili dostojanstva, ne treba nam više znati. Jer se"
+  ],
+  [
+   "^6\\.\\ 0\\ Vladaru\\ naš,\\ najviša\\ Moći,\\ najveća\\ Dobroto,\\ sama\\ Mudrosti,\\ bez$",
+   "6. O Vladaru naš, najviša Moći, najveća Dobroto, sama Mudrosti, bez"
+  ],
+  [
+   "^mogu\\ se\\ shvatiti\\.\\ Ona\\ su\\ bezdano\\ more\\ čudesa\\.\\ 0\\ Ljepoto,\\ koja\\ držiš\\ u\\ sebi\\ sve$",
+   "mogu se shvatiti. Ona su bezdano more čudesa. O Ljepoto, koja držiš u sebi sve"
+  ],
+  [
+   "^ljepote!\\ Ti\\ si\\ sama\\ jakost\\.\\ 0\\ Bože\\ moj!\\ Znam\\ dobro,\\ da\\ je\\ sve\\ \\(ljudsko\\)\\ znanje$",
+   "ljepote! Ti si sama jakost. O Bože moj! Znam dobro, da je sve (ljudsko) znanje"
+  ],
+  [
+   "^da\\ govorite\\ ih\\ s\\ kim\\ govorite\\ \\(u\\ molitvi\\)\\.\\ Da\\ živimo\\ tisuću\\ naših\\ života,\\ ne\\ bismo$",
+   "da govorite ili s kim govorite (u molitvi). Da živimo tisuću naših života, ne bismo"
+  ],
+  [
+   "^najprije\\ dozna,\\ s\\ kim,\\ ko\\ je\\ to\\ i\\ što\\ ima\\.\\ A\\ mi,\\ koje\\ smo\\ već\\ zaručnice\\ \\(da\\ ne\\ bi$",
+   "najprije dozna, s kim, ko je to i što ima. A mi, koje smo već zaručnice (da ne bismo mislile"
+  ],
+  [
+   "^smo\\ mislile\\ na\\ svoga\\ Zaručnika\\)\\ prije\\ svadbe,\\ kad\\ će\\ nas\\ povesti\\ u\\ svoju\\ kuću\\?\\ 2$",
+   "na svoga Zaručnika) prije svadbe, kad će nas povesti u svoju kuću?"
+  ],
+  [
+   "^ljubomoran,\\ te\\ neče,\\ da\\ mu\\ druguje\\ zaručnica\\ ni\\ s\\ kim\\ drugim,\\ baš\\ bi\\ bilo\\ lijepo,$",
+   "ljubomoran, te neće, da mu druguje zaručnica ni s kim drugim, baš bi bilo lijepo,"
+  ],
+  [
+   "^to\\ dokazivao\\.\\ Ovaj\\ put\\ ima\\ to\\ dobro\\ da\\ više\\ daje,\\ nego\\ se\\ iste,\\ da,\\ više\\ nego\\ se\\ može$",
+   "to dokazivao. Ovaj put ima to dobro da više daje, nego se ište, da, više nego se može"
+  ],
+  [
+   "^starješice\\.\\)\\ 1\\ \\.\\ A\\ ko\\ ne\\ može\\ misliti\\ o\\ Bogu,\\ može\\ se\\ desiti,\\ da\\ ga\\ izmore\\ i\\ dugačke$",
+   "starješice.). A ko ne može misliti o Bogu, može se desiti, da ga izmore i dugačke"
+  ],
+  [
+   "^Otac\\ nas,\\ ko\\ li\\ je\\ učitelj,\\ koji\\ nas\\ je\\ naučio\\ ovu\\ molitvu\\.$",
+   "Otac naš, ko li je učitelj, koji nas je naučio ovu molitvu."
+  ],
+  [
+   "^6\\.\\ Reči\\ ćete,\\ da\\ je\\ to\\ razmatranje,\\ a\\ vi\\ ne\\ možete\\ i\\ ne\\ želite\\ razmatrati,$",
+   "6. Reći ćete, da je to razmatranje, a vi ne možete i ne želite razmatrati,"
+  ],
+  [
+   "^ništa\\.\\ 1\\ Njegovo\\ Veličanstvo\\ čini\\ sve,\\ jer\\ je\\ \\(motrenje\\)\\ njegovo\\ djelo,\\ koje$",
+   "ništa. Njegovo Veličanstvo čini sve, jer je (motrenje) njegovo djelo, koje"
+  ],
+  [
+   "^4\\.\\ 4\\.\\ Ja\\ sam\\ motrenje\\ \\(kontemplaciju\\)\\ razložila\\ veoma\\ opširno,\\ što\\ sam$",
+   "4. Ja sam motrenje (kontemplaciju) razložila veoma opširno, što sam"
+  ],
+  [
+   "^2\\.\\ 0\\ sestre,\\ koje\\ ne\\ možete\\ mnogo\\ razumom\\ promišljati\\ ni\\ sabrati\\ misao,$",
+   "2. O sestre, koje ne možete mnogo razumom promišljati ni sabrati misao,"
+  ],
+  [
+   "^jer\\ i\\ ja\\ provedoh\\ mnogo\\ godina\\ mučeći\\ se,\\ jer\\ ne\\ mogoh\\ svoje\\ misli\\ mimo$",
+   "jer i ja provedoh mnogo godina mučeći se, jer ne mogoh svoje misli mirno"
+  ],
+  [
+   "^surovosti!\\ 2\\ Pa\\ s\\ kakvim\\ tako\\ pristojnim\\ ljudima\\ govore!\\ Da,\\ bili\\ su\\ ono\\ pakleni$",
+   "surovosti! Pa s kakvim tako pristojnim ljudima govore! Da, bili su ono pakleni"
+  ],
+  [
+   "^boravi\\ u\\ svojoj\\ kući\\.\\ Ako\\ ne\\ pregnemo\\ tako\\ d\\ malo\\ po\\ malo,\\ ne\\ učinismo\\ nikad$",
+   "boravi u svojoj kući. Ako ne pregnemo tako malo po malo, ne učinismo nikad"
+  ],
+  [
+   "^1\\.\\ Oče\\ naš,\\ koji\\ jesi\\ na\\ nebesima\\.\\ 0\\ Gospodine\\ moj,\\ kako\\ se\\ pokazuješ$",
+   "1. Oče naš, koji jesi na nebesima. O Gospodine moj, kako se pokazuješ"
+  ],
+  [
+   "^prozboriti\\ ni\\ riječi\\.\\ 0\\ kako\\ bi\\ ovdje,\\ kčeri,\\ dobro\\ došlo\\ savršeno\\ motrenje$",
+   "prozboriti ni riječi. O kako bi ovdje, kćeri, dobro došlo savršeno motrenje"
+  ],
+  [
+   "^\\(kontemplacija\\)\\.\\ 0\\ kako\\ bi\\ razložno\\ ušla\\ duša\\ sama\\ u\\ sebe,\\ da\\ se\\ to\\ bolje\\ može$",
+   "(kontemplacija). O kako bi razložno ušla duša sama u sebe, da se to bolje može"
+  ],
+  [
+   "^2\\.\\ 0\\ Sine\\ Božji\\ i\\ Gospodine\\ moj!\\ Koliko\\ nam\\ toga\\ daješ\\ zajedno\\ u\\ prvoj$",
+   "2. O Sine Božji i Gospodine moj! Koliko nam toga daješ zajedno u prvoj"
+  ],
+  [
+   "^riječi\\.\\ Već\\ kad\\ se\\ tako\\ do\\ skrajnosti\\ ponizuješ\\ i\\ združuješ\\ se\\ a\\ nama\\ u\\ molitvi\\ te$",
+   "riječi. Već kad se tako do skrajnosti ponizuješ i združuješ se s nama u molitvi te"
+  ],
+  [
+   "^4\\.\\ 0\\ dobri\\ Isuse!\\ Kako\\ si\\ jasno\\ pokazao,\\ da\\ si\\ jedno\\ s\\ Ocem\\ i\\ da\\ je\\ tvoja$",
+   "4. O dobri Isuse! Kako si jasno pokazao, da si jedno s Ocem i da je tvoja"
+  ],
+  [
+   "^6\\.\\ To\\ se\\ ne\\ događa\\ ovdje,\\ i\\ ne\\ daj\\ Bože,\\ da\\ se\\ u\\ ovoj\\ kuči\\ spominju\\ takve$",
+   "6. To se ne događa ovdje, i ne daj Bože, da se u ovoj kući spominju takve"
+  ],
+  [
+   "^usta\\ ime\\ svoga\\ oca\\.\\ Sve\\ moraju\\ biti\\ jednake\\.\\ 0\\ Družbo\\ Kristova,\\ u\\ kojoj\\ je\\ veču$",
+   "usta ime svoga oca. Sve moraju biti jednake. O Družbo Kristova, u kojoj je veću"
+  ],
+  [
+   "^Bartol,\\ koji\\ je\\ bio\\ kraljevski\\ sin\\.\\ 1\\ Znalo\\ je\\ Njegovo\\ Veličanstvo,\\ što\\ će\\ nastati\\ u$",
+   "Bartol, koji je bio kraljevski sin. Znalo je Njegovo Veličanstvo, što će nastati u"
+  ],
+  [
+   "^nije\\ drugo\\ nego\\ prepirka,\\ je\\ li\\ ilovača\\ bolja\\ za\\ opeke\\ ih\\ za\\ zid\\ \\(žbuku\\)\\.\\ Bože\\ moj,$",
+   "nije drugo nego prepirka, je li ilovača bolja za opeke ili za zid (žbuku). Bože moj,"
+  ],
+  [
+   "^koliko\\ se\\ tim\\ mučimo!\\ Bog\\ vas\\ očuvao,\\ sestre,\\ od\\ takvih\\ prepiraka,\\ pa\\ i\\ u\\ šah\\.$",
+   "koliko se tim mučimo! Bog vas očuvao, sestre, od takvih prepiraka, pa i u šali."
+  ],
+  [
+   "^7\\.\\ 0\\ Bože\\ moj,\\ koliko\\ je\\ toga\\ ovdje\\ \\(u\\ riječima\\ Oče\\ naš\\),\\ čim\\ se\\ možemo$",
+   "7. O Bože moj, koliko je toga ovdje (u riječima Oče naš), čim se možemo"
+  ],
+  [
+   "^sad\\ onako\\.\\ A\\ On\\ će\\ vas\\ sam\\ naučiti\\ ,kako\\ vam\\ je\\ raditi,\\ da\\ mu\\ ugodite\\.\\ Nemojte$",
+   "sad onako. A On će vas sam naučiti, kako vam je raditi, da mu ugodite. Nemojte"
+  ],
+  [
+   "^dolaze\\ mnogo\\ kasnije\\.\\ 1$",
+   "dolaze mnogo kasnije."
+  ],
+  [
+   "^moga\\ života\\ tako\\ pokrila\\ oči,\\ te\\ toga\\ nisam\\ vidjela\\.\\ Da\\ \\(sam\\ onda\\ upoznala\\)\\ 2\\ ,$",
+   "moga života tako pokrila oči, te toga nisam vidjela. Da (sam onda upoznala),"
+  ],
+  [
+   "^kratiti\\.\\ 3\\ On\\ ne\\ nanosi\\ sile\\ našoj\\ volji,\\ \\(već\\)\\ uzimlje,\\ što\\ mu\\ dajemo;\\ ali\\ Se\\ ne$",
+   "kratiti. On ne nanosi sile našoj volji, (već) uzimlje, što mu dajemo; ali Se ne"
+  ],
+  [
+   "^kadikad\\ započnu\\ s\\ malenkošću,\\ ah\\ vas\\ mogu\\ uvelike\\ uznemiriti\\.\\ Zakrčite\\ im$",
+   "kadikad započnu s malenkošću, ali vas mogu uvelike uznemiriti. Zakrčite im"
+  ],
+  [
+   "^se\\ ponadaju\\ samo\\ u\\ Njega\\.\\ David\\ kaže,\\ da\\ je\\ Gospodin\\ sa\\ žalosnima\\.\\ Vjerujete$",
+   "se ponadaju samo u Njega. David kaže, da je Gospodin sa žalosnima. Vjerujete to ili ne"
+  ],
+  [
+   "^to\\ ih\\ ne\\ vjerujete;\\ ako\\ vjerujete,\\ zašto\\ se\\ ubijate\\?$",
+   "vjerujete; ako vjerujete, zašto se ubijate?"
+  ],
+  [
+   "^3\\.\\ 0\\ Gospodine\\ moj,\\ kad\\ bismo\\ te\\ doista\\ poznah,\\ ne\\ bi\\ nam\\ bilo\\ stalo\\ ni$",
+   "3. O Gospodine moj, kad bismo te doista poznali, ne bi nam bilo stalo ni"
+  ],
+  [
+   "^naklonosti\\ puka,\\ laž,\\ ako\\ dušu\\ odvode\\ i\\ malo,\\ da\\ ne\\ bude\\ u\\ sebi\\ \\(da\\ ne\\ živi$",
+   "naklonosti puka laž, ako dušu odvode i malo, da ne bude u sebi (da ne živi"
+  ],
+  [
+   "^unutarnjim\\ životom\\)\\.\\ 0\\ Bože\\ moj,\\ ko\\ bi\\ mogao\\ učiniti,\\ da\\ to\\ razumijete\\.\\ Ja\\ ne$",
+   "unutarnjim životom). O Bože moj, ko bi mogao učiniti, da to razumijete. Ja ne"
+  ],
+  [
+   "^nadnaravsko\\ 1\\ ,\\ van\\ je\\ u\\ našem\\ htijenju\\.\\ I\\ zato\\ mi\\ možemo\\ učiniti\\ s\\ pomoću$",
+   "nadnaravsko, van je u našem htijenju. I zato mi možemo učiniti s pomoću"
+  ],
+  [
+   "^te\\ reći,\\ daj\\ nam\\.\\ Oče,\\ što\\ nam\\ pristaje\\?\\ Ta\\ ko\\ sve\\ razumije\\ tako\\ dobro,\\ čini\\ se,$",
+   "te reći, daj nam, Oče, što nam pristaje? Ta ko sve razumije tako dobro, čini se,"
+  ],
+  [
+   "^2\\.\\ 0\\ Mudrosti\\ vječna!\\ Među\\ Tobom\\ bi\\ i\\ tvojim\\ Ocem\\ bilo\\ to\\ dosta\\.\\ Tako\\ si$",
+   "2. O Mudrosti vječna! Među Tobom bi i tvojim Ocem bilo to dosta. Tako si"
+  ],
+  [
+   "^Ti\\ poznaš\\ nas\\.\\ Gospodine,\\ i\\ znadeš,\\ da\\ nismo\\ predani\\ kao\\ što\\ si\\ se\\ Ti\\ predao$",
+   "Ti poznaš nas, Gospodine, i znadeš, da nismo predani kao što si se Ti predao"
+  ],
+  [
+   "^3\\.\\ 0\\ Bože\\ moj,\\ kolika\\ šteta,\\ da\\ nam\\ je\\ vjera\\ tako\\ uspavana\\ za\\ oboje,\\ pa$",
+   "3. O Bože moj, kolika šteta, da nam je vjera tako uspavana za oboje, pa"
+  ],
+  [
+   "^neprestano;\\ ah\\ bismo\\ ga\\ ljubili\\ mnogo\\ drugačije,\\ nego\\ ga\\ ljubimo,\\ kad\\ bismo\\ ga$",
+   "neprestano; ali bismo ga ljubili mnogo drugačije, nego ga ljubimo, kad bismo ga"
+  ],
+  [
+   "^same\\ ne\\ znaju\\ kako\\.\\ Poznam\\ jednu\\ osobu\\ 1\\ koja\\ nije\\ nikad\\ znala\\ drugačije\\ moliti$",
+   "same ne znaju kako. Poznam jednu osobu koja nije nikad znala drugačije moliti"
+  ],
+  [
+   "^veoma\\ raslužena,\\ što\\ ne\\ zna\\ razmatrati\\ ni\\ obavljati\\ motrenja\\ \\(kontemplacije\\),$",
+   "veoma rastužena, što ne zna razmatrati ni obavljati motrenja (kontemplacije),"
+  ],
+  [
+   "^1\\.\\ Ipak\\ ću\\ dakle,\\ kćeri,\\ razložiti\\ tu\\ molitvu\\ mira,\\ kao\\ što\\ čuh\\ da\\ je$",
+   "1. Ipak ću dakle, kćeri, razložiti tu molitvu mira, kao što čuh da je razlažu"
+  ],
+  [
+   "^razlazu\\ ili\\ kako\\ mi\\ je\\ Gospodin\\ htio\\ dati,\\ da\\ razumijem,\\ možda\\ zato,\\ da\\ kažem$",
+   "ili kako mi je Gospodin htio dati, da razumijem, možda zato, da kažem"
+  ],
+  [
+   "^marom\\.\\ Tu\\ se\\ duša\\ stavlja\\ u\\ mir,\\ ih\\ je,\\ recimo\\ bolje,\\ Gospodin\\ stavlja\\ svojom$",
+   "marom. Tu se duša stavlja u mir, ili je, recimo bolje, Gospodin stavlja svojom"
+  ],
+  [
+   "^jednoga\\ velikog\\ motrioca\\ \\(kontemplativna\\)\\.\\ 1\\ On\\ joj\\ reče,\\ da\\ je\\ to\\ veoma\\ moguće,$",
+   "jednoga velikog motrioca (kontemplativna). On joj reče, da je to veoma moguće,"
+  ],
+  [
+   "^jer\\ nisam\\ mogla\\ odoljeti\\ toj\\ nestalnosti\\ razuma\\.\\ 2\\ Drugda\\ se\\ čini,\\ da\\ sjedi\\ mimo$",
+   "jer nisam mogla odoljeti toj nestalnosti razuma. Drugda se čini, da sjedi mirno u svojoj kući"
+  ],
+  [
+   "^u\\ svojoj\\ kući\\ i\\ prati\\ volju,\\ pa\\ kad\\ se\\ slože\\ sve\\ tri\\ moći,\\ eto\\ ti\\ slave\\.\\ One\\ su\\ kao$",
+   "i prati volju, pa kad se slože sve tri moći, eto ti slave. One su kao"
+  ],
+  [
+   "^malko\\ truda,\\ no\\ on\\ je\\ združen\\ s\\ takim\\ mirom,\\ da\\ se\\ gotovo\\ i\\ ne\\ osjeća\\.\\ Sto\\ je$",
+   "malko truda, no on je združen s takim mirom, da se gotovo i ne osjeća. Što je"
+  ],
+  [
+   "^u\\ kojoj\\ ištemo\\ toliko\\ dobro,\\ da\\ ga\\ ne\\ možemo\\ shvatiti!\\ 0\\ srećna\\ načina\\ molitve!$",
+   "u kojoj ištemo toliko dobro, da ga ne možemo shvatiti! O srećna načina molitve!"
+  ],
+  [
+   "^bolje,\\ mole\\ li\\ naustice,\\ pa\\ se\\ odvraćaju\\.\\ 3$",
+   "bolje, mole li naustice, pa se odvraćaju."
+  ],
+  [
+   "^nas\\.\\ Ta\\ pravo\\ je,\\ da\\ mu\\ nečim\\ naplatimo\\ tolike\\ milosti\\.\\ 0\\ dobri\\ Isuse,\\ kako\\ ti$",
+   "nas. Ta pravo je, da mu nečim naplatimo tolike milosti. O dobri Isuse, kako ti"
+  ],
+  [
+   "^tako\\ malo\\ daješ\\ \\(malo\\ s\\ naše\\ strane\\)\\ kad\\ moliš\\ za\\ nas\\.\\ \\(Sto\\ mi\\ dajemo\\)\\ ništa\\ je$",
+   "tako malo daješ (malo s naše strane) kad moliš za nas. (Što mi dajemo) ništa je"
+  ],
+  [
+   "^što\\ Ti\\ daješ\\ za\\ nas\\.\\ Jer\\ bi\\ mi\\ se\\ doista\\ činilo\\ nemoguće\\.\\ Gospodine,\\ kad\\ ne\\ bi$",
+   "što Ti daješ za nas. Jer bi mi se doista činilo nemoguće, Gospodine, kad ne bi"
+  ],
+  [
+   "^prihvatite\\ to\\ moje\\ mišljenje\\ i\\ od\\ nužde\\ učinite\\ krepost\\.\\ 0\\ Gospodine\\ moj,\\ kolika$",
+   "prihvatite to moje mišljenje i od nužde učinite krepost. O Gospodine moj, kolika"
+  ],
+  [
+   "^izvršim\\ ih\\ ne\\ izvršim\\ tvoju\\ volju\\.\\ Sad\\ ti\\ dajem\\ svoju\\ volju\\ slobodno,\\ premda\\ to$",
+   "izvršim ili ne izvršim tvoju volju. Sad ti dajem svoju volju slobodno, premda to"
+  ],
+  [
+   "^dobitak,\\ kad\\ slobodno\\ svoju\\ volju\\ prepustim\\ tvojoj\\.\\ 0\\ prijateljice,\\ kako\\ je\\ velik$",
+   "dobitak, kad slobodno svoju volju prepustim tvojoj. O prijateljice, kako je velik"
+  ],
+  [
+   "^toliko\\ puta\\ ponudili\\.\\ Istina\\ je,\\ da\\ nam\\ ne\\ daje\\ prije,\\ eda\\ mu\\ ga\\ mi\\ predamo\\.\\ 1$",
+   "toliko puta ponudili. Istina je, da nam ne daje prije, eda mu ga mi predamo."
+  ],
+  [
+   "^ništa\\.\\ Nama\\ tu\\ ne\\ treba\\ ništa\\ raditi\\ ni\\ poslovati\\.\\ Sve\\ ostalo\\ 2\\ smeta\\ i\\ priječi,\\ da$",
+   "ništa. Nama tu ne treba ništa raditi ni poslovati. Sve ostalo smeta i priječi, da"
+  ],
+  [
+   "^11\\.\\ 0\\ moje\\ sestre,\\ kakvu\\ snagu\\ ima\\ ovaj\\ dar!\\ Ako\\ ga\\ predajemo\\ sasvim$",
+   "11. O moje sestre, kakvu snagu ima ovaj dar! Ako ga predajemo sasvim"
+  ],
+  [
+   "^sa\\ sobom,\\ van\\ se\\ počinje\\ naslađivati\\ b\\ njom,\\ otkrivati\\ joj\\ tajne\\ i\\ radovati\\ se,\\ jer$",
+   "sa sobom, van se počinje naslađivati s njom, otkrivati joj tajne i radovati se, jer"
+  ],
+  [
+   "^Rado\\ bi\\ ona\\ platiti\\ nešto\\ svoga\\ duga,\\ a\\ poj\\ eda\\ se\\ često\\ puta\\ videći,\\ da\\ je$",
+   "Rado bi ona platiti nešto svoga duga, a pojeda se često puta videći, da je"
+  ],
+  [
+   "^\\(Sto\\ drugo\\)\\ nego\\ upoznati\\ sami\\ sebe\\ i\\ savršeno\\ učiniti,\\ što\\ možemo,\\ to\\ jest\\ dati$",
+   "(Što drugo) nego upoznati sami sebe i savršeno učiniti, što možemo, to jest dati"
+  ],
+  [
+   "^iskati\\ to\\ od\\ nekih\\.\\ Sto\\ bi\\ bilo,\\ da\\ Gospodin\\ nije\\ najviše\\ učinio\\ sredstvom,\\ što\\ ga$",
+   "iskati to od nekih. Što bi bilo, da Gospodin nije najviše učinio sredstvom, što ga"
+  ],
+  [
+   "^Ti,\\ Vječni\\ Oče,\\ kako\\ si\\ na\\ to\\ pristao\\?\\?\\ Zašto\\ hoćeš\\ da\\ danomice\\ gledaš\\ u\\ tako$",
+   "Ti, Vječni Oče, kako si na to pristao? Zašto hoćeš da danomice gledaš u tako"
+  ],
+  [
+   "^4\\.\\ 0\\ Gospodine\\ Vječni,\\ kako\\ primaš\\ takvu\\ prošnju\\ \\(svoga\\ Sina\\)\\?\\ Kako$",
+   "4. O Gospodine Vječni, kako primaš takvu prošnju (svoga Sina)? Kako"
+  ],
+  [
+   "^5\\.\\ 0\\ Vječni\\ Oče,\\ kako\\ mnogo\\ zaslužuje\\ ova\\ poniznost!\\ Za\\ kakvo\\ blago$",
+   "5. O Vječni Oče, kako mnogo zaslužuje ova poniznost! Za kakvo blago"
+  ],
+  [
+   "^prijatelja\\ i\\ muku\\ svojih\\ neprijatelja\\.\\ Sto\\ sada\\ moli\\ iznovice,\\ samo\\ je\\ za\\ danas\\.\\ A$",
+   "prijatelja i muku svojih neprijatelja. Što sada moli iznovice, samo je za danas. A"
+  ],
+  [
+   "^\\(tjelesni\\)\\.\\ Mi\\ molimo\\ Vječnoga\\ Oca,\\ da\\ zaslužimo\\ \\(dostojno\\)\\ primati\\ nas\\ Kruh$",
+   "(tjelesni). Mi molimo Vječnoga Oca, da zaslužimo (dostojno) primati naš Kruh"
+  ],
+  [
+   "^veliki\\ lijek\\ protiv\\ tjelesnih\\ zala\\?\\ Ja\\ znam,\\ da\\ jest\\.\\ Poznam\\ jednu\\ osobu\\ 1\\ s$",
+   "veliki lijek protiv tjelesnih zala? Ja znam, da jest. Poznam jednu osobu s"
+  ],
+  [
+   "^baš\\ i\\ poruga\\ sve\\ ono,\\ što\\ ovdje\\ na\\ zemlji\\ uvelike\\ cijenimo\\.\\ 2\\ A\\ gledajući\\ toliko$",
+   "baš i poruga sve ono, što ovdje na zemlji uvelike cijenimo. A gledajući toliko"
+  ],
+  [
+   "^uvrijedila,\\ da\\ ostanem\\ tako\\ blizu\\ Njega\\?\\ Pod\\ onim\\ je\\ kruhom\\ pristupačan\\.\\ 3\\ Ako$",
+   "uvrijedila, da ostanem tako blizu Njega? Pod onim je kruhom pristupačan. Ako"
+  ],
+  [
+   "^same\\ s\\ Bogom\\),\\ jer\\ je\\ to\\ tako\\ zamašno\\.\\ 1\\ Kad\\ se\\ i\\ ne\\ pričestite,\\ kćeri,\\ a\\ slušate$",
+   "same s Bogom), jer je to tako zamašno. Kad se i ne pričestite, kćeri, a slušate"
+  ],
+  [
+   "^sebi\\ s\\ ljubavlju,\\ neka\\ ta\\ duša\\ bude\\ naša\\.\\ Jer\\ ako\\ ne\\ bi\\ našao\\ nijedne,\\ b\\ pravom$",
+   "sebi s ljubavlju, neka ta duša bude naša. Jer ako ne bi našao nijedne, s pravom"
+  ],
+  [
+   "^5\\.\\ 0\\ moj\\ Bože,\\ kad\\ bih\\ ti\\ mogla\\ \\(s\\ molbama\\)\\ dosađivati\\ mnogo\\ i\\ kad\\ bih\\ ti$",
+   "5. O moj Bože, kad bih ti mogla (s molbama) dosađivati mnogo i kad bih ti"
+  ],
+  [
+   "^ti\\ nikoga\\ ne\\ ostavljaš\\ bez\\ plaće!\\ Ah\\ nisam\\ toga\\ radila,\\ Gospodine\\.\\ Prije\\ sam\\ te$",
+   "ti nikoga ne ostavljaš bez plaće! Ali nisam toga radila, Gospodine. Prije sam te"
+  ],
+  [
+   "^more\\.\\ Neka\\ ne\\ plovi\\ vazda\\ a\\ tom\\ olujom\\ ova\\ lađa\\ tvoje\\ Crkve\\.\\ I\\ spasi\\ nas,$",
+   "more. Neka ne plovi vazda s tom olujom ova lađa tvoje Crkve. I spasi nas,"
+  ],
+  [
+   "^molitvi,\\ što\\ nas\\ uči,\\ te\\ govori\\ riječi:\\ I\\ oprosti\\ nam\\.\\ Gospodine,\\ duge\\ naše,\\ kao\\ što$",
+   "molitvi, što nas uči, te govori riječi: I oprosti nam, Gospodine, duge naše, kao što"
+  ],
+  [
+   "^dakle\\ Gospodinu\\ rekao\\ uistinu\\ riječi:\\ Fiat\\ voluntus\\ tua\\ —\\ Budi\\ volja\\ tvoja,$",
+   "dakle Gospodinu rekao uistinu riječi: Fiat voluntas tua — Budi volja tvoja,"
+  ],
+  [
+   "^oprostiti,\\ u\\ toliko\\ imam,\\ da\\ mi\\ se\\ oprosti\\?\\ Treba\\ sestre,\\ da\\ to\\ i\\ te\\ kako$",
+   "oprostiti, a toliko imam, da mi se oprosti? Treba sestre, da to i te kako"
+  ],
+  [
+   "^trpiš\\ mene\\ nevoljna!\\ Sto\\ kaže\\ tvoj\\ Sin\\ uime\\ svih,\\ ja\\ sam\\ bijedna\\ i\\ bez\\ imetka,\\ te$",
+   "trpiš mene nevoljna! Što kaže tvoj Sin uime svih, ja sam bijedna i bez imetka, te"
+  ],
+  [
+   "^3\\.\\ A\\ eto\\ onda\\.\\ Gospodine\\ moj,\\ ako\\ bude\\ drugih,\\ što\\ druguju\\ sa\\ mnom,\\ a$",
+   "3. A eto onda, Gospodine moj, ako bude drugih, što druguju sa mnom, a"
+  ],
+  [
+   "^prerada\\ se\\ tako\\ ne\\ uspesmo\\ na\\ nebo\\.\\ Zato\\ nećemo\\ da\\ silazimo\\.\\ 0\\ Gospodine,$",
+   "premda se tako ne uspesmo na nebo. Zato nećemo da silazimo. O Gospodine,"
+  ],
+  [
+   "^Gospodine,\\ jesi\\ li\\ Ti\\ naš\\ uzor\\ i\\ Učitelj\\?\\ Doista\\ jesi\\.\\ Pa\\ u\\ čemu\\ je\\ bila\\ tvoja\\ čast,$",
+   "Gospodine, jesi li Ti naš uzor i Učitelj? Doista jesi. Pa u čemu je bila tvoja čast, Častitelju"
+  ],
+  [
+   "^Castitelju\\ naš\\?\\ Nisi\\ je\\ jamačno\\ izgubio\\ tim,\\ što\\ si\\ se\\ ponizio\\ do\\ smrti:\\ ne,$",
+   "naš? Nisi je jamačno izgubio tim, što si se ponizio do smrti: ne,"
+  ],
+  [
+   "^ih\\ zovu\\ uvredama\\ —\\ \\(neka\\ se\\ duša\\ ne\\ pouzdava\\ mnogo\\ u\\ svoju\\ molitvu\\)\\.\\ 1\\ Ne$",
+   "ih zovu uvredama — (neka se duša ne pouzdava mnogo u svoju molitvu). Ne"
+  ],
+  [
+   "^mnogo\\ ne\\ zadržavaju\\ kod\\ prolaznih\\ stvari\\.\\ Ako\\ im\\ na\\ prvi\\ mah\\ 2\\ velika\\ uvreda\\ i$",
+   "mnogo ne zadržavaju kod prolaznih stvari. Ako im na prvi mah velika uvreda i"
+  ],
+  [
+   "^te\\ ih\\ podigao\\ k\\ nadnaravskim\\ stvarima\\ tim\\.\\ što\\ im\\ je\\ dao\\ spomenutu\\ molitvu\\ ili$",
+   "te ih podigao k nadnaravskim stvarima tim, što im je dao spomenutu molitvu ili"
+  ],
+  [
+   "^unutarnje\\ molitve\\ do\\ molitve\\ mira\\ i\\ sjedinjenja\\.\\ Kad\\ bih\\ ja\\ unijela\\ sve\\ to$",
+   "unutarnje molitve do molitve mira i sjedinjenja. Kad bih ja umjela sve to"
+  ],
+  [
+   "^5\\.\\ 0\\ Mudrosti\\ vječna!\\ 0\\ dobri\\ Učitelju!\\ Kolika\\ je\\ sreća,\\ kćeri,\\ takav$",
+   "5. O Mudrosti vječna! O dobri Učitelju! Kolika je sreća, kćeri, takav"
+  ],
+  [
+   "^steči\\ onu\\ krepost,\\ za\\ koju\\ držimo,\\ da\\ smo\\ je\\ več\\ stekli\\.\\ Pa\\ kakvo\\ je\\ sredstvo$",
+   "steći onu krepost, za koju držimo, da smo je već stekli. Pa kakvo je sredstvo"
+  ],
+  [
+   "^6\\.\\ Reči\\ ću\\ vam\\ i\\ drugo\\ sredstvo\\.\\ Kad\\ nam\\ se\\ čini,\\ da\\ nam\\ je\\ Gospodin\\ već$",
+   "6. Reći ću vam i drugo sredstvo. Kad nam se čini, da nam je Gospodin već"
+  ],
+  [
+   "^pa\\ zbilja\\ se\\ dokazalo,\\ da\\ sam\\ kadikad\\ dapače\\ bila\\ s\\ tim\\ zadovoljna\\.\\ No\\ dođu$",
+   "pa zbilja se dokazalo, da sam kadikad dapače bila s tim zadovoljna. No dođu dani, kad"
+  ],
+  [
+   "^dani\\.\\ kad\\ me\\ rastuži\\ jedna\\ riječ,\\ pa\\ bih\\ rado\\ pobjeći\\ iz\\ svijeta,\\ jer\\ mi\\ se\\ čini,\\ da$",
+   "me rastuži jedna riječ, pa bih rado pobjeći iz svijeta, jer mi se čini, da"
+  ],
+  [
+   "^ako\\ upoznate,\\ da\\ je\\ to\\ napast\\.\\ Tako\\ je\\ i\\ u\\ neurednim\\ pokorama,\\ e\\ da\\ učini,\\ te\\ se$",
+   "ako upoznate, da je to napast. Tako je i u neurednim pokorama, eda učini, te se"
+  ],
+  [
+   "^muke,\\ jer\\ je\\ u\\ tom\\ \\(\\.posluhu\\)\\ najveća\\ savršenost\\.$",
+   "muke, jer je u tom (posluhu) najveća savršenost."
+  ],
+  [
+   "^upropaste\\ mnogo\\ drugih\\ radi\\ jednoga,\\ koji\\ se\\ približuje\\ k\\ savršenosti\\.\\ 1$",
+   "upropaste mnogo drugih radi jednoga, koji se približuje k savršenosti."
+  ],
+  [
+   "^velike\\ kreposti\\?\\ 1\\ Pa\\ imate\\ pravo;\\ jer\\ ne\\ može\\ biti\\ veoma\\ izvjesnog\\ i\\ određenog$",
+   "velike kreposti? Pa imate pravo; jer ne može biti veoma izvjesnog i određenog"
+  ],
+  [
+   "^milosti\\.\\ 2\\ No\\ gledajte,\\ sestre,\\ ima\\ nekih\\ znakova,\\ po\\ kojima\\ se\\ čini,\\ da\\ ih\\ mogu\\ i$",
+   "milosti. No gledajte, sestre, ima nekih znakova, po kojima se čini, da ih mogu i"
+  ],
+  [
+   "^Božja\\)\\?\\ 0\\ nije\\ moguće,\\ da\\ se\\ sakrije\\ ljubav\\ Božja,\\ ako\\ je\\ zaista\\ ljubav!$",
+   "Božja)? O nije moguće, da se sakrije ljubav Božja, ako je zaista ljubav!"
+  ],
+  [
+   "^i\\ nauditi\\ drugima,\\ koji\\ bi\\ mnogo\\ dobili,\\ kad\\ bi\\ vjerovah,\\ da\\ su\\ od\\ Boga\\ one\\ tako$",
+   "i nauditi drugima, koji bi mnogo dobili, kad bi vjerovali, da su od Boga one tako"
+  ],
+  [
+   "^iskazati\\.\\ Jer\\ se\\ gdjekad\\ čini,\\ da\\ smo\\ zaboravih\\ njegova\\ prijašnja\\ milosrđa\\.$",
+   "iskazati. Jer se gdjekad čini, da smo zaboravili njegova prijašnja milosrđa."
+  ],
+  [
+   "^mnogo\\ bi\\ se\\ više\\ njih\\ približilo\\ k\\ Bogu,\\ kad\\ bi\\ vidjeh,\\ da\\ je\\ tako\\ dobar,\\ kao\\ što\\ je$",
+   "mnogo bi se više njih približilo k Bogu, kad bi vidjeli, da je tako dobar, kao što je"
+  ],
+  [
+   "^takve\\ milosti,\\ slavite\\ uvelike\\ Gospodina\\ zato\\.\\ Ah\\ ne\\ mislite,\\ da\\ je\\ stoga\\ ona$",
+   "takve milosti, slavite uvelike Gospodina zato. Ali ne mislite, da je stoga ona"
+  ],
+  [
+   "^najmanja\\ dvoumnica\\ o\\ toj\\ ljubavi\\?\\ 0\\ Bože\\ moj,\\ kako\\ se\\ mora\\ jedna\\ ljubav$",
+   "najmanja dvoumnica o toj ljubavi? O Bože moj, kako se mora jedna ljubav"
+  ],
+  [
+   "^9\\.\\ Sto\\ će\\ biti\\ od\\ jadne\\ duše,\\ koja\\ nakon\\ tolikih\\ boli\\ i\\ muka,\\ kao\\ što\\ su$",
+   "9. Što će biti od jadne duše, koja nakon tolikih boli i muka, kao što su"
+  ],
+  [
+   "^slatko\\ govoriti\\ o\\ takvoj\\ ljubavi\\.\\ A\\ što\\ će\\ biti\\ budemo\\ li\\ je\\ uživali\\?\\ 1\\ Neka\\ mi\\ je$",
+   "slatko govoriti o takvoj ljubavi. A što će biti budemo li je uživali? Neka mi je"
+  ],
+  [
+   "^2\\.\\ 0\\ kako\\ je\\ nešto\\ veliko\\ ne\\ vrijeđati\\ Gospodina,\\ da\\ njegovi\\ sluge\\ i\\ robovi$",
+   "2. O kako je nešto veliko ne vrijeđati Gospodina, da njegovi sluge i robovi"
+  ],
+  [
+   "^pakleni\\ \\(budu\\ svezani\\)\\ !\\ 2\\ Jer\\ mu\\ napokon\\ moraju\\ služiti\\ svi,\\ to\\ je\\ zlo\\ što\\ ih\\ tišti,$",
+   "pakleni (budu svezani) ! Jer mu napokon moraju služiti svi, to je zlo što ih tišti,"
+  ],
+  [
+   "^kratkih\\ rukava,\\ neće\\ nam\\ moći\\ ničim\\ nauditi,\\ pa\\ nas\\ vukli\\ i\\ u\\ napast\\ i\\ stavljah$",
+   "kratkih rukava, neće nam moći ničim nauditi, pa nas vukli i u napast i stavljali potajne"
+  ],
+  [
+   "^potajne\\ zamke\\.$",
+   "zamke."
+  ],
+  [
+   "^zanemarite\\)\\ 3\\ dok\\ ne\\ opazite\\ u\\ sebi\\ tako\\ veliku\\ odluku,\\ da\\ nećete\\ vrijeđati$",
+   "zanemarite) dok ne opazite u sebi tako veliku odluku, da nećete vrijeđati"
+  ],
+  [
+   "^Gospodina,\\ da\\ ćete\\ prije\\ izgubiti\\ tisuću\\ života,\\ nego\\ počinili\\ jedan\\ smrtni\\ grijeh,$",
+   "Gospodina, da ćete prije izgubiti tisuću života, nego počiniti jedan smrtni grijeh,"
+  ],
+  [
+   "^pouzdavati\\ u\\ sebe\\.\\ \\(Sto\\ smo\\ odlučniji,\\ manje\\ se\\ u\\ sebe\\ pouzdajemo,\\ a\\ moramo\\ se$",
+   "pouzdavati u sebe. (Što smo odlučniji, manje se u sebe pouzdajemo, a moramo se"
+  ],
+  [
+   "^redovnice\\ veoma\\ zamašno\\.\\ što\\ su\\ svetije,\\ to\\ se\\ društvenije\\ moraju\\ pokazivati$",
+   "redovnice veoma zamašno. Što su svetije, to se društvenije moraju pokazivati"
+  ],
+  [
+   "^život\\.\\ Sad\\ se\\ ljudi\\ ne\\ umore\\ još,\\ pa\\ živjeli\\ i\\ sto\\ godina,\\ več\\ bi\\ vazda\\ rado\\ i\\ dulje$",
+   "život. Sad se ljudi ne umore još, pa živjeli i sto godina, već bi vazda rado i dulje"
+  ],
+  [
+   "^Gospodin\\ molio,\\ da\\ se\\ mi\\ oslobodimo\\ od\\ svakoga\\ zla\\ zauvijek\\.\\ 1\\ Stoga\\ ja\\ i\\ molim$",
+   "Gospodin molio, da se mi oslobodimo od svakoga zla zauvijek. Stoga ja i molim"
+  ],
+  [
+   "^dužna,\\ van\\ se\\ možda\\ danomice\\ zadužujem\\ još\\ više\\.\\ A\\ \\(što\\ ne\\)\\ mogu\\ podnijeti\\.$",
+   "dužna, van se možda danomice zadužujem još više. A (što ne) mogu podnijeti, Gospodine (to"
+  ],
+  [
+   "^Gospodine\\ \\(to\\ je\\),\\ da\\ ne\\ znam\\ izvjesno,\\ da\\ li\\ te\\ ljubim,\\ i\\ jesu\\ li\\ moje\\ želje\\ pred$",
+   "je), da ne znam izvjesno, da li te ljubim, i jesu li moje želje pred"
+  ],
+  [
+   "^Tobom\\ ugodne\\.\\ 0\\ Gospodine\\ i\\ Bože\\ moj,\\ oslobodi\\ me\\ od\\ svakoga\\ zla\\ i\\ udostoj\\ se$",
+   "Tobom ugodne. O Gospodine i Bože moj, oslobodi me od svakoga zla i udostoj se"
+  ],
+  [
+   "^4\\.\\ 0\\ kako\\ drugačiji\\ život\\ mora\\ biti\\ ovdje,\\ te\\ se\\ više\\ ne\\ želi\\ smrt!\\ Kako\\ se$",
+   "4. O kako drugačiji život mora biti ovdje, te se više ne želi smrt! Kako se"
+  ],
+  [
+   "^želja\\ savršena,\\ trsimo\\ se\\ da\\ molimo\\ ovu\\ prošnju\\.\\ Sto\\ nas\\ stoji\\ iskati\\ mnogo,\\ kad$",
+   "želja savršena, trsimo se da molimo ovu prošnju. Što nas stoji iskati mnogo, kad"
+  ],
+  [
+   "^sveti\\ na\\ nebesima\\ i\\ na\\ zemlji\\ i\\ neka\\ bude\\ na\\ meni\\ vazda\\ njegova\\ volja\\.\\ Amen\\.\\ 2$",
+   "sveti na nebesima i na zemlji i neka bude na meni vazda njegova volja. Amen."
+  ],
+  [
+   "^biće\\.\\ 3$",
+   "biće."
+  ],
+  [
+   "\\n{2,}(?!\\d+\\. |[•¶\\n]|Svršetak\\ »Puta\\ savršenosti«\\.)",
+   "\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "rename": {
+  "•Proslov": "Proslov",
+  "•Glava I": "Glava I. Uzrok, koji me je sklonio, da u ovom samostanu uvedem ovakvu stegu",
+  "•Glava II": "Glava II. Raspreda, kako se moraju riješiti briga za tjelesne potrebe, te o dobru, što je u siromaštvu",
+  "•Glava III": "Glava III. Nastavlja ono, što je započela u prvoj glavi. Opominje sestre, neka se svagda mole Bogu, da pomogne onima, što rade za Crkvu. Završuje vapajem",
+  "•Glava IV": "Glava IV. U njoj nagovara na obdržavanje Pravila i triju točaka znamenitih za duhovni život. Razlaže prvu točku. To je ljubav prema bližnjemu i koliko škode posebna prijateljstva ",
+  "•Glava V": "Glava V. Nastavlja o ispovjednicima. Ističe, koliko je do toga, da budu učeni",
+  "•Glava VI": "Glava VI. Vraća se na započeto gradivo o savršenoj ljubavi",
+  "•Glava VII": "Glava VII. U njoj se raspreda o istom gradivu, o duhovnoj ljubavi. A daje se i nekoliko uputa, da se postigne",
+  "•Glava VIII": "Glava VIII. Raspreda o velikom dobru, ako se iznutra i izvana otkinemo od svega stvorenoga",
+  "•Glava IX": "Glava IX. Raspravlja se, koliko je dobro, da izbjegavaju rođake oni, koji su ostavili svijet, i koliko boljih prijatelja nalaze",
+  "•Glava X": "Glava X. Raspreda, da se nije dosta otresti rođaka, ako se ne otresemo same sebe, te kako je spojena ova krepost i poniznost",
+  "•Glava XI": "Glava XI. Nastavlja se o morenju. Razlaže se, kako se ima vršiti u bolestima",
+  "•Glava XII": "Glava XII. Raspreda, kako malo ima držati do života i do časti ko zaista ljubi Boga",
+  "•Glava XIII": "Glava XIII. Nastavlja se o trapljenju. Kako treba izbjegavati ono što se tiče časti i opravdavanje svjetovno, da se dođe do pravoga prava",
+  "•Glava XIV": "Glava XIV. U njoj se raspreda, kako je zamašna stvar, da se ne dopusti polagati zavjete nijednoj, kojoj se duh protivi onome, što je razloženo",
+  "•Glava XV": "Glava XV. Raspravlja se, kolika se korist dobiva, kad se ne ispričava, sve ako se vidi, da koju osuđuju bez krivnje",
+  "•Glava XVI": "Glava XVI. O razlici u savršenosti što mora postojati među životom motrilaca (kontemplativaca) i onih, koji se zadovoljuju duhovnom molitvom (razmatranjem). Kako je moguće, da Bog gdjekad i nesabranu dušu podigne do savršenog motrenja (kontemplacije), i razlog tome. Treba dobro pripaziti na ovu glavu kao i na narednu",
+  "•Glava XVII": "Glava XVII. Sve duše nisu sposobne za motrenje. Neke dopru do toga istom kasno. Zaista ponizni mora biti zadovoljan s putem, kojim ga vodi Gospodin",
+  "•Glava XVIII": "Glava XVIII. Nastavlja se isto gradivo. Razlaže se, koliko su veće patnje motrilaca nego radinih. To je za njih velika utjeha",
+  "•Glava XIX": "Glava XIX. Započinje raspravljati o molitvi. Govori o dušama, koje ne mogu razumom promišljati",
+  "•Glava XX": "Glava XX. Raspravlja, kako na putu molitve nikad ne ponestaje utjehe, premda su različni putovi. A sestre svjetuje, neka se vazda o tom razgovaraju",
+  "•Glava XXI": "Glava XXI. Ističe, kako je vrlo znamenito, da se s velikom odlučnošću započne molitva i da se ne haje za zapreke, što ih stavlja zloduh",
+  "•Glava XXII": "Glava XXII. U njoj razlaže što je duhovna (unutarnja) molitva",
+  "•Glava XXIII": "Glava XXIII. Raspreda, kako je zamašno, da se ne vraća natrag, ko je pošao putem molitve. I opet govori, kako je zamašno, da radi odlučno",
+  "•Glava XXIV": "Glava XXIV. Raspreda, kako treba savršeno moliti usmenu molitvu i kako je s njom spojena unutarnja molitva",
+  "•Glava XXV": "Glava XXV. Ističe, koliko dobiva duša, koja moli usmenu molitvu savršeno i kako je Bog gdjekad uzdiže k nadnaravskim stvarima",
+  "•Glava XXVI": "Glava XXVI. U njoj razlaže način, kojim se može skupiti misao. Ističe sredstva za to. Ova je glava veoma korisna onima, koji započinju moliti ",
+  "•Glava XXVII": "Glava XXVII. U njoj prikazuje veliku ljubav, što nam je Gospodin pokazuje u prvim riječima »Očenaša«, pa kako je zamašno, da ne drže ni malo do plemena one, koje hoće da budu prave kćeri Božje",
+  "•Glava XXVIII": "Glava XXVIII. U njoj se razlaže, što je molitva sabranosti, i pokazuju se neka sredstva, da se na nju priviknemo",
+  "•Glava XXIX": "Glava XXIX. Nastavlja nižući sredstva, da se dobavi ta molitva sabranosti. Govori, kako nam malo mora biti do toga, da li nam pogoduju poglavari",
+  "•Glava XXX": "Glava XXX. Ističe, koliko je zamašno da se razumije, što se prosi u molitvi. Razlaže riječi Očenaša. Sveti se ime tvoje, dođi kraljevstvo tvoje. Primjenjuje ih na molitvu mira i počinje je razlagati",
+  "•Glava XXXI": "Glava XXXI. Nastavlja isto gradivo. Razlaže, što je molitva mira. Daje neke upute onima, koji je obavljaju. Treba dobro zapamtiti",
+  "•Glava XXXII": "Glava XXXII. Raspravlja o riječima »Očenaša«: Budi volja tvoja kako na nebu tako i na zemlji, i kako mnogo čini onaj, koji te riječi izgovara posve odlučno i kako mu obilato plaća za to Gospodin",
+  "•Glava XXXIII": "Glava XXXIII. Raspreda, kako je nužno, da nam Gospodin dade, što molimo riječima »Očenaša«: Panem nostrum quotidianum da nobis hodie — Kruh naš svagdanji daj nam danas",
+  "•Glava XXXIV": "Glava XXXIV. Nastavlja se o istom gradivu. Veoma je dobra nakon primitka Presvetog Sakramenta",
+  "•Glava XXXV": "Glava XXXV. Završuje započeto gradivo s uzvikom Vječnom Ocu",
+  "•Glava XXXVI": "Glava XXXVI. Raspravlja o riječima »Očenaša«: Dimitte nobis debita nostra — Otpusti nam duge naše",
+  "•Glava XXXVII": "Glava XXXVII. Ističe izvrsnost molitve »Očenaš« i kako ćemo naći u njoj raznolike utjehe",
+  "•Glava XXXVIII": "Glava XXXVIII. Raspravlja, kako nam je veoma potrebno moliti Vječnog Oca, neka nam udijeli ono, što molimo riječima: Et ne nos inducas in tentationem, sed libera nos a malo — I ne uvedi nas u napast, nego izbavi nas oda zla. Tumači neke napasti. Treba zapamtiti",
+  "•Glava XXXIX": "Glava XXXIX. Nastavlja isto gradivo i daje opomene o nekim napastima razne vrsti. Napominje sredstva, kojima se mogu osloboditi od njih",
+  "•Glava XL": "Glava XL. Ističe, da moramo vazda nastojati živjeti u ljubavi i strahu Božjem, pa ćemo sigurno prolaziti kroz tolike napasti",
+  "•Glava XLI": "Glava XLI. Govori o strahu Božjem i kako se moramo čuvati lakih grijeha",
+  "•Glava XLII": "Glava XLII. Raspravlja se u njoj o posljednjim riječima Očenaša: »Sed libera nos a malo. Amen. — Nego oslobodi nas oda zla. Amen«",
+  "•Sadržaj": "Glavni sadržaj ove knjige",
+  "•Izjava": "Izjava"
+ },
+ "keep": "^[^•]",
+ "notes": "^@@",
+ "whole": true,
+ "titled": false,
+ "fix": [],
+ "names": [
+  "arapština",
+  "besputice",
+  "boraba",
+  "borabe",
+  "borabu",
+  "doteščati",
+  "druguje",
+  "drugujemo",
+  "drugujete",
+  "druguju",
+  "dvostruče",
+  "dvoumnica",
+  "hlepile",
+  "hlepimo",
+  "izvrgivati",
+  "izvršivalo",
+  "išti",
+  "išto",
+  "klauzuri",
+  "kontemplativaca",
+  "kontemplativca",
+  "kontemplativce",
+  "kontemplativci",
+  "krivovjera",
+  "lijegajte",
+  "luterovci",
+  "luterovcima",
+  "malice",
+  "maravedi",
+  "mayor",
+  "motrilački",
+  "motrilica",
+  "motrilice",
+  "nadnaravskim",
+  "nadnaravsku",
+  "najraznoličnije",
+  "najsrećnija",
+  "najsrećnijom",
+  "napolak",
+  "nasankat",
+  "nedoumnom",
+  "nedvoumno",
+  "neomedašeni",
+  "nesravnjivo",
+  "nesrećnike",
+  "nezažvaljanih",
+  "nešta",
+  "niskoćom",
+  "objeđivali",
+  "obnemiljela",
+  "obnemiljeti",
+  "odličnijeg",
+  "oduravati",
+  "osmjeljuje",
+  "osvrabili",
+  "ovaka",
+  "ovake",
+  "ovakim",
+  "ovakom",
+  "ovdješnje",
+  "ovdješnjih",
+  "ovdješnjom",
+  "pogrešuje",
+  "pogrješuje",
+  "porveš",
+  "posaduje",
+  "posalak",
+  "posvjetuje",
+  "potpunce",
+  "površice",
+  "pregnimo",
+  "pregnu",
+  "prenesrećna",
+  "presentat",
+  "prevršivanjem",
+  "prijegorno",
+  "priprostoća",
+  "pričešćujete",
+  "quotidianum",
+  "sažaljujemo",
+  "silomice",
+  "siromašica",
+  "skrušenijima",
+  "srećnici",
+  "srećnima",
+  "starješica",
+  "starješice",
+  "starješici",
+  "starješicu",
+  "suhotama",
+  "svesrdice",
+  "takog",
+  "takogović",
+  "takom",
+  "tačka",
+  "tačke",
+  "tačku",
+  "trinaesterice",
+  "tvrđice",
+  "ushtije",
+  "ushtjednu",
+  "usthjedne",
+  "ustjedneš",
+  "vasali",
+  "vjekomice",
+  "zabasali",
+  "zakriljuje",
+  "zapljuskavaju",
+  "zgađaju",
+  "časimice",
+  "čisla",
+  "čislo",
+  "šutjele",
+  "žarčom"
+ ]
+}

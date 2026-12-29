@@ -1,0 +1,1945 @@
+{
+ "title": "Izabrana pisma",
+ "written": "1561. – 1582.",
+ "order": 10,
+ "author": "Sv. Terezija od Isusa",
+ "dates": "1515. – 1582.",
+ "about": "Karmelićanka iz Avile, obnoviteljica karmelskoga reda",
+ "translator": "Dr. Fran Binički",
+ "edition": "Zagreb, Istina, 1933. (Djela sv. Terezije od Isusa, svezak III.)",
+ "shelf": "saints",
+ "ia": "djela_sv_terezije_od_isusa_svezak_3_1933-fran_binicki",
+ "text_file": "ocr_djela_sv_terezije_od_isusa_svezak_3_1933-fran_binicki",
+ "rights": "Sv. Terezija od Isusa † 1582. Dr. Fran Binički † 1945.; prijevod objavljen 1933.",
+ "evidence": "DUHOVNA BIBLIOTEKA, KNJIGA III. IZDAJE DOMINIKANSKA NAKLADA „ISTINA“, ZAGREB—MAKSIMIR. DJELA SV. TEREZIJE OD ISUSA, SVEZAK III. KNJIGA O OSNUCIMA. IZVJEŠTAJI — OPOMENE, PJESME — PISMA. PREVEO DR FRAN BINIČKI. ZAGREB. Nrus. 7796. Nihil obstat: Krešimir Pećnjak, censor. Imprimatur: Dr. Dom. Premuš, Eppus Aux., Vicarius gen., Zagrebiae, 27. XI. 1933. Tiskara Braća Kralj, Zagreb. Vlastito čitanje snimke (Tesseract, hrvatski), uspoređeno s tekstom arhiva. Prevoditelj u uvodu: „Izabrana Pisma zaobljuju donekle sve spise sv. Terezije.“",
+ "text": [
+  [
+   "^(PISMA\\.)$(?:\\n.*){3}\\n(?=PISMO\\ PRVO)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ PRVO$(?:\\n.*){16}",
+   "\n•Pismo I\nZahvaljuje mu na novcima, što joj je poslao iz Quita, a stigli su u dobri čas za osnutak samostana sv. Josipa u Avili, prvoga samostana njezine Obnove. Isto tako mu zahvaljuje na novcima, što je poslao sestrama Mariji de Cepeda i Ivani de Ahumada.\n"
+  ],
+  [
+   "^(mnogo\\ razloga\\ i\\ uzroka,\\ kojima\\ nisam\\ mogla\\ umaći,\\ jer\\ su)$(?:\\n.*){9}\\n(?=Božja\\ nadahnuća,\\ pa\\ nisu\\ )",
+   "\\1\n"
+  ],
+  [
+   "^(i\\ malena,\\ ipak\\ je\\ ljepušan\\ vidik\\ u\\ polje\\.\\ S\\ tim\\ je\\ sve\\ gotovo\\.)$(?:\\n.*){21}\\n(?=4\\.\\ Otišli\\ su\\ u\\ Rim\\ po\\ peč)",
+   "\\1\n\n"
+  ],
+  [
+   "^(nje\\ parnicu,\\ upropastio\\ bi\\ njezinu\\ djecu\\.\\ I\\ doista\\ nije\\ on)$(?:\\n.*){12}\\n(?=baš\\ toliko\\ kanio,\\ kao\\ što)",
+   "\\1\n"
+  ],
+  [
+   "^(bez\\ svoje\\ neprilike,\\ pošaljite\\ što\\ prije,\\ pa\\ i\\ malo\\ po\\ malo\\.)$(?:\\n.*){19}\\n(?=10\\.\\ Novci\\ su\\ predani,\\ što)",
+   "\\1\n\n"
+  ],
+  [
+   "^(losti,\\ pa\\ Teaćani“\\ i\\ druge\\ osobe,\\ koje\\ će\\ Bog\\ uslišati\\.\\ Neka)$(?:\\n.*){25}\\n(?=ge\\ svidi\\ Njegovu\\ Veličans)",
+   "\\1\n"
+  ],
+  [
+   "^(Donja\\ Terezija\\ de\\ Ahumada\\.)$(?:\\n.*){11}\\n(?=PISMO\\ II\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ II\\.$(?:\\n.*){9}",
+   "\n•Pismo II\nTješi Donju Lujzu u njezinim nevoljama. Svetičin put u Toledo. Želi osnovati u Malagonu školu, u kojoj bi se učio kršćanski nauk. Naglasuje, da se pošalje Život magistru Avili. Smrt vojvotkinje de Medinaceli.\n"
+  ],
+  [
+   "^(stvo\\ bilo\\ u\\ Malagonu,\\ naraste\\ bol\\ tako,\\ te\\ mi\\ moradoše\\ dva)$(?:\\n.*){10}\\n(?=puta\\ pustiti\\ krv,\\ čim\\ dođ)",
+   "\\1\n"
+  ],
+  [
+   "^(i\\ kršćanski\\ nauk\\ i\\ služiti\\ Gospodinu,\\ jer\\ je\\ to\\ veoma\\ korisno\\.)$(?:\\n.*){18}\\n(?=Usto\\ im\\ je\\ poslao\\ i\\ dječa)",
+   "\\1\n"
+  ],
+  [
+   "^(spodstvu,\\ kad\\ oni\\ budu\\ znali\\.\\ Za\\ ljubav\\ Našega\\ Gospodina)$(?:\\n.*){6}\\n(?=neka\\ se\\ u\\ tom\\ požuri\\ Vaše)",
+   "\\1\n"
+  ],
+  [
+   "^(Gospodstvo\\ mnogo\\ pozdravi\\ gospodina\\ Don\\ Juana“!\\ Veoma\\ ga)$(?:\\n.*){26}\\n(?=preporučujem\\ Gospodinu\\.\\ N)",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ Ili\\.$(?:\\n.*){7}",
+   "\n•Pismo III\nPreporučuje mu sv. Ivana od Križa, koji je iz Valjadolida preko Avile išao u Durvelo, da ondje započne t. zv. Obnovu bosonogih karmelaca.\n"
+  ],
+  [
+   "^(svu\\ pamet\\.\\ Kanda\\ u\\ mladenačkom\\ životu\\ ima\\ sigurnosti\\.\\ Dao)$(?:\\n.*){15}\\n(?=Vam\\ je\\ Bog,\\ dok\\ ja\\ ne\\ umr)",
+   "\\1\n"
+  ],
+  [
+   "^(Milosti,\\ mojoj\\ gospođi\\ Donji\\ Menciji“\\ i\\ gospođi\\ Ospedal\"\\.)$(?:\\n.*){27}\\n(?=4\\.\\ Neka\\ dade\\ Gospodin,\\ da)",
+   "\\1\n\n"
+  ],
+  [
+   "^(tem\\.\\ Mnogo\\ moli\\.\\ Neka\\ ga\\ Gospodin\\ vodi\\ naprijed\\.)$(?:\\n.*){26}\\n(?=PISMO\\ 1V\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ 1V\\.$(?:\\n.*){8}",
+   "\n•Pismo IV\nPripovijeda, kako je osnovan samostan bosonogih karmelaka u Toledu. Sažaljuje groficu zbog nevolja i potiče je, neka ih podnosi s kršćanskim prijegorom.\n"
+  ],
+  [
+   "^(raspali\\ druge\\.\\ Neka\\ se\\ zato\\ Vaše\\ Gospodstvo\\ ohrabri\\.\\ Neka\\ u)$(?:\\n.*){10}\\n(?=to\\ vrijeme\\ promisli,\\ što\\ )",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ V\\.$(?:\\n.*){8}",
+   "\n•Pismo V\nO dolasku njezina brata Lovre de Cepeda iz Indije (Amerike), kojega čeka s velikom radošću.\n"
+  ],
+  [
+   "^(ufam\\ u\\ Gospodina,\\ da\\ će\\ Vam\\ nekakva,\\ pa\\ i\\ velika\\ polakšica)$(?:\\n.*){22}\\n(?=u\\ Vašim\\ nevoljama\\ biti\\ do)",
+   "\\1\n"
+  ],
+  [
+   "^(staje,\\ obavijestite\\ me\\.)$(?:\\n.*){10}\\n(?=PISMO\\ VI\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ VI\\.$(?:\\n.*){9}",
+   "\n•Pismo VI\nKad su dvije njegove kćeri obukle ruho bosonogih karmelaka, ističe, kako mora biti zahvalan Bogu na tom dobročinstvu.\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa,\\ karmelka\\.)$(?:\\n.*){12}\\n(?=PISMO\\ VII\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ VII\\.$(?:\\n.*){12}",
+   "\n•Pismo VII\nIstiče u pismu, kako mora zahvaljivati Bogu na redovničkom zvanju, i naglasuje velikodušnost Donje Himene, koja ostavlja sve i povlači se u samostan.\n"
+  ],
+  [
+   "^(naplaćuje\\ manje\\ onim,\\ što\\ radi\\.\\ A\\ budući\\ da\\ radi\\ sve,\\ što)$(?:\\n.*){15}\\n(?=može,\\ ne\\ radi\\ malo\\ pa\\ neć)",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ VIII\\.$(?:\\n.*){12}",
+   "\n•Pismo VIII\nObavješćuje kralja, kako u samostanima Obnove preporučuju njega s njegovom uzvišenom porodicom Bogu našemu Gospodinu, i moli ga, neka je izvoli zaštićivati u progonima, što su već započeti protiv njezine Obnove.\n"
+  ],
+  [
+   "^(kad\\ se\\ polagala\\ prisega\\ Njegovu\\ Visočanstvu\\.!\\ To\\ će\\ se\\ uvijek)$(?:\\n.*){11}\\n(?=raditi\\.\\ I\\ stoga\\ će\\ za\\ Vaš)",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ IX\\.$(?:\\n.*){11}",
+   "\n•Pismo IX\nRazlaže ocu o mušicama i ugnjetavanju kneginje de Eboli prema bosonogim karmelkama pastranskim. Govori mu i o Donji Kasildi de Padilla, koja je u to doba odlučila, da će prihvatiti Obnovu sv. Terezije.\n"
+  ],
+  [
+   "^(a\\ u\\ njemu\\ sam\\ pripovijedala\\ o\\ svojoj\\ nedaći\\ i\\ sreći\\.\\ I\\ sada)$(?:\\n.*){12}\\n(?=bih\\ rado\\ opširnije,\\ ali\\ i)",
+   "\\1\n"
+  ],
+  [
+   "^(oje\\ ne\\ ostavljamo\\ ništa\\.)$(?:\\n.*){15}\\n(?=5\\.\\ Veoma\\ me\\ tješi,\\ da\\ je\\ )",
+   "\\1\n\n"
+  ],
+  [
+   "^(fra\\ Dominiku\\ Baniiez\\.)$(?:\\n.*){14}\\n(?=PISMO\\ X\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ X\\.$(?:\\n.*){12}",
+   "\n•Pismo X\nRaspreda o nekim posebnim poslovima i ob osnutku samostana bosonogih karmelaka, što je želio Don Teutonio u Portugalskoj.\n"
+  ],
+  [
+   "^(toliko\\ duša\\.\\ Neka\\ Bog\\ pomogne\\.\\ Ako\\ koriste\\ naše\\ molitve,)$(?:\\n.*){14}\\n(?=ne\\ zanemarujemo,\\ već\\ se\\ m)",
+   "\\1\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa,\\ karmelka\\.)$(?:\\n.*){10}\\n(?=PISMO\\ XI\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XI\\.$(?:\\n.*){10}",
+   "\n•Pismo XI\nGovori Svetica, kako je se milo dojmio o. Gracian, s kojim se prvi put razgovarala u Beasu.\n"
+  ],
+  [
+   "^(divno\\.\\ Držim\\ zbilja,\\ da\\ ćete\\ se\\ popraviti,\\ kad\\ ga\\ vidite\\.\\ Pod\\-)$(?:\\n.*){16}\\n(?=nio\\ je\\ velike\\ muke,\\ koje\\ )",
+   "\\1\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa\\.)$(?:\\n.*){19}\\n(?=8\\.\\ Ne\\ znam,\\ čemu\\ se\\ tolik)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XII\\.$(?:\\n.*){10}",
+   "\n•Pismo XII\nMoli kralja, neka svojski posreduje, da bosonogi karmelci postignu posebnu pokrajinu, potrebnu za dobru upravu. Zahvaljuje mu, što joj je dopustio, da osnuje u Karavaci.\n"
+  ],
+  [
+   "^(sebna\\ pokrajina\\ bosonogih,\\ da\\ će\\ biti\\ mnogo\\ škode,\\ i\\ držim,)$(?:\\n.*){17}\\n(?=da\\ ne\\ mogu\\ napredovati“\\ B)",
+   "\\1\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa,\\ karmelka\\.)$(?:\\n.*){10}\\n(?=PISMO\\ XIII\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XIII\\.$(?:\\n.*){11}",
+   "\n•Pismo XIII\nGovori o imenovanju za starješinu bosonogih i nadglednika apostolskog obuvenih, kojim ga je imenovao gospodin nuncij Ormaneto.\n"
+  ],
+  [
+   "^(obzirom\\ na\\ njegovu\\ dušu\\.\\ Kažu\\ mi,\\ da\\ bi\\ sad\\ imao\\ poći\\ u)$(?:\\n.*){26}\\n(?=Toledo\\.\\ Pomisli,\\ da\\ želi\\ )",
+   "\\1\n"
+  ],
+  [
+   "^(io\\ bila\\ olakšica,\\ a\\ sad\\ više\\ nema\\ nikakve\\.\\ Kako\\ nježno\\ umrt\\-)$(?:\\n.*){18}\\n(?=vljuje\\ Naš\\ Gospodin!\\ Jer\\ )",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ XIV\\.$(?:\\n.*){11}",
+   "\n•Pismo XIV\nOpravdava pred o. generalom vladanje svoje, o. Graciana i drugih bosonogih od optužaba, kojima ih optužiše.\n"
+  ],
+  [
+   "^(spodstvu\\ tri\\ ili\\ četiri\\ puta\\.\\ Ne\\ pisah\\ više,\\ jer\\ mi\\ rekoše\\ oci,)$(?:\\n.*){23}\\n(?=što\\ dođoše\\ sa\\ skupštine\\ \\()",
+   "\\1\n"
+  ],
+  [
+   "^(bosonoge\\ redovnike\\ i\\ redovnice\\ i\\ pokrajinu\\ Andalusiju\\.\\ Po\\-)$(?:\\n.*){14}\\n(?=sve\\ pouzdano\\ znam,\\ da\\ je\\ )",
+   "\\1\n"
+  ],
+  [
+   "^(pogriješiti,\\ a\\ roditelji\\ oprostiti\\ i\\ ne\\ paziti\\ na\\ njihove\\ pogre\\-)$(?:\\n.*){8}\\n(?=ške\\.\\ Za\\ ljubav\\ Našemu\\ Gos)",
+   "\\1\n"
+  ],
+  [
+   "^(izradila,\\ te\\ mi\\ to\\ saopćiče,\\ jer\\ sam\\ doznala\\ s\\ druge\\ strane\\.)$(?:\\n.*){13}\\n(?=12\\.\\ Kažem\\ Vašem\\ Gospodstv)",
+   "\\1\n\n"
+  ],
+  [
+   "^(starješinama,\\ te\\ bi\\ mogli\\ zapovjediti,\\ da\\ idu\\ redovnice\\ u)$(?:\\n.*){13}\\n(?=kuće\\ radi\\ dobra\\ i\\ potreba)",
+   "\\1\n"
+  ],
+  [
+   "^(nema\\ kraja\\.\\ Ondje\\ će\\ vidjeti\\ Vaše\\ Gospodstvo,\\ što\\ mi\\ duguje\\.)$(?:\\n.*){13}\\n(?=18\\.\\ Dao\\ Gospodin\\ po\\ svoje)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XV\\.$(?:\\n.*){9}",
+   "\n•Pismo XV\nO poslovima ovoga seviljskog samostana i o njezinu putu u Toledo.\n"
+  ],
+  [
+   "^(kažu\\ o\\ njoj,\\ dobra\\ je\\ i\\ besplatno\\.\\ A\\ budući\\ da\\ je\\ odavle,\\ neka)$(?:\\n.*){13}\\n(?=urede\\ s\\ načim\\ ocem“\\ Ne\\ bu)",
+   "\\1\n"
+  ],
+  [
+   "^(mam\\ što\\ o\\ tom\\ govoriti\\.)$(?:\\n.*){20}\\n(?=PISMO\\ XVI\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XVI\\.$(?:\\n.*){8}",
+   "\n•Pismo XVI\nPreporučuje Don Petra de Ahumada svoga brata, kojega je sve tištilo radi turobne ćudi, pa je bio otišao i iz kuće Don Lovre, s kojim je živio.\n"
+  ],
+  [
+   "^(na\\ putu\\.\\ Već\\ je\\ došao\\ s\\ glavoboljom\\.\\ A\\ ovdje\\ mu\\ nema\\ po\\-)$(?:\\n.*){13}\\n(?=moći,\\ nego\\ da\\ troši\\ novac)",
+   "\\1\n"
+  ],
+  [
+   "^(nio,\\ jer,\\ koliko\\ ja\\ doznajem,\\ neće\\ dugo\\ ostati\\ na\\ jednom\\ mje\\-)$(?:\\n.*){9}\\n(?=stu\\.\\ Velika\\ je\\ to\\ žalost\\.)",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ XVII\\.$(?:\\n.*){9}",
+   "\n•Pismo XVII\nTješi je za izbivanja Don Ferdinanda, velikoga vojvode od Albe, koji je bio otišao da osvaja susjednu kraljevinu Lusitansku.\n"
+  ],
+  [
+   "^(Bog\\ izvolio\\ ostaviti\\ u\\ ovom\\ moru\\ muka\\.\\ Neka\\ se\\ svidi\\ Božan\\-)$(?:\\n.*){12}\\n(?=skom\\ Veličanstvu,\\ te\\ ih\\ d)",
+   "\\1\n"
+  ],
+  [
+   "^(utekoše\\ pod\\ okrilje\\ krunovnoga\\ vojvode,\\ a\\ Njegovo\\ ih\\ Go\\-)$(?:\\n.*){12}\\n(?=spodstvo\\ lijepo\\ primi\\ i\\ i)",
+   "\\1\n"
+  ],
+  [
+   "^PISMO\\ XVIII$(?:\\n.*){5}",
+   "\n•Pismo XVIII\nJavlja joj smrt Don Lovre. Poslovi seviljskoga samostana.\n"
+  ],
+  [
+   "^(2\\.\\ Znajte,\\ da\\ se\\ Njemu\\ svidjelo\\ te\\ je\\ uzeo\\ k\\ sebi\\ svoga)$(?:\\n.*){6}\\n(?=dobrog\\ prijatelja\\ i\\ slugu)",
+   "\\1\n"
+  ],
+  [
+   "^(pismo\\ i\\ neka\\ se\\ sjeća\\ moga\\ brata\\ \\(jer\\ je\\ tako\\ ćutio\\ nevolje)$(?:\\n.*){6}\\n(?=Reda\\)\\.\\ A\\ ja\\ već\\ vidim,\\ da)",
+   "\\1\n"
+  ],
+  [
+   "^(da\\ ga\\ je\\ ona\\ zaluđivala“\\ Ako\\ i\\ nije\\ onakva,\\ kakvu\\ želimo,)$(?:\\n.*){11}\\n(?=vrlo\\ sam\\ se\\ radovala\\.\\ Ovd)",
+   "\\1\n"
+  ],
+  [
+   "^(zdravljaju\\ ih\\ ovdješnje\\ sestre\\ i\\ majka\\ starješica\\.“\\ Drže,\\ da)$(?:\\n.*){13}\\n(?=je\\ lijepo\\ boraviti\\ među\\ t)",
+   "\\1\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa\\.)$(?:\\n.*){8}\\n(?=PISMO\\ XIX,)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XIX,$(?:\\n.*){9}",
+   "\n•Pismo XIX\nTješi Donju Anu u mnogim mukama, što ih ima, i razlaže joj o skorom osnutku pokrajine bosonogih karmelaca.\n"
+  ],
+  [
+   "^(preporučite\\ ga\\ Našem\\ Gospodinu\\.)$(?:\\n.*){7}\\n(?=5\\.\\ Slika\\ nas\\ je\\ Vaše\\ Milo)",
+   "\\1\n\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa\\.)$(?:\\n.*){10}\\n(?=PISMO\\ XX\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XX\\.$(?:\\n.*){10}",
+   "\n•Pismo XX\nZadovoljstvo Svetičino, što je za provincijala bosonogih izabran o. Gracian. Kako stoji osnutak u Palenciji. Sv. se Ivan od Križa želi vratiti u Kastiliju.\n"
+  ],
+  [
+   "^(nici,\\ vele,\\ da\\ će\\ samostan\\ ostati\\ svijetao\\.\\ Ima\\ više\\ stana\\ nego)$(?:\\n.*){9}\\n(?=treba\\.\\ Neka\\ se\\ u\\ njemu\\ sl)",
+   "\\1\n"
+  ],
+  [
+   "^(Terezija\\ od\\ Isusa\\.)$(?:\\n.*){15}\\n(?=PISMO\\ XXI\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^PISMO\\ XXI\\.$(?:\\n.*){8}",
+   "\n•Pismo XXI\nDaje m. starješici upute o posebnim poslovima samostana. Koristi osnutka u Madridu i Pamploni.\n"
+  ],
+  [
+   "^(tako\\ počinje\\ i\\ pretresa\\ i\\ otkrivaju\\ pobožni\\ ljudi\\.\\ Ako\\ je\\ to)$(?:\\n.*){19}\\n(?=od\\ Boga,\\ on\\ će\\ ih\\ ganuti,)",
+   "\\1\n"
+  ],
+  [
+   "^(njima\\.)$(?:\\n.*){10}\\n(?=10\\.\\ Valjadolid,\\ 15\\.\\ rujna)",
+   "\\1\n\n"
+  ],
+  [
+   "^10\\ Ovo\\ je\\ pismo\\ započeto\\ u\\ Valjadoledu\\ 15\\.,\\ a\\ svršeno\\ je\\ 17\\.\\ u$(?:\\n.*){7}",
+   ""
+  ],
+  [
+   "^za\\ me\\ bila\\ velika\\ uijeha\\.\\ A\\ držim,\\ da\\ je\\ sami\\ Bog\\ potaknuo$",
+   "za me bila velika utjeha. A držim, da je sami Bog potaknuo"
+  ],
+  [
+   "^i\\ Varona\\ \\(mislim,\\ tako\\ se\\ zove\\ drugi\\ trgovac\\),\\ eda\\ se\\ za\\ me\\-$",
+   "i Varona (mislim, tako se zove drugi trgovac), eda se za nekoliko"
+  ],
+  [
+   "^koliko\\ godina\\ riješim\\ potrebe\\.$",
+   "godina riješim potrebe."
+  ],
+  [
+   "^Milosti,\\ a\\ pisat\\ ću\\ i\\ po\\ Antunu\\ Moranu,\\ kad\\ pođe\\.\"$",
+   "Milosti, a pisat ću i po Antunu Moranu, kad pođe."
+  ],
+  [
+   "^3\\.\\ Ide\\ mi\\ na\\ ruku\\ ona\\ gospođa\\ Yomar\\?\\ o\\ kojoj\\ pisah$",
+   "3. Ide mi na ruku ona gospođa Yomar, o kojoj pisah"
+  ],
+  [
+   "^sve\\ predala\\ Bogu\\.\\ Veoma\\ je\\ duhovna\\.\\ Ima\\ više\\ od\\ četiri\\ go“$",
+   "sve predala Bogu. Veoma je duhovna. Ima više od četiri go"
+  ],
+  [
+   "^naplatiti\\ Vašoj\\ Milosti\\.“\\ Napokon\\ ako\\ je\\ \\(kuća\\)\\ siromašna$",
+   "naplatiti Vašoj Milosti. Napokon ako je (kuća) siromašna"
+  ],
+  [
+   "^se\\ čini,\\ da\\ je\\ čovjek\\ radim,\\ istinit\\ i\\ vrlo\\ pametan\\ i\\ da\\ zna$",
+   "se čini, da je čovjek radin, istinit i vrlo pametan i da zna"
+  ],
+  [
+   "^7\\.\\ Jučer\\ mi\\ posla\\ moja\\ sestra\\ Donja\\ Marija\\ ovo\\ pismo\\.“$",
+   "7. Jučer mi posla moja sestra Donja Marija ovo pismo."
+  ],
+  [
+   "^ima\\ mnogo\\ nevolja\\.\\ Ako\\ bi\\ Ivan\\ de\\ Ovalle\"\\ podignuo\\ protiv$",
+   "ima mnogo nevolja. Ako bi Ivan de Ovalle podignuo protiv"
+  ],
+  [
+   "^\\(Bog\\ mu\\ dao\\ u\\ raju\\ veselje\\)\\*\\ i\\ dana\\ mu\\ je\\ pravica,\\ ali$",
+   "(Bog mu dao u raju veselje) i dana mu je pravica, ali"
+  ],
+  [
+   "^8\\.\\ Kuće\\ u\\ Goterenduri“\\ nisu\\ prodane,\\ nego\\ je\\ za\\ njih$",
+   "8. Kuće u Goterenduri nisu prodane, nego je za njih"
+  ],
+  [
+   "^samo\\ meko\\ vrijeme\\ i\\ to\\ slabo\\.$",
+   "samo neko vrijeme i to slabo."
+  ],
+  [
+   "^\\.\\.9\\.\\ On\\ je\\ oženjen\\ vrlo\\ dobro,\\ a\\ kažem\\ Vašoj\\ Milosti,$",
+   "9. On je oženjen vrlo dobro, a kažem Vašoj Milosti,"
+  ],
+  [
+   "^jedna\\ kćerka\\ ove\\ gospođe,\\ koja\\ je\\ redovnica,\\ u\\ našu\\ kuću\\.“$",
+   "jedna kćerka ove gospođe, koja je redovnica, u našu kuću."
+  ],
+  [
+   "^srcu\\.\"\\ Dašto,\\ nije\\ onako\\ kao\\ u\\ srcu\\ Vaše\\ Milosti\\.\\ Zato\\ je$",
+   "srcu. Dašto, nije onako kao u srcu Vaše Milosti. Zato je"
+  ],
+  [
+   "^dijete\\.“\\ Tako\\ se\\ i\\ radi\\.\\ Za\\ to\\ se\\ veoma\\ stara\\ br\\.\\ Petar\\ Alkan\\-$",
+   "dijete. Tako se i radi. Za to se veoma stara br. Petar Alkan-"
+  ],
+  [
+   "^tarski,\\ bosonogi\\ redovnik,“\\ o\\ kojemu\\ sam\\ pisala\\ Vašoj\\ Mi\\-$",
+   "tarski, bosonogi redovnik, o kojemu sam pisala Vašoj Mi-"
+  ],
+  [
+   "^losti,\\ pa\\ Teaćani“\\ i\\ druge\\ osobe,\\ koje\\ će\\ Bog\\ uslišati\\.\\ Neka$",
+   "losti, pa Teaćani i druge osobe, koje će Bog uslišati. Neka"
+  ],
+  [
+   "^dine,\\ jer\\ je\\ sutra\\ navečerje\\ godine\\ 1562\\.'7$",
+   "dine, jer je sutra navečerje godine 1562.7"
+  ],
+  [
+   "^Jeronimu\\ de\\ Cepeda\\.\\*\\ Ali\\ moram\\ pisati\\ veoma\\ žurno,\\ pa\\ mi$",
+   "Jeronimu de Cepeda. Ali moram pisati veoma žurno, pa mi"
+  ],
+  [
+   "^Svojski\\ sam\\ nastojala,\\ da\\ bude\\ dobro\\ emilo\\.\\ Pisala\\ sam\\ u$",
+   "Svojski sam nastojala, da bude dobro crnilo. Pisala sam u"
+  ],
+  [
+   "^Ahumada\\ i\\ Petru\\ de\\ Ahumada\\.\"\\ Pisat\\ ću\\ skorimice\\.\\ Neka$",
+   "Ahumada i Petru de Ahumada. Pisat ću skorimice. Neka"
+  ],
+  [
+   "^poznata\\ naša\\ tajna,\\ to\\ jest\\ naš\\ pothvat,\\ držali\\ za\\ čudo,\\ kad:$",
+   "poznata naša tajna, to jest naš pothvat, držali za čudo, kad"
+  ],
+  [
+   "^Don\\ Ivan\\?\\ i\\ ta\\ moja\\ gospoda\\.$",
+   "Don Ivan i ta moja gospoda."
+  ],
+  [
+   "^Ima\\ i\\ malko\\ turobnosti,\\ kao\\ u\\ Alonsa\\ de\\ Cabria\\?\\ No\\ kako$",
+   "Ima i malko turobnosti, kao u Alonsa de Cabria. No kako"
+  ],
+  [
+   "^stupali\\ svi\\ veoma\\ dobro,\\ i\\ Reolin\\.\\*\\ Ja\\ sam\\ svojski\\ zaželjela,$",
+   "stupali svi veoma dobro, i Reolin. Ja sam svojski zaželjela,"
+  ],
+  [
+   "^4\\.\\ Vodi\\ me\\ župnik\\ malagonskij\\ kojemu\\ dugujem\\ izvan\\-$",
+   "4. Vodi me župnik malagonski, kojemu dugujem izvan-"
+  ],
+  [
+   "^upravitelju\\ vrlo\\ žao“\\ Ja\\ sam\\ imala\\ tako\\ dobra\\ pratioca,\\ a$",
+   "upravitelju vrlo žao. Ja sam imala tako dobra pratioca, a"
+  ],
+  [
+   "^Cabria\\ ga\\ se\\ ne\\ može\\ nahvaliti\\.\\ I\\ gospodin\\ je\\ Don\\ Ferdinand\"$",
+   "Cabria ga se ne može nahvaliti. I gospodin je Don Ferdinand"
+  ],
+  [
+   "^5\\ Carleval\\ ode,\\ a\\ držim\\ da\\ će\\ se\\ vratiti\\.\\.\\.\"\\ Rekoše,\\ da$",
+   "5. Carleval ode, a držim da će se vratiti... Rekoše, da"
+  ],
+  [
+   "^ga\\ tako\\ sposobnom\\ ostavila\"\\ Bila\\ je\\ to\\ velika\\ sreća\\.\\ Veoma$",
+   "ga tako sposobnom ostavila. Bila je to velika sreća. Veoma"
+  ],
+  [
+   "^gamo\\ mu\\ treba\\ urediti\\ kućicu\\.\\ Sve\\ sam\\ to\\ već\\ Vašem\\ Gospod\\-$",
+   "samo mu treba urediti kućicu. Sve sam to već Vašem Gospod-"
+  ],
+  [
+   "^uzme\\ neka\\ žena\\ velika\\ teaćanka,“\\ pa\\ da\\ joj\\ kuća\\ daje\\ hranu$",
+   "uzme neka žena velika teaćanka, pa da joj kuća daje hranu"
+  ],
+  [
+   "^ispovjednika,\\ a\\ župnik\\ ih\\ neće\\ zaboraviti,\\ Uzdam\\ se\\ u\\ Boga,$",
+   "ispovjednika, a župnik ih neće zaboraviti. Uzdam se u Boga,"
+  ],
+  [
+   "^napredovat\\ će\\ danomice,\\ pa\\ o\\ iom\\ ne\\ dvoumim\\.$",
+   "napredovat će danomice, pa o tom ne dvoumim."
+  ],
+  [
+   "^7,\\ Drugome\\ kapelanu\\ ne\\ bi\\ niko\\ htio\\ reći,\\ neka\\ ne\\ go\\-$",
+   "7. Drugome kapelanu ne bi niko htio reći, neka ne go-"
+  ],
+  [
+   "^učiniti\\.\\ Sad\\ je\\ već\\ mrkla\\ noć,\\ a\\ vrlo\\ sam\\ slaba\\.\\ Uzeh\\ sedlo,\\ \\|$",
+   "učiniti. Sad je već mrkla noć, a vrlo sam slaba. Uzeh sedlo,"
+  ],
+  [
+   "^ne\\ vidi\\ magistar\\ Avila\\.\"\\ Ne\\ bih\\ rado,\\ da\\ umre\\ prije,\\ jer$",
+   "ne vidi magistar Avila. Ne bih rado, da umre prije, jer"
+  ],
+  [
+   "^rado\\ vidjeti,\\ a\\ čitat\\ će\\ ga\\ s\\ korišću\\.\\ Brat\\ mi\\ je\\ Dominik\"\\?$",
+   "rado vidjeti, a čitat će ga s korišću. Brat mi je Dominik"
+  ],
+  [
+   "^10\\.\\ Idem\\ u\\ Eskalonu,\\ jer\\ boravi\\ ondje\\ markiza,“\\ koja$",
+   "10. Idem u Eskalonu, jer boravi ondje markiza, koja"
+  ],
+  [
+   "^Ana'“\\ iskazaše\\ mi\\ veliku\\ milost\\ te\\ me\\ posjetiše\\ i\\ Don\\ Petar$",
+   "Ana iskazaše mi veliku milost te me posjetiše i Don Petar"
+  ],
+  [
+   "^Ninjo,“\\ gospođa\\ Donja\\ Margarita!“\\ pa\\ drugi\\ prijatelji\\ i\\ ljudi\\.$",
+   "Ninjo, gospođa Donja Margarita pa drugi prijatelji i ljudi."
+  ],
+  [
+   "^gospođi\\ ravnateljici\\.\"\\ Već\\ zna,\\ što\\ mora\\.\\ Ja\\ je\\ nisam\\ vidjela,$",
+   "gospođi ravnateljici. Već zna, što mora. Ja je nisam vidjela,"
+  ],
+  [
+   "^lji\\.\\ Gospođu\\ ću\\ starješicu!“\\ morati\\ posjetiti\\ sutra,\\ prije\\ nego$",
+   "lji. Gospođu ću starješicu morati posjetiti sutra, prije nego"
+  ],
+  [
+   "^ll\\.\\ Nisam\\ htjela\\ govoriti\\ o\\ smrti\\ moje\\ gospođe\\ vojvot\\-$",
+   "11. Nisam htjela govoriti o smrti moje gospođe vojvot-"
+  ],
+  [
+   "^kinje\\ de\\ Medinaceli,\"\\ ako\\ Vaše\\ Gospodstvo\\ ne\\ zna\\.\\ Kasnije$",
+   "kinje de Medinaceli, ako Vaše Gospodstvo ne zna. Kasnije"
+  ],
+  [
+   "^Živjeti\\ zauvijek,\\ a\\ Vaše\\ Gospodstvo\\ i\\ ja\\ skupa,\\ jer\\ ovako\\ bo\\-$",
+   "živjeti zauvijek, a Vaše Gospodstvo i ja skupa, jer ovako bo-"
+  ],
+  [
+   "^Amtonija\\*\"\\ ljubi\\ ruke\\ Vašemu\\ Gospodstvu\\.\\ Neka\\ mi\\ Vaše$",
+   "Antonija ljubi ruke Vašemu Gospodstvu. Neka mi Vaše"
+  ],
+  [
+   "^Gospodstvo\\ mnogo\\ pozdravi\\ gospodina\\ Don\\ Juana“!\\ Veoma\\ ga$",
+   "Gospodstvo mnogo pozdravi gospodina Don Juana! Veoma ga"
+  ],
+  [
+   "^13\\.\\ Našemu\\ o\\.\\ Vječnome\\*\\ dadoše\\ već\\ dopust\\.\\ Eto\\ iako$",
+   "13. Našemu o. Vječnome dadoše već dopust. Eto tako"
+  ],
+  [
+   "^To\\ je\\ veoma\\ preporučio\\ Donji\\ Franjki\\.“\\ Bijah\\ zaboravila,\\ da$",
+   "To je veoma preporučio Donji Franjki. Bijah zaboravila, da"
+  ],
+  [
+   "^mi\\ je\\ govorio\\ naš\\ otac\\*\\ o\\ nekoj\\ redovnici\\ vrlo\\ načitanoj\\ i\\ spo\\-$",
+   "mi je govorio naš otac o nekoj redovnici vrlo načitanoj i spo-"
+  ],
+  [
+   "^nijednu\\.“\\ Ostajte\\ s\\ Bogom,\\ Vaše\\ Gospodstvo,\\ moja\\ gospođo\\.$",
+   "nijednu. Ostajte s Bogom, Vaše Gospodstvo, moja gospođo."
+  ],
+  [
+   "^Ne\\ bih\\ rado\\ avsršiti,\\ a\\ i\\ ne\\ znam,\\ kako\\ idem\\ tako\\ daleko\\ od$",
+   "Ne bih rado svršiti, a i ne znam, kako idem tako daleko od"
+  ],
+  [
+   "^one,\\ koju\\ ljubim\\ i\\ dugujem\\ 'joj\\.$",
+   "one, koju ljubim i dugujem joj."
+  ],
+  [
+   "^din\\?$",
+   "din."
+  ],
+  [
+   "^kad\\ ne\\ vidjesmo\\ u\\ njega\\ mesavršenosti\\.\\ Ulijeva\\ srčanost;\\ ali$",
+   "kad ne vidjesmo u njega nesavršenosti. Ulijeva srčanost; ali"
+  ],
+  [
+   "^do\\ nje\\ držao\\?\\ Vaša\\ Milost\\ može\\ dati\\ medđovine\\*\\ i\\ oblija,\\ rot\\-$",
+   "do nje držao? Vaša Milost može dati medovine i oblija, rot-"
+  ],
+  [
+   "^upoznamo\\.\\ Antoniji“\\ ću\\ reći,\\ neka\\ piše\\ Vašoj\\ Milosti,\\ jer\\ ja$",
+   "upoznamo. Antoniji ću reći, neka piše Vašoj Milosti, jer ja"
+  ],
+  [
+   "^Milosti,\\ mojoj\\ gospođi\\ Donji\\ Menciji“\\ i\\ gospođi\\ Ospedal\"\\.$",
+   "Milosti, mojoj gospođi Donji Menciji i gospođi Ospedal."
+  ],
+  [
+   "^Vašom\\ Milosti\\.\\ Ovdje\\ ćemo\\ pomagati\\ svojim\\ novčićem,\\*\\ Neka$",
+   "Vašom Milosti. Ovdje ćemo pomagati svojim novčićem. Neka"
+  ],
+  [
+   "^Gospodin\\ učini,\\ kako\\ može,$",
+   "Gospodin učini, kako može."
+  ],
+  [
+   "^Maridiaz\\)\\ Flamanku\"\\ i\\ Donju\\ Mariju\\ Avilsku\\.\\ Njoj\\ bih$",
+   "Maridiaz, Flamanku i Donju Mariju Avilsku. Njoj bih"
+  ],
+  [
+   "^vrlo\\ rado\\ pisala,\\ jer\\ je\\ jamačno\\ ne\\ zaboravih\\.“$",
+   "vrlo rado pisala, jer je jamačno ne zaboravih."
+  ],
+  [
+   "^sjetim\\ ponovno\\ Vašu\\ Milost,\\ jer\\ požuruje\\ kneginja\\ eboliska,'\\*$",
+   "sjetim ponovno Vašu Milost, jer požuruje kneginja eboliska."
+  ],
+  [
+   "^\\*\\ 8\\.\\ Molim\\ ponovno\\ Vašu\\ Milost\\ kao\\ milostinju,\\ govorite$",
+   "8. Molim ponovno Vašu Milost kao milostinju, govorite"
+  ],
+  [
+   "^lkrepost,\\ te\\ u\\ mnogo\\ zgoda\\ mislim,\\ da\\ uperismo\\ pravim\\ pu\\-$",
+   "krepost, te u mnogo zgoda mislim, da uperismo pravim pu-"
+  ],
+  [
+   "^toga\\ grada,\\ a\\ usto\\ mi\\ piše\\ gospodin\\ biskup\",\\ da\\ Vaše\\ Gospod\\-$",
+   "toga grada, a usto mi piše gospodin biskup, da Vaše Gospod-"
+  ],
+  [
+   "^spodinu\\.\\ Ne\\ znam,\\ kako\\ mi\\ je\\ palo\\ na\\ um,\\ nije\\ li\\ to\\ zbop$",
+   "spodinu. Ne znam, kako mi je palo na um, nije li to zbog"
+  ],
+  [
+   "^umara,$",
+   "umara."
+  ],
+  [
+   "^4\\.\\ Moji\\ su\\ ovdješnji\\ osnivači\"\\ veoma\\ vješti\\.\\ Već\\ tražimo$",
+   "4. Moji su ovdješnji osnivači veoma vješti. Već tražimo"
+  ],
+  [
+   "^du,\\ držim,\\ da\\ će\\ biti\\ vrlo\\ dobro,\\ Rado\\ bih\\ mnogo\\ toga\\ reći$",
+   "du, držim, da će biti vrlo dobro. Rado bih mnogo toga reći"
+  ],
+  [
+   "^mojoj\\ gospođi\\ Beatrici\\*\\ i\\ mojim\\ gospođama\\ groficama\\.$",
+   "mojoj gospođi Beatrici i mojim gospođama groficama."
+  ],
+  [
+   "^Mnogo\\ se\\ sjećam\\ moga\\ anđela\\ donje\\ Leonore\\.\"\\ Neka\\ je\\ Go\\-$",
+   "Mnogo se sjećam moga anđela donje Leonore. Neka je Go-"
+  ],
+  [
+   "^spodin\\ učini\\ svojom\\ službenicom,\\ Molim\\ Vaše\\ Gospodstvo,\\ da$",
+   "spodin učini svojom službenicom. Molim Vaše Gospodstvo, da"
+  ],
+  [
+   "^od\\ mene\\ pozdravi\\ oca\\ priora\\ sv\\.\\ Pavla!\\ i\\ oca\\ predstavnika\\.$",
+   "od mene pozdravi oca priora sv. Pavla i oca predstavnika."
+  ],
+  [
+   "^Provincijal\\ dominikovski\"\\ propovijeda\\ ovdje\\.\\ Sluša\\ ga\\ mnogo$",
+   "Provincijal dominikovski propovijeda ovdje. Sluša ga mnogo"
+  ],
+  [
+   "^dovati\\ ova\\ pisma\\?\\ Mene\\ su\\ izvanredno\\ obradovala,\\ pa\\ se$",
+   "dovati ova pisma. Mene su izvanredno obradovala, pa se"
+  ],
+  [
+   "^žem\\ to,\\ jer\\ sam\\ se\\ osobito\\ obradovala\\ radi\\ gospodina\\ Ivana$",
+   "zem to, jer sam se osobito obradovala radi gospodina Ivana"
+  ],
+  [
+   "^2\\.\\ Gonzalitu\\*\\ pisah\\ po\\ inkvizitoru\\ Sotu“\\ ali\\ ne\\ znam,$",
+   "2. Gonzalitu pisah po inkvizitoru Sotu ali ne znam,"
+  ],
+  [
+   "^gledate,\\ kako\\ ćeie\\ udobno\\ spasiti\\ svoju\\ djecu,\\ jer\\ on\\ ima$",
+   "gledate, kako ćete udobno spasiti svoju djecu, jer on ima"
+  ],
+  [
+   "^3\\.\\ Ne\\ pišem\\ sada\\ opšimije,\\ jer\\ sam\\ danas\\ pisala\\ mnogo,$",
+   "3. Ne pišem sada opširnije, jer sam danas pisala mnogo,"
+  ],
+  [
+   "^6\\.\\ Otvorih\\ ovo\\ pismo\\ moga\\ brata,\\ da\\ ,\\ \\.\\ \\*\\ Znajte,\\ da\\ ga$",
+   "6. Otvorih ovo pismo moga brata, da,. Znajte, da ga"
+  ],
+  [
+   "^htjedoh\\ otvoriti,\\ ali\\ me\\ spopade\\ nedoumica,\\ Ako\\ što\\ ne\\ pri$",
+   "htjedoh otvoriti, ali me spopade nedoumica. Ako što ne pri"
+  ],
+  [
+   "^da\\ ove\\ sestre\\ naše,\\ a\\ kćeri\\ Vaše\\ Milosti\\*\\ već\\ dugo\\ čeznu\\ za$",
+   "da ove sestre naše, a kćeri Vaše Milosti već dugo čeznu za"
+  ],
+  [
+   "^me\\ molile\\.\\ Spoznajem,\\ da\\ će\\ to\\ biti\\ na\\ slavu\\ Našemu\\ CGospo\\-$",
+   "me molile. Spoznajem, da će to biti na slavu Našemu Gospodinu."
+  ],
+  [
+   "^dinu\\.$",
+   ""
+  ],
+  [
+   "^su\\\\drugdje;\\ a\\ sve\\ stanarice\\ ove\\ kuće\\ mogu\\ držati\\ za\\ svoje$",
+   "su drugdje; a sve stanarice ove kuće mogu držati za svoje"
+  ],
+  [
+   "^kad\\ se\\ polagala\\ prisega\\ Njegovu\\ Visočanstvu\\.!\\ To\\ će\\ se\\ uvijek$",
+   "kad se polagala prisega Njegovu Visočanstvu. To će se uvijek"
+  ],
+  [
+   "^Ivan\\ de\\ Padilla\\?\\ na\\ kojega\\ se\\ oslanjam\\.\\ Neka\\ mu\\ vjeruje$",
+   "Ivan de Padilla, na kojega se oslanjam. Neka mu vjeruje"
+  ],
+  [
+   "^koliko\\ ireba\\ kršćanstvo\\.$",
+   "koliko treba kršćanstvo."
+  ],
+  [
+   "^i\\ malko\\ studeni,\\ jer\\ me\\ irese\\ četiridnevna\\ groznica\\.\\ Bila\\ me$",
+   "i malko studeni, jer me trese četiridnevna groznica. Bila me"
+  ],
+  [
+   "^poglavar\\ te\\ kuće\\)\\ obuzimlje\\ me\\ velika\\ želja\\ da\\ budem\\ u$",
+   "poglavar te kuće, obuzimlje me velika želja da budem u"
+  ],
+  [
+   "^3\\.\\ Svidjelo\\ mi\\ se\\ ono\\ dopisivanje\\ oca\\ vizitatora“\\ s\\ mojim$",
+   "3. Svidjelo mi se ono dopisivanje oca vizitatora s mojim"
+  ],
+  [
+   "^stila,\\ da\\ se\\ pristane,\\ jer\\ se\\ gospoda\\ uvelike\\ razlikuju,$",
+   "stila, da se pristane, jer se gospoda uvelike razlikuju."
+  ],
+  [
+   "^4\\.\\ Redovnicu\\ je\\ kneginju\\ Eboli\\ trebalo\\ oplakivatiš;\\ a$",
+   "4. Redovnicu je kneginju Eboli trebalo oplakivati; a"
+  ],
+  [
+   "^kćerka\\ ovog\\ anđela“\\ može\\ učiniti\\ mnogo\\ koristi\\ drugim\\ duša\\-$",
+   "kćerka ovog anđela može učiniti mnogo koristi drugim duša-"
+  ],
+  [
+   "^jer\\ se\\ tiče\\ utjehe\\ maše\\ starješice\"\\ i\\ zato,\\ što\\ sve\\ pogađate\\.$",
+   "jer se tiče utjehe naše starješice i zato, što sve pogađate."
+  ],
+  [
+   "^Njegovo\\ Veličanstvo,\\ da\\ će\\ se\\ sve\\ dobro\\ svišiti\\.\\ Onaj\\ se$",
+   "Njegovo Veličanstvo, da će se sve dobro svršiti. Onaj se"
+  ],
+  [
+   "^ropstvo\\.\\ Dobro\\ mi\\ je\\ s\\ o\\.\\ Medinom\\.“\\*\\ Kad\\ bih\\ mu\\ mnogo$",
+   "ropstvo. Dobro mi je s o. Medinom. Kad bih mu mnogo"
+  ],
+  [
+   "^Vas\\ čuvao\\.\\ Čini\\ se,\\ da\\ nećete\\ dobiti\\ ovoga\\ pisma“\\.\\ Bože\\ daj,$",
+   "Vas čuvao. Čini se, da nećete dobiti ovoga pisma. Bože daj,"
+  ],
+  [
+   "^9,\\ Vaše\\ Milosti\\ službenica\\ i\\ kćerka$",
+   "9. Vaše Milosti službenica i kćerka"
+  ],
+  [
+   "^\\[Naslov\\]:\\ Mome\\ ocu\\ i\\ mome\\ gospodinu\\ magistru\\ '$",
+   "[Naslov]: Mome ocu i mome gospodinu magistru"
+  ],
+  [
+   "^fra\\ Dominiku\\ Baniiez\\.$",
+   "fra Dominiku Bañez."
+  ],
+  [
+   "^\\.\\ 4\\.\\ Već\\ sam\\ znala\\ za\\ smrt\\ franceskoga\\ kralja\\.\"\\ Veoma$",
+   "4. Već sam znala za smrt franceskoga kralja. Veoma"
+  ],
+  [
+   "^mogla\\ raspravljati\\ ob\\ ovom\\ poslu\\.\\ '$",
+   "mogla raspravljati ob ovom poslu."
+  ],
+  [
+   "^5,\\ Što\\ mi\\ kaže\\ Vaše\\ Gospodstvo,\\ da\\ se\\ ovdje\\ podigne$",
+   "5. Što mi kaže Vaše Gospodstvo, da se ovdje podigne"
+  ],
+  [
+   "^ona\\ milost,\\ što\\ nam\\ je\\ iskazuje\\ Vaše\\ Gospodsivo\\.\\ Sad\\ dobro$",
+   "ona milost, što nam je iskazuje Vaše Gospodstvo. Sad dobro"
+  ],
+  [
+   "^6\\.\\ Majka\\ se\\ starješica\\*\\ preporučuje\\ u\\ molitve\\ Vašem$",
+   "6. Majka se starješica preporučuje u molitve Vašem"
+  ],
+  [
+   "^šega\\ oca\\ ravnatelja“\\ Neka\\ mu\\ ga\\ dade\\ Naš\\ Gospodin,\\ a$",
+   "šega oca ravnatelja. Neka mu ga dade Naš Gospodin, a"
+  ],
+  [
+   "^svršiti\\.“$",
+   "svršiti."
+  ],
+  [
+   "^što\\ Vam\\ od\\ njega\\ molim\\.\\ Veoma\\ mi\\ je\\ ieška\\ uvijek\\ ova\\ muka,$",
+   "što Vam od njega molim. Veoma mi je teška uvijek ova muka,"
+  ],
+  [
+   "^2\\.\\ O\\ majko\\ moja,\\ kako\\ sam\\ želiela,\\ da\\ budete\\ sa\\ mnom$",
+   "2. O majko moja, kako sam željela, da budete sa mnom"
+  ],
+  [
+   "^dana\\ otac\\ magistar\\ Gracian\\.\"\\ Kažem\\ Vam,\\ koliko\\ sam\\ općila$",
+   "dana otac magistar Gracian. Kažem Vam, koliko sam općila"
+  ],
+  [
+   "^\"Tako\\ ću\\ se\\ moći\\ odmoriti\\ od\\ uprave\\ ovih\\ kuća\\.\\ Još\\ ne\\ vidjeh$",
+   "Tako ću se moći odmoriti od uprave ovih kuća. Još ne vidjeh"
+  ],
+  [
+   "^3\\.\\ Čekao\\ je\\ ovdje\\ Marijana\",\\ kojega\\ dočekasmo\\ veoma$",
+   "3. Čekao je ovdje Marijana, kojega dočekasmo veoma"
+  ],
+  [
+   "^kasno\\.\\ On\\ je\\ upropastio\\ Julijana\\ Avilskoga\\*\\ i\\ sve\\.\\ Propovijeda$",
+   "kasno. On je upropastio Julijana Avilskoga i sve. Propovijeda"
+  ],
+  [
+   "^žiti\\.“\\ Pomoglo\\ nam\\ je,\\ što\\ smo\\ već\\ bile\\ spremne,\\ da\\ pođemo$",
+   "žiti. Pomoglo nam je, što smo već bile spremne, da pođemo"
+  ],
+  [
+   "^5\\.\\ Mislim,\\ da\\ će\\ Vas\\ posjetiti\\ otac\\ magistar\",\\ prije\\ nego$",
+   "5. Mislim, da će Vas posjetiti otac magistar, prije nego"
+  ],
+  [
+   "^ge\\ vrati\\ ovamo\\.\\ Pozvao\\ ga\\ je\\ nuncij,\\ pa\\ kad\\ dođe\\ ovamo,\\ bo\\-$",
+   "se vrati ovamo. Pozvao ga je nuncij, pa kad dođe ovamo, bo-"
+  ],
+  [
+   "^ravit\\ će\\ u\\ Madridu\\.\"\\ Ja\\ sam\\ mnogo\\ zdravija\\ nego\\ obično,\\ a\\ to$",
+   "ravit će u Madridu. Ja sam mnogo zdravija nego obično, a to"
+  ],
+  [
+   "^Časnošču\\ ovdje,\\ nego\\ u\\ seviljskom\\ ognju!\\ Preporučite\\ nas\\ Go\\-$",
+   "Časnošću ovdje, nego u seviljskom ognju! Preporučite nas Go-"
+  ],
+  [
+   "^Uzašašća\\.\\ Pozdravlja\\ Vas\\ sv\\.\\ Jeronim\\.\"\\ Ide\\ u\\ Sevilju\\ s\\ drugih$",
+   "Uzašašća. Pozdravlja Vas sv. Jeronim. Ide u Sevilju s drugih"
+  ],
+  [
+   "^na\\ Krstiteljica“\\ Pustite\\ je\\ još\\ malko,\\ jer\\ je\\ premlada\\.\\ Ako\\ li$",
+   "na Krstiteljica. Pustite je još malko, jer je premlada. Ako li"
+  ],
+  [
+   "^venima,\\ te\\ se\\ pomnože\\.\\ '$",
+   "venima, te se pomnože."
+  ],
+  [
+   "^da\\ ne\\ mogu\\ napredovati“\\ Budući\\ da\\ je\\ to\\ u\\ rukama\\ Vašega$",
+   "da ne mogu napredovati. Budući da je to u rukama Vašega"
+  ],
+  [
+   "^Naš\\ Gospodin\\ udesi\\ sve\\ tako,\\ te\\ mu\\ Vaše\\ Veličanstvo\\ bijedne$",
+   "Naš Gospodin udesi sve tako, te mu Vaše Veličanstvo htjedne"
+  ],
+  [
+   "^učiniti\\ ovu\\ službu\\ i\\ to\\ naložiti\\.\\ '$",
+   "učiniti ovu službu i to naložiti."
+  ],
+  [
+   "^stivši,\\ da\\ osnujem\\ u\\ Karavaci“,\\ ljubim\\ mnogo\\ puta\\ ruke\\ Va\\-$",
+   "stivši, da osnujem u Karavaci, ljubim mnogo puta ruke Va-"
+  ],
+  [
+   "^pisati\\ opširno\\.\\ Jučer\\ je\\ bio\\ ovdje\\ otac\\ provincijal\\ obuvenih\\?$",
+   "pisati opširno. Jučer je bio ovdje otac provincijal obuvenih"
+  ],
+  [
+   "^s\\ jednim\\ magistrom\\.\\ A\\ došao\\ je\\ odmah\\ i\\ prior\\*\\ i\\ poslije\\ drugi$",
+   "s jednim magistrom. A došao je odmah i prior i poslije drugi"
+  ],
+  [
+   "^skrajnosti\\.\\ Ja\\ ih\\ uvjeravam,\\ koliko\\ znam\\ o\\ Vašem\\ Velićan\\-$",
+   "skrajnosti. Ja ih uvjeravam, koliko znam o Vašem Veličanstvu,"
+  ],
+  [
+   "^stvu,\\ da\\ ćete\\ sve\\ vršiti\\ blago,\\ a\\ govorim\\ ono,\\ što\\ ja\\ mislim\\.$",
+   "da ćete sve vršiti blago, a govorim ono, što ja mislim."
+  ],
+  [
+   "^Otac\\ se\\ Ilija\\*\\ više\\ primirio\\ i\\ osokolio\\.\\ Kažem\\ Vašem\\ Očin\\-$",
+   "Otac se Ilija više primirio i osokolio. Kažem Vašem Očin-"
+  ],
+  [
+   "^je\\ Makarije,'\\ kažu\\ mi,\\ tako\\ strašan,\\ te\\ sam\\ u\\ velikoj\\ muci\\ s$",
+   "je Makarije, kažu mi, tako strašan, te sam u velikoj muci s"
+  ],
+  [
+   "^čeno,\\ eda\\ se\\ ne\\ sastane\\ s\\ mojim\\ Elizejem\\*,\\ pa\\ ne\\ bih\\ ne\\ žalila$",
+   "čeno, eda se ne sastane s mojim Elizejem, pa ne bih ne žalila"
+  ],
+  [
+   "^čina\\.\"\\ On\\ je\\ jedan\\ od\\ najučenijih\\ u\\ Družbi\\.“\\ Kaže\\ on,\\ da\\ je$",
+   "čina. On je jedan od najučenijih u Družbi. Kaže on, da je"
+  ],
+  [
+   "^sastavljen\\ od\\ stožernika'!,\\ da\\ ih\\ tumači,\\ odredio\\ i\\ ovo:\\ da\\ se$",
+   "sastavljen od stožernika, da ih tumači, odredio i ovo: da se"
+  ],
+  [
+   "^mi\\ je\\ iskazalo\\ Vaše\\ Očinstvo\\ ne\\ htjeđe\\ biti\\ velika,\\ tako\\ te$",
+   "mi je iskazalo Vaše Očinstvo ne htjede biti velika, tako te"
+  ],
+  [
+   "^što\\ je\\ Vaše\\ Očinstvo\\ daleko\\.\\ No\\ da\\ se\\ pomogne\\ Urtjelovljenju,$",
+   "što je Vaše Očinstvo daleko. No da se pomogne Utjelovljenju,"
+  ],
+  [
+   "^i\\ da\\ Vam\\ naprie\\ onu\\ kuću,\\ uživala\\ bih,\\ kad\\ bi\\ izbivali\\ još$",
+   "i da Vam naprte onu kuću, uživala bih, kad bi izbivali još"
+  ],
+  [
+   "^ostavili\\ zamjenika\\ br\\.\\ Ivana\\.\"\\ Ja\\ znam\\ dobro,\\ kakve\\ su\\ ondje$",
+   "ostavili zamjenika br. Ivana. Ja znam dobro, kakve su ondje"
+  ],
+  [
+   "^io\\ bila\\ olakšica,\\ a\\ sad\\ više\\ nema\\ nikakve\\.\\ Kako\\ nježno\\ umrt\\-$",
+   "to bila olakšica, a sad više nema nikakve. Kako nježno umrt-"
+  ],
+  [
+   "^Padilli“\\ pisah\\ o\\ Utjelovljenju\\.\\ Molim\\ Vaše\\ Očinstvo,\\ re\\-$",
+   "Padilli pisah o Utjelovljenju. Molim Vaše Očinstvo, re-"
+  ],
+  [
+   "^cite\\ i\\ veoma\\ pozdravite\\ moga\\ oca\\ Olea\\.\"\\ Pisala\\ sam\\ mu\\ tri$",
+   "cite i veoma pozdravite moga oca Olea. Pisala sam mu tri"
+  ],
+  [
+   "^9,\\ Neka\\ to\\ učini\\ Gospodin\\ i\\ čuva\\ Vaše\\ Očinstvo\\.$",
+   "9. Neka to učini Gospodin i čuva Vaše Očinstvo."
+  ],
+  [
+   "^boravi\\ u\\ Rimu,\\ već\\ je\\ otišlo,\\ da\\ posjeti\\ Mantovance\\.\\*\\ Hvala$",
+   "boravi u Rimu, već je otišlo, da posjeti Mantovance. Hvala"
+  ],
+  [
+   "^gati\\.\\ '$",
+   "gati."
+  ],
+  [
+   "^sinovi\\ Vašeg\\ Gospodsiva,\\ a\\ i\\ usudila\\ bih\\ se\\ ustvrditi,\\ da\\ im\\ ne$",
+   "sinovi Vašeg Gospodstva, a i usudila bih se ustvrditi, da im ne"
+  ],
+  [
+   "^vjerio\\ ocu\\ Gracianu“\\ i\\ kako\\ ga\\ je\\ sada\\ pozvao\\.\\ Znat\\ će\\ već$",
+   "vjerio ocu Gracianu i kako ga je sada pozvao. Znat će već"
+  ],
+  [
+   "^istina,\\ da\\ to\\ nije\\ htio\\ ni\\ njegov\\ brat\"\\ tajnik,\\ jer\\ nastaje\\ samo$",
+   "istina, da to nije htio ni njegov brat tajnik, jer nastaje samo"
+  ],
+  [
+   "^3\\.\\ No\\ kad\\ je\\ već\\ sve\\ bilo\\ gotovo,\\ da\\ su\\ mi\\ vjerovali\\ ovi$",
+   "5. No kad je već sve bilo gotovo, da su mi vjerovali ovi"
+  ],
+  [
+   "^vitih\\ i\\ učenih\\ ljudi\\.\\ Veoma\\ hih\\ željela,\\ da\\ bude\\ tako\\ i\\ u\\ na\\-$",
+   "vitih i učenih ljudi. Veoma bih željela, da bude tako i u našoj"
+  ],
+  [
+   "^žoj\\ pokrajini\\ kastiljskoj\\.$",
+   "pokrajini kastiljskoj."
+  ],
+  [
+   "^6\\.\\ Ja\\ sam\\ vazda\\ sklona,\\ štono\\ riječ,\\ da\\ se\\ nužda\\ preivara$",
+   "6. Ja sam vazda sklona, štono riječ, da se nužda pretvara"
+  ],
+  [
+   "^te\\ on\\ spozna,\\ da\\*\\ je\\ u\\ milosti\\ Vašeg\\ Gospodsiva,\\ sve\\ će\\ biti$",
+   "te on spozna, da je u milosti Vašeg Gospodstva, sve će biti"
+  ],
+  [
+   "^vrlo\\ dobro\\.\\ On\\ pisa\\ Vašem\\ Gospodsivu\\ i\\ veoma\\ želi\\ ovo,\\ što$",
+   "vrlo dobro. On pisa Vašem Gospodstvu i veoma želi ovo, što"
+  ],
+  [
+   "^oprosti\\.\\ '$",
+   "oprosti."
+  ],
+  [
+   "^da\\ se\\ provodi\\ s\\ pomoću\\ Vašega\\ Gospodsiva\\ i\\ po\\ Vašim\\ savje\\-$",
+   "da se provodi s pomoću Vašega Gospodstva i po Vašim savje-"
+  ],
+  [
+   "^ako\\ pogrešujem\\ u\\ mjima,\\ da\\ ne\\ pogrešuje\\ moja\\ volja\\.$",
+   "ako pogrešujem u njima, da ne pogrešuje moja volja."
+  ],
+  [
+   "^11\\.\\ Doznah\\ za\\ odluku\\ generalnog\\ kapitula,/\\ da\\ ne\\ izlazim$",
+   "11. Doznah za odluku generalnog kapitula, da ne izlazim"
+  ],
+  [
+   "^đeo\\*\\ ocu\\ Ulloa'\"\\ s\\ nalogom,\\ da\\ me\\ obavijesti\\ i\\ da\\ javi,\\ jesam$",
+   "đeo ocu Ulloa s nalogom, da me obavijesti i da javi, jesam"
+  ],
+  [
+   "^ovoj\\ odluci\\.\\ Bit\\ će\\ nešto\\ manje\\ od\\ mjesec\\ dama,\\ da\\ sam$",
+   "ovoj odluci. Bit će nešto manje od mjesec dana, da sam"
+  ],
+  [
+   "^izradila,\\ te\\ mi\\ to\\ saopćiče,\\ jer\\ sam\\ doznala\\ s\\ druge\\ strane\\.$",
+   "izradila, te mi to saopćiše, jer sam doznala s druge strane."
+  ],
+  [
+   "^osnuika\\ \\(a\\ ja\\ nerado\\ trpim\\),\\ pa\\ da\\ mi\\ za\\ nagradu\\ nalaže$",
+   "osnutka (a ja nerado trpim), pa da mi za nagradu nalaže"
+  ],
+  [
+   "^Vaše\\ Gospodstvo,\\ neka\\ se\\ odmorim\\.\"\\ Jer\\ premda\\ sam\\ upo\\-$",
+   "Vaše Gospodstvo, neka se odmorim. Jer premda sam upo-"
+  ],
+  [
+   "^što\\ me\\ inače\\ tetošite,\\ a\\ ovaj\\ je\\ nalog\\ kao\\ nepokomoj\\ osobi$",
+   "što me inače tetošite, a ovaj je nalog kao nepokornoj osobi"
+  ],
+  [
+   "^komore,\\ kanda\\ \\|bi\\ to\\ za\\ me\\ bio\\ veliki\\ odmor\\.\\ Doista,\\ premda\\ je$",
+   "komore, kanda bi to za me bio veliki odmor. Doista, premda je"
+  ],
+  [
+   "^zima,\\ jer\\ ne\\ razumijem\\ Andalusijaca\\.\\?\"\\ A\\ molim\\ svesrdice$",
+   "zima, jer ne razumijem Andalusijaca. A molim svesrdice"
+  ],
+  [
+   "^Budući\\ naime\\ da\\ se\\ već\\ ne\\ bavim\\ poslovima!“\\ \\(a\\ to\\ će\\ zbilja$",
+   "Budući naime da se već ne bavim poslovima! (a to će zbilja"
+  ],
+  [
+   "^Anđeo,\\ da\\ sam\\ se\\ odmeinula\\ i\\ da\\ sam\\ izopćena\\.\\ Bog\\ mu$",
+   "Anđeo, da sam se odmetnula i da sam izopćena. Bog mu"
+  ],
+  [
+   "^nikad\\ ne\\ prestane\\ biti\\ dobar\\ prema\\ meni,$",
+   "nikad ne prestane biti dobar prema meni."
+  ],
+  [
+   "^s\\ Valdemarom\\.“\\ Budući\\ da\\ je\\ starješina\\ u\\ Avili,\\ otputi\\ boso\\-$",
+   "s Valdemarom. Budući da je starješina u Avili, otputi boso-"
+  ],
+  [
+   "^noge\\ iz\\ Utjelovljenja\\ na\\ veliku\\ sablazan\\ naroda,“\\ A\\ tako\\ je$",
+   "noge iz Utjelovljenja na veliku sablazan naroda. A tako je"
+  ],
+  [
+   "^da\\ ih\\ ne\\ smiju\\ ispovijedati\\ drugi\\ karmelci,$",
+   "da ih ne smiju ispovijedati drugi karmelci."
+  ],
+  [
+   "^da\\ im\\ udijelite\\ svoj\\ blagoslov,\\ a\\ i\\ ja\\ sama\\ za\\ sebe\\.\"$",
+   "da im udijelite svoj blagoslov, a i ja sama za sebe."
+  ],
+  [
+   "^2\\.\\ Već\\ će\\ biti\\ primile\\ Pisma,\\ što\\ ih\\ je\\ donio\\ vozar\\.\\ Ovo$",
+   "2. Već će biti primile pisma, što ih je donio vozar. Ovo"
+  ],
+  [
+   "^će\\ biti\\ vrlo\\ kraiko,\\ jer\\ mišljah\\ ostati\\ više\\ dana\\.\\ A\\ budući$",
+   "će biti vrlo kratko, jer mišljah ostati više dana. A budući"
+  ],
+  [
+   "^gtisci\\ te\\ ljetos\\ platila\\ one\\ poreze,\\ jer\\ će\\ se\\ Gospodin\\ već$",
+   "stisci te ljetos platila one poreze, jer će se Gospodin već"
+  ],
+  [
+   "^pobrinuti,\\ ko\\ će\\ ih\\ platiti\\ dogodine\\.\\ Sesira\\ ove\\ Santanđele,\\?$",
+   "pobrinuti, ko će ih platiti dogodine. Sestra ove Santanđele,"
+  ],
+  [
+   "^urede\\ s\\ načim\\ ocem“\\ Ne\\ bude\\ li\\ drugoga\\ izlaza,\\ neka\\ se$",
+   "urede s načim ocem Ne bude li drugoga izlaza, neka se"
+  ],
+  [
+   "^prihvati\\ toga\\.\\ Zlo\\ je,\\ što\\ ima\\ samo\\ četrnaest\\ godina\\.\\ Sioga$",
+   "prihvati toga. Zlo je, što ima samo četrnaest godina. Stoga"
+  ],
+  [
+   "^da\\ Beatrica\\*\\ odmah\\ položi\\ zavjete,\\ i\\ to\\ s\\ više\\ razloga\\.\\ Jedan$",
+   "da Beatrica odmah položi zavjete, i to s više razloga. Jedan"
+  ],
+  [
+   "^je,\\ da\\ dokonča\\ napasti\\.\\ Pozdravite\\ mi\\ nju\\ i\\ njezinu\\ majku\"$",
+   "je, da dokonča napasti. Pozdravite mi nju i njezinu majku"
+  ],
+  [
+   "^sve\\ sestre,\\ a\\ napose\\ moju\\ bolničarku\\.\"\\ Bog\\ mi\\ Vas\\ očuvao,$",
+   "sve sestre, a napose moju bolničarku. Bog mi Vas očuvao,"
+  ],
+  [
+   "^drži\\ zakon\\ nego\\ Terezijica,\\?\\ da\\ ne\\ koristi\\ više\\ ljubiti\\ nikoga$",
+   "drži zakon nego Terezijica, da ne koristi više ljubiti nikoga"
+  ],
+  [
+   "^nego\\ njih\\.\\ Budući\\ da\\ će\\ pisati\\ majka\\ \\(\\ s\\ kojom\\ sam\\ se$",
+   "nego njih. Budući da će pisati majka (s kojom sam se"
+  ],
+  [
+   "^mi\\ poslati\\ pismo\\ našeg\\ oca\"\\ ili\\ mnogo\\ vijesti,\\ jer\\ ne\\ doznah$",
+   "mi poslati pismo našeg oca ili mnogo vijesti, jer ne doznah"
+  ],
+  [
+   "^koše\\ mi\\ učene\\ glave,\\ da\\ to\\ može\\ biti\\.\\ Nije\\ tome\\ kriva\\ Semma\\*$",
+   "koše mi učene glave, da to može biti. Nije tome kriva Serna"
+  ],
+  [
+   "^njemu,\\ jer\\ sie\\ prema\\ njemu\\ kao\\ rođaku\\ više\\ oebvezani,\\ a\\ ne$",
+   "njemu, jer sie prema njemu kao rođaku više obvezani, a ne"
+  ],
+  [
+   "^umre\\ li\\ on\\ na\\ ovom\\ puiu,\\ Vaša\\ Milost\\ po\\ svojoj\\ ćudi\\ neće$",
+   "umre li on na ovom putu, Vaša Milost po svojoj ćudi neće"
+  ],
+  [
+   "^više,\\ nego\\ dozna\\ Vaša\\ Milost,\\ Što\\ ste\\ mu\\ dali,\\ već\\ mu\\ je\\ dosta$",
+   "više, nego dozna Vaša Milost. Što ste mu dali, već mu je dosta"
+  ],
+  [
+   "^on\\ veli,\\ da\\ su\\ ga\\ pozvali\\)\\ ili\\ kod\\ Jakova\\ Guzmanaš\\ On\\ mu$",
+   "on veli, da su ga pozvali) ili kod Jakova Guzmanaš. On mu"
+  ],
+  [
+   "^6\\.\\ Promiglite,\\ koliko\\ biste\\ od\\ toga\\ dali\\ meni;\\ kako\\ biste$",
+   "6. Promislite, koliko biste od toga dali meni; kako biste"
+  ],
+  [
+   "^drugdje\\.\\ Poći\\ ću\\ u\\ Segoviju,\\ ako\\ Bog\\ da\\.“\\ Brat\\ Antun\\ od\\ Isu\\-$",
+   "drugdje. Poći ću u Segoviju, ako Bog da. Brat Antun od Isu-"
+  ],
+  [
+   "^9,\\ Nevrijedna\\ službenica\\ Vaše\\ Časnosti$",
+   "9. Nevrijedna službenica Vaše Časnosti"
+  ],
+  [
+   "^ma\\.\\ Puštala\\ sam\\ krv\\ i\\ uzimala\\ sredsiva\\ za\\ čišćenje,\\ pa\\ me\\ je$",
+   "ma. Puštala sam krv i uzimala sredstva za čišćenje, pa me je"
+  ],
+  [
+   "^su\\ se\\ vrlo\\ dobro\\ razvili\\ poslovi\\ Vaše\\ Preuzvišenosti\\.!$",
+   "su se vrlo dobro razvili poslovi Vaše Preuzvišenosti."
+  ],
+  [
+   "^ime\\ Vaše\\ Preuzvišenosti\\ pisao\\ otac\\ magistar\\ Gracian\\.'\\ Ovdje$",
+   "ime Vaše Preuzvišenosti pisao otac magistar Gracian. Ovdje"
+  ],
+  [
+   "^Isusa\",\\ pa\\ će\\ Vašoj\\ Preuzvišenosti\\ sve\\ razložiti\\.\\ '$",
+   "Isusa, pa će Vašoj Preuzvišenosti sve razložiti."
+  ],
+  [
+   "^prilika\\.\\ i$",
+   "prilika."
+  ],
+  [
+   "^da\\ tako\\ veliki\\ Bog\\ nije\\ toliko\\ moćan,\\ ie\\ dade\\ hranu\\ onima,$",
+   "da tako veliki Bog nije toliko moćan, te dade hranu onima,"
+  ],
+  [
+   "^mirno\\ podnijeti,\\ a\\ to\\ se\\ meće\\ moći\\ bez\\ muke\\.\"$",
+   "mirno podnijeti, a to se neće moći bez muke."
+  ],
+  [
+   "^7,\\ Molim\\ Vašu\\ Preuzvišenost,\\ komu\\ naložite,\\ da\\ odgovori$",
+   "7. Molim Vašu Preuzvišenost, komu naložite, da odgovori"
+  ],
+  [
+   "^9,\\ Danas\\ je\\ 8\\.\\ travnja\\.\\ Iz\\ ove\\ kuće\\ sv\\.\\ Josipa\\ u\\ Toledu\\.$",
+   "9. Danas je 8. travnja. Iz ove kuće sv. Josipa u Toledu."
+  ],
+  [
+   "^nosti\\ :$",
+   "nosti:"
+  ],
+  [
+   "^otičao\\ je,\\ da\\ uživa\\ Njega,\\ jer\\ je\\ već\\ bio\\ takav,\\ te\\ ga\\ je\\ uma\\-$",
+   "otišao je, da uživa Njega, jer je već bio takav, te ga je uma-"
+  ],
+  [
+   "^Avile'\\.\\ Govorio\\ je,\\ da\\ se\\ stidi\\ živjeti\\ u\\ udvornostima\\.\\ Molio$",
+   "Avile. Govorio je, da se stidi živjeti u udvornostima. Molio"
+  ],
+  [
+   "^željela,\\ Sve\\ je\\ to\\ on\\ saopćivao\\ meni,\\ jer\\ je\\ izvanredno\\ vjerovao,$",
+   "željela. Sve je to on saopćivao meni, jer je izvanredno vjerovao,"
+  ],
+  [
+   "^Reda\\)\\.\\ A\\ ja\\ već\\ vidim,\\ da\\ ga\\ u\\ toj\\ službi\"\\ mora\\ spopasti$",
+   "Reda). A ja već vidim, da ga u toj službi mora spopasti"
+  ],
+  [
+   "^što\\ će\\ se\\ daii\\ Tereziji,\\ jer\\ je\\ jadnica\\ izgubila\\ mmogo\\ u\\ svom$",
+   "što će se dati Tereziji, jer je jadnica izgubila mnogo u svom"
+  ],
+  [
+   "^rem\\ ioledsku,\\ neće\\ tako\\ skoro\\ isplatiti\\.\\ A\\ Bože\\ daj,\\ da\\ se$",
+   "rem toledsku, neće tako skoro isplatiti. A Bože daj, da se"
+  ],
+  [
+   "^ćati\\.\\ I\\ ako\\ bi\\ Vam\\ se\\ ponudila\\ koja\\ dobra\\ ređovnica,\\ ne\\ bi$",
+   "ćati. I ako bi Vam se ponudila koja dobra redovnica, ne bi"
+  ],
+  [
+   "^zina\\ spoznaja\\ bila,\\ kao\\ što\\ kaže\\ Vaša\\ Časnosi“\\.\\ Što\\ se\\ njima$",
+   "zina spoznaja bila, kao što kaže Vaša Časnost. Što se njima"
+  ],
+  [
+   "^da\\ ga\\ je\\ ona\\ zaluđivala“\\ Ako\\ i\\ nije\\ onakva,\\ kakvu\\ želimo,$",
+   "da ga je ona zaluđivala. Ako i nije onakva, kakvu želimo,"
+  ],
+  [
+   "^vla\"\\.\\ Mora\\ biti\\ dobar\\ čovjek,\\ kad\\ mu\\ Bog\\ daje\\ toliko\\ ne\\-$",
+   "vla. Mora biti dobar čovjek, kad mu Bog daje toliko ne-"
+  ],
+  [
+   "^može\\ vidjeti,\\ toliko\\ galija\\.\"\\ Ovdje\\ vam\\ zavide\\.\\ Lijepa\\ je\\ to$",
+   "može vidjeti, toliko galija. Ovdje vam zavide. Lijepa je to"
+  ],
+  [
+   "^starješica\\.\\*\\ Veselim\\ se,\\ da\\ je\\ zdrava;\\ a\\ žao\\ mi\\ je,\\ da\\ je\\ Vaša$",
+   "starješica. Veselim se, da je zdrava; a žao mi je, da je Vaša"
+  ],
+  [
+   "^13\\.\\ Pozdravljamo\\ mnogo\\ sve\\ sestre\\ i\\ sv\\.\\ Franju\"\\ Po\\-$",
+   "13. Pozdravljamo mnogo sve sestre i sv. Franju. Po-"
+  ],
+  [
+   "^zdravljaju\\ ih\\ ovdješnje\\ sestre\\ i\\ majka\\ starješica\\.“\\ Drže,\\ da$",
+   "zdravljaju ih ovdješnje sestre i majka starješica. Drže, da"
+  ],
+  [
+   "^čno\\ bi\\ to\\ bila\\ za\\ me\\ velika\\ radost,$",
+   "čno bi to bila za me velika radost."
+  ],
+  [
+   "^dolaze\\ iz\\ grada\\ Kraljeva“,\\ je\\ li\\ živ\\ ili\\ mrtav\\ Jakov\\ L6pez$",
+   "dolaze iz grada Kraljeva, je li živ ili mrtav Jakov L6pez"
+  ],
+  [
+   "^de\\ Zafiga\\.\"\\ Ako\\ li\\ je\\ umro,\\ neka\\ Vam\\ dadu\\ svjedodžbu$",
+   "de Zafiga. Ako li je umro, neka Vam dadu svjedodžbu"
+  ],
+  [
+   "^u\\ gradu\\ Kraljeva\\.\\ Zove\\ se,\\ rekoh,\\ Jakov\\ L6pez\\ de\\ Zufiiga\\.$",
+   "u gradu Kraljeva. Zove se, rekoh, Jakov L6pez de Zuñiga."
+  ],
+  [
+   "^Vas\\ zadovoljilo\\.\\ Čini\\ mi\\ se,\\ Bog\\ hoće,\\ da\\ sve\\ to\\ podnosite,$",
+   "Vas zadovoljilo. Čini mi se. Bog hoće, da sve to podnosite,"
+  ],
+  [
+   "^nik\\ Banjes\\ sa\\ svojom\\ učiteljskom\\ stolicom\\?“\\ Neka\\ ga\\ Bog$",
+   "nik Banjes sa svojom učiteljskom stolicom? Neka ga Bog"
+  ],
+  [
+   "^9,\\ Danas\\ je\\ 4\\.\\ ožujka\\.$",
+   "9. Danas je 4. ožujka."
+  ],
+  [
+   "^djela\\ tiskan\\ Breve!\\.\\ Da\\ bude\\ sve\\ svršeno,\\ trebale\\ su\\ samo$",
+   "djela tiskan Breve. Da bude sve svršeno, trebale su samo"
+  ],
+  [
+   "^hijeli\\ misliti\\ na\\ nj,\\ ne\\ bismo\\ ga\\ bili\\ pogodili\\ učiniti\\ onako$",
+   "htjeli misliti na nj, ne bismo ga bili pogodili učiniti onako"
+  ],
+  [
+   "^5\\.\\ Zaboravih\\ zamoliti\\ Vaše\\ Očinstvo\\ nešto\\ za\\ peć“\\.\\ Bože$",
+   "5. Zaboravih zamoliti Vaše Očinstvo nešto za peć. Bože"
+  ],
+  [
+   "^noge\\ ne\\ mogu\\ naradovati,\\ jer\\ imaju\\ takog\\ oca\\.\"\\ Veselje\\ im\\ se$",
+   "noge ne mogu naradovati, jer imaju takog oca. Veselje im se"
+  ],
+  [
+   "^znati,\\ što\\ se\\ desilo\\ s\\ ocem\\ br\\.\\ Bartolom\\.\"\\ Dobar\\ je\\ za\\ star\\-$",
+   "znati, što se desilo s ocem br. Bartolom. Dobar je za star-"
+  ],
+  [
+   "^2\\.\\ Veselim\\ se,\\ da\\ je\\ podobra\\ kći\\ Roka\\ de\\ Huerta\"\\.\\ Što\\ je$",
+   "2. Veselim se, da je podobra kći Roka de Huerta. Što je"
+  ],
+  [
+   "^ne\\ odredi\\ vaša\\ časnost,\\ jer\\ je\\ mlada\\ pa\\ nije\\ sile\\.\"\\ I\\ neka\\ se$",
+   "ne odredi vaša časnost, jer je mlada pa nije sile. I neka se"
+  ],
+  [
+   "^bude\\ polagala\\ zavjet“,\\ išla\\ bih\\ drage\\ volje,\\ što\\ bi\\ mi\\ bilo$",
+   "bude polagala zavjet, išla bih drage volje, što bi mi bilo"
+  ],
+  [
+   "^milije,\\ nego\\ drugi\\ poslovi,\\ što\\ ih\\ ovdje\\ imam\\.\\ Jer\\.\\.\"\\.\\ Neka$",
+   "milije, nego drugi poslovi, što ih ovdje imam. Jer... Neka"
+  ],
+  [
+   "^radi\\),\\ voljela\\ bih,\\ da\\ budem\\ bliže\\ one\\ kuće\\.\"\\ Neka\\ to\\ Vaša$",
+   "radi), voljela bih, da budem bliže one kuće. Neka to Vaša"
+  ],
+  [
+   "^zlo\\ i\\ milost,\\ što\\ im\\ iskažemo\\.\\.\\ \\.7$",
+   "zlo i milost, što im iskažemo..."
+  ],
+  [
+   "^7\\.\\ Gospođi\\ Donji\\ Beatrici\\*\\ neka\\ kaže\\ Vaša\\ Časnost\\ u\\ moje$",
+   "7. Gospođi Donji Beatrici neka kaže Vaša Časnost u moje"
+  ],
+  [
+   "^9\\.\\ Ne\\ mogu\\ pisati\\ opšimije\\ jer\\ ćemo\\ na\\ put\\ u\\ Medinu\\.$",
+   "9. Ne mogu pisati opširnije jer ćemo na put u Medinu."
+  ],
+  [
+   "^snost\\.\\ Nedavno\\ je\\ Ana\\ \\*\\ pisala\\ o\\ svemu,\\ što\\ je\\ ovdje\\.\\ Sve\\ od$",
+   "snost. Nedavno je Ana pisala o svemu, što je ovdje. Sve od"
+  ],
+  [
+   "^10\\.\\ Valjadolid,\\ 15\\.\\ rujna\\.“$",
+   "10. Valjadolid, 15. rujna."
+  ],
+  [
+   "^Terezija\\ od\\ Isusa“\\ \\|$",
+   "Terezija od Isusa"
+  ],
+  [
+   "^mogu\\ reći\\ više,\\ nego\\ da\\ stigosmo\\ srećno\\.\\ Neka\\ se\\ Isabeli\"$",
+   "mogu reći više, nego da stigosmo srećno. Neka se Isabeli"
+  ],
+  [
+   "\\n+(?=\\d{1,2}\\. »?[A-ZČĆŠŽĐ])",
+   "\n\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "keep": "^[^•]",
+ "notes": "^@@",
+ "whole": true,
+ "titled": false,
+ "start": "^•Pismo I$",
+ "stop": "^MISLI SVETIČINE",
+ "rename": {
+  "•Pismo I": "Pismo I. Don Lovri de Cepeda, bratu Svetičinu. U Avili, 23. prosinca godine 1561.",
+  "•Pismo II": "Pismo II. Donji Lujzi de Cerda. Toledo, 27. svibnja 1568.",
+  "•Pismo III": "Pismo III. Franji de Salcedo. Valjadolid, pod kraj rujna 1568.",
+  "•Pismo IV": "Pismo IV. Donji Mariji de Mendoza. Toledo, u ožujku 1569.",
+  "•Pismo V": "Pismo V. Donji Ivani de Ahumada, Svetičinoj sestri. Toledo, 19. listopada 1569.",
+  "•Pismo VI": "Pismo VI. Jakovu od sv. Petra od Palme. Toledo, 15. srpnja 1570.",
+  "•Pismo VII": "Pismo VII. Donji Izabeli de Jimena, u Segoviji. Avilsko Utjelovljenje, na početku 1571.",
+  "•Pismo VIII": "Pismo VIII. Filipu II. Avila, 11. lipnja 1573.",
+  "•Pismo IX": "Pismo IX. O. Dominiku Banjezu. Salamanka, početkom 1574.",
+  "•Pismo X": "Pismo X. Preuzvišenom gospodinu Don Teutoniju de Braganza, nadbiskupu evorskom, u Salamanci. Segovija, na početku srpnja",
+  "•Pismo XI": "Pismo XI. M. starješici bosonogih karmelaka u Medini. Beas, 12. svibnja 1575.",
+  "•Pismo XII": "Pismo XII. Filipu II. Sevilja, 19. srpnja 1575.",
+  "•Pismo XIII": "Pismo XIII. O. Jeronimu Gracianu od Majke Božje. Sevilja, 27. rujna 1575.",
+  "•Pismo XIV": "Pismo XIV. Prečasnom ocu br. Ivanu Krstitelju Rubeo de Ravena, generalu karmelskoga Reda. Sevilja, na početku 1576.",
+  "•Pismo XV": "Pismo XV. Mariji od sv. Josipa, seviljskoj starješici. Malagon, 18. lipnja 1576.",
+  "•Pismo XVI": "Pismo XVI. Don Lovri de Cepeda u Avilu. Toledo, 19. travnja 1580.",
+  "•Pismo XVII": "Pismo XVII. Donji Mariji Enriquez, vojvotkinji od Albe. Toledo, 8. svibnja 1580.",
+  "•Pismo XVIII": "Pismo XVIII. M. Mariji od sv. Josipa u Sevilji. Segovija, 4. srpnja 1580.",
+  "•Pismo XIX": "Pismo XIX. Donji Ani Enriquez. Palencia, 4. ožujka 1589.",
+  "•Pismo XX": "Pismo XX. O. Jeronimu Gracianu od Majke Božje. Palencia, 23. i 24. ožujka 1581.",
+  "•Pismo XXI": "Pismo XXI. M. Katarini od Krista, starješici bosonogih u Soriji. Medina del Campo, 17. rujna 1582."
+ },
+ "names": [
+  "Avilskoga",
+  "Starješica",
+  "dominikovac",
+  "dominikovaca",
+  "dominikovski",
+  "eboliska",
+  "eborski",
+  "franceskoga",
+  "karmelaca",
+  "karmelaka",
+  "karmelce",
+  "karmelci",
+  "karmelka",
+  "karmelkama",
+  "klauzura",
+  "krunovnoga",
+  "kvevaski",
+  "licencijat",
+  "licencijata",
+  "licencijatu",
+  "loćika",
+  "majorat",
+  "malagonski",
+  "malogonski",
+  "maraveda",
+  "napisnice",
+  "napolak",
+  "navarskoj",
+  "navršuje",
+  "obastane",
+  "odsuđuje",
+  "ovdješnje",
+  "ovdješnji",
+  "ovdješnjima",
+  "pastranskim",
+  "pečatnice",
+  "pogrešuje",
+  "pogrešujem",
+  "prvorodstveno",
+  "reala",
+  "redovničice",
+  "samoćni",
+  "saopćivao",
+  "saopćiše",
+  "siromašicu",
+  "skorimice",
+  "starješica",
+  "starješice",
+  "starješici",
+  "starješicom",
+  "starješicu",
+  "svesrdice",
+  "svećan",
+  "svećnici",
+  "svojevlasna",
+  "tajomice",
+  "teaćanka",
+  "ushtjednete",
+  "veledušnoj",
+  "vizitator",
+  "vizitatora",
+  "vizitatori",
+  "vjekomice",
+  "četiridnevna",
+  "žalije"
+ ],
+ "fix": [
+  [
+   "redovnik« poslužnik",
+   "redovnik-poslužnik"
+  ],
+  [
+   "istinski, Treba",
+   "istinski. Treba"
+  ],
+  [
+   "pozna ?vala,? Bilo je",
+   "poznavala. Bilo je"
+  ],
+  [
+   "toj pokrajini Kad",
+   "toj pokrajini. Kad"
+  ],
+  [
+   "tu milost, Kad",
+   "tu milost. Kad"
+  ],
+  [
+   "iz crkve, Poslije",
+   "iz crkve. Poslije"
+  ],
+  [
+   "pratilica i ja Posve",
+   "pratilica i ja. Posve"
+  ],
+  [
+   "jersam Ja",
+   "jer sam Ja"
+  ],
+  [
+   "da sam ja Pokaži",
+   "da sam ja. Pokaži"
+  ],
+  [
+   "načim ocem Ne bude",
+   "našim ocem. Ne bude"
+  ],
+  [
+   "Čini mi se\\. Bog hoće",
+   "Čini mi se, Bog hoće"
+  ],
+  [
+   "ni Pripravljai",
+   "ni pripravljali"
+  ],
+  [
+   "Pripravljai",
+   "pripravljali"
+  ],
+  [
+   "([a-zčćšžđ])-- (?=[a-zčćšžđ])",
+   "\\1"
+  ],
+  [
+   "([a-z])« (ručnika|nosi)",
+   "\\1\\2"
+  ],
+  [
+   "ve-: selja",
+   "veselja"
+  ],
+  [
+   "u na-\\. rednoj",
+   "u narednoj"
+  ],
+  [
+   "tri-, deset",
+   "trideset"
+  ],
+  [
+   "ali ni\\. kome",
+   "ali nikome"
+  ],
+  [
+   "pre: danost",
+   "predanost"
+  ],
+  [
+   "bismo po: vratile",
+   "bismo povratile"
+  ],
+  [
+   "stupi u\\. samostan",
+   "stupi u samostan"
+  ],
+  [
+   "utjehama-\\. i",
+   "utjehama i"
+  ],
+  [
+   "po: maže",
+   "pomaže"
+  ],
+  [
+   "ispovjednikovo, ako\\. li su redovnici,?\\.?",
+   "ispovjednikovo, ako li su redovnici,"
+  ],
+  [
+   "u nemir\\. —$",
+   "u nemir."
+  ],
+  [
+   "Dofi",
+   "Doñ"
+  ],
+  [
+   "\\(Jon\\. Li 1I\\.\\)",
+   "(Jon. I. i II.)"
+  ],
+  [
+   "N jegovo",
+   "Njegovo"
+  ],
+  [
+   "Ou nije",
+   "On nije"
+  ],
+  [
+   "PRE je bila",
+   "koja je bila"
+  ],
+  [
+   "koji je bie vrlo",
+   "koji je bio vrlo"
+  ],
+  [
+   "kako ee razlikuju",
+   "kako se razlikuju"
+  ],
+  [
+   "samostanu ev\\. Josipa",
+   "samostanu sv. Josipa"
+  ],
+  [
+   "\\b([mn]\\w+|im) ge ",
+   "\\1 se "
+  ],
+  [
+   "go: tovo",
+   "gotovo"
+  ],
+  [
+   "milosti\\. h 7\\.",
+   "milosti. 7."
+  ],
+  [
+   "kad hi se",
+   "kad bi se"
+  ],
+  [
+   "da il Posjeti",
+   "da ih posjeti"
+  ],
+  [
+   "a ine željaše",
+   "a i ne željaše"
+  ],
+  [
+   "uklanjaju ise",
+   "uklanjaju se"
+  ],
+  [
+   "koji j je,",
+   "koji je,"
+  ],
+  [
+   "Mari jan",
+   "Marijan"
+  ],
+  [
+   "na« kon",
+   "nakon"
+  ],
+  [
+   "obo- ?11\\.+ Nekoliko",
+   "oboli. Nekoliko"
+  ],
+  [
+   "pai kad",
+   "pa i kad"
+  ],
+  [
+   "pre: puste",
+   "prepuste"
+  ],
+  [
+   "pro pitala",
+   "propitala"
+  ],
+  [
+   "kamo sam sei",
+   "kamo sam se i"
+  ],
+  [
+   "sli\\. kama",
+   "slikama"
+  ],
+  [
+   "sta« novali",
+   "stanovali"
+  ],
+  [
+   "đa budi tio više",
+   "da bude što više"
+  ],
+  [
+   "ure đeno",
+   "uređeno"
+  ],
+  [
+   "ve« likim",
+   "velikim"
+  ],
+  [
+   "ve« likih",
+   "velikih"
+  ],
+  [
+   "no-: vec",
+   "novac"
+  ],
+  [
+   "razložih voj naum",
+   "razložih svoj naum"
+  ],
+  [
+   "Đon Luis",
+   "Don Luis"
+  ],
+  [
+   "narod, šio je",
+   "narod, što je"
+  ],
+  [
+   "jer šu imali",
+   "jer su imali"
+  ],
+  [
+   "ža koje vidi",
+   "za koje vidi"
+  ],
+  [
+   "oni, čto nam",
+   "oni, što nam"
+  ],
+  [
+   "duž\\. nošću",
+   "dužnošću"
+  ],
+  [
+   "0osnutka",
+   "osnutka"
+  ],
+  [
+   "k nad\\. biskupu",
+   "k nadbiskupu"
+  ],
+  [
+   "iskrčena,\\. jer\\. nije",
+   "iskrčena, jer nije"
+  ],
+  [
+   "što\\. su imale",
+   "što su imale"
+  ],
+  [
+   "je osnovan: I zato",
+   "je osnovan. I zato"
+  ],
+  [
+   "Tormes\\.!\\. Uzrok",
+   "Tormes. Uzrok"
+  ],
+  [
+   "zahvaliti: Našemu",
+   "zahvaliti Našemu"
+  ],
+  [
+   "drugih\\. tajnih",
+   "drugih tajnih"
+  ],
+  [
+   "da sam\\. u jednom",
+   "da sam u jednom"
+  ],
+  [
+   "Gospodin\\. hoće",
+   "Gospodin hoće"
+  ],
+  [
+   "pritisnu\\. neka",
+   "pritisnu, neka"
+  ],
+  [
+   "lakše\\. kad",
+   "lakše, kad"
+  ],
+  [
+   "nalog\\. definitorija",
+   "nalog definitorija"
+  ],
+  [
+   "njim\\. posve",
+   "njim posve"
+  ],
+  [
+   "ako\\. li su redovnici,",
+   "ako li su redovnici,"
+  ],
+  [
+   "stas nove\\.",
+   "stanove."
+  ],
+  [
+   "wječne",
+   "vječne"
+  ],
+  [
+   "br\\. Ivan od Bijede »pričini",
+   "br. Ivan od Bijede, pričini"
+  ],
+  [
+   "Uijelov",
+   "Utjelov"
+  ],
+  [
+   "Malagokn",
+   "Malagonu"
+  ],
+  [
+   "Mascare« fas",
+   "Mascareñas"
+  ],
+  [
+   "Tardćn",
+   "Tardón"
+  ],
+  [
+   "Arćvalo",
+   "Arévalo"
+  ],
+  [
+   "Guađalajara",
+   "Guadalajara"
+  ],
+  [
+   "br\\. Petra Fern?n?madeza",
+   "br. Petra Fernandeza"
+  ],
+  [
+   "Femmadeza",
+   "Fernandeza"
+  ],
+  [
+   "Tomaju",
+   "Tamaju"
+  ],
+  [
+   "samostana u Arili",
+   "samostana u Avili"
+  ],
+  [
+   "Starješiča",
+   "Starješica"
+  ],
+  [
+   "ukaže: Naš",
+   "ukaže Naš"
+  ],
+  [
+   "tako: pogibeljno",
+   "tako pogibeljno"
+  ],
+  [
+   "\\bAi (jednoga|vazda|nije)",
+   "A i \\1"
+  ],
+  [
+   "zakriljivao gaje",
+   "zakriljivao ga je"
+  ],
+  [
+   "Alons\\b(?! )",
+   "Alons"
+  ],
+  [
+   "»Štose bojiš\\? Kad samte",
+   "»Što se bojiš? Kad sam te"
+  ],
+  [
+   "posta- nemo",
+   "postanemo"
+  ],
+  [
+   "Al\\. ?onz",
+   "Alonz"
+  ],
+  [
+   "ju je je ruku",
+   "ju je ruku"
+  ],
+  [
+   "i i prikazivala",
+   "i prikazivala"
+  ],
+  [
+   "prije; ne",
+   "prije, ne"
+  ],
+  [
+   "([.!?«]) (?:h|zan,|š|X\\.|DI|M\\.|la|kia Gi|i Li|ni|K|/|—|\\?? i Li)$",
+   "\\1"
+  ],
+  [
+   ",? ni$",
+   ""
+  ],
+  [
+   "dati\\., X\\.",
+   "dati."
+  ],
+  [
+   "Eliseja\\.!\\? i Li",
+   "Eliseja."
+  ],
+  [
+   "Amen:$",
+   "Amen."
+  ],
+  [
+   "ja sam ista često",
+   "ja sam ista često"
+  ],
+  [
+   "Isu: sove",
+   "Isusove"
+  ],
+  [
+   "\\bKa zem\\b",
+   "Kažem"
+  ],
+  [
+   "\\bKa žem\\b",
+   "Kažem"
+  ],
+  [
+   "riječi ma\\b",
+   "riječima"
+  ],
+  [
+   "Neka ge svidi",
+   "Neka se svidi"
+  ],
+  [
+   "nama, oje ne",
+   "nama, koje ne"
+  ],
+  [
+   "četiri go dine",
+   "četiri godine"
+  ],
+  [
+   "duše i ida dođu",
+   "duše i da dođu"
+  ],
+  [
+   "neka ii veselje",
+   "neka ti veselje"
+  ],
+  [
+   "L6pez de Zafiga",
+   "López de Zúñiga"
+  ],
+  [
+   "L6pez de Zuñiga",
+   "López de Zúñiga"
+  ],
+  [
+   "jer sie prema",
+   "jer ste prema"
+  ],
+  [
+   "korist, šio više",
+   "korist, što više"
+  ],
+  [
+   "otaca\\. drugova",
+   "otaca, drugova"
+  ],
+  [
+   "budna\\. nego",
+   "budna, nego"
+  ],
+  [
+   "vidim: Bog",
+   "vidim, Bog"
+  ],
+  [
+   "Preuzvišenosti: Terezija",
+   "Preuzvišenosti Terezija"
+  ],
+  [
+   "Guzmanaš",
+   "Guzmana"
+  ],
+  [
+   "Guzmđn",
+   "Guzmán"
+  ],
+  [
+   "zove Graciamn",
+   "zove Gracian"
+  ],
+  [
+   "brata, da,\\.",
+   "brata, da..."
+  ],
+  [
+   "njihova oca$",
+   "njihova oca."
+  ],
+  [
+   "provincijal brat\\. Anđeo",
+   "provincijal brat Anđeo"
+  ],
+  [
+   "vidim da, ne\\.",
+   "vidim da, ne."
+  ]
+ ]
+}

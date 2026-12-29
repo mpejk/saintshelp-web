@@ -1,0 +1,1320 @@
+{
+ "title": "Vjenčić molitava i pobožnosti svetom Ocu Franji",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Kratak život svetog Franje Asiškoga, devetnica, štovanje njegovih rana i molitve; litanije, pjesme, pravila Trećega reda i obične molitve nisu uzete",
+ "translator": "",
+ "edition": "Treće izdanje, izdali OO. kapucini u Splitu, Hrvatska knjižara, Split, 1926. Mjesta oštećena u skenu označena su s […]; pjesme, litanije, oprosti i pravila nisu uzeti.",
+ "written": "1926.",
+ "shelf": "classics",
+ "order": 62,
+ "ia": "vjencic_molitava_i_poboznosti_sv_ocu_franji_asiskomu_1926-oo_kapucini_split",
+ "evidence": "Naslovna strana: Vjenčić molitava i pobožnosti sv. Ocu Franji Asiškomu. Treće izdanje o sedamstogodišnjici Svečeve smrti. Izdali OO. Kapucini u Splitu. Reimprimatur Split, 10. travnja 1926. Uvod potpisuju samo »Njegovi najmanji sinovi: OO. Kapucini«; pisac se ne navodi.",
+ "rights": "Tiskano 1926. (do 1945.); u knjizi nije naveden ni pisac ni urednik: javno dobro. Izvor: naslovna strana i potpis uvoda (»OO. Kapucini«).",
+ "start": "^@@Kratki",
+ "stop": "^@@KRAJ",
+ "text": [
+  [
+   "^ga pritisne teška.?\\s*$",
+   ""
+  ],
+  [
+   "K tomu\\s*\\n+bolest\\.",
+   "K tomu ga pritisne teška bolest."
+  ],
+  [
+   "milost\\s*\\n+= m\\s*\\n+LDožja",
+   "milost Božja"
+  ],
+  [
+   "^30& mu",
+   "\nBog mu"
+  ],
+  [
+   "^.? ?koji su mu se pridružili\\.\\s*$",
+   ""
+  ],
+  [
+   "govorio svojim drugovima,\\s*\\n+Ali",
+   "govorio svojim drugovima, koji su mu se pridružili.\n\nAli"
+  ],
+  [
+   "da ja v-\\s*\\n+n\\)J navi",
+   "da javno navi"
+  ],
+  [
+   "unjihduhživevjereiduh",
+   "u njih duh žive vjere i duh"
+  ],
+  [
+   "^siro-\\s*$",
+   ""
+  ],
+  [
+   "^maštru :",
+   "siromaštvu."
+  ],
+  [
+   "^oAsiški\\.",
+   "Asiški."
+  ],
+  [
+   "^: trao, ako si\\s*$",
+   ""
+  ],
+  [
+   "smatr?a?-?\\s*\\n+Po primjeru|sreću sma-\\s*\\n+Po primjeru",
+   "sreću smatrao, ako si po primjeru"
+  ],
+  [
+   "breme nje-\\s*\\n+O veliki revnitelju duša,\\s*\\n+\\.govo",
+   "breme njegovo"
+  ],
+  [
+   "^sveti\\s*\\n+Franjo, ja sam kao",
+   "O veliki revnitelju duša, sveti Franjo, ja sam kao"
+  ],
+  [
+   "^dolje\\.\\s*$",
+   ""
+  ],
+  [
+   "kroz pu:\\s*\\n+[^\\n]{0,14}\\n+ste puteve",
+   "kroz puste puteve"
+  ],
+  [
+   "smrt pre-\\s*\\n+sječe",
+   "smrt presječe"
+  ],
+  [
+   "ti vjerna sli ko raspetoga[^~]*?\\n+dostojan",
+   "ti vjerna sliko raspetoga Spasitelja, […] si ljutim mukama dan i noć […] plačući razmišljao, po čem […] dostojan"
+  ],
+  [
+   "slomim gt“\\s*\\n+pornu",
+   "slomim upornu"
+  ],
+  [
+   "^\\s*\\.? ?(\\d)\\. ?Koga si",
+   "\\n\\1. Koga si"
+  ],
+  [
+   "^1\\. Pozdravljam",
+   "\\nI. Pozdravljam"
+  ],
+  [
+   "^(II|III)\\. Pozdravljam([^~]{0,30}?)\\s*\\n+Oče Franjo",
+   "\\n\\1. Pozdravljam\\2 Oče Franjo"
+  ],
+  [
+   "Vodi me, da\\.\\s*\\n+",
+   "Vodi me, da "
+  ],
+  [
+   "prija_\\s*\\n+telj",
+   "prijatelj"
+  ],
+  [
+   "da služim\\. Isusu",
+   "da služim Isusu"
+  ],
+  [
+   "(?<=da)\\s*\\n+— I6 —\\s*\\n+oje už",
+   "\nmoje už"
+  ],
+  [
+   "^veto kaošto",
+   "sveto kaošto"
+  ],
+  [
+   "kod dobro»\\. \\|\\s*\\n+ga Oca",
+   "kod dobroga Oca"
+  ],
+  [
+   "budemo DO-\\s*\\n+put",
+   "budemo poput"
+  ],
+  [
+   "sa siro_\\s*\\n+mahom",
+   "sa siromahom"
+  ],
+  [
+   "odlučio tebe\\s*\\n+Ni\\s*\\n+nas",
+   "odlučio tebe nas"
+  ],
+  [
+   "^[^\\w\\n]*(?:[—=_>«<'“~\\- ]+ ?[\\dA-Za-z&>“ .]{0,6}[—=_o-]*|[a-zA-Z. X]{1,3}|\\d{1,3}|.{0,6}[=—_].{0,4}|- ?\\d+ ?-)\\s*$",
+   ""
+  ],
+  [
+   "^Prati žvtogi 0\\. Franje išta\\s*$",
+   "\n@@Kratki životopis svetog Franje Asiškoga\n"
+  ],
+  [
+   "^DEVETNICA\\s*\\n+NA ČAST SV\\. GCA FRANJE\\.\\*\\)\\s*$",
+   "\n@@Devetnica na čast svetog Oca Franje\n"
+  ],
+  [
+   "^ZAKLJUČAK DEVETNICE,\\s*$",
+   "\n##Zaključak devetnice\n"
+  ],
+  [
+   "^LITANIJE SV\\. OCA FRANJE\\.\\s*$",
+   "\n@@DROP\n"
+  ],
+  [
+   "^Sloan got rana 59\\. Oe Fraj\\s*$",
+   "\n@@Štovanje pet rana svetog Oca Franje\n"
+  ],
+  [
+   "^Svi\\s*\\n+viernici, koji obavliaju[^~]*?1885\\.\\)\\s*$",
+   ""
+  ],
+  [
+   "^I\\. Rani desne ruke\\.\\s*$",
+   "\n##Rani desne ruke\n"
+  ],
+  [
+   "^[lI]I\\. Rani lijeve ruke\\.\\s*$",
+   "\n##Rani lijeve ruke\n"
+  ],
+  [
+   "^HI\\. Rani desne noge\\.\\s*$",
+   "\n##Rani desne noge\n"
+  ],
+  [
+   "^IV\\. Rani lijeve noge\\.\\s*$",
+   "\n##Rani lijeve noge\n"
+  ],
+  [
+   "^V\\. Rani sv\\. rebra\\.\\s*$",
+   "\n##Rani svetog rebra\n"
+  ],
+  [
+   "^obralska ili Franjevačka krunica\\.\\s*$",
+   "\n@@Serafska ili franjevačka krunica\n"
+  ],
+  [
+   "^T?I\\. način molenja:\\s*$",
+   "\n##I. način molenja\n"
+  ],
+  [
+   "^TI\\. način molenja\\.\\s*$",
+   "\n##II. način molenja\n"
+  ],
+  [
+   "^Kan ole 1\\. Oe Franj\\s*$",
+   "\n@@Razne molitve svetog Oca Franje\n"
+  ],
+  [
+   "^Za nasljedovanje u krijepostima\\s*\\n+sv\\. Franje\\.\\s*$",
+   "\n##Za nasljedovanje u krijepostima svetog Franje\n"
+  ],
+  [
+   "^Za krijepost blagosti i ljubežljivosti\\s*$",
+   "\n##Za krijepost blagosti i ljubežljivosti\n"
+  ],
+  [
+   "^Za ljubav prema siromasima\\. -\\s*$",
+   "\n##Za ljubav prema siromasima\n"
+  ],
+  [
+   "^Za pomet u napastima\\.\\s*$",
+   "\n##Za pomoć u napastima\n"
+  ],
+  [
+   "^Za milost svete radosti\\.\\s*$",
+   "\n##Za milost svete radosti\n"
+  ],
+  [
+   "^Za krijepost čistoće srca\\.\\s*$",
+   "\n##Za krijepost čistoće srca\n"
+  ],
+  [
+   "^Za spas duša\\.:\\s*$",
+   "\n##Za spas duša\n"
+  ],
+  [
+   "^Za odanost u volju Božju\\.\\s*$",
+   "\n##Za odanost u volju Božju\n"
+  ],
+  [
+   "^Za duh siromaštva\\.\\s*$",
+   "\n##Za duh siromaštva\n"
+  ],
+  [
+   "^Za blaženu smrt\\.\\s*$",
+   "\n##Za blaženu smrt\n"
+  ],
+  [
+   "^SVAGDANJI POZDRAV\\s*\\n+SV\\. OCU FRANJI\\.\\s*$",
+   "\n@@Svagdanji pozdrav svetom Ocu Franji\n"
+  ],
+  [
+   "^PJESME U ČAST SV\\. OCU FRANJI\\s*$",
+   "\n@@KRAJ\n"
+  ],
+  [
+   "^(?:iriput|Triput) Oče naš,[^~]{0,50}?(?:Oc|ara|Slava)[^~]{0,60}?(?:prvi|Prvi|prvi:|kao prvi)[^\\n]{0,3}\\s*\\n*\\s*(?:dan\\.)?\\s*$",
+   "\nTriput Oče naš, Zdravo Marijo i Slava Ocu; zatim molitva kao prvi dan.\n"
+  ],
+  [
+   "^Slava Ocu; zatim molitva kao prvi\\s*\\n+dan\\.\\s*$",
+   "\nTriput Oče naš, Zdravo Marijo i Slava Ocu; zatim molitva kao prvi dan.\n"
+  ],
+  [
+   "^(Triput Oče naš, Zdrave Marijo i)\\s*\\n+Slava Ocu\\. '\\s*$",
+   "\nTriput Oče naš, Zdravo Marijo i Slava Ocu.\n"
+  ],
+  [
+   "^(Oče naš, Zdravo Marijo\\.)\\s*$",
+   "\\n\\1\\n"
+  ],
+  [
+   "^(TI|X II)\\.\\s*$",
+   ""
+  ],
+  [
+   "^V\\. Znamonovao si[^\\n]*\\n+slugu svojega\\.[^\\n]*\\n+R\\. Znamenjima spasenja našega,\\s*$",
+   "\nV. Znamenovao si, Gospodine, Franju slugu svojega.\n\nR. Znamenjima spasenja našega.\n"
+  ],
+  [
+   "^\\*\\) Počinje 25\\. rujna[^\\n]*\\n+blagdan sv\\. Oca[^\\n]*$",
+   ""
+  ],
+  [
+   "^mladosti \\.svoje",
+   "mladosti svoje"
+  ],
+  [
+   "^(\\d)\\. (Koga si)",
+   "\\n\\1. \\2"
+  ],
+  [
+   "^- (Koji je tebe)",
+   "\\n7. \\1"
+  ],
+  [
+   "^[(. :*]*(I|II|11|HIL|IV|V|VI|VII)\\. U (prvom|drugom|trećemu|četvrtom|petom|šestom|sedmom) ",
+   "\\n\\1. U \\2 "
+  ],
+  [
+   "^PRVI DAN\\.\\s*$",
+   "\n##Prvi dan\n"
+  ],
+  [
+   "^DRUGI DAN\\.\\s*$",
+   "\n##Drugi dan\n"
+  ],
+  [
+   "^jE ape PRE JENI I\\.\\s*$",
+   "\n##Peti dan\n"
+  ],
+  [
+   "^TREĆI DAN\\.\\s*$",
+   "\n##Treći dan\n"
+  ],
+  [
+   "^ČETVRTI DAN\\.\\s*$",
+   "\n##Četvrti dan\n"
+  ],
+  [
+   "^PETI DAN\\.\\s*$",
+   "\n##Peti dan\n"
+  ],
+  [
+   "^ŠESTI DAN\\.\\s*$",
+   "\n##Šesti dan\n"
+  ],
+  [
+   "^SEDMI DAN\\.\\s*$",
+   "\n##Sedmi dan\n"
+  ],
+  [
+   "^OSMI DAN\\.\\s*$",
+   "\n##Osmi dan\n"
+  ],
+  [
+   "^DEVETI DAN\\.\\s*$",
+   "\n##Deveti dan\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ],
+  [
+   2,
+   "^##"
+  ]
+ ],
+ "titled": false,
+ "skip": "(?i)^(@@)?drop$",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "vjerna sli ko raspetoga Spasitelja, dora si ljutim mukama dan i noć x co plačući razmišljao\\. po čem ea dostojan",
+   "vjerna sliko raspetoga Spasitelja, […] si ljutim mukama dan i noć […] plačući razmišljao, po čem […] dostojan"
+  ],
+  [
+   "kao sv\\. Franjo$",
+   "kao sv. Franjo Asiški."
+  ],
+  [
+   "^Asiški\\.$",
+   ""
+  ],
+  [
+   "nadem utjehu",
+   "nađem utjehu"
+  ],
+  [
+   "pun, milosti",
+   "pun milosti"
+  ],
+  [
+   "kraljicem neba",
+   "kraljicom neba"
+  ],
+  [
+   "najmanji sinovi:$",
+   "najmanji sinovi: OO. Kapucini."
+  ],
+  [
+   "^OO\\. Kapucini\\.?$",
+   ""
+  ],
+  [
+   "^[12]?[^\\w]*(\\d)\\. Koga",
+   "\\1. Koga"
+  ],
+  [
+   "srce i ia|se i ia",
+   "se i ja"
+  ],
+  [
+   "ljudima\\. x$",
+   "ljudima."
+  ],
+  [
+   "bijednicima\\.:$",
+   "bijednicima."
+  ],
+  [
+   "Mariji\\.:$",
+   "Mariji."
+  ],
+  [
+   "naša!;$",
+   "naša!"
+  ],
+  [
+   "pogibli\\. A$",
+   "pogibli."
+  ],
+  [
+   "Učini\\. da",
+   "Učini, da"
+  ],
+  [
+   "Za onu ljub",
+   "Za onu ljub"
+  ],
+  [
+   "^s Rodio",
+   "Rodio"
+  ],
+  [
+   "gudina\\. uze",
+   "godina, uze"
+  ],
+  [
+   "n trgovini",
+   "u trgovini"
+  ],
+  [
+   "ozbiljnost\\. i$",
+   "ozbiljnost."
+  ],
+  [
+   "ljubavkubogima",
+   "ljubav k ubogima"
+  ],
+  [
+   "Gvelfa\\. i",
+   "Gvelfa i"
+  ],
+  [
+   "koliko\\. ima",
+   "koliko ima"
+  ],
+  [
+   "nepravde i, zl",
+   "nepravde i zl"
+  ],
+  [
+   "\\(svega",
+   "svega"
+  ],
+  [
+   "i- odl",
+   "i odl"
+  ],
+  [
+   "mudrosti« — A",
+   "mudrosti.« — A"
+  ],
+  [
+   "Kristovo\\.:",
+   "Kristovo."
+  ],
+  [
+   "Isusova!\\. Ml",
+   "Isusova! Ml"
+  ],
+  [
+   "trsućama",
+   "tisućama"
+  ],
+  [
+   "života\\.:",
+   "života."
+  ],
+  [
+   "evanđeoski\\. koj",
+   "evanđeoski, koj"
+  ],
+  [
+   "uboški$",
+   "uboški živjeti."
+  ],
+  [
+   "^Živjeti\\. ",
+   ""
+  ],
+  [
+   "držali“su",
+   "držali su"
+  ],
+  [
+   "svoga oće",
+   "svoga oca"
+  ],
+  [
+   "nmadođe",
+   "nadođe"
+  ],
+  [
+   "Oče nač",
+   "Oče naš"
+  ],
+  [
+   "nolažem",
+   "polažem"
+  ],
+  [
+   "svega\\. node",
+   "svega, pođe"
+  ],
+  [
+   "gubaveć\\. koji",
+   "gubavce, koji"
+  ],
+  [
+   "da ze",
+   "da se"
+  ],
+  [
+   "samoga\\. sebe",
+   "samoga sebe"
+  ],
+  [
+   "milosti A sv",
+   "milosti. A sv"
+  ],
+  [
+   "doba-svoga",
+   "doba svoga"
+  ],
+  [
+   "onima\\. koji",
+   "onima, koji"
+  ],
+  [
+   "treba\\. da",
+   "treba da"
+  ],
+  [
+   "pokrarenom",
+   "pokvarenom"
+  ],
+  [
+   "evandeosk",
+   "evanđeosk"
+  ],
+  [
+   "drugovima, Ali",
+   "drugovima. Ali"
+  ],
+  [
+   "nastojte njih",
+   "nastojao njih"
+  ],
+  [
+   "^Itako",
+   "I tako"
+  ],
+  [
+   "jes bra",
+   "je s bra"
+  ],
+  [
+   "svijet\\. a",
+   "svijet, a"
+  ],
+  [
+   "ga ja svijet",
+   "ga je svijet"
+  ],
+  [
+   "gemilo",
+   "nemilo"
+  ],
+  [
+   "puka\\. a",
+   "puka, a"
+  ],
+  [
+   "Asedli",
+   "[…]"
+  ],
+  [
+   "sroje",
+   "svoje"
+  ],
+  [
+   "apostolskog: ",
+   "apostolskog "
+  ],
+  [
+   "svojom\\. kako",
+   "svojom, kako"
+  ],
+  [
+   "svoga\\. pros",
+   "svoga pros"
+  ],
+  [
+   "ovdje X ",
+   "ovdje "
+  ],
+  [
+   "ljubavkopri rodi, koja ea",
+   "ljubav k prirodi, koja ga"
+  ],
+  [
+   "bezazlenomo",
+   "bezazlenomu"
+  ],
+  [
+   "dostojan\\. u",
+   "dostojan u"
+  ],
+  [
+   "Požansk",
+   "Božansk"
+  ],
+  [
+   "tijelu\\. pošto",
+   "tijelu, pošto"
+  ],
+  [
+   "djela\\. što",
+   "djela, što"
+  ],
+  [
+   "tai muž\\. pun",
+   "taj muž, pun"
+  ],
+  [
+   "Tiječi::",
+   "riječi:"
+  ],
+  [
+   "»Prosim\\. mol",
+   "»Prosim, mol"
+  ],
+  [
+   "tome\\. da znam$",
+   "tome, da znam Isusa i to raspetoga!«"
+  ],
+  [
+   "tome\\. da znam",
+   "tome, da znam"
+  ],
+  [
+   "^Isusa i to raspetoga!«.*",
+   ""
+  ],
+  [
+   "prezrena\\. raz",
+   "prezrena, raz"
+  ],
+  [
+   "svijetu! njeg",
+   "svijetu i njeg"
+  ],
+  [
+   "taštinama\\. 5",
+   "taštinama."
+  ],
+  [
+   "žudio\\.:",
+   "žudio."
+  ],
+  [
+   "\\+4\\. list",
+   "4. list"
+  ],
+  [
+   "zemlja posip",
+   "zemlju posip"
+  ],
+  [
+   "obvezama:,",
+   "obvezama:"
+  ],
+  [
+   "i — siro",
+   "i siro"
+  ],
+  [
+   "prsstati do konca\\.",
+   "prestati do konca"
+  ],
+  [
+   "«djelima",
+   "djelima"
+  ],
+  [
+   "prema\\. Bogu",
+   "prema Bogu"
+  ],
+  [
+   "neprolazna\\. slava",
+   "neprolazna, slava"
+  ],
+  [
+   "^Nema\\. sv",
+   "Nema sv"
+  ],
+  [
+   "sirooAsiški",
+   "Asiški"
+  ],
+  [
+   "Prema njemu",
+   "prema njemu"
+  ],
+  [
+   "^(.*blažene smrti\\. )Sr\\.",
+   "\\1Sv."
+  ],
+  [
+   "njemu\\. nast",
+   "njemu, nast"
+  ],
+  [
+   "evo\\. ti, hrvatski narode\\. opet",
+   "evo ti, hrvatski narode, opet"
+  ],
+  [
+   "ksv\\. Ocu-Franji, Nj",
+   "k sv. Ocu Franji, nj"
+  ],
+  [
+   "uzljuhiš",
+   "uzljubiš"
+  ],
+  [
+   "^\\[0\\] ",
+   "O "
+  ],
+  [
+   "^0 sveti",
+   "O sveti"
+  ],
+  [
+   "ljubav\\.$",
+   "ljubav Božju što od tebe zaprosio, nikad ništa nijesi uskratio; i koji si još često plakao, što ljudi vruće Boga ne ljube; ti gorući Serafine, koji si od vruće ljubavi k Bogu pet svetih rana na svome tijelu zaslužio; budi, molim te, moj zaštitnik i zagovornik kod dragoga Boga. Pomozi me u svijem mojim potrebama i isprosi duši mojoj oganj božanstvene ljubavi, da po dužnosti svojoj Boga nadasve štujem i cijenim, ter ga na ovom i na drugom svijetu žarko ljubim. Amen."
+  ],
+  [
+   "^Božju šio.*",
+   ""
+  ],
+  [
+   "Amen\\. (X|ik\\.)$",
+   "Amen."
+  ],
+  [
+   "na Bog: gl",
+   "na Boga gl"
+  ],
+  [
+   "samome ge",
+   "samome se"
+  ],
+  [
+   "^dan\\.$",
+   ""
+  ],
+  [
+   "u Prostoj",
+   "u prostoj"
+  ],
+  [
+   "promijenio o oskud",
+   "promijenio, o oskud"
+  ],
+  [
+   "Marije\\. Majke",
+   "Marije, Majke"
+  ],
+  [
+   "\\bPO\\b",
+   "po"
+  ],
+  [
+   "milost\\. da",
+   "milost, da"
+  ],
+  [
+   "siromaštva obilje",
+   "siromaštva, obilje"
+  ],
+  [
+   "raj: sku",
+   "rajsku"
+  ],
+  [
+   "pokoravam, Budi",
+   "pokoravam. Budi"
+  ],
+  [
+   "moiim",
+   "mojim"
+  ],
+  [
+   "da se so ma",
+   "da se […]"
+  ],
+  [
+   "medu trnjem",
+   "među trnjem"
+  ],
+  [
+   "da rau",
+   "da mu"
+  ],
+  [
+   "^Holi",
+   "Moli"
+  ],
+  [
+   "si sele",
+   "si sebe"
+  ],
+  [
+   "poniznosti\\. kojom",
+   "poniznosti, kojom"
+  ],
+  [
+   "dovanem",
+   "dopanem"
+  ],
+  [
+   "ljubav Prama",
+   "ljubav prama"
+  ],
+  [
+   "otkupljenje Pro",
+   "otkupljenje pro"
+  ],
+  [
+   "šiniti",
+   "činiti"
+  ],
+  [
+   "te,! meni",
+   "te, i meni"
+  ],
+  [
+   "nesgebične",
+   "nesebične"
+  ],
+  [
+   "narešena",
+   "narešena"
+  ],
+  [
+   "žjubavi",
+   "ljubavi"
+  ],
+  [
+   "Amen,$",
+   "Amen."
+  ],
+  [
+   "ncsiš",
+   "nosiš"
+  ],
+  [
+   "raspelom Spas",
+   "raspetom Spas"
+  ],
+  [
+   "toj: jun",
+   "toj jun"
+  ],
+  [
+   "svem ranama",
+   "svetim ranama"
+  ],
+  [
+   "krjepost Pripr",
+   "krjepost pripr"
+  ],
+  [
+   "djetešća Letle",
+   "djetešca Betle"
+  ],
+  [
+   "dietinja",
+   "djetinja"
+  ],
+  [
+   "nedorasloga\\. dj",
+   "nedorasloga dj"
+  ],
+  [
+   "povjeravao\\. rav",
+   "povjeravao rav"
+  ],
+  [
+   "te gebe",
+   "te sebe"
+  ],
+  [
+   "djetinjom Prost",
+   "djetinjom prost"
+  ],
+  [
+   "u Svemu",
+   "u svemu"
+  ],
+  [
+   "čeznuo\\. da",
+   "čeznuo, da"
+  ],
+  [
+   "raši- Tiš",
+   "raširiš"
+  ],
+  [
+   "evjetal:",
+   "cvjetak"
+  ],
+  [
+   "čuvam s2",
+   "čuvam se"
+  ],
+  [
+   "ovom» sv",
+   "ovom sv"
+  ],
+  [
+   "kao Prvi dan$",
+   "kao prvi dan."
+  ],
+  [
+   "Kriste\\. Spas",
+   "Kriste, Spas"
+  ],
+  [
+   "prevel iku",
+   "preveliku"
+  ],
+  [
+   "ranama: oč",
+   "ranama oč"
+  ],
+  [
+   "krepostina",
+   "krepostima"
+  ],
+  [
+   "svetoga Pranje",
+   "svetoga Franje"
+  ],
+  [
+   "vrhovnom» glavaru\\.",
+   "vrhovnomu glavaru"
+  ],
+  [
+   "blaženstvo, Amen",
+   "blaženstvo. Amen"
+  ],
+  [
+   "ruina",
+   "rujna"
+  ],
+  [
+   "nedielia",
+   "nedjelja"
+  ],
+  [
+   " ?— Svi viernici, koji.*$",
+   ""
+  ],
+  [
+   "nesreća\\. ni",
+   "nesreća, ni"
+  ],
+  [
+   "PO svetoj",
+   "po svetoj"
+  ],
+  [
+   "ljubila\\., P",
+   "ljubila. P"
+  ],
+  [
+   "srcu; kada",
+   "srcu, kada"
+  ],
+  [
+   "\\bBL Dj\\.|\\bBI\\. Dj\\.",
+   "Bl. Dj."
+  ],
+  [
+   "od %\\. Oče naša",
+   "od 7 Oče naša"
+  ],
+  [
+   "radost\\. koj",
+   "radost, koj"
+  ],
+  [
+   "^11\\. U",
+   "II. U"
+  ],
+  [
+   "^HIL U",
+   "III. U"
+  ],
+  [
+   "^“VI",
+   "VI"
+  ],
+  [
+   "Ocu\\.:$",
+   "Ocu."
+  ],
+  [
+   "Flizabeti",
+   "Elizabeti"
+  ],
+  [
+   "napuniloprečisto",
+   "napunilo prečisto"
+  ],
+  [
+   "urzdržujuć",
+   "uzdržujuć"
+  ],
+  [
+   "dolaze Pokl",
+   "dolaze pokl"
+  ],
+  [
+   "kao Pravom",
+   "kao pravom"
+  ],
+  [
+   "1 Oče\\. 10",
+   "1 Oče naš, 10"
+  ],
+  [
+   "Marijino\\. kada",
+   "Marijino, kada"
+  ],
+  [
+   "sradošću",
+   "s radošću"
+  ],
+  [
+   "mudracima n p",
+   "mudracima na p"
+  ],
+  [
+   "(začela|našla)\\.:",
+   "\\1."
+  ],
+  [
+   "života\\. težim",
+   "života, težim"
+  ],
+  [
+   "tobom\\. o Serafski moi oče",
+   "tobom, o Serafski moj oče"
+  ],
+  [
+   "slaikoćom",
+   "slatkoćom"
+  ],
+  [
+   "nebeskoga\\. da",
+   "nebeskoga, da"
+  ],
+  [
+   "primiere",
+   "primjere"
+  ],
+  [
+   "vinograd Svoj",
+   "vinograd svoj"
+  ],
+  [
+   "dobra\\. oko",
+   "dobra, oko"
+  ],
+  [
+   "iranjev",
+   "franjev"
+  ],
+  [
+   "\\bsrc\\? moje|srce\\? moje",
+   "srce moje"
+  ],
+  [
+   "snagomni molitve",
+   "snagom molitve"
+  ],
+  [
+   "ovjenčao- v",
+   "ovjenčao v"
+  ],
+  [
+   "stobom",
+   "s tobom"
+  ],
+  [
+   "slatka li bl",
+   "slatka i bl"
+  ],
+  [
+   "svijeta\\. njeg",
+   "svijeta, njeg"
+  ],
+  [
+   "te-i štujem",
+   "te i štujem"
+  ],
+  [
+   "snjime",
+   "s njime"
+  ],
+  [
+   "te\\. da s Is",
+   "te, da s Is"
+  ],
+  [
+   "milosti Božjoj Amen",
+   "milosti Božjoj. Amen"
+  ],
+  [
+   "bijednih\\. kaošto",
+   "bijednih, kaošto"
+  ],
+  [
+   "smutiti \\(?luh",
+   "smutiti duh"
+  ],
+  [
+   "služim\\. Isusu",
+   "služim Isusu"
+  ],
+  [
+   "Franjo\\. primj",
+   "Franjo, primj"
+  ],
+  [
+   "da se polam",
+   "da se podam"
+  ],
+  [
+   "nebeskih da se",
+   "nebeskih, da se"
+  ],
+  [
+   "hotimičioga",
+   "hotimičnoga"
+  ],
+  [
+   "glaz:?u",
+   "glazbu"
+  ],
+  [
+   "u\\. nepom",
+   "u nepom"
+  ],
+  [
+   "ksebi",
+   "k sebi"
+  ],
+  [
+   "isiprosi",
+   "isprosi"
+  ],
+  [
+   "nas\\. sa sobom",
+   "nas sa sobom"
+  ],
+  [
+   "hoću\\. prij",
+   "hoću prij"
+  ],
+  [
+   "Evo \\*?o odl",
+   "Evo to odl"
+  ],
+  [
+   "svijeta\\. pa",
+   "svijeta, pa"
+  ],
+  [
+   "[“*]",
+   ""
+  ],
+  [
+   "ubosima\\.",
+   "ubosima."
+  ],
+  [
+   "sklonim|zdvojim",
+   "zdvojim"
+  ]
+ ],
+ "keep": "^(.{0,4}Koga si|s ?radošću|Oče naš|Triput|O sveti|Sveti Oče|Serafinski|Amen|O sveti|Moli sv)",
+ "rename": {
+  "@@Kratki životopis svetog Franje Asiškoga": "Kratki životopis svetog Franje Asiškoga",
+  "##Kratki životopis svetog Franje Asiškoga": "Kratki životopis svetog Franje Asiškoga",
+  "@@Devetnica na čast svetog Oca Franje": "Devetnica na čast svetog Oca Franje",
+  "##Devetnica na čast svetog Oca Franje": "Devetnica na čast svetog Oca Franje",
+  "@@Zaključak devetnice": "Zaključak devetnice",
+  "##Zaključak devetnice": "Zaključak devetnice",
+  "@@Štovanje pet rana svetog Oca Franje": "Štovanje pet rana svetog Oca Franje",
+  "##Štovanje pet rana svetog Oca Franje": "Štovanje pet rana svetog Oca Franje",
+  "@@Rani desne ruke": "Rani desne ruke",
+  "##Rani desne ruke": "Rani desne ruke",
+  "@@Rani lijeve ruke": "Rani lijeve ruke",
+  "##Rani lijeve ruke": "Rani lijeve ruke",
+  "@@Rani desne noge": "Rani desne noge",
+  "##Rani desne noge": "Rani desne noge",
+  "@@Rani lijeve noge": "Rani lijeve noge",
+  "##Rani lijeve noge": "Rani lijeve noge",
+  "@@Rani svetog rebra": "Rani svetog rebra",
+  "##Rani svetog rebra": "Rani svetog rebra",
+  "@@Serafska ili franjevačka krunica": "Serafska ili franjevačka krunica",
+  "##Serafska ili franjevačka krunica": "Serafska ili franjevačka krunica",
+  "@@I. način molenja": "I. način molenja",
+  "##I. način molenja": "I. način molenja",
+  "@@II. način molenja": "II. način molenja",
+  "##II. način molenja": "II. način molenja",
+  "@@Razne molitve svetog Oca Franje": "Razne molitve svetog Oca Franje",
+  "##Razne molitve svetog Oca Franje": "Razne molitve svetog Oca Franje",
+  "@@Za nasljedovanje u krijepostima svetog Franje": "Za nasljedovanje u krijepostima svetog Franje",
+  "##Za nasljedovanje u krijepostima svetog Franje": "Za nasljedovanje u krijepostima svetog Franje",
+  "@@Za krijepost blagosti i ljubežljivosti": "Za krijepost blagosti i ljubežljivosti",
+  "##Za krijepost blagosti i ljubežljivosti": "Za krijepost blagosti i ljubežljivosti",
+  "@@Za ljubav prema siromasima": "Za ljubav prema siromasima",
+  "##Za ljubav prema siromasima": "Za ljubav prema siromasima",
+  "@@Za pomoć u napastima": "Za pomoć u napastima",
+  "##Za pomoć u napastima": "Za pomoć u napastima",
+  "@@Za milost svete radosti": "Za milost svete radosti",
+  "##Za milost svete radosti": "Za milost svete radosti",
+  "@@Za krijepost čistoće srca": "Za krijepost čistoće srca",
+  "##Za krijepost čistoće srca": "Za krijepost čistoće srca",
+  "@@Za spas duša": "Za spas duša",
+  "##Za spas duša": "Za spas duša",
+  "@@Za odanost u volju Božju": "Za odanost u volju Božju",
+  "##Za odanost u volju Božju": "Za odanost u volju Božju",
+  "@@Za duh siromaštva": "Za duh siromaštva",
+  "##Za duh siromaštva": "Za duh siromaštva",
+  "@@Za blaženu smrt": "Za blaženu smrt",
+  "##Za blaženu smrt": "Za blaženu smrt",
+  "@@Svagdanji pozdrav svetom Ocu Franji": "Svagdanji pozdrav svetom Ocu Franji",
+  "##Svagdanji pozdrav svetom Ocu Franji": "Svagdanji pozdrav svetom Ocu Franji",
+  "@@KRAJ": "KRAJ",
+  "##KRAJ": "KRAJ",
+  "@@Prvi dan": "Prvi dan",
+  "##Prvi dan": "Prvi dan",
+  "@@Drugi dan": "Drugi dan",
+  "##Drugi dan": "Drugi dan",
+  "@@Peti dan": "Peti dan",
+  "##Peti dan": "Peti dan",
+  "@@Treći dan": "Treći dan",
+  "##Treći dan": "Treći dan",
+  "@@Četvrti dan": "Četvrti dan",
+  "##Četvrti dan": "Četvrti dan",
+  "@@Šesti dan": "Šesti dan",
+  "##Šesti dan": "Šesti dan",
+  "@@Sedmi dan": "Sedmi dan",
+  "##Sedmi dan": "Sedmi dan",
+  "@@Osmi dan": "Osmi dan",
+  "##Osmi dan": "Osmi dan",
+  "@@Deveti dan": "Deveti dan",
+  "##Deveti dan": "Deveti dan"
+ },
+ "names": [
+  "dopanem",
+  "gosped2",
+  "neprocjenivih",
+  "prebl",
+  "sedamstogodišnjicu",
+  "ugođan2",
+  "uzdržujuć",
+  "zdvojim",
+  "zvanjskih"
+ ]
+}

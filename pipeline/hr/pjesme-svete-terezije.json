@@ -1,0 +1,175 @@
+{
+ "title": "Pjesme svete Terezije od Maloga Isusa",
+ "author": "Sv. Terezija od Maloga Isusa",
+ "dates": "1873. – 1897.",
+ "about": "Karmelićanka u Lisieuxu. Pjesme iz knjige „Život svete Terezije od Maloga Isusa“ (1935.); njezin je životopis u ovoj knjižnici pod naslovom „Povijest jedne duše“. Naslov jedne pjesme na snimci je nečitljiv, pa je nazvana po prvom stihu",
+ "translator": "Milan Pavelić D. I. (u ovoj knjizi nije naveden; imenuje ga izdanje iz 1925., koje ima isti prijevod, na nekoliko mjesta drukčiji)",
+ "edition": "Zagreb, Naklada »Glasnika Srca Isusova«, 1935. (dio knjige „Život svete Terezije od Maloga Isusa“)",
+ "written": "do 1897.",
+ "shelf": "saints",
+ "order": 60,
+ "ia": "sveta_terezija_od_maloga_isusa_1935",
+ "file": 0,
+ "evidence": "SVETA TEREZIJA OD MALOGA ISUSA. ŽIVOT SVETE TEREZIJE OD MALOGA ISUSA NAPISALA ONA SAMA S DODATKOM »Iz neba ću činiti dobro na zemlji.« NAKLADA »GLASNIKA SRCA ISUSOVA«, ZAGREB 1935. — S dopuštenjem Nadb. duhovnog stola u Zagrebu 31. X. 1934. br. 7.296. i Starješinstva Družbe Isusove u Zagrebu 30. X. 1934. br. 192. Autorizovani prijevod. — „Pjesme Sv. Terezije od Maloga Isusa“, str. 266–296.",
+ "rights": "Sv. Terezija † 1897. Tiskano 1935.; prijevod je isti kao u „Povijesti jedne duše“ iz 1925., gdje je kao prevoditelj naveden Milan Pavelić D. I. (1878. – 1939.). Slučaj: tiskano do 1945., pisac i prevoditelj umrli prije 1946.",
+ "text": [
+  [
+   "^ŠTO\\ SAM\\ LJUBILA\\.$[\\s\\S]*?(?=^\\W*SAMO OVAJ DAN\\.)",
+   "\n@@Što sam ljubila\n\nO draga dobi prvih dana ⏎ Iz duše sve blagosivana! ⏎ Bog ljubavlju me ovi sa svih strana, ⏎ Da ne slomi mi ovaj svijet ⏎ Čistoće cvijet.\n\nI ako jošte vrlo mala, ⏎ Ja svu sam sebe Bogu dala, ⏎ I odluka je moga srca pala, ⏎ Da Kristu služim, da se s Njim ⏎ Ja zaručim.\n\nJa ljubljah žitna polja, ravni ⏎ I brijeg u dalji modro-tavni ⏎ Od sreće jedva disah u dan davni ⏎ Sa sestricama slažuć cvijet ⏎ U rukovet.\n\nJa ljubljah bijele tratinčice ⏎ I šetnje blage nedjeljice ⏎ Sa zelen grane pjesmu lake ptice ⏎ I modrog neba blagi taj ⏎ Vjekovit sjaj.\n\nJa ljubljah zvona tajne glase, ⏎ Kad crkva s dalji glasala se, ⏎ I slušah rada u večernje čase, ⏎ Gdje diše s polja širokih ⏎ Lahorak tih.\n\nJa ljubljah smiješak majke svoje; ⏎ Njen pogled dubok zborio je: ⏎ »Nebesko milje mene zanijelo je, ⏎ Ja idem k strani vječitoj, ⏎ Gdje Bog je moj!«\n\nJa ljubljah cjelov oca svoga ⏎ Vrh vidikovca sunčanoga ⏎ I dragah kosu starca premiloga ⏎ Svu bijelu ko s najbjelijeg ⏎ Vrhunca snijeg.\n\nO uspomeno dana starih, ⏎ Tolike ti mi nosiš stvari... ⏎ I miris ruža i večernje čari, ⏎ I Buissonets sav razdragan ⏎ U ljetni dan.\n\nO kako ljubljah nježnog Boga, ⏎ Što dođe zorom žića moga ⏎ U bijelom liku Kruha hostijskoga! ⏎ Sve srce ja mu rastvorih ⏎ I sreću pih.\n\nJa Tebe ljubim, Janje bijelo, ⏎ I dosta mi je Tvoje Tijelo! ⏎ Sve imam u njem: zemlju, nebo cijelo; ⏎ Ti najdraži si meni cvijet, ⏎ Moj Kralju svet!\n"
+  ],
+  [
+   "^SAMO\\ OVAJ\\ DAN\\.$[\\s\\S]*?(?=^\\W*LJILJAN MEĐU TRNJEM\\.)",
+   "\n@@Samo ovaj dan\n\nSve mi žiće traje tekar uru koju, ⏎ Sve je ono puki časak nestalan. ⏎ Bože moj, za ljubav ja imadem Tvoju ⏎ Samo ovaj dan!\n\nLjubim Te, o Spase! K Tebi duša hlepi... ⏎ Časom tek podupri Ti me ljubezan; ⏎ Vladaj u mom srcu, duh mi smiješkom krijepi ⏎ Samo ovaj dan.\n\nNek budućnost gleda mrkom svojom zjenom, ⏎ Molit — ne, ne mogu ja za sjutradan... ⏎ Nevinu me čuvaj, krij me svojom sjenom ⏎ Samo ovaj dan.\n\nKad na sjutra mislim, srce mi se boji, ⏎ Na dušu mi pada oblak žalostan, ⏎ A ja rad bih, Bože, da me muči, znoji ⏎ Samo ovaj dan.\n\nSkoro ću Te vidjet na vječitom žalu, ⏎ Krmilaru višnji, vođu neprestan, ⏎ Mirno ravnaj čun mi po olujnom valu ⏎ Samo ovaj dan.\n\nGospode, o licem svojim me zakloni ⏎ I tašt svjetski šum će šumit utaman, ⏎ Daj mi ljubav svoju, milost mi nakloni ⏎ Samo ovaj dan.\n\nKraj Tvog divnog Srca svijeta za me nesta, ⏎ Dušmanin mi više nije strahotan. ⏎ Isuse, o daj mi u Svom Srcu mjesta ⏎ Samo ovaj dan.\n\nRajski živi Kruše, gozbo Božjeg Tijela, ⏎ Skrovit, dirljiv čaru, ljubavlju nam dan! ⏎ U srce mi dođi, o Hostijo bijela ⏎ Samo ovaj dan!\n\nLozicu sa sobom, Trse sveti, združi, ⏎ Pa ću slaba donijet rod Ti željkovan, ⏎ Ruka će mi moć da zlatni grozd Ti pruži ⏎ Već i ovaj dan.\n\nOvaj grozd je ljubav, zrna su mu duše, ⏎ U dan dozret mora on, da bude bran... ⏎ Apostolskog plama daj mi, sveti Kruše, ⏎ Samo ovaj dan.\n\nDjevice bez ljage! Zvijezdo, što sjaš Kristom, ⏎ I po kojoj On je meni darovan! ⏎ Sakrij mene, Majko, koprenom ti čistom ⏎ Samo ovaj dan.\n\nAnđele moj, ti me čuvaj i zakrili, ⏎ Neka tobom bude put mi obasjan; ⏎ Vodi me, pomaži, prijatelju mili, ⏎ Samo ovaj dan.\n\nIsusa bih rado gledala bez vela, ⏎ Ipak već na zemlji uza nj mi je stan... ⏎ Ljubezno mu Lice krit će Tajna bijela ⏎ Samo ovaj dan.\n\nDoskora ću letjet, Njega proslavljat ću ⏎ U dan, komu nije zapad sunca znan; ⏎ Uz anđelske gusle pjevat tada ja ću ⏎ Vječni Ovaj Dan!\n"
+  ],
+  [
+   "^LJILJAN\\ MEĐU\\ TRNJEM\\.$[\\s\\S]*?(?=^\\W*BOŽANSKA ROSA\\.)",
+   "\n@@Ljiljan među trnjem\n\nSvemogući Bože, od djetinjstva svoga ⏎ Ljubavi Ti djelom ja se mogu zvati, ⏎ Sad bih htjela, Višnji, srca zahvalnoga ⏎ Za tu ljubav Tvoju uzdarje Ti dati,\n\nMoj Isuse mili, čudesne visine! ⏎ Ja, maleno ništa — što učinih za Te? ⏎ I evo me ovdje sred bijele družine ⏎ Djevica Ti dvorskih, što Te svuda prate...\n\nA sazdana ja sam od slaboće same, ⏎ Ti, moj Bože, znadeš, da sam bez vrlina, ⏎ Al Ti i to znadeš, da Ti sve si za me, ⏎ Moj Isuse, da si moja sva milina.\n\nTek mi mladim srcem vatra zasjala se, ⏎ Što je ljubav zovu, već zatraži Ti je; ⏎ Ti tek meni mogo omiljet si, Spase, ⏎ Jer ljubavi žeđah, kojoj kraja nije.\n\nKo janješce skakah vani, sama svoja, ⏎ Ni ne sluteć da bih mogla nać se s vukom, ⏎ Al Ti, Majko Božja, Pastirice moja, ⏎ Štitila si mene nevidljivom rukom.\n\nJoš dok igrah pokraj bezdane dubljine, ⏎ Ti upozna mene sa Karmelom svetim, ⏎ Dokučih već tada ozbiljne miline, ⏎ Što ih ljubit imah, da u nebo letim.\n\nGospode, Ti ljubiš nebesku bjelinu ⏎ Štono plavim svodom s anđela se blista, ⏎ Ali ljubiš i lijer, što se s blata vinu, ⏎ I što ljubavlju ga Ti očuva čista.\n\nSretan li je anđel, štono krilat sjaje, ⏎ I uza Te, Bože, sav se bijel veseli, ⏎ Al i moje ruho poput njegova je: ⏎ Na meni se moje djevičanstvo bijeli!\n"
+  ],
+  [
+   "^BOŽANSKA\\ ROSA\\.$[\\s\\S]*?(?=^\\W*ŽELJE PRED SVETOHRANIŠTEM\\.)",
+   "\n@@Božanska rosa\n\nMoj Isuse, na grudima Majke ⏎ Od ljubavi sjajiš mi se cio, ⏎ Udostoj se otkriti mi tajnu, ⏎ Rad koje si nebo ostavio,\n\nO daj meni sklonit se pod veo, ⏎ Što pogledu Tvoje skriva lice, ⏎ S Tobom duh mi rajske kuša slasti ⏎ Već unaprijed, zvijezdo jutarnjice!\n\nKada jutrom na istoku tamo ⏎ Zlatno sunce prvim žarom sine, ⏎ Tada cvijet, što istom napukao, ⏎ Očekuje balsam sa visine.\n\nBiser, što se ranim jutrom iskri, ⏎ Sav tajinstven i sav svjež onako, ⏎ Stabljičicu sokom žića puni ⏎ I cvijet nježni otvara polako.\n\nTi, Isuse, cvijet si napukao, ⏎ Ja Te motrim, gdje se prvom budiš. ⏎ Ti, Isuse, ruža čarobna si, ⏎ Svjež pupoljak, što se nježno rudiš.\n\nČiste ruke Tvoje mile Majke ⏎ Zipka su Ti i prijestolje meko, ⏎ Suncem su Ti grudi Marijine, ⏎ Rosom Tvojom — djevičansko mlijeko!\n\nDrago moje, o moj Brate mali, ⏎ Sva budućnost s oka Ti se čita, ⏎ Skoro Ti ćeš ostaviti Majku, ⏎ Već k trpljenju ljubav Tvoja hita.\n\nAl na križu, razvit Cvijete, s Tebe ⏎ Teče miris, što i jutrom teko, ⏎ Prepoznajem: Majčino biserje: ⏎ Krv je Tvoja djevičansko mlijeko.\n\nTa je rosa u svetištu našem, ⏎ Žedan nje je i anđeo bijeli, ⏎ Što molitvu uzvišenu zboreć ⏎ Ko Krstitelj: »Evo Janje« veli.\n\nDa, to, Riječ je, što Hostijom  posta, ⏎ Svećenik i divno Janje neko! ⏎ Sin je Božji Sin Marije Majke ⏎ Kruh anđelski djevičansko mlijeko!\n\nSlava Božja, čista ljubav, sreća ⏎ Serafinu nebesko su jelo, ⏎ A ja — dijete — u Hostiji vidim ⏎ Samo boju, samo mlijeko bijelo.\n\nAli mlijeko i jest, gle, za dijete, ⏎ Srca Božjeg žar ide daleko... ⏎ O ljubavi, neshvatljiva moći — ⏎ Hostija je djevičansko mlijeko!\n"
+  ],
+  [
+   "^ŽELJE\\ PRED\\ SVETOHRANIŠTEM\\.$[\\s\\S]*?(?=^\\W*KANTIK SVETOMU LICU\\.)",
+   "\n@@Želje pred svetohraništem\n\nMali ključu, zavidim ti, ⏎ Ti dan na dan otvaraš ⏎ Zatvor svetog Sakramenta, ⏎ Gdje stanuje Gospod naš.\n\nAl gle čuda, i ja mogu ⏎ Vjerom srca djetinjskog ⏎ Otvoriti sveti stanak, ⏎ Sakrit se uz Kralja svog.\n\nBlizu njega ja bih htjela ⏎ Boraviti ginuć tu, ⏎ Tu tajneno vazda svijetlit ⏎ Nalik na luč vječitu.\n\nSrećo moja! Gle, ja gorim, ⏎ I ja mogu svaki dan ⏎ Sticat duše, žeć u njima ⏎ Plam Isusov neprestan.\n\nSvake zore, žrtven kame, ⏎ Zavidim ti dušom svom, ⏎ Kao nekad u štalici ⏎ Bog se rađa nad tobom.\n\nČuj mi molbu Spasitelju, ⏎ Dušu moju pohađaj, ⏎ Ona nije hladni kamen, ⏎ Već tvog Srca uzdisaj.\n\nPlatno, na kom leži Isus, ⏎ Koliko ti zaviđam! ⏎ Ko u bijelim povojima ⏎ Na tebi Ga promatram.\n\nPlatno bijelo, Majko Djevo, ⏎ Od mog srca stvori ti ⏎ Za hostiju, u kojoj se ⏎ Tvoje slatko Janje skri.\n\nTanjuriću svet, o sreće, ⏎ Spas na tebi počiva! ⏎ O da višnjeg pohoda mu ⏎ Dostojna bih bila ja...\n\nI gle želju ispunja mi ⏎ U progonstvu milostiv: ⏎ Pohađa me i ja bivam ⏎ Ostenzorij njegov živ.\n\nJa bih htjela biti kalež ⏎ Krvlju Božjom umivan, ⏎ Al kod Žrtve Krv tu mogu ⏎ Sabirati svaki dan.\n\nDuša moja Isusu je ⏎ Draža nego zlatni sud, ⏎ Golgotom je oltar, na kom ⏎ Krvari mu za me grud.\n\nSpase, višnji vinograde, ⏎ Moj božanski Kralju svet, ⏎ Ja sam grozdom, koji za Te ⏎ Mora biti izažet.\n\nKad me patnja stisne, tad ćeš ⏎ Ljubavi mi vidjet plam, ⏎ Ja užitka drugog ne ću, ⏎ Već da za te pregaram.\n\nSrećo moja! Izbrana sam ⏎ Među čistom pšenicom, ⏎ Što za Krista život gubi, ⏎ Oj veselja duhu mom!\n\nNevjesta sam Tvoja, Dragi, ⏎ U mom srcu živi, sjaj, ⏎ Zanio si svu me, dođi, ⏎ U Sebe me pretvaraj!\n"
+  ],
+  [
+   "^KANTIK\\ SVETOMU\\ LICU\\.$[\\s\\S]*?(?=^\\W*ISUS JEDINI\\.)",
+   "\n@@Kantik svetomu Licu\n\nNeiskazan Ti lik je, Spase, ⏎ Za mene zvijezdom vodiljom; ⏎ Ti znaš, da meni tu na zemlji ⏎ Nebesa su u licu Tvom.\n\nMilinu kriju Tvoje oči, ⏎ A svete suze krase njih, ⏎ I kroz plač sav mi ja se smiješim, ⏎ Dok motrim Te sred boli tih.\n\nTo Lice carstvo srca mog je, ⏎ Jedincati mi zavičaj, ⏎ I livada mi cvjetna to je ⏎ I svagdanji mi sunca sjaj.\n\nTo dragi mi je lijer u dolu, ⏎ To mirisa tajnenog vir, ⏎ Što prognanu mi tješi dušu ⏎ I liva u nju rajski mir.\n\nSakrivena ću živjet ja, ⏎ Da mogu Tebe utješiti; ⏎ Svu tajnu meni otkriva ⏎ Ljepota Ti, što znaš je kriti — ⏎ O k Tebi letjet rad bih ja!\n\nTo slast je moja, pokoj moj ⏎ I zvučna lira moja to je... ⏎ O slatki Spase, obraz Tvoj ⏎ Ko mirha je, što srce moje ⏎ Odabra je za nakit svoj.\n\nTo lice sve je moje blago, ⏎ S njim ništa već mi ne treba, ⏎ Sakrivat ja ću u nj se vijekom ⏎ I nalik na Te bit ću ja.\n\nOdrazi svoje mile crte, ⏎ Svoj divni lik u biću mom, ⏎ I bit ću sveta, ljude ja ću ⏎ Privlačit k Spasu njihovom.\n\nNebeskim svojim ognjem Ti ⏎ Razgori mene, žarko sjaj mi, ⏎ Da žetva moja dozori. ⏎ Božanskom usnom skoro daj mi ⏎ Vjekovit cjelov presveti.\n"
+  ],
+  [
+   "^ISUS\\ JEDINI\\.$[\\s\\S]*?(?=^\\W*U BOŽANSKIM TMINAMA\\.)",
+   "\n@@Isus jedini\n\nSveđ srce moje sebe davat žudi, ⏎ Dokazat ljubav sveđ se ono trudi. ⏎ O tko će shvatit ovaj plamen moj? ⏎ Tko vratit ljubav ljubavi će toj? ⏎ No zalud za tim ja bih trgala se, ⏎ Kad Ti tek srcu sav si pokoj, Spase.\n\nZar išta zemno da me zagrije? ⏎ Na zemlji nema sreće istinske. ⏎ Ti sreća sva, ti mir si sam, ⏎ Ti Isuse, mog srca plam! ⏎ O Ti, što srce materinsko sazda, ⏎ Najnježniji si otac meni vazda. ⏎ Moj mili Spase, ljubav Srca Tvog ⏎ Nad ljubavlju je srca majčinog! ⏎ Sveđ oči Tvoje čuvaju me, prate, ⏎ Nit ikad kasniš, kada zovnem ja Te. ⏎ I ako kada sakriješ se, znam, ⏎ Da nać Te mogu, pomoći ćeš sam.\n"
+  ],
+  [
+   "^U\\ BOŽANSKIM\\ TMINAMA\\.$[\\s\\S]*?(?=^\\W*MOJ MIR I RADOST\\.)",
+   "\n@@U božanskim tminama\n\nO sreće skrajne! ja sam rekla ⏎ Vjekovit zbogom svijetu tom. ⏎ Mom srcu, dignutom nad sebe, ⏎ Bog jedinom je potporom; ⏎ I sada evo glasno velim: ⏎ To cijenim ja kod srca svog, ⏎ Što ono s dušom poduprto ⏎ Bez potpornja je ikakvog.\n\nBez svijetla patim u tom žiću, ⏎ Što traje jedan danak sam, ⏎ Al ljubavi bar Zvijezdu rajsku ⏎ Na zemlji ovdje uživam. ⏎ Na putu, kojim ići mi je, ⏎ Pogibelji je svakakvih, ⏎ Al u progonstvu živjet ja ću ⏎ Od ljubavi sred tmina svih.\n\nIskustvo imam: zlom i dobrom, ⏎ Što u meni je, ljubav zna ⏎ Okoristit se; moćna li je: ⏎ U sebe duh moj pretvara! ⏎ Taj oganj moju dušu pali ⏎ I u srce mi bije vruć, ⏎ Te idem sva u jednom plamu ⏎ Od ljubavi pogibajuć.\n"
+  ],
+  [
+   "^MOJ\\ MIR\\ I\\ RADOST\\.$[\\s\\S]*?(?=^\\W*PREDANOST\\.)",
+   "\n@@Moj mir i radost\n\nIma duša, što na zemlji ⏎ Traže sreću utaman, ⏎ A ja evo radost nosim ⏎ Moje su joj grudi stan.\n\nCvijet to nije jednog dana, ⏎ Zauvijeke on je moj, ⏎ Svagda mu se ja veselim ⏎ Kao ruži proljetnoj.\n\nDa, i odveć ja sam sretna, ⏎ Radim sve, što zahtijem; ⏎ Kako da se ne veselim, ⏎ Veselja ne pokažem?\n\nRadost mi je ljubit patnju, ⏎ Ja se smiješim i kroz plač, ⏎ Srcem punim zahvalnosti ⏎ Ja u cvijeću primam drač.\n\nKad se smrkne nebo plavo ⏎ Kano da me ostavlja, ⏎ Radost mi je da u tami ⏎ Sakrijem se, snizim ja.\n\nIsusova volja sveta ⏎ Mir je meni neprestan, ⏎ Tako živim ja bez straha ⏎ Ljubeć nojcu ko i dan.\n\nMir je ako malena sam, ⏎ Tako kada posrnem, ⏎ Prihvati mi Isus ruku ⏎ I ja brzo ustanem.\n\nTad nježnošću obaspem ga, ⏎ Zborim, da On sve mi je; ⏎ Udvostručim ljubav svoju ⏎ Kada On se sakrije.\n\nMir mi cvjeta kada plačem, ⏎ A nitko me ne vidi; ⏎ Kako boli čarobne su, ⏎ Kada cvijećem kriješ njih!\n\nSve pretrpjet šutke ja ću ⏎ Da Isusa utješim, ⏎ Njegov smiješak radost mi je ⏎ U mukama mojim svim.\n\nMoj mir to je: sveđ se borit, ⏎ Tek da duše spasavam; ⏎ Spasitelju milom često ⏎ Sa ljubavlju reći znam:\n\nMoj božanski mali Brate ⏎ Rad li za te snosim vaj! ⏎ Tebi biti na veselje ⏎ To je moj na zemlji raj.\n\nDugi život želim sebi, ⏎ Ako tako hoćeš Ti, ⏎ Ipak smjesta hoću k Tebi, ⏎ Ako Ti se zaželi.\n\nLjubav, oganj rajskog doma ⏎ Dan me na dan izgara; ⏎ Što će meni smrt il život? ⏎ Ti si sreća jedina!\n"
+  ],
+  [
+   "^PREDANOST\\.$[\\s\\S]*?(?=^\\W*PRESVETOMU SRCU\\.)",
+   "\n@@Predanost\n\nNa ovoj našoj zemlji ⏎ Jest drvo čudesno; ⏎ Tajneni korijen ima ⏎ U raju drvo to.\n\nU njegovoj te sjeni ⏎ Zadesit ne će zlo; ⏎ Od svake je oluje ⏎ U miru pod njim tlo.\n\nTo drvo, to je ljubav, ⏎ A plod mu predanost je, ⏎ A plod mu predanost je, ⏎ Što krije slatki čar,\n\nJa svu zemaljsku sreću ⏎ U plodu nađoh tom, ⏎ Božanski miris mu je ⏎ Veselje duhu mom.\n\nKad ploda tog se taknem, ⏎ Ko kamen drag mi sja, ⏎ Kad kušam ga, ko mana ⏎ On tad je najslađa.\n\nNa svijetu tom je meni ⏎ On mira ocean, ⏎ U miru tome silnom ⏎ Ja živim noć i dan.\n\nTek on, o Spase, diže ⏎ U Tvoj me naručaj; ⏎ Da živim o Tvom Kruhu, ⏎ To plod mi daje taj.\n\nJa svu se Tebi predah, ⏎ O Zaručniče moj, ⏎ Nit išta drugo tražim ⏎ Do pogled mili Tvoj.\n\nNa srcu Tvom ću snivat ⏎ Uz smiješak blaženi ⏎ I vijekom ću ponavljat, ⏎ Da mio si mi Ti.\n\nKo sitna tratinčica ⏎ Sa krunom rumenom ⏎ Ja napo otvaram se ⏎ U zlatnom suncu Tvom.\n\nO Kralju moj, to Sunce, ⏎ Što nježno meni sja, ⏎ Božanska Hostija je ⏎ Malena ko i ja...\n\nU duši mojoj grije ⏎ Nebeski njezin žar, ⏎ I predanost mi niče, ⏎ Te svete vatre dar.\n\nNek ostavi me ljubav ⏎ Stvorenja zemnih svih, ⏎ Bez mrmljanja ću s Tobom ⏎ Ja živjet i bez njih.\n\nA pustiš li me i Ti, ⏎ Moj Bože, u dan loš, ⏎ Sve bez Tvog milovanja ⏎ Ja smiješit ću se još, | I\n\nU miru ja ću čekat, ⏎ Da povratiš se Ti, ⏎ I nastavljat ću vazda ⏎ Svoj kantik ljubavni.\n\nNe, ništa ne plaši me, ⏎ Nit smućuje me šta, ⏎ Uzlijetat moja duša ⏎ Od ševe više zna.\n\nU visu vrh oblaka ⏎ Sveđ plav je neba svod, ⏎ I k carstvu dobrog Boga ⏎ Doplovit mora brod.\n\nU miru čekam slavu, ⏎ Što stan joj onaj svijet, ⏎ Jer plodom ljubavi me ⏎ Ciborij hrani svet.\n"
+  ],
+  [
+   "^PRESVETOMU\\ SRCU\\.$[\\s\\S]*?(?=^\\W*Ah ja znadem)",
+   "\n@@Presvetomu Srcu\n\nBlizu groba sveta Magdalena ⏎ Tražeć Spasa gorke suze lila, ⏎ Anđeli joj muke blažit htjeli, ⏎ Al ne mogli stišati joj cvila.\n\nBoli njenih, sjajni arkanđeli, ⏎ Ne ukloni vaše svijetlo meko, ⏎ Kralja vašeg tražila je ona, ⏎ Da ga uzme i nosi daleko.\n\nPosljednja je ostala kod groba, ⏎ Uza nj bila i od zore prije; ⏎ I On došo krijuć svijetlo svoje ⏎ Od njeg više ljubit mogla nije.\n\nMilo Lice on joj tad pokaza, ⏎ Riječca Srcu ote mu se vjernom: ⏎ Blagim glasom »Marijo« prošapta, ⏎ Usreći je srećom neizmjernom.\n\nJednog dana htjedoh vidjet s bliza ⏎ Tebe, Bože, kano Magdalena, ⏎ Gled mi luto po beskrajnoj ravni ⏎ Sve ištući Gospodara njena.\n\nI ja rekoh gledajući vale, ⏎ Zvjezdno nebo, cvijet i pticu laku: ⏎ O prirodo, kad ne vidim Boga, ⏎ Nalik ti si tek na silnu raku!\n\nTrebam srce, što nježnošću gori, ⏎ Štono svojom sveđ me drži moću, ⏎ Svu me ljubeć, pa i slabost moju, ⏎ Ne ostavlja danju me ni noću.\n\nStvora nema, koj bi ljubio me ⏎ A da ne bi moro umirati, ⏎ Boga trebam, koj se k meni snizi, ⏎ Brat mi posta i može da pati.\n\nTi me ču, o mili Zaručniče! ⏎ Da mi otmeš srce iz njedara ⏎ Smrtnik posta, svoju krvcu proli, ⏎ I još za me živiš sred oltara.\n\nDa, ne vidim sjajnoga Ti lica ⏎ I ne čujem slatkoga Ti glasa, ⏎ Ali živim od milosti Tvoje ⏎ I počivam na Srcu svog Spasa!\n\nMilje moje, Srce Isusovo, ⏎ Sva mi nado, srećo željkovana, ⏎ Mladosti mi blagoslovljen čaru, ⏎ Ostaj sa mnom do zadnjeg mi dana.\n\nAh ja znadem, sve nam pravednosti ⏎ Pred Tobom se kao ništa broje; ⏎ Da bi žrtve vrijediti mi mogle ⏎ Bacit njih ću ja u Srce Tvoje.\n\nMrlje vidiš i na anđelima, ⏎ S blijeskom dao zakon sinajski si, ⏎ U Srce Ti ja se skrivam, Spase, ⏎ I ne dršćem: moja snaga Ti si!\n\nDa Ti mogu slavu promatrati, ⏎ Proć je krosred mora ognjenoga, ⏎ A ja sebi čistilištem izbrah ⏎ Tvoju vatru, Srce mojeg Boga.\n\nS činom čiste ljubavi mi duša ⏎ Želi ovaj život ostavljati, ⏎ U raj letjet, u Srce ti uči, ⏎ Iz njega se nikad ne vraćati!\n\nTebi život sav sam darovala, ⏎ Čeznuće mi Tebi nije novo, ⏎ U dobroti beskrajnoj Ti želim ⏎ Izgubit se, Srce Isusovo!\n"
+  ],
+  [
+   "^\\.\\ Ah\\ ja\\ znadem,\\ sve\\ nam\\ pravednosti$[\\s\\S]*?(?=^\\W*DJETETU ISUSU\\.)",
+   "\n@@Pjesma svete Agneze\n\nKrist je ljubav moja, On mi život vas je, ⏎ Zaručnik je On, što zanio mi oči; ⏎ Ja već čujem, kako slatko blagoglasje ⏎ S usta mu se toči.\n\nAlemovi dragi kite moje vlasi, ⏎ Zaručnički prsten na prstu mi blista, ⏎ Djevičanski plašt mi milosno On krasi ⏎ Zvijezdom s neba čista.\n\nOn mi pokri ruku biserjem bez para, ⏎ Na vrat bijel đerdane skupe povješa mi, ⏎ Na uhu mi sjaju u dan prepun čara ⏎ Sve rubini sami.\n\nZaručnica sretna Onoga sam, kojem ⏎ Anđeli će dršćuć dovijeka da dvore; ⏎ Sunce, mjesec dive Dragomu se mojem, ⏎ U slavu mu zbore.\n\nCarstvo mu je nebo, narav Mu božanstvo, ⏎ Djevicu za Majku ovdje odabro je; ⏎ Pravi Bog mu Otac, čije veličanstvo ⏎ Ne zna, iskon što je.\n\nKada ljubim Krista, kad se tičem Njega, ⏎ Jošte veća biva nevinost mi sveta, ⏎ Djevičanstvo moje poput bijelog snijega ⏎ S poljupca mu cvjeta.\n\nZnak mi svoj na lice već je postavio, ⏎ Ljubavnika k meni ne pušta ni kojeg, ⏎ Milošću božanskom Kralj me štiti mio, ⏎ Ne da srca mojeg.\n\nKrv dragocjena Mu svu me zarumeni, ⏎ Čini mi se: kušam rajske slasti veće, ⏎ I ko s onih milih da Mu usta meni ⏎ Mlijeko s medom teče.\n\nNe plašim se gvožđa niti plama ljuta, ⏎ Vijek će mirom slatkim srce da mi diše, ⏎ Ljubavi se vatra, što mi dušu guta, ⏎ Ne će trnut više.\n"
+  ],
+  [
+   "^DJETETU\\ ISUSU\\.$[\\s\\S]*?(?=^\\W*BACANJE CVIJEĆA\\.)",
+   "\n@@Djetetu Isusu\n\nIsuse, Ti znaš mi ime, ⏎ Dozivaš me okom svojim... ⏎ »Sva predana«, zoveš Ti me. ⏎ »Ja ću ravnat čamcem tvojim.«\n\nDjetinji Ti sitni glas, ⏎ O čudesnog čuda! ⏎ Djetinji Ti sitni glas ⏎ Miri val u jedan čas, ⏎ Tiša vjetar vas.\n\nAko srce sna Ti žudi, ⏎ Dok oluja širi stravu, ⏎ Ti na moje spusti grudi ⏎ Plavu svoju malu glavu.\n\nKako drag je smiješak Tvoj, ⏎ Dokle snivaš tako! ⏎ Lijepo Dijete, Spase moj, ⏎ Sveđ ljuljuškat lik ću Tvoj, ⏎ Pjevat slatki poj!\n"
+  ],
+  [
+   "^BACANJE\\ CVIJEĆA\\.$[\\s\\S]*?(?=^\\W*ORUNJENA RUŽA\\.)",
+   "\n@@Bacanje cvijeća\n\nIsuse moj, o kako uvečer sam sretna, ⏎ Kad Ti pod Kalvarijom cvijeće prosipljem! ⏎ S ružice rane runim za Te perca cvjetna, ⏎ Tvoje da suze otarem.\n\nBacam Ti cvijeće, kada uzdah laki ⏎ Prinosim Tebi, ko i muka rukovet, ⏎ Prijegora sitnih množ mi, sreća i jad svaki ⏎ Takav su cvijet.\n\nTobom je začarana duša moja cijela, ⏎ Miris i cvijeće svoje hoću da Ti dam. ⏎ Sipajuć njih u lahor, bacit ja bih htjela ⏎ U srce svako sveti plam.\n\nBacam Ti cvijeće, njim se ja oružam, ⏎ Kada za grješnike se dajem u ljut boj. ⏎ Svladam Te vazda, vazda njim Te razoružam, ⏎ Isuse moj!\n\nCvjetna Ti perca nježno oko lica kruže ⏎ Zboreć, da zauvijek sam Tvoja dušom svom. ⏎ Znan Ti je govor moje orunjene ruže, ⏎ Smiješiš se nježno srcu mom.\n\nBacati cvijeće, Tebi pjevat hvalu, ⏎ To je na zemlji raskoš moja jedina. ⏎ Skoro s anđelcima ću cvijet na rajskom žalu ⏎ Bacati ja!\n"
+  ],
+  [
+   "^ORUNJENA\\ RUŽA\\.$[\\s\\S]*?(?=^\\W*KRLETKA MALOG ISUSA\\.)",
+   "\n@@Orunjena ruža\n\nIsuse, dok motrim, kako se iz ruku ⏎ Majci izmičeš ⏎ I po prvi puta tužnom zemljom kročit ⏎ Dršćuć počinješ,\n\nHtjela bih preda Te oruniti perca ⏎ Svježe ružice, ⏎ Da na meku cvijetku mogu počinuti ⏎ Tvoje nožice.\n\nRuža ta bez pera, o božansko Dijete, ⏎ Slična srcu je, ⏎ Koje bez prestanka hoće da se za Te ⏎ Cijelo žrtvuje.\n\nGospode, s oltara blista Ti se dosta ⏎ Ruža rumenih; ⏎ Daju Ti se one — perca želim dati ⏎ I ja poput njih.\n\nRuža u svom sjaju, umiljato Dijete, ⏎ Krasi blag Ti dan, ⏎ Al bez pera ružu hladnom vjetru daju, ⏎ Bacaju je van.\n\nKad se ruža runi daje se potpunce, ⏎ Živjet prestaje. ⏎ Poput nje se rado moje srce Tebi, ⏎ Spase, predaje.\n\nSvak bez tuge gazi ružicama cvjetnim ⏎ Očupani pram, ⏎ Priprost nakit ovo i neumjetan je, ⏎ To ja dobro znam.\n\nIsuse, za Tebe život i budućnost ⏎ Prosula sam ja, ⏎ Pogledima ljudskim mrijeti moram kano ⏎ Ruža uvela.\n\nO da, za Te red je, ljepoto nebeska, ⏎ Meni sretnoj mrijet! ⏎ Želeć Ti dokazat ljubav srca svoga ⏎ Runim se ko cvijet.\n\nTu na zemlji tajno živjet ću pod Tvojom ⏎ Stopom djetinjom, ⏎ I Tvoj zadnji korak ja ću olakšavat ⏎ Stazom golgotskom.\n"
+  ],
+  [
+   "^KRLETKA\\ MALOG\\ ISUSA\\.$[\\s\\S]*?(?=^\\W*SVETOMU JOSIPU\\.)",
+   "\n@@Krletka malog Isusa\n\nZa zemaljske prognanike ⏎ Ptice stvori dobri Bog, ⏎ Dolom, gorom molitvice ⏎ Lijeću s kljuna njihovog.\n\nNestašna se djeca često ⏎ U lov na njih spravljaju, ⏎ Miljenike u krletke ⏎ Pozlaćene stavljaju.\n\nDivno Dijete, Ti si rad nas ⏎ Ostavilo rajski dom, ⏎ Al Ti znaš, o mali Brate: ⏎ Karmel Ti je krletkom.\n\nKrletka nam nije zlatna, ⏎ Ipak ona drag je stan, ⏎ Lijetat nam se iz nje ne će ⏎ U polje ni u lug van.\n\nIsuse, mi luzima se ⏎ Zemnim ne veselimo, ⏎ Jedinomu Tebi pjevat ⏎ U samoći želimo.\n\nRučica nas Tvoja mami, ⏎ Dijete puno čara svih, ⏎ Milim smiješkom Ti se smiješiš, ⏎ Njim ptičice hvataš Ti.\n\nPriprosta i čista duša ⏎ Ovdje ljubav nalazi, ⏎ Golubica plašna ovdje ⏎ Jastreba se ne plaši.\n\nTu na krilu molitava ⏎ U vis vije duh se vruć. ⏎ Kao ševa, što put neba ⏎ Uzdiže se pjevajuć.\n\nMali carić, zeba živa ⏎ Pjesme svoje slažu tu, ⏎ U krleci ptice tvoje ⏎ Tvoje Ime cvrkuću.\n\nMala ptica uvijek pjeva, ⏎ Za krušac se ne brine: ⏎ Zrncem prosa zadovoljna, ⏎ Nikad ona ne sije.\n\nNjoj i nama u krleci ⏎ Dobar Ti sve darivaš; ⏎ Samo jedno potrebno je: ⏎ Tebe ljubit, Spase naš!\n\nS duhovima rajskim pjesme ⏎ Pjevamo Ti radosne; ⏎ Svi anđeli, mi to znamo, ⏎ Vole ptice karmelske.\n\nDa Ti otru suze, što ih ⏎ Roniš radi grješnika, ⏎ Ptice Tvoje čar Ti slave, ⏎ Poj im srca osvaja.\n\nU krleci čut će jednom, ⏎ Isuse, Tvoj poziv svet, ⏎ Ptice Tvoje s tužne zemlje ⏎ Upravit će k Tebi let,\n\nI u društvu veselome ⏎ Kerubina malenih ⏎ Sveđ na nebu pjesme slavne ⏎ Pjevat ćemo Tebi mi.\n"
+  ],
+  [
+   "^SVETOMU\\ JOSIPU\\.$[\\s\\S]*?(?=^\\W*“ANĐELU ČUVARU\\.)",
+   "\n@@Svetomu Josipu\n\nO Josipe sakriven, skroman ⏎ Proživio si zemni vijek, ⏎ Al ljupkost Ti si Isusovu ⏎ I Marijinu gledo vijek.\n\nSin Boga živog kao Dijete ⏎ Na najvišu Te digo čast ⏎ Počivajući na Tvom srcu ⏎ I nad sobom Ti dajuć vlast.\n\nU službi mi smo Isusovoj ⏎ I Marijinoj ko i Ti, ⏎ Ugodit njima mi bi rado ⏎ Bez želja drugih ikakvih.\n\nTerezija nam Majka k Tebi ⏎ Sveđ dizala je pogled svoj, ⏎ I spremno si je pomogao ⏎ U svakoj kušnji njezinoj.\n\nU duši nam je slatka nada: ⏎ Kad ovaj život dovrši, ⏎ Uz Božju ćemo Majku tada ⏎ I Tebe, Oče, gledat mi!\n\nTad povijest ćemo čitat Tvoju, ⏎ Što ne znao je zemni kraj, ⏎ Otkrivat ćemo slavu Tvoju ⏎ I pjevat je kroz lijepi raj.\n"
+  ],
+  [
+   "^“ANĐELU\\ ČUVARU\\.$[\\s\\S]*?(?=^\\W*BLAŽENOMU TEOFANU VENARDU\\.\\*)",
+   "\n@@Anđelu čuvaru\n\nO čuvaru moje duše, ⏎ Što u lijepom nebu sjaš, ⏎ Kano čisti, blagi plamen ⏎ Uz tron Božji prebivaš;\n\nK zemlji letiš radi mene, ⏎ Dušu mi prosvjetljuješ, ⏎ Prijateljem, tješiteljem, ⏎ Bratom mojim postaješ!\n\nZnajuć kako slaba ja sam ⏎ Za ruku me vodiš sam, ⏎ I ja vidim, kako nježno ⏎ S mojeg puta mičeš kam.\n\nGlas Tvoj slatki sveđ me zove, ⏎ Da tek nebo gledam ja; ⏎ Što sam niža, manja, to se ⏎ Tvoje čelo življe sja.\n\nO Ti koji siječeš prostor ⏎ Brže nego munje sve, ⏎ Leti često mjesto mene ⏎ Među moje premile;\n\nKrilima im suze tari, ⏎ Isusovu blagost poj, ⏎ Šapćuć moje ime pjevaj ⏎ Ti o patnji čarobnoj.\n\nJa spasavat želim braću ⏎ Za života kratka svog; ⏎ Lijepi duše, Ti mi podaj ⏎ Svoga žara velikog.\n\nŽrtve moje, uboštvo mi ⏎ Imetak su cio moj: ⏎ Skupa s Tvojim blagom daruj ⏎ Trojici ih presvetoj.\n\nTebi čast i carstvo budi ⏎ Uza kralja Svevišnjeg, ⏎ Meni sveti Kruh s oltara, ⏎ Blago Križa Gospodnjeg.\n\nS Križem, s Tijelom Krista Spasa, ⏎ Sveđ na svetom oku Tvom, ⏎ Mirno čekam nadajuć se ⏎ Sretnom žiću vječitom.\n"
+  ],
+  [
+   "^BLAŽENOMU\\ TEOFANU\\ VENARDU\\.\\*$[\\s\\S]*?(?=^\\W*N BARSKI neć m)",
+   "\n@@Blaženomu Teofanu Venardu\n\nTebe slave svi izabranici, ⏎ Teofane, mučeniče čisti! ⏎ Znam, u Božjim četama Ti gore ⏎ Služit želi i serafin isti.\n\nKad ne mogu s njima skupa ja Te ⏎ Odovuda slavit iz tuđine, ⏎ Bar uz žice na ubogoj zemlji ⏎ Opjevati Tvoje ću vrline.\n\nKratak vijek Ti popijevkom je bio, ⏎ Koja srca dirati je znala, ⏎ Za Isusa pjesnička Ti duša ⏎ Svaki čas je novim cvijetom cvala...\n\nLeteć k nebu pjesmu pjevao si ⏎ U proljetnom svojem oproštaju, ⏎ Zborio si: »Ja mušica sitna ⏎ Prvi idem u rajsku domaju!«\n\nU čas muke, blažen mučeniče, ⏎ Čar trpljenja Ti si okušao, ⏎ Bol za Boga slašću Ti je bila, ⏎ Sa smiješkom si živjet, mrijeti znao.\n\nKrvniku si hitro besjedio, ⏎ Kada kraću muku ponudi Ti: ⏎ »Što mi dulje bude mučeništvo, ⏎ Više vrijedit, draže će mi biti!«\n\nBijeli lijeru, još u proljet žića ⏎ Kralj nebeski čuo Ti je želje; ⏎ Činiš mi se »cvijet procvali, što ga ⏎ Ubra Gospod sebi za veselje«.\n\nU progonstvu sada više nisi, ⏎ Blaženike sjaj zadivljuje Ti, ⏎ Ruža rajska, neporočna Djeva ⏎ Udiše Ti svježi miris sveti.\n\nBorče Kristov, podaj oružje mi, ⏎ Za grješnike htjela bih u muku, ⏎ Da prolivam svoju krv i suze, ⏎ Zaštiti me, ojači mi ruku.\n\nZa njih želim kraljevstvo nebesko ⏎ Osvojiti u vazdašnjem boju, ⏎ Jer Gospodin donio je zemlji ⏎ Ne mir nego mač i vatru svoju.\n\nKo Tvom srcu i meni je tako ⏎ Omiljela nevjernička strana, ⏎ Puna sreće letjela bih k niojzi, ⏎ Da zatraži Isus jednog dana.\n\nAli pred njim razmak iščezava, ⏎ Čitav svemir tek je točka neka, ⏎ Moji čini, moje patnje male ⏎ Ljubit Boga uče i s daleka.\n\nO da ja bih cvijet proljetni bila, ⏎ Da Bog skoro ubrana ga primi! ⏎ Ja te molim, blagi mučeniče, ⏎ Dođi s neba u čas posljednji mi!\n\nLjubavlju me svojom djevičanskom ⏎ Užgaj posred smrtne strane ove, ⏎ Da poletim sa dušama svetim, ⏎ Što će Tebe pratit u vijekove.\n"
+  ],
+  [
+   "^N\\ BARSKI\\ neć\\ m$[\\s\\S]*?(?=^\\W*MOJE UFANJE\\.)",
+   "\n@@Sretna mala djeco, kako milo vas je\n\nSretna mala djeco, kako milo vas je ⏎ Kralj nebeske slave ⏎ Blagosivo nekad, nježno milovao ⏎ Živahne vam glave!\n\nSvih nevinih duša vi ste bili slika, ⏎ I u lijepom raju ⏎ Ruke višnjeg Kralja dobrima bez mjere ⏎ Sad vas opsipaju.\n\nUgledali vi ste neizmjerno blago ⏎ U rajskoj visini ⏎ Prije no gorčine naše okusiste, ⏎ Mali bijeli krini!\n\nO pupoljci, što vas mirisave zorom ⏎ Gospod pobrao je, ⏎ Blago sunce, na kom vi ste rascvjetali, ⏎ Srce Njegovo je!\n\nS kolikom se skrbi, nježnošću kolikom, ⏎ Djeco jednog dana, ⏎ Milo za vas brine naša Majka Crkva ⏎ Širom zemnih strana!\n\nMajčinskom vas rukom ona prikazuje ⏎ Bogu ko prvine. ⏎ Cijelu vječnost ćete po plavetnom nebu ⏎ Prosipat miline.\n\nNevinčadi mala, vi ste djevičanska ⏎ Pratnja Jagnjetova, ⏎ Iz grla vam ječi — povlastice divne! — ⏎ Ona pjesma nova.\n\nVi ste osvajači, a da niste bili ⏎ Ni u kojoj bici; ⏎ Spasitelj je za vas nadvladao slavno, ⏎ Ljupki pobjednici!\n\nS vaših kosa svilnih dragi kam ne baca ⏎ Svojih sjajnih zraka, ⏎ Raj začaran samim odsjevom je zlatnim ⏎ Vaših uvojaka.\n\nSve je tamo vaše: zlato, palme, […] ⏎ Što ih itko ima, ⏎ Svetačka u nebu koljena su, djeco, ⏎ Vašim prijestoljima.\n\nS anđelima tamo igrate se skupa ⏎ Kraj lijepog oltara, ⏎ Djetinja vam pjesma, čete umiljate, ⏎ Cio raj očara.\n\nDragi Bog vas uči, kako on to stvara ⏎ Ružu, vjetar, ptice, ⏎ I vi više znate neg ovdje mudraci ⏎ Baš svi redomice,\n\nS plavetnoga svoda tajinstvena vela ⏎ Sada podižete, ⏎ Ručicama sitnim zvijezde, štono trepću, ⏎ Otud uzimljete.\n\nZa stopama vašim srebrn trag se vuče, ⏎ I meni se čini ⏎ Da uvečer zrem vas u »kumovske slame« ⏎ Rasutoj bjelini...\n\nIza svih veselja Mariji na ruke ⏎ Eto dolijetate, ⏎ Pod zvijezdan joj veo plave krijuć glave ⏎ Tiho zaspivate...\n\nMali nestašnici, djetinja vam smjelost ⏎ Draga Isusu je, ⏎ O milosti! Svaki od vas smije da mu ⏎ Lice pomiluje!\n\nNevinčadi sveta, Božja mi je mudrost ⏎ Vas za uzor dala, ⏎ Ja hoću da budem vaša vjerna slika, ⏎ Dobra djeco mala.\n\nIzmolite meni djetinje vrline: ⏎ Čare bezazlene, ⏎ Predanost vam čistu i nevinost milu, ⏎ Što zanose mene.\n\nGospode ti znadeš, za čim u izgnanstvu ⏎ Duh mi žarko lijeće: ⏎ Lijeru lijep iz dola, ja bih htjela brati ⏎ Sjajno ljiljan-cvijeće.\n\nTe pupoljke rane ištem ja i ljubim ⏎ Za te, o moj Spase. ⏎ Izlij na njih vodu svetoga krštenja, ⏎ Otkini ih za se.\n\nDa, povećat rad bih vojsku malih lijera ⏎ Što sja lijepim rajem; ⏎ Radost i bol svoju za djetinje duše ⏎ Ko zamjenu dajem.\n\nVišnji Kralju, i ja želim sebi mjesto ⏎ Među malenima, ⏎ Da u raju i ja, moj Isuse, lice ⏎ Cjelivam ti s njima.\n"
+  ],
+  [
+   "^MOJE\\ UFANJE\\.$[\\s\\S]*?(?=^\\W*Doma svog se, Ivano, spomeni,)",
+   "\n@@Moje ufanje\n\nNa tuđem žalu stojim još i sada, ⏎ Al slutim sreću dana vječitih, ⏎ Ah, zemlju mahom ostavit bih rada, ⏎ Da gledam nebo, puno čara svih.\n\nDok snivam sne o žiću besmrtnome, ⏎ Izgnanstva mog ne tišti trh me krut; ⏎ Moj Bože dragi, k pravom domu svome ⏎ Ja naskoro ću letjet prvi put.\n\nO Isuse moj, daj mi krila bijela, ⏎ Da k Tebi uvis hitro krenem ja, ⏎ Ja k vječitim bih obalama htjela, ⏎ Da gledam Tebe, Srećo jedina!\n\nPoletjet rad bih Mariji na grudi, ⏎ Na slavnom tome tronu počinut, ⏎ Od Majke mile dobiti, što žudih, ⏎ Nebeski slatki cjelov prvi put.\n\nMoj mili Dragi, milosno učini, ⏎ Da skoro blag Ti prvi smiješak zrem, ⏎ Dopusti da u opojnoj milini ⏎ U Tvojemu se Srcu sakrijem.\n\nTrenutka krasna, sreće neviđene, ⏎ Kad moći ću Ti riječi ljupke čut, ⏎ Kad s lica Tvoga pasti će na mene ⏎ Božanske sjajne zrake prvi put.\n\nTi dobro znadeš, Srce mojeg Boga, ⏎ Da ljubav k Tebi jedini mi jad, ⏎ Što duh mi žudi lijepog raja Tvoga, ⏎ To Tebe ljubit sve bi više rad.\n\nU raju vazda ljubav ponajveća ⏎ Napunjat svaki mog će srca kut, ⏎ I meni će se moja činit sreća ⏎ Sveđ tako nova kao prvi put.\n"
+  ],
+  [
+   "^Doma\\ svog\\ se,\\ Ivano,\\ spomeni,$[\\s\\S]*?(?=^\\W*Kiša ruža)",
+   "\n@@Molitva Francuske Časnoj Ivani od Arka\n\nDoma svog se, Ivano, spomeni, ⏎ Dražica se sjeti rascvalih, ⏎ K livadi se čarobnoj okreni, ⏎ Što rad mene ostavi je ti. ⏎ Sjeti se, o Ivko, da Francusku spasi: ⏎ Kano anđel moje patnje odnijela si. ⏎ Čuj, o čuj, gdje uzdiše ⏎ Francuska sred noći zle: ⏎ O spomeni se!\n\nPomisli na pobjedničku slavu, ⏎ Rane Reimsa, Orleansa svog, ⏎ Kad si slavom ovjenčala glavu ⏎ Francuskoj, a pomogo ti Bog. ⏎ Daleko od tebe ja sad padam nice, ⏎ Iznova me spasi, blaga mučenica! ⏎ Skrši moja gvožđa sva... ⏎ Muka, što ih trpim ja, ⏎ O spomeni se!\n\nIdem k tebi ruku okovanih, ⏎ Vel na čelu, u oku mi plač; ⏎ Stigli su me poniženja dani, ⏎ Djeca u grud rivaju mi mač! ⏎ Boga ne će više! Majku ostavljaju! ⏎ Smiluj se, o Ivko, mojem gorkom vaju! ⏎ Dođi, hrabra djevice, ⏎ Moja spasiteljice, ⏎ U te ufam se!\n"
+  ]
+ ],
+ "start": "^@@Što sam ljubila",
+ "stop": "^Kiša ruža",
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "titled": false,
+ "rename": {
+  "@@Što sam ljubila": "Što sam ljubila",
+  "@@Samo ovaj dan": "Samo ovaj dan",
+  "@@Ljiljan među trnjem": "Ljiljan među trnjem",
+  "@@Božanska rosa": "Božanska rosa",
+  "@@Želje pred svetohraništem": "Želje pred svetohraništem",
+  "@@Kantik svetomu Licu": "Kantik svetomu Licu",
+  "@@Isus jedini": "Isus jedini",
+  "@@U božanskim tminama": "U božanskim tminama",
+  "@@Moj mir i radost": "Moj mir i radost",
+  "@@Predanost": "Predanost",
+  "@@Presvetomu Srcu": "Presvetomu Srcu",
+  "@@Pjesma svete Agneze": "Pjesma svete Agneze",
+  "@@Djetetu Isusu": "Djetetu Isusu",
+  "@@Bacanje cvijeća": "Bacanje cvijeća",
+  "@@Orunjena ruža": "Orunjena ruža",
+  "@@Krletka malog Isusa": "Krletka malog Isusa",
+  "@@Svetomu Josipu": "Svetomu Josipu",
+  "@@Anđelu čuvaru": "Anđelu čuvaru",
+  "@@Blaženomu Teofanu Venardu": "Blaženomu Teofanu Venardu",
+  "@@Sretna mala djeco, kako milo vas je": "Sretna mala djeco, kako milo vas je",
+  "@@Moje ufanje": "Moje ufanje",
+  "@@Molitva Francuske Časnoj Ivani od Arka": "Molitva Francuske Časnoj Ivani od Arka"
+ },
+ "names": [
+  "cvila",
+  "gled",
+  "gledo",
+  "hostijskoga",
+  "ivano",
+  "jutarnjice",
+  "kam",
+  "kantik",
+  "krini",
+  "krleci",
+  "krosred",
+  "luzima",
+  "nać",
+  "nedjeljice",
+  "nestašnici",
+  "nojcu",
+  "odabro",
+  "opsipaju",
+  "orunjene",
+  "otru",
+  "plašna",
+  "potpunce",
+  "proljet",
+  "svilnih",
+  "tajneno",
+  "tajnenog",
+  "trh",
+  "vazdašnjem",
+  "zahtijem",
+  "zjenom",
+  "zrem",
+  "žeć",
+  "žrtven",
+  "žudih"
+ ],
+ "fix": []
+}

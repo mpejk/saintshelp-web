@@ -1,0 +1,194 @@
+{
+ "title": "Pjesme",
+ "written": "",
+ "order": 11,
+ "author": "Sv. Terezija od Isusa",
+ "dates": "1515. – 1582.",
+ "about": "Karmelićanka iz Avile, obnoviteljica karmelskoga reda",
+ "translator": "Dr. Fran Binički",
+ "edition": "Zagreb, Istina, 1933. (Djela sv. Terezije od Isusa, svezak III.)",
+ "shelf": "saints",
+ "ia": "djela_sv_terezije_od_isusa_svezak_3_1933-fran_binicki",
+ "text_file": "ocr_djela_sv_terezije_od_isusa_svezak_3_1933-fran_binicki",
+ "rights": "Sv. Terezija od Isusa † 1582. Dr. Fran Binički † 1945.; prijevod objavljen 1933.",
+ "evidence": "DUHOVNA BIBLIOTEKA, KNJIGA III. IZDAJE DOMINIKANSKA NAKLADA „ISTINA“, ZAGREB—MAKSIMIR. DJELA SV. TEREZIJE OD ISUSA, SVEZAK III. KNJIGA O OSNUCIMA. IZVJEŠTAJI — OPOMENE, PJESME — PISMA. PREVEO DR FRAN BINIČKI. ZAGREB. Nrus. 7796. Nihil obstat: Krešimir Pećnjak, censor. Imprimatur: Dr. Dom. Premuš, Eppus Aux., Vicarius gen., Zagrebiae, 27. XI. 1933. Tiskara Braća Kralj, Zagreb. Vlastito čitanje snimke (Tesseract, hrvatski), uspoređeno s tekstom arhiva. Prevoditelj u uvodu: „Pjesme su prevedene u prozi, da se nasilnim natezanjem ne pokvare lijepe misli.“",
+ "text": [
+  [
+   "^(PJESME\\.)$(?:\\n.*){3}\\n(?=PJESME\\.)",
+   "\\1\n"
+  ],
+  [
+   "^L$(?:\\n.*){1}",
+   "\n•Pjesma I\n"
+  ],
+  [
+   "^(umirem,\\ jerne\\ umirem\\.)$(?:\\n.*){3}\\n(?=Onaj\\ život\\ tamo\\ gore,\\ —\\ K)",
+   "\\1\n"
+  ],
+  [
+   "^IL$(?:\\n.*){2}",
+   "\n•Pjesma II\n"
+  ],
+  [
+   "^II\\.$(?:\\n.*){2}",
+   "\n•Pjesma III\n"
+  ],
+  [
+   "^IV\\.$(?:\\n.*){2}",
+   "\n•Pjesma IV\n"
+  ],
+  [
+   "^(se\\ Boga\\ drži,\\ —\\ Ništa\\ nam\\ ne\\ manjka:\\ —\\ Samo\\ Bog\\ dostaje\\.)$(?:\\n.*){4}\\n(?=V\\.)",
+   "\\1\n\n"
+  ],
+  [
+   "^V\\.$(?:\\n.*){2}",
+   "\n•Pjesma V\n"
+  ],
+  [
+   "^VI\\.$(?:\\n.*){2}",
+   "\n•Pjesma VI\n"
+  ],
+  [
+   "^(Zato\\ budi\\ na\\ oprezu\\.)$(?:\\n.*){3}\\n(?=Drži\\ u\\ vrču\\ ulje,\\ —\\ Djela)",
+   "\\1\n"
+  ],
+  [
+   "^VII\\.$(?:\\n.*){3}",
+   "\n•Pjesma VII\n"
+  ],
+  [
+   "^umirem,\\ jerne\\ umirem\\.$",
+   "umirem, jer ne umirem."
+  ],
+  [
+   "^rem,\\ jerne\\ umirem\\.$",
+   "rem, jer ne umirem."
+  ],
+  [
+   "^zarobljenika,\\ —\\ Da\\ umirem,\\ jerne\\ umirem\\.$",
+   "zarobljenika, — Da umirem, jer ne umirem."
+  ],
+  [
+   "^divlju\\ bol,\\ —\\ Da\\ umirem,\\ jerne\\ umirem\\.$",
+   "divlju bol, — Da umirem, jer ne umirem."
+  ],
+  [
+   "^Daumirem,\\ jerne\\ umirem\\.$",
+   "Da umirem, jer ne umirem."
+  ],
+  [
+   "^kojom\\.\\ se\\ doseže\\ iživot,\\ —\\ Ta\\ ne\\ kasni,\\ jer\\ te\\ čekam,\\ —\\ Već$",
+   "kojom se doseže život, — Ta ne kasni, jer te čekam, — Već"
+  ],
+  [
+   "^Gle,\\ kako\\ ije\\ ljubav\\ jaka;\\ —\\ Ne\\ budi\\ mi\\ dosadan,\\ živote;$",
+   "Gle, kako je ljubav jaka; — Ne budi mi dosadan, živote;"
+  ],
+  [
+   "^Ta\\ već\\ dođi,\\ slatka\\ smrti,\\ —\\ Dođi,\\ lako\\ umiranje,\\ —\\ 'Ta$",
+   "Ta već dođi, slatka smrti, — Dođi, lako umiranje, — Ta"
+  ],
+  [
+   "^Paumirem,\\ jerne\\ umirem\\.$",
+   "Pa umirem, jer ne umirem."
+  ],
+  [
+   "^vima\\.\\ :\\ \\.,$",
+   "vima."
+  ],
+  [
+   "^se\\ i\\ zla\\ drže\\ dobrim\\.\\ '$",
+   "se i zla drže dobrim."
+  ],
+  [
+   "^Ništa\\ te\\ ne\\ buni,\\ —\\ Ništa\\ te\\ me\\ straši,\\ —\\ Sve\\ prolazi,\\ —$",
+   "Ništa te ne buni, — Ništa te ne straši, — Sve prolazi, —"
+  ],
+  [
+   "^Putujmok\\ nebu,\\ —\\ Redovnice\\ karmelske\\.$",
+   "Putujmo k nebu, — Redovnice karmelske."
+  ],
+  [
+   "^Uboštvo\\ je\\ put;\\ —\\ Isti,\\ kojim\\ dođe\\ —\\ Naš\\ Vladar\\ \\&\\ neba,$",
+   "Uboštvo je put; — Isti, kojim dođe — Naš Vladar s neba,"
+  ],
+  [
+   "^I\\ njegovu\\ propast\\ —\\ Na\\ uresi\\ slavu\\ —\\ Reda\\.$",
+   "I njegovu propast — Na ures i slavu — Reda."
+  ],
+  [
+   "^srca\\ —\\ Nauresidiku\\ —\\ Reda\\.$",
+   "srca — Na ures i diku — Reda."
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "keep": "^[^•]",
+ "notes": "^@@",
+ "whole": true,
+ "titled": false,
+ "start": "^•Pjesma I$",
+ "stop": "^PISMA\\.$",
+ "rename": {
+  "•Pjesma I": "I. Težnja za životom vječnim",
+  "•Pjesma II": "II. Srećan je ko ljubi Boga",
+  "•Pjesma III": "III. Pred ljepotom Božjom",
+  "•Pjesma IV": "IV. Moć ustrpljivosti",
+  "•Pjesma V": "V. K domovini!",
+  "•Pjesma VI": "VI. Prigodom oblačenja s. Izabele od Anđela",
+  "•Pjesma VII": "VII. Kod jednog zavjetovanja"
+ },
+ "names": [
+  "odrješuješ",
+  "pospanica",
+  "svršuješ",
+  "svršujući"
+ ],
+ "fix": [
+  [
+   "— i ",
+   "— I "
+  ],
+  [
+   "— —",
+   "—"
+  ],
+  [
+   "već o ne bu",
+   "već o nebu"
+  ],
+  [
+   "kad ti ine",
+   "kad ti i ne"
+  ],
+  [
+   "svjetiljku, ie ne",
+   "svjetiljku, te ne"
+  ],
+  [
+   "Uči ćeš",
+   "Ući ćeš"
+  ],
+  [
+   "spajaš\\. —",
+   "spajaš —"
+  ],
+  [
+   "uresi slavu",
+   "ures i slavu"
+  ],
+  [
+   "doseže iživot",
+   "doseže život"
+  ]
+ ]
+}

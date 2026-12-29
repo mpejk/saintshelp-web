@@ -1,0 +1,568 @@
+{
+ "title": "Sveta Bernardica Subiru",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Životopis svete lurdske pastirice, priredila zadruga „Dobra štampa“ prema francuskim izvorima; pisac nije htio da se objavi njegovo ime",
+ "translator": "",
+ "edition": "Slavonska Požega, Dobra štampa, 1937.",
+ "written": "1937.",
+ "shelf": "lives",
+ "order": 61,
+ "ia": "sveta_bernardica_subiru_1937-dobra_stampa",
+ "file": 0,
+ "evidence": "Sveta Bernardica Subiru. Prema najboljima francuskim izvorima priredila »Dobra Štampa« u Slav. Požegi. — Dopuštenjem nadbiskupskog duhovnog stola u Zagrebu od 19 ožujka 1937 broj 2416. — Naklada »Dobra Štampa« Z. S O. J., Slav. Požega. Štamparija »Grafika« (A. Kurtnaker) Slav. Požega.",
+ "rights": "Tiskano 1937.; pisac nije naveden („nikako ne želi da se objelodani njegovo ime“), prireditelj je nakladnik, zadruga „Dobra štampa“. Slučaj: bez imena pisca, tiskano do 1945.",
+ "start": "^Putokaz$",
+ "stop": "^Dopuštenjem duhovne oblasti",
+ "whole": true,
+ "text": [
+  [
+   "^SVETA BERNARDICA SUBIRU\\n+TITO[^\\n]*\\n",
+   ""
+  ],
+  [
+   "^\\n\\n?Lijepa gospoja$",
+   "\n\n@@Lijepa gospoja\n"
+  ],
+  [
+   "^Direnejska pastirica$",
+   "@@Pirenejska pastirica"
+  ],
+  [
+   "^Advohkata$",
+   "@@Advokata"
+  ],
+  [
+   "^,IL podiže ponizne\\.\\.\\.“$",
+   "@@I podiže ponizne..."
+  ],
+  [
+   "^(Prvi susret|Ako si od Boga\\.\\.\\.|Majčina briga|Dijete zapovijeda hiljadama|Tvrdi orah|Čudo|Ime|Svršetak raja zemaljskoga|Dijete u vrtu|Na gori Gospodnjoj|Svršeno je)$",
+   "@@\\1"
+  ],
+  [
+   "^DEVET DANA SA BERNARDICOM\\n+PTO[^\\n]*\\n",
+   "@@Devet dana sa Bernardicom\n"
+  ],
+  [
+   "^1 dan: Pob",
+   "I dan: Pob"
+  ],
+  [
+   "^IL dan: Ljub",
+   "II dan: Ljub"
+  ],
+  [
+   "^II dan: Poniznost",
+   "III dan: Poniznost"
+  ],
+  [
+   "^([IVX]+ dan: [^\\n]*?)\\.$",
+   "##\\1"
+  ],
+  [
+   "^Molitva sv\\. Bernardici\\.$",
+   "##Molitva sv. Bernardici"
+  ],
+  [
+   "^Molitva Roju je sastavila\\n+sveta Bernardica\\.$",
+   "##Molitva koju je sastavila sveta Bernardica"
+  ],
+  [
+   "^ooo ooo$",
+   ""
+  ],
+  [
+   "^\\*k BP \\*$|^\\* ?$|^\\* \\*$|^\\* 6 šk A$|^s$",
+   ""
+  ],
+  [
+   "^\\W{0,3}[$\\doišlt]{1,3}\\W{0,2}$",
+   ""
+  ],
+  [
+   "U svetoj godini 1955, u",
+   "U svetoj godini 1933, u"
+  ],
+  [
+   "^»oveta Marijo",
+   "„Sveta Marijo"
+  ],
+  [
+   "“ 1 iz-$",
+   "“ I iz-"
+  ],
+  [
+   "^s\\\"\\. Ostavila",
+   "Ostavila"
+  ],
+  [
+   "možemo diriti",
+   "možemo diviti"
+  ],
+  [
+   "^\\W*ić so geez E Pe$",
+   ""
+  ],
+  [
+   "kre-\\n+\\W*=[^\\n]*\\n",
+   "kre-\n"
+  ],
+  [
+   "neni$",
+   ""
+  ],
+  [
+   "iak 00 a s$",
+   ""
+  ],
+  [
+   "aure-\\n+[- ]*olom",
+   "aureolom"
+  ]
+ ],
+ "sub": [
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ],
+  [
+   "^[.'`´‘’“”:;*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^(Rk|hR|hk|kR)(?=[ a-zčćžšđ])",
+   "k"
+  ],
+  [
+   "(?<![A-Za-zčćžšđČĆŽŠĐ])(Rk|hR|hk|kR|Rh)(?=[ a-zčćžšđ])",
+   "k"
+  ],
+  [
+   "(?<=[a-zčćžšđ])(hR|kR|Rh|Rk)",
+   "k"
+  ],
+  [
+   "(?<=[a-zčćžšđ])R",
+   "k"
+  ],
+  [
+   "\\bR(?=[bcčćdfghjkmnprstvzžš]|la|le|l[oiu]|r)",
+   "k"
+  ],
+  [
+   "\\bR(?= )",
+   "k"
+  ],
+  [
+   "\\bR(ao|ako|ad|ada|akv\\w+|od|oji|oja|oje|oju|ojoj|ojem|ojemu|ojega|ojih|ojima|ojom|oliko|uća|uće|ući|uću|amen\\w*|asnije|onačno|ošar\\w*|oljen\\w*|oji)\\b",
+   "k\\1"
+  ],
+  [
+   "(?<![^\\s(—])[,»](?=[A-Za-zČĆŽŠĐčćžšđ])",
+   "„"
+  ],
+  [
+   "^[,»](?=[A-Za-zČĆŽŠĐčćžšđ])",
+   "„"
+  ],
+  [
+   "\\bD(?=(irenej|igu\\b|ejre|ejra))",
+   "P"
+  ],
+  [
+   "\\bDP(?=ejr)",
+   "P"
+  ],
+  [
+   "\\bORrenem",
+   "Okrenem"
+  ],
+  [
+   "\\bARo\\b",
+   "Ako"
+  ],
+  [
+   "^Lutd\\b| Lutd\\b",
+   " Lurd"
+  ],
+  [
+   "\\bdomorini",
+   "domovini"
+  ],
+  [
+   "\\bAhko\\b",
+   "Ako"
+  ],
+  [
+   "\\bR(?=ojima|ilomet|amenol|azati\\b|ilomet|ateheti|ažem|atoli|amo li|amenolom|omadić|omis|orakom|ipom|anoniz|ašljem|ućnoj|oliki\\b|ojim|ojima|roji)",
+   "k"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ],
+  [
+   2,
+   "^##"
+  ]
+ ],
+ "titled": false,
+ "rename": {
+  "@@Prvi susret": "Prvi susret",
+  "@@Pirenejska pastirica": "Pirenejska pastirica",
+  "@@Lijepa gospoja": "Lijepa gospoja",
+  "@@Ako si od Boga": "Ako si od Boga...",
+  "@@Majčina briga": "Majčina briga",
+  "@@Dijete zapovijeda hiljadama": "Dijete zapovijeda hiljadama",
+  "@@Tvrdi orah": "Tvrdi orah",
+  "@@Čudo": "Čudo",
+  "@@Ime": "Ime",
+  "@@Svršetak raja zemaljskoga": "Svršetak raja zemaljskoga",
+  "@@Advokata": "Advokata",
+  "@@Dijete u vrtu": "Dijete u vrtu",
+  "@@Na gori Gospodnjoj": "Na gori Gospodnjoj",
+  "@@Svršeno je": "Svršeno je",
+  "@@i podiže ponizne": "I podiže ponizne...",
+  "@@Devet dana sa Bernardicom": "Devet dana sa Bernardicom",
+  "##i dan: Pobožnost k Mariji": "I dan: Pobožnost k Mariji",
+  "##II dan: Ljubav prema Bogu": "II dan: Ljubav prema Bogu",
+  "##III dan: Poniznost": "III dan: Poniznost",
+  "##IV dan: Odanost u boli": "IV dan: Odanost u boli",
+  "##V dan: Molitva": "V dan: Molitva",
+  "##VI dan: Odanost u volju Božju": "VI dan: Odanost u volju Božju",
+  "##VII dan: Milosrđe": "VII dan: Milosrđe",
+  "##VIII dan: Pokora": "VIII dan: Pokora",
+  "##IX dan: Unutrašnji život": "IX dan: Unutrašnji život",
+  "##Molitva sv. Bernardici": "Molitva sv. Bernardici",
+  "##Molitva koju je sastavila sveta Bernardica": "Molitva koju je sastavila sveta Bernardica"
+ },
+ "names": [
+  "amaurose",
+  "astmične",
+  "bartreskih",
+  "bojazljivo",
+  "bretonske",
+  "cokulica",
+  "cokulice",
+  "crnoputasta",
+  "diagnoze",
+  "dogođajima",
+  "dra",
+  "ekstatičarke",
+  "gave",
+  "gavu",
+  "gestatoria",
+  "gospojica",
+  "gospojice",
+  "gospojina",
+  "gospojine",
+  "gospojino",
+  "gospojinom",
+  "gromornoj",
+  "hraniteljka",
+  "istorik",
+  "istorika",
+  "jaganjčići",
+  "kamenolomci",
+  "kapilejima",
+  "kapilejom",
+  "kazo",
+  "klauzura",
+  "kljenut",
+  "klopkanje",
+  "konviktica",
+  "lebdile",
+  "ludastim",
+  "masabjelski",
+  "masabjelskih",
+  "masabjelskim",
+  "masabjelskoj",
+  "masabjelsku",
+  "mimonaravnost",
+  "mrzovoljasta",
+  "munjevnom",
+  "muso",
+  "najzanimivija",
+  "nakazili",
+  "načelničke",
+  "nesravnjivom",
+  "neverski",
+  "neverskih",
+  "neverskog",
+  "neverskoga",
+  "novicijatske",
+  "novicijatskoj",
+  "odmijeva",
+  "odrezivanje",
+  "odrezuje",
+  "odrezuju",
+  "oprovrgla",
+  "otmen",
+  "otmenog",
+  "otpokori",
+  "otsada",
+  "otsjeli",
+  "otsjevu",
+  "otstrani",
+  "otsutnosti",
+  "očar",
+  "paličicu",
+  "pirenejka",
+  "pirenejska",
+  "pirenejske",
+  "pirenejski",
+  "pirenejskih",
+  "pirenejskim",
+  "pirenejsko",
+  "pirenejskom",
+  "postostručuju",
+  "postulanticama",
+  "postulantice",
+  "postulantici",
+  "potrebnika",
+  "potrkuje",
+  "preodabranja",
+  "pretsjeda",
+  "pretsjednik",
+  "pretstavnici",
+  "pretstojnica",
+  "pretstojnice",
+  "pretstojnicu",
+  "prkošljivkom",
+  "rascvatena",
+  "recitovala",
+  "runašce",
+  "sakristanku",
+  "sanjarka",
+  "sazivlje",
+  "sedamdesetpetgodišnjica",
+  "soy",
+  "sretstvo",
+  "superiora",
+  "susestara",
+  "susestrama",
+  "susestre",
+  "tarpska",
+  "tarpske",
+  "tarpski",
+  "tarpskih",
+  "tarpskom",
+  "trulenja",
+  "tupoglavkom",
+  "ubogarku",
+  "uhađa",
+  "ukrašivati",
+  "unakrštena",
+  "unakrštene",
+  "uršulinki",
+  "ušutile",
+  "ušutilo",
+  "vidjeva",
+  "vijesnica",
+  "višnjica",
+  "višnjicom",
+  "vjeresiju",
+  "zer",
+  "četrnaestgodišnjoj",
+  "šestnaestgodišnja",
+  "šestnaestgodišnje",
+  "šezdesetorice",
+  "žežete",
+  "živovanje"
+ ],
+ "fix": [
+  ["druge svete godine t\\. j\\. 1935 uz", "druge svete godine t. j. 1933 uz"],
+  ["istom godine 1955 okitila", "istom godine 1933 okitila"],
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "Bar-- narda",
+   "Bernarda"
+  ],
+  [
+   "pro“ glasa",
+   "proglasa"
+  ],
+  [
+   " ii še dai Marija",
+   " Marija"
+  ],
+  [
+   "pokazati\\.\\. Da ina ovom",
+   "pokazati. Da i na ovom"
+  ],
+  [
+   "svojugospoju",
+   "svoju gospoju"
+  ],
+  [
+   " iono glasno",
+   " i ono glasno"
+  ],
+  [
+   "\\bsje- - kire",
+   "sjekire"
+  ],
+  [
+   "aure- - olom",
+   "aureolom"
+  ],
+  [
+   "neugod\\*- noj|neugod[*] ?- ?noj",
+   "neugodnoj"
+  ],
+  [
+   "\\bBe rnardica",
+   "Bernardica"
+  ],
+  [
+   "bo-- lesnice",
+   "bolesnice"
+  ],
+  [
+   " lurdske djevoj« čice",
+   " lurdske djevojčice"
+  ],
+  [
+   "nakazilil“",
+   "nakazili!“"
+  ],
+  [
+   "pozaj« miti",
+   "pozajmiti"
+  ],
+  [
+   "Bernardici ina ovom",
+   "Bernardici i na ovom"
+  ],
+  [
+   "zasjenjeno_lipama",
+   "zasjenjeno lipama"
+  ],
+  [
+   "primjer_u ",
+   "primjer u "
+  ],
+  [
+   "smrtna viđenja",
+   "smrtna viđenja"
+  ],
+  [
+   "»,Na čast",
+   "„Na čast"
+  ],
+  [
+   "»(?=[A-ZČŠŽ])",
+   "„"
+  ],
+  [
+   "svetical —",
+   "svetica! —"
+  ],
+  [
+   " ć?ospoja udost",
+   " gospoja udost"
+  ],
+  [
+   "Ćospoja",
+   "Gospoja"
+  ],
+  [
+   "samo tol“",
+   "samo to!“"
+  ],
+  [
+   "\\bDahle\\b",
+   "Dakle"
+  ],
+  [
+   " '(?= |$)",
+   ""
+  ],
+  [
+   "Maj- Re",
+   "Majke"
+  ],
+  [
+   "(?<=[.!?])\\. ?'?$",
+   ""
+  ],
+  [
+   "Edaatg|edaatg",
+   "edaatg"
+  ],
+  [
+   "\\.:$",
+   "."
+  ],
+  [
+   "milosrđa“\\.\\.",
+   "milosrđa“."
+  ],
+  [
+   "žuri\\. se\\. iz",
+   "žuri se iz"
+  ],
+  [
+   "kući\\. mlin",
+   "kući mlin"
+  ],
+  [
+   "se\\.oko",
+   "se oko"
+  ],
+  [
+   "Bernardice\\. spremi",
+   "Bernardice, spremi"
+  ],
+  [
+   "glumice 7“",
+   "glumice?“"
+  ],
+  [
+   "njihovo\\. zel",
+   "njihovo zel"
+  ],
+  [
+   " j$",
+   ""
+  ]
+ ],
+ "words": {
+  "ehkstatičarke": "ekstatičarke",
+  "coulice": "cokulice",
+  "oglčdala": "ogledala",
+  "privijedaš": "pripovijedaš",
+  "redorvitije": "redovitije",
+  "vijećhice": "vijećnice",
+  "račučunaju": "računaju",
+  "dwadesetog": "dvadesetog",
+  "maučiti": "naučiti",
+  "ohkitilo": "okitilo",
+  "itjelesne": "tjelesne",
+  "triumi": "triumf",
+  "zvonhki": "zvonki",
+  "nedjelivoga": "nedjeljivoga"
+ }
+}

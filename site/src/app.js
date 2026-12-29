@@ -60,6 +60,21 @@ export const asked = {
     for (let n = MOST; n; n >>= 1) if (store.set("asked", l.slice(0, n))) return;      // no room left: keep fewer
   },
   put: (l) => store.set("asked", l),
+  title: (x) => x.t || x.q.replace(/^./u, (c) => c.toUpperCase()),      // t: the question written properly (write() in spelling.js)
+  // Takes out the questions that out() names; they can be brought back for a few seconds. draw: shows the list again
+  drop(out, draw) {
+    const l = asked.all(), x = l.filter(out); if (x.length) asked.put(l.filter((y) => !out(y))); draw(); if (!x.length) return;
+    toast(T("Question deleted", "Pitanje obrisano"), () => { const now = asked.all(); asked.put([...now, ...x.filter((y) => !now.some((z) => z.at === y.at))].sort((a, b) => b.at - a.at)); draw(); });
+  },
+  // Questions kept before they were written properly, or while the word lists were missing.
+  async tidy(draw) {
+    if (asked.all().every((x) => x.t)) return;
+    try {
+      const { Speller, title } = await import("./spelling.js"), { WORDS } = await import("./parts.js"), s = {};
+      for (const l of ["hr", "en"]) { const r = await fetch(`${ROOT}m/${WORDS}/${l}.txt`); if (!r.ok) return; s[l] = new Speller(await r.text(), l); }
+      asked.put(asked.all().map((x) => (x.t ? x : { ...x, t: title(x.q, s, x.lang) || x.q }))); draw();
+    } catch { /* they are shown as they were typed */ }
+  },
 };
 
 // A passage kept on this device, as the same card the results show.

@@ -8,6 +8,8 @@
 Each book has one settings file, pipeline/hr/<slug>.json:
   title, author, dates, about, translator, edition, written, shelf, order        as printed in the book; never guessed
   ia: identifier, file: which text of the item (0 = the first), evidence: the title page as read, rights: why it is in the public domain
+  text_file: name of the raw text when it is not the archive's own but our reading of the same page scans (tesseract, hrv, 300 dpi)
+  second: name of a second reading of the same scans; the finished text is held against it word by word (hr_second.py)
   twin: slug of the same work in the English library
   start, stop     regular expressions: first line to keep, first line after the text (nth, stopnth: which match, from 0)
   cuts            [[from, to]] parts to leave out (indexes, notices, lists of subscribers); "to" is kept
@@ -40,7 +42,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); LIB = os.path.join(HERE, "../
 
 def settings(): return {os.path.basename(f)[:-5]: json.load(open(f, encoding="utf8")) for f in sorted(glob.glob(HERE + "/hr/*.json"))}
 def raw(root, o):
-    f = f"{root}/hr/txt/{o['ia']}" + (f"__{o['file']}" if o.get("file") else "") + ".txt"
+    f = f"{root}/hr/txt/{o.get('text_file') or o['ia']}" + (f"__{o['file']}" if o.get("file") else "") + ".txt"
     t = open(f, encoding="utf8", errors="replace").read()
     return [re.sub(r"\s+", " ", l).strip() for l in t.replace("¬", "-").replace("\u00ad", "-").split("\n")]
 
@@ -225,7 +227,10 @@ if __name__ == "__main__":
             L = raw(root, o); n = int(opts[-1]) if opts[-1].isdigit() else 80; k = next((i for i, l in enumerate(L) if o.get("start") and re.search(o["start"], l)), 0)
             for i in range(max(0, k - 10), min(len(L), k + n)): print(i, L[i])
             continue
-        t = book(root, slug, o, W); open(f"{LIB}/texts/{slug}.txt", "w", encoding="utf8").write("\n".join(t) + "\n")
+        t = book(root, slug, o, W)
+        if o.get("second"):
+            import hr_second; t, seen, log, _ = hr_second.second(t, hr_second.reading(f"{root}/hr/txt/{o['second']}.txt"), W, o.get("names", [])); hr_second.remember(slug, seen); print("   second reading:", dict(log))
+        open(f"{LIB}/texts/{slug}.txt", "w", encoding="utf8").write("\n".join(t) + "\n")
         ps = [l for l in t if l and not l.startswith("# ")]; bad = [doubtful(p, W) for p in ps]; n = sum(len(p.split()) for p in ps)
         print(f"{slug}: {n} words, {sum(l.startswith('# ') for l in t)} sections, {len(ps)} paragraphs, {sum(not b for b in bad) * 100 // max(1, len(ps))}% without a doubtful word")
         if "--check" in opts:

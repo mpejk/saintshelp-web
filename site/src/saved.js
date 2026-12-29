@@ -21,7 +21,7 @@ function draw() {
   let last = "", h = "";
   for (const x of asked.all()) {
     const d = near(x.at); if (d !== last) h += `<h2 class="day">${esc(d)}</h2>`; last = d;
-    h += `<div class="q"><details data-at="${x.at}"><summary><b lang="${x.lang}">${esc(x.q)}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${x.q}`)}">${bin}</button></div>`;
+    h += `<div class="q"><details data-at="${x.at}"><summary><b lang="${x.lang}">${esc(asked.title(x))}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${asked.title(x)}`)}">${bin}</button></div>`;
   }
   list.innerHTML = h; kept.innerHTML = saved.all().map((q) => card(q, icons)).join(""); markSaved(kept); counts();
   for (const b of $$("[data-act=save]", kept)) {              // here a saved passage can only be taken out
@@ -39,8 +39,7 @@ list.addEventListener("toggle", (e) => { if (e.target.open) fill(e.target); }, t
 list.addEventListener("click", (e) => {
   const b = e.target.closest("[data-del]"); if (!b) return;
   const l = asked.all(), at = +b.dataset.del, i = l.findIndex((x) => x.at === at); if (i < 0) return draw();
-  asked.put(l.filter((x) => x.at !== at)); redraw(); ($$(".q .bin", list)[Math.min(i, l.length - 2)] || $("#tab-asked")).focus({ preventScroll: true });
-  toast(T("Question deleted", "Pitanje obrisano"), () => { const now = asked.all(); if (now.some((x) => x.at === at)) return; asked.put([...now, l[i]].sort((x, y) => y.at - x.at)); redraw(); });
+  asked.drop((x) => x.at === at, redraw); ($$(".q .bin", list)[Math.min(i, l.length - 2)] || $("#tab-asked")).focus({ preventScroll: true });
 });
 kept.addEventListener("click", (e) => {
   const b = e.target.closest(".bin"); if (!b) return;
@@ -81,6 +80,7 @@ $("#clear").addEventListener("click", () => {
 });
 $("#export").addEventListener("click", () => {
   const p = (q) => plain(q) + "\n" + full(q.url), l = asked.all(), k = saved.all(), a = document.createElement("a");
-  const text = [l.length && T("QUESTIONS", "PITANJA"), ...l.map((x) => `${x.q}\n${day(x.at)}\n\n${x.a.map(p).join("\n\n")}`), k.length && T("SAVED PASSAGES", "SPREMLJENI ODLOMCI"), ...k.map(p)].filter(Boolean).join("\n\n\n");
+  const text = [l.length && T("QUESTIONS", "PITANJA"), ...l.map((x) => `${asked.title(x)}\n${day(x.at)}\n\n${x.a.map(p).join("\n\n")}`), k.length && T("SAVED PASSAGES", "SPREMLJENI ODLOMCI"), ...k.map(p)].filter(Boolean).join("\n\n\n");
   a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" })); a.download = "saintshelp.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 });
+asked.tidy(redraw);

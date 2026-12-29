@@ -33,7 +33,7 @@ test(lang + ": every book has a complete, old enough and checkable source", () =
     for (const k of ["title", "author", "about", "edition", "shelf"]) assert(b[k], `${b.slug} lacks ${k}`);
     assert(shelves.has(b.shelf), b.slug); assert.match(b.source.url, /^https:\/\//); assert(b.source.name, b.slug);
     const years = b.edition.match(/\b1[5-9]\d\d\b|19th century/g); assert(years, `${b.slug}: no year in "${b.edition}"`);
-    assert(years.every((y) => parseInt(y) < 1930), `${b.slug}: ${b.edition}`); assert(b.words > (lang === "hr" ? 900 : 1500), `${b.slug} is only ${b.words} words`);
+    assert(years.every((y) => parseInt(y) < (lang === "hr" ? 1946 : 1930)), `${b.slug}: ${b.edition}`); assert(b.words > (lang === "hr" ? 900 : 1500), `${b.slug} is only ${b.words} words`);
   }
 });
 

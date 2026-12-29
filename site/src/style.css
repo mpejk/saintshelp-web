@@ -125,7 +125,7 @@ details{border-top:1px solid var(--line)}summary{padding:10px 0;cursor:pointer}s
 #resume{margin:20px 0 0}#resume a{display:inline-flex;align-items:center;min-height:44px}
 
 /* the notebook */
-.before{margin-top:34px;text-align:center}.before h2{margin:0 0 4px}.before ul{list-style:none;margin:0;padding:0}.before li a{display:block;padding:9px 0;font:400 20px/1.35 var(--read);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.before li a:hover{color:var(--red)}
+.before{margin-top:34px;text-align:center}.before h2{margin:0 0 4px}.before ul{list-style:none;margin:0;padding:0}.before li{position:relative}.before li .bin{position:absolute;right:-10px;top:0;width:44px;height:100%;display:grid;place-items:center;color:var(--soft)}.before li a{display:block;padding:9px 40px;font:400 20px/1.35 var(--read);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.before li a:hover{color:var(--red)}
 .tabs{display:flex;justify-content:center;gap:8px 32px;margin:0 0 22px;border-bottom:1px solid var(--line)}.tabs button{min-height:50px;font:400 21px/1.2 var(--head);color:var(--soft);border-bottom:2px solid transparent;margin-bottom:-1px}.tabs [aria-selected=true]{color:var(--red);border-color:var(--red)}
 .day{font-size:19px;margin:34px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}.day:first-child{margin-top:0}
 .q{position:relative;border-top:1px solid var(--line)}.day+.q{border-top:0}.q details{border:0}.q>.bin{position:absolute;right:-10px;top:8px;width:44px;height:44px;display:grid;place-items:center;color:var(--soft)}.bin:hover{color:var(--red)}

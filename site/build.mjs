@@ -158,7 +158,7 @@ const totalWords = books.reduce((a, b) => a + b.words, 0);
 page("library/", {
   title: T("Library – SaintsHelp", "Knjižnica – SaintsHelp"), page: "library", script: "library",
   desc: T(`${books.length} books by and about the saints, free to read.`, `${books.length} ${many(books.length)} svetaca i o svecima, besplatno.`),
-  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain.`, `${books.length} ${many(books.length)}, ${n0(Math.round(totalWords / 1e5) / 10)} milijuna riječi. Sve su tiskane na hrvatskom prije 1930. i u javnoj su domeni.`)}</p>
+  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain.`, `${books.length} ${many(books.length)}, ${n0(Math.round(totalWords / 1e5) / 10)} milijuna riječi. Sve su tiskane na hrvatskom do 1945. i u javnoj su domeni.`)}</p>
 <p id="resume" hidden></p>
 <label class="field"><span class="vh">${T("Find a book or author", "Pronađi knjigu ili autora")}</span><input id="find" type="search" autocomplete="off" ${attr("placeholder", "Find a book or author", "Pronađi knjigu ili autora")}></label>
 <div role="status"><p id="none" hidden>${T("No book or author by that name.", "Nema knjige ni autora s tim imenom.")}</p></div>
@@ -181,7 +181,7 @@ for (const b of books) {
   page(`library/${b.slug}/`, {
     title: `${b.title} – ${b.author}`, desc: T(`Read ${b.title} by ${b.author} in full, or search inside it.`, `${b.title}, ${b.author}: cijeli tekst i pretraživanje.`), page: "library", script: "library", exact: !!twinOf(b), twin: OTHER.E.dir + (twinOf(b) ? `library/${twinOf(b).slug}/` : "library/"),
     body: `<p class="crumb"><a href="${HOME}library/">${T("Library", "Knjižnica")}</a></p><h1>${esc(b.title)}</h1>
-<p class="lead"><b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about)}.</span>` : ""}</p>
+<p class="lead"><b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about.replace(/\.$/, ""))}.</span>` : ""}</p>
 <p class="go"><a class="btn" id="start" href="${HOME}read/${b.slug}/1/">${T("Start reading", "Počni čitati")}</a></p>
 <form class="inside" action="${HOME}" method="get"><input type="hidden" name="in" value="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input name="q" type="search" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
 ${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Passages with a doubtful word are left out of the search results. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] marks a place where words are unreadable in the scan or were left out." : ""}`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a> ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Odlomci s dvojbenom riječju ne prikazuju se u rezultatima pretrage. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Znak […] označuje mjesto gdje su riječi na snimci nečitljive ili su izostavljene." : ""}`)}</p>` : ""}
@@ -246,7 +246,7 @@ page("about/", {
 if (!HR) fs.copyFileSync(path.join(OUT, "about/index.html"), path.join(OUT, "about.html"));
 if (!HR) write("404.html", shell({ base: BASE, home: BASE, site: SITE, v, path: "", title: "Page not found – SaintsHelp", desc: "", page: "", head: '<meta name="robots" content="noindex">', body: `<h1>This page does not exist.</h1><p class="lead">The address may have changed when the site was rebuilt.<br><span lang="hr">Ova stranica ne postoji. Adresa se možda promijenila.</span></p><p class="go"><a class="btn" href="${BASE}">Go to the search</a> <a class="btn quiet" lang="hr" href="${BASE}hr/">Na hrvatski</a></p>` }));
 }
-write("js/parts.js", `export const icons = ${JSON.stringify(ACTIONS)}[document.documentElement.lang], bin = ${JSON.stringify(icons.bin)};\n`);
+write("js/parts.js", `export const icons = ${JSON.stringify(ACTIONS)}[document.documentElement.lang], bin = ${JSON.stringify(icons.bin)}, WORDS = ${JSON.stringify(WORDS)};\n`);
 for (const old of ["login", "app", "app/ask", "app/books", "admin"]) write(old + "/index.html", `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${BASE}"><title>SaintsHelp</title><a href="${BASE}">SaintsHelp</a>`);
 for (const { E, books } of EDS) for (const b of books) b.pages.forEach((_, k) => paths.push(`${E.dir}read/${b.slug}/${k + 1}/`));
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.txt\n`);

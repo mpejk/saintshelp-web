@@ -62,3 +62,8 @@ test("a misspelled question is read rightly", async () => {
   assert.equal((await ask("how to forgve", { exact: true })).read, "how to forgve");
 });
 test("a question written rightly is left as it is", () => { for (const q of ["How do I forgive someone who hurt me?", "What did Chrysostom say about the theatre?", "St. Thérèse on little things", "I don't know what to do", "my husband's anger", "is yoga okay", "Kako oprostiti?", "colour and honour", "God's will", "TikTok"]) assert.equal(e.read(q), q); });
+test("a question about a saint opens that saint's own Life", async () => {
+  for (const [q, book] of [["Who was St. Monica?", /monica/], ["St Francis of Assisi and poverty", /life-of-francis/], ["who is the Curé d'Ars", /vianney/], ["st rita impossible causes", /rita/]]) {
+    const r = await e.search(q); assert.equal(r.read, q); assert(r.ids.length, `${q}: nothing found`); assert.match(e.bookOf(r.ids[0]).slug, book, q);
+  }
+});
