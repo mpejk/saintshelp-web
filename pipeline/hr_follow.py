@@ -7,10 +7,19 @@ Follows pipeline/hr-out.json, site/answers.hr.json, site/themes.hr.json and the 
 import difflib, json, os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); OLD = sys.argv[1] if len(sys.argv) > 1 else ""; NEW = R + "/library/hr/texts"
 flat = lambda l: re.sub(r"\s+", " ", l.replace("\\n", " ")).strip()
+def keys(lines):
+    """[(chapter, verse) or None, line]"""
+    c = None
+    for l in lines:
+        if l.startswith("# "): c = l
+        m = re.match(r"\[(\d+)\] ", l); yield (c, m[1]) if m else None, l
 class Book:
     def __init__(self, slug):
         r = lambda d: [flat(l) for l in open(f"{d}/{slug}.txt", encoding="utf8").read().split("\n")]
-        self.a, self.b = r(OLD), r(NEW); assert len(self.a) == len(self.b), slug + ": not the same paragraphs"; self.changed = [i for i, (x, y) in enumerate(zip(self.a, self.b)) if x != y]
+        self.a, self.b = r(OLD), r(NEW)
+        if len(self.a) != len(self.b):                                                                # Scripture with verses put back: the same verse of the same chapter
+            b = {k: l for k, l in keys(self.b) if k}; self.b = [b.get(k, l) for k, l in keys(self.a)]
+        assert len(self.a) == len(self.b), slug + ": not the same paragraphs"; self.changed = [i for i, (x, y) in enumerate(zip(self.a, self.b)) if x != y]
     def follow(self, w, whole=False):
         w = flat(w)
         for i in self.changed:

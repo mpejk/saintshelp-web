@@ -40,6 +40,7 @@ OLD = [("medju", "među"), ("gj", "đ"), ("dj", "đ"), ("ie", "ije"), ("ie", "je
 ENDS = [("ah", "a"), ("ih", "a"), ("ijuh", "i"), ("om", "em"), ("em", "om"), ("i", "ima"), ("imi", "im"), ("ami", "ama"), ("am", "ama"), ("im", "ima"), ("jeh", "ih"), ("ijeh", "ih"), ("ijem", "im"), ("iem", "im"), ("ieh", "ih"), ("ijemi", "im"), ("oj", "om"), ("dne", "dana"), ("še", "h"), ("aše", "ao"), ("jaše", "io"), ("jahu", "ili"), ("ahu", "ali"), ("avši", "ati"), ("ivši", "iti"), ("av", "ati"), ("iv", "iti"), ("uć", "u"), ("eć", "e"), ("ći", "ti"), ("e", "a"), ("u", "a"), ("ju", "đu"), ("a", ""), ("nost", "an"), ("nosti", "an"), ("nošću", "an"), ("telj", "ti"), ("ost", "")]
 PRE = ("ne", "naj", "pre", "u", "po", "pri", "iz", "za", "na", "od", "o", "s", "do", "raz", "pred", "nad", "sve", "polu", "pro", "ob", "bez", "is", "ras", "uz", "nada", "blago", "bogo")
 
+PLAIN = str.maketrans("àáâèéêȅȁȉȍȕìíîòóôùúû", "aaaeeeeaiouiiiooouuu")
 class Words:
     """known(w): a real word, in old or new spelling.   fix(w): the certain correction of a misreading, or the word itself."""
     def __init__(self, raw):
@@ -66,6 +67,7 @@ class Words:
     def known(self, w):
         w = w.lower().replace("’", "'")
         if w in self.memo: return self.memo[w]
+        if re.search("[àáâèéêȅȁȉȍȕìíîòóôùúû]", w): x = w.translate(PLAIN); return self.known(x)                 # accents some prints set (sâm, farisejâ)
         k = w not in SURE and (len(w) < 3 or w in self.dict or w in self.extra)
         if w in SURE: self.memo[w] = False; return False
         if not k and self.df.get(w, 0) >= 3: k = not self.slip(w)

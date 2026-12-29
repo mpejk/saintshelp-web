@@ -15,7 +15,7 @@ Nothing is invented: every correction is what the other reading has at the same 
 Headings stay as they are. Without --write it only counts and shows samples. hr_import.py applies it at the end of a book when its settings have "second"."""
 import bisect, collections, difflib, glob, json, math, os, pickle, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from hr_words import Words, WORD
+from hr_words import Words, WORD, PLAIN
 HERE = os.path.dirname(os.path.abspath(__file__)); SEEN = HERE + "/hr-seen.json"; TEXTS = os.path.join(HERE, "../library/hr/texts")
 
 def tokens(t): return [(m.group(), m.start(), m.end()) for m in WORD.finditer(t)]
@@ -66,14 +66,15 @@ class Pairs:
     def __init__(self, root):
         f = root + "/hr/pairs.pkl"
         if not os.path.exists(f):
-            one, two = collections.Counter(), collections.Counter()
+            one, two, cap = collections.Counter(), collections.Counter(), collections.Counter()
             for p in sorted(glob.glob(TEXTS + "/*.txt")):
                 for l in open(p, encoding="utf8"):
                     if l.startswith("#"): continue
+                    cap.update(w.lower() for w in re.findall(r"(?<=[a-zčćžšđ,] )[A-ZČĆŽŠĐ][a-zčćžšđ]+", l))                  # names, in the middle of a sentence
                     for s in re.split(r"[^\w\s'’-]+|\\n", l.lower()):
                         w = WORD.findall(s); one.update(w); two.update(zip(w, w[1:]))
-            pickle.dump((one, {k: n for k, n in two.items()}), open(f, "wb"))
-        self.one, self.two = pickle.load(open(f, "rb")); self.N = sum(self.one.values())
+            pickle.dump((one, dict(two), cap), open(f, "wb"))
+        self.one, self.two, self.cap = pickle.load(open(f, "rb")); self.N = sum(self.one.values())
     def fits(self, l, w, r, own=0):                                                              # log of the chance of w between l and r; own: this very place already counts once
         p = lambda x, o=0: (max(0, self.one.get(x, 0) - o) + .05) / self.N; K = 6
         s = math.log(p(w, own))
@@ -126,6 +127,7 @@ def second(lines, other, W, names=(), P2=None):
     def text(s, t): return re.sub(r"\s+", " ", other[b[s][1]:b[t - 1][2]])
     def word(p, q):                                                                               # one word against one word
         u, v = a[p][0], b[q][0]; x, y = la[p], lb[q]
+        if x.translate(PLAIN) != x and near(x.translate(PLAIN), y, .6): return                      # an accent that is printed (farisejâ) and that the second reader passed over
         if badcase(u, v, True) or P2 and any(z != y and P2.one.get(z, 0) > 8 * P2.one.get(y, 0) + 8 for z in (y.replace("ć", "č"), y.replace("č", "ć"), y.replace("š", "s", 1), y.replace("ž", "z", 1))): return        # "sušićave": misread there as well
         if not ok(u):
             if ok(v) and sure(v) and (min(len(u), len(v)) > 3 and near(u, v) or abs(len(u) - len(v)) <= 1 and near(u, v, .34 if len(u) > 2 else 0) and P2 and P2.fits(edge(p, True), y, edge(p, False)) > P2.fits(edge(p, True), x, edge(p, False), 1) + 3): put(a[p][1], a[p][2], v, "no word")
@@ -139,7 +141,7 @@ def second(lines, other, W, names=(), P2=None):
     for k, (j1, j2) in P.items():
         if isinstance(k, int):
             w = a[k][0]; z = b[j1][0]
-            if P2 and w[0] in "SŠCČĆZŽVOUPKJ" and z == w.lower() and k and T[a[k - 1][2]:a[k][1]] == " " and a[k - 1][0].lower() not in ("sv", "bl", "gosp", "dr") and "\n" not in other[max(0, b[j1][1] - 2):b[j1][1]] and P2.one.get(z, 0) > 40: put(a[k][1], a[k][2], z, "small letter")
+            if P2 and w[0] in "SŠCČĆZŽVOUPKJ" and z == w.lower() and k and T[a[k - 1][2]:a[k][1]] == " " and a[k - 1][0].lower() not in ("sv", "bl", "gosp", "dr") and "\n" not in other[max(0, b[j1][1] - 2):b[j1][1]] and P2.one.get(z, 0) > 40 and P2.cap.get(z, 0) < P2.one[z] * .3: put(a[k][1], a[k][2], z, "small letter")
             if len(w) > 4 and w[0].islower() and not ok(w) and not accent(w.lower(), W) and not slip(w.lower(), W) and "\n" not in other[max(0, b[j1][1] - 1):b[j1][2] + 1]: seen.add(w.lower()); log["confirmed"] += 1
             continue
         i1, i2 = k; n, m = i2 - i1, j2 - j1; mine = [ok(a[i][0]) for i in range(i1, i2)]; theirs = all(ok(b[j][0]) and sure(b[j][0]) for j in range(j1, j2))

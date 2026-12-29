@@ -10,7 +10,7 @@
      "hr": "Kako moliti",
      "q": "How should I pray?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 30, "[8] Vi dakle ne budite kao oni; jer"],
+      ["sveto-pismo-evandjelja-stadler", 32, "[8] Vi dakle ne budite kao oni; jer"],
       ["filotea", 123, "5. Kad se Bogu počneš moliti to srcem"],
       ["neven-cvijece", 31, "Kada treba da se moliš? „Molite bez prestanka,\""],
       ["zivot-gospodina-nasega-isusa-krista", 1097, "Ne molimo se Bogu zato, kao da on"],
@@ -62,10 +62,10 @@
      "q": "Trusting in divine providence, abandonment to God",
      "passages": [
       ["povijest-jedne-duse", 391, "Onda sam tražila u Sv. Pismu uputu o"],
-      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["sveto-pismo-evandjelja-stadler", 35, "[24] Niko ne može dva gospodara služiti; jer"],
       ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
       ["duhovni-dnevnik", 959, "Postavimo svoje pouzdanje u Boga i odlučimo tvrdo,"],
-      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"]
+      ["sveto-pismo-evandjelja-stadler", 766, "[26] A utješitelj Duh Sveti, kojega će Otac"]
      ]
     },
     {
@@ -101,8 +101,8 @@
      "q": "The mercy of God towards sinners who return",
      "passages": [
       ["povijest-jedne-duse", 926, "Poradi onih, koji ga ljube i koji se"],
-      ["sveto-pismo-evandjelja-stadler", 480, "[18] Ustat ću, i idem k ocu svojemu,"],
-      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["sveto-pismo-evandjelja-stadler", 532, "[16] I željaše napuniti trbuh svoj raščićima, što"],
+      ["sveto-pismo-evandjelja-stadler", 529, "[1] I približavahu se k njemu carinici i"],
       ["povijest-jedne-duse", 715, "»Ta kad bi on jasno vidio i znao"],
       ["duhovni-dnevnik", 981, "I nek je tko učinio ili čini mnogo"]
      ]
@@ -113,7 +113,7 @@
      "hr": "Ispovijed",
      "q": "Why should I confess my sins to a priest?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 735, "[20] I ovo rekavši pokaza im ruke i"],
+      ["sveto-pismo-evandjelja-stadler", 812, "[18] I otide Marija Magdalena i javi učenicima:"],
       ["kateheticke-propovijedi-8", 227, "Vilelm, vojvoda od Akvitanije, pogje na neko vrijeme"],
       ["vjecno-klanjanje", 669, "Ti mi govoriš: Dogji k meni ti, koji"],
       ["zivot-i-nauka-isusa-krista-3", 812, "Promisli neizmjernu sreću, što ti dade Isus u"],
@@ -139,11 +139,11 @@
      "hr": "Napasti protiv vjere",
      "q": "I have doubts against the faith",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 99, "[26] I vidjevši ga gdje ide po moru"],
+      ["sveto-pismo-evandjelja-stadler", 105, "[26] I vidjevši ga gdje ide po moru"],
       ["razmatranja-za-svaki-dan", 23, "Pokajanje. Tisuću Te puta molim, oprosti mi nevjeru"],
       ["kateheticke-propovijedi-1", 152, "Tako čvrsto moramo i mi vjerovati u istine"],
       ["razmatranja-za-svaki-dan", 908, "Čuvstva. Vjera. Bože moj, podvrgavam Ti se u"],
-      ["sveto-pismo-evandjelja-stadler", 105, "[23] A on joj ne odgovori ni riječi."]
+      ["sveto-pismo-evandjelja-stadler", 111, "[23] A on joj ne odgovori ni riječi."]
      ]
     },
     {
@@ -156,7 +156,7 @@
       ["neven-cvijece", 143, "Poniznost je najljepši ures čovjeka, ona stvara mir"],
       ["duhovni-dnevnik", 114, "Ponizne osobe, koje se u sebi nizkima drže,"],
       ["nasljeduj-hrista", 25, "Ne uznesi se dobrim djelima svojim, jer su"],
-      ["sveto-pismo-evandjelja-stadler", 471, "[10] Nego kad te ko pozove, došavši sjedni"]
+      ["sveto-pismo-evandjelja-stadler", 523, "[10] Nego kad te ko pozove, došavši sjedni"]
      ]
     },
     {
@@ -178,7 +178,7 @@
      "hr": "Nebo",
      "q": "What will the happiness of heaven be like?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["sveto-pismo-evandjelja-stadler", 760, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
       ["iskrice-ljubavi", 846, "Prepusti dakle bezutješno tugovanje onima, koji nemaju nikakva"],
       ["nasljeduj-hrista", 417, "Zato podigni lice svoje k nebu. Evo ja"],
       ["pomoc-u-bolesti", 369, "Ako bolesnik često diže svoje srce k Bogu"],
@@ -205,7 +205,7 @@
      "q": "Persevering to the end in the spiritual life",
      "passages": [
       ["zivot-i-nauka-isusa-krista-3", 1527, "Ne kloni duhom, ako odmah ne dobiješ, što"],
-      ["sveto-pismo-evandjelja-stadler", 694, "[1] Ja sam pravi čokot, i Otac je"],
+      ["sveto-pismo-evandjelja-stadler", 768, "[1] Ja sam pravi čokot, i Otac je"],
       ["zivot-i-nauka-isusa-krista-3", 1625, "Divi se neustrašivosti Isusovoj, i uči se od"],
       ["nasljeduj-hrista", 35, "Trebalo bi da revnost naša i napredak naš"],
       ["pouka-o-molitvi", 42, "Bog često ne uslišava odmah naših molitava, jer"]
@@ -223,8 +223,8 @@
      "hr": "Zabrinutost",
      "q": "How do I stop being anxious and worrying about the future?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 72, "[28] Hodite k meni svi, koji ste umorni"],
-      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["sveto-pismo-evandjelja-stadler", 75, "[26] Da, Oče, jer bi tako povoljno tebi."],
+      ["sveto-pismo-evandjelja-stadler", 35, "[24] Niko ne može dva gospodara služiti; jer"],
       ["nasljeduj-hrista", 379, "1. Sinko, povjeri mi uvijek svoju stvar; ja"],
       ["kateheticke-propovijedi-1", 963, "Ne treba se dakle bojati, kako ćete u"],
       ["duhovni-dnevnik", 952, "Kada se bavimo svagdanjim poslovima i potrebama, ne"]
@@ -249,7 +249,7 @@
      "hr": "Tuga",
      "q": "What helps against sadness and dejection of spirit?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["sveto-pismo-evandjelja-stadler", 760, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
       ["nasljeduj-hrista", 341, "I zato se dogagja, da sve malo koristi,"],
       ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
       ["ljubav-isusova", 387, "26. Ne mučite se uzalud i ne umnažajte"],
@@ -277,7 +277,7 @@
      "passages": [
       ["povijest-jedne-duse", 922, "To eto, moj brate, mislim ja o pravednosti"],
       ["nasljeduj-hrista", 343, "3. Po navadi je ljudskoj takvim se utvarama"],
-      ["sveto-pismo-evandjelja-stadler", 99, "[26] I vidjevši ga gdje ide po moru"],
+      ["sveto-pismo-evandjelja-stadler", 105, "[26] I vidjevši ga gdje ide po moru"],
       ["duhovni-dnevnik", 959, "Postavimo svoje pouzdanje u Boga i odlučimo tvrdo,"],
       ["duhovni-dnevnik", 979, "Božji sluga nema se ničega bojati i malo"]
      ]
@@ -290,7 +290,7 @@
      "passages": [
       ["nasljeduj-hrista", 145, "Njega ljubi i njega čuvaj sebi za prijatelja,"],
       ["isus-krist", 2774, "Mi tako rado pohađamo svoje prijatelje i znance,"],
-      ["sveto-pismo-evandjelja-stadler", 696, "[10] Ako zapovijesti moje uzdržite, ostat ćete u"],
+      ["sveto-pismo-evandjelja-stadler", 770, "[8] Tim se proslavljuje Otac moj, da rod"],
       ["iskrice-ljubavi", 308, "Možda si rastresen, jer te što uvrijedilo i"],
       ["duhovni-dnevnik", 931, "Sv. Tereza jednom reče: Sad bistro poznajem, da"]
      ]
@@ -301,7 +301,7 @@
      "hr": "Zavist",
      "q": "I am jealous of the good fortune of others",
      "passages": [
-      ["vjezbaj-se-u-savrsenosti-1", 548, "Sveci, da bolje rastumače svojstvo i učinak ove"],
+      ["vjezbaj-se-u-savrsenosti-1", 547, "Sveci, da bolje rastumače svojstvo i učinak ove"],
       ["nasljeduj-hrista", 246, "Unigje li ti u dušu milost nebeska i"],
       ["neven-cvijece", 88, "Budi zadovoljna, moja draga djevojko, sa svim što"],
       ["zivot-i-nauka-isusa-krista-3", 1622, "Oduravaj gadnu strast zavisti. Bdij nad srcem svojim."],
@@ -329,7 +329,7 @@
      "passages": [
       ["povijest-jedne-duse", 891, "Da, imaš pravo, Isus se zadovoljava jednim pogledom,"],
       ["povijest-jedne-duse", 915, "O moj brate, otkad je i meni dano"],
-      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["sveto-pismo-evandjelja-stadler", 529, "[1] I približavahu se k njemu carinici i"],
       ["duhovni-boj", 188, "Sredstvo, da sebi povratiš ovaj mir, jest ovo,"],
       ["povijest-jedne-duse", 899, "O moja mala Marijo, pomisli, da je ovaj"]
      ]
@@ -341,7 +341,7 @@
      "q": "How do I keep peace of heart in all things?",
      "passages": [
       ["filotea", 607, "Ne dopusti svojim željama, da te uznemiruju, pa"],
-      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"],
+      ["sveto-pismo-evandjelja-stadler", 766, "[26] A utješitelj Duh Sveti, kojega će Otac"],
       ["nasljeduj-hrista", 319, "1. Sinko, ja sam rekao: Mir vam ostavljam,"],
       ["nasljeduj-hrista", 133, "1. Najprije sebe smiri, pak ćeš moći smiriti"],
       ["duhovni-dnevnik", 532, "Ponizna blagost, to je krepost nad svim krepostima,"]
@@ -355,7 +355,7 @@
      "passages": [
       ["nasljeduj-hrista", 141, "1. Slava dobra čovjeka svjedočanstvo je dobre savjesti."],
       ["slava-presvetoj-krvi", 7, "Ah, Bože moj, kako li ova misao napunja"],
-      ["sveto-pismo-evandjelja-stadler", 706, "[23] I u onaj dan ne ćete me"],
+      ["sveto-pismo-evandjelja-stadler", 780, "[23] I u onaj dan ne ćete me"],
       ["kateheticke-propovijedi-1", 56, "Oni izkuse, kako je Gospodin sladak onima, koji"],
       ["duhovni-dnevnik", 528, "Nalazi se pisano o svetom Tomi Akvinskom u"]
      ]
@@ -369,7 +369,7 @@
       ["iskrice-ljubavi", 697, "Znaš li dakle sada, što je tvoja dužnost:"],
       ["nasljeduj-hrista", 173, "Tko želi Božju milost zadržati, neka bude zahvalan"],
       ["covjecje-duznosti", 222, "Onaj je samo dobar, tko je za sva"],
-      ["sveto-pismo-evandjelja-stadler", 492, "[11] I kad igjaše u Jerusalem, prolažaše posred"],
+      ["sveto-pismo-evandjelja-stadler", 546, "[9] Eda li će zahvaliti sluzi, kad učini,"],
       ["razmatranja-za-svaki-dan", 254, "Zahvala. O dobri Bože, kako da ti posvjedočim"]
      ]
     }
@@ -385,7 +385,7 @@
      "hr": "Opraštanje",
      "q": "How do I forgive someone who has hurt me?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 27, "[40] I ko hoće da se sudi s"],
+      ["sveto-pismo-evandjelja-stadler", 29, "[40] I ko hoće da se sudi s"],
       ["zivot-katolicke-crkve", 1249, "Učimo se, da moramo svojim uvrediteljima i neprijateljima"],
       ["isus-krist", 551, "Uvrijeđenom srcu teško je ljubiti neprijatelja. Da ga"],
       ["pucki-katekizam-2", 507, "Mržnju valja što prije potisnuti. „Sunce neka ne"],
@@ -440,7 +440,7 @@
      "passages": [
       ["pomoc-u-bolesti", 322, "Koli je dragocjeno ovakvo prijateljstvo, prokušano u vatri"],
       ["filotea", 386, "Ne govorim ovdje o prostoj i običnoj ljubavi,"],
-      ["sveto-pismo-evandjelja-stadler", 696, "[10] Ako zapovijesti moje uzdržite, ostat ćete u"],
+      ["sveto-pismo-evandjelja-stadler", 770, "[8] Tim se proslavljuje Otac moj, da rod"],
       ["filotea", 407, "I mi vidimo, gdje muževi, žene, djeca, prijatelji,"],
       ["neven-cvijece", 73, "Je li prijateljstvo dozvoljeno? Jest! Sam sv. Toma"]
      ]
@@ -464,7 +464,7 @@
      "hr": "Nepromišljen sud",
      "q": "Do not judge rashly the faults of your neighbour",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 395, "[39] A kaza im i priču: Može li"],
+      ["sveto-pismo-evandjelja-stadler", 433, "[39] A kaza im i priču: Može li"],
       ["nasljeduj-hrista", 46, "1. Gledaj sam na sebe, a čuvaj se"],
       ["filotea", 459, "Napokon oni, koji se mnogo brinu za svoju"],
       ["nasljeduj-hrista", 6, "Da i vidiš drugoga, gdje javno griješi, te"],
@@ -491,11 +491,11 @@
      "hr": "Milostinja",
      "q": "Giving alms and caring for the poor",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 28, "[1] Pazite, da pravdu svoju ne činite pred"],
+      ["sveto-pismo-evandjelja-stadler", 30, "[1] Pazite, da pravdu svoju ne činite pred"],
       ["covjecje-duznosti", 196, "Budi podašan i priteci u pomoć onomu, koj"],
       ["covjecje-duznosti", 193, "Tko živi bez sredstvah i mučeći se, a"],
       ["zdrav-razum-i-posteno-srdce", 722, "Tko tudje pravo štuje, pravedan je. Nego to"],
-      ["sveto-pismo-evandjelja-stadler", 522, "[1] Pogledavši pak vidje bogate, gdje meću dare"]
+      ["sveto-pismo-evandjelja-stadler", 580, "[1] Pogledavši pak vidje bogate, gdje meću dare"]
      ]
     },
     {
@@ -537,7 +537,7 @@
      "hr": "Bogatstvo",
      "q": "Riches, greed and trusting in money",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 33, "[25] Zato vam kažem: Ne brinite se za"],
+      ["sveto-pismo-evandjelja-stadler", 35, "[24] Niko ne može dva gospodara služiti; jer"],
       ["filotea", 352, "Ne želi dakle živo ni očito dobra, što"],
       ["covjecje-duznosti", 187, "Slobodno je nastojati, da se blago pomnoža, ali"],
       ["nasljeduj-hrista", 331, "3. Ne pomaže ti dakle, ako koju stvar"],
@@ -565,7 +565,7 @@
      "passages": [
       ["nasljeduj-hrista", 136, "1. Dvojima se krilima čovjek diže nad zemljom:"],
       ["duhovni-dnevnik", 734, "Bog je biće najjednostavnije, u kom ne može"],
-      ["sveto-pismo-evandjelja-stadler", 120, "[1] U onaj čas pristupiše učenici k Isusu"],
+      ["sveto-pismo-evandjelja-stadler", 128, "[1] U onaj čas pristupiše učenici k Isusu"],
       ["duhovni-dnevnik", 640, "Medju onima, koji su se zavjetovali sliediti Krstov"]
      ]
     },
@@ -633,7 +633,7 @@
      "hr": "Patnja",
      "q": "Why does God allow suffering?",
      "passages": [
-      ["sveto-pismo-evandjelja-stadler", 390, "[17] I sišavši s njima stade na mjestu"],
+      ["sveto-pismo-evandjelja-stadler", 428, "[17] I sišavši s njima stade na mjestu"],
       ["pomoc-u-bolesti", 118, "Ako smo čvrsto, kako i treba, uvjereni, da"],
       ["nasljeduj-hrista", 153, "No zato čovjek ne smije klonuti i ufanje"],
       ["pomoc-u-bolesti", 117, "Snagje li te kakva bol, stani i pitaj:"],
@@ -660,9 +660,9 @@
      "q": "Someone I love has died, how can I bear the grief?",
      "passages": [
       ["iskrice-ljubavi", 496, "Moj Spasitelju, da li je zlo, što ja"],
-      ["sveto-pismo-evandjelja-stadler", 686, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
+      ["sveto-pismo-evandjelja-stadler", 760, "[1] Neka se ne žalosti srce vaše! Vjerujete"],
       ["iskrice-ljubavi", 500, "I tako dalje živim sa svojim milim pokojnicima..."],
-      ["sveto-pismo-evandjelja-stadler", 692, "[26] A utješitelj Duh Sveti, kojega će Otac"],
+      ["sveto-pismo-evandjelja-stadler", 766, "[26] A utješitelj Duh Sveti, kojega će Otac"],
       ["put-k-unutrasnjem-miru", 176, "Kakovu razliku nalazimo sada megju dvjema osobama, koje"]
      ]
     },
@@ -763,7 +763,7 @@
      "q": "Do not despair of the mercy of God",
      "passages": [
       ["povijest-jedne-duse", 915, "O moj brate, otkad je i meni dano"],
-      ["sveto-pismo-evandjelja-stadler", 477, "[1] I približavahu se k njemu carinici i"],
+      ["sveto-pismo-evandjelja-stadler", 529, "[1] I približavahu se k njemu carinici i"],
       ["iskrice-ljubavi", 242, "Često me muči ova misao: »kako sam nedostojan,"],
       ["ljubav-isusova", 57, "14. Ništa nas ne može da uznemiri toliko"],
       ["isus-krist", 2113, "Isusov pogled bio je Petra više zabolio, nego"]
@@ -773,7 +773,7 @@
   }
  ],
  "care": [
-  ["sveto-pismo-stari-zavjet-skaric", 4622, "[11] A ja-ću napraviti pute po svih svojih"],
+  ["sveto-pismo-stari-zavjet-skaric", 4626, "[11] A ja-ću napraviti pute po svih svojih"],
   ["iskrice-ljubavi", 281, "Tišina vlada u tebi i oko tebe. Nigdje"],
   ["iskrice-ljubavi", 7, "Jest, On je tu, koji me gleda nebeskom"]
  ]
