@@ -80,7 +80,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 .promise ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;color:var(--soft)}.promise b{color:var(--ink)}
 
 /* passages */
-.status{color:var(--soft);margin:22px 0 0;min-height:27px}.status:empty{display:none}.status small{display:block}.status progress{accent-color:var(--red);width:96px;height:6px;vertical-align:middle;margin-left:6px}
+.status{color:var(--soft);margin:22px 0 0;min-height:27px}.status:empty{display:none}.status small,.status .read{display:block}.status b{color:var(--ink)}.status progress{accent-color:var(--red);width:96px;height:6px;vertical-align:middle;margin-left:6px}
 .quote{padding:26px 0 12px}.quote+.quote::before,.rest>.quote::before{content:"";display:block;width:17px;height:17px;margin:0 auto 30px;background:var(--red);-webkit-mask:var(--cross);mask:var(--cross)}
 .quote blockquote p:first-child:not(:has(>sup,>.no))::first-letter{font:400 3.15em/.78 var(--head);float:left;color:var(--red);padding:.07em .09em 0 0}
 .quote blockquote,.text{font:400 calc(21px*var(--size))/1.58 var(--read);hyphens:manual;overflow-wrap:break-word}

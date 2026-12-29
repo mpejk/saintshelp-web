@@ -14,7 +14,7 @@ const K = 1.2;
 // spread: weaker than the best by more than this is not shown
 // known, same: from here on a situation brings its own chosen passages if no theme was recognised, and even if one was
 // near, sure: how alike a question and a known situation must be to count a little, and to count fully; steer: how much the situation then weighs against the question's own words
-export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, known: 0.63, same: 0.7,  lex: 0.14, prior: 0.05, answer: 0.4375, spread: 0.12, floor: 0.3 };
+export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, known: 0.63, same: 0.7,  lex: 0.14, prior: 0.05, answer: 0.4375, far: 0.03, spread: 0.12, floor: 0.3 };
 
 // Not five passages by the same author, and neighbours in a book count as one.
 function pick(list, perAuthor, max) {
@@ -100,15 +100,17 @@ export class Search {
       if (s > floor) { best.push([s, i, b]); if (best.length > 1200) { best.sort((x, y) => y[0] - x[0]); best.length = 400; floor = best[399][0]; } }
     }
     best.sort((x, y) => y[0] - x[0]);
-    let cut = best;
+    let cut = best, far = false;
     if (sem) {                                                // Croatian questions arrive as a row of English words, which compares a little lower
       let near = 0; for (let i = 0; i < sem.length; i++) if (sem[i] > near && (!this.prior || this.prior[i])) near = sem[i];
       const nearest = best.reduce((m, x) => Math.max(m, sem[x[1]]), 0);
-      cut = near < (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02) && !first.length ? [] : best.filter((x) => sem[x[1]] >= Math.max(nearest - W.spread, W.floor));
+      const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02);
+      far = near < enough && !first.length;                  // nothing answers it well: the closest are shown as such when the question is about life at all, otherwise nothing
+      cut = far && !(like.length && near >= enough - W.far) ? [] : best.filter((x) => sem[x[1]] >= Math.max(nearest - W.spread, W.floor));
     }
     const lead = first.filter((i) => !(scope || only) || this.meta.books.some((b) => inScope(b) && i >= b.o && i < b.o + b.c)).map((i, k) => [own ? -k : (sem ? sem[i] : 0) - k * 0.01, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1]);
     const rest = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]).filter((i) => !lead.some((j) => Math.abs(i - j) < 2));
-    return { ids: [...lead, ...rest].slice(0, max), lead: own && lead.length ? lead.length : 3, scores: null, text: e.text, foreign: e.foreign, theme, sem, best, like };
+    return { ids: [...lead, ...rest].slice(0, max), lead: own && lead.length ? lead.length : 3, scores: null, far, text: e.text, foreign: e.foreign, theme, sem, best, like };
   }
 
   // Everyday situations (site/situations.txt): sample questions as vectors, and how the old books speak about the matter. They steer the search and are never shown.

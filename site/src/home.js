@@ -1,4 +1,4 @@
-import { $, $$, BASE, DATA, MODEL, HR, LANG, T, home, esc, describe, asked, markSaved, resume, renew, OFFLINE } from "./app.js";
+import { $, $$, BASE, DATA, MODEL, ROOT, HR, LANG, T, home, esc, describe, asked, markSaved, resume, renew, OFFLINE } from "./app.js";
 import { icons } from "./parts.js";
 import { bibleRef } from "./bible.js";
 import { topics, crisis } from "./topics.js";
@@ -20,7 +20,7 @@ const get = (u, cache = "default", tries = 3) => fetch(u, { cache }).then((r) =>
 const json = (u) => get(u).then((r) => r.json());
 const ready = () => (ready.p ||= json(DATA + "meta.json").then((m) => {
   meta = m; progress = 0; const w = (worker = new Worker(new URL("./worker.js", import.meta.url), { type: "module" }));
-  worker.postMessage({ type: "init", meta: { ...m, books: m.books.map(({ slug, author, title, shelf, o, c }) => ({ slug, author, title, shelf, o, c })) }, urls: { data: DATA, model: MODEL, bytes: m.bytes, themes: Object.keys(m.themes).map((t) => `${BASE}themes/${t}/`), keep: OFFLINE && !navigator.connection?.saveData } });
+  worker.postMessage({ type: "init", meta: { ...m, books: m.books.map(({ slug, author, title, shelf, o, c }) => ({ slug, author, title, shelf, o, c })) }, urls: { data: DATA, model: MODEL, words: Object.fromEntries(["hr", "en"].map((l) => [l, `${ROOT}m/${m.words}/${l}.txt`])), bytes: m.bytes, themes: Object.keys(m.themes).map((t) => `${BASE}themes/${t}/`), keep: OFFLINE && !navigator.connection?.saveData } });
   w.onmessage = onMessage; w.onerror = () => { w.terminate(); if (w !== worker) return; ready.p = null; if (open) fail(); };      // the next search starts a new one
 }).catch((e) => { ready.p = null; throw e; }));
 
@@ -41,7 +41,7 @@ async function passage(gid) {
 }
 
 // ---- the notebook ----
-let danger = false, given = [];
+let danger = false, given = [], said = "", read = "";        // read: the question as it was understood, when a word was typed wrong; said: the line that tells so
 // A question and its first three passages are written down on this device, except when someone may be in danger: nobody else should find that here.
 function note() {
   if (danger || !last || !given.length) return;
@@ -58,11 +58,11 @@ function before() {
 const elsewhere = (foreign) => `${foreign ? T("Ove su knjige na engleskom.", "These books are in Croatian.") + " " : ""}<a href="${esc(other.getAttribute("href"))}" hreflang="${OTHER}">${foreign ? T("Potraži u hrvatskim knjigama", "Look in the English books") : T("Look in the Croatian books", "Potraži u engleskim knjigama")}</a>`;
 
 // ---- searching ----
-const status = (h) => { $("#status").innerHTML = h; };
-async function search(text, scope, push, back) {
+const status = (h) => { $("#status").innerHTML = [said, h].filter(Boolean).join(" "); };
+async function search(text, scope, push, back, exact) {      // exact: take the words as they were typed
   text = text.trim(); if (!text) return;
-  if (push) keep(); clearTimeout(keep.t); last = null; open = true; given = []; note.fresh = !back;      // after Back the address is already the other one
-  if (push) history.pushState({}, "", `${BASE}?${new URLSearchParams({ q: text, ...(scope && { in: scope }) })}`);
+  if (push) keep(); clearTimeout(keep.t); last = null; said = ""; read = ""; open = true; given = []; note.fresh = !back;      // after Back the address is already the other one
+  if (push) history.pushState({}, "", `${BASE}?${new URLSearchParams({ q: text, ...(scope && { in: scope }), ...(exact && { as: "typed" }) })}`);
   at = location.search; history.scrollRestoration = "manual";
   q.value = text; where.value = scope; grow(); q.blur();
   document.body.classList.add("asked"); front.hidden = true; results.hidden = false; shown = []; touched = false; pending = null;
@@ -77,7 +77,7 @@ async function search(text, scope, push, back) {
     const ref = bibleRef(text, LANG);
     if (ref) json(DATA + "bible.json").then((b) => { const pg = b[ref.book]?.[ref.chapter]; if (pg && mine === id) $("#direct").innerHTML = `<p class="go"><a class="btn" href="${BASE}read/${pg}">${T("Open", "Otvori")}: ${esc(b.names[ref.book] || ref.book)} ${ref.chapter}</a>${ref.note ? `<small>${T(...ref.note)}</small>` : ""}</p>`; }).catch(() => {});
     if (back) { if (back.stage !== "full") waiting(1); await show(back, back.n, back.y); if (mine !== id || (last && back.stage === "full")) return; if (last) touched = true; await ready(); }
-    worker.postMessage({ type: "search", id: mine, q: text, scope, hint: new URLSearchParams(location.search).has("from"), first: themes.flatMap((t) => meta.themes[t].p) });
+    worker.postMessage({ type: "search", id: mine, q: text, scope, hint: new URLSearchParams(location.search).has("from"), exact });
   } catch (e) { if (mine === id) fail(e.gone); }
 }
 const subjects = (l) => { $("#also").innerHTML = l.length ? `${T("Subject:", "Tema:")} ${l.map((t) => `<a href="${BASE}themes/${t}/">${esc(meta.themes[t].t)}</a>`).join(" ")}` : ""; };
@@ -92,11 +92,18 @@ function onMessage({ data: m }) {
   if (m.type === "progress") { progress = m.f; const b = $("#status progress"); if (b) b.value = m.f; return; }
   if (m.id !== id) return;
   if (m.type === "failed") return fail(m.gone);
+  if (m.type === "risk") { danger = true; open = false; $("#direct").innerHTML = helpNote(m.risk, isCroatian(q.value, HR && !location.search.includes("from=en"))); status(""); show({ stage: "full", ids: meta.care }, 3); return; }      // a misspelled cry for help
   if (m.type !== "results") return;
+  understood(m.read);
   if (m.stage === "words") { if (m.ids.length && !last) show(m); waiting(m.ids.length); return; }
   open = false;
   if (touched && last) { note(); pending = m; status(`<button type="button" class="link" id="better">${T("Closer passages were found. Show them", "Pronađeni su bliži odlomci. Prikaži ih")}</button>`); $("#better").onclick = () => { show(pending); pending = null; scrollTo({ top: 0 }); }; return; }
   show(m);
+}
+// "Searched for: …" with a way back to the question as it was typed
+function understood(text) {
+  read = text || ""; said = read ? `<span class="read">${T("Searched for", "Traženo je")} <b>${esc(read)}</b>. <button type="button" class="link" id="typed">${T("Search exactly as typed", "Traži točno kako piše")}</button></span>` : "";
+  if (read && !where.value) subjects(topics(read));
 }
 const waiting = (n) => status(`${T("Searching the books…", "Pretražujem knjige…")} <progress max="1" value="${progress}"></progress>${progress < 1 ? `<small>${T("Only the first search takes this long.", "Samo prvo pretraživanje traje ovoliko.")}</small>` : ""}`);
 
@@ -105,7 +112,7 @@ function keep() { clearTimeout(keep.t); if (last && !results.hidden) try { histo
 
 // m.lead: when passages were chosen by hand for this question, only those come first, be it one; the others wait behind the button
 async function show(m, count = m.lead || 3, y = null) {
-  const mine = id; if (m.theme) subjects([m.theme]); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
+  const mine = id; if (m.read && !said) understood(m.read); if (m.theme) subjects([m.theme]); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
   if (!m.ids.length) {
     last = null; list.innerHTML = ""; $("#more").hidden = true;
     return status(`<b>${T("No passage here answers that well enough.", "Nijedan odlomak ne odgovara dovoljno dobro.")}</b> ${where.value ? `<button type="button" class="link" id="wide">${T("Search all books", "Traži u svim knjigama")}</button>` : T(`Try it in other words, or <a href="${BASE}themes/">choose a subject</a>.`, `Pokušajte drugim riječima ili <a href="${BASE}themes/">odaberite temu</a>.`)} ${HR || m.foreign ? elsewhere(m.foreign) : ""}`), $("#wide")?.addEventListener("click", () => search(q.value, "", true));
@@ -122,17 +129,17 @@ async function show(m, count = m.lead || 3, y = null) {
     if (first && !h.length) { fail(); return false; }
     if (first) list.innerHTML = ""; first = false; list.insertAdjacentHTML("beforeend", h.join("")); markSaved(list); $("#more").hidden = n >= shown.length;
     if (!last || last.ids !== m.ids) given = $$(".quote", list).slice(0, 3).map(describe);
-    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, theme: m.theme, n }; keep(); if (m.stage === "full" && !lost) note();
+    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, theme: m.theme, far: m.far, read: m.read, n }; keep(); if (m.stage === "full" && !lost) note();
     if (lost && m.stage === "full") status(T("Some passages could not be loaded. Check your connection.", "Neki se odlomci nisu mogli učitati. Provjerite vezu."));
     return true;
   };
   if (!(await add(count))) return;
-  if (m.stage === "full" && !lost) status(m.foreign ? elsewhere(true) : "");
+  if (m.stage === "full" && !lost) status([m.far ? T("Nothing here answers this directly. These passages come closest.", "Ništa ovdje ne odgovara izravno na to. Ovi su odlomci najbliži.") : "", m.foreign ? elsewhere(true) : ""].filter(Boolean).join(" "));
   if (HR && !m.foreign && n >= m.ids.length) $("#end").innerHTML = elsewhere();
   if (y !== null) { list.offsetHeight; await document.fonts?.ready; if (mine === id && shown === m.ids) scrollTo({ top: y, behavior: "instant" }); }      // measured in the real letters
   $("#more button").onclick = () => { touched = true; add(3).then(() => { if (HR && last && last.n >= last.ids.length) $("#end").innerHTML = elsewhere(); }); };
 }
-results.addEventListener("click", (e) => { if (e.target.closest("a")) keep(); if (e.target.closest(".quote")) touched = true; });
+results.addEventListener("click", (e) => { if (e.target.closest("#typed")) return void search(q.value, where.value, true, null, true); if (e.target.closest("a")) keep(); if (e.target.closest(".quote")) touched = true; });
 addEventListener("scroll", () => { if (scrollY > 260) touched = true; clearTimeout(keep.t); keep.t = setTimeout(keep, 250); }, { passive: true });
 
 form.addEventListener("submit", (e) => { e.preventDefault(); search(q.value, where.value, true); scrollTo({ top: 0 }); });
@@ -145,7 +152,7 @@ q.addEventListener("focus", () => { ready().then(() => { if (!navigator.connecti
 
 function route() {
   const p = new URLSearchParams(location.search), t = p.get("q"), scope = p.get("in") || "";
-  if (t) search(t, [...where.options].some((o) => o.value === scope) ? scope : "", false, history.state?.d === DATA ? history.state : null);
+  if (t) search(t, [...where.options].some((o) => o.value === scope) ? scope : "", false, history.state?.d === DATA ? history.state : null, p.has("as"));
   else { id++; at = location.search; last = null; open = false; history.scrollRestoration = "auto"; document.title = front_title; other.href = home(OTHER); before(); document.body.classList.remove("asked"); results.hidden = true; front.hidden = false; q.value = ""; where.value = scope; grow(); }
 }
 addEventListener("popstate", () => { if (location.search !== at) route(); else keep(); }); route();      // "Skip to content" only changes the #part

@@ -75,4 +75,4 @@ The first SaintsHelp (Next.js, Supabase, Voyage AI, accounts) is kept on the bra
 
 ## Rights
 
-The books are in the public domain in the United States. The fonts (Old Standard, Gentium Book Plus) are under the SIL Open Font License; the licences are in `site/static/fonts/`.
+The books are in the public domain in the United States. The fonts (Old Standard, Gentium Book Plus) are under the SIL Open Font License; the licences are in `site/static/fonts/`. The word lists in `site/words/`, which help with misspelled questions, are based on [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave and are under CC BY-SA 4.0 like their source.

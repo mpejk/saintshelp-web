@@ -2,8 +2,10 @@
 import { Search } from "./search.js";
 import { Embedder } from "./embedder.js";
 import { SHARDS } from "./text.js";
+import { Speller, reading, likeliest } from "./spelling.js";
+import { topics, crisis } from "./topics.js";
 
-let engine, urls, model = null, prior = null, kept = null, latest = 0;
+let engine, urls, model = null, prior = null, lists = null, kept = null, latest = 0;
 const get = async (u, onBytes) => {                            // a dropped connection is tried again before anyone is told
   for (let tries = 3; ; ) try { return await load(u, onBytes); } catch (e) { if (e.gone || !--tries || navigator.onLine === false) throw e; await new Promise((r) => setTimeout(r, 700 * (3 - tries))); }
 };
@@ -16,6 +18,9 @@ const load = async (u, onBytes) => {
 };
 
 const getPrior = () => (prior ||= Promise.all([get(urls.data + "prior.bin").then((b) => engine.setPrior(b)), engine.meta.lang === "hr" && get(urls.data + "letters.txt").then((b) => engine.setLetters(b))]).catch((e) => { prior = null; throw e; }));
+
+// The lists of known words. Without them the question is taken as it was typed.
+const spell = () => (lists ||= Promise.all(["hr", "en"].map((l) => get(urls.words[l]).then((b) => [l, new Speller(new TextDecoder().decode(b), l)]))).then(Object.fromEntries).catch(() => { lists = null; return {}; }));
 
 function warm() {                                            // the model and the passage vectors: once, then kept by the browser
   model ||= (async () => {
@@ -30,24 +35,29 @@ function warm() {                                            // the model and th
 
 // After the first full answer: put what any other question needs on the device, so new searches work without a connection.
 const keep = () => (kept ||= (async () => {
-  const c = await caches.open("saintshelp-data"), rest = ["vectors.bin", "prior.bin", "situations.bin", "situations.json", ...(engine.meta.lang === "hr" ? ["letters.txt"] : []), "meta.json", "bible.json", "days.json", ...Array.from({ length: SHARDS }, (_, i) => `w/${i}.bin`)].map((f) => urls.data + f).concat(urls.model + "model.bin", urls.model + "vocab.txt");
+  const c = await caches.open("saintshelp-data"), rest = ["vectors.bin", "prior.bin", "situations.bin", "situations.json", ...(engine.meta.lang === "hr" ? ["letters.txt"] : []), "meta.json", "bible.json", "days.json", ...Array.from({ length: SHARDS }, (_, i) => `w/${i}.bin`)].map((f) => urls.data + f).concat(urls.model + "model.bin", urls.model + "vocab.txt", Object.values(urls.words));
   const some = async () => { for (let u; (u = rest.shift()); ) if (!(await c.match(u))) { const r = await fetch(u, { cache: "force-cache" }); if (!r.ok) throw new Error(r.status); await c.put(u, r); } };
   await Promise.all([some(), some(), some(), some()]);
   const pages = await caches.open("saintshelp-__SITE__"); for (const u of urls.themes) if (!(await pages.match(u))) await pages.add(u);      // and the theme pages, about 0.3 MB
 })().catch(() => { kept = null; }));                         // tried again after the next search
 
-const answer = (id, stage, { ids, foreign, theme, lead }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, foreign, theme, lead }); };
+const answer = (id, stage, read, { ids, foreign, theme, lead, far }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, foreign, theme, lead, far, read }); };
+const first = (q, scope) => (scope ? [] : topics(q).flatMap((t) => engine.meta.themes[t]?.p || []));
 
 onmessage = async ({ data: m }) => {
-  if (m.type === "init") { urls = m.urls; engine = new Search(m.meta, (p) => get(urls.data + p)); getPrior().catch(() => {}); return; }
+  if (m.type === "init") { urls = m.urls; engine = new Search(m.meta, (p) => get(urls.data + p)); getPrior().catch(() => {}); spell(); return; }
   if (m.type === "warm") { warm().then(() => postMessage({ type: "ready" }), () => {}); return; }
   if (m.type === "search") {
     latest = m.id; const ready = model && (await Promise.race([model.then(() => true, () => false), new Promise((r) => setTimeout(r, 30, false))]));
     try {
+      const r = m.exact ? { text: m.q, changed: false, others: [] } : reading(m.q, await spell(), engine.meta.lang || "en"); if (latest !== m.id) return;
+      if (r.changed) { const risk = [r.text, ...r.others].map(crisis).find(Boolean); if (risk) { postMessage({ type: "risk", id: m.id, risk }); return; } }
+      let q = r.text, read = r.changed ? q : "";
       await getPrior().catch(getPrior);                       // it says which passages must never be shown, so nothing is answered without it
-      if (!ready) answer(m.id, "words", await engine.search(m.q, { scope: m.scope, hint: m.hint, first: m.first }));
+      if (!ready) answer(m.id, "words", read, await engine.search(q, { scope: m.scope, hint: m.hint, first: first(q, m.scope) }));
       const e = await warm(); if (latest !== m.id) return;
-      answer(m.id, "full", await engine.search(m.q, { scope: m.scope, hint: m.hint, first: m.first, embed: (t) => e.embed(t) }));
+      if (read) read = q = likeliest(r, engine, (t) => e.embed(t));
+      answer(m.id, "full", read, await engine.search(q, { scope: m.scope, hint: m.hint, first: first(q, m.scope), embed: (t) => e.embed(t) }));
       if (urls.keep) keep();
     } catch (e) { if (latest === m.id) postMessage({ type: "failed", id: m.id, gone: !!e.gone, message: String(e.message || e) }); }
   }

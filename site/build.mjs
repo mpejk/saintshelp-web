@@ -21,6 +21,8 @@ const hash = (...x) => { const h = crypto.createHash("sha256"); x.forEach((y) =>
 const REPO = "https://github.com/mpejk/saintshelp-web";
 
 fs.rmSync(OUT, { recursive: true, force: true });
+// ---- the words a misspelled question is compared with, for both editions ----
+const LISTS = { hr: read("site/words/hr.txt"), en: read("site/words/en.txt") }, WORDS = "w" + hash(LISTS.hr, LISTS.en); for (const l in LISTS) write(`m/${WORDS}/${l}.txt`, LISTS[l]);
 // ---- search data, one set for each edition ----
 function load(E) {
   const { books, total } = library(E.lang), bySlug = new Map(books.map((b) => [b.slug, b]));
@@ -31,7 +33,7 @@ function load(E) {
   const themes = JSON.parse(read(E.themes)), all = themes.groups.flatMap((g) => g.themes), gid = ([slug, n]) => bySlug.get(slug).o + n;
   setLang(E.lang);
   const meta = {
-    ...search, bytes: model.length + vec.length, lang: E.lang,
+    ...search, bytes: model.length + vec.length, lang: E.lang, words: WORDS,
     books: books.map((b) => ({ slug: b.slug, title: b.title, author: b.author, cred: credit(b), shelf: b.shelf, ...(b.shelf === "scripture" && { short: b.short }), o: b.o, c: b.count, pages: b.pages.map((p) => p[0].passages[0].n) })),
     themes: Object.fromEntries(all.map((t) => [t.id, { t: T(t.en, t.hr), p: t.passages.map(gid) }])), care: themes.care.map(gid),      // chosen passages lead the results; "care" for someone in danger
   };
@@ -82,7 +84,7 @@ for (const x of EDS) for (const b of x.books) if (EDS.some((y) => y !== x && y.b
 
 // ---- static files ----
 const ACTIONS = {}, scripts = [...jsFiles.filter((f) => f.endsWith(".js") && f !== "sw.js"), "parts.js"];
-const fill = (s) => s.replaceAll("__BASE__", BASE).replaceAll("__SITE__", SITEV).replaceAll("__NOW__", EDS.flatMap((x) => [`d/${x.v.data}/`, `m/${x.v.model}/`]).join(" ")).replaceAll("__SCRIPTS__", scripts.join(" "));
+const fill = (s) => s.replaceAll("__BASE__", BASE).replaceAll("__SITE__", SITEV).replaceAll("__NOW__", EDS.flatMap((x) => [`d/${x.v.data}/`, `m/${x.v.model}/`]).concat(`m/${WORDS}/`).join(" ")).replaceAll("__SCRIPTS__", scripts.join(" "));
 // Scripts name each other with the version, so a browser never mixes files of two releases.
 const versioned = (s) => s.replace(/(\bfrom |\bimport |\bimport\(|\bnew URL\()"(\.\/[\w-]+\.js)"/g, `$1"$2?${SITEV}"`);
 for (const f of jsFiles) write(f.endsWith(".css") || f === "sw.js" ? f : "js/" + f, versioned(fill(read("site/src/" + f))));

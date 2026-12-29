@@ -9,6 +9,7 @@ import { Search } from "./src/search.js";
 import { Embedder } from "./src/embedder.js";
 import { situations, keys, answers } from "./situations.mjs";
 import { topics, crisis } from "./src/topics.js";
+import { Speller, reading, likeliest } from "./src/spelling.js";
 
 export function engine(lang = edition().lang) {
   const E = edition(lang), buf = (f) => { const b = fs.readFileSync(path.join(ROOT, E.data, f)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); };
@@ -23,5 +24,7 @@ export function engine(lang = edition().lang) {
   const themes = JSON.parse(fs.readFileSync(path.join(ROOT, E.themes), "utf8")).groups.flatMap((g) => g.themes), at = Object.fromEntries(books.map((b) => [b.slug, b.o]));
   e.meta.themes = Object.fromEntries(themes.map((t) => [t.id, { p: t.passages.map(([s, n]) => at[s] + n) }]));
   const first = (q) => topics(q).flatMap((id) => themes.find((t) => t.id === id).passages.map(([s, n]) => at[s] + n));
-  return { crisis, topics, search: (q, o = {}) => e.search(q, { embed: (t) => m.embed(t), first: first(q), ...o }), raw: e, model: m, texts, books, bookOf: (id) => books.findLast((b) => b.o <= id) };
+  const spellers = Object.fromEntries(["hr", "en"].map((l) => [l, new Speller(fs.readFileSync(path.join(ROOT, `site/words/${l}.txt`), "utf8"), l)])), embed = (t) => m.embed(t);
+  const read = (q) => { const r = reading(q, spellers, lang); return r.changed ? likeliest(r, e, embed) : r.text; };
+  return { crisis, topics, read, search: async (q0, { exact, ...o } = {}) => { const q = exact ? q0 : read(q0); return { read: q, ...(await e.search(q, { embed, first: first(q), ...o })) }; }, raw: e, model: m, texts, books, bookOf: (id) => books.findLast((b) => b.o <= id) };
 }
