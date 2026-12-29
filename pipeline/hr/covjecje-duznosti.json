@@ -1,0 +1,854 @@
+{
+ "title": "Čovječje dužnosti",
+ "author": "Silvio Pellico",
+ "dates": "1789.–1854.",
+ "about": "Talijanski katolički pisac, poznat po knjizi „Moje tamnice“",
+ "translator": "Gjuro Stjepan Deželić",
+ "edition": "Zagreb, Narodna tiskarna dra. Ljudevita Gaja, 1863.",
+ "written": "1834.",
+ "shelf": "classics",
+ "order": 62,
+ "ia": "covjecje_duznosti_nuzdna_i_ugodna_pouka_za_mladez_1863-silvijo_pellik",
+ "file": 0,
+ "evidence": "ČOVJEČJE DUŽNOSTI. NUŽDNA I UGODNA POUKA ZA MLADEŽ od SILVIJA PELLIKA. Prevod i pjesme od Gj. St. Deželića. U ZAGREBU. NARODNA TISKARNA DRA. LJUDEVITA GAJA. 1863.",
+ "rights": "Tiskano 1863.; pisac Silvio Pellico umro 1854.; prevoditelj Gjuro Stjepan Deželić umro 1907.",
+ "start": "^Uvod$|^Urod$",
+ "stop": "^\\(SD$",
+ "text": [
+  [
+   "^Potreba\\ l\\ oiena\\ dužnosti\\.$",
+   "@@Potreba i ciena dužnosti"
+  ],
+  [
+   "^ljubav\\ latlne$",
+   "@@Ljubav istine"
+  ],
+  [
+   "^Vjerozakon\\.$",
+   "@@Vjerozakon"
+  ],
+  [
+   "^Njekoliko\\ njedokih\\.$",
+   "@@Njekoliko svjedokah"
+  ],
+  [
+   "^Vjero\\ zakonska\\ odluka\\.$",
+   "@@Vjerozakonska odluka"
+  ],
+  [
+   "^Čovjekoljublje\\ i\\ kršćanska\\ ljubav\\.$",
+   "@@Čovjekoljublje i kršćanska ljubav"
+  ],
+  [
+   "^Štovanje\\ čovjeka\\.$",
+   "@@Štovanje čovjeka"
+  ],
+  [
+   "^Domoljub\\]«\\.$",
+   "@@Domoljubje"
+  ],
+  [
+   "^Pravi\\ domoljub\\.$",
+   "@@Pravi domoljub"
+  ],
+  [
+   "^Djetimka\\ ljubav\\.$",
+   "@@Djetinska ljubav"
+  ],
+  [
+   "^Štovanje\\ starih\\ 1\\ pređjah\\.$",
+   "@@Štovanje starih i predjah"
+  ],
+  [
+   "^Bratska\\ ljubav\\.$",
+   "@@Bratska ljubav"
+  ],
+  [
+   "^Prijateljstvo\\.$",
+   "@@Prijateljstvo"
+  ],
+  [
+   "^Znanosti\\.$",
+   "@@Znanosti"
+  ],
+  [
+   "^Izbor\\ staleža\\.$",
+   "@@Izbor staleža"
+  ],
+  [
+   "^Ukrota\\ nepokoja\\.$",
+   "@@Ukrota nepokoja"
+  ],
+  [
+   "^Kajanje\\ 1\\ pokora\\.$",
+   "@@Kajanje i pokora"
+  ],
+  [
+   "^Bezženstvo$",
+   "@@Bezženstvo"
+  ],
+  [
+   "^Čaat\\ ienah\\.$",
+   "@@Čast ženah"
+  ],
+  [
+   "^Ukora\\ dostojna\\ ljubav\\.$",
+   "@@Ukora dostojna ljubav"
+  ],
+  [
+   "^itovanj\\*\\ djevcjak\\&h\\ 1\\ tudjlh\\ ien\\&h\\.$",
+   "@@Štovanje djevojakah i tudjih ženah"
+  ],
+  [
+   "^Ženltba\\.$",
+   "@@Ženitba"
+  ],
+  [
+   "^Otdlntka\\ ljubav\\.$",
+   "@@Otčinska ljubav"
+  ],
+  [
+   "^O\\ bogatstvu\\.$",
+   "@@O bogatstvu"
+  ],
+  [
+   "^DrianJ«\\ prama\\ nesreći\\ i\\ dobrofilnatvu\\.$",
+   "@@Držanje prama nesreći i dobročinstvu"
+  ],
+  [
+   "^Glona\\ znanosti\\.$",
+   "@@Ciena znanosti"
+  ],
+  [
+   "^Uljudnost\\.$",
+   "@@Uljudnost"
+  ],
+  [
+   "^Zahvalnost\\.$",
+   "@@Zahvalnost"
+  ],
+  [
+   "^Poniznost,\\ čednost,\\ oproitonje\\.$",
+   "@@Poniznost, čednost, oproštenje"
+  ],
+  [
+   "^Hrabr\\ oat\\.$",
+   "@@Hrabrost"
+  ],
+  [
+   "^Visoka\\ misao\\ o\\ životu\\ 1\\ jakosti\\ duie\\ u\\ smrti\\.$",
+   "@@Visoka misao o životu i jakosti duše u smrti"
+  ],
+  [
+   "^Urod$",
+   "Uvod"
+  ],
+  [
+   "^(?=Štuj žene, ali uklanjaj)",
+   "@@Ciena ljubavi\n"
+  ],
+  [
+   "^xxxn\\. '$",
+   ""
+  ],
+  [
+   "^\\*\\) Ovdje opazih[^@]*?Gj\\. D,$",
+   ""
+  ],
+  [
+   "^(?:[IVXxnvmilH]{1,6}\\.(?:\\*\\))?|XXIII?\\.)\n+(?=@@)",
+   "\n"
+  ],
+  [
+   "^Digitized by.*$|^Google$|^\\d{1,3}$|^/ooq le$",
+   ""
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^Uvod$"
+  ],
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Potreba i ciena dužnosti": "Potreba i ciena dužnosti",
+  "@@Ljubav istine": "Ljubav istine",
+  "@@Vjerozakon": "Vjerozakon",
+  "@@Njekoliko svjedokah": "Njekoliko svjedokah",
+  "@@Vjerozakonska odluka": "Vjerozakonska odluka",
+  "@@Čovjekoljublje i kršćanska ljubav": "Čovjekoljublje i kršćanska ljubav",
+  "@@Štovanje čovjeka": "Štovanje čovjeka",
+  "@@Domoljubje": "Domoljubje",
+  "@@Pravi domoljub": "Pravi domoljub",
+  "@@Djetinska ljubav": "Djetinska ljubav",
+  "@@Štovanje starih i predjah": "Štovanje starih i predjah",
+  "@@Bratska ljubav": "Bratska ljubav",
+  "@@Prijateljstvo": "Prijateljstvo",
+  "@@Znanosti": "Znanosti",
+  "@@Izbor staleža": "Izbor staleža",
+  "@@Ukrota nepokoja": "Ukrota nepokoja",
+  "@@Kajanje i pokora": "Kajanje i pokora",
+  "@@Bezženstvo": "Bezženstvo",
+  "@@Čast ženah": "Čast ženah",
+  "@@Ukora dostojna ljubav": "Ukora dostojna ljubav",
+  "@@Štovanje djevojakah i tudjih ženah": "Štovanje djevojakah i tudjih ženah",
+  "@@Ženitba": "Ženitba",
+  "@@Otčinska ljubav": "Otčinska ljubav",
+  "@@O bogatstvu": "O bogatstvu",
+  "@@Držanje prama nesreći i dobročinstvu": "Držanje prama nesreći i dobročinstvu",
+  "@@Ciena znanosti": "Ciena znanosti",
+  "@@Uljudnost": "Uljudnost",
+  "@@Zahvalnost": "Zahvalnost",
+  "@@Poniznost, čednost, oproštenje": "Poniznost, čednost, oproštenje",
+  "@@Hrabrost": "Hrabrost",
+  "@@Visoka misao o životu i jakosti duše u smrti": "Visoka misao o životu i jakosti duše u smrti",
+  "@@Ciena ljubavi": "Ciena ljubavi"
+ },
+ "titled": false,
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])adanebude(?![^\\W\\d_])",
+   "a da nebude"
+  ],
+  [
+   "(?<![^\\W\\d_])aeprestaje(?![^\\W\\d_])",
+   "neprestaje"
+  ],
+  [
+   "(?<![^\\W\\d_])biesnpst(?![^\\W\\d_])",
+   "biesnost"
+  ],
+  [
+   "(?<![^\\W\\d_])bieđnika(?![^\\W\\d_])",
+   "biednika"
+  ],
+  [
+   "(?<![^\\W\\d_])bićab(?![^\\W\\d_])",
+   "bićah"
+  ],
+  [
+   "(?<![^\\W\\d_])boracab(?![^\\W\\d_])",
+   "boracah"
+  ],
+  [
+   "(?<![^\\W\\d_])bratirisku(?![^\\W\\d_])",
+   "bratinsku"
+  ],
+  [
+   "(?<![^\\W\\d_])cjeniji(?![^\\W\\d_])",
+   "cieniji"
+  ],
+  [
+   "(?<![^\\W\\d_])dpjsto(?![^\\W\\d_])",
+   "doisto"
+  ],
+  [
+   "(?<![^\\W\\d_])dugotrajua(?![^\\W\\d_])",
+   "dugotrajna"
+  ],
+  [
+   "(?<![^\\W\\d_])flubežjjivo(?![^\\W\\d_])",
+   "ljubežljivo"
+  ],
+  [
+   "(?<![^\\W\\d_])griefaah(?![^\\W\\d_])",
+   "griesah"
+  ],
+  [
+   "(?<![^\\W\\d_])iakrnjemu(?![^\\W\\d_])",
+   "iskrnjemu"
+  ],
+  [
+   "(?<![^\\W\\d_])iskrpjemu(?![^\\W\\d_])",
+   "iskrnjemu"
+  ],
+  [
+   "(?<![^\\W\\d_])iyešto(?![^\\W\\d_])",
+   "nješto"
+  ],
+  [
+   "(?<![^\\W\\d_])izsmiebavaju(?![^\\W\\d_])",
+   "izsmiehavaju"
+  ],
+  [
+   "(?<![^\\W\\d_])jedvft(?![^\\W\\d_])",
+   "jedva"
+  ],
+  [
+   "(?<![^\\W\\d_])jiviek(?![^\\W\\d_])",
+   "uviek"
+  ],
+  [
+   "(?<![^\\W\\d_])kiiepostno(?![^\\W\\d_])",
+   "kriepostno"
+  ],
+  [
+   "(?<![^\\W\\d_])korakab(?![^\\W\\d_])",
+   "korakah"
+  ],
+  [
+   "(?<![^\\W\\d_])kriepčiuom(?![^\\W\\d_])",
+   "kriepčinom"
+  ],
+  [
+   "(?<![^\\W\\d_])kuniirstvo(?![^\\W\\d_])",
+   "kumirstvo"
+  ],
+  [
+   "(?<![^\\W\\d_])ludorjja(?![^\\W\\d_])",
+   "ludorija"
+  ],
+  [
+   "(?<![^\\W\\d_])medjnsobaim(?![^\\W\\d_])",
+   "medjusobnim"
+  ],
+  [
+   "(?<![^\\W\\d_])mčržnju(?![^\\W\\d_])",
+   "mržnju"
+  ],
+  [
+   "(?<![^\\W\\d_])naajružnija(?![^\\W\\d_])",
+   "najružnija"
+  ],
+  [
+   "(?<![^\\W\\d_])najčeđnijih(?![^\\W\\d_])",
+   "najčednijih"
+  ],
+  [
+   "(?<![^\\W\\d_])nađutib(?![^\\W\\d_])",
+   "nadutih"
+  ],
+  [
+   "(?<![^\\W\\d_])nccieni(?![^\\W\\d_])",
+   "necieni"
+  ],
+  [
+   "(?<![^\\W\\d_])neitna(?![^\\W\\d_])",
+   "neima"
+  ],
+  [
+   "(?<![^\\W\\d_])neizgnbi(?![^\\W\\d_])",
+   "neizgubi"
+  ],
+  [
+   "(?<![^\\W\\d_])nejađnakih(?![^\\W\\d_])",
+   "nejednakih"
+  ],
+  [
+   "(?<![^\\W\\d_])neoskvmut(?![^\\W\\d_])",
+   "neoskvrnut"
+  ],
+  [
+   "(?<![^\\W\\d_])nevjemikah(?![^\\W\\d_])",
+   "nevjernikah"
+  ],
+  [
+   "(?<![^\\W\\d_])nećudoređnost(?![^\\W\\d_])",
+   "nećudorednost"
+  ],
+  [
+   "(?<![^\\W\\d_])nfeljube(?![^\\W\\d_])",
+   "neljube"
+  ],
+  [
+   "(?<![^\\W\\d_])nižjib(?![^\\W\\d_])",
+   "nižjih"
+  ],
+  [
+   "(?<![^\\W\\d_])njinri(?![^\\W\\d_])",
+   "njimi"
+  ],
+  [
+   "(?<![^\\W\\d_])nozahvalnikom(?![^\\W\\d_])",
+   "nezahvalnikom"
+  ],
+  [
+   "(?<![^\\W\\d_])nsože(?![^\\W\\d_])",
+   "može"
+  ],
+  [
+   "(?<![^\\W\\d_])obuzd(?![^\\W\\d_])",
+   "obuze"
+  ],
+  [
+   "(?<![^\\W\\d_])ođaljiš(?![^\\W\\d_])",
+   "odaljiš"
+  ],
+  [
+   "(?<![^\\W\\d_])ođklonosti(?![^\\W\\d_])",
+   "odklonosti"
+  ],
+  [
+   "(?<![^\\W\\d_])piesuik(?![^\\W\\d_])",
+   "pjesnik"
+  ],
+  [
+   "(?<![^\\W\\d_])pjesnikab(?![^\\W\\d_])",
+   "pjesnikah"
+  ],
+  [
+   "(?<![^\\W\\d_])poluizobraženikab(?![^\\W\\d_])",
+   "poluizobraženikah"
+  ],
+  [
+   "(?<![^\\W\\d_])pomožč(?![^\\W\\d_])",
+   "pomoć"
+  ],
+  [
+   "(?<![^\\W\\d_])povjestnib(?![^\\W\\d_])",
+   "povjestnih"
+  ],
+  [
+   "(?<![^\\W\\d_])pođupiraj(?![^\\W\\d_])",
+   "podupiraj"
+  ],
+  [
+   "(?<![^\\W\\d_])predamnom(?![^\\W\\d_])",
+   "preda mnom"
+  ],
+  [
+   "(?<![^\\W\\d_])qjim(?![^\\W\\d_])",
+   "njim"
+  ],
+  [
+   "(?<![^\\W\\d_])razveseljeuje(?![^\\W\\d_])",
+   "razveseljuje"
+  ],
+  [
+   "(?<![^\\W\\d_])rnuži(?![^\\W\\d_])",
+   "muži"
+  ],
+  [
+   "(?<![^\\W\\d_])sćrdce(?![^\\W\\d_])",
+   "srdce"
+  ],
+  [
+   "(?<![^\\W\\d_])težpjah(?![^\\W\\d_])",
+   "težnjah"
+  ],
+  [
+   "(?<![^\\W\\d_])udvomiji(?![^\\W\\d_])",
+   "udvorniji"
+  ],
+  [
+   "(?<![^\\W\\d_])utvoroml(?![^\\W\\d_])",
+   "utvorom!"
+  ],
+  [
+   "(?<![^\\W\\d_])uviekl(?![^\\W\\d_])",
+   "uviek!"
+  ],
+  [
+   "(?<![^\\W\\d_])uznemiiiti(?![^\\W\\d_])",
+   "uznemiriti"
+  ],
+  [
+   "(?<![^\\W\\d_])uzuastojavao(?![^\\W\\d_])",
+   "uznastojavao"
+  ],
+  [
+   "(?<![^\\W\\d_])uzđigneš(?![^\\W\\d_])",
+   "uzdigneš"
+  ],
+  [
+   "(?<![^\\W\\d_])zlomišijenici(?![^\\W\\d_])",
+   "zlomišljenici"
+  ],
+  [
+   "(?<![^\\W\\d_])znanottih(?![^\\W\\d_])",
+   "znanostih"
+  ],
+  [
+   "(?<![^\\W\\d_])ćuđoređju(?![^\\W\\d_])",
+   "ćudoredju"
+  ],
+  [
+   "(?<![^\\W\\d_])čekal(?![^\\W\\d_])",
+   "čeka!"
+  ],
+  [
+   "(?<![^\\W\\d_])đostojnošću(?![^\\W\\d_])",
+   "dostojnošću"
+  ],
+  [
+   "(?<![^\\W\\d_])đružinčad(?![^\\W\\d_])",
+   "družinčad"
+  ]
+ ],
+ "names": [
+  "besjedovateljah",
+  "besjedovke",
+  "bezbožtva",
+  "bezkoristnjaci",
+  "bezkoristnjake",
+  "bezzazlena",
+  "bjeđnika",
+  "blagodatnost",
+  "bogatir",
+  "bogatirom",
+  "bogatirovom",
+  "bogatirskih",
+  "bogatiru",
+  "bogatuša",
+  "bogatušah",
+  "borište",
+  "bratinstvom",
+  "brukaju",
+  "cantone",
+  "carita",
+  "cattolica",
+  "celibato",
+  "cieo",
+  "cinismo",
+  "cittadino",
+  "conjuncti",
+  "crnijimi",
+  "devetnaestoricu",
+  "dirajuće",
+  "djetinska",
+  "domnievaju",
+  "domoljubja",
+  "domoljubje",
+  "domoljubjem",
+  "dosađnikah",
+  "dražestju",
+  "dražestna",
+  "dražestne",
+  "druževnosti",
+  "družtvah",
+  "družtvena",
+  "družtveni",
+  "družtvenim",
+  "državničtvo",
+  "dvoumstvom",
+  "empirica",
+  "encicl",
+  "evangjelija",
+  "evropejska",
+  "familiaritate",
+  "firmior",
+  "francezkoga",
+  "fuori",
+  "gmazi",
+  "hlepeći",
+  "hlepećim",
+  "igraljka",
+  "izkažuj",
+  "izopačenikah",
+  "izumilac",
+  "izuzamši",
+  "izvrstnjacima",
+  "izvrstnjakah",
+  "izvršivate",
+  "izčezavaju",
+  "ičinah",
+  "jednakostju",
+  "jezičljivacah",
+  "jošt",
+  "kaznive",
+  "krepkoću",
+  "kriepostju",
+  "krivokletve",
+  "kumirstva",
+  "leggi",
+  "licumierac",
+  "licumieracah",
+  "licumiercem",
+  "licumierci",
+  "licumierjem",
+  "licumjercem",
+  "licumjerjačovjekoljub",
+  "liečitosti",
+  "ljubeću",
+  "ljubežljiviji",
+  "ljubljakanje",
+  "ljubovce",
+  "ljubovne",
+  "ljubovnih",
+  "ludastih",
+  "mekoputnjake",
+  "mnogostručan",
+  "mnogovrstnimi",
+  "mogućnostju",
+  "mudrijaštvo",
+  "mudroslovja",
+  "mudroslovje",
+  "mudroslovnije",
+  "mudroznancu",
+  "mudroznanskim",
+  "najnižjega",
+  "najpaće",
+  "najvrliju",
+  "najzasliepljeniji",
+  "naravoslovac",
+  "nasladnostmi",
+  "nastojavati",
+  "natječimice",
+  "navadali",
+  "navičaju",
+  "navodci",
+  "neizdavaju",
+  "neljubežljiva",
+  "neljubežljivo",
+  "nenavidno",
+  "neoloslovcem",
+  "neopazuje",
+  "neoprovrziv",
+  "neoženjenici",
+  "nepogrešivši",
+  "nepoznadu",
+  "nepoznavajuć",
+  "neprecieniva",
+  "nepreziraj",
+  "neprijateljan",
+  "neprijateljna",
+  "nepriznadu",
+  "nepriznavaju",
+  "nerevnuje",
+  "nescieniti",
+  "nesiplje",
+  "nesrećnim",
+  "nesrećnu",
+  "nesudaruju",
+  "neustrpnost",
+  "neutamanivo",
+  "neuvredimo",
+  "neuzklikuje",
+  "neuzplamtiš",
+  "nevaljacah",
+  "nevierci",
+  "nezakužiš",
+  "nećutljiv",
+  "ništom",
+  "niživaju",
+  "njekakovu",
+  "njekimi",
+  "njekolicine",
+  "nježnjom",
+  "nukajućih",
+  "nutrnjom",
+  "obezcieni",
+  "obezcienjuju",
+  "obezčastilo",
+  "obkoljuje",
+  "obodrava",
+  "obsežnosti",
+  "odgojivanju",
+  "odišuće",
+  "odrtoj",
+  "oholicah",
+  "oholicam",
+  "oloslovac",
+  "oloslovacah",
+  "omrz",
+  "oplačkaše",
+  "oplemenuju",
+  "oskudievajuće",
+  "oskvrnilo",
+  "ovejanosti",
+  "ovršavajući",
+  "ovršivajuć",
+  "ovršivanjem",
+  "oćutil",
+  "oštroumje",
+  "oštroumjem",
+  "oživljuj",
+  "pakostnim",
+  "panjkanja",
+  "patriarakah",
+  "pjesničtvo",
+  "pjesničtvom",
+  "pjesničtvu",
+  "podašan",
+  "podhibnost",
+  "podražljiva",
+  "podrugavajuće",
+  "pogibio",
+  "pogreši",
+  "pogrešio",
+  "poluizobraženjakah",
+  "pomnoža",
+  "poniznostju",
+  "ponjaće",
+  "ponukava",
+  "posvetuje",
+  "povladili",
+  "povladio",
+  "povratioci",
+  "poćutiv",
+  "pošavšemu",
+  "praestantior",
+  "pravovierci",
+  "prenesrećni",
+  "prepiraj",
+  "prepovjediv",
+  "prezirajući",
+  "prećerane",
+  "prećeranosti",
+  "prešnijega",
+  "priklonitije",
+  "pripoznanje",
+  "pripoznanjem",
+  "prirastak",
+  "prisvojavanom",
+  "prodrzljive",
+  "prodrzljivo",
+  "prodrzljivost",
+  "prodrzljivosti",
+  "proiztičuće",
+  "prolazljivih",
+  "prostačna",
+  "prostačni",
+  "prostoreki",
+  "prosvećenjak",
+  "ratoborce",
+  "razgoneće",
+  "razkoštvu",
+  "razpravijanje",
+  "razžaljuje",
+  "revnitelje",
+  "riečljivih",
+  "robski",
+  "rodomontadam",
+  "rugote",
+  "ručeći",
+  "sablaznivo",
+  "sakrivio",
+  "samosihučki",
+  "samosilju",
+  "savjestne",
+  "scuola",
+  "siedoglavci",
+  "siromaštom",
+  "sirotčadi",
+  "skupnovladah",
+  "slabišem",
+  "slabodušan",
+  "slabodušna",
+  "slavju",
+  "sljubovnost",
+  "sljubovnosti",
+  "sljubovnostju",
+  "smagne",
+  "smieju",
+  "societatum",
+  "sposobnostih",
+  "spočit",
+  "srdjbi",
+  "stisljiv",
+  "strašivicom",
+  "strašivost",
+  "sudržavljanah",
+  "sujevierici",
+  "sumljivo",
+  "suprotivu",
+  "suučestvovati",
+  "sućuće",
+  "sučuvstvo",
+  "sučuvstvom",
+  "svetćani",
+  "svetčanosti",
+  "svietdomovina",
+  "svjedočbom",
+  "svojeglavicom",
+  "svojeljub",
+  "svojeljubja",
+  "svojljub",
+  "svojljubja",
+  "svojljubje",
+  "svojljublje",
+  "svojljubljem",
+  "svojljubno",
+  "tajnostih",
+  "takmenje",
+  "takmećih",
+  "tamašenje",
+  "točnostju",
+  "ukoravati",
+  "umjetnostih",
+  "umoslovac",
+  "umoslovnom",
+  "umstvovanjem",
+  "umstvujuć",
+  "uništivali",
+  "usmieluje",
+  "ustidimo",
+  "uvredjena",
+  "uzdigo",
+  "uzhićenjem",
+  "uzkljiče",
+  "uzmožnikah",
+  "varkavoj",
+  "velebogat",
+  "veledušju",
+  "velikodušjem",
+  "vjeroučju",
+  "vjerozakonska",
+  "vjerozakonskih",
+  "vjerozakonskoj",
+  "vjerozakonskom",
+  "vladarstvom",
+  "vladoljubje",
+  "vredjajući",
+  "vredjao",
+  "vrlija",
+  "vrličinah",
+  "zabasaš",
+  "zanemarivajući",
+  "zapriećen",
+  "zasebnik",
+  "zasvjedočena",
+  "zavistju",
+  "zavistno",
+  "zavrženim",
+  "zlorabiše",
+  "zloradi",
+  "znadjaše",
+  "znajuća",
+  "častohlepje",
+  "častoljubja",
+  "častoljubna",
+  "čižmar",
+  "čižmarovu",
+  "čovjekoljubja",
+  "čovjekoljubje",
+  "čovjekoljubjem",
+  "čovjekoljubju",
+  "čuvsti",
+  "đragostju"
+ ]
+}

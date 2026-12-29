@@ -1,0 +1,535 @@
+{
+ "title": "Iskrice ljubavi Svetootajstvenom Isusu",
+ "author": "Guglielmo Reyna",
+ "dates": "1852. – 1931.",
+ "about": "Razgovori s Isusom u presvetom Sakramentu",
+ "translator": "Marijina djeca kongregacije gospojica u Zagrebu",
+ "edition": "Zagreb, Marijina djeca kongregacije gospojica, 1923.",
+ "written": "1902. – 1903.",
+ "shelf": "classics",
+ "order": 60,
+ "ia": "IskriceLjubaviSvetootajstvenomIsusu",
+ "file": 0,
+ "twin": "",
+ "evidence": "„ISKRICE LJUBAVI SVETO OTAJSTVENOM ISUSU“ MARIJINA DJECA KONGREGACIJE GOSPOJICA. (Posveta.) Imprimatur. Datum Zagrabiae, die 10. III. 1923. Dr. Dominicus Premuš. (Predgovor:) prekrasno djelo: Die eucharistische Funken … Izvorno je djelo talijansko: scintille euharistische i izišlo je unazad dvadeset godina 1902. i 1903. u Turinu.",
+ "rights": "Tiskano 1923. Hrvatsko izdanje ne navodi pisca; izvornik »Scintille eucaristiche« (njemački »Eucharistische Funken«, Herder) po knjižničnim je katalozima djelo Guglielma Reyne (1852. – 1931.). Prijevod je zajedničko djelo kongregacije, objavljen 1923.",
+ "start": "^1\\. Isus i ja\\.",
+ "stop": "^NAPUTAK",
+ "text": [
+  [
+   "^li možda već — kako nekoć nad Lazarom — i nada JV\\. DIO\\. *$",
+   "li možda već — kako nekoć nad Lazarom — i nada"
+  ],
+  [
+   "(?<=vesele gledajući je pomlađenu Tvojom milošću i\\n)([\\s\\S]*?zahvali!)",
+   "\\1\n\nIV. DIO.\n"
+  ],
+  [
+   "(?<=\\n)(1\\. Budućnost\\.)",
+   "III. DIO.\n\n\\1"
+  ],
+  [
+   "^5, Oproštaj",
+   "5. Oproštaj"
+  ],
+  [
+   "^16 ?\\. Nakon oproštenja\\.",
+   "16. Nakon oproštenja."
+  ],
+  [
+   "^11 - Požrtvovnost\\.",
+   "11. Požrtvovnost."
+  ],
+  [
+   "^16 , Božanska",
+   "16. Božanska"
+  ],
+  [
+   "^2-Vigilare",
+   "2. Vigilare"
+  ],
+  [
+   "(?<=[a-zčćšžđ“”»,!?]{3}) —\\n+(?=[a-zčćšžđA-ZČŠŽ„»])",
+   "\\n— "
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^(II|III|IV)\\. DIO\\.?$"
+  ],
+  [
+   2,
+   "^\\d{1,2}[.,] ?(Isus i ja|Isus je moj|Reci samo riječ|Dođi, o Isuse|Hvala Ti, o Isuse|Zdravo, sveta hostijo|Zaklon Isusov|Na bolesničkom|Siromašni Isus|Dobro mi je ovdje|Spomeni se, čovječe|Bogu hvala|Božanski sužanj|Isus me ljubi|Nakon grijeha|Nakon oprošt|Skroviti život|Moja knjižica|Izbliza|Izdaleka|Gospodine, nijesam|Što da vratim|Milosrđe|Posljednja ljubav|Čežnja za|Neka čuva|Za onu dušu|Ostani ovdje|Nagrada|Fiat|Nov život|Jučer|Spasitelju|Na gozbi|Žalosno|Srdačan poziv|Sveta misa|Sveta pričest|Bogu Ocu|Malovjerniče|Suze|Smiješak|Budućnost|Noć Isusova|Dan Isusov|Srce|Oproštaj|Mjesečna|Milost|Posrednik|Požrtvovnost|Što će se|Nebo|Raj|Zahvalnost|Božanska prov|Venite|Lijek|Vigilare|Trpi i|Gledajte Jag|Danas je|Isus i|Misa na|Na grobu|Kalež|Isus ga|Predrag|Pređrag|Tužbe)"
+  ]
+ ],
+ "titled": false,
+ "first": "I. dio",
+ "skip": "> (9\\. Milost|10\\. Posrednik|11\\. Požrtvovnost)$",
+ "fix": [
+  [
+   "(?<=[\\w.,!?…])[\\^•}>](?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=\\s)[\\^•■>](?=[a-zA-ZčćžšđČŠŽ])",
+   ""
+  ],
+  [
+   " [\\^•■_~\\\\*]+(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ]) I(?=$| [A-ZČĆŠŽ])",
+   "!"
+  ],
+  [
+   "(?<![\\d.,])0, (?=[A-Za-z])",
+   "O, "
+  ],
+  [
+   "^i Isus je moj",
+   "I Isus je moj"
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\. ?\\. ?\\.?,(?= )",
+   "..."
+  ],
+  [
+   "\\btuitamo\\b",
+   "tu i tamo"
+  ],
+  [
+   "\\bžvot\\b",
+   "život"
+  ],
+  [
+   "\\bsiiomašvom\\b",
+   "siromaštvom"
+  ],
+  [
+   "\\bpobožnaji\\b",
+   "pobožna!"
+  ],
+  [
+   "\\bdođil\\b",
+   "dođi!"
+  ],
+  [
+   "\\brodlazim\\b",
+   "odlazim"
+  ],
+  [
+   "\\blosjećam\\b",
+   "osjećam"
+  ],
+  [
+   "\\bsuretaju\\b",
+   "susretaju"
+  ],
+  [
+   "\\bzlovoljomi\\b",
+   "zlovoljom!"
+  ],
+  [
+   "\\bkopremom\\b",
+   "koprenom"
+  ],
+  [
+   "\\bđoh\\b",
+   "dođoh"
+  ],
+  [
+   "\\bprobodemm\\b",
+   "probodenim"
+  ],
+  [
+   "\\bpretrpljeti\\b",
+   "pretrpjeti"
+  ],
+  [
+   "\\bmpom\\b",
+   "mnom"
+  ],
+  [
+   "\\bkosćatu\\b",
+   "košćatu"
+  ],
+  [
+   "\\bjušer\\b",
+   "jučer"
+  ],
+  [
+   "\\bresvetom\\b",
+   "Presvetom"
+  ],
+  [
+   "\\beuliaristijske\\b",
+   "euharistijske"
+  ],
+  [
+   "\\beuharstijske\\b",
+   "euharistijske"
+  ],
+  [
+   "\\beuharijstijska\\b",
+   "euharistijska"
+  ],
+  [
+   "\\beuharitijskom\\b",
+   "euharistijskom"
+  ],
+  [
+   "\\beuharistij\\b",
+   "euharistiji"
+  ],
+  [
+   "\\btubernakulu\\b",
+   "tabernakulu"
+  ],
+  [
+   "\\bsradačne\\b",
+   "srdačne"
+  ],
+  [
+   "\\bnajljaglje\\b",
+   "najlaglje"
+  ],
+  [
+   "\\bučinš\\b",
+   "učiniš"
+  ],
+  [
+   "\\bopetulje\\b",
+   "opetuje"
+  ],
+  [
+   "\\bpomišlati\\b",
+   "pomišljati"
+  ],
+  [
+   "\\bolitvicu\\b",
+   "molitvicu"
+  ],
+  [
+   "\\bnjegvi\\b",
+   "njegovi"
+  ],
+  [
+   "\\bdoore\\b",
+   "dobre"
+  ],
+  [
+   "\\bnod\\b",
+   "pod"
+  ],
+  [
+   "\\bsladostil\\b",
+   "sladosti!"
+  ],
+  [
+   "\\bpopravitil\\b",
+   "popraviti!"
+  ],
+  [
+   "\\bsamal\\b",
+   "sama!"
+  ],
+  [
+   "\\bmilei\\b",
+   "mile!"
+  ],
+  [
+   "\\bslatkal\\b",
+   "slatka!"
+  ],
+  [
+   "\\bdodeš\\b",
+   "dođeš"
+  ],
+  [
+   "\\bgorskost\\b",
+   "gorkost"
+  ],
+  [
+   "\\bsvojomi\\b",
+   "svojom!"
+  ],
+  [
+   "\\bzadobti\\b",
+   "zadobiti"
+  ],
+  [
+   "\\bcganj\\b",
+   "oganj"
+  ],
+  [
+   "\\bneaprotiv\\b",
+   "naprotiv"
+  ],
+  [
+   "\\bmpnje\\b",
+   "manje"
+  ],
+  [
+   "\\bobećajeml\\b",
+   "obećajem!"
+  ],
+  [
+   "\\bznažnim\\b",
+   "snažnim"
+  ],
+  [
+   "\\bživctu\\b",
+   "životu"
+  ],
+  [
+   "\\bljubalju\\b",
+   "ljubavlju"
+  ],
+  [
+   "\\bvežbati\\b",
+   "vježbati"
+  ],
+  [
+   "\\bsvioje\\b",
+   "svoje"
+  ],
+  [
+   "\\bkiod\\b",
+   "kod"
+  ],
+  [
+   "\\bčustvovanja\\b",
+   "čuvstvovanja"
+  ],
+  [
+   "\\bsakramentnu\\b",
+   "sakramentu"
+  ],
+  [
+   "\\bTiobećajem\\b",
+   "Ti obećajem"
+  ],
+  [
+   "\\bpostanehimnom\\b",
+   "postane himnom"
+  ],
+  [
+   "\\bJesi ii\\b",
+   "Jesi li"
+  ],
+  [
+   "\\bPojmiš Ii\\b",
+   "Pojmiš li"
+  ],
+  [
+   "\\bjesi Ii\\b",
+   "jesi li"
+  ],
+  [
+   "\\bjesi ii\\b",
+   "jesi li"
+  ],
+  [
+   "\\bHvala Ii\\b",
+   "Hvala Ti"
+  ],
+  [
+   "\\bmolim Ii\\b",
+   "molim Ti"
+  ],
+  [
+   "\\bkrizu\\b",
+   "križu"
+  ],
+  [
+   "\\bPresv\\. Oli\\.",
+   "Presv. Olt."
+  ],
+  [
+   "\\bne ce mi\\b",
+   "ne će mi"
+  ],
+  [
+   "\\bkad ce me\\b",
+   "kad će me"
+  ],
+  [
+   "\\btada ce se\\b",
+   "tada će se"
+  ],
+  [
+   "(?<=[a-zčćšž]) m,([ae]|oj|uke|olim)\\b",
+   " m\\1"
+  ],
+  [
+   "\\bbi bili još\\b",
+   "bi bio još"
+  ],
+  [
+   "\\b(ljubav), sto vlada",
+   "\\1, što vlada"
+  ],
+  [
+   "^A sto se\\b",
+   "A što se"
+  ],
+  [
+   "\\bto jebi\\b",
+   "tebi"
+  ],
+  [
+   "\\bk Jebi\\b",
+   "k Tebi"
+  ],
+  [
+   "\\bTj znaš",
+   "Ti znaš"
+  ],
+  [
+   "\\bmi na mogu ništa",
+   "mi ne mogu ništa"
+  ],
+  [
+   "\\bsam po sebi na mogu",
+   "sam po sebi ne mogu"
+  ],
+  [
+   "\\bstavi, molim le, križ",
+   "stavi, molim Te, križ"
+  ],
+  [
+   "^fi si mene ljubio",
+   "Ti si mene ljubio"
+  ],
+  [
+   "\\bsam,o\\b",
+   "samo"
+  ],
+  [
+   "\\bje um ro\\b",
+   "je umro"
+  ],
+  [
+   "\\bkolike s\\.m\\b",
+   "kolike sam"
+  ],
+  [
+   "^i pritom ",
+   "I pritom "
+  ],
+  [
+   "\\btakova , ",
+   " takova, "
+  ]
+ ],
+ "sub": [],
+ "rename": {
+  "8. Na bolesničkom kreveta": "8. Na bolesničkom krevetu",
+  "12, Srdačan poziv": "12. Srdačan poziv",
+  "3. Trpi i šuti)": "3. Trpi i šuti!",
+  "13. Pređragocjena Krv": "13. Predragocjena Krv",
+  "2. Vigilare non cesses! — Budi vazda budan": "2. Vigilare non cesses! – Budi vazda budan!"
+ },
+ "names": [
+  "plamečak",
+  "istodopce",
+  "tamnjana",
+  "tamnjanovo",
+  "opsipavao",
+  "veledušjem",
+  "veledušnijoj",
+  "dugočasim",
+  "sirotno",
+  "sirotnu",
+  "sirotna",
+  "sirotnom",
+  "diadem",
+  "getsemanskog",
+  "getsemanskome",
+  "getsemantskom",
+  "uljenicom",
+  "ozvanjat",
+  "ozvanja",
+  "opsipati",
+  "susretaš",
+  "susretnuti",
+  "betlemska",
+  "raztresuju",
+  "zaodjevši",
+  "promišljavao",
+  "preduzeće",
+  "zatravljuje",
+  "osladuje",
+  "golgotski",
+  "pričešćam",
+  "mrzovoljast",
+  "sihemskoga",
+  "posađivao",
+  "nejačak",
+  "utruđivanje",
+  "ravnodušnici",
+  "negvama",
+  "svjetionice",
+  "govorici",
+  "provejavaše",
+  "bivstvenom",
+  "bivstvena",
+  "vijor",
+  "srtaš",
+  "razočaranja",
+  "sladošću",
+  "škrtija",
+  "onakovoj",
+  "odazivljem",
+  "refrain",
+  "strmovitim",
+  "mladodušnost",
+  "mladodušnosti",
+  "tudinac",
+  "pridonesavši",
+  "ograničujem",
+  "beskrajnje",
+  "janzenista",
+  "neokolebivo",
+  "ubjeđenju",
+  "sjetilnog",
+  "lovorvijencem",
+  "sažežem",
+  "najutješljivijeg",
+  "monstrance",
+  "kakoli",
+  "kalvarijsku",
+  "zgađalo",
+  "zgađa",
+  "zgađati",
+  "probotke",
+  "pobožanstvuje",
+  "spočitujem",
+  "uzvelića",
+  "snašam",
+  "snašanih",
+  "pričesnoj",
+  "očnicama",
+  "obasipljujući",
+  "proiznesla",
+  "tiranica",
+  "tujenskim",
+  "slađahnim",
+  "izlijati",
+  "strjelohitro",
+  "zapljuskava",
+  "izčezli",
+  "utješljivi",
+  "neoskrnjeno",
+  "heroičnu",
+  "nadvlađivati",
+  "uspiriti",
+  "najnevrednijim",
+  "dopadniji",
+  "saradnju",
+  "žeslo",
+  "postepence"
+ ]
+}

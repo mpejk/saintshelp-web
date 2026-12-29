@@ -1,0 +1,291 @@
+{
+ "title": "Kako ćeš uzgajati djecu",
+ "author": "Marko M. Majević",
+ "about": "Pisano u Kratečkom o Božiću 1910., prema sličnoj knjižici njemačkoga svećenika Diessela",
+ "edition": "Zagreb, Društvo sv. Jeronima, 1911.",
+ "written": "1910.",
+ "shelf": "sermons",
+ "order": 10,
+ "ia": "kako_ces_uzgajati_djecu_1911-marko_m_majevic",
+ "evidence": "ZA POUKU KRŠĆANSKIM RODITELJIMA. PRIREDIO: MARKO M. MAJEVIĆ. DRUŠTVO SV. JERONIMA. U ZAGREBU. TISKARA HRVATSKOG KATOL. TISKOVNOG DRUŠTVA. 1911.",
+ "rights": "Tiskano 1911. Godina smrti Marka M. Majevića nije nađena.",
+ "start": "^GLAVA PRVA",
+ "stop": "^DUJIL",
+ "heads": [
+  [
+   1,
+   "^GLAVA (PRVA|DRUGA|TREĆA|ČETVRTA|PETA|ŠESTA)"
+  ],
+  [
+   2,
+   "^(?:Mnoštva djece ne smiju se rod|Obitelji, koje u istinu|Zadaća roditelja\\.|Molitva za dijete, što|Pobrinite se, dragi roditelji, da vam|Brinite se za tjelesno|Češće preporučajte dijete|Temelj uzgoju\\.|1\\. Uzgoj bez vjerskog|Uzgoj na vjerskom|Davajte dobar pr|Uzgojna pomagala\\.|C\\) Što sve ob)"
+  ],
+  [
+   3,
+   "^(?:a\\) Pouka\\.|[Bb]\\) Upućivanje|c\\) Pobuda|1\\. Moli za djecu|2\\. Opominjanje, kor|3\\. Dobar primjer|4\\. Kazna|5\\. Posljednje ?uzg|1\\. Ništite zlo|3\\. Roditelji moraju djecu upu|2\\. Djecu valja naučiti)"
+  ]
+ ],
+ "titled": "p",
+ "untitled": "^(?!GLAVA)",
+ "run": "^(Uzgoj djece|\\S{4,5} djece)[,.] [\\dz ]{1,4}$|^(?:zzzz)$",
+ "text": [
+  [
+   "da vam bude\\s+dijete što prije kršteno!",
+   "da vam bude dijete što prije kršteno!"
+  ],
+  [
+   "kršćanski živu, Bog\\s+blagoslivlja\\.",
+   "kršćanski živu, Bog blagoslivlja."
+  ],
+  [
+   "Posljednjeuzgojnopomagalojest",
+   "Posljednje uzgojno pomagalo jest"
+  ],
+  [
+   "upućivati u dobru\\s+teih priučati dobrom",
+   "upućivati u dobru te ih priučati dobrom"
+  ],
+  [
+   "\\n+(?:(?:(?:zzzz)|(?:Uzgoj|\\S{4,5}) djece[,.] [\\dz ]{1,4})|\\W{0,3}\\d{1,3}\\W{0,3})(?:\\n+(?:(?:(?:zzzz)|(?:Uzgoj|\\S{4,5}) djece[,.] [\\dz ]{1,4})|\\W{0,3}\\d{1,3}\\W{0,3}))*\\n+(?=[a-zčćžšđ])",
+   "\n"
+  ]
+ ],
+ "sub": [
+  [
+   " [—–-]$",
+   " — "
+  ],
+  [
+   "_",
+   " "
+  ]
+ ],
+ "fix": [
+  [
+   "(?:(?<=^)|(?<=[\\s(—]))[,‚](?=[^\\W\\d_])",
+   "„"
+  ],
+  [
+   "(?<=: ), ?(?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<![^\\W\\d_])govvura(?![^\\W\\d_])",
+   "govora"
+  ],
+  [
+   "(?<![^\\W\\d_])če(?![^\\W\\d_])",
+   "će"
+  ],
+  [
+   "(?<![^\\W\\d_])čete(?![^\\W\\d_])",
+   "ćete"
+  ],
+  [
+   "(?<![^\\W\\d_])pomoči(?![^\\W\\d_])",
+   "pomoći"
+  ],
+  [
+   "(?<![^\\W\\d_])vračaju(?![^\\W\\d_])",
+   "vraćaju"
+  ],
+  [
+   "(?<![^\\W\\d_])srečnima(?![^\\W\\d_])",
+   "srećnima"
+  ],
+  [
+   "(?<![^\\W\\d_])nesrečan(?![^\\W\\d_])",
+   "nesrećan"
+  ],
+  [
+   "(?<![^\\W\\d_])nesrečna(?![^\\W\\d_])",
+   "nesrećna"
+  ],
+  [
+   "(?<![^\\W\\d_])moči(?![^\\W\\d_])",
+   "moći"
+  ],
+  [
+   "(?<![^\\W\\d_])domači(?![^\\W\\d_])",
+   "domaći"
+  ],
+  [
+   "(?<![^\\W\\d_])iči(?![^\\W\\d_])",
+   "ići"
+  ],
+  [
+   "(?<![^\\W\\d_])POpustljiv(?![^\\W\\d_])",
+   "popustljiv"
+  ],
+  [
+   "(?<![^\\W\\d_])svtona(?![^\\W\\d_])",
+   "sotona"
+  ],
+  [
+   "(?<![^\\W\\d_])uregjujie(?![^\\W\\d_])",
+   "uregjujte"
+  ],
+  [
+   "(?<![^\\W\\d_])nauučiti(?![^\\W\\d_])",
+   "naučiti"
+  ],
+  [
+   "(?<![^\\W\\d_])veliksdušnoj(?![^\\W\\d_])",
+   "velikodušnoj"
+  ],
+  [
+   "(?<![^\\W\\d_])uzgojlo(?![^\\W\\d_])",
+   "uzgojio"
+  ],
+  [
+   "(?<![^\\W\\d_])klelal(?![^\\W\\d_])",
+   "klela!"
+  ],
+  [
+   "(?<![^\\W\\d_])molilil(?![^\\W\\d_])",
+   "molili!"
+  ],
+  [
+   "(?<![^\\W\\d_])recl(?![^\\W\\d_])",
+   "reci"
+  ],
+  [
+   "(?<![^\\W\\d_])bijl(?![^\\W\\d_])",
+   "biti"
+  ],
+  [
+   "(?<![^\\W\\d_])danesla(?![^\\W\\d_])",
+   "donesla"
+  ],
+  [
+   "(?<![^\\W\\d_])šlbanju(?![^\\W\\d_])",
+   "šibanju"
+  ],
+  [
+   "(?<![^\\W\\d_])dljete(?![^\\W\\d_])",
+   "dijete"
+  ],
+  [
+   "(?<![^\\W\\d_])ostavlii(?![^\\W\\d_])",
+   "ostaviti"
+  ],
+  [
+   "(?<![^\\W\\d_])zatinm(?![^\\W\\d_])",
+   "zatim"
+  ],
+  [
+   "(?<![^\\W\\d_])sagriješiši(?![^\\W\\d_])",
+   "sagriješiš"
+  ],
+  [
+   "(?<![^\\W\\d_])nastradalihi(?![^\\W\\d_])",
+   "nastradalih"
+  ],
+  [
+   "(?<![^\\W\\d_])tuglini(?![^\\W\\d_])",
+   "tugjini"
+  ],
+  [
+   "(?<![^\\W\\d_])ludorlja(?![^\\W\\d_])",
+   "ludorija"
+  ],
+  [
+   "(?<![^\\W\\d_])mevinost(?![^\\W\\d_])",
+   "nevinost"
+  ],
+  [
+   "(?<![^\\W\\d_])običRo(?![^\\W\\d_])",
+   "obično"
+  ],
+  [
+   "(?<![^\\W\\d_])Sspasonosne(?![^\\W\\d_])",
+   "spasonosne"
+  ],
+  [
+   "(?<![^\\W\\d_])viečnogti(?![^\\W\\d_])",
+   "vječnosti"
+  ],
+  [
+   "(?<![^\\W\\d_])Luclji(?![^\\W\\d_])",
+   "Luciji"
+  ],
+  [
+   "(?<![^\\W\\d_])Mijl(?![^\\W\\d_])",
+   "Miji"
+  ],
+  [
+   "\\[sus(?=[ue]|ov)",
+   "Isus"
+  ],
+  [
+   "mla\\. dosti",
+   "mladosti"
+  ],
+  [
+   "vre\\. mene\\b",
+   "vremena"
+  ],
+  [
+   "pre-\\. sveto",
+   "presveto"
+  ],
+  [
+   "kri\\. omice",
+   "kriomice"
+  ],
+  [
+   "ka\\. (?=zn[oa]m)",
+   "ka"
+  ],
+  [
+   "šestnaestgodi- Šnjega",
+   "šestnaestgodišnjega"
+  ],
+  [
+   "ona- Kkovih",
+   "onakovih"
+  ],
+  [
+   ",(?= (?:Ali|To|Tu|Ja|On|Ona|Oni|Ovo|Ova|Ovaj|Ove|Ovi|Ovako|Kada|Kad|Kao|Ne|Da|Što|Zato|Pita|Taj|Ta|Bio|Bila|Bilo|Mi|Tko|Ko|Jer|Tako|Nije|Nema|Tim|Odmah|Stoga|Dakle|Ako|Samo|Pošto|Sve|Kako|Gdje|Radi|Jedan|Jeste|Jest|Toga|Onaj|Nego|Neka|Zar|Imade|Ima|Osim|Odatle|Donapokon|Napokon|Vidi|Znadu|Ovdje|Zašto|Čovjek|Tijelo|Svatko|Kakav|Ta|Te|Pa|Možda|Kroz|Pred|Pod|Bit|Inače|Riječi|Poslije) )",
+   "."
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=(?:što|štono|da|koji|koja|koje|kojim|kojima|koju|kojega|ali|nego|jer|ako|kad|kada|kako|gdje|dok|te|pa|ni|niti|a|kao)\\b)",
+   ", "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=[a-zčćžšđ])",
+   " "
+  ]
+ ],
+ "rename": {
+  "2. Djecu valja naučiti sa:": "2. Djecu valja naučiti samozataji i poslušnosti",
+  "B) Upućivanje u molitvu": "b) Upućivanje u molitvu"
+ },
+ "names": [
+  "lahka",
+  "nešta",
+  "paklenjače",
+  "sotonjače",
+  "uzaslušaš",
+  "novorogjenac",
+  "novorogjenca",
+  "novorogjencem",
+  "krakovskoga",
+  "turinškoj",
+  "saljetavali",
+  "ukorni",
+  "neprocjenivi",
+  "korporal",
+  "pogančić",
+  "karači",
+  "omrazom",
+  "zakračivati",
+  "badenskoj",
+  "kaznioničke"
+ ],
+ "translator": "",
+ "dates": "",
+ "twin": "",
+ "file": 0
+}

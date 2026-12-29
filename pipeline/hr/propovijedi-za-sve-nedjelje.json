@@ -1,0 +1,1306 @@
+{
+ "title": "Propovijedi za sve nedjelje u crkvenoj godini",
+ "author": "Ivo Kraljević",
+ "dates": "",
+ "about": "Doktor bogoslovlja, kateheta srednjih škola u Zemunu",
+ "translator": "",
+ "edition": "Djakovo, tisak Kraljević i dr., 1914.",
+ "written": "1914",
+ "shelf": "sermons",
+ "order": 20,
+ "ia": "propovijedi_za_sve_nedjelje_u_crkvenoj_godini_1914-ivo_kraljevic",
+ "file": 0,
+ "twin": "",
+ "evidence": "PROPOVIJEDI ZA SVE NEDJELJE U CRKVENOJ GODINI, KAKO IH JE GOVORIO SVOJIM UČENICIMA U SREDNJIM ŠKOLAMA Dr IVO KRALJEVIĆ, kateheta u kr. realnoj gimnaziji i kr. trgovačkoj akademiji u Zemunu. Tisak Kraljević i dr. Djakovo. — Nihil obstat: Antun Akšamović, cenzor. Imprimatur: Djakovo, dne 8. lipnja 1914., Dr. Andjelko Voršak, biskup, generalni vikar.",
+ "rights": "Tiskano 1914.; godina smrti pisca nije nađena.",
+ "start": "^PROPOVIJED BR 1$",
+ "stop": "^TISAK$",
+ "text": [
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XVI\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 1\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XVII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 2\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XVlil\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 3\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ XIX\\.\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 4\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XX\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 5\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XXI\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 6\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XXII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 7\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ XXIII\\.\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 8\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ V\\.\\ nedjelju\\ po\\ Bogojavljenju\\.$",
+   "\nPROPOVIJED BR 9\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ VI\\.\\ nedjelju\\ po\\ Bogojavljenju\\.$",
+   "\nPROPOVIJED BR 10\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ XXIV\\.\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 11\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ \\|\\.\\ nedjelju\\ Došašća\\ Gospodnjega\\.$",
+   "\nPROPOVIJED BR 12\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ II\\.\\ nedjelju\\ Došašća\\ Gospodnjega\\.$",
+   "\nPROPOVIJED BR 13\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ III\\.\\ nedjelju\\ Došašća\\ Gosponjega\\.$",
+   "\nPROPOVIJED BR 14\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IV\\.\\ nedjelju\\ Došašća\\ Gospodnjega\\.$",
+   "\nPROPOVIJED BR 15\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ \\|\\.\\ nedjelju\\ po\\ Bogojavljenju\\.$",
+   "\nPROPOVIJED BR 16\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ Ili\\.\\ nedjelju\\ po\\ Bogojavjlenju\\.$",
+   "\nPROPOVIJED BR 17\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ III\\.\\ nedjelju\\ po\\ Bogojavljenju\\.$",
+   "\nPROPOVIJED BR 18\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IV\\.\\ nedjelju\\ po\\ Bogojavljenju\\.$",
+   "\nPROPOVIJED BR 19\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ sedamdesetnicu\\.$",
+   "\nPROPOVIJED BR 20\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ šestdesetnicu\\.$",
+   "\nPROPOVIJED BR 21\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ pedesetnicu\\.$",
+   "\nPROPOVIJED BR 22\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ \\|\\.\\ nedjelju\\ u\\ korizmi\\.$",
+   "\nPROPOVIJED BR 23\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ II\\.\\ nedjelju\\ u\\ korizmi,$",
+   "\nPROPOVIJED BR 24\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ III\\.\\ nedjelju\\ u\\ korizmi\\.$",
+   "\nPROPOVIJED BR 25\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IV\\.\\ nedjelju\\ u\\ korizmi\\.$",
+   "\nPROPOVIJED BR 26\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ V\\.\\ nedjelju\\ u\\ korizmi\\.$",
+   "\nPROPOVIJED BR 27\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ Cvjetnicu\\.$",
+   "\nPROPOVIJED BR 28\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ Veliki\\ Petak\\.$",
+   "\nPROPOVIJED BR 29\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ Mladi\\ Uskrs\\.$",
+   "\nPROPOVIJED BR 30\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ II\\.\\ nedjelju\\ po\\ Uskrsu$",
+   "\nPROPOVIJED BR 31\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ lil\\.\\ nedjelju\\ po\\ Uskrsu\\.$",
+   "\nPROPOVIJED BR 32\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IV\\.\\ nedjelju\\ po\\ Uskrsu\\.$",
+   "\nPROPOVIJED BR 33\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ V\\.\\ nedjelju\\ po\\ Uskrsu$",
+   "\nPROPOVIJED BR 34\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ VI\\.\\ nedjelju\\ po\\ Uskrsu\\.$",
+   "\nPROPOVIJED BR 35\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ Duhove\\.$",
+   "\nPROPOVIJED BR 36\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ nedjelju\\ Presv\\.\\ Trojstva\\.$",
+   "\nPROPOVIJED BR 37\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ II\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 38\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ III\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 39\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IV\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 40\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ V\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 41\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ VI\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 42\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ VII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 43\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ VIII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 44\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ IX\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 45\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ X\\.\\ nedjelju\\ po\\ Duhovima,$",
+   "\nPROPOVIJED BR 46\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XI\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 47\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 48\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XIII\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 49\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Tla\\ XIV\\.\\ po\\ nedjelju\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 50\n"
+  ],
+  [
+   "(?m)^(?:[*KI ]{0,4}\\n)?Na\\ XV\\.\\ nedjelju\\ po\\ Duhovima\\.$",
+   "\nPROPOVIJED BR 51\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^PROPOVIJED BR \\d+$"
+  ],
+  [
+   1,
+   "^Propovijed na Božić\\.$"
+  ]
+ ],
+ "titled": false,
+ "rename": {
+  "PROPOVIJED BR 1": "Na XVI. nedjelju po Duhovima",
+  "PROPOVIJED BR 2": "Na XVII. nedjelju po Duhovima",
+  "PROPOVIJED BR 3": "Na XVIII. nedjelju po Duhovima",
+  "PROPOVIJED BR 4": "Na nedjelju XIX. po Duhovima",
+  "PROPOVIJED BR 5": "Na XX. nedjelju po Duhovima",
+  "PROPOVIJED BR 6": "Na XXI. nedjelju po Duhovima",
+  "PROPOVIJED BR 7": "Na XXII. nedjelju po Duhovima",
+  "PROPOVIJED BR 8": "Na nedjelju XXIII. po Duhovima",
+  "PROPOVIJED BR 9": "Na V. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 10": "Na VI. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 11": "Na nedjelju XXIV. po Duhovima",
+  "PROPOVIJED BR 12": "Na I. nedjelju Došašća Gospodnjega",
+  "PROPOVIJED BR 13": "Na II. nedjelju Došašća Gospodnjega",
+  "PROPOVIJED BR 14": "Na III. nedjelju Došašća Gospodnjega",
+  "PROPOVIJED BR 15": "Na IV. nedjelju Došašća Gospodnjega",
+  "PROPOVIJED BR 16": "Na I. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 17": "Na II. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 18": "Na III. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 19": "Na IV. nedjelju po Bogojavljenju",
+  "PROPOVIJED BR 20": "Na nedjelju sedamdesetnicu",
+  "PROPOVIJED BR 21": "Na nedjelju šestdesetnicu",
+  "PROPOVIJED BR 22": "Na nedjelju pedesetnicu",
+  "PROPOVIJED BR 23": "Na I. nedjelju u korizmi",
+  "PROPOVIJED BR 24": "Na II. nedjelju u korizmi",
+  "PROPOVIJED BR 25": "Na III. nedjelju u korizmi",
+  "PROPOVIJED BR 26": "Na IV. nedjelju u korizmi",
+  "PROPOVIJED BR 27": "Na V. nedjelju u korizmi",
+  "PROPOVIJED BR 28": "Na Cvjetnicu",
+  "PROPOVIJED BR 29": "Na Veliki Petak",
+  "PROPOVIJED BR 30": "Na Mladi Uskrs",
+  "PROPOVIJED BR 31": "Na II. nedjelju po Uskrsu",
+  "PROPOVIJED BR 32": "Na III. nedjelju po Uskrsu",
+  "PROPOVIJED BR 33": "Na IV. nedjelju po Uskrsu",
+  "PROPOVIJED BR 34": "Na V. nedjelju po Uskrsu",
+  "PROPOVIJED BR 35": "Na VI. nedjelju po Uskrsu",
+  "PROPOVIJED BR 36": "Na Duhove",
+  "PROPOVIJED BR 37": "Na nedjelju Presv. Trojstva",
+  "PROPOVIJED BR 38": "Na II. nedjelju po Duhovima",
+  "PROPOVIJED BR 39": "Na III. nedjelju po Duhovima",
+  "PROPOVIJED BR 40": "Na IV. nedjelju po Duhovima",
+  "PROPOVIJED BR 41": "Na V. nedjelju po Duhovima",
+  "PROPOVIJED BR 42": "Na VI. nedjelju po Duhovima",
+  "PROPOVIJED BR 43": "Na VII. nedjelju po Duhovima",
+  "PROPOVIJED BR 44": "Na VIII. nedjelju po Duhovima",
+  "PROPOVIJED BR 45": "Na IX. nedjelju po Duhovima",
+  "PROPOVIJED BR 46": "Na X. nedjelju po Duhovima",
+  "PROPOVIJED BR 47": "Na XI. nedjelju po Duhovima",
+  "PROPOVIJED BR 48": "Na XII. nedjelju po Duhovima",
+  "PROPOVIJED BR 49": "Na XIII. nedjelju po Duhovima",
+  "PROPOVIJED BR 50": "Na XIV. nedjelju po Duhovima",
+  "PROPOVIJED BR 51": "Na XV. nedjelju po Duhovima"
+ },
+ "sub": [
+  [
+   "(?:^|(?<=[ (:—-])),(?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "^»l ",
+   "„I "
+  ],
+  [
+   "^[*KIT ]{1,5}$",
+   ""
+  ],
+  [
+   "^\\W{1,3}$",
+   ""
+  ],
+  [
+   "_+",
+   " "
+  ],
+  [
+   "^[.'|] ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^Bos“ dragomu zahvalimo",
+   "Bogu dragomu zahvalimo"
+  ],
+  [
+   "^a u savez dovedemo ovu",
+   "Da u savez dovedemo ovu"
+  ],
+  [
+   "^Kid je ono Božanski",
+   "Kad je ono Božanski"
+  ],
+  [
+   "^\\[Dogadiai, što",
+   "Dogadjaj, što"
+  ],
+  [
+   "^J jenašnja nedjelja",
+   "Današnja nedjelja"
+  ],
+  [
+   "^\\[jenašaje sv",
+   "Današnje sv"
+  ],
+  [
+   "^\\[jovašnja nedjelja",
+   "Današnja nedjelja"
+  ],
+  [
+   "^T oliko hiljada",
+   "Toliko hiljada"
+  ],
+  [
+   "^d današnje nedjelje počamši",
+   "Od današnje nedjelje počamši"
+  ],
+  [
+   "^N: uspomenu dogadjaja",
+   "Na uspomenu dogadjaja"
+  ],
+  [
+   "^Mvaušnja nedjelja",
+   "Današnja nedjelja"
+  ],
+  [
+   "^K\" Isusov pravo",
+   "Križ Isusov pravo"
+  ],
+  [
+   "^s Križ Isusov i",
+   "Križ Isusov i"
+  ],
+  [
+   "^' su savezu\\.",
+   "su savezu."
+  ],
+  [
+   "^Pjanašnja nedjelja",
+   "Današnja nedjelja"
+  ],
+  [
+   "^M janašnja svetkovina",
+   "Današnja svetkovina"
+  ],
+  [
+   "^ojanašnje nedjelja",
+   "Današnja nedjelja"
+  ],
+  [
+   "^P» općenitom tumačenju",
+   "Po općenitom tumačenju"
+  ],
+  [
+   "^Bsivo jezero",
+   "Sivo jezero"
+  ],
+  [
+   "^anašnje sv\\. Evangjelje sadržaje",
+   "Današnje sv. Evangjelje sadržaje"
+  ],
+  [
+   "^ilo je to, kada",
+   "Bilo je to, kada"
+  ],
+  [
+   "^\\(Ovai se dogadjaj",
+   "Ovaj se dogadjaj"
+  ],
+  [
+   "^\\[D ogadiai, što",
+   "Dogadjaj, što"
+  ],
+  [
+   "^grjanašnje sveto nedjeljno",
+   "Današnje sveto nedjeljno"
+  ],
+  [
+   "^Dogadjaj, što nam ga današnje",
+   "Dogadjaj, što nam ga današnje"
+  ]
+ ],
+ "fix": [
+  [
+   "(?<=[ (]t\\. )\\|\\.",
+   "j."
+  ],
+  [
+   "\\[susa",
+   "Isusa"
+  ],
+  [
+   "kr\\$ćan",
+   "kršćan"
+  ],
+  [
+   "(?<![\\w])([sS])y(?!\\w)",
+   "\\1v"
+  ],
+  [
+   "Njegoyome",
+   "Njegovome"
+  ],
+  [
+   "\\bEyangj",
+   "Evangj"
+  ],
+  [
+   "\\bE yangjelje",
+   "Evangjelje"
+  ],
+  [
+   "[„\"]\\[([a-z])",
+   "\\1"
+  ],
+  [
+   "(?<= )[#=>*+] ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   " [\\[|] ?",
+   " "
+  ],
+  [
+   "(?<=\\w)[=>|]? ' ?$",
+   ""
+  ],
+  [
+   "^[“”«=.'|{ ]+(?=[\\wČŠŽ])",
+   ""
+  ],
+  [
+   "(?<=[.!?“)]) (?:'|k|s|a|i|š|j|Ž \\*|čekaj)$",
+   ""
+  ],
+  [
+   "—$",
+   "—"
+  ],
+  [
+   "^(?:voz|dea\\))$",
+   ""
+  ],
+  [
+   "divn&g",
+   "divnog"
+  ],
+  [
+   "mlađ",
+   "mlad"
+  ],
+  [
+   "međom",
+   "medom"
+  ],
+  [
+   "rađen",
+   "raden"
+  ],
+  [
+   "(?<!\\w)svbotni(?!\\w)",
+   "subotni"
+  ],
+  [
+   "(?<!\\w)onv(?!\\w)",
+   "ono"
+  ],
+  [
+   "(?<!\\w)kamenoyao(?!\\w)",
+   "kamenovao"
+  ],
+  [
+   "(?<!\\w)drrugi(?!\\w)",
+   "drugi"
+  ],
+  [
+   "(?<!\\w)neprijatateljica(?!\\w)",
+   "neprijateljica"
+  ],
+  [
+   "(?<!\\w)botesnome(?!\\w)",
+   "bolesnome"
+  ],
+  [
+   "(?<!\\w)parobolu(?!\\w)",
+   "parabolu"
+  ],
+  [
+   "(?<!\\w)otimljuto(?!\\w)",
+   "otimlju to"
+  ],
+  [
+   "(?<!\\w)kazatinego(?!\\w)",
+   "kazati nego"
+  ],
+  [
+   "(?<!\\w)mnadvladjujete(?!\\w)",
+   "nadvladjujete"
+  ],
+  [
+   "(?<!\\w)kupic(?!\\w)",
+   "kupio"
+  ],
+  [
+   "(?<!\\w)primjećule(?!\\w)",
+   "primjećuje"
+  ],
+  [
+   "(?<!\\w)veđinom(?!\\w)",
+   "većinom"
+  ],
+  [
+   "(?<!\\w)najtežjoj(?!\\w)",
+   "najtežoj"
+  ],
+  [
+   "(?<!\\w)sayladava(?!\\w)",
+   "savladava"
+  ],
+  [
+   "(?<!\\w)evaugjeoskoj(?!\\w)",
+   "evangjeoskoj"
+  ],
+  [
+   "(?<!\\w)klsusu(?!\\w)",
+   "k Isusu"
+  ],
+  [
+   "(?<!\\w)yodjama(?!\\w)",
+   "vodjama"
+  ],
+  [
+   "(?<!\\w)rukute(?!\\w)",
+   "ruku te"
+  ],
+  [
+   "(?<!\\w)drilikom(?!\\w)",
+   "prilikom"
+  ],
+  [
+   "(?<!\\w)štojBožanski(?!\\w)",
+   "što Božanski"
+  ],
+  [
+   "(?<!\\w)uemaru(?!\\w)",
+   "nemaru"
+  ],
+  [
+   "(?<!\\w)jeisam(?!\\w)",
+   "je i sam"
+  ],
+  [
+   "(?<!\\w)idu'i(?!\\w)",
+   "idu i"
+  ],
+  [
+   "(?<!\\w)najužji(?!\\w)",
+   "najuži"
+  ],
+  [
+   "(?<!\\w)vpoznalo(?!\\w)",
+   "upoznalo"
+  ],
+  [
+   "(?<!\\w)inavješćuje(?!\\w)",
+   "i navješćuje"
+  ],
+  [
+   "(?<!\\w)djayolskoga(?!\\w)",
+   "djavolskoga"
+  ],
+  [
+   "(?<!\\w)djayolsku(?!\\w)",
+   "djavolsku"
+  ],
+  [
+   "(?<!\\w)nedjeljnjim(?!\\w)",
+   "nedjeljnim"
+  ],
+  [
+   "(?<!\\w)pIdite(?!\\w)",
+   "Idite"
+  ],
+  [
+   "(?<!\\w)gEcce(?!\\w)",
+   "Ecce"
+  ],
+  [
+   "(?<!\\w)pusiao(?!\\w)",
+   "poslao"
+  ],
+  [
+   "(?<!\\w)nisini(?!\\w)",
+   "nisi ni"
+  ],
+  [
+   "(?<!\\w)iopominjao(?!\\w)",
+   "i opominjao"
+  ],
+  [
+   "(?<!\\w)grijena(?!\\w)",
+   "grijeha"
+  ],
+  [
+   "(?<!\\w)očistitiji\\ oprati(?!\\w)",
+   "očistiti i oprati"
+  ],
+  [
+   "(?<!\\w)nemoćii(?!\\w)",
+   "nemoći i"
+  ],
+  [
+   "(?<!\\w)srkretati(?!\\w)",
+   "skretati"
+  ],
+  [
+   "(?<!\\w)betlekemskoj(?!\\w)",
+   "betlehemskoj"
+  ],
+  [
+   "(?<!\\w)živčta(?!\\w)",
+   "života"
+  ],
+  [
+   "(?<!\\w)nego'u(?!\\w)",
+   "nego u"
+  ],
+  [
+   "(?<!\\w)dcbro(?!\\w)",
+   "dobro"
+  ],
+  [
+   "(?<!\\w)nebeskomei(?!\\w)",
+   "nebeskome i"
+  ],
+  [
+   "(?<!\\w)pJest(?!\\w)",
+   "Jest"
+  ],
+  [
+   "(?<!\\w)madaju\\ se(?!\\w)",
+   "nadaju se"
+  ],
+  [
+   "(?<!\\w)čovječansto(?!\\w)",
+   "čovječanstvo"
+  ],
+  [
+   "(?<!\\w)velikjer(?!\\w)",
+   "velik jer"
+  ],
+  [
+   "(?<!\\w)sedamdeseinica(?!\\w)",
+   "sedamdesetnica"
+  ],
+  [
+   "(?<!\\w)trebajv(?!\\w)",
+   "trebaju"
+  ],
+  [
+   "(?<!\\w)otvoti(?!\\w)",
+   "otvori"
+  ],
+  [
+   "(?<!\\w)dcmognemo(?!\\w)",
+   "domognemo"
+  ],
+  [
+   "(?<!\\w)ožaloščene(?!\\w)",
+   "ožalošćene"
+  ],
+  [
+   "(?<!\\w)pvbjede(?!\\w)",
+   "pobjede"
+  ],
+  [
+   "(?<!\\w)ramei(?!\\w)",
+   "rame i"
+  ],
+  [
+   "(?<!\\w)zebud(?!\\w)",
+   "zebub"
+  ],
+  [
+   "(?<!\\w)damašnje(?!\\w)",
+   "današnje"
+  ],
+  [
+   "(?<!\\w)pližnjim(?!\\w)",
+   "bližnjim"
+  ],
+  [
+   "(?<!\\w)vrhunarayska(?!\\w)",
+   "vrhunaravska"
+  ],
+  [
+   "(?<!\\w)trinmfator(?!\\w)",
+   "triumfator"
+  ],
+  [
+   "(?<!\\w)kvljena(?!\\w)",
+   "koljena"
+  ],
+  [
+   "(?<!\\w)zkkona(?!\\w)",
+   "zakona"
+  ],
+  [
+   "(?<!\\w)trnoyitom(?!\\w)",
+   "trnovitom"
+  ],
+  [
+   "(?<!\\w)najamnicinia(?!\\w)",
+   "najamnicima"
+  ],
+  [
+   "(?<!\\w)iruke\\ se(?!\\w)",
+   "i ruke se"
+  ],
+  [
+   "(?<!\\w)fekao(?!\\w)",
+   "rekao"
+  ],
+  [
+   "(?<!\\w)kršćannina(?!\\w)",
+   "kršćanina"
+  ],
+  [
+   "(?<!\\w)jaloy(?!\\w)",
+   "jalov"
+  ],
+  [
+   "(?<!\\w)vmiru(?!\\w)",
+   "umiru"
+  ],
+  [
+   "(?<!\\w)idanas(?!\\w)",
+   "i danas"
+  ],
+  [
+   "(?<!\\w)onzj(?!\\w)",
+   "onaj"
+  ],
+  [
+   "(?<!\\w)ibožanske(?!\\w)",
+   "i božanske"
+  ],
+  [
+   "(?<!\\w)ištetno(?!\\w)",
+   "i štetno"
+  ],
+  [
+   "(?<!\\w)maprama(?!\\w)",
+   "naprama"
+  ],
+  [
+   "(?<!\\w)budeio\\ tom(?!\\w)",
+   "bude i o tom"
+  ],
+  [
+   "(?<!\\w)tvj(?!\\w)",
+   "toj"
+  ],
+  [
+   "(?<!\\w)jetlna(?!\\w)",
+   "jedna"
+  ],
+  [
+   "(?<!\\w)darcva(?!\\w)",
+   "darova"
+  ],
+  [
+   "(?<!\\w)ibijeda(?!\\w)",
+   "i bijeda"
+  ],
+  [
+   "(?<!\\w)raditii(?!\\w)",
+   "raditi i"
+  ],
+  [
+   "(?<!\\w)stojik\\ Ženo(?!\\w)",
+   "stojik Zeno"
+  ],
+  [
+   "(?<!\\w)sviiet(?!\\w)",
+   "svijet"
+  ],
+  [
+   "(?<!\\w)spaliivanje(?!\\w)",
+   "spaljivanje"
+  ],
+  [
+   "(?<!\\w)tv\\ je(?!\\w)",
+   "to je"
+  ],
+  [
+   "(?<!\\w)polilici(?!\\w)",
+   "politici"
+  ],
+  [
+   "(?<!\\w)evangjelje\\ m(?!\\w)",
+   "evangjeljem"
+  ],
+  [
+   "(?<!\\w)lsusa(?!\\w)",
+   "Isusa"
+  ],
+  [
+   "(?<!\\w)nepopavljiva(?!\\w)",
+   "nepopravljiva"
+  ],
+  [
+   "(?<!\\w)neoljnoga(?!\\w)",
+   "nevoljnoga"
+  ],
+  [
+   "(?<!\\w)milordje(?!\\w)",
+   "milosrdje"
+  ],
+  [
+   "(?<!\\w)kršanske(?!\\w)",
+   "kršćanske"
+  ],
+  [
+   "(?<!\\w)konstrast(?!\\w)",
+   "kontrast"
+  ],
+  [
+   "(?<!\\w)sedćm(?!\\w)",
+   "sedam"
+  ],
+  [
+   "(?<!\\w)žudijsko\\ \\-—\\ ",
+   "žudijsko — "
+  ],
+  [
+   "(?<!\\w)njegOvu(?!\\w)",
+   "njegovu"
+  ],
+  [
+   "(?<!\\w)iBi(?!\\w)",
+   "i Bi"
+  ],
+  [
+   "(?<!\\w)kogatsu(?!\\w)",
+   "koga su"
+  ],
+  [
+   "(?<!\\w)ukojojse(?!\\w)",
+   "u kojoj se"
+  ],
+  [
+   "(?<!\\w)neizejeljiva(?!\\w)",
+   "neiscjeljiva"
+  ],
+  [
+   "(?<!\\w)lrud(?!\\w)",
+   "Irud"
+  ],
+  [
+   "(?<!\\w)lrudovom(?!\\w)",
+   "Irudovom"
+  ],
+  [
+   "svjetlai vodje",
+   "svjetla i vodje"
+  ]
+ ],
+ "names": [
+  "izgledje",
+  "dolžan",
+  "cjepidlačarenje",
+  "nepresahnjivi",
+  "oblasnici",
+  "kafarnaumskog",
+  "svatiti",
+  "svaća",
+  "svaćali",
+  "perikopama",
+  "ibd",
+  "osamnajst",
+  "bajage",
+  "svaćat",
+  "svaćaju",
+  "primjetbe",
+  "karnalno",
+  "sequor",
+  "radeni",
+  "veleva",
+  "storiti",
+  "ogavlje",
+  "štivenjima",
+  "franceskome",
+  "maloći",
+  "namrijeli",
+  "donijeo",
+  "poklonstvene",
+  "prosbene",
+  "zanijeo",
+  "dvanajstorica",
+  "triumfator",
+  "vašardžije",
+  "contradicetur",
+  "nadriučenjaka",
+  "oprosnoga",
+  "ushtjednete",
+  "naheruju",
+  "syrofeničanke",
+  "svaćanju",
+  "blagoslovniji",
+  "podmitali",
+  "išavao",
+  "moriemini",
+  "postidješe",
+  "prčili",
+  "jagmenje",
+  "ladno",
+  "nadriučenost",
+  "zlopakim",
+  "subjektivista",
+  "podučaješ",
+  "evangjelizirao",
+  "nedotupavnima",
+  "ovjerodostoji",
+  "pofalili",
+  "tetrahije",
+  "šopi",
+  "poizliječivao",
+  "dekapolskim",
+  "bjesowučnjaka",
+  "potepla",
+  "potipati",
+  "vodićem",
+  "nadvladjujete",
+  "ictum",
+  "fluminis",
+  "ascedens",
+  "nequaquam",
+  "relabitur",
+  "conetur",
+  "namreo",
+  "opčiš",
+  "ptiati",
+  "odmetnog",
+  "pofale",
+  "vivas",
+  "namitao",
+  "zake",
+  "dokučljiv",
+  "ničen",
+  "lahkoću",
+  "vucarenja",
+  "gložili",
+  "pravdadjija",
+  "herodijeve",
+  "herodijanci",
+  "herodijanske",
+  "hebreske",
+  "faraš",
+  "podmitanja",
+  "vataju",
+  "ćušiti",
+  "susrićemo",
+  "reće",
+  "derelinquentibus",
+  "ismjehavala",
+  "svemogućtvu",
+  "uskrišivati",
+  "najnedotupavnijeg",
+  "nepromljenivoj",
+  "zadoljstvo",
+  "neukloniva",
+  "domoglog",
+  "dremežu",
+  "dremeža",
+  "potiplje",
+  "dremežom",
+  "betlemskih",
+  "umzeš",
+  "oduševljuju",
+  "rasklimavaju",
+  "opad",
+  "vlagi",
+  "nehatosti",
+  "prehadjaju",
+  "prebradjaju",
+  "olivetsko",
+  "olivetskom",
+  "poistovječeni",
+  "caecitas",
+  "contingit",
+  "intraret",
+  "dogmatičkih",
+  "hypostatskog",
+  "dišnjice",
+  "fragmenat",
+  "pagus",
+  "paganus",
+  "rastrkane",
+  "persuasio",
+  "antiquis",
+  "contineri",
+  "valesceret",
+  "profectique",
+  "potirentur",
+  "mystičnim",
+  "mystičkim",
+  "protoevangielja",
+  "tipima",
+  "utiro",
+  "sokolenje",
+  "šutećem",
+  "gluvi",
+  "gluvima",
+  "mehkoputan",
+  "saturitas",
+  "filiarum",
+  "idilskom",
+  "eposu",
+  "zamanuta",
+  "sanhedrim",
+  "interpelira",
+  "habeant",
+  "rodostoji",
+  "zakriljuje",
+  "expectatio",
+  "odaljivati",
+  "zamnjenjivati",
+  "nevinčadi",
+  "kučišta",
+  "talmudističkom",
+  "regnant",
+  "legum",
+  "conditores",
+  "iusta",
+  "decernunt",
+  "stališku",
+  "zagrezao",
+  "hekatombe",
+  "nejačkoj",
+  "obduljnicu",
+  "virilis",
+  "svaćanja",
+  "nadrislobodoumlja",
+  "svijeti",
+  "nedjelnja",
+  "perikopa",
+  "zabasali",
+  "illuminati",
+  "nadrislobodoumnici",
+  "korelativnom",
+  "starješuju",
+  "mehko",
+  "njetili",
+  "nadomješćuju",
+  "nasledovanju",
+  "septuagesima",
+  "sexagesima",
+  "quinquagesima",
+  "quadragesima",
+  "četrdesetdnevnom",
+  "odgonorio",
+  "čivije",
+  "svačati",
+  "svaćanje",
+  "caetero",
+  "inutiles",
+  "jamurine",
+  "rupage",
+  "novotarima",
+  "evolucionizma",
+  "evolucionizam",
+  "duvan",
+  "bogazom",
+  "promitati",
+  "tridentinskome",
+  "cognoscet",
+  "loquar",
+  "histrionizma",
+  "ukrjepčuje",
+  "prophetam",
+  "štacija",
+  "zatipati",
+  "dietetiku",
+  "pustina",
+  "hipostatski",
+  "prodajimo",
+  "pergimus",
+  "uznijeo",
+  "nesvatljivoga",
+  "ponizavao",
+  "dvanajstorici",
+  "razuična",
+  "dušeci",
+  "diavolskoga",
+  "obladao",
+  "istjeravam",
+  "oprosnom",
+  "kafarnaumsku",
+  "snidjoh",
+  "nedotupavnim",
+  "nedotupanost",
+  "zabašure",
+  "žudijsko",
+  "prispjeo",
+  "ustubočio",
+  "posinaštva",
+  "volvitur",
+  "povijet",
+  "nisui",
+  "šopit",
+  "podabranika",
+  "opsipavaju",
+  "triumfatori",
+  "kapitolu",
+  "apoteozirali",
+  "triumfatorskim",
+  "zamistimo",
+  "triumfatora",
+  "triumfatoru",
+  "pugnae",
+  "timores",
+  "podnijeo",
+  "iniquis",
+  "reputatus",
+  "sabahtani",
+  "fizičnima",
+  "nenadvladivi",
+  "myrhatum",
+  "hisopovu",
+  "krstopućima",
+  "poistovjetovali",
+  "coronabitur",
+  "certaverit",
+  "odaljuju",
+  "nadrimudracima",
+  "offensionis",
+  "ladnoga",
+  "staroslavne",
+  "nepresahnjivim",
+  "privadjaš",
+  "njetimo",
+  "djelukrugu",
+  "oklegod",
+  "približivali",
+  "jedanajstoricom",
+  "slavohlepju",
+  "stojicizmom",
+  "samoubijstvu",
+  "souffance",
+  "apoštolskome",
+  "republica",
+  "efebeške",
+  "marazam",
+  "kucanj",
+  "maloči",
+  "rekrutiraju",
+  "elisejima",
+  "eudajmonista",
+  "moško",
+  "delanje",
+  "krepčoje",
+  "prekrilio",
+  "zaišću",
+  "zagrezla",
+  "opčarava",
+  "ženijalnost",
+  "autenciju",
+  "emblemi",
+  "plaštovi",
+  "ukrjepljuje",
+  "jedinjuje",
+  "jedanajstorici",
+  "neživiču",
+  "uočuju",
+  "zablištuje",
+  "kemičkoj",
+  "pregor",
+  "vječitija",
+  "očevanja",
+  "sinovanja",
+  "duhovanje",
+  "dvanajstoru",
+  "stultitia",
+  "zanijekaju",
+  "šaputu",
+  "zanašajte",
+  "najtajinstvenija",
+  "dvanajstoricom",
+  "zbližuje",
+  "poistovjetuje",
+  "ovjekovječujući",
+  "suplementum",
+  "opetujte",
+  "pričešćujete",
+  "bivstvenu",
+  "cercle",
+  "lelijaju",
+  "nerazdjelivim",
+  "licumjerni",
+  "omitali",
+  "sektarskog",
+  "proselitizam",
+  "kalapu",
+  "krajcarak",
+  "lemojzinu",
+  "profanum",
+  "vulgus",
+  "arceo",
+  "upregao",
+  "dekapolski",
+  "ispiraju",
+  "odgrtati",
+  "nadriučenjaci",
+  "izrakneš",
+  "nedotupavni",
+  "devetnajst",
+  "obranbenim",
+  "fiškala",
+  "nedonošćetom",
+  "uznešenjem",
+  "odasna",
+  "prevažali",
+  "pofalio",
+  "zaklinjaju",
+  "zakriljivali",
+  "carstvija",
+  "raskolništva",
+  "zakriljivanju",
+  "žudijskoga",
+  "obasjeo",
+  "sablaznika",
+  "nahuckana",
+  "lješinom",
+  "comparationis",
+  "svakakovim",
+  "mamonu",
+  "naravskima",
+  "pobjeduje",
+  "časomične",
+  "svatio",
+  "stojik",
+  "žalostinke",
+  "zablištivati",
+  "izrugavati",
+  "pretežnijega",
+  "poodlogu",
+  "aršinom",
+  "milostinjak",
+  "subjetivne",
+  "syrofeničkim",
+  "rabinističkih",
+  "žvalavim",
+  "hrgom",
+  "obistinuje",
+  "dubravnoj",
+  "naljeze",
+  "pridizavao",
+  "prijeklom",
+  "njetiti",
+  "osudna",
+  "bezdomcu",
+  "bezdomca",
+  "europejske",
+  "milinju",
+  "odajite",
+  "prinukava",
+  "prisvjetljuje",
+  "trniti",
+  "ujedinujuć",
+  "zamanila",
+  "bezbožnjaka"
+ ],
+ "skip": "^Na (nedjelju XXIV\\. po Duhovima|XIII\\. nedjelju po Duhovima|V\\. nedjelju u korizmi)$"
+}

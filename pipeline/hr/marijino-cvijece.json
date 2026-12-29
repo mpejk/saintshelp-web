@@ -1,0 +1,492 @@
+{
+ "title": "Marijino cvijeće",
+ "author": "Ljudevit Gemminger",
+ "dates": "",
+ "about": "",
+ "translator": "Antun Kotlarski (za hrvatske čitatelje priredio); pjesme Vladimir Rožman",
+ "edition": "Zagreb, tisak i naklada Antuna Scholza, 1904.",
+ "written": "",
+ "shelf": "mary",
+ "order": 10,
+ "ia": "marijino_cvijece_niz_pouka_o_krjepostima_blazene_djevice_marije-antun_kotlarski",
+ "file": 0,
+ "twin": "",
+ "evidence": "MARIJINO CVIJEĆE. Niz pouka o krjepostima blažene djevice Marije. Za mjesec svibanj priredio ANTUN KOTLARSKI, duhovnik i kateketa. S dopuštenjem nadbiskupske duhovne oblasti zagrebačke. Sa slikama. ZAGREB, TISAK I NAKLADA ANTUNA SCHOLZA, 1904. — Predgovor: „Ovu je knjigu njemački napisao Ljudevit Gemminger. … Prema ovoj njemačkoj knjizi priređena je i ova naša hrvatska knjiga. Pjesme, koje se nadovezuju na svaku pouku, ispjevao je … Vladimir Rožman, vjeroučitelj u Zagrebu.“",
+ "rights": "Tiskano 1904.; godine smrti Antuna Kotlarskoga i Vladimira Rožmana nisu nađene.",
+ "start": "^I\\.$",
+ "stop": "^Kazalo\\.$",
+ "cuts": [
+  [
+   "^\\(BOO dana oprost",
+   "^Zazovi Mariju"
+  ],
+  [
+   "^\\(Oprost 100 dana",
+   "^U napastima\\.$"
+  ],
+  [
+   "^\\(Oprost 40 dana",
+   "^Molitva Majci Božjoj za"
+  ],
+  [
+   "^\\(100 dana oprost",
+   "^Kazalo"
+  ]
+ ],
+ "text": [
+  [
+   "(?<=sveti Ivan)\\s*\\n+(?=Kapistran)",
+   "\n"
+  ],
+  [
+   "(?<=Bog poniznoga)\\s*\\n+(?=Josipa)",
+   "\n"
+  ],
+  [
+   "\\n([XVI]+)\\.?\\n+[^\\n]{3,60}\\n+[^\\n]{3,60}\\n",
+   "\\n\\1.\\n"
+  ]
+ ],
+ "sub": [
+  [
+   "^0 suncu",
+   "o suncu"
+  ],
+  [
+   "^1 sve što je na njoj",
+   "i sve što je na njoj"
+  ],
+  [
+   "^0 (?=[a-zčćžšđ])",
+   "O "
+  ],
+  [
+   "^1 (?=[a-zčćžšđĐ])",
+   "I "
+  ],
+  [
+   "^JNl o J i za nas!",
+   "Moli za nas!"
+  ],
+  [
+   "^(Sveta Marijo,) #$",
+   "\\1"
+  ],
+  [
+   "^losti za ovaj i budući život$",
+   ""
+  ],
+  [
+   "^R Da\\. vrijedni",
+   "R. Da vrijedni"
+  ],
+  [
+   "^V, Moli",
+   "V. Moli"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^[XVI]+\\.$"
+  ],
+  [
+   1,
+   "^(Litanije Lauretanske\\.|Zdravo kralj i c e\\.|Spomeni se\\.|Zazovi Mariju jutrom|U napastima\\.$|Molitva Majci Božjoj za)"
+  ]
+ ],
+ "titled": false,
+ "alike": true,
+ "poems": 50,
+ "rename": {
+  "I": "1. Đurđica. Poziv k svibanjskoj pobožnosti",
+  "II": "2. Sunčanica. Vjera",
+  "III": "3. Bršljan. Ufanje",
+  "IV": "4. Đulašik. Ljubav",
+  "V": "5. Ljiljan. Čistoća",
+  "VI": "6. Ružmarin. Pokornički duh",
+  "VII": "7. Tulipan. Molitva",
+  "VIII": "8. Rezeda. Odanost u volju Božju",
+  "IX": "9. Mukokaz. Križni put",
+  "X": "10. Balzamina. Pokajanje",
+  "XI": "11. Različak. Nasljedovanje Krista",
+  "XII": "12. Zlatoglav. Kušnje",
+  "XIII": "13. Zimzelen. Djetinja ljubav",
+  "XIV": "14. Karanfil. Zahvalnost",
+  "XV": "15. Crvena ruža. Boli Marijine",
+  "XVI": "16. Ajacis. Borba",
+  "XVII": "17. Alpinska ruža. Razmatranje",
+  "XVIII": "18. Aster. Prolaznost",
+  "XIX": "19. Mirta. Zaruke",
+  "XX": "20. Zvonik. Slava",
+  "XXI": "21. Mahovina. Ljubav k bližnjemu",
+  "XXII": "22. Žutelj. Smrt",
+  "XXIII": "23. Žuta ruža. Gorljivost za spasenje duša",
+  "XXIV": "24. Sunovrat bijeli ili ovčica. Pobožnost k Mariji",
+  "XXV": "25. Ljubica. Poniznost",
+  "XXVI": "26. Kolokasija. Kršćanski odgoj",
+  "XXVII": "27. Geranija. Kršćanska obitelj",
+  "XXVIII": "28. Smilje. Nebo",
+  "XXIX": "29. Bijela ruža. Marijine radosti",
+  "XXX": "30. Lonicera. Ustrajnost",
+  "XXXI": "31. Potočnica. Završetak svibanjske pobožnosti. Marija vrelo milosti za ovaj i budući život",
+  "Zdravo kralj i c e": "Zdravo kraljice",
+  "Molitva Majci Božjoj za s rednu smrt": "Molitva Majci Božjoj za sretnu smrt"
+ },
+ "fix": [
+  [
+   "\\bA1\\b",
+   "Al"
+  ],
+  [
+   "(?<=[a-zčćžšđ])\\. u (?=[A-ZČĆŠŽĐ„])",
+   ".“ "
+  ],
+  [
+   "(?<=[a-zčćžšđ!?.])[\"“] ?u (?=[A-ZČĆŠŽĐ„])",
+   "“ "
+  ],
+  [
+   "(?<=[a-zčćžšđ!?.,])tt(?= )",
+   "“"
+  ],
+  [
+   "(?<!\\w)Sto(?= Gospod)",
+   "Što"
+  ],
+  [
+   "\\bbi\\. ?(?=(dj\\.|[Dd]jev|Gosp|Bogor))",
+   "bl. "
+  ],
+  [
+   "\\n?r\\\\n'<.*$",
+   ""
+  ],
+  [
+   "[\\^]?\\s?\\b(44|tt|14|4 \\*)(?=[ ,.;:]|$)",
+   "“"
+  ],
+  [
+   "(?<=\\w)[\\^](?=[,. ]|$)",
+   "“"
+  ],
+  [
+   "(?<=[.!]) ?u (?=[A-ZČŠŽĐ])",
+   "“ "
+  ],
+  [
+   "su\\^preži",
+   "supreži"
+  ],
+  [
+   "„Majko !\\*‘",
+   "„Majko!“"
+  ],
+  [
+   "(?<!\\w)Sto(?= (dulje|nadvlada|je|se|vele))",
+   "Što"
+  ],
+  [
+   "(?<!\\w)Ouj\\ me(?!\\w)",
+   "Čuj me"
+  ],
+  [
+   "(?<!\\w)stabljiei(?!\\w)",
+   "stabljici"
+  ],
+  [
+   "(?<!\\w)mladoraisnika(?!\\w)",
+   "mladomisnika"
+  ],
+  [
+   "(?<!\\w)Eužmarine(?!\\w)",
+   "Ružmarine"
+  ],
+  [
+   "(?<!\\w)ćvijetak(?!\\w)",
+   "cvijetak"
+  ],
+  [
+   "(?<!\\w)gleđite(?!\\w)",
+   "gledite"
+  ],
+  [
+   "(?<!\\w)krjepo\\ st(?!\\w)",
+   "krjepost"
+  ],
+  [
+   "(?<!\\w)nasljeđovačica(?!\\w)",
+   "nasljedovačica"
+  ],
+  [
+   "(?<!\\w)olendo(?!\\w)",
+   "Volendo"
+  ],
+  [
+   "(?<!\\w)pođobe(?!\\w)",
+   "podobe"
+  ],
+  [
+   "(?<!\\w)razlij\\ egao(?!\\w)",
+   "razlijegao"
+  ],
+  [
+   "(?<!\\w)pogied(?!\\w)",
+   "pogled"
+  ],
+  [
+   "(?<!\\w)trpii\\ siledžije\\ ga(?!\\w)",
+   "trpi i siledžije ga"
+  ],
+  [
+   "(?<!\\w)trpii(?!\\w)",
+   "trpi i"
+  ],
+  [
+   "(?<!\\w)odsij\\ evala(?!\\w)",
+   "odsijevala"
+  ],
+  [
+   "(?<!\\w)kambraiski(?!\\w)",
+   "kambrajski"
+  ],
+  [
+   "(?<!\\w)đražest(?!\\w)",
+   "dražest"
+  ],
+  [
+   "(?<!\\w)najrađinija(?!\\w)",
+   "najradinija"
+  ],
+  [
+   "(?<!\\w)lvastiljskoga(?!\\w)",
+   "Kastiljskoga"
+  ],
+  [
+   "(?<!\\w)Bursum(?!\\w)",
+   "Rursum"
+  ],
+  [
+   "(?<!\\w)raku\\ Marijinih(?!\\w)",
+   "ruku Marijinih"
+  ],
+  [
+   "(?<!\\w)vrtića\\ od\\ samoga(?!\\w)",
+   "vruća od samoga"
+  ],
+  [
+   "(?<!\\w)Imađe(?!\\w)",
+   "Imade"
+  ],
+  [
+   "(?<!\\w)Zića(?!\\w)",
+   "Žića"
+  ],
+  [
+   "(?<!\\w)Bazličak(?!\\w)",
+   "Različak"
+  ],
+  [
+   "(?<!\\w)Br\\ sijan(?!\\w)",
+   "Bršljan"
+  ],
+  [
+   "(?<!\\w)Zutelj(?!\\w)",
+   "Žutelj"
+  ],
+  [
+   "(?<!\\w)Zelja(?!\\w)",
+   "Želja"
+  ],
+  [
+   "(?<!\\w)srao(?!\\w)",
+   "smo"
+  ],
+  [
+   "(?<!\\w)Kršćanske\\ raštaji(?!\\w)",
+   "x"
+  ],
+  [
+   "(?<!\\w)čisto\\ srao(?!\\w)",
+   "x"
+  ],
+  [
+   "(?<!\\w)nas\\ nas\\ način(?!\\w)",
+   "nas način"
+  ],
+  [
+   "(?<!\\w)izpovijeđalaca(?!\\w)",
+   "izpovijedalaca"
+  ],
+  [
+   "(?<!\\w)Eimu(?!\\w)",
+   "Rimu"
+  ],
+  [
+   "(?<!\\w)neperstano(?!\\w)",
+   "neprestano"
+  ],
+  [
+   "(?<!\\w)sveti\\ križostavila(?!\\w)",
+   "sveti križ ostavila"
+  ],
+  [
+   "(?<!\\w)vrieđnost(?!\\w)",
+   "vriednost"
+  ],
+  [
+   "(?<!\\w)rađino(?!\\w)",
+   "radino"
+  ],
+  [
+   "(?<!\\w)gleđem(?!\\w)",
+   "gledem"
+  ],
+  [
+   "(?<!\\w)dracjenosti(?!\\w)",
+   "dragocjenosti"
+  ],
+  [
+   "(?<!\\w)duve(?!\\w)",
+   "duše"
+  ],
+  [
+   "(?<!\\w)Iv\\ tom(?!\\w)",
+   "I u tom"
+  ],
+  [
+   "(?<!\\w)Euk(?!\\w)",
+   "Ruk"
+  ],
+  [
+   "(?<!\\w)možebitije(?!\\w)",
+   "možebiti je"
+  ],
+  [
+   "(?<!\\w)gleđ(?!\\w)",
+   "gled"
+  ],
+  [
+   "(?<!\\w)Ijub",
+   "ljub"
+  ],
+  [
+   "On je pače> kako vele sveti Oci\\. opl",
+   "On je pače, kako vele sveti Oci, opl"
+  ],
+  [
+   "Oita i opet čita",
+   "Čita i opet čita"
+  ],
+  [
+   "a taje gorka",
+   "a ta je gorka"
+  ],
+  [
+   "zove sunc“ života",
+   "zove sunce života"
+  ],
+  [
+   "⏎ *i$",
+   ""
+  ],
+  [
+   "⏎ *r *⏎ *'<§ \\)",
+   ""
+  ]
+ ],
+ "names": [
+  "alpinska",
+  "alpinsku",
+  "alpinske",
+  "mukokaz",
+  "mukokazu",
+  "mukokaza",
+  "mukokaže",
+  "gledite",
+  "crpala",
+  "balzaminu",
+  "balzamina",
+  "nenadvladiv",
+  "ajacis",
+  "ajacisa",
+  "zlatožutih",
+  "zlatožute",
+  "žutelj",
+  "žutelju",
+  "sitine",
+  "spomenak",
+  "proljet",
+  "sunčanicom",
+  "sunčanici",
+  "đulašik",
+  "đulašiku",
+  "đulašika",
+  "usplamtimo",
+  "drugujući",
+  "buji",
+  "dugoljastih",
+  "dugoljastim",
+  "prozbenu",
+  "izvršivana",
+  "blagosljivljem",
+  "peterostruki",
+  "izbičovana",
+  "crucifigentes",
+  "rursum",
+  "oterećuju",
+  "kajalice",
+  "sveudiljnim",
+  "sukromni",
+  "nasljedovačica",
+  "nasljedovači",
+  "poduzimljemo",
+  "neokaljen",
+  "prionivost",
+  "risanjem",
+  "besnene",
+  "uresuje",
+  "izrazuješ",
+  "spješit",
+  "laboremus",
+  "bojovan",
+  "kupinja",
+  "živjenje",
+  "jačimo",
+  "srtali",
+  "velegorje",
+  "solnogradske",
+  "kambrajski",
+  "najradinija",
+  "odnemarivati",
+  "očakivala",
+  "imadoste",
+  "astera",
+  "aster",
+  "djetinoj",
+  "tirinški",
+  "mriet",
+  "mrieti",
+  "kolokasije",
+  "kolokasija",
+  "dogotavljao",
+  "terebinata",
+  "neuvehlost",
+  "znamenovanjem",
+  "trhonoše",
+  "gledem",
+  "ružično",
+  "kastilsku",
+  "kastiljskoga",
+  "utruđene",
+  "lonicera",
+  "opredjelenja",
+  "brzivlak",
+  "opsiplje",
+  "uščitaš",
+  "uščuješ",
+  "slabljine",
+  "izpovijedalaca",
+  "volendo"
+ ]
+}

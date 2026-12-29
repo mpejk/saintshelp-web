@@ -13,7 +13,7 @@ test.after(() => fs.rmSync(DIR, { recursive: true, force: true }));
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
 const files = walk(DIR), html = files.filter((f) => f.endsWith(".html"));
 const un = (s) => s.replace(/<br>/g, "\\n").replace(/<sup>(\d+)<\/sup>/g, "[$1] ").replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
-const { books } = library();
+const EN = library("en").books, HR = library("hr").books, books = [...EN, ...HR], dir = (b) => (HR.includes(b) ? "hr/" : "");
 
 test("every internal link leads somewhere", () => {
   const ids = new Map(), have = (f) => { if (!ids.has(f)) ids.set(f, fs.existsSync(f) ? new Set([...fs.readFileSync(f, "utf8").matchAll(/ id="([^"]+)"/g)].map((m) => m[1])) : null); return ids.get(f); };
@@ -25,18 +25,20 @@ test("every internal link leads somewhere", () => {
 });
 test("the reader shows the words of the book", () => {
   for (const b of books.filter((_, i) => i % 6 === 0)) {
-    const shown = b.pages.flatMap((_, k) => [...fs.readFileSync(path.join(DIR, "read", b.slug, String(k + 1), "index.html"), "utf8").matchAll(/<span data-p="(\d+)"[^>]*>(.*?)<\/span>(?=<span|<\/p>)/gs)].map((m) => [+m[1], un(m[2])]));
+    const shown = b.pages.flatMap((_, k) => [...fs.readFileSync(path.join(DIR, dir(b), "read", b.slug, String(k + 1), "index.html"), "utf8").matchAll(/<span data-p="(\d+)"[^>]*>(.*?)<\/span>(?=<span|<\/p>)/gs)].map((m) => [+m[1], un(m[2])]));
     const real = b.sections.flatMap((s) => s.passages.flatMap((p) => p.parts.map((x) => [p.n, x.text]))); assert.deepEqual(shown, real, b.slug);
   }
 });
 test("theme pages quote the library exactly", () => {
-  const { groups } = JSON.parse(fs.readFileSync(path.join(ROOT, "site/themes.json"), "utf8")); let n = 0;
-  for (const t of groups.flatMap((g) => g.themes)) {
-    assert(t.passages.length >= 4, `${t.id} has ${t.passages.length} passages`); assert(t.en && t.hr);
-    const h = fs.readFileSync(path.join(DIR, "themes", t.id, "index.html"), "utf8");
+  const ids = [];
+  for (const [d, f] of [["", "themes.json"], ["hr", "themes.hr.json"]]) { let n = 0; const all = JSON.parse(fs.readFileSync(path.join(ROOT, "site", f), "utf8")).groups.flatMap((g) => g.themes); ids.push(all.map((t) => t.id).join());
+  for (const t of all) {
+    assert(t.passages.length >= (d ? 3 : 4), `${t.id} has ${t.passages.length} passages`); assert(t.en && t.hr);
+    const h = fs.readFileSync(path.join(DIR, d, "themes", t.id, "index.html"), "utf8");
     for (const m of h.matchAll(/data-b="([^"]+)" data-p="(\d+)"><blockquote>(.*?)<\/blockquote>/gs)) { n++; const p = books.find((b) => b.slug === m[1]).sections.flatMap((s) => s.passages).find((x) => x.n === +m[2]); assert.equal(un(m[3]), p.parts.map((x) => x.text).join("")); }
   }
-  assert(n > 250, `${n} quotations`);
+  assert(n > (d ? 180 : 250), `${d} ${n} quotations`); }
+  assert.equal(ids[0], ids[1], "both editions have the same subjects");
 });
 test("nothing is loaded from other servers, and no key is in the site", () => {
   for (const f of files.filter((x) => /\.(js|css)$/.test(x)).concat(html.filter((_, i) => i % 50 === 0))) {
@@ -52,5 +54,17 @@ test("public addresses follow SITE", () => {
   assert(fs.readFileSync(path.join(DIR, "about/index.html"), "utf8").includes(`rel="canonical" href="${SITE}/about/"`)); assert(fs.readFileSync(path.join(DIR, "robots.txt"), "utf8").includes(`${SITE}/sitemap.txt`));
   for (const u of fs.readFileSync(path.join(DIR, "sitemap.txt"), "utf8").trim().split("\n")) assert(u.startsWith(SITE + "/") && fs.existsSync(path.join(DIR, u.slice(SITE.length), "index.html")), u);
 });
-test("there is a saying for each day of the year", () => { const { days: d, feasts } = JSON.parse(fs.readFileSync(files.find((f) => f.endsWith("days.json")), "utf8")); assert.equal(feasts["12-28"][0], "The Holy Innocents, Martyrs"); assert(Object.values(feasts).every((x) => x[0] && x[1])); assert(Object.keys(d).length >= 360, `${Object.keys(d).length}`); for (let m = 1; m <= 12; m++) assert(d[`${m}-1`], "the first of a month stands in for a missing day"); for (const [t, who] of Object.values(d)) assert(t.length > 15 && t.length < 700 && who.length > 2 && who.length < 60, `${who}: ${t}`); });
-test("both languages are complete", () => { for (const f of html.filter((_, i) => i % 20 === 0)) { const s = fs.readFileSync(f, "utf8"); assert.equal((s.match(/data-l="en"/g) || []).length, (s.match(/data-l="hr"/g) || []).length, f); } });
+test("there is a saying for each day of the year", () => {
+  for (const [f, least, feast] of files.filter((x) => x.endsWith("days.json")).map((x) => { const j = JSON.parse(fs.readFileSync(x, "utf8")); return j.feasts["12-28"] === "The Holy Innocents, Martyrs" ? [j, 360, 1] : [j, 330, 0]; })) {
+    const d = f.days; if (!feast) assert.equal(f.feasts["12-28"], "Nevina dječica, mučenici"); assert(Object.values(f.feasts).every(Boolean)); assert(Object.keys(d).length >= least, `${Object.keys(d).length}`);
+    for (let m = 1; m <= 12; m++) assert(d[`${m}-1`], "the first of a month stands in for a missing day"); for (const [t, who] of Object.values(d)) assert(t.length > 15 && t.length < 700 && who.length > 2 && who.length < 60, `${who}: ${t}`);
+  }
+});
+test("every page is in one language and knows its twin", () => {
+  for (const f of html.filter((_, i) => i % 20 === 0 || i < 40)) {
+    const s = fs.readFileSync(f, "utf8"), rel = path.relative(DIR, f); if (!/<html/.test(s)) continue; const hr = rel.startsWith("hr/");
+    assert(s.includes(`<html lang="${hr ? "hr" : "en"}"`), rel); assert(!s.includes("undefined"), rel); assert.match(s, hr ? />Knjižnica</ : />Library</, rel); assert(!s.includes(hr ? ">Library<" : ">Knjižnica<"), rel);
+    const [, twin] = s.match(/<a id="lang"[^>]* href="([^"]+)"/); assert.equal(twin.startsWith(BASE + "hr/"), !hr, rel);
+  }
+  for (const b of HR) if (b.twin) assert(EN.some((x) => x.slug === b.twin), `${b.slug}: ${b.twin}`);
+});

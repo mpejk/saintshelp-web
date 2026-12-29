@@ -1,0 +1,1641 @@
+{
+ "title": "Duhovni boj",
+ "author": "Laurencije Scupoli",
+ "dates": "oko 1530. – 1610.",
+ "about": "Redovnik teatinac",
+ "translator": "svećenik, ime na snimku nečitko",
+ "edition": "Zagreb, tisak Antuna Scholza, izdalo uredništvo „Marijina Cvjetnjaka“, 1905.",
+ "written": "1589.",
+ "shelf": "classics",
+ "order": 2,
+ "ia": "duhovni_boj_1905-laurencije_scupoli",
+ "file": 0,
+ "twin": "",
+ "evidence": "Asketička knjižnica. II. svezak. ZAGREB. TISAK ANTUNA SCHOLZA. 1905. LAURENCIJE SCUPOLI: Duhovni boj. Dodatak duhovnom boju. Put u nebo. Kako se tješe bolesnici i pripravljaju na dobru smrt. [PREVEO … A. BULJ… (nečitko)] svećenik … Odobrenjem [duhovne] oblasti … Izdalo uredništvo „Marijina Cvjetnjaka“. ZAGREB. TISAK ANTUNA SCHOLZA. 1905.",
+ "rights": "Tiskano 1905.; Laurencije Scupoli † 1610. Prevoditelj je svećenik, čije je ime na snimku nečitko (A. Bulj…); godina smrti nije utvrđena. „Put u nebo“ (Bog i duševni mir) izostavljen je, jer ga je napisao Juan de Bonilla OFM, a ne Scupoli.",
+ "start": "^•Vrhovnom",
+ "stop": "^SADRŽAJ\\.",
+ "text": [
+  [
+   "^[^\\w\\n]*(?:\\w{1,3} |\\d{1,4} )?[^\\w\\n]*(?:Duhovni boj|Dodata[kf][.:]? d[ou]hovnom [bB]oju|Kako se tješe[.:]? bolesnici|O nutarnjem miru ili put u nebo)[^\\w\\n]*(?:[\\w|+ ]{1,6}[^\\w\\n]*)?$|^\\D{0,5}\\d[\\dĐ]?\\. ?[^\\n]{4,75}[^\\w\\n][\\dt]{2,4}(?: \\w)?[^\\w\\n]*$|^\\D{0,3}\\d[\\dĐ]?[.\\x22]{0,2} ?[A-ZČĆŽŠĐ][^\\n]{4,75}[.—] ?\\S{1,4}[^\\w\\n]*$|^\\S{1,3} ?Duhovni boj[ .]*$|^.{0,3}Čuvaj razum od neznanja|^.{0,6}Dodata. duhovnom|^.{0,12}poqduhovnom",
+   ""
+  ],
+  [
+   "^RIKO IK.*$|^EE LEDENE.*$",
+   ""
+  ],
+  [
+   "^ve ve$",
+   "[…]"
+  ],
+  [
+   "^me$|^RIE RJE.*$|^PRE E E.*$",
+   ""
+  ],
+  [
+   "^\\W*Dodatak duhovnom Boju\\.@@",
+   ""
+  ],
+  [
+   "^Vrhovnom vojvodi i slavodobitniku\\n+Isusu Kristu, Sinu Marijinu\\.",
+   "\\n•Vrhovnom vojvodi i slavodobitniku Isusu Kristu, Sinu Marijinu\\n"
+  ],
+  [
+   "^Ponizni sluga|^- Ponizni sluga",
+   "Ponizni sluga"
+  ],
+  [
+   "^Ne će biti okrunjen, nego",
+   "\\n•Duhovni boj\\n\\nNe će biti okrunjen, nego"
+  ],
+  [
+   "^Borit ćeš se proti njima, dok",
+   "\\n•Dodatak duhovnom boju\\n\\nBorit ćeš se proti njima, dok"
+  ],
+  [
+   "^Put u nebo\\.$",
+   "\\n•Put u nebo\\n"
+  ],
+  [
+   "^Bijah bolestan, i pohodiste me\\.$",
+   "\\n•Kako se tješe bolesnici i pripravljaju na dobru smrt\\n\\nBijah bolestan, i pohodiste me."
+  ],
+  [
+   "^K 1$",
+   ""
+  ],
+  [
+   "^a Boljega",
+   "Boljega"
+  ],
+  [
+   "(?<=[\\s.!?“,])[ .“'/]*[—_/-]{2,}[^\\w\\n]*$",
+   ""
+  ],
+  [
+   "(?<=[.!?“]) [“'.]* ?(?:[b-hj-np-tv-z\\d]|[A-Z][A-Z\\d]|\\d{1,3})$(?=\\n\\n)",
+   ""
+  ],
+  [
+   "(?<=\\w) [‚'„]?$",
+   ""
+  ],
+  [
+   "^(?!•)[^\\w\\n„»(—\\[-]+(?=[\\w])",
+   ""
+  ],
+  [
+   "(?<=[\\w.,;:!?“])[ ]+[^\\w\\n.!?,;:“”«\\\"()—-]+$",
+   ""
+  ],
+  [
+   "(?<=[\\w,;.!?“]) [:'.]$",
+   ""
+  ],
+  [
+   "^(?:[^\\w\\n…]*\\w{0,2}[^\\w\\n•…]*)$",
+   ""
+  ],
+  [
+   "(?<=[.!?“])[-—']+$",
+   ""
+  ],
+  [
+   "^—————___ije.*$",
+   ""
+  ],
+  [
+   "(?<=Majci, Djevici Mariji),$",
+   "."
+  ],
+  [
+   "^[^\\w\\n]*\\d{1,3}[^\\w\\n]*$",
+   ""
+  ],
+  [
+   "(?<![.!?:;“\\\"”»«]) *\\n\\n+(?=[a-zčćžšđ(])",
+   "\n"
+  ],
+  [
+   "(?<=[.!?:;,]) *\\n\\n+(?=[a-zčćžšđ])",
+   "\n"
+  ],
+  [
+   "(?<=[a-zčćžšđ,]) *\\n{4,}(?=[„(A-ZČĆŽŠĐa-zčćžšđ])",
+   "\n"
+  ],
+  [
+   "^\\W*POGLAVLJ ?E[x ]*([IVXLT1]*).*$",
+   "\\n••Poglavlje \\1."
+  ],
+  [
+   "^••Poglavlje\\ I\\.\\n+U\\ čem\\ stoji\\ kršćanska\\ savršenost;\\ da\\ se\\ do\\ nje\\n+dogje,\\ treba\\ se\\ boriti;\\ za\\ taj\\ je\\ boj\\ četvero\\ od\\n+potrebe\\.\\n",
+   "••Poglavlje I. U čem stoji kršćanska savršenost; da se do nje dogje, treba se boriti; za taj je boj četvero od potrebe\n\n"
+  ],
+  [
+   "^••Poglavlje\\ II\\.\\n+O\\ neuzdanju\\ u\\ sebe\\.\\n",
+   "••Poglavlje II. O neuzdanju u sebe\n\n"
+  ],
+  [
+   "^••Poglavlje\\ III\\.\\n+O\\ pouzdanju\\ u\\ Boga\\.\\n",
+   "••Poglavlje III. O pouzdanju u Boga\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IV\\.\\n+Kako\\ se\\ može\\ poznati,\\ da\\ li\\ čovjek\\ radi\\ neuzda\\-\\n+jući\\ se\\ u\\ sebe\\ i\\ pouzdavajući\\ se\\ u\\ Boga\\.\\n",
+   "••Poglavlje IV. Kako se može poznati, da li čovjek radi neuzdajući se u sebe i pouzdavajući se u Boga\n\n"
+  ],
+  [
+   "^••Poglavlje\\ V\\.\\n+O\\ vrlo\\ običajnoj\\ bludnji,\\ da\\ se\\ naime\\ malodušnost\\n+drži\\ krepošću\\.\\n",
+   "••Poglavlje V. O vrlo običajnoj bludnji, da se naime malodušnost drži krepošću\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VI\\.\\n+O\\ daljnjim\\ savjetima,\\ kako\\ ćemo\\ steći\\ neuzdanje\\n+u\\ sebe\\ i\\ pouzdanje\\ u\\ Boga\\.\\n",
+   "••Poglavlje VI. O daljnjim savjetima, kako ćemo steći neuzdanje u sebe i pouzdanje u Boga\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VII\\.\\n+nome\\ mmm\\.\\ m\\n+O\\ vješbanju,\\ a\\ na\\ prvom\\ mjestu\\ o\\ vježbanj\\n+a\\ :\\ Prde\\ o\\ Pa\\n+zuma,\\ koji\\ moramo\\ čuvati\\ od\\ neznanja\\ \\+\\ va\\n+znalosti\\.\\n",
+   "••Poglavlje VII. O vježbanju, a na prvom mjestu o vježbanju razuma, koji moramo čuvati od neznanja i radoznalosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VIII\\.\\n+O\\ vraslozima,\\ zašto\\ pravo\\ ne\\ razlikujemo\\ stvari,\\ t\\n+žati,\\ da\\ 1\\ Pas\\)\\ mo\\.\\n+čega\\ se\\ treba\\ držati,\\ da\\ ih\\ dobro\\ raspoznam\\n",
+   "••Poglavlje VIII. O razlozima, zašto pravo ne razlikujemo stvari, i čega se treba držati, da ih dobro raspoznamo\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IX\\.\\n+O\\ jednoj\\ drugoj\\ stvari,\\ od\\ koje\\ treba\\ čuvati\\ razum,\\n+da\\ mogne\\ pravo\\ suditi\\ i\\ razlučivati\\n",
+   "••Poglavlje IX. O jednoj drugoj stvari, od koje treba čuvati razum, da mogne pravo suditi i razlučivati\n\n"
+  ],
+  [
+   "^••Poglavlje\\ X\\.\\n+O\\ vježbanju\\ volje\\ i\\ o\\ svrsi,\\ prema\\ kojoj\\ mora\\ iči\\n+sve\\ naše\\ nutarnje\\ i\\ vanjsko\\ djelovanje\\.\\n",
+   "••Poglavlje X. O vježbanju volje i o svrsi, prema kojoj mora ići sve naše nutarnje i vanjsko djelovanje\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XI\\.\\n+O\\ nekim\\ razmišljanjima,\\ koja\\ volju\\ potiču,\\ da\\ u\\n+svem\\ htjedne\\ činiti\\ volju\\ božju\\.\\n",
+   "••Poglavlje XI. O nekim razmišljanjima, koja volju potiču, da u svem htjedne činiti volju božju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XII\\.\\n+Kako\\ u\\ čovjeku\\ ima\\ više\\ volja\\ i\\ kako\\ se\\ one\\n+megjusobno\\ bore\\.\\n",
+   "••Poglavlje XII. Kako u čovjeku ima više volja i kako se one megjusobno bore\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIII\\.\\n+Kako\\ nam\\ se\\ treba\\ hrvati\\ proti\\ sjetilnim\\ ganu\\-\\n+ćima,\\ i\\ koje\\ čine\\ treba\\ volja\\ da\\ obavlja,\\ da\\ joj\\n+krepost\\ postane\\ navikom\\.\\n",
+   "••Poglavlje XIII. Kako nam se treba hrvati proti sjetilnim ganućima, i koje čine treba volja da obavlja, da joj krepost postane navikom\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIV\\.\\n+Sto\\ treba\\ raditi,\\ kad\\ se\\ čini,\\ da\\ je\\ viša\\ volja\\ po\\-\\n+svema\\ zagušena\\ i\\ shrvana\\ od\\ niče\\ volje\\ i\\ od\\n+neprijatelja\\.\\n",
+   "••Poglavlje XIV. Što treba raditi, kad se čini, da je viša volja posvema zagušena i shrvana od niže volje i od neprijatelja\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XV\\.\\n+O\\ nekim\\ naputcima,\\ kako\\ se\\ treba\\ boriti,\\ a\\ po\\-\\n+imence\\ proti\\ komu,\\ i\\ kakovom\\ srčanošću\\.\\n",
+   "••Poglavlje XV. O nekim naputcima, kako se treba boriti, a poimence proti komu, i kakovom srčanošću\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVI\\.\\n+Kako\\ borac\\ Kristov\\ već\\ u\\ ranu\\ zoru\\ ima\\ stajaži\\n+na\\ borilištu\\.\\n",
+   "••Poglavlje XVI. Kako borac Kristov već u ranu zoru ima stajati na borilištu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVII\\.\\n+Kojim\\ se\\ redom\\ treba\\ boriti\\ proti\\ opakim\\ strastima\\.\\n",
+   "••Poglavlje XVII. Kojim se redom treba boriti proti opakim strastima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVIII\\.\\n+Kako\\ se\\ treba\\ oprijeti,\\ kad\\ se\\ strasti\\ nenadano:\\ \\.\\n+podignu\\.\\n",
+   "••Poglavlje XVIII. Kako se treba oprijeti, kad se strasti nenadano podignu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIX\\.\\n+Kako\\ se\\ treba\\ boriti\\ proti\\ putenosti,\\n",
+   "••Poglavlje XIX. Kako se treba boriti proti putenosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XX\\.\\n+Način,\\ kako\\ se\\ treba\\ boriti\\ protiv\\ lijenosti\\.\\n",
+   "••Poglavlje XX. Način, kako se treba boriti protiv lijenosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXI\\.\\n+Kako\\ treba\\ upravljati\\ našim\\ vanjskim\\ sjetilima\\ i\\n+kako\\ se\\ po\\ njima\\ može\\ preći\\ na\\ promatranje\\n+božanstva\\.\\n",
+   "••Poglavlje XXI. Kako treba upravljati našim vanjskim sjetilima i kako se po njima može preći na promatranje božanstva\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXII\\.\\n+Kuko\\ nam\\ stvari\\ same\\ mogu\\ pomoći\\ da\\ uprav\\-\\n+ljamo\\ našim\\ osjetilima,\\ kad\\ naime\\ po\\ njima\\ pre\\-\\n+gjemo\\ na\\ promatranje\\ upućene\\ Riječi,\\ u\\ otajstva\\n",
+   "••Poglavlje XXII. Kako nam stvari same mogu pomoći da upravljamo našim osjetilima, kad naime po njima pregjemo na promatranje upućene Riječi, u otajstva njegova života i smrti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIII\\.\\n+O\\ drugim\\ načinima,\\ kako\\ ćemo\\ upravljati\\ našim\\n+sjetilima\\ prema\\ raznim\\ zgodama,\\ koje\\ nam\\ se\\n+pruže\\.\\n",
+   "••Poglavlje XXIII. O drugim načinima, kako ćemo upravljati našim sjetilima prema raznim zgodama, koje nam se pruže\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIV\\.\\n+Kako\\ imamo\\ upravljati\\ jezikom\\.\\n",
+   "••Poglavlje XXIV. Kako imamo upravljati jezikom\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXV\\.\\n+Da\\ borilac\\ Kristov\\ mogne\\ valjano\\ vojevati\\ proti\\n+neprijateljima,\\ treba\\ da\\ svim\\ silama\\ izbjegava\\ du\\-\\n+ševni\\ nemir\\ i\\ zabunu\\.\\n",
+   "••Poglavlje XXV. Da borilac Kristov mogne valjano vojevati proti neprijateljima, treba da svim silama izbjegava duševni nemir i zabunu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVI\\.\\n+Što\\ nam\\ treba\\ raditi,\\ kad\\ budemo\\ ranjeni\\.\\n",
+   "••Poglavlje XXVI. Što nam treba raditi, kad budemo ranjeni\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVII\\.\\n+O\\ načinu,\\ kako\\ se\\ neprijatelj\\ bori\\ i\\ kako\\ vara\\n+one,\\ koji\\ se\\ hoće\\ posvetiti\\ kreposnu\\ življenju,\\ a\\n+kako\\ one,\\ što\\ se\\ jur\\ nalaze\\ u\\ ropstvu\\ grijeha,\\n",
+   "••Poglavlje XXVII. O načinu, kako se neprijatelj bori i kako vara one, koji se hoće posvetiti kreposnu življenju, a kako one, što se jur nalaze u ropstvu grijeha\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVIII\\.\\n+Kako\\ se\\ neprijatelj\\ bori\\ i\\ vara,\\ da\\ prevari\\ one\\.\\n+koje\\ drži\\ u\\ robovanju\\ grijeha\\.\\n",
+   "••Poglavlje XXVIII. Kako se neprijatelj bori i vara, da prevari one, koje drži u robovanju grijeha\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIX\\.\\n+O\\ lukavosti\\ i\\ varkama,\\ kojima\\ neprijatelj\\ drži\\n+one,\\ koji\\ upoznadu\\ svoje\\ jadno\\ stanje,\\ pa\\ “bi\\ se\\n+hotjeli\\ osloboditi;\\ i\\ kako\\ to\\ biva,\\ te\\ naše\\ odluke\\n+ostanu\\.\\ često\\ bez\\ uspjeha\\.\\n",
+   "••Poglavlje XXIX. O lukavosti i varkama, kojima neprijatelj drži one, koji upoznadu svoje jadno stanje, pa bi se hotjeli osloboditi; i kako to biva, te naše odluke ostanu često bez uspjeha\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXX\\.\\n+Kako\\ gjavao\\ vara\\ one,\\ koji\\ misle,\\ da\\ idu\\ putem\\n+kreposti\\.\\n",
+   "••Poglavlje XXX. Kako gjavao vara one, koji misle, da idu putem kreposti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXI\\.\\n+Kako\\ vara\\ i\\ kako\\ se\\ bori\\ opaki\\ duh,\\ ne\\ bismo\\ li\\n+ostavili\\ put,\\ koji\\ vodi\\ kreposti\\.\\n",
+   "••Poglavlje XXXI. Kako vara i kako se bori opaki duh, ne bismo li ostavili put, koji vodi kreposti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXI\\.\\n+O\\ zadnjem\\ nasrtaju\\ i\\ varci,\\ što\\ gore\\ spomenusmo,\\n+kojom\\ naš\\ neprijatelj\\ gleda\\ učiniti,\\ da\\ nam\\ same\\n+stečene\\ kreposti\\ budu\\ prigodom\\ propasti\\.\\n",
+   "••Poglavlje XXXI. O zadnjem nasrtaju i varci, što gore spomenusmo, kojom naš neprijatelj gleda učiniti, da nam same stečene kreposti budu prigodom propasti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIII\\.\\n+Neke\\ opomene,\\ kako\\ ćemo\\ nadvladati\\ opake\\ strasti\\n+i\\ steći\\ novijeh\\ kreposti\\.\\n",
+   "••Poglavlje XXXIII. Neke opomene, kako ćemo nadvladati opake strasti i steći novijeh kreposti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIV\\.\\n+Kreposti\\ treba\\ sticati\\ malo\\ po\\ malo,\\ vješbajući\\ se\\n+od\\ stepena\\ do\\ stepena\\ i\\ baveći\\ se\\ najprije\\ jednom,\\n+\\(a\\ poslije\\ drugima\\.\\n",
+   "••Poglavlje XXXIV. Kreposti treba sticati malo po malo, vježbajući se od stepena do stepena i baveći se najprije jednom, a poslije drugima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXV\\.\\n+Neka\\ sredstva,\\ kako\\ će\\ se\\ postignuti\\ kreposti\\n+kako\\ ih\\ moramo\\ upotrebljivati\\ neko\\ vrijeme,\\ da\\n+sebi\\ pribavimo\\ jednu\\ jedinu\\ lerepost\\.\\n",
+   "••Poglavlje XXXV. Neka sredstva, kako će se postignuti krepost i kako ih moramo upotrebljivati neko vrijeme, da sebi pribavimo jednu jedinu krepost\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVI\\.\\n+Vježbajući\\ se\\ u\\ krepostima,\\ treba\\ uvijek\\ gledati\\n+da\\ se\\.ide\\ napred\\.\\n",
+   "••Poglavlje XXXVI. Vježbajući se u krepostima, treba uvijek gledati da se ide napred\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVII\\.\\n+Ako\\ se\\ hoćemo\\ bez\\ prekidanja\\ vješbati\\ u\\ krepo\\-\\n+stima,\\ onda\\ ne\\ smijemo\\ bježati\\ od\\ prigoda,\\ gdje\\n+se\\ one\\ stiču\\.\\n",
+   "••Poglavlje XXXVII. Ako se hoćemo bez prekidanja vježbati u krepostima, onda ne smijemo bježati od prigoda, gdje se one stiču\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVIII\\.\\n+Kako\\ nam\\ moraju\\ biti\\ drage\\ sve\\ prigode,\\ gdje\\ se\\n+možemo\\ boriti\\ za\\ krepost,\\ u\\ više\\ one,\\ koje\\ zadaju\\n+više\\ mule\\.\\n",
+   "••Poglavlje XXXVIII. Kako nam moraju biti drage sve prigode, gdje se možemo boriti za krepost, a više one, koje zadaju više muke\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIX\\.\\n+Kako\\ se\\ mošemo\\ u\\ raznovrsnim\\ prigodama\\ vješ\\-\\n+bati\\ u\\ istoj\\ kreposti\\.\\n",
+   "••Poglavlje XXXIX. Kako se možemo u raznovrsnim prigodama vježbati u istoj kreposti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XL\\.\\n+Koliko\\ nam\\ vremena\\ treba\\ uzeti\\ za\\ vježbanja\\ u\\n+kojoj\\ kreposti\\ i\\ koji\\ su\\ znakovi\\ napredovanja\\.\\n",
+   "••Poglavlje XL. Koliko nam vremena treba uzeti za vježbanja u kojoj kreposti i koji su znakovi napredovanja\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLI\\.\\n+Kako\\ nevalja\\ željeti,\\ da\\ budemo\\ oslobogjeni\\ od\\n+muka,\\ koje\\ strpljivo\\ podnosimo\\ \\+\\ u\\ načinu,\\ kako\\n+moramo\\ upravljati\\ svim\\ svojim\\ željama,\\ da\\ budu\\n+kreposne\\.\\n",
+   "••Poglavlje XLI. Kako nevalja željeti, da budemo oslobogjeni od muka, koje strpljivo podnosimo i o načinu, kako moramo upravljati svim svojim željama, da budu kreposne\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLII\\.\\n+O\\ načinu,\\ kako\\ se\\ valja\\ oprijeti\\ neprijatelju,\\ kad\\n+nas\\ gleda\\ prevariti\\ neopreznošću\\.\\n",
+   "••Poglavlje XLII. O načinu, kako se valja oprijeti neprijatelju, kad nas gleda prevariti neopreznošću\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLIII\\.\\n+Kako\\ nas\\ može\\ navesti\\ naša\\ opaka\\ sklonost\\ i\\n+vrašje\\ poticanje,\\ da\\ preuzetno\\ osugjujemo\\ bliž\\-\\n+njega\\ i\\ kako\\ se\\ tomu\\ treba\\ oduprjeti\\.\\n",
+   "••Poglavlje XLIII. Kako nas može navesti naša opaka sklonost i vražje poticanje, da preuzetno osugjujemo bližnjega i kako se tomu treba oduprjeti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLIV\\.\\n+O\\ molitvi\\.\\n",
+   "••Poglavlje XLIV. O molitvi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLV\\.\\n+Što\\ je\\ nutarnja\\ molitva\\ 2\\n",
+   "••Poglavlje XLV. Što je nutarnja molitva?\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLVI\\.\\n+O\\ molitvi\\ —\\ razmišljanju\\.\\n",
+   "••Poglavlje XLVI. O molitvi — razmišljanju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLVII\\.\\n+Jedan\\ drugi\\ način,\\ kako\\ se\\ razmišljajući\\ moli\\.\\n",
+   "••Poglavlje XLVII. Jedan drugi način, kako se razmišljajući moli\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLVIII\\.\\n+Kako\\ se\\ moli\\ po\\ blašenoj\\ djevici\\ Mariji\\.\\n",
+   "••Poglavlje XLVIII. Kako se moli po blaženoj djevici Mariji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XLIX\\.\\n+Nekoliko\\ promišljanja,\\ ne\\ bismo\\ li\\ še\\ pouzdano\\ 4\\n+zaufano\\ utjecali\\ djevici\\ Mariji\\.\\n",
+   "••Poglavlje XLIX. Nekoliko promišljanja, ne bismo li se pouzdano i zaufano utjecali djevici Mariji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IL\\.\\n+Jedan\\ način,\\ kako\\ se\\ razmišlja\\ i\\ moli\\ po\\ angje\\-\\n+lima\\ i\\ svijem\\ svecima\\.\\n",
+   "••Poglavlje IL. Jedan način, kako se razmišlja i moli po angjelima i svijem svecima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LI\\.\\n+O\\ razmišljanju\\ o\\ muci\\ Kristovoj,\\ da\\ tako\\ u\\ sebi\\n+ugbudimo\\ različitih\\ osjećaja\\.\\n",
+   "••Poglavlje LI. O razmišljanju o muci Kristovoj, da tako u sebi uzbudimo različitih osjećaja\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LIL\\.\\n+Koji\\ se\\ plodovi\\ mogu\\ ubrati\\ razmatrajući\\ Raspe\\-\\n+toga\\ i\\ nasljedujući\\ mu\\ kreposti\\.\\n",
+   "••Poglavlje LIL. Koji se plodovi mogu ubrati razmatrajući Raspetoga i nasljedujući mu kreposti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LIII\\.\\n+O\\ presvetom\\ oltarskom\\ sakramentu\\.\\n",
+   "••Poglavlje LIII. O presvetom oltarskom sakramentu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LIV\\.\\n+Kako\\ se\\ prima\\ presveti\\ oltarski\\ sakramenaž\\.\\n",
+   "••Poglavlje LIV. Kako se prima presveti oltarski sakramenat\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LV\\.\\n+Kako\\ nam\\ se\\ treba\\ pripraviti\\ za\\ pričest,\\ da\\ u\\n+sebi\\ uspalimo\\ “ljubav\\.\\n",
+   "••Poglavlje LV. Kako nam se treba pripraviti za pričest, da u sebi uspalimo ljubav\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LVI\\.\\n+O\\ duhovnoj\\ pričesti\\.\\n",
+   "••Poglavlje LVI. O duhovnoj pričesti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LVII\\.\\n+O\\ zahvaljivanju\\.\\n",
+   "••Poglavlje LVII. O zahvaljivanju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LVIII\\.\\n+O\\ prikazanju\\.\\n",
+   "••Poglavlje LVIII. O prikazanju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LIX\\.\\n+O\\ čuvstvenoj\\ pobožnosti\\ i\\ o\\ suhoći\\.\\n",
+   "••Poglavlje LIX. O čuvstvenoj pobožnosti i o suhoći\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LX\\.\\n+O\\ ispitivanju\\ savjesti\\.\\n",
+   "••Poglavlje LX. O ispitivanju savjesti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXI\\.\\n+Kako\\ ovu\\ borbu\\ treba\\ sve\\ dalje\\ voditi,\\ bijući\\ se\\n+i\\ do\\ smrti\\.\\n",
+   "••Poglavlje LXI. Kako ovu borbu treba sve dalje voditi, bijući se i do smrti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXII\\.\\n+Kako\\ nam\\ se\\ treba\\ pripraviti\\ proti\\ neprijateljima,\\n+koji\\ na\\ nas\\ navale\\ na\\ smrti\\.\\n",
+   "••Poglavlje LXII. Kako nam se treba pripraviti proti neprijateljima, koji na nas navale na smrti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXIII\\.\\n+O\\ četiri\\ neprijateljske\\ navale\\ u\\ smrtnom\\ času,\\n+to\\ najprije\\ o\\ navali\\ na\\ vjeru\\ i\\ kako\\ nam\\ se\\ treba\\n+braniti\\.\\n",
+   "••Poglavlje LXIII. O četiri neprijateljske navale u smrtnom času, i to najprije o navali na vjeru i kako nam se treba braniti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXIV\\.\\n+O\\ nasrtaju\\ zdvojnosti,\\ \\#\\ kako\\ ćemo\\ mu\\ odoljeti\\.\\n",
+   "••Poglavlje LXIV. O nasrtaju zdvojnosti, i kako ćemo mu odoljeti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXV\\.\\n+O\\ nasrtaju\\ taštine\\.\\n",
+   "••Poglavlje LXV. O nasrtaju taštine\n\n"
+  ],
+  [
+   "^••Poglavlje\\ LXVI\\.\\n+O\\ varavijem\\ slikama\\ \\+\\ prikazivanjima\\ na\\ sa\\-\\n+mrtnom\\ času,\\ e\\n",
+   "••Poglavlje LXVI. O varavijem slikama i prikazivanjima na samrtnom času\n\n"
+  ],
+  [
+   "^••Poglavlje\\ I\\.\\n+Što\\ je\\ kršćanska\\ savršenost,\\n",
+   "••Poglavlje I. Što je kršćanska savršenost\n\n"
+  ],
+  [
+   "^••Poglavlje\\ II\\.\\n+Kako\\ se\\ treba\\ boriti,\\ da\\ se\\ dogje\\ do\\ kršćanske\\n+savršenosti\\.\\n",
+   "••Poglavlje II. Kako se treba boriti, da se dogje do kršćanske savršenosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ III\\.\\n+Troje,\\ što\\ je\\ potrebito\\ mladomu\\ Kristovu\\ boriocu\\.\\n",
+   "••Poglavlje III. Troje, što je potrebito mladomu Kristovu boriocu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IV\\.\\n+O\\ oiporu\\ i\\ savladavanju\\ i\\ kako\\ se\\ time\\ radi\\.\\n",
+   "••Poglavlje IV. O otporu i savladavanju i kako se time radi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ V\\.\\n+Kako\\ treba\\ uvijek\\ bditi\\ nad\\ voljom,\\ da\\ vidimo,\\n+uz\\ koju\\ strast\\ prianja\\.\\n",
+   "••Poglavlje V. Kako treba uvijek bditi nad voljom, da vidimo, uz koju strast prianja\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VI\\.\\n+Kad\\ se\\ ukine\\ prva\\ strast,\\ ljubav\\ prema\\ stvore\\-\\n+njima\\ i\\ sebi\\ samu,\\ \\#\\ prikaže\\ se\\ Bogu,\\ kako\\ onda\\n+sve\\ ostalo\\ bude\\ lijepo\\ i\\ uregjeno\\.\\n",
+   "••Poglavlje VI. Kad se ukine prva strast, ljubav prema stvorenjima i sebi samu, i prikaže se Bogu, kako onda sve ostalo bude lijepo i uregjeno\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VII\\.\\n+Kako\\ ljudskoj\\ volji\\ treba\\ pomoći\\.\\n",
+   "••Poglavlje VII. Kako ljudskoj volji treba pomoći\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VIII\\.\\n+Kako\\ to\\ čovječjoj\\ volji\\ puno\\ pomogne,\\ ako\\ se\\ po\\-\\n+bijedi\\ svijet:\\n",
+   "••Poglavlje VIII. Kako to čovječjoj volji puno pomogne, ako se pobijedi svijet\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IX\\.\\n+Kako\\ se\\ drukčije\\ moše\\ pomoći\\ ljudskoj\\ volji\\.\\n",
+   "••Poglavlje IX. Kako se drukčije može pomoći ljudskoj volji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ X\\.\\n+O\\ napasti\\ duhovne\\ oholosti\\.\\n",
+   "••Poglavlje X. O napasti duhovne oholosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XI\\.\\n+O\\ trećoj\\ pomoći\\ ljudskoj\\ volji\\.\\n",
+   "••Poglavlje XI. O trećoj pomoći ljudskoj volji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XII\\.\\n+Kako\\ se\\ može\\ čovjek\\ naučiti,\\ da\\ sebi\\ Boga,\\ kad\\n+god\\ hoće,\\ predoči\\ kano\\ prisutna\\.\\n",
+   "••Poglavlje XII. Kako se može čovjek naučiti, da sebi Boga, kad god hoće, predoči kano prisutna\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIII\\.\\n+Neke\\ upute\\ za\\ molitvu\\.\\n",
+   "••Poglavlje XIII. Neke upute za molitvu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIV\\.\\n+Drugi\\ način,\\ kako\\ se\\ moli,\\n",
+   "••Poglavlje XIV. Drugi način, kako se moli\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XV\\.\\n+O\\ četvrtoj\\ pomoći\\ ljudskoj\\ volji\\.\\ “\\n",
+   "••Poglavlje XV. O četvrtoj pomoći ljudskoj volji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVI\\.\\n+O\\ promatranju\\ božjega\\ bistva\\.\\n",
+   "••Poglavlje XVI. O promatranju božjega bistva\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVII\\.\\n+O\\ promatranju\\ božje\\ moći\\.\\n",
+   "••Poglavlje XVII. O promatranju božje moći\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVIII\\.\\n+O\\ promatranju\\ božje\\ mudrosti\\.\\n",
+   "••Poglavlje XVIII. O promatranju božje mudrosti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIX\\.\\n+O\\ promatranju\\ božje\\ dobrote\\.\\n",
+   "••Poglavlje XIX. O promatranju božje dobrote\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XX\\.\\n+O\\ promatranju\\ božje\\ ljepote\\.\\n",
+   "••Poglavlje XX. O promatranju božje ljepote\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXL\\.\\n+Što\\ je\\ Bog\\ uradio\\ za\\ čovjeka,\\ i\\ kako\\ dragovoljno,\\n+i\\ što\\ bi\\ još\\ uradio,\\ da\\ je\\ potreba\\.\\n",
+   "••Poglavlje XXL. Što je Bog uradio za čovjeka, i kako dragovoljno, i što bi još uradio, da je potreba\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXI\\.\\n+Što\\ Bog\\ svaki\\ dan\\ radi\\ za\\ čovjeka\\.\\n",
+   "••Poglavlje XXI. Što Bog svaki dan radi za čovjeka\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIII\\.\\n+Koliku\\ Bog\\ dobrotu\\ pokazuje,\\ čekajući\\ i\\ podno\\-\\n+seći\\ grješnika\\.\\n",
+   "••Poglavlje XXIII. Koliku Bog dobrotu pokazuje, čekajući i podnoseći grješnika\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIV\\.\\n+Sto\\ će\\ Bog\\ učiniti\\ u\\ drugom\\ životu,\\ ne\\ samo\\n+onome,\\ koji\\ mu\\ je\\ uvijek\\ služio,\\ nego\\ i\\ obraćemu\\n+grješniku\\.\\n",
+   "••Poglavlje XXIV. Što će Bog učiniti u drugom životu, ne samo onome, koji mu je uvijek služio, nego i obraćenu grješniku\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXV\\.\\n+Peta\\ pomoć\\ čovječjoj\\ volji\\.\\n",
+   "••Poglavlje XXV. Peta pomoć čovječjoj volji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVI\\.\\n+Kako\\ se\\ samoljublje\\ može\\ spoznati\\.\\n",
+   "••Poglavlje XXVI. Kako se samoljublje može spoznati\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVII\\.\\n+O\\ šestoj\\ pomoći\\.\\n",
+   "••Poglavlje XXVII. O šestoj pomoći\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVIIL\\.\\n+O\\ sakramentalnoj\\ pričesti\\.\\n",
+   "••Poglavlje XXVIIL. O sakramentalnoj pričesti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIX\\.\\n+O\\ sakramentalnoj\\ ispovijedi\\.\\n",
+   "••Poglavlje XXIX. O sakramentalnoj ispovijedi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXX\\.\\n+Kako\\ se\\ svladava\\ nepoštena\\ strast\\.\\n",
+   "••Poglavlje XXX. Kako se svladava nepoštena strast\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXI\\.\\n+Od\\ čega\\ treba\\ bježati,\\ da\\ se\\ ne\\ padne\\ u\\ nepošteni\\n+grijeh\\.\\n",
+   "••Poglavlje XXXI. Od čega treba bježati, da se ne padne u nepošteni grijeh\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXII\\.\\n+Što\\ treba\\ raditi,\\ kad\\ se\\ padne\\ u\\ ovaj\\ nečisti\\n+grijeh\\.\\n",
+   "••Poglavlje XXXII. Što treba raditi, kad se padne u ovaj nečisti grijeh\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIII\\.\\n+Neka\\ poticala,\\ zaštb\\ se\\ gwješnik\\ mora\\ brzo\\ Bogu\\n+obratiti\\.\\n",
+   "••Poglavlje XXXIII. Neka poticala, zašto se grješnik mora brzo Bogu obratiti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIV\\.\\n+Način,\\ kako\\ se\\ pribavi\\ žalost\\ nad\\ božjom\\ uvredom\\n+i\\ obraćenje\\.\\n",
+   "••Poglavlje XXXIV. Način, kako se pribavi žalost nad božjom uvredom i obraćenje\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXV\\.\\n+Neki\\ razlozi,\\ zašto\\ mnogi\\ živu\\ bez\\ pokajanja,\\ što\\n+sw\\ Boga\\ uvrijedili,\\ bez\\ kreposti\\ i\\ bez\\ kršćanskoga\\n+savršenstva\\.\\n",
+   "••Poglavlje XXXV. Neki razlozi, zašto mnogi živu bez pokajanja, što su Boga uvrijedili, bez kreposti i bez kršćanskoga savršenstva\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVI\\.\\n+O\\ ljubavi\\ prema\\ neprijateljima,\\n",
+   "••Poglavlje XXXVI. O ljubavi prema neprijateljima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVII\\.\\n+O\\ ispitivanju\\ savjesti\\.\\n",
+   "••Poglavlje XXXVII. O ispitivanju savjesti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVIII\\.\\n+Dva\\ pravila,\\ da\\ se\\ mogne\\ živjeti\\ u\\ miru\\.\\n",
+   "••Poglavlje XXXVIII. Dva pravila, da se mogne živjeti u miru\n\n"
+  ],
+  [
+   "^••Poglavlje\\ I\\.\\n+Kakova\\ je\\ narav\\ našega\\ srca\\ i\\ kako\\ valja\\ njime\\n+ravnati,\\n",
+   "••Poglavlje I. Kakova je narav našega srca i kako valja njime ravnati\n\n"
+  ],
+  [
+   "^••Poglavlje\\ II\\.\\n+O\\ brizi,\\ koju\\ ima\\ voditi\\ duša,\\ da\\ se\\ upokoji\\.\\n",
+   "••Poglavlje II. O brizi, koju ima voditi duša, da se upokoji\n\n"
+  ],
+  [
+   "^••Poglavlje\\ III\\.\\n+Kako\\ treba\\ malo\\ po\\ malo\\ zidati\\ ovaj\\ stan\\ mira\\.\\n",
+   "••Poglavlje III. Kako treba malo po malo zidati ovaj stan mira\n\n"
+  ],
+  [
+   "^••Poglavlje\\ 1V\\.\\n+Kako\\ treba\\ da\\ duša\\ odbija\\ od\\ sebe\\ svako\\ zado\\-\\n+voljstvo,\\ jer\\ je\\ to\\ prava\\ poniznost\\ i\\ siromaštvo\\n+3\\ a\\ sa\\ de\\ aja\\n+u\\ duhu,\\ kojim\\ se\\ stiče\\ ovaj\\ duševni\\ mir\\.\\n",
+   "••Poglavlje 1V. Kako treba da duša odbija od sebe svako zadovoljstvo, jer je to prava poniznost i siromaštvo 3 a sa de aja u duhu, kojim se stiče ovaj duševni mir\n\n"
+  ],
+  [
+   "^••Poglavlje\\ V\\.\\n+Kako\\ treba\\ dušu\\ očuvati\\ u\\ duhovnoj\\ samoći,\\ da\\n+onda\\ Bog\\ u\\ njoj\\ radi\\.\\n",
+   "••Poglavlje V. Kako treba dušu očuvati u duhovnoj samoći, da onda Bog u njoj radi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VI\\.\\n+O\\ razboritosti,\\ koju\\ treba\\ imati\\ u\\ ljubavi\\ bliš\\-\\n+njega,\\ da\\ se\\ ne\\ bi\\.\\ uzdrmao\\ ovaj\\ mir\\.\\n",
+   "••Poglavlje VI. O razboritosti, koju treba imati u ljubavi blišnjega, da se ne bi. uzdrmao ovaj mir\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VIL\\.\\n+Kako\\ treba\\ da\\ se\\ duša\\ prikaže\\ pred\\ bošjim\\ licem,\\n+odrekavši\\ se\\ svoje\\ volje\\.\\n",
+   "••Poglavlje VIL. Kako treba da se duša prikaže pred bošjim licem, odrekavši se svoje volje\n\n"
+  ],
+  [
+   "^••Poglavlje\\ \\.\\n+Kako\\ sluga\\ božji\\ ne\\ smije\\ klonuti\\ duhom\\.\\ ako\\ u\\n+sebi\\ i\\ oćuti\\ smetnja\\ i\\ zapreka\\ ovome\\ miru\\.\\n",
+   "••Poglavlje. Kako sluga božji ne smije klonuti duhom. ako u sebi i oćuti smetnja i zapreka ovome miru\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XI\\.\\n+O\\ revnoći,\\ kojom\\ neprijatelj\\ gleda,\\ da\\ razruši\\ ovaj\\n+mir,\\ t\\ kako\\ se\\ imamo\\ čuvati\\ od\\ njegovih\\ varka\\.\\n+Posao\\ je\\ našega\\ neprijatelja,\\ da\\ gleda,\\ kako\\n+bi\\ progutao\\ duše,\\ pa\\ on\\ stoga\\ nastoji,\\ koliko\\n+može,\\ da\\ ostave\\.\\ poniznost\\ i\\ bezazlenost,\\ i\\ da\\n+štogod\\ pripišu\\ sebi\\ i\\ svomu\\ nastojanju\\ i\\ marlji\\-\\n+vosti,\\ ne\\ misleći,\\ da\\ je\\ to\\ dar\\ milosti,\\ bez\\ koje\\n+nitko\\ ne\\ može\\ izgovoriti\\ ni\\ imena\\ Isus\\.\\ I\\ premda\\n+se\\ mi\\ sami\\ milosti\\ možemo\\ oprijeti\\ svojom\\ slo\\-\\n+bodnom\\ voljom,\\ ipak\\ se\\ ova\\ milost\\ ne\\ može\\ pri\\-\\n+miti\\ bez\\ milosti;\\ ako\\ tko\\ ne\\ primi\\ milosti,\\ on\\n+je\\ sam\\ kriv;\\ nu\\ ako\\ je\\ primi,\\ to\\ ne\\ radi\\ niti\\n+može\\ uraditi\\ bez\\ milosti,\\ ;koja\\ se\\ svima\\ daje\\ u\\n+dovoljnoj\\ mjeri\\.\\ Nastoji\\ dakle\\ naš\\ neprijatelj,\\ ne\\n+bi\\ li\\ se\\ tko\\ držao\\ i\\ smatrao\\ od\\ drugih\\ revnijim\\n+i\\ raspoloženijim,\\ da\\ primi\\ božje\\ darove;\\ gleda\\n+neprijatelj,\\ da\\ on\\ ovo\\ radi\\ ponosito,\\ ne\\ misleći\\n+na\\ svoju\\ nemoć\\ \\(ako\\ mu\\ se\\ ne\\ bi\\ pomoglo\\),\\ i\\n+da\\ tako\\ u\\ svojim\\ mislima\\ počne\\ malo\\ držati\\ do\\n+drugih,\\ koji\\ ne\\ obavljaju\\ onih\\ dobrih\\ djela,\\ što\\n+obavlja\\ on\\.\\ Ako\\ stoga\\ ne\\ budeš\\ vrlo\\ oprezan\\ i\\n+ako\\ se\\ veoma\\ hitro\\ ne\\ vrneš,\\ da\\ sam\\ sebe\\ po\\-\\n+niziš,\\ postidiš\\ i\\ poništiš,\\ kako\\ je\\ gore\\ kazano,\\n+učinit\\ će,\\ da\\ padneš\\ u\\ oholost\\ kao\\ onaj\\ farizej,\\n+o\\ kome\\ govori\\ evangjelje,\\ da\\ se\\ dičio\\ svojim\\ do\\-\\n+brim\\ djelima,\\ a\\ druge\\ držao\\ opakim\\.\\ Ako\\.\\ bi\\ on\\n+ikad\\ tako\\ zaposjeo\\ tvoju\\ volju,\\ on\\ bi\\ njome\\ posve\\n+zagospodovao\\ i\\ naprtio\\ bi\\ joj\\ svakojakih\\ opakosti,\\n+i\\ bila\\ bi\\ golema\\ šteta\\ i\\ pogibao\\.\\ Stoga\\ nas\\ je\\n+naš\\ Gospod\\ bodrio,\\ da\\ bdijemo\\ i\\ molimo\\.\\ Po\\-\\n+trebno\\ je\\ biva,\\ da\\ paziš\\ svom\\ brižnošću,\\ da\\ ti\\n+dušmanin\\ ne\\ otme\\ tolikoga\\ blaga,\\ kao\\ što\\ je\\ du\\-\\n+ševni\\ mir\\ i\\ pokoj;\\ stoga\\ se\\ on\\ napinje\\ svom\\n+silom,\\ ne\\ bi\\ li\\ ti\\ kako\\ oduzeo\\ ovaj\\ pokoj\\ i\\ uči\\-\\n+nio,\\ da\\ ti\\ duša\\ žive\\ u\\ tjeskobnosti\\ i\\ zabuni;\\ u\\n+tome\\ mu\\ stoji\\ sva\\ propast\\ tvoja\\ i\\ gubitak;\\ jer\\n+ako\\ je\\ duša\\ mirna,\\ radi\\ onda\\ sve\\ lako,\\ radi\\ puno,\\n+a\\ sve\\ dobro;\\ rado\\ onda\\ ustrajava\\ i\\ žilavo\\ se\\n+opire\\ svakoj\\ protivnosti:\\ a\\ posve\\ drukčije,\\ ako\\n+je\\ nemirna\\ i\\ zbunjena;\\ onda\\ ti\\ radi\\ malo,\\ i\\ to\\n+nesavršeno,\\ odmah\\ klone\\ i\\ po\\ tome\\ žive\\ u\\ ne\\-\\n+koristnom\\ mučeništvu\\.\\n",
+   "••Poglavlje XI. O revnoći, kojom neprijatelj gleda, da razruši ovaj mir, t kako se imamo čuvati od njegovih varka. Posao je našega neprijatelja, da gleda, kako bi progutao duše, pa on stoga nastoji, koliko može, da ostave. poniznost i bezazlenost, i da štogod pripišu sebi i svomu nastojanju i marljivosti, ne misleći, da je to dar milosti, bez koje nitko ne može izgovoriti ni imena Isus. I premda se mi sami milosti možemo oprijeti svojom slobodnom voljom, ipak se ova milost ne može primiti bez milosti; ako tko ne primi milosti, on je sam kriv; nu ako je primi, to ne radi niti može uraditi bez milosti, ;koja se svima daje u dovoljnoj mjeri. Nastoji dakle naš neprijatelj, ne bi li se tko držao i smatrao od drugih revnijim i raspoloženijim, da primi božje darove; gleda neprijatelj, da on ovo radi ponosito, ne misleći na svoju nemoć (ako mu se ne bi pomoglo), i da tako u svojim mislima počne malo držati do drugih, koji ne obavljaju onih dobrih djela, što obavlja on. Ako stoga ne budeš vrlo oprezan i ako se veoma hitro ne vrneš, da sam sebe poniziš, postidiš i poništiš, kako je gore kazano, učinit će, da padneš u oholost kao onaj farizej, o kome govori evangjelje, da se dičio svojim dobrim djelima, a druge držao opakim. Ako. bi on ikad tako zaposjeo tvoju volju, on bi njome posve zagospodovao i naprtio bi joj svakojakih opakosti, i bila bi golema šteta i pogibao. Stoga nas je naš Gospod bodrio, da bdijemo i molimo. Potrebno je biva, da paziš svom brižnošću, da ti dušmanin ne otme tolikoga blaga, kao što je duševni mir i pokoj; stoga se on napinje svom silom, ne bi li ti kako oduzeo ovaj pokoj i učinio, da ti duša žive u tjeskobnosti i zabuni; u tome mu stoji sva propast tvoja i gubitak; jer ako je duša mirna, radi onda sve lako, radi puno, a sve dobro; rado onda ustrajava i žilavo se opire svakoj protivnosti: a posve drukčije, ako je nemirna i zbunjena; onda ti radi malo, i to nesavršeno, odmah klone i po tome žive u nekoristnom mučeništvu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XII\\.\\n+Kako\\ se\\ duša\\ ne\\ smije\\ uznemiriti\\ radi\\ nutarnjih\\n+kušnja\\.\\n",
+   "••Poglavlje XII. Kako se duša ne smije uznemiriti radi nutarnjih kušnja\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIII\\.\\n+Napasti\\ su\\ nam\\ dane\\ od\\ Boga\\ nama\\ na\\ dobro\\.\\n",
+   "••Poglavlje XIII. Napasti su nam dane od Boga nama na dobro\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIV\\.\\n+Koje\\ sredstvo\\ moramo\\ upotrebiti,\\ da\\ se\\ ne\\ uzne\\-\\n+mirimo\\ zbog\\ pogrješaka\\ i\\ slaboća,\\n",
+   "••Poglavlje XIV. Koje sredstvo moramo upotrebiti, da se ne uznemirimo zbog pogrješaka i slaboća\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XV\\.\\n+Kako\\ treba,\\ da\\ duša\\ bude\\ mirna\\ i\\ napreduje,\\ ne\\n+gubeći\\ vremena\\.\\n",
+   "••Poglavlje XV. Kako treba, da duša bude mirna i napreduje, ne gubeći vremena\n\n"
+  ],
+  [
+   "^••Poglavlje\\ I\\.\\n+Koliko\\ je\\ djelo\\ pomagati\\ bolesnicima\\.\\n",
+   "••Poglavlje I. Koliko je djelo pomagati bolesnicima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ II\\.\\n+Na\\ što\\ nam\\ treba\\ misliti,\\ kad\\ budemo\\ pozvani,\\n+da\\ pomažemo\\ bolesniku\\.\\n",
+   "••Poglavlje II. Na što nam treba misliti, kad budemo pozvani, da pomažemo bolesniku\n\n"
+  ],
+  [
+   "^••Poglavlje\\ TII\\.\\n+O\\ poglavitim\\ sredstvima,\\ koja\\ nam\\ dadu\\ da\\ mog\\-\\n+nemo\\ pomoći\\ bolesnicima\\.\\n",
+   "••Poglavlje TII. O poglavitim sredstvima, koja nam dadu da mognemo pomoći bolesnicima\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IV\\.\\n+O\\ raznim\\ stanjima,\\ u\\ kojima\\ se\\ mogu\\ nahodit\\n+bolesnici,\\n",
+   "••Poglavlje IV. O raznim stanjima, u kojima se mogu nahoditi bolesnici\n\n"
+  ],
+  [
+   "^••Poglavlje\\ V\\.\\n+Kako\\ se\\ pomaže\\ onima,\\ koji\\ su\\ u\\ prvome\\ stanju\\.\\n",
+   "••Poglavlje V. Kako se pomaže onima, koji su u prvome stanju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VI\\.\\n+Kako\\ se\\ pomaže\\ bolesnicima\\ u\\ drugom\\ stanju\\.\\n",
+   "••Poglavlje VI. Kako se pomaže bolesnicima u drugom stanju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VII\\.\\n+O\\ drugoj\\ slici\\ jadnoga\\ ljudskog\\ života\\.\\n",
+   "••Poglavlje VII. O drugoj slici jadnoga ljudskog života\n\n"
+  ],
+  [
+   "^••Poglavlje\\ VIII\\.\\n+O\\ trećoj\\ slici\\ ljudskoga\\ Života\\.\\n",
+   "••Poglavlje VIII. O trećoj slici ljudskoga života\n\n"
+  ],
+  [
+   "^••Poglavlje\\ IX\\.\\n+Kako\\ se\\ pomaže\\ onima,\\ koje\\ snalazi\\ muka,\\ što\\n+umiru\\ mladi\\.\\n",
+   "••Poglavlje IX. Kako se pomaže onima, koje snalazi muka, što umiru mladi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ X\\.\\n+Pomoć\\ onima,\\ kojim\\ se\\ ne\\ će\\ umrijeti,\\ jer\\ su\\n+u\\ časti\\.\\n",
+   "••Poglavlje X. Pomoć onima, kojim se ne će umrijeti, jer su u časti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XI\\.\\n+Kako\\ se\\ pomaže\\ onima,\\ koji\\ ne\\ će\\ da\\ umru,\\ jer\\n+imaju\\ djece\\.\\n",
+   "••Poglavlje XI. Kako se pomaže onima, koji ne će da umru, jer imaju djece\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XII\\.\\n+O\\ onima,\\ koji\\ vado\\ ne\\ umiru\\ od\\ straha\\ radi\\n+počinjenih\\ grijeha\\ i\\ pred\\ bošjim\\ sudom\\.\\n",
+   "••Poglavlje XII. O onima, koji rado ne umiru od straha radi počinjenih grijeha i pred božjim sudom\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIII\\.\\n+Kako\\ treba\\ postupati\\ s\\ onima,\\ koji\\ ne\\ bi\\ htjeli\\n+umrijeti,\\ da\\ mognu\\ činiti\\ pokoru\\ za\\ grijehe\\.\\n",
+   "••Poglavlje XIII. Kako treba postupati s onima, koji ne bi htjeli umrijeti, da mognu činiti pokoru za grijehe\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIV\\.\\n+O\\ napasti,\\ da\\ se\\ odgodi\\ ispovijed\\.\\n",
+   "••Poglavlje XIV. O napasti, da se odgodi ispovijed\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XV\\.\\n+O\\ poglavitim\\ razlozima,\\ s\\ kojih\\ grješnik\\ zateže\\n+S\\ pokorom\\.\\n",
+   "••Poglavlje XV. O poglavitim razlozima, s kojih grješnik zateže s pokorom\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVI\\.\\n+O\\ drugom\\ razlogu,\\ o\\ mržnji\\ proti\\ komu\\.\\n",
+   "••Poglavlje XVI. O drugom razlogu, o mržnji proti komu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVII\\.\\n+O\\ trećem\\ razlogu\\.\\n",
+   "••Poglavlje XVII. O trećem razlogu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XVIII\\.\\n+O\\ četvrtom\\ razlogu\\.\\n",
+   "••Poglavlje XVIII. O četvrtom razlogu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XIX\\.\\n+O\\ dva\\ općenita\\ sredstva,\\ kojim\\ se\\ može\\ bolesnik\\n+navratiti,\\ da\\ umre\\ drage\\ volje\\.\\n",
+   "••Poglavlje XIX. O dva općenita sredstva, kojim se može bolesnik navratiti, da umre drage volje\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XX\\.\\n+O\\ trećoj\\ vrsti\\ bolesnika\\ i\\ u\\ čemu\\ im\\ stoji\\ pomoć,\\n",
+   "••Poglavlje XX. O trećoj vrsti bolesnika i u čemu im stoji pomoć\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXI\\.\\n+Kako\\ se\\ bolesnik\\ mora\\ ponašati\\ prema\\ liječniku,\\n",
+   "••Poglavlje XXI. Kako se bolesnik mora ponašati prema liječniku\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXII\\.\\n+Kako\\ se\\ imade\\ bolesnik\\ vladati\\ napram\\ onome,\\n+koji\\ se\\ oko\\ njega\\ brine\\ ili\\ mu\\ služi,\\n",
+   "••Poglavlje XXII. Kako se imade bolesnik vladati napram onome, koji se oko njega brine ili mu služi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIII\\.\\n+Kako\\ se\\ bolesnik\\ ima\\ vladati\\ prema\\ bolesti\\.\\n",
+   "••Poglavlje XXIII. Kako se bolesnik ima vladati prema bolesti\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIV\\.\\n+Kako\\ se\\ bolesnik\\ potiče\\ na\\ ustrpljwost\\ i\\ kako\\n+se\\ trpi\\.\\n",
+   "••Poglavlje XXIV. Kako se bolesnik potiče na ustrpljivost i kako se trpi\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXV\\.\\n+Kako\\ se\\ bolesniku\\ treba\\ vladati\\ prema\\ Bogu\\.\\n",
+   "••Poglavlje XXV. Kako se bolesniku treba vladati prema Bogu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVI\\.\\n+Način,\\ kako\\ se\\ moše\\ poslužiti\\ raznim\\ prilikama,\\n+koje\\ se\\ dese,\\ da\\ se\\ bolesnik\\ uvijek\\ održi\\ u\\ zaje\\-\\-\\n+dini\\ s\\ Bogom\\.\\n",
+   "••Poglavlje XXVI. Način, kako se može poslužiti raznim prilikama, koje se dese, da se bolesnik uvijek održi u zajedini s Bogom\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVII\\.\\n+Što\\ treba\\ govoriti\\ uzevši\\ u\\ ruku\\ raspelo\\.\\n",
+   "••Poglavlje XXVII. Što treba govoriti uzevši u ruku raspelo\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXVIII\\.\\n+Kako\\ treba\\ naoružati\\ bolesnika\\ za\\ boj,\\ koji\\ će\\ on\\n+sam\\ biti\\ s\\ neprijateljem\\.\\n",
+   "••Poglavlje XXVIII. Kako treba naoružati bolesnika za boj, koji će on sam biti s neprijateljem\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXIX\\.\\n+Kako\\ se\\ čovjek\\ oboruža\\ za\\ napasti\\ proti\\ vjeri\\.\\n",
+   "••Poglavlje XXIX. Kako se čovjek oboruža za napasti proti vjeri\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXX\\.\\n+O\\ ispovijesti\\ vjere:\\n",
+   "••Poglavlje XXX. O ispovijesti vjere\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXI\\.\\n+O\\ borbi\\ proti\\ ufanju\\ i\\ kako\\ se\\ brani\\.\\n",
+   "••Poglavlje XXXI. O borbi proti ufanju i kako se brani\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXII\\.\\n+O\\ trećem\\ napadaju,\\ preuzetnom\\ ufanju,\\ i\\ kako\\n+se\\ neprijatelji\\ odbiju\\.\\n",
+   "••Poglavlje XXXII. O trećem napadaju, preuzetnom ufanju, i kako se neprijatelji odbiju\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIII\\.\\n+Neki\\ savjeti\\ za\\ zadnji\\ smrtni\\ čas\\.\\n",
+   "••Poglavlje XXXIII. Neki savjeti za zadnji smrtni čas\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXIV\\.\\n+Što\\ treba\\ govoriti\\ bolesniku,\\ kad\\ uzima\\ popudbinu\\.\\n",
+   "••Poglavlje XXXIV. Što treba govoriti bolesniku, kad uzima popudbinu\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXV\\.\\n+O\\ četvrtom\\ stanju\\ bolesnika,\\n",
+   "••Poglavlje XXXV. O četvrtom stanju bolesnika\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVI\\.\\n+Što\\ treba\\ raditi,\\ kad\\ bolesnik\\ umre\\.\\n",
+   "••Poglavlje XXXVI. Što treba raditi, kad bolesnik umre\n\n"
+  ],
+  [
+   "^••Poglavlje\\ XXXVII\\.\\n+O\\ petom,\\ zadnjem\\ stanju\\ bolesnika\\.\\n",
+   "••Poglavlje XXXVII. O petom, zadnjem stanju bolesnika\n\n"
+  ]
+ ],
+ "cuts": [
+  [
+   "^•Put u nebo",
+   "^•Kako se tješe"
+  ]
+ ],
+ "run": "^Kako se tješe bolesnici i priprav-|^ljaju na dobru smrt",
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ],
+  [
+   3,
+   "^•••"
+  ]
+ ],
+ "titled": false,
+ "number": [
+  [
+   2,
+   "Poglavlje {r}"
+  ]
+ ],
+ "fix": [
+  [
+   " -(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<![\\w-])za\\-\\ vremena(?![\\w-])",
+   "zavremena"
+  ],
+  [
+   "(?<![\\w-])oče\\-\\ vidno(?![\\w-])",
+   "očevidno"
+  ],
+  [
+   "(?<![\\w-])nutarnje\\-\\ one(?![\\w-])",
+   "nutarnje one"
+  ],
+  [
+   "(?<![\\w-])što\\-\\ do(?![\\w-])",
+   "što do"
+  ],
+  [
+   "(?<![\\w-])je\\-\\ isto(?![\\w-])",
+   "je isto"
+  ],
+  [
+   "(?<=[a-zčćžšđ])'(?= )",
+   ""
+  ],
+  [
+   "(?<= )[_|*#«<>]+(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=\\w)[|_*]+(?=[ ,.;:])",
+   ""
+  ],
+  [
+   "[,„»]0,? (?=[A-ZČĆŽŠĐa-zčćžšđ])",
+   "„O "
+  ],
+  [
+   ":;$",
+   ":"
+  ],
+  [
+   "(?<=[a-zčćžšđ.,]) ?[-—/]$",
+   ""
+  ],
+  [
+   "^[.,:;'\\\"“ ]+(?=[A-Za-zČĆŽŠĐčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[\\s(]),,? ?(?=[A-Za-zČĆŽŠĐčćžšđ][^,„“]*(?:,[^„“,]*){0,6}“)",
+   "„"
+  ],
+  [
+   ",\\. (?=[a-zčćžšđ])",
+   ", "
+  ],
+  [
+   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})[.:] (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ])\\.(?=[a-zčćžšđ]{2})",
+   " "
+  ],
+  [
+   "(?<= )[.:'](?=[a-zčćžšđ]{2})",
+   ""
+  ],
+  [
+   "^[a-zA-Z] (?=[A-ZČĆŽŠĐ])",
+   ""
+  ],
+  [
+   "(?<=[.!?“]) [:'|.,;#-]+$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ]) [:'|.;#—»«<>]+ (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[-—]+(?=[.,;:!?])",
+   ""
+  ],
+  [
+   "[■•♦►]+(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=\\w)[\\^~■•♦►*]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(?<=[,.;:!?\\\"“])[\\^~■•♦►*\\\\}{|]+",
+   ""
+  ],
+  [
+   " [\\^~■•♦►*\\\\}{|_»«]*[\\^~■•♦►*\\\\}{|_]+[-'\\^.]*(?= |$)",
+   ""
+  ],
+  [
+   "^[\\^~■•♦►*\\\\}{|_]+ ?",
+   ""
+  ],
+  [
+   " \\^+(?=\\w)",
+   " "
+  ],
+  [
+   "(?<=[.!?][\\\"“”]) ?[a-zA-Z1•■'’`,.;:-]$|(?<=[.!?]) ?[a-zA-Z1•■'’`,.;:-]$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])[\\^~](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ],
+  [
+   "(?<!\\w)boborimo(?!\\w)",
+   "borimo"
+  ],
+  [
+   "(?<!\\w)_htjednemo(?!\\w)",
+   "htjednemo"
+  ],
+  [
+   "(?<!\\w)ilnagnuli(?!\\w)",
+   "nagnuli"
+  ],
+  [
+   "(?<!\\w)ovčićcom(?!\\w)",
+   "ovčicom"
+  ],
+  [
+   "(?<!\\w)tjeskojje(?!\\w)",
+   "tjeskobe"
+  ],
+  [
+   "(?<!\\w)kooliko(?!\\w)",
+   "koliko"
+  ],
+  [
+   "(?<!\\w)la\\ yeledušnije(?!\\w)",
+   "a veledušnije"
+  ],
+  [
+   "(?<!\\w)zabaeuj(?!\\w)",
+   "zabacuj"
+  ],
+  [
+   "(?<!\\w)gačešće(?!\\w)",
+   "najčešće"
+  ],
+  [
+   "(?<!\\w)simome(?!\\w)",
+   "samome"
+  ],
+  [
+   "(?<!\\w)gjavaoske(?!\\w)",
+   "gjavolske"
+  ],
+  [
+   "(?<!\\w)mnaravne(?!\\w)",
+   "naravne"
+  ],
+  [
+   "(?<!\\w)mejdaa(?!\\w)",
+   "mejdan"
+  ],
+  [
+   "(?<!\\w)ja\\.\\ snijim(?!\\w)",
+   "jasnijim"
+  ],
+  [
+   "(?<!\\w)trajnekreposti(?!\\w)",
+   "trajne kreposti"
+  ],
+  [
+   "(?<!\\w)ogobrojnim(?!\\w)",
+   "mnogobrojnim"
+  ],
+  [
+   "(?<!\\w)mnopii(?!\\w)",
+   "mnogim"
+  ],
+  [
+   "(?<!\\w)probuditikoga(?!\\w)",
+   "probuditi koga"
+  ],
+  [
+   "(?<!\\w)proslavijenom(?!\\w)",
+   "proslavljenom"
+  ],
+  [
+   "(?<!\\w)negosi(?!\\w)",
+   "nego si"
+  ],
+  [
+   "(?<!\\w)ivrdoće(?!\\w)",
+   "tvrdoće"
+  ],
+  [
+   "(?<!\\w)jedineatom(?!\\w)",
+   "jedincatom"
+  ],
+  [
+   "(?<!\\w)gjavaoskoga(?!\\w)",
+   "gjavolskoga"
+  ],
+  [
+   "(?<!\\w)negovoj(?!\\w)",
+   "njegovoj"
+  ],
+  [
+   "(?<!\\w)im'se(?!\\w)",
+   "im se"
+  ],
+  [
+   "(?<!\\w)boljie(?!\\w)",
+   "bolje"
+  ],
+  [
+   "(?<!\\w)dragoejenoga(?!\\w)",
+   "dragocjenoga"
+  ],
+  [
+   "(?<!\\w)sasvršenstva(?!\\w)",
+   "savršenstva"
+  ],
+  [
+   "(?<!\\w)sreal(?!\\w)",
+   "srca!"
+  ],
+  [
+   "(?<!\\w)hijesu(?!\\w)",
+   "nijesu"
+  ],
+  [
+   "(?<!\\w)vačina(?!\\w)",
+   "načina"
+  ],
+  [
+   "(?<!\\w)svjetlsšću(?!\\w)",
+   "svjetlošću"
+  ],
+  [
+   "(?<!\\w)dogogjaji(?!\\w)",
+   "dogagjaji"
+  ],
+  [
+   "(?<!\\w)kakako(?!\\w)",
+   "kako"
+  ],
+  [
+   "(?<!\\w)gjavaoska(?!\\w)",
+   "gjavolska"
+  ],
+  [
+   "(?<!\\w)uptrebljava(?!\\w)",
+   "upotrebljava"
+  ],
+  [
+   "(?<!\\w)uvrijelio(?!\\w)",
+   "uvrijedio"
+  ],
+  [
+   "(?<!\\w)zlikovae(?!\\w)",
+   "zlikovac"
+  ],
+  [
+   "(?<!\\w)riječee(?!\\w)",
+   "riječce"
+  ],
+  [
+   "(?<!\\w)prevarei(?!\\w)",
+   "prevare i"
+  ],
+  [
+   "(?<!\\w)dobroočuvaš(?!\\w)",
+   "dobro očuvaš"
+  ],
+  [
+   "(?<!\\w)nepri\\ jatelje(?!\\w)",
+   "neprijatelje"
+  ],
+  [
+   "(?<!\\w)da\\ se\\ po:\\ niziš(?!\\w)",
+   "da se poniziš"
+  ],
+  [
+   "(?<!\\w)slijedećeili(?!\\w)",
+   "slijedeće ili"
+  ],
+  [
+   "(?<!\\w)riječea(?!\\w)",
+   "riječca"
+  ],
+  [
+   "(?<!\\w)dobročinioei(?!\\w)",
+   "dobročinioci"
+  ],
+  [
+   "(?<!\\w)junač\\-\\ Dija(?!\\w)",
+   "junačnija"
+  ],
+  [
+   "(?<!\\w)oiklegod(?!\\w)",
+   "otklegod"
+  ],
+  [
+   "(?<!\\w)tiko\\ golemo(?!\\w)",
+   "toliko golemo"
+  ],
+  [
+   "(?<!\\w)preziremv\\ ga(?!\\w)",
+   "preziremo ga"
+  ],
+  [
+   "(?<!\\w)oIznaj(?!\\w)",
+   "O! znaj"
+  ],
+  [
+   "(?<!\\w)strahbovitih(?!\\w)",
+   "strahovitih"
+  ],
+  [
+   "(?<!\\w)postienuli(?!\\w)",
+   "postignuli"
+  ],
+  [
+   "(?<!\\w)gjavaoski(?!\\w)",
+   "gjavolski"
+  ],
+  [
+   "(?<!\\w)gjavaoskim(?!\\w)",
+   "gjavolskim"
+  ],
+  [
+   "(?<!\\w)svyojijeh(?!\\w)",
+   "svojijeh"
+  ],
+  [
+   "(?<!\\w)ustegnuuti(?!\\w)",
+   "ustegnuti"
+  ],
+  [
+   "(?<!\\w)ojelivali(?!\\w)",
+   "cjelivali"
+  ],
+  [
+   "(?<!\\w)protitvnicima(?!\\w)",
+   "protivnicima"
+  ],
+  [
+   "(?<!\\w)načn(?!\\w)",
+   "način"
+  ],
+  [
+   "(?<!\\w)pričestido(?!\\w)",
+   "pričesti do"
+  ],
+  [
+   "(?<!\\w)nuirinu(?!\\w)",
+   "nutrinu"
+  ],
+  [
+   "(?<!\\w)vježka(?!\\w)",
+   "vježba"
+  ],
+  [
+   "(?<!\\w)vježka,:nego(?!\\w)",
+   "vježba, nego"
+  ],
+  [
+   "(?<!\\w)me:ražalošćuješ\\ 2(?!\\w)",
+   "me ražalošćuješ?"
+  ],
+  [
+   "(?<!\\w)Uzdajse(?!\\w)",
+   "Uzdaj se"
+  ],
+  [
+   "(?<!\\w)smalraj(?!\\w)",
+   "smatraj"
+  ],
+  [
+   "(?<!\\w)daro,\\ vima(?!\\w)",
+   "darovima"
+  ],
+  [
+   "(?<!\\w)gvrši(?!\\w)",
+   "svrši"
+  ],
+  [
+   "(?<!\\w)usmitiš(?!\\w)",
+   "usmrtiš"
+  ],
+  [
+   "(?<!\\w)zdvojenja\\ li(?!\\w)",
+   "zdvojenja"
+  ],
+  [
+   "(?<!\\w)vode'u(?!\\w)",
+   "vode u"
+  ],
+  [
+   "(?<!\\w)naše'iskustvo(?!\\w)",
+   "naše iskustvo"
+  ],
+  [
+   "(?<!\\w)u\\ wgomoć(?!\\w)",
+   "u pomoć"
+  ],
+  [
+   "(?<!\\w)po\\-\\-\\ bijediti(?!\\w)",
+   "pobijediti"
+  ],
+  [
+   "(?<!\\w)ustrpljivoću(?!\\w)",
+   "ustrpljivošću"
+  ],
+  [
+   "(?<!\\w)anisao(?!\\w)",
+   "misao"
+  ],
+  [
+   "(?<!\\w)žčlio(?!\\w)",
+   "želio"
+  ],
+  [
+   "(?<!\\w)neizrećiva(?!\\w)",
+   "neizreciva"
+  ],
+  [
+   "(?<!\\w)neizrečiva(?!\\w)",
+   "neizreciva"
+  ],
+  [
+   "(?<!\\w)uvrijedititi(?!\\w)",
+   "uvrijediti"
+  ],
+  [
+   "(?<!\\w)yarave(?!\\w)",
+   "varave"
+  ],
+  [
+   "(?<!\\w)vus\\ je(?!\\w)",
+   "sav je"
+  ],
+  [
+   "(?<!\\w)proživljuje\\ tlane(?!\\w)",
+   "proživljuje dane"
+  ],
+  [
+   "(?<!\\w)lačaju(?!\\w)",
+   "laćaju"
+  ],
+  [
+   "(?<!\\w)sobomčkako(?!\\w)",
+   "sobom kako"
+  ],
+  [
+   "(?<!\\w)g0\\-\\ ovoriti(?!\\w)",
+   "govoriti"
+  ],
+  [
+   "(?<!\\w)priro\\-\\-\\ gjenih(?!\\w)",
+   "prirogjenih"
+  ],
+  [
+   "(?<!\\w)svjewsku(?!\\w)",
+   "svjetsku"
+  ],
+  [
+   "(?<!\\w)mjemu(?!\\w)",
+   "njemu"
+  ],
+  [
+   "(?<!\\w)ervae(?!\\w)",
+   "crvac"
+  ],
+  [
+   "(?<!\\w)odrdkiiote(?!\\w)",
+   "odreknete"
+  ],
+  [
+   "(?<!\\w)psutra(?!\\w)",
+   "sutra"
+  ],
+  [
+   "(?<!\\w)Ne\\ doeni(?!\\w)",
+   "Ne docni"
+  ],
+  [
+   "(?<!\\w)oeoubojici(?!\\w)",
+   "ocoubojici"
+  ],
+  [
+   "(?<!\\w)potieani(?!\\w)",
+   "poticani"
+  ],
+  [
+   "(?<!\\w)sameati(?!\\w)",
+   "samcati"
+  ],
+  [
+   "(?<!\\w)mooramo(?!\\w)",
+   "moramo"
+  ],
+  [
+   "(?<!\\w)podnosenje(?!\\w)",
+   "podnošenje"
+  ],
+  [
+   "(?<!\\w)Ja\\-\\-\\ kobova(?!\\w)",
+   "Jakobova"
+  ],
+  [
+   "(?<!\\w)vijeneu(?!\\w)",
+   "vijencu"
+  ],
+  [
+   "(?<!\\w)govoli(?!\\w)",
+   "govori"
+  ],
+  [
+   "(?<!\\w)ondatugujem(?!\\w)",
+   "onda tugujem"
+  ],
+  [
+   "(?<!\\w)evatućoj(?!\\w)",
+   "cvatućoj"
+  ],
+  [
+   "(?<!\\w)napunjujei(?!\\w)",
+   "napunjuje i"
+  ],
+  [
+   "(?<!\\w)negosvegjer(?!\\w)",
+   "nego svegjer"
+  ],
+  [
+   "(?<!\\w)ovakoprogovorimo(?!\\w)",
+   "ovako progovorimo"
+  ],
+  [
+   "(?<!\\w)iserpli(?!\\w)",
+   "iscrpli"
+  ],
+  [
+   "(?<!\\w)fma(?!\\w)",
+   "Ima"
+  ],
+  [
+   "(?<!\\w)kakoličkoj(?!\\w)",
+   "katoličkoj"
+  ],
+  [
+   "(?<!\\w)irodio(?!\\w)",
+   "i rodio"
+  ],
+  [
+   "(?<!\\w)ervac(?!\\w)",
+   "crvac"
+  ],
+  [
+   "(?<!\\w)nerprijatelji(?!\\w)",
+   "neprijatelji"
+  ],
+  [
+   "(?<!\\w)majkomilosrdnosti(?!\\w)",
+   "majko milosrdnosti"
+  ],
+  [
+   "(?<!\\w)za\\ iog(?!\\w)",
+   "za tog"
+  ],
+  [
+   "(?<!\\w)jadni'i(?!\\w)",
+   "jadni i"
+  ],
+  [
+   "(?<!\\w)sli\\ jepi(?!\\w)",
+   "slijepi"
+  ],
+  [
+   "(?<!\\w)svla:\\ davajte(?!\\w)",
+   "svladavajte"
+  ],
+  [
+   "(?<!\\w)opra\\.\\ štamo(?!\\w)",
+   "opraštamo"
+  ],
+  [
+   "(?<!\\w)ispraz\\-,\\ nim(?!\\w)",
+   "ispraznim"
+  ],
+  [
+   "(?<!\\w)ispraz,\\ nim(?!\\w)",
+   "ispraznim"
+  ],
+  [
+   "(?<!\\w)sree(?!\\w)",
+   "srce"
+  ],
+  [
+   "(?<!\\w)Što\\.\\ je(?!\\w)",
+   "Što je"
+  ],
+  [
+   "(?<!\\w)Ako\\ te\\.\\ upita(?!\\w)",
+   "Ako te upita"
+  ],
+  [
+   "(?<!\\w)pred\\ 188(?!\\w)",
+   "pred"
+  ],
+  [
+   "(?<!\\w)g\\ molitvom(?!\\w)",
+   "s molitvom"
+  ],
+  [
+   "(?<!\\w)siro\\ maka(?!\\w)",
+   "siromaka"
+  ],
+  [
+   "(?<!\\w)sizomašni(?!\\w)",
+   "siromašni"
+  ],
+  [
+   "(?<!\\w)izbasiš(?!\\w)",
+   "izbaciš"
+  ],
+  [
+   "(?<!\\w)Sreća(?!\\w)",
+   "srca"
+  ],
+  [
+   "(?<!\\w)SVOga(?!\\w)",
+   "svoga"
+  ],
+  [
+   "(?<!\\w)mas\\ hvata(?!\\w)",
+   "nas hvata"
+  ],
+  [
+   "(?<!\\w)smo\\.\\ ju(?!\\w)",
+   "smo ju"
+  ],
+  [
+   "(?<!\\w)du\\ su(?!\\w)",
+   "da su"
+  ],
+  [
+   "(?<!\\w)Pp\\ riječi(?!\\w)",
+   "priječi"
+  ],
+  [
+   "(?<!\\w)Ppriječi(?!\\w)",
+   "priječi"
+  ]
+ ],
+ "names": [
+  "kojano",
+  "prezirajući",
+  "pošćenje",
+  "mrtvenja",
+  "mrtvenjima",
+  "mrtvenje",
+  "kojimudrago",
+  "opirajući",
+  "opiraj",
+  "nemarnicima",
+  "kreljuti",
+  "bojažnju",
+  "kojojgod",
+  "sažaljivanje",
+  "sagješ",
+  "naduvenost",
+  "ojačile",
+  "htjednemo",
+  "izvojštena",
+  "nesavladljivim",
+  "nesavladljive",
+  "četverovrsnim",
+  "samohtjeti",
+  "prijeproti",
+  "naklonije",
+  "žarčiji",
+  "prijanjao",
+  "pobugjajima",
+  "požudice",
+  "nikadšni",
+  "gorčijim",
+  "kojuno",
+  "vjekotrajno",
+  "znamenosti",
+  "odakleno",
+  "kojojgoder",
+  "užbuniš",
+  "nezacjeljivije",
+  "kojihno",
+  "zamjesuje",
+  "bjež",
+  "nezasitosti",
+  "vojevale",
+  "drugoč",
+  "mrskost",
+  "mnogodnevna",
+  "opčarava",
+  "bilinja",
+  "gibivost",
+  "pokretniče",
+  "nadnebesnu",
+  "kapljući",
+  "okrukne",
+  "bogata",
+  "čuvateljica",
+  "neznalost",
+  "malovjernim",
+  "svojevolji",
+  "ljubezljivoj",
+  "prvoč",
+  "obikava",
+  "odjelotvoriš",
+  "samouzdanja",
+  "postigivanju",
+  "postigavanju",
+  "nevikla",
+  "veledušnije",
+  "ojačuješ",
+  "ovijeh",
+  "takijeh",
+  "takijem",
+  "takovijem",
+  "sebeljubnosti",
+  "samoljubnosti",
+  "častohlepnik",
+  "neupoznane",
+  "neupoznani",
+  "upoznano",
+  "hrveš",
+  "odahuje",
+  "odrešite",
+  "odrešitosti",
+  "protivniji",
+  "protivnije",
+  "osvajatelja",
+  "molitviće",
+  "kojekakovog",
+  "odustaji",
+  "grdnoće",
+  "tegotnijih",
+  "unapredili",
+  "borilica",
+  "mlačiji",
+  "bilakolikogod",
+  "uvećajemo",
+  "jošvećim",
+  "veličjem",
+  "zauzetnija",
+  "zauzetnost",
+  "dijelnicima",
+  "zablugjuje",
+  "završuj",
+  "prokušavalo",
+  "izrazujući",
+  "prikazajući",
+  "imadnu",
+  "pregjašnih",
+  "raščašene",
+  "poništuju",
+  "najgorčija",
+  "dostizavala",
+  "malušna",
+  "ljubeznijem",
+  "skranjega",
+  "usplamsa",
+  "najnečistijeg",
+  "podadneš",
+  "niština",
+  "udostojavaš",
+  "omlači",
+  "kojimgod",
+  "odupirajući",
+  "odaljuj",
+  "zdvojenja",
+  "priznaji",
+  "onemoćuju",
+  "strastvenike",
+  "postiguje",
+  "kakvogod",
+  "dokučljivost",
+  "bivenju",
+  "priraslosti",
+  "onakovoga",
+  "pobugjaju",
+  "sučeonom",
+  "grješčića",
+  "podraste",
+  "naslagivao",
+  "pobjegnuo",
+  "nadarenik",
+  "možgjani",
+  "mlakoći",
+  "priječnica",
+  "palivo",
+  "zabasaš",
+  "vrijegjaoca",
+  "peteroga",
+  "peterovrsno",
+  "srećnijim",
+  "samoljubnim",
+  "nesatvorenoj",
+  "cvatna",
+  "prijanjajući",
+  "odbačiti",
+  "podadnete",
+  "otsutna",
+  "otsada",
+  "oprašćaš",
+  "nepobjedljive",
+  "zasjedaču",
+  "noćnice",
+  "obešćašćen",
+  "dvorjanstva",
+  "zatajivaju",
+  "obladale",
+  "nedoključivo",
+  "ovjenčava",
+  "modričama",
+  "oćutite",
+  "načinjaš",
+  "podglavnici",
+  "uronuti",
+  "ojačenih",
+  "smrtimice",
+  "vodilac",
+  "sataremo",
+  "umrtvuje",
+  "docni",
+  "obagju",
+  "dvuje",
+  "otklegod",
+  "ikakovoj",
+  "cvatućoj",
+  "dobročinioci",
+  "stiskuje",
+  "ocoubojici",
+  "samcati",
+  "sramosu",
+  "prebl"
+ ]
+}

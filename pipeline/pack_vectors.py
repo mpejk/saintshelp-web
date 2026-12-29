@@ -43,17 +43,22 @@ def doubtful(t, words):
     bad, n = scans.unknown(t, words)
     return bool(bad) or bool(re.search(r"[A-Za-z][0-9<>|{}_=*^~\\]|[|{}<>=^~\\_■•¢§£]|\b[b-hj-np-zB-HJ-NP-Z]\b(?![.'’])|[a-z][A-Z]|€|['\"] ['\"]|\b(99|66)\b|\[[A-Z]{3}|\b(?!st\b|mr\b|dr\b|ss\b|th\b|nd\b|rd\b|v?i+\b|xv?i*\b|vv\b|pp?\b|ff\b|lxx|cxx?)[b-df-hj-np-tv-xz]{2,3}\b", t))
 
-if __name__ == "__main__":
-    V = np.load(sys.argv[1]).astype(np.float32); rows = [json.loads(l) for l in open(sys.argv[2], encoding="utf8")]
-    bits = int(sys.argv[3]) if len(sys.argv) > 3 else 2; dim = int(sys.argv[4]) if len(sys.argv) > 4 else V.shape[1]
-    V = V[:, :dim]; V /= np.linalg.norm(V, axis=1, keepdims=True)
-    out = os.path.join(os.path.dirname(__file__), "../data"); os.makedirs(out, exist_ok=True)
+def pack(V, out, bits=2):                               # normalised vectors → vectors.bin, and what the browser must know to read it
+    dim = V.shape[1]; os.makedirs(out, exist_ok=True)
     lv = 1 << bits; step = {1: 0, 2: 0.98, 4: 0.335, 8: 0.03}[bits] / np.sqrt(dim)          # step for a roughly normal spread
     q = (V > 0).astype(np.uint8) if bits == 1 else np.clip(np.floor(V / step + lv / 2), 0, lv - 1).astype(np.uint8)
     r = (q - (lv - 1) / 2).astype(np.float32); scale = float(((r * V).sum(1) / (r * r).sum(1)).mean())
     per = 8 // bits; packed = np.zeros((len(V), dim // per), np.uint8)
     for k in range(per): packed |= q[:, k::per] << (k * bits)
     packed.tofile(os.path.join(out, "vectors.bin"))
+    return {"dim": dim, "bits": bits, "scale": scale}
+
+if __name__ == "__main__":
+    V = np.load(sys.argv[1]).astype(np.float32); rows = [json.loads(l) for l in open(sys.argv[2], encoding="utf8")]
+    bits = int(sys.argv[3]) if len(sys.argv) > 3 else 2; dim = int(sys.argv[4]) if len(sys.argv) > 4 else V.shape[1]
+    V = V[:, :dim]; V /= np.linalg.norm(V, axis=1, keepdims=True)
+    out = os.path.join(os.path.dirname(__file__), "../data"); os.makedirs(out, exist_ok=True)
+    info = pack(V, out, bits)
     book = np.array([x["b"] for x in rows]); pos, neg = np.isin(book, COUNSEL), np.isin(book, OTHER); m = pos | neg
     y = pos[m].astype(np.float32); w = np.where(y > 0, .5 / pos.sum(), .5 / neg.sum()).astype(np.float32)
     b, c = learn(V[m], y, w); p = 1 / (1 + np.exp(-(V @ b + c)))
@@ -70,5 +75,5 @@ if __name__ == "__main__":
     for k, v in NOT_IN_ANSWERS.items(): assert any(x["b"] == k and re.search(v, x["h"]) for x in rows), k
     print(int(hide.sum()), "passages kept out of the results")
     np.where(hide, 0, np.clip(p * 255, 1, 255)).astype(np.uint8).tofile(os.path.join(out, "prior.bin"))
-    json.dump({"total": len(V), "dim": dim, "bits": bits, "scale": scale}, open(os.path.join(out, "search.json"), "w"))
-    print(len(V), "passages", packed.nbytes / 1e6, "MB; counsel mean", p[pos].mean().round(2), "other mean", p[neg].mean().round(2))
+    json.dump({"total": len(V), **info}, open(os.path.join(out, "search.json"), "w"))
+    print(len(V), "passages", os.path.getsize(os.path.join(out, "vectors.bin")) / 1e6, "MB; counsel mean", p[pos].mean().round(2), "other mean", p[neg].mean().round(2))

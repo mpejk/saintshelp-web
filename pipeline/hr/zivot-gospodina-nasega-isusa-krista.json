@@ -1,0 +1,3639 @@
+{
+ "title": "Život Gospodina našega Isusa Krista kako ga četiri evangjelista opisuju",
+ "author": "Georgije Heser",
+ "dates": "1609. – 1686.",
+ "about": "Isusovac",
+ "translator": "dr. Josip Stadler, koji je knjigu dijelom popravio i popunio",
+ "edition": "Zagreb, Društvo sv. Jeronima, 1895. – 1897.",
+ "written": "",
+ "shelf": "classics",
+ "order": 50,
+ "ia": "zivot_gospodina_nasega_isusa_krista_1-2-3_1895-josip_stadler",
+ "file": 0,
+ "twin": "",
+ "evidence": "ŽIVOT GOSPODINA NAŠEGA ISUSA KRISTA KAKO GA ČETIRI EVANGJELISTA OPISUJU OD GEORGIJA HESERA ISUSOVCA. Preveo iz latinskoga jezika, a dijelom popravio i popunio Dr. JOSIP STADLER METROPOLITA I NADBISKUP VRHBOSANSKI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. Knjiga I. ZAGREB. TISAK DIONIČKE TISKARE. 1895. (Knjiga II. 1896., Knjiga III. 1897.)",
+ "rights": "Georgije Heser (Georg Heser D. I.) † 1686., Josip Stadler † 1918.; tiskano 1895. – 1897.",
+ "start": "^•• Dijel prvi",
+ "stop": "^Svršetak",
+ "cuts": [
+  [
+   "^Konac prve knjige",
+   "^•• Dijel četvrti"
+  ],
+  [
+   "^SADRŽAJ",
+   "^•• Dijel šesti"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•• "
+  ],
+  [
+   2,
+   "^••• "
+  ]
+ ],
+ "titled": false,
+ "notes": "^(\\*+ ?\\)|†)",
+ "run": "^\\W*Život Isusa( Krista)?\\W*\\d*\\W*\\d*\\W*$|^.{0,3}Život Isusa Krista",
+ "text": [
+  [
+   "^\\W*(?:Z?\\d*[\\dl%&]?\\W+)?\\d*[\\w%&]{0,3}\\W*(Priča|Pričai|Nauka)\\W*$",
+   ""
+  ],
+  [
+   "^1\\. Bog posla Gabriela angjela k bl\\. dj\\. Mariji\\.$",
+   "\n\n••• 1. Bog posla Gabriela angjela k bl. dj. Mariji\n\n"
+  ],
+  [
+   "^2\\. Gabriel bl\\. dj\\. Mariji tumači otajstvo utjelovljenja\\.$",
+   "\n\n••• 2. Gabriel bl. dj. Mariji tumači otajstvo utjelovljenja\n\n"
+  ],
+  [
+   "^3\\. Gabriel čudo utvrdjuje čudom\\. Djevica pristane,\\n+a Krist se začne\\.$",
+   "\n\n••• 3. Gabriel čudo utvrdjuje čudom. Djevica pristane, a Krist se začne\n\n"
+  ],
+  [
+   "^4, Marija pohodi Elisabetu\\.$",
+   "\n\n••• 4. Marija pohodi Elisabetu\n\n"
+  ],
+  [
+   "^5\\. Elisabeta pohvali Mariju\\.$",
+   "\n\n••• 5. Elisabeta pohvali Mariju\n\n"
+  ],
+  [
+   "^6\\. Angjeo Josipu govori o božanskom začetku Sina\\n+Božjega od bl\\. dj\\. Marije\\.$",
+   "\n\n••• 6. Angjeo Josipu govori o božanskom začetku Sina Božjega od bl. dj. Marije\n\n"
+  ],
+  [
+   "^7\\. Josip uzme Mariju ženu svoju\\.$",
+   "\n\n••• 7. Josip uzme Mariju ženu svoju\n\n"
+  ],
+  [
+   "^8\\. Josip sa svojom ženom putuje u Betlehem\\.$",
+   "\n\n••• 8. Josip sa svojom ženom putuje u Betlehem\n\n"
+  ],
+  [
+   "^9\\. Krist se u Betlehemu rodi\\.$",
+   "\n\n••• 9. Krist se u Betlehemu rodi\n\n"
+  ],
+  [
+   "^10\\. Krista u Betlehemu rodjenoga angjeo naviješta\\n+pastirom\\.$",
+   "\n\n••• 10. Krista u Betlehemu rodjenoga angjeo naviješta pastirom\n\n"
+  ],
+  [
+   "^11\\. O dolasku pastira u štalu\\.$",
+   "\n\n••• 11. O dolasku pastira u štalu\n\n"
+  ],
+  [
+   "^12\\. Obrezovanje Gospodnje\\.$",
+   "\n\n••• 12. Obrezovanje Gospodnje\n\n"
+  ],
+  [
+   "^13\\. O dolasku triju kralja\\.$",
+   "\n\n••• 13. O dolasku triju kralja\n\n"
+  ],
+  [
+   "^14\\. O dolasku mudraca u Betlehem\\.$",
+   "\n\n••• 14. O dolasku mudraca u Betlehem\n\n"
+  ],
+  [
+   "^15\\. Marija se očišćava i Gospodina prikaziva\\.$",
+   "\n\n••• 15. Marija se očišćava i Gospodina prikaziva\n\n"
+  ],
+  [
+   "^16\\. Simeon, vodjen Duhom Svetim, dodje u hram\\.$",
+   "\n\n••• 16. Simeon, vodjen Duhom Svetim, dodje u hram\n\n"
+  ],
+  [
+   "^» 17\\. Simeon proriče o Kristu\\.$",
+   "\n\n••• 17. Simeon proriče o Kristu\n\n"
+  ],
+  [
+   "^18\\. Ana proročica propovijeda Krista\\.$",
+   "\n\n••• 18. Ana proročica propovijeda Krista\n\n"
+  ],
+  [
+   "^19\\. Angjeo zapovijeda Josipu, da bježi u Egipat\\n+\\(Misir\\)\\.$",
+   "\n\n••• 19. Angjeo zapovijeda Josipu, da bježi u Egipat (Misir)\n\n"
+  ],
+  [
+   "^20\\. Herod poubija nevinu dječicu, te mučenike za\\n+Krista\\.$",
+   "\n\n••• 20. Herod poubija nevinu dječicu, te mučenike za Krista\n\n"
+  ],
+  [
+   "^21\\. Angjeo opominje Josipa, da se vrati iz\\n+progonstva,$",
+   "\n\n••• 21. Angjeo opominje Josipa, da se vrati iz progonstva\n\n"
+  ],
+  [
+   "^22\\. Dvanaestgodišnji Isus zaostane u Jerusalemu\\n+bez znanja svojih roditelja\\.$",
+   "\n\n••• 22. Dvanaestgodišnji Isus zaostane u Jerusalemu bez znanja svojih roditelja\n\n"
+  ],
+  [
+   "^23\\. Isusa nadju roditelji njegovi u hramu\\.$",
+   "\n\n••• 23. Isusa nadju roditelji njegovi u hramu\n\n"
+  ],
+  [
+   "^24\\. O životu Kristovu od dvanaeste godine do\\n+tridesete\\.$",
+   "\n\n••• 24. O životu Kristovu od dvanaeste godine do tridesete\n\n"
+  ],
+  [
+   "^25\\. Rodoslovlje Gospodina našega Isusa Krista\\.$",
+   "\n\n••• 25. Rodoslovlje Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^26\\. Krist dodje k Ivanu, da bude kršten od njega\\.$",
+   "\n\n••• 26. Krist dodje k Ivanu, da bude kršten od njega\n\n"
+  ],
+  [
+   "^27\\. Čudovite stvari dogodiše se kod toga krštenja\\.$",
+   "\n\n••• 27. Čudovite stvari dogodiše se kod toga krštenja\n\n"
+  ],
+  [
+   "^28\\. Krist posti u pustinji kroz četrdeset dana\\.$",
+   "\n\n••• 28. Krist posti u pustinji kroz četrdeset dana\n\n"
+  ],
+  [
+   "^29\\. Krist prevlada djavola, koji ga kuša$",
+   "\n\n••• 29. Krist prevlada djavola, koji ga kuša\n\n"
+  ],
+  [
+   "^30\\. Krist pozva prvoga Andriju\\.$",
+   "\n\n••• 30. Krist pozva prvoga Andriju\n\n"
+  ],
+  [
+   "^31\\. Krist prvi put zove Petra\\.$",
+   "\n\n••• 31. Krist prvi put zove Petra\n\n"
+  ],
+  [
+   "^32\\. Krist zove Filipa\\.$",
+   "\n\n••• 32. Krist zove Filipa\n\n"
+  ],
+  [
+   "^33\\. Krist pozva Natanaela\\.$",
+   "\n\n••• 33. Krist pozva Natanaela\n\n"
+  ],
+  [
+   "^34\\. Isus po drugi put, samo za vrijeme, pozva\\n+Petra i drugove\\.$",
+   "\n\n••• 34. Isus po drugi put, samo za vrijeme, pozva Petra i drugove\n\n"
+  ],
+  [
+   "^35\\. Isus za uvijek pozva Petra i Andriju\\.$",
+   "\n\n••• 35. Isus za uvijek pozva Petra i Andriju\n\n"
+  ],
+  [
+   "^36\\. Isus pozva Ivana i Jakoba, sinove Zebedejeve\\.$",
+   "\n\n••• 36. Isus pozva Ivana i Jakoba, sinove Zebedejeve\n\n"
+  ],
+  [
+   "^37\\. Krist na svadbi u Kani galilejskoj\\.$",
+   "\n\n••• 37. Krist na svadbi u Kani galilejskoj\n\n"
+  ],
+  [
+   "^38\\. Krist na svadbi u Kani Galilejskoj učini\\n+prvo čudo\\.$",
+   "\n\n••• 38. Krist na svadbi u Kani Galilejskoj učini prvo čudo\n\n"
+  ],
+  [
+   "^39\\. Gospodin prvi put izagna prodavače iz hrama\\.$",
+   "\n\n••• 39. Gospodin prvi put izagna prodavače iz hrama\n\n"
+  ],
+  [
+   "^40\\. Kristov noćni razgovor sa Nikodemom\\.$",
+   "\n\n••• 40. Kristov noćni razgovor sa Nikodemom\n\n"
+  ],
+  [
+   "^41\\. Gospodin utoli oluju morsku\\.$",
+   "\n\n••• 41. Gospodin utoli oluju morsku\n\n"
+  ],
+  [
+   "^42\\. Gospodin pozva Mateja\\.$",
+   "\n\n••• 42. Gospodin pozva Mateja\n\n"
+  ],
+  [
+   "^43\\. Obraćenje Marije Magdalene\\.$",
+   "\n\n••• 43. Obraćenje Marije Magdalene\n\n"
+  ],
+  [
+   "^1 44\\. Gospodin pričom ukori Simona fariseja\\.$",
+   "\n\n••• 44. Gospodin pričom ukori Simona fariseja\n\n"
+  ],
+  [
+   "^45\\. Krist prekrasno brani Magdalenu\\.$",
+   "\n\n••• 45. Krist prekrasno brani Magdalenu\n\n"
+  ],
+  [
+   "^46\\. Krist Magdaleni oprosti grijehe\\.$",
+   "\n\n••• 46. Krist Magdaleni oprosti grijehe\n\n"
+  ],
+  [
+   "^47\\. Isus apostole posla, da idu propovijedat\\.$",
+   "\n\n••• 47. Isus apostole posla, da idu propovijedat\n\n"
+  ],
+  [
+   "^, 48\\. Isus nahrani pet hiljada ljudi,$",
+   "\n\n••• 48. Isus nahrani pet hiljada ljudi\n\n"
+  ],
+  [
+   "^49\\. Krist kuša vjeru učenika svojih\\.$",
+   "\n\n••• 49. Krist kuša vjeru učenika svojih\n\n"
+  ],
+  [
+   "^90\\. Krist blagoslovi i umnoži hljebove\\.$",
+   "\n\n••• 50. Krist blagoslovi i umnoži hljebove\n\n"
+  ],
+  [
+   "^51\\. Krist hodi po vodi\\.$",
+   "\n\n••• 51. Krist hodi po vodi\n\n"
+  ],
+  [
+   "^52\\. Petar idjaše po vodi\\.$",
+   "\n\n••• 52. Petar idjaše po vodi\n\n"
+  ],
+  [
+   "^58\\. Isus nahrani četiri hiljade ljudi\\.$",
+   "\n\n••• 53. Isus nahrani četiri hiljade ljudi\n\n"
+  ],
+  [
+   "^54\\. Krist Petru obeća ključe od kraljevstva\\n+nebeskoga\\.$",
+   "\n\n••• 54. Krist Petru obeća ključe od kraljevstva nebeskoga\n\n"
+  ],
+  [
+   "^55\\. Kristovo preobraženje\\.$",
+   "\n\n••• 55. Kristovo preobraženje\n\n"
+  ],
+  [
+   "^56\\. Glas Oca nebeskoga s neba\\.$",
+   "\n\n••• 56. Glas Oca nebeskoga s neba\n\n"
+  ],
+  [
+   "^97\\. Krist zabrani apostolom za sada razglasiti\\n+preobraženje njegovo\\.$",
+   "\n\n••• 57. Krist zabrani apostolom za sada razglasiti preobraženje njegovo\n\n"
+  ],
+  [
+   "^58\\. Krist za se i za Petra plati didrahmu\\.$",
+   "\n\n••• 58. Krist za se i za Petra plati didrahmu\n\n"
+  ],
+  [
+   "^59\\. Krist potajno dodje u Jerusalem na svetkovinu\\n+sjenica \\(šatora\\)\\.$",
+   "\n\n••• 59. Krist potajno dodje u Jerusalem na svetkovinu sjenica (šatora)\n\n"
+  ],
+  [
+   "^60\\. Gospodin otpusti ženu uhvaćenu u preljubi\\.$",
+   "\n\n••• 60. Gospodin otpusti ženu uhvaćenu u preljubi\n\n"
+  ],
+  [
+   "^61\\. Gospodin izabra sedamdeset i dvojicu učenika\\.$",
+   "\n\n••• 61. Gospodin izabra sedamdeset i dvojicu učenika\n\n"
+  ],
+  [
+   "^62\\. Krist uči, kako se valja Bogu moliti\\.$",
+   "\n\n••• 62. Krist uči, kako se valja Bogu moliti\n\n"
+  ],
+  [
+   "^63\\. Krist zagrli djecu i metnu ruke na nju\\.$",
+   "\n\n••• 63. Krist zagrli djecu i metnu ruke na nju\n\n"
+  ],
+  [
+   "^64\\. Krista izvijestiše o bolesti Lazarevoj\\.$",
+   "\n\n••• 64. Krista izvijestiše o bolesti Lazarevoj\n\n"
+  ],
+  [
+   "^65\\. Krist istom četvrii dan dodje u Betaniju\\.$",
+   "\n\n••• 65. Krist istom četvrti dan dodje u Betaniju\n\n"
+  ],
+  [
+   "^66\\. Krist, prije nego Lazara uskrisi, pobudi vjeru\\n+u Marte\\.$",
+   "\n\n••• 66. Krist, prije nego Lazara uskrisi, pobudi vjeru u Marte\n\n"
+  ],
+  [
+   "^67\\. Marija sestra Lazarova pristupi k Isusu\\.$",
+   "\n\n••• 67. Marija sestra Lazarova pristupi k Isusu\n\n"
+  ],
+  [
+   "^68\\. Krist zgrozi se u duhu, ražalosti se i proplače\\.$",
+   "\n\n••• 68. Krist zgrozi se u duhu, ražalosti se i proplače\n\n"
+  ],
+  [
+   "^69\\. Krist uskrisi Lazara iz mrtvih\\.$",
+   "\n\n••• 69. Krist uskrisi Lazara iz mrtvih\n\n"
+  ],
+  [
+   "^70\\. Isus večera u Betaniji\\.$",
+   "\n\n••• 70. Isus večera u Betaniji\n\n"
+  ],
+  [
+   "^71\\. Učenici, osobito Juda, razljutiše se, što se izli\\n+uljna pomast\\.$",
+   "\n\n••• 71. Učenici, osobito Juda, razljutiše se, što se izli uljna pomast\n\n"
+  ],
+  [
+   "^72\\. Krist ispričava i brani Magdalenu\\.$",
+   "\n\n••• 72. Krist ispričava i brani Magdalenu\n\n"
+  ],
+  [
+   "^73\\. Krist zapovjedi, neka mu dovedu magaricu i\\n+Ko magare\\.$",
+   "\n\n••• 73. Krist zapovjedi, neka mu dovedu magaricu i magare\n\n"
+  ],
+  [
+   "^TA\\. Krist uzjaši na magare\\.$",
+   "\n\n••• 74. Krist uzjaši na magare\n\n"
+  ],
+  [
+   "^75\\. Krist slavno udje u Jerusalem\\.$",
+   "\n\n••• 75. Krist slavno udje u Jerusalem\n\n"
+  ],
+  [
+   "^76\\. Zavidne riječi opakih fariseja\\.$",
+   "\n\n••• 76. Zavidne riječi opakih fariseja\n\n"
+  ],
+  [
+   "^77\\. Isus zaplaka za Jerusalemom i proreče, da će ge\\n+razoriti\\.$",
+   "\n\n••• 77. Isus zaplaka za Jerusalemom i proreče, da će se razoriti\n\n"
+  ],
+  [
+   "^18\\. Krist po drugi put izagna prodavače iz hrama:\\n+i propovijeda u hramu\\.$",
+   "\n\n••• 78. Krist po drugi put izagna prodavače iz hrama i propovijeda u hramu\n\n"
+  ],
+  [
+   "^79\\. Krist prokune smokvenicu, te ona odmah usahnu,$",
+   "\n\n••• 79. Krist prokune smokvenicu, te ona odmah usahnu\n\n"
+  ],
+  [
+   "^80\\. Milostinja siromašne udovice pretpostavlja se\\n+milostinji bogatih ljudi\\.$",
+   "\n\n••• 80. Milostinja siromašne udovice pretpostavlja se milostinji bogatih ljudi\n\n"
+  ],
+  [
+   "^81\\. Zašto je Krist činio čudesa\\.$",
+   "\n\n••• 81. Zašto je Krist činio čudesa\n\n"
+  ],
+  [
+   "^82\\. Krist dvojici slijepaca povrati vid\\.$",
+   "\n\n••• 82. Krist dvojici slijepaca povrati vid\n\n"
+  ],
+  [
+   "^83\\. Krist iscijeli slijepca u Betsaidi\\.$",
+   "\n\n••• 83. Krist iscijeli slijepca u Betsaidi\n\n"
+  ],
+  [
+   "^84\\. Krist slijepcu od rodjenja otvori oči\\.$",
+   "\n\n••• 84. Krist slijepcu od rodjenja otvori oči\n\n"
+  ],
+  [
+   "^85\\. Bivši slijepac pripovijeda čudo susjedom\\.$",
+   "\n\n••• 85. Bivši slijepac pripovijeda čudo susjedom\n\n"
+  ],
+  [
+   "^86\\. Fariseji ispituju slijepca\\.$",
+   "\n\n••• 86. Fariseji ispituju slijepca\n\n"
+  ],
+  [
+   "^87\\. Fariseji dozvaše roditelje slijepčeve\\.$",
+   "\n\n••• 87. Fariseji dozvaše roditelje slijepčeve\n\n"
+  ],
+  [
+   "^88\\. Slijepca od rodjenja fariseji opet prizvaše\\.$",
+   "\n\n••• 88. Slijepca od rodjenja fariseji opet prizvaše\n\n"
+  ],
+  [
+   "^89\\. Slijepca napokon baciše iz sinagoge napolje\\.$",
+   "\n\n••• 89. Slijepca napokon baciše iz sinagoge napolje\n\n"
+  ],
+  [
+   "^90\\. Slijepac vjeruje, da je Krist Sin Božji, i pokloni\\n+i mu se\\.$",
+   "\n\n••• 90. Slijepac vjeruje, da je Krist Sin Božji, i pokloni mu se\n\n"
+  ],
+  [
+   "^91\\. Kri i\\n+st tom prigodom udari na sljepoću fariseja\\n+I, 1 veče Isus: Za u _$",
+   "\n\n••• 91. Krist tom prigodom udari na sljepoću fariseja\n\n"
+  ],
+  [
+   "^92\\. Slijepi prosjak dobiva vid od Krista k\\n+Ž Jerihona, \\.$",
+   "\n\n••• 92. Slijepi prosjak dobiva vid od Krista kod Jerihona\n\n"
+  ],
+  [
+   "^93\\. Krist iscijeli ženu osamnaest godina bolesnu u\\n+subotu\\.$",
+   "\n\n••• 93. Krist iscijeli ženu osamnaest godina bolesnu u subotu\n\n"
+  ],
+  [
+   "^9%\\. Vragoduha oslobodi Krist od djavola u\\n+sinagogi,$",
+   "\n\n••• 94. Vragoduha oslobodi Krist od djavola u sinagogi\n\n"
+  ],
+  [
+   "^5\\. Krist izagna mnoge djavole u Kafarnaumu\\n+LA 7 u veči \\.$",
+   "\n\n••• 95. Krist izagna mnoge djavole u Kafarnaumu\n\n"
+  ],
+  [
+   "^96\\. Krist iscijeli dva vragoduha u zemlji gerasenskoj\\.$",
+   "\n\n••• 96. Krist iscijeli dva vragoduha u zemlji gerasenskoj\n\n"
+  ],
+  [
+   "^97\\. Nesnosno stanje čovjeka opsjednuta od djavola\\.$",
+   "\n\n••• 97. Nesnosno stanje čovjeka opsjednuta od djavola\n\n"
+  ],
+  [
+   "^98\\. Krist zapovjedi djavolom, da izidju iz ljudi\\.$",
+   "\n\n••• 98. Krist zapovjedi djavolom, da izidju iz ljudi\n\n"
+  ],
+  [
+   "^99\\. Krist dopusti, da djavoli udju u svinje\\.$",
+   "\n\n••• 99. Krist dopusti, da djavoli udju u svinje\n\n"
+  ],
+  [
+   "^00\\. Gerasenci dodjoše k Isusu i vidješe čovjeka\\n+iscijeljena\\.$",
+   "\n\n••• 100. Gerasenci dodjoše k Isusu i vidješe čovjeka iscijeljena\n\n"
+  ],
+  [
+   "^104\\. Krist onoga posla kući, koji oslobodjen od\\n+djavola hijede da ga slijedi\\.$",
+   "\n\n••• 101. Krist onoga posla kući, koji oslobodjen od djavola htjede da ga slijedi\n\n"
+  ],
+  [
+   "^102\\. Krist istjera duha nijemoga\\.$",
+   "\n\n••• 102. Krist istjera duha nijemoga\n\n"
+  ],
+  [
+   "^108\\. Djavoli priznaju, da je Krist Bog\\.$",
+   "\n\n••• 103. Djavoli priznaju, da je Krist Bog\n\n"
+  ],
+  [
+   "^104\\. Krist izagna djavola iz slijepa i nijema čo\\-\\n+vjeka, te ovaj progleda i progovori\\.$",
+   "\n\n••• 104. Krist izagna djavola iz slijepa i nijema čovjeka, te ovaj progleda i progovori\n\n"
+  ],
+  [
+   "^105\\. Krist suzbija tu pogrdu fariseja i književnika\\.$",
+   "\n\n••• 105. Krist suzbija tu pogrdu fariseja i književnika\n\n"
+  ],
+  [
+   "^106\\. Kćer Kananejke oslobodi Isus od djavola\\.$",
+   "\n\n••• 106. Kćer Kananejke oslobodi Isus od djavola\n\n"
+  ],
+  [
+   "^107\\. Krist izagna djavola, koga ne mogahu istjerati\\n+učenici,$",
+   "\n\n••• 107. Krist izagna djavola, koga ne mogahu istjerati učenici\n\n"
+  ],
+  [
+   "^108\\. Točniji opis istoga dogadjaja po sv\\. Marku\\.$",
+   "\n\n••• 108. Točniji opis istoga dogadjaja po sv. Marku\n\n"
+  ],
+  [
+   "^109\\. Zašto učenici ne mogoše istjerati toga djavola\\.$",
+   "\n\n••• 109. Zašto učenici ne mogoše istjerati toga djavola\n\n"
+  ],
+  [
+   "^110\\. Krist iscijeli riječju grozničava sina kraljeva\\n+činovnika\\.$",
+   "\n\n••• 110. Krist iscijeli riječju grozničava sina kraljeva činovnika\n\n"
+  ],
+  [
+   "^111\\. Isus oslobodi punicu Petrovu od žestoke\\n+groznice\\.$",
+   "\n\n••• 111. Isus oslobodi punicu Petrovu od žestoke groznice\n\n"
+  ],
+  [
+   "^112\\. Krist iscijeli ženu od krvotoka\\.$",
+   "\n\n••• 112. Krist iscijeli ženu od krvotoka\n\n"
+  ],
+  [
+   "^113\\. Krist iscijeli čovjeka od vodene bolesti$",
+   "\n\n••• 113. Krist iscijeli čovjeka od vodene bolesti\n\n"
+  ],
+  [
+   "^114\\. Krist dotikom iscijeli gubavca\\.$",
+   "\n\n••• 114. Krist dotikom iscijeli gubavca\n\n"
+  ],
+  [
+   "^115\\. Krist deset gubavaca očisti, a jedan mu se\\n+samo zahvali\\.$",
+   "\n\n••• 115. Krist deset gubavaca očisti, a jedan mu se samo zahvali\n\n"
+  ],
+  [
+   "^116\\. Krist iscijeli čovjeka sa suhom rukom\\.$",
+   "\n\n••• 116. Krist iscijeli čovjeka sa suhom rukom\n\n"
+  ],
+  [
+   "^117\\. Krist iscijeli čovjeka, koji bijaše trideset i\\n+osam godina bolestan\\.$",
+   "\n\n••• 117. Krist iscijeli čovjeka, koji bijaše trideset i osam godina bolestan\n\n"
+  ],
+  [
+   "^118\\. Krist brani dogadjaj taj od napadaja Zidova\\.$",
+   "\n\n••• 118. Krist brani dogadjaj taj od napadaja Židova\n\n"
+  ],
+  [
+   "^119\\. Jair zamoli Krista za svoju umiruću kćer\\.$",
+   "\n\n••• 119. Jair zamoli Krista za svoju umiruću kćer\n\n"
+  ],
+  [
+   "^120\\. Javi se Jairu, da mu je kći umrla, a Krist\\n+joj povrati život\\.$",
+   "\n\n••• 120. Javi se Jairu, da mu je kći umrla, a Krist joj povrati život\n\n"
+  ],
+  [
+   "^191\\. Krist mrtvu sinu jedne udovice u Naimu po\\-\\n+vrati život\\.$",
+   "\n\n••• 121. Krist mrtvu sinu jedne udovice u Naimu povrati život\n\n"
+  ],
+  [
+   "^122\\. Krist povrati život Lazaru, koji je kroz četiri\\n+dana ležao u grobu\\.$",
+   "\n\n••• 122. Krist povrati život Lazaru, koji je kroz četiri dana ležao u grobu\n\n"
+  ],
+  [
+   "^123\\. Krist uspostavi Malhu odsječeno uho\\.$",
+   "\n\n••• 123. Krist uspostavi Malhu odsječeno uho\n\n"
+  ],
+  [
+   "^124\\. Nijemi i gluhi pročuje i progovori\\.$",
+   "\n\n••• 124. Nijemi i gluhi pročuje i progovori\n\n"
+  ],
+  [
+   "^125\\. Krist uzetomu najprije oprosti grijehe\\.$",
+   "\n\n••• 125. Krist uzetomu najprije oprosti grijehe\n\n"
+  ],
+  [
+   "^126\\. Krist oprostivši uzetomu grijehe, povrati mu\\n+zdravlje\\.$",
+   "\n\n••• 126. Krist oprostivši uzetomu grijehe, povrati mu zdravlje\n\n"
+  ],
+  [
+   "^127\\. Stotnik posla starješine židovske k Isusu, da\\n+ga zamole za njegova bolesna slugu\\.$",
+   "\n\n••• 127. Stotnik posla starješine židovske k Isusu, da ga zamole za njegova bolesna slugu\n\n"
+  ],
+  [
+   "^128\\. Isti stotnik posla k Isusu prijatelje svoje\\.$",
+   "\n\n••• 128. Isti stotnik posla k Isusu prijatelje svoje\n\n"
+  ],
+  [
+   "^129\\. Stotnik dodje pred Gospodina, a Gospodin mu\\n+riječju iscijeli slugu\\.$",
+   "\n\n••• 129. Stotnik dodje pred Gospodina, a Gospodin mu riječju iscijeli slugu\n\n"
+  ],
+  [
+   "^130\\. Isus prohodjaše po svoj Galileji propovijeda\\-\\n+jući evangjelje kraljevstva i isojeljujući svaku\\n+nemoć\\. '$",
+   "\n\n••• 130. Isus prohodjaše po svoj Galileji propovijedajući evangjelje kraljevstva i iscjeljujući svaku nemoć\n\n"
+  ],
+  [
+   "^31\\. Isus prohodjaše po svih gradovih i selih učeći\\n+i propovijedajući i iscjeljujući svaku bolest\\.$",
+   "\n\n••• 131. Isus prohodjaše po svih gradovih i selih učeći i propovijedajući i iscjeljujući svaku bolest\n\n"
+  ],
+  [
+   "^132\\. Krist iscijeli u Kafarnaumu premnoge bolesnike\\.$",
+   "\n\n••• 132. Krist iscijeli u Kafarnaumu premnoge bolesnike\n\n"
+  ],
+  [
+   "^133\\. Krist iscijeli svakovrsne bolesti na ravnom\\n+mjestu\\.$",
+   "\n\n••• 133. Krist iscijeli svakovrsne bolesti na ravnom mjestu\n\n"
+  ],
+  [
+   "^134\\. Krist iscijeli sve bolesnike u kraju gene\\-\\n+sareskom\\.$",
+   "\n\n••• 134. Krist iscijeli sve bolesnike u kraju genesareskom\n\n"
+  ],
+  [
+   "^135\\. Krist mnoge iscijeli, tako da navaljivahu na\\n+njega, koji god imahu rane, da ga ge dotaknu\\.$",
+   "\n\n••• 135. Krist mnoge iscijeli, tako da navaljivahu na njega, koji god imahu rane, da ga se dotaknu\n\n"
+  ],
+  [
+   "^136\\. Krist iscijeli premnoge bolesnike na gori\\.$",
+   "\n\n••• 136. Krist iscijeli premnoge bolesnike na gori\n\n"
+  ],
+  [
+   "^137\\. Krist svjedoči, da se Isaijino proroštvo na\\n+njemu ispunilo, u kojem stoji pisano, da če on\\n+propovijedati siromahom\\.$",
+   "\n\n••• 137. Krist svjedoči, da se Isaijino proroštvo na njemu ispunilo, u kojem stoji pisano, da će on propovijedati siromahom\n\n"
+  ],
+  [
+   "^138\\. Djeca što pjevaju i jauču\\.$",
+   "\n\n••• 138. Djeca što pjevaju i jauču\n\n"
+  ],
+  [
+   "^139\\. O sijaču, čije sjeme pade kraj puta, na kame\\-\\n+nito \\(tlo\\), u trnje, na zemlju dobru\\.$",
+   "\n\n••• 139. O sijaču, čije sjeme pade kraj puta, na kamenito (tlo), u trnje, na zemlju dobru\n\n"
+  ],
+  [
+   "^140\\. Zašto je Krist govorio u pričah\\.$",
+   "\n\n••• 140. Zašto je Krist govorio u pričah\n\n"
+  ],
+  [
+   "^141\\. Tumačenje priče o sijaču\\.$",
+   "\n\n••• 141. Tumačenje priče o sijaču\n\n"
+  ],
+  [
+   "^142\\. O pšenici i kukolju\\.$",
+   "\n\n••• 142. O pšenici i kukolju\n\n"
+  ],
+  [
+   "^143\\. Tumačenje priče o pšenici i kukolju\\.$",
+   "\n\n••• 143. Tumačenje priče o pšenici i kukolju\n\n"
+  ],
+  [
+   "^144, O zrnu gorušičnom\\.$",
+   "\n\n••• 144. O zrnu gorušičnom\n\n"
+  ],
+  [
+   "^145\\. Priča o gorušičnom sjemenu po sv\\. Marku\\n+i Luki\\. Mi$",
+   "\n\n••• 145. Priča o gorušičnom sjemenu po sv. Marku i Luki\n\n"
+  ],
+  [
+   "^146\\. O kvasu u tri uborka brašna,$",
+   "\n\n••• 146. O kvasu u tri uborka brašna\n\n"
+  ],
+  [
+   "^147\\. O blagu sakrivenu u polju\\.$",
+   "\n\n••• 147. O blagu sakrivenu u polju\n\n"
+  ],
+  [
+   "^148\\. O dragocjenom biseru\\.$",
+   "\n\n••• 148. O dragocjenom biseru\n\n"
+  ],
+  [
+   "^149\\. O mreži bačenoj u more\\.$",
+   "\n\n••• 149. O mreži bačenoj u more\n\n"
+  ],
+  [
+   "^150\\. Tumačenje priče o mreži bačenoj u more\\.$",
+   "\n\n••• 150. Tumačenje priče o mreži bačenoj u more\n\n"
+  ],
+  [
+   "^151\\. O slugi, komu gospodar sav dug otpusti\\.$",
+   "\n\n••• 151. O slugi, komu gospodar sav dug otpusti\n\n"
+  ],
+  [
+   "^152\\. Nezahvalnost i nemilosrdnost toga sluge\\.$",
+   "\n\n••• 152. Nezahvalnost i nemilosrdnost toga sluge\n\n"
+  ],
+  [
+   "^153\\. Gospodin osudi zla slugu\\.$",
+   "\n\n••• 153. Gospodin osudi zla slugu\n\n"
+  ],
+  [
+   "^154\\. O dobrom pastiru, o najamniku i ovcah\\.$",
+   "\n\n••• 154. O dobrom pastiru, o najamniku i ovcah\n\n"
+  ],
+  [
+   "^155\\. Što su vrata\\.$",
+   "\n\n••• 155. Što su vrata\n\n"
+  ],
+  [
+   "^156\\. Tko je pastir, tko li je najamnik,$",
+   "\n\n••• 156. Tko je pastir, tko li je najamnik\n\n"
+  ],
+  [
+   "^157\\. O Samaritancu, koji se pobrinu za onoga,\\n+koji dodje medju razbojnike\\.$",
+   "\n\n••• 157. O Samaritancu, koji se pobrinu za onoga, koji dodje medju razbojnike\n\n"
+  ],
+  [
+   "^158\\. O prijatelju, koji od Prijatelja noću\\. zaiska\\n+tri hljeba u zajam\\.$",
+   "\n\n••• 158. O prijatelju, koji od prijatelja noću zaiska tri hljeba u zajam\n\n"
+  ],
+  [
+   "^159\\. Tumačenje priče o prijatelju, koji od prijatelja\\n+noću zaiska tri hljeba\\.$",
+   "\n\n••• 159. Tumačenje priče o prijatelju, koji od prijatelja noću zaiska tri hljeba\n\n"
+  ],
+  [
+   "^160\\. O bogatu čovjeku, koji ge bogatstvom tješio,\\n+a iste je noći umro\\.$",
+   "\n\n••• 160. O bogatu čovjeku, koji se bogatstvom tješio, a iste je noći umro\n\n"
+  ],
+  [
+   "^161\\. O slugah, što noću straže i čekaju gospodara\\n+, svojega\\.$",
+   "\n\n••• 161. O slugah, što noću straže i čekaju gospodara svojega\n\n"
+  ],
+  [
+   "^162\\. Gospodin zapovjedi, da se neplodna smokve\\-\\n+nica posiječe\\. 3$",
+   "\n\n••• 162. Gospodin zapovjedi, da se neplodna smokvenica posiječe\n\n"
+  ],
+  [
+   "^163\\. Uska su vrata, kroz koja se ide u nebo\\.$",
+   "\n\n••• 163. Uska su vrata, kroz koja se ide u nebo\n\n"
+  ],
+  [
+   "^164\\. Medju uzovnici valja sjesti na posljednje\\n+' mjesto\\.$",
+   "\n\n••• 164. Medju uzovnici valja sjesti na posljednje mjesto\n\n"
+  ],
+  [
+   "^165\\. Valja prorač i\\n+unati troškove prij ;\\n+: a je gradnje tornj$",
+   "\n\n••• 165. Valja proračunati troškove prije gradnje tornja i prije rata\n\n"
+  ],
+  [
+   "^166\\. O izgubljenoj ovci\\.$",
+   "\n\n••• 166. O izgubljenoj ovci\n\n"
+  ],
+  [
+   "^167\\. O ženi, koja nadje izgubljeni dram\\.$",
+   "\n\n••• 167. O ženi, koja nadje izgubljeni dram\n\n"
+  ],
+  [
+   "^168\\. O razmetnom sinu\\.$",
+   "\n\n••• 168. O razmetnom sinu\n\n"
+  ],
+  [
+   "^169\\. Rasipni sin se osvijesti, čini pokoru i vr$",
+   "\n\n••• 169. Rasipni sin se osvijesti, čini pokoru i vrati se natrag k ocu\n\n"
+  ],
+  [
+   "^170\\. Starijega sina, komu se to na žao dalo,\\n+otac ublaži\\.$",
+   "\n\n••• 170. Starijega sina, komu se to na žao dalo, otac ublaži\n\n"
+  ],
+  [
+   "^\\| 174\\. O nepravednom upravitelju, koji si načini\\n+\\| < prijatelje nepravednim bogatstvom\\. \\|$",
+   "\n\n••• 171. O nepravednom upravitelju, koji si načini prijatelje nepravednim bogatstvom\n\n"
+  ],
+  [
+   "^172\\. O bogatunu i prosjaku Lazaru\\.$",
+   "\n\n••• 172. O bogatunu i prosjaku Lazaru\n\n"
+  ],
+  [
+   "^173\\. Muke bogataševe i utjehe Lazarove\\.$",
+   "\n\n••• 173. Muke bogataševe i utjehe Lazarove\n\n"
+  ],
+  [
+   "^174\\. U paklu bogataševa briga za njegovu živu\\n+: braću\\.$",
+   "\n\n••• 174. U paklu bogataševa briga za njegovu živu braću\n\n"
+  ],
+  [
+   "^\\| 175\\. O nepravednom sucu i udovici\\.$",
+   "\n\n••• 175. O nepravednom sucu i udovici\n\n"
+  ],
+  [
+   "^176\\. Tumači ge Priča o nepravednom sucu i udovici\\.$",
+   "\n\n••• 176. Tumači se priča o nepravednom sucu i udovici\n\n"
+  ],
+  [
+   "^177\\. O fariseju i cariniku\\.$",
+   "\n\n••• 177. O fariseju i cariniku\n\n"
+  ],
+  [
+   "^178\\. O poslenicih najmljenih za vinograd\\.$",
+   "\n\n••• 178. O poslenicih najmljenih za vinograd\n\n"
+  ],
+  [
+   "^179\\. Svi poslenici primiše po dinar\\.$",
+   "\n\n••• 179. Svi poslenici primiše po dinar\n\n"
+  ],
+  [
+   "^180\\. Prvi poslenici mrmljahu na domaćina\\.$",
+   "\n\n••• 180. Prvi poslenici mrmljahu na domaćina\n\n"
+  ],
+  [
+   "^181\\. Gospodar dade desgetorici sv$",
+   "\n\n••• 181. Gospodar dade desetorici svojih sluga deset mina, da trguju\n\n"
+  ],
+  [
+   "^2\\. Zlomu Slugi sudi se iz usta njegovih$",
+   "\n\n••• 182. Zlomu slugi sudi se iz usta njegovih\n\n"
+  ],
+  [
+   "^183\\. O dvojici sinova, jednom raskajanom i ocu\\n+poslušnom, a drugom, koji se je pretvarao, da sluša\\.$",
+   "\n\n••• 183. O dvojici sinova, jednom raskajanom i ocu poslušnom, a drugom, koji se je pretvarao, da sluša\n\n"
+  ],
+  [
+   "^184\\. O iznajmljenom vinogradu, čiji najamnici po\\-\\n+biše gospodareve sluge i njegova sina\\.$",
+   "\n\n••• 184. O iznajmljenom vinogradu, čiji najamnici pobiše gospodareve sluge i njegova sina\n\n"
+  ],
+  [
+   "^185\\. Vinogradari ubiše jedinoga Sina gospodar \\|\\n+\\| oš dakle imaše jednoga predragoga “s\\.$",
+   "\n\n••• 185. Vinogradari ubiše jedinoga Sina gospodareva\n\n"
+  ],
+  [
+   "^186\\. Tumači se priča o vinogradu, čiji najamnici\\n+pobiše gospodarove sluge i njegova sina\\.$",
+   "\n\n••• 186. Tumači se priča o vinogradu, čiji najamnici pobiše gospodarove sluge i njegova sina\n\n"
+  ],
+  [
+   "^/ 187\\. O uzovnicih, koje zovnu kralj, kad načini\\n+' svadbu sinu svojemu\\.$",
+   "\n\n••• 187. O uzovnicih, koje zovnu kralj, kad načini svadbu sinu svojemu\n\n"
+  ],
+  [
+   "^168\\. Pozivaju se svi na svadbu, koji god se nadju,\\n+a čovjek bez ruha svadbenoga izbaci se na polje\\.$",
+   "\n\n••• 188. Pozivaju se svi na svadbu, koji god se nadju, a čovjek bez ruha svadbenoga izbaci se na polje\n\n"
+  ],
+  [
+   "^189\\. O uzovnicih k velikoj večeri:$",
+   "\n\n••• 189. O uzovnicih k velikoj večeri\n\n"
+  ],
+  [
+   "^190\\. O deset djevica, od kojih pet bijahu lude, a\\n+pet pametne\\.$",
+   "\n\n••• 190. O deset djevica, od kojih pet bijahu lude, a pet pametne\n\n"
+  ],
+  [
+   "^91\\. O talentih razdijeljenih medju sluge$",
+   "\n\n••• 191. O talentih razdijeljenih medju sluge\n\n"
+  ],
+  [
+   "^192\\. Hrdjavomu slugi oduze se talenat\\.$",
+   "\n\n••• 192. Hrdjavomu slugi oduze se talenat\n\n"
+  ],
+  [
+   "^193\\. Hrana je moja, da činim volju Božju\\.$",
+   "\n\n••• 193. Hrana je moja, da činim volju Božju\n\n"
+  ],
+  [
+   "^194\\. Krist pozva učenike, da s njim Božjem djelu\\n+sudjeluju\\.$",
+   "\n\n••• 194. Krist pozva učenike, da s njim Božjem djelu sudjeluju\n\n"
+  ],
+  [
+   "^195\\. Krist trojicu pouči, koji poželješe poći za njim\\.$",
+   "\n\n••• 195. Krist trojicu pouči, koji poželješe poći za njim\n\n"
+  ],
+  [
+   "^196\\. Zašto učenici Kristovi ne postiše\\.$",
+   "\n\n••• 196. Zašto učenici Kristovi ne postiše\n\n"
+  ],
+  [
+   "^197\\. Nauka o postu utvrdjuje se prispodobom\\.$",
+   "\n\n••• 197. Nauka o postu utvrdjuje se prispodobom\n\n"
+  ],
+  [
+   "^198\\. O uskrišenju mrtvih\\.$",
+   "\n\n••• 198. O uskrišenju mrtvih\n\n"
+  ],
+  [
+   "^199\\. Tri svjedočanstva za božanstvo Kristovo, i to\\n+prvo od Ivana\\. '$",
+   "\n\n••• 199. Tri svjedočanstva za božanstvo Kristovo, i to prvo od Ivana\n\n"
+  ],
+  [
+   "^200\\. Drugo svjedočanstvo za božanstvo Kristovo\\n+od djela\\.$",
+   "\n\n••• 200. Drugo svjedočanstvo za božanstvo Kristovo od djela\n\n"
+  ],
+  [
+   "^201\\. Treće svjedočanstvo za božanstvo Kristovo od\\n+Mojsija\\.$",
+   "\n\n••• 201. Treće svjedočanstvo za božanstvo Kristovo od Mojsija\n\n"
+  ],
+  [
+   "^902\\. Učenici u subotu trgahu klasje, a Krist ih od\\n+napadaja fariseja brani\\.$",
+   "\n\n••• 202. Učenici u subotu trgahu klasje, a Krist ih od napadaja fariseja brani\n\n"
+  ],
+  [
+   "^203\\. O govoru Kristovu u gori, a ponajprije o osam\\n+blaženstva\\.$",
+   "\n\n••• 203. O govoru Kristovu u gori, a ponajprije o osam blaženstva\n\n"
+  ],
+  [
+   "^204\\. Krist uči, kako se valja talenti pravo služiti\\.$",
+   "\n\n••• 204. Krist uči, kako se valja talenti pravo služiti\n\n"
+  ],
+  [
+   "^205\\. Krist nije došao, da razriješi zakon, nego da\\n+ga ispuni\\.$",
+   "\n\n••• 205. Krist nije došao, da razriješi zakon, nego da ga ispuni\n\n"
+  ],
+  [
+   "^206\\. Ne smije ge čovjek srditi na brata svojega\\.$",
+   "\n\n••• 206. Ne smije se čovjek srditi na brata svojega\n\n"
+  ],
+  [
+   "^207\\. Valja se pomiriti s bratom, ako ima šta na te\\.$",
+   "\n\n••• 207. Valja se pomiriti s bratom, ako ima šta na te\n\n"
+  ],
+  [
+   "^208\\. Obuzdati valja pohotu\\.$",
+   "\n\n••• 208. Obuzdati valja pohotu\n\n"
+  ],
+  [
+   "^209\\. Ne treba se zaklinjati nikako\\.$",
+   "\n\n••• 209. Ne treba se zaklinjati nikako\n\n"
+  ],
+  [
+   "^210\\. Valja u miru živjeti\\.$",
+   "\n\n••• 210. Valja u miru živjeti\n\n"
+  ],
+  [
+   "^21\\) Treba ljubiti i neprijatelje\\.$",
+   "\n\n••• 211. Treba ljubiti i neprijatelje\n\n"
+  ],
+  [
+   "^212\\. Kako valja davati milostinju \\(lemojzinu\\)\\.$",
+   "\n\n••• 212. Kako valja davati milostinju (lemojzinu)\n\n"
+  ],
+  [
+   "^213\\. Kako se valja moliti\\.$",
+   "\n\n••• 213. Kako se valja moliti\n\n"
+  ],
+  [
+   "^214\\. Propisuje se oblik molitve\\.$",
+   "\n\n••• 214. Propisuje se oblik molitve\n\n"
+  ],
+  [
+   "^215\\. Kako treba dobro postiti\\.$",
+   "\n\n••• 215. Kako treba dobro postiti\n\n"
+  ],
+  [
+   "^216\\. Valja si sabirati blago u nebu\\.$",
+   "\n\n••• 216. Valja si sabirati blago u nebu\n\n"
+  ],
+  [
+   "^217\\. O bistrom i pokvarenom oku,$",
+   "\n\n••• 217. O bistrom i pokvarenom oku\n\n"
+  ],
+  [
+   "^218\\. Treba se čuvati prevelike brige za zemaljske\\n+stvari\\.$",
+   "\n\n••• 218. Treba se čuvati prevelike brige za zemaljske stvari\n\n"
+  ],
+  [
+   "^219\\. Najprije treba tražiti kraljevstvo nebesko\\.$",
+   "\n\n••• 219. Najprije treba tražiti kraljevstvo nebesko\n\n"
+  ],
+  [
+   "^220\\. Ne smiješ suditi bližnjemu nepravedno\\.$",
+   "\n\n••• 220. Ne smiješ suditi bližnjemu nepravedno\n\n"
+  ],
+  [
+   "^221\\. O trunu i brvnu u oku\\.$",
+   "\n\n••• 221. O trunu i brvnu u oku\n\n"
+  ],
+  [
+   "^229\\. Valja se čuvati lažnih proroka\\.$",
+   "\n\n••• 222. Valja se čuvati lažnih proroka\n\n"
+  ],
+  [
+   "^923\\. Nitko se ne spasava jedinom vjerom ili samo\\n+čudesa tvoreći ili proričući, nego uz vjeru dobrimi\\n+djeli\\. '$",
+   "\n\n••• 223. Nitko se ne spasava jedinom vjerom ili samo čudesa tvoreći ili proričući, nego uz vjeru dobrimi djeli\n\n"
+  ],
+  [
+   "^224\\. Komu je jednak čovjek, koji čuje riječ i sluša ju\\.$",
+   "\n\n••• 224. Komu je jednak čovjek, koji čuje riječ i sluša ju\n\n"
+  ],
+  [
+   "^225\\. Krist se zaprijeti \\(zagrozi\\) okorjelim gradovom\\.$",
+   "\n\n••• 225. Krist se zaprijeti (zagrozi) okorjelim gradovom\n\n"
+  ],
+  [
+   "^226\\. Krist hvali Oca nebeskoga\\.$",
+   "\n\n••• 226. Krist hvali Oca nebeskoga\n\n"
+  ],
+  [
+   "^7\\. Krist zovući k sebi sve oterećene kaže da j\\n+njegov jaram sladak\\. <$",
+   "\n\n••• 227. Krist zovući k sebi sve oterećene kaže, da je njegov jaram sladak\n\n"
+  ],
+  [
+   "^228\\. O svakoj besposlenoj riječi valjat će račun dati\\.$",
+   "\n\n••• 228. O svakoj besposlenoj riječi valjat će račun dati\n\n"
+  ],
+  [
+   "^299\\. Tko je Kristova majka, a tko su mu braća\\.$",
+   "\n\n••• 229. Tko je Kristova majka, a tko su mu braća\n\n"
+  ],
+  [
+   "^230\\. Nema proroka bez časti osim u postojbini\\n+svojoj\\.$",
+   "\n\n••• 230. Nema proroka bez časti osim u postojbini svojoj\n\n"
+  ],
+  [
+   "^231\\. Preuzetnost Nazarećana suzbija Isus primjeri\\.$",
+   "\n\n••• 231. Preuzetnost Nazarećana suzbija Isus primjeri\n\n"
+  ],
+  [
+   "^932\\. Za propovijedanje nužne su mudrost i trpljivost\\.$",
+   "\n\n••• 232. Za propovijedanje nužne su mudrost i trpljivost\n\n"
+  ],
+  [
+   "^933\\. Kako je apostolom putovati i po gradovih i\\n+mjestih ostati\\.$",
+   "\n\n••• 233. Kako je apostolom putovati i po gradovih i mjestih ostati\n\n"
+  ],
+  [
+   "^234\\. Kako treba otići od pogana\\.$",
+   "\n\n••• 234. Kako treba otići od pogana\n\n"
+  ],
+  [
+   "^235\\. Napuci glede provovijedanja\\.$",
+   "\n\n••• 235. Napuci glede propovijedanja\n\n"
+  ],
+  [
+   "^236\\. Koga se valja, a koga se ne treba bojati\\.$",
+   "\n\n••• 236. Koga se valja, a koga se ne treba bojati\n\n"
+  ],
+  [
+   "^287\\. Krist je došao na zemlju, da donese mač\\.$",
+   "\n\n••• 237. Krist je došao na zemlju, da donese mač\n\n"
+  ],
+  [
+   "^238\\. Kako Bog nagradjuje one, koji primaju Božje\\n+sluge\\.$",
+   "\n\n••• 238. Kako Bog nagradjuje one, koji primaju Božje sluge\n\n"
+  ],
+  [
+   "^239\\. Treba da se čovjek odreče sam sebe,$",
+   "\n\n••• 239. Treba da se čovjek odreče sam sebe\n\n"
+  ],
+  [
+   "^240\\. Valja se povesti za dječjom poniznošću\\.$",
+   "\n\n••• 240. Valja se povesti za dječjom poniznošću\n\n"
+  ],
+  [
+   "^241\\. Čuvaj se, da ne sablazniš malenih\\.$",
+   "\n\n••• 241. Čuvaj se, da ne sablazniš malenih\n\n"
+  ],
+  [
+   "^242\\. Kako valja brata opomenuti\\.$",
+   "\n\n••• 242. Kako valja brata opomenuti\n\n"
+  ],
+  [
+   "^243\\. Krist svjetuje čistoću\\. >$",
+   "\n\n••• 243. Krist svjetuje čistoću\n\n"
+  ],
+  [
+   "^244\\. Bogataši teško se spasavaju\\.$",
+   "\n\n••• 244. Bogataši teško se spasavaju\n\n"
+  ],
+  [
+   "^45\\. Nagrada onim, koji ostavivši sve idu za$",
+   "\n\n••• 245. Nagrada onim, koji ostavivši sve idu za Kristom\n\n"
+  ],
+  [
+   "^246\\. Isus nas uči poniznosti\\.$",
+   "\n\n••• 246. Isus nas uči poniznosti\n\n"
+  ],
+  [
+   "^247\\. Caru valja porez plaćati\\.$",
+   "\n\n••• 247. Caru valja porez plaćati\n\n"
+  ],
+  [
+   "^248\\. Prva i najveća zapovijed u zakonu\\.$",
+   "\n\n••• 248. Prva i najveća zapovijed u zakonu\n\n"
+  ],
+  [
+   "^249\\. Šta treba činiti, da čovjek dobije život vječni\\.$",
+   "\n\n••• 249. Šta treba činiti, da čovjek dobije život vječni\n\n"
+  ],
+  [
+   "^250\\. Zakonitim vodjam i zlim valja se pokoravati\\.$",
+   "\n\n••• 250. Zakonitim vodjam i zlim valja se pokoravati\n\n"
+  ],
+  [
+   "^251\\. Muku Gospodina našega Isusa Krista majki\\n+njegovoj proreče Simeon\\.$",
+   "\n\n••• 251. Muku Gospodina našega Isusa Krista majki njegovoj proreče Simeon\n\n"
+  ],
+  [
+   "^252\\. Krist naprvo kaza Židovom svoju smrt i svoje\\n+uskrsnuće\\.$",
+   "\n\n••• 252. Krist naprvo kaza Židovom svoju smrt i svoje uskrsnuće\n\n"
+  ],
+  [
+   "^953\\. Krist o sebi pouči Nikodema, kako će ga poput\\n+mjedene zmije uzvisiti\\.$",
+   "\n\n••• 253. Krist o sebi pouči Nikodema, kako će ga poput mjedene zmije uzvisiti\n\n"
+  ],
+  [
+   "^254\\. Da je Krist trebao trpjeti, ne mogaše nitko\\n+: shvatiti prije odredjena vremena\\.$",
+   "\n\n••• 254. Da je Krist trebao trpjeti, ne mogaše nitko shvatiti prije odredjena vremena\n\n"
+  ],
+  [
+   "^955\\. Krist izmače iz ruke onih, koji ga htješe suno\\-\\n+vratiti i kamenovati\\.$",
+   "\n\n••• 255. Krist izmače iz ruke onih, koji ga htješe sunovratiti i kamenovati\n\n"
+  ],
+  [
+   "^256\\. Krist proreče Židovom, da će ga uzvisiti na\\n+križu\\.$",
+   "\n\n••• 256. Krist proreče Židovom, da će ga uzvisiti na križu\n\n"
+  ],
+  [
+   "^257\\. Kajfa proriče spasonosnu smrt Kristovu\\.$",
+   "\n\n••• 257. Kajfa proriče spasonosnu smrt Kristovu\n\n"
+  ],
+  [
+   "^258\\. Krist proreče plod uzvišenja svojega na križu\\.$",
+   "\n\n••• 258. Krist proreče plod uzvišenja svojega na križu\n\n"
+  ],
+  [
+   "^259\\. Kristu, kad muku svoju proreče, opre se Petar,\\n+a Gospodin ga zato nazva sotonom\\.$",
+   "\n\n••• 259. Kristu, kad muku svoju proreče, opre se Petar, a Gospodin ga zato nazva sotonom\n\n"
+  ],
+  [
+   "^260\\. Mojsije i Ilija kod Preobraženja Kristova\\n+govore o muci njegovoj\\.$",
+   "\n\n••• 260. Mojsije i Ilija kod Preobraženja Kristova govore o muci njegovoj\n\n"
+  ],
+  [
+   "^261\\. Isus na putu u Jerusalem govori učenikom 0\\n+muki svojoj\\.$",
+   "\n\n••• 261. Isus na putu u Jerusalem govori učenikom o muki svojoj\n\n"
+  ],
+  [
+   "^262\\. Magdalena u naprvo dodje, da pomaže tijelo\\n+Isusovo za ukop\\.$",
+   "\n\n••• 262. Magdalena u naprvo dodje, da pomaže tijelo Isusovo za ukop\n\n"
+  ],
+  [
+   "^263\\. Tražahu glavari gvećenički i književnici, kako\\n+bi Isusa iz prijevare uhvatili i ubili\\.$",
+   "\n\n••• 263. Tražahu glavari svećenički i književnici, kako bi Isusa iz prijevare uhvatili i ubili\n\n"
+  ],
+  [
+   "^264\\. O bezbožnom Judi, prodavaču Kristovu\\.$",
+   "\n\n••• 264. O bezbožnom Judi, prodavaču Kristovu\n\n"
+  ],
+  [
+   "^265\\. Dvojica učenika prirediše Kristu zadnju večeru\\.$",
+   "\n\n••• 265. Dvojica učenika prirediše Kristu zadnju večeru\n\n"
+  ],
+  [
+   "^266\\. Krist opere noge apostolom\\.$",
+   "\n\n••• 266. Krist opere noge apostolom\n\n"
+  ],
+  [
+   "^267\\. Krist proreče Judino izdajništvo\\.$",
+   "\n\n••• 267. Krist proreče Judino izdajništvo\n\n"
+  ],
+  [
+   "^268\\. Ustanova presv\\. sakramenta\\.$",
+   "\n\n••• 268. Ustanova presv. sakramenta\n\n"
+  ],
+  [
+   "^269\\. Krist kod zadnje večere Ivanu očitova svojega \\|\\n+izdajnika\\.$",
+   "\n\n••• 269. Krist kod zadnje večere Ivanu očitova svojega izdajnika\n\n"
+  ],
+  [
+   "^170\\. Krist proreče, da će ga Petar tri puta zatajiti\\.$",
+   "\n\n••• 270. Krist proreče, da će ga Petar tri puta zatajiti\n\n"
+  ],
+  [
+   "^271\\. Krist iz blagovaonice izidje u bašću\\.$",
+   "\n\n••• 271. Krist iz blagovaonice izidje u bašću\n\n"
+  ],
+  [
+   "^272\\. O molitvi Kristovoj u vri\\.$",
+   "\n\n••• 272. O molitvi Kristovoj u vrtu\n\n"
+  ],
+  [
+   "^278\\. Krist se vraća k spavajućim učenikom\\.$",
+   "\n\n••• 273. Krist se vraća k spavajućim učenikom\n\n"
+  ],
+  [
+   "^274\\. Krist se po treći put moli i znoji krvavim\\n+znojem\\.$",
+   "\n\n••• 274. Krist se po treći put moli i znoji krvavim znojem\n\n"
+  ],
+  [
+   "^275\\. O izdajništvu Judinu\\.$",
+   "\n\n••• 275. O izdajništvu Judinu\n\n"
+  ],
+  [
+   "^276\\. O neprijateljih oborenih na zemlju\\.$",
+   "\n\n••• 276. O neprijateljih oborenih na zemlju\n\n"
+  ],
+  [
+   "^277\\. O Malhu ranjenu i iscijeljenu\\.$",
+   "\n\n••• 277. O Malhu ranjenu i iscijeljenu\n\n"
+  ],
+  [
+   "^278\\. Krista uhvatiše, a učenici se razbježaše\\.$",
+   "\n\n••• 278. Krista uhvatiše, a učenici se razbježaše\n\n"
+  ],
+  [
+   "^279\\. Krista odvedoše najprije k Ani, a onda ka\\n+Kajfi\\.$",
+   "\n\n••• 279. Krista odvedoše najprije k Ani, a onda ka Kajfi\n\n"
+  ],
+  [
+   "^280\\. Krist odgovori Kajfi, a sluga udari ga po\\n+obrazu\\.$",
+   "\n\n••• 280. Krist odgovori Kajfi, a sluga udari ga po obrazu\n\n"
+  ],
+  [
+   "^281\\. O lažnih svjedočanstvih na Isusa\\.$",
+   "\n\n••• 281. O lažnih svjedočanstvih na Isusa\n\n"
+  ],
+  [
+   "^282\\. Krista zaklinjaše, opsovaše, biše po obrazih,\\n+zaušnice mu daše i popljuvaše ga\\.$",
+   "\n\n••• 282. Krista zaklinjaše, opsovaše, biše po obrazih, zaušnice mu daše i popljuvaše ga\n\n"
+  ],
+  [
+   "^283\\. Petar prvi put zataji Isusa,$",
+   "\n\n••• 283. Petar prvi put zataji Isusa\n\n"
+  ],
+  [
+   "^i treći pui zataji Krista, a onda\\n+'\\n+284 Petar drugi\\n+u proplače gorko\\.$",
+   "\n\n••• 284. Petar drugi i treći put zataji Krista, a onda proplače gorko\n\n"
+  ],
+  [
+   "^285\\. Isusa osudi vijeće i odvede k Pilatu\\.$",
+   "\n\n••• 285. Isusa osudi vijeće i odvede k Pilatu\n\n"
+  ],
+  [
+   "^286\\. Juda se objesi\\.$",
+   "\n\n••• 286. Juda se objesi\n\n"
+  ],
+  [
+   "^287\\. Lončarevu njivu kupiše za Judine srebrnike\\.$",
+   "\n\n••• 287. Lončarevu njivu kupiše za Judine srebrnike\n\n"
+  ],
+  [
+   "^288\\. Govori se ponovno o Judi, kako se njegovo\\n+izdajništvo opisuje u Djelih apostolskih\\.$",
+   "\n\n••• 288. Govori se ponovno o Judi, kako se njegovo izdajništvo opisuje u Djelih apostolskih\n\n"
+  ],
+  [
+   "^289\\. Pred Pilatom optužuju Gospodina za troje\\.$",
+   "\n\n••• 289. Pred Pilatom optužuju Gospodina za troje\n\n"
+  ],
+  [
+   "^290\\. Gospodin stoji pred poglavicom\\.$",
+   "\n\n••• 290. Gospodin stoji pred poglavicom\n\n"
+  ],
+  [
+   "^291\\. Krist, žešće tužen, šuti i bi k Herodu poslan\\.$",
+   "\n\n••• 291. Krist, žešće tužen, šuti i bi k Herodu poslan\n\n"
+  ],
+  [
+   "^292\\. Što se je zbivalo u domu Herodovu\\.$",
+   "\n\n••• 292. Što se je zbivalo u domu Herodovu\n\n"
+  ],
+  [
+   "^298\\. Pilat Krista proglasi nevinim\\.$",
+   "\n\n••• 293. Pilat Krista proglasi nevinim\n\n"
+  ],
+  [
+   "^94\\. Pred narod dovedu lupeža Baraba i Krista\\.$",
+   "\n\n••• 294. Pred narod dovedu lupeža Baraba i Krista\n\n"
+  ],
+  [
+   "^295\\. Narod lupeža Barabu pretpostavi Kristu\\.$",
+   "\n\n••• 295. Narod lupeža Barabu pretpostavi Kristu\n\n"
+  ],
+  [
+   "^296\\. Krista išibaše\\.$",
+   "\n\n••• 296. Krista išibaše\n\n"
+  ],
+  [
+   "^297\\. Krista trnjem ovjenčaše\\.$",
+   "\n\n••• 297. Krista trnjem ovjenčaše\n\n"
+  ],
+  [
+   "^298\\. Pilat pokaza Isusa narodu\\.$",
+   "\n\n••• 298. Pilat pokaza Isusa narodu\n\n"
+  ],
+  [
+   "^299\\. Pilat opet udje u sudnicu i ispituje Isusa\\. \\.$",
+   "\n\n••• 299. Pilat opet udje u sudnicu i ispituje Isusa\n\n"
+  ],
+  [
+   "^: 300\\. Pilat osudi Krista\\.$",
+   "\n\n••• 300. Pilat osudi Krista\n\n"
+  ],
+  [
+   "^801\\. Isusa oterećena križem izvedu na Kalvariju\\n+\\(mjesto lubanja\\)\\.$",
+   "\n\n••• 301. Isusa oterećena križem izvedu na Kalvariju (mjesto lubanja)\n\n"
+  ],
+  [
+   "^\\. 202\\. Isusa sretoše na putu na Kalvariju plačuće\\n+' žene\\.$",
+   "\n\n••• 302. Isusa sretoše na putu na Kalvariju plačuće žene\n\n"
+  ],
+  [
+   "^303\\. Krista razapeše medju dva razbojnika\\.$",
+   "\n\n••• 303. Krista razapeše medju dva razbojnika\n\n"
+  ],
+  [
+   "^304\\. Kristove haljine medju se vojnici podijeliše\\.$",
+   "\n\n••• 304. Kristove haljine medju se vojnici podijeliše\n\n"
+  ],
+  [
+   "^305\\. O naslovu na križu\\.$",
+   "\n\n••• 305. O naslovu na križu\n\n"
+  ],
+  [
+   "^306\\. Krista raspetoga ismijehivahu i na njega\\n+huljahu\\.$",
+   "\n\n••• 306. Krista raspetoga ismijehivahu i na njega huljahu\n\n"
+  ],
+  [
+   "^307\\. Obraćenje jednoga od razbojnika\\.$",
+   "\n\n••• 307. Obraćenje jednoga od razbojnika\n\n"
+  ],
+  [
+   "^308\\. Krist majku povjeri učeniku,$",
+   "\n\n••• 308. Krist majku povjeri učeniku\n\n"
+  ],
+  [
+   "^309\\. Četvrta riječ Kristova na križu\\.$",
+   "\n\n••• 309. Četvrta riječ Kristova na križu\n\n"
+  ],
+  [
+   "^310\\. Krista žedna napojiše octom\\.$",
+   "\n\n••• 310. Krista žedna napojiše octom\n\n"
+  ],
+  [
+   "^311\\. Krist preda duh svoj u ruke Oca i izdahnu\\.$",
+   "\n\n••• 311. Krist preda duh svoj u ruke Oca i izdahnu\n\n"
+  ],
+  [
+   "^312\\. Čudesa kod smrti Gospodnje\\.$",
+   "\n\n••• 312. Čudesa kod smrti Gospodnje\n\n"
+  ],
+  [
+   "^313\\. Stotnik i drugi slave Gospodina\\.$",
+   "\n\n••• 313. Stotnik i drugi slave Gospodina\n\n"
+  ],
+  [
+   "^314\\. Revnost pobožnika napram Kristu\\.$",
+   "\n\n••• 314. Revnost pobožnika napram Kristu\n\n"
+  ],
+  [
+   "^815\\. Kristu otvoriše bok\\.$",
+   "\n\n••• 315. Kristu otvoriše bok\n\n"
+  ],
+  [
+   "^316\\. Nabožno djelo Josipa arimatejskoga\\.$",
+   "\n\n••• 316. Nabožno djelo Josipa arimatejskoga\n\n"
+  ],
+  [
+   "^317\\. Milo i darežljivo srce Nikodemovo napram\\n+Kristu\\.$",
+   "\n\n••• 317. Milo i darežljivo srce Nikodemovo napram Kristu\n\n"
+  ],
+  [
+   "^318\\. O ukopu Gospodina našega Isusa Krista\\.$",
+   "\n\n••• 318. O ukopu Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^319\\. Nabožnost žena napram mrtvomu Isusu\\.$",
+   "\n\n••• 319. Nabožnost žena napram mrtvomu Isusu\n\n"
+  ],
+  [
+   "^320\\. Čuvanje groba\\.$",
+   "\n\n••• 320. Čuvanje groba\n\n"
+  ],
+  [
+   "^\\| 321\\. Vojnici, čuvari groba, lažu, da su učenici\\n+ukrali Isusovo mrtvo tijelo\\.$",
+   "\n\n••• 321. Vojnici, čuvari groba, lažu, da su učenici ukrali Isusovo mrtvo tijelo\n\n"
+  ],
+  [
+   "^422\\. Krist proreče, da će treći dan uskrsnuti\\.$",
+   "\n\n••• 322. Krist proreče, da će treći dan uskrsnuti\n\n"
+  ],
+  [
+   "^323\\. Žene pripravivši mirise idu da vide grob\\.$",
+   "\n\n••• 323. Žene pripravivši mirise idu da vide grob\n\n"
+  ],
+  [
+   "^324\\. Zemlja se potrese, a angjeo odvali kamen\\.$",
+   "\n\n••• 324. Zemlja se potrese, a angjeo odvali kamen\n\n"
+  ],
+  [
+   "^325\\. Angjeli se na grobu ukažu ženam\\.$",
+   "\n\n••• 325. Angjeli se na grobu ukažu ženam\n\n"
+  ],
+  [
+   "^326\\. Žene se još većma poučavaju o uskrsnuću\\.$",
+   "\n\n••• 326. Žene se još većma poučavaju o uskrsnuću\n\n"
+  ],
+  [
+   "^8327\\. Žene hrle kao vjesnice uskrsnuća k apostolom\\.$",
+   "\n\n••• 327. Žene hrle kao vjesnice uskrsnuća k apostolom\n\n"
+  ],
+  [
+   "^328\\. Petar i Ivan idu ka grobu\\.$",
+   "\n\n••• 328. Petar i Ivan idu ka grobu\n\n"
+  ],
+  [
+   "^329\\. Magdalena došavši ka grobu vidje dva\\n+angjela\\.$",
+   "\n\n••• 329. Magdalena došavši ka grobu vidje dva angjela\n\n"
+  ],
+  [
+   "^330\\. Krist uskrsnuvši iz mrtvih Prvoj se ukaže\\n+Mariji Magdaleni\\.$",
+   "\n\n••• 330. Krist uskrsnuvši iz mrtvih prvoj se ukaže Mariji Magdaleni\n\n"
+  ],
+  [
+   "^331\\. Krist se ukaza na putu ženam\\.$",
+   "\n\n••• 331. Krist se ukaza na putu ženam\n\n"
+  ],
+  [
+   "^3832\\. Dvojici učenika, koji idjahu u Emajis, Pridruši\\n+se Krist kao stranac\\. '$",
+   "\n\n••• 332. Dvojici učenika, koji idjahu u Emaus, pridruži se Krist kao stranac\n\n"
+  ],
+  [
+   "^833\\. Krist ispituje, 0 čemu se razgovaraju medju\\n+sobom\\.$",
+   "\n\n••• 333. Krist ispituje, o čemu se razgovaraju medju sobom\n\n"
+  ],
+  [
+   "^334\\. Krist ukori te učenike i pouči\\.$",
+   "\n\n••• 334. Krist ukori te učenike i pouči\n\n"
+  ],
+  [
+   "^335\\. Krista prepoznaše u lomljenju kruha\\.$",
+   "\n\n••• 335. Krista prepoznaše u lomljenju kruha\n\n"
+  ],
+  [
+   "^886\\. Vidjenje svoje apostolom ispripovijedaju i čuju\\n+ž za vidjenje učinjeno Simonu\\.$",
+   "\n\n••• 336. Vidjenje svoje apostolom ispripovijedaju i čuju za vidjenje učinjeno Simonu\n\n"
+  ],
+  [
+   "^337\\. Isti dan na večer ukaza ge Krist stojeći u\\n+sredini učenika\\.$",
+   "\n\n••• 337. Isti dan na večer ukaza se Krist stojeći u sredini učenika\n\n"
+  ],
+  [
+   "^338\\. Krist od učenika zaište jela i jede od njega\\.$",
+   "\n\n••• 338. Krist od učenika zaište jela i jede od njega\n\n"
+  ],
+  [
+   "^339\\. Krist učenikom podijeli Duha Svetoga i vlast\\n+opraštati grijehe\\.$",
+   "\n\n••• 339. Krist učenikom podijeli Duha Svetoga i vlast opraštati grijehe\n\n"
+  ],
+  [
+   "^340\\. Nevjerstvo Tomino, koji bijaše odsutan, kad\\n+se Krist učenikom ukazao\\.$",
+   "\n\n••• 340. Nevjerstvo Tomino, koji bijaše odsutan, kad se Krist učenikom ukazao\n\n"
+  ],
+  [
+   "^341\\. Toma dovede se k vjeri istom poslije osam\\n+dana\\.$",
+   "\n\n••• 341. Toma dovede se k vjeri istom poslije osam dana\n\n"
+  ],
+  [
+   "^342\\. Krist ge ukaza učenikom, koji su ribe lovili\\.$",
+   "\n\n••• 342. Krist se ukaza učenikom, koji su ribe lovili\n\n"
+  ],
+  [
+   "^343\\. Krist dade im da ulove premnogo riba\\.$",
+   "\n\n••• 343. Krist dade im da ulove premnogo riba\n\n"
+  ],
+  [
+   "^344\\. Krista spoznaše kod ribolova\\.$",
+   "\n\n••• 344. Krista spoznaše kod ribolova\n\n"
+  ],
+  [
+   "^345\\. Krist pripravi ručak i jede sa svojimi učenici,$",
+   "\n\n••• 345. Krist pripravi ručak i jede sa svojimi učenici\n\n"
+  ],
+  [
+   "^346\\. Krist Petru svoje ovce povjeri\\.$",
+   "\n\n••• 346. Krist Petru svoje ovce povjeri\n\n"
+  ],
+  [
+   "^347\\. Krist Petru proreče, kako će umrijeti\\.$",
+   "\n\n••• 347. Krist Petru proreče, kako će umrijeti\n\n"
+  ],
+  [
+   "^348\\. Krist ukori Petra, kad radoznalo zapita za\\n+Ivana\\.$",
+   "\n\n••• 348. Krist ukori Petra, kad radoznalo zapita za Ivana\n\n"
+  ],
+  [
+   "^349\\. Krist se ukaza učenikom na gori galilejskoj\\.$",
+   "\n\n••• 349. Krist se ukaza učenikom na gori galilejskoj\n\n"
+  ],
+  [
+   "^350\\. Krist učenikom svojim otvori smisao sv\\. pisma\\.$",
+   "\n\n••• 350. Krist učenikom svojim otvori smisao sv. pisma\n\n"
+  ],
+  [
+   "^351\\. Krist se zadnji put ukaza\\.$",
+   "\n\n••• 351. Krist se zadnji put ukaza\n\n"
+  ],
+  [
+   "^352\\. Blavno uzašašće Kristovo na nebo\\.$",
+   "\n\n••• 352. Slavno uzašašće Kristovo na nebo\n\n"
+  ],
+  [
+   "^858\\. Ukazanja Kristova, kako ih opisuju Djela\\n+Apostolska\\.$",
+   "\n\n••• 353. Ukazanja Kristova, kako ih opisuju Djela Apostolska\n\n"
+  ],
+  [
+   "^354\\. Uzašašće Kristovo po Djelih Apostolskih\\.$",
+   "\n\n••• 354. Uzašašće Kristovo po Djelih Apostolskih\n\n"
+  ],
+  [
+   "^355\\. Angjeli prorekoše, da će Krist opet tako doći$",
+   "\n\n••• 355. Angjeli prorekoše, da će Krist opet tako doći\n\n"
+  ],
+  [
+   "^8356\\. Učenici vrativši ge u Jerusalem ostaše na\\n+okupu u blagovalištu\\.$",
+   "\n\n••• 356. Učenici vrativši se u Jerusalem ostaše na okupu u blagovalištu\n\n"
+  ],
+  [
+   "^357\\. Petar ističe, da na mjesto Jude valja odabrati\\n+drugoga kao svjedoka uskrsnuća\\.$",
+   "\n\n••• 357. Petar ističe, da na mjesto Jude valja odabrati drugoga kao svjedoka uskrsnuća\n\n"
+  ],
+  [
+   "^358\\. Matija se pribroji apostolom\\.$",
+   "\n\n••• 358. Matija se pribroji apostolom\n\n"
+  ],
+  [
+   "^359\\. Apostoli, primivši Duha Svetoga, stadoše go\\-\\n+Voriti različnimi jezici\\.$",
+   "\n\n••• 359. Apostoli, primivši Duha Svetoga, stadoše govoriti različnimi jezici\n\n"
+  ],
+  [
+   "^360\\. Židovi se čudjahu, što apostoli govorahu jezici\\n+svih naroda\\. '$",
+   "\n\n••• 360. Židovi se čudjahu, što apostoli govorahu jezici svih naroda\n\n"
+  ],
+  [
+   "^361\\. Petar dokaza, da je po proroštvu Joelovu uči\\-\\n+njeno, čemu se Židovi čudjahu\\.$",
+   "\n\n••• 361. Petar dokaza, da je po proroštvu Joelovu učinjeno, čemu se Židovi čudjahu\n\n"
+  ],
+  [
+   "^362\\. Prva Petrova propovijed o muci Kristovoj i o\\n+njegovu uskrsnuću\\.$",
+   "\n\n••• 362. Prva Petrova propovijed o muci Kristovoj i o njegovu uskrsnuću\n\n"
+  ],
+  [
+   "^363\\. Druga propovijed istoga Petra o muki Isusovoj\\n+i o njegovu uskrsnuću\\.$",
+   "\n\n••• 363. Druga propovijed istoga Petra o muki Isusovoj i o njegovu uskrsnuću\n\n"
+  ],
+  [
+   "^364\\. U jedinom Isusu Kristu spas je svih ljudi\\.$",
+   "\n\n••• 364. U jedinom Isusu Kristu spas je svih ljudi\n\n"
+  ],
+  [
+   "^365\\. O vjeri i nadi našega uskrsnuća\\.$",
+   "\n\n••• 365. O vjeri i nadi našega uskrsnuća\n\n"
+  ],
+  [
+   "^DIJEL PRVI\\.\\n+Isus od djetinjstva svoga do tridesete\\n+godine,$",
+   "\n\n•• Dijel prvi. Isus od djetinjstva svoga do tridesete godine\n\n"
+  ],
+  [
+   "^DIJEL DRUGI\\.\\n+—osar—\\n+Glavni čini Gospodina našega Isusa\\n+Krista od tridesete godine dobi njegove\\.$",
+   "\n\n•• Dijel drugi. Glavni čini Gospodina našega Isusa Krista od tridesete godine dobi njegove\n\n"
+  ],
+  [
+   "^DIJEL TREĆI\\.\\n+Isus Krist tvori čudesa\\.$",
+   "\n\n•• Dijel treći. Isus Krist tvori čudesa\n\n"
+  ],
+  [
+   "^DIJEL ČETVRTI\\.\\n+0 nauku Kristovu\\.$",
+   "\n\n•• Dijel četvrti. O nauku Kristovu\n\n"
+  ],
+  [
+   "^DIJEL PETI\\.\\n+—ho—\\n+LO nauku Kristovu rečenu jasnimi\\n+riječmi\\n+i\\. Nauka\\.$",
+   "\n\n•• Dijel peti. O nauku Kristovu rečenu jasnimi riječmi\n\n"
+  ],
+  [
+   "^DIJEL ŠESTI\\.\\n+—ođo —\\n+O presvetoj muci Gospodina našega\\n+Isusa Krista\\.$",
+   "\n\n•• Dijel šesti. O presvetoj muci Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^DIJEL SEDMI\\.\\n+—oeđo —\\n+O slavi Gospodina našega Isusa Krista,$",
+   "\n\n•• Dijel sedmi. O slavi Gospodina našega Isusa Krista\n\n"
+  ],
+  [
+   "^Sest razmišljanja\\n+za ono šest sati, što preostaje svake godine a svak» četvrte godine\\n+sačinjavaju godinu prestupnu pa tada veljača ima dvadeset deveti dan,\\n+jer četiri puta Šest jest 24 sata, što iznosi jedan dan,$",
+   "\n\n•• Šest razmišljanja za ono šest sati, što preostaje svake godine\n\n"
+  ],
+  [
+   "^1\\. Za prvi sat\\.\\n+Četverostruki jao dovikuje Krist svijetu\\.$",
+   "\n\n••• 1. Za prvi sat. Četverostruki jao dovikuje Krist svijetu\n\n"
+  ],
+  [
+   "^2\\. Za drugi sat\\.\\n+O oproštenju i zadržanju grijeha\\.$",
+   "\n\n••• 2. Za drugi sat. O oproštenju i zadržanju grijeha\n\n"
+  ],
+  [
+   "^3\\. Za treći sat\\.\\n+Mnogo ih je, koji se gube, a malo ih je, koji\\n+se spasavaju\\.$",
+   "\n\n••• 3. Za treći sat. Mnogo ih je, koji se gube, a malo ih je, koji se spasavaju\n\n"
+  ],
+  [
+   "^4\\. Za četvrti sat\\.\\n+O Gospodinu i slugi, o učeniku i učitelju\\.$",
+   "\n\n••• 4. Za četvrti sat. O Gospodinu i slugi, o učeniku i učitelju\n\n"
+  ],
+  [
+   "^5\\. Za peti gat\\.\\n+Što je otkriveno, a što sakriveno\\.$",
+   "\n\n••• 5. Za peti sat. Što je otkriveno, a što sakriveno\n\n"
+  ],
+  [
+   "^6\\. Za šesti sat\\.\\n+O nečistom duhu, koji se vraća natrag\\.$",
+   "\n\n••• 6. Za šesti sat. O nečistom duhu, koji se vraća natrag\n\n"
+  ],
+  [
+   "^366\\. Za prestupnu godinu\\.\\n+O sudnjem danu\\.$",
+   "\n\n•• 366. Za prestupnu godinu. O sudnjem danu\n\n"
+  ],
+  [
+   "^Način kako treba razmišljati o pojedinih\\n+dijelovih života Isusova\\.$",
+   "\n\n•• Način kako treba razmišljati o pojedinih dijelovih života Isusova\n\n"
+  ],
+  [
+   "^Za prvi i drugi dijel\\.\\n+Općeniti način, kako se razmišlja o otajstvih\\n+našega Gospodina Isusa Krista,$",
+   "\n\n••• Za prvi i drugi dijel. Općeniti način, kako se razmišlja o otajstvih našega Gospodina Isusa Krista\n\n"
+  ],
+  [
+   "^Za treći dijel\\.\\n+Način, kako valja o čudesih razmišljati\\.$",
+   "\n\n••• Za treći dijel. Način, kako valja o čudesih razmišljati\n\n"
+  ],
+  [
+   "^Za četvrti dijel\\.\\n+Način, kako treba o pričah razmišljati\\.$",
+   "\n\n••• Za četvrti dijel. Način, kako treba o pričah razmišljati\n\n"
+  ],
+  [
+   "^Za peti dijel\\.\\n+Način, kako treba razmišljati o zapovijedih\\n+i naumih Kristovih\\.$",
+   "\n\n••• Za peti dijel. Način, kako treba razmišljati o zapovijedih i naumih Kristovih\n\n"
+  ],
+  [
+   "^Za šesti dijel\\.\\n+Sedam načina, kako se može razmišljati o\\n+muci i smrti Isusovoj\\.$",
+   "\n\n••• Za šesti dijel. Sedam načina, kako se može razmišljati o muci i smrti Isusovoj\n\n"
+  ],
+  [
+   "^Pobožna čustva spram trpećega Krista\\.$",
+   "\n\n••• Pobožna čustva spram trpećega Krista\n\n"
+  ],
+  [
+   "^Za sedmi dijel\\.\\n+Način razmišljanja o otajstvu uskrsnuća\\n+Gospodnjega\\.$",
+   "\n\n••• Za sedmi dijel. Način razmišljanja o otajstvu uskrsnuća Gospodnjega\n\n"
+  ]
+ ],
+ "sub": [],
+ "fix": [
+  [
+   "^3\\. Čuvstvo doli\\.",
+   "3. Čuvstvo boli."
+  ],
+  [
+   "^6\\. Čustvo Zjubavi",
+   "6. Čustvo ljubavi"
+  ],
+  [
+   " [€£#] (?=[\\w(])",
+   " i "
+  ],
+  [
+   "^(\\d{1,2}\\.) [Z7/FL£€#2] (?=[a-zčćžšđ])",
+   "\\1 I "
+  ],
+  [
+   "^[Z7/F£€#] (?=[a-zčćžšđ]{2})",
+   "I "
+  ],
+  [
+   "(?<=[a-zčćžšđ,;:]) t (?=[a-zčćžšđ]{2})",
+   " i "
+  ],
+  [
+   "(?<=[.:;?!)]) [Z7/F] (?=[a-zčćžšđ]{2})",
+   " I "
+  ],
+  [
+   "^m?\\. I bi: onih",
+   "I bi: onih"
+  ],
+  [
+   "[ ]+[<'“\\\"|_*]+$",
+   ""
+  ],
+  [
+   "\\bFer\\b",
+   "Jer"
+  ],
+  [
+   "\\bter\\b(?= \\d)",
+   "ter"
+  ],
+  [
+   "\\bdađe\\b",
+   "dade"
+  ],
+  [
+   "\\bBlač\\b",
+   "plač"
+  ],
+  [
+   "\\bBlag čebi",
+   "Blago tebi"
+  ],
+  [
+   "\\bdađe\\b",
+   "dade"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zsus\\b",
+   "\\1Isus"
+  ],
+  [
+   "\\bZsus\\b",
+   "isus"
+  ],
+  [
+   "\\bžosla\\b",
+   "posla"
+  ],
+  [
+   "\\bčimite\\b",
+   "činite"
+  ],
+  [
+   "\\bžvoje\\b",
+   "tvoje"
+  ],
+  [
+   "\\bdlizu\\b",
+   "blizu"
+  ],
+  [
+   "\\bžko\\b",
+   "tko"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zosla\\b",
+   "\\1Posla"
+  ],
+  [
+   "\\bZosla\\b",
+   "posla"
+  ],
+  [
+   "\\bčebi\\b",
+   "tebi"
+  ],
+  [
+   "\\bdlagoslovi\\b",
+   "blagoslovi"
+  ],
+  [
+   "\\bslijeb\\b",
+   "slijep"
+  ],
+  [
+   "\\bbrimi\\b",
+   "primi"
+  ],
+  [
+   "\\bčvoje\\b",
+   "tvoje"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zodje\\b",
+   "\\1Podje"
+  ],
+  [
+   "\\bZodje\\b",
+   "podje"
+  ],
+  [
+   "\\bdješe\\b",
+   "bješe"
+  ],
+  [
+   "\\bFerusalemu\\b",
+   "Jerusalemu"
+  ],
+  [
+   "\\bFosipu\\b",
+   "Josipu"
+  ],
+  [
+   "\\bbreko\\b",
+   "preko"
+  ],
+  [
+   "\\bžošto\\b",
+   "pošto"
+  ],
+  [
+   "\\bćako\\b",
+   "tako"
+  ],
+  [
+   "\\bučimi\\b",
+   "učini"
+  ],
+  [
+   "\\bdrata\\b",
+   "brata"
+  ],
+  [
+   "\\bsvećemički\\b",
+   "svećenički"
+  ],
+  [
+   "\\bmitko\\b",
+   "nitko"
+  ],
+  [
+   "\\bžajno\\b",
+   "tajno"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zovikavši\\b",
+   "\\1Povikavši"
+  ],
+  [
+   "\\bZovikavši\\b",
+   "povikavši"
+  ],
+  [
+   "\\bočide\\b",
+   "otide"
+  ],
+  [
+   "\\bGosžodine\\b",
+   "Gospodine"
+  ],
+  [
+   "\\bziječ\\b",
+   "riječ"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zažo\\b",
+   "\\1Zato"
+  ],
+  [
+   "\\bZažo\\b",
+   "zato"
+  ],
+  [
+   "\\bdlago\\b",
+   "blago"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Blod\\b",
+   "\\1Plod"
+  ],
+  [
+   "\\bBlod\\b",
+   "plod"
+  ],
+  [
+   "\\bčudući\\b",
+   "budući"
+  ],
+  [
+   "\\bdudući\\b",
+   "budući"
+  ],
+  [
+   "\\bziječi\\b",
+   "riječi"
+  ],
+  [
+   "\\bŠćo\\b",
+   "Što"
+  ],
+  [
+   "\\bgovoti\\b",
+   "govori"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zok\\b",
+   "\\1Rok"
+  ],
+  [
+   "\\bZok\\b",
+   "rok"
+  ],
+  [
+   "\\bučemici\\b",
+   "učenici"
+  ],
+  [
+   "\\bfosla\\b",
+   "posla"
+  ],
+  [
+   "\\bšža\\b",
+   "šta"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zreći\\b",
+   "\\1Treći"
+  ],
+  [
+   "\\bZreći\\b",
+   "treći"
+  ],
+  [
+   "\\bžijelo\\b",
+   "tijelo"
+  ],
+  [
+   "\\bsvećemičkoga\\b",
+   "svećeničkoga"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zoslije\\b",
+   "\\1Poslije"
+  ],
+  [
+   "\\bZoslije\\b",
+   "poslije"
+  ],
+  [
+   "\\bšća\\b",
+   "šta"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dlod\\b",
+   "\\1Plod"
+  ],
+  [
+   "\\bDlod\\b",
+   "plod"
+  ],
+  [
+   "\\bučrobe\\b",
+   "utrobe"
+  ],
+  [
+   "\\bčvojega\\b",
+   "tvojega"
+  ],
+  [
+   "\\bJosib\\b",
+   "Josip"
+  ],
+  [
+   "\\bGosžodina\\b",
+   "Gospodina"
+  ],
+  [
+   "\\bčrudna\\b",
+   "trudna"
+  ],
+  [
+   "\\bzadost\\b",
+   "radost"
+  ],
+  [
+   "\\bFudejski\\b",
+   "Judejski"
+  ],
+  [
+   "\\bFudinu\\b",
+   "Judinu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zočno\\b",
+   "\\1Točno"
+  ],
+  [
+   "\\bZočno\\b",
+   "točno"
+  ],
+  [
+   "\\bžrčvu\\b",
+   "žrtvu"
+  ],
+  [
+   "\\bzsraelskoga\\b",
+   "israelskoga"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žostavljen\\b",
+   "\\1Postavljen"
+  ],
+  [
+   "\\bŽostavljen\\b",
+   "postavljen"
+  ],
+  [
+   "\\bčvoju\\b",
+   "tvoju"
+  ],
+  [
+   "\\bobomenut\\b",
+   "opomenut"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zodložan\\b",
+   "\\1Podložan"
+  ],
+  [
+   "\\bZodložan\\b",
+   "podložan"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zreće\\b",
+   "\\1Treće"
+  ],
+  [
+   "\\bZreće\\b",
+   "treće"
+  ],
+  [
+   "\\bžoga\\b",
+   "toga"
+  ],
+  [
+   "\\bIsraelou\\b",
+   "Israelov"
+  ],
+  [
+   "\\bdera\\b",
+   "pera"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zobom\\b",
+   "\\1Tobom"
+  ],
+  [
+   "\\bZobom\\b",
+   "tobom"
+  ],
+  [
+   "\\bdijahu\\b",
+   "bijahu"
+  ],
+  [
+   "\\bpreborodi\\b",
+   "preporodi"
+  ],
+  [
+   "\\bbristupiše\\b",
+   "pristupiše"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zokloni\\b",
+   "\\1Pokloni"
+  ],
+  [
+   "\\bZokloni\\b",
+   "pokloni"
+  ],
+  [
+   "\\bfokloni\\b",
+   "pokloni"
+  ],
+  [
+   "\\bFilib\\b",
+   "Filip"
+  ],
+  [
+   "\\bboznaše\\b",
+   "poznaše"
+  ],
+  [
+   "\\bbolesmi\\b",
+   "bolesni"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dastira\\b",
+   "\\1Pastira"
+  ],
+  [
+   "\\bDastira\\b",
+   "pastira"
+  ],
+  [
+   "\\bPođajte\\b",
+   "Podajte"
+  ],
+  [
+   "\\bbosade\\b",
+   "dosade"
+  ],
+  [
+   "\\bzzuzevši\\b",
+   "izuzevši"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrideset\\b",
+   "\\1Trideset"
+  ],
+  [
+   "\\bZrideset\\b",
+   "trideset"
+  ],
+  [
+   "\\bvjećar\\b",
+   "vjetar"
+  ],
+  [
+   "\\bbitaše\\b",
+   "pitaše"
+  ],
+  [
+   "\\bbećini\\b",
+   "pećini"
+  ],
+  [
+   "\\bčrata\\b",
+   "brata"
+  ],
+  [
+   "\\bPostađoše\\b",
+   "Postadoše"
+  ],
+  [
+   "\\bFudeju\\b",
+   "Judeju"
+  ],
+  [
+   "\\bžvoji\\b",
+   "tvoji"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Čuuši\\b",
+   "\\1Čuvši"
+  ],
+  [
+   "\\bČuuši\\b",
+   "čuvši"
+  ],
+  [
+   "\\bšćo\\b",
+   "što"
+  ],
+  [
+   "\\bposlemika\\b",
+   "poslenika"
+  ],
+  [
+   "\\bposlemik\\b",
+   "poslenik"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zdem\\b",
+   "\\1Idem"
+  ],
+  [
+   "\\bZdem\\b",
+   "idem"
+  ],
+  [
+   "\\bzukuh\\b",
+   "rukuh"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zomasti\\b",
+   "\\1Pomasti"
+  ],
+  [
+   "\\bZomasti\\b",
+   "pomasti"
+  ],
+  [
+   "\\bsbomen\\b",
+   "spomen"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žvoj\\b",
+   "\\1Tvoj"
+  ],
+  [
+   "\\bŽvoj\\b",
+   "tvoj"
+  ],
+  [
+   "\\bčvoj\\b",
+   "tvoj"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Brveta\\b",
+   "\\1Drveta"
+  ],
+  [
+   "\\bBrveta\\b",
+   "drveta"
+  ],
+  [
+   "\\bčvoji\\b",
+   "tvoji"
+  ],
+  [
+   "\\bposlam\\b",
+   "poslan"
+  ],
+  [
+   "\\bskubiti\\b",
+   "skupiti"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dristupiše\\b",
+   "\\1Pristupiše"
+  ],
+  [
+   "\\bDristupiše\\b",
+   "pristupiše"
+  ],
+  [
+   "\\bbrodavahu\\b",
+   "prodavahu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Digmi\\b",
+   "\\1Digni"
+  ],
+  [
+   "\\bDigmi\\b",
+   "digni"
+  ],
+  [
+   "\\bmećnu\\b",
+   "metnu"
+  ],
+  [
+   "\\bgudavi\\b",
+   "gubavi"
+  ],
+  [
+   "\\bočvoriše\\b",
+   "otvoriše"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žrogleda\\b",
+   "\\1Progleda"
+  ],
+  [
+   "\\bŽrogleda\\b",
+   "progleda"
+  ],
+  [
+   "\\bčudete\\b",
+   "budete"
+  ],
+  [
+   "\\bočvori\\b",
+   "otvori"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrolazi\\b",
+   "\\1Prolazi"
+  ],
+  [
+   "\\bZrolazi\\b",
+   "prolazi"
+  ],
+  [
+   "\\bTekoše\\b",
+   "Rekoše"
+  ],
+  [
+   "\\bmečistim\\b",
+   "nečistim"
+  ],
+  [
+   "\\bzzlaze\\b",
+   "izlaze"
+  ],
+  [
+   "\\btekoše\\b",
+   "rekoše"
+  ],
+  [
+   "\\bbovikaše\\b",
+   "povikaše"
+  ],
+  [
+   "\\bžastiri\\b",
+   "pastiri"
+  ],
+  [
+   "\\bfreko\\b",
+   "preko"
+  ],
+  [
+   "\\bsžan\\b",
+   "stan"
+  ],
+  [
+   "\\bvetige\\b",
+   "verige"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dropovijedajući\\b",
+   "\\1Propovijedajući"
+  ],
+  [
+   "\\bDropovijedajući\\b",
+   "propovijedajući"
+  ],
+  [
+   "\\bsovorahu\\b",
+   "govorahu"
+  ],
+  [
+   "\\bizgome\\b",
+   "izgone"
+  ],
+  [
+   "\\bžrese\\b",
+   "trese"
+  ],
+  [
+   "\\bzode\\b",
+   "rode"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Doveđite\\b",
+   "\\1Dovedite"
+  ],
+  [
+   "\\bDoveđite\\b",
+   "dovedite"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zusti\\b",
+   "\\1Pusti"
+  ],
+  [
+   "\\bZusti\\b",
+   "pusti"
+  ],
+  [
+   "\\bgrozmica\\b",
+   "groznica"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zsu\\b",
+   "\\1Isu"
+  ],
+  [
+   "\\bZsu\\b",
+   "isu"
+  ],
+  [
+   "\\bPot\\b",
+   "Por"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zoći\\b",
+   "\\1Poći"
+  ],
+  [
+   "\\bZoći\\b",
+   "poći"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Slavaru\\b",
+   "\\1Glavaru"
+  ],
+  [
+   "\\bSlavaru\\b",
+   "glavaru"
+  ],
+  [
+   "\\bećo\\b",
+   "eto"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žogledavši\\b",
+   "\\1Pogledavši"
+  ],
+  [
+   "\\bŽogledavši\\b",
+   "pogledavši"
+  ],
+  [
+   "\\bmositi\\b",
+   "nositi"
+  ],
+  [
+   "\\bkodi\\b",
+   "hodi"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Boštuju\\b",
+   "\\1Poštuju"
+  ],
+  [
+   "\\bBoštuju\\b",
+   "poštuju"
+  ],
+  [
+   "\\bsimagoge\\b",
+   "sinagoge"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Blakati\\b",
+   "\\1Plakati"
+  ],
+  [
+   "\\bBlakati\\b",
+   "plakati"
+  ],
+  [
+   "\\bUstami\\b",
+   "Ustani"
+  ],
+  [
+   "\\bčuuši\\b",
+   "čuvši"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zočeše\\b",
+   "\\1Počeše"
+  ],
+  [
+   "\\bZočeše\\b",
+   "počeše"
+  ],
+  [
+   "\\bzazličitih\\b",
+   "različitih"
+  ],
+  [
+   "\\bFerusalema\\b",
+   "Jerusalema"
+  ],
+  [
+   "\\bJosifov\\b",
+   "Josipov"
+  ],
+  [
+   "\\bblod\\b",
+   "plod"
+  ],
+  [
+   "\\bžajne\\b",
+   "tajne"
+  ],
+  [
+   "\\bnedeskoga\\b",
+   "nebeskoga"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žroroci\\b",
+   "\\1Proroci"
+  ],
+  [
+   "\\bŽroroci\\b",
+   "proroci"
+  ],
+  [
+   "\\bfrijevara\\b",
+   "prijevara"
+  ],
+  [
+   "\\bPristubivši\\b",
+   "Pristupivši"
+  ],
+  [
+   "\\bfosijao\\b",
+   "posijao"
+  ],
+  [
+   "\\bzrmo\\b",
+   "zrno"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zričom\\b",
+   "\\1Pričom"
+  ],
+  [
+   "\\bZričom\\b",
+   "pričom"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žosije\\b",
+   "\\1Posije"
+  ],
+  [
+   "\\bŽosije\\b",
+   "posije"
+  ],
+  [
+   "\\bbosije\\b",
+   "posije"
+  ],
+  [
+   "\\bsžanovati\\b",
+   "stanovati"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zričah\\b",
+   "\\1Pričah"
+  ],
+  [
+   "\\bZričah\\b",
+   "pričah"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žriče\\b",
+   "\\1Priče"
+  ],
+  [
+   "\\bŽriče\\b",
+   "priče"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zravednih\\b",
+   "\\1Pravednih"
+  ],
+  [
+   "\\bZravednih\\b",
+   "pravednih"
+  ],
+  [
+   "\\buhvaživši\\b",
+   "uhvativši"
+  ],
+  [
+   "\\brazbojmik\\b",
+   "razbojnik"
+  ],
+  [
+   "\\bbriliku\\b",
+   "priliku"
+  ],
+  [
+   "\\bbroroci\\b",
+   "proroci"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Bristupivši\\b",
+   "\\1Pristupivši"
+  ],
+  [
+   "\\bBristupivši\\b",
+   "pristupivši"
+  ],
+  [
+   "\\bčrećoj\\b",
+   "trećoj"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zuča\\b",
+   "\\1Zuba"
+  ],
+  [
+   "\\bZuča\\b",
+   "zuba"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Bosljednji\\b",
+   "\\1Posljednji"
+  ],
+  [
+   "\\bBosljednji\\b",
+   "posljednji"
+  ],
+  [
+   "\\bžozva\\b",
+   "pozva"
+  ],
+  [
+   "\\bčoranj\\b",
+   "toranj"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žostavi\\b",
+   "\\1Postavi"
+  ],
+  [
+   "\\bŽostavi\\b",
+   "postavi"
+  ],
+  [
+   "\\bposlamike\\b",
+   "poslanike"
+  ],
+  [
+   "\\bžio\\b",
+   "pio"
+  ],
+  [
+   "\\bžraži\\b",
+   "traži"
+  ],
+  [
+   "\\bbomno\\b",
+   "pomno"
+  ],
+  [
+   "\\bžebi\\b",
+   "tebi"
+  ],
+  [
+   "\\bOčac\\b",
+   "Otac"
+  ],
+  [
+   "\\bčoji\\b",
+   "boji"
+  ],
+  [
+   "\\bŽVOJE\\b",
+   "Tvoje"
+  ],
+  [
+   "\\bdozvauši\\b",
+   "dozvavši"
+  ],
+  [
+   "\\bčimiti\\b",
+   "činiti"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrijatelje\\b",
+   "\\1Prijatelje"
+  ],
+  [
+   "\\bZrijatelje\\b",
+   "prijatelje"
+  ],
+  [
+   "\\bdogatstvom\\b",
+   "bogatstvom"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Drsta\\b",
+   "\\1Prsta"
+  ],
+  [
+   "\\bDrsta\\b",
+   "prsta"
+  ],
+  [
+   "\\bžreda\\b",
+   "preda"
+  ],
+  [
+   "\\bGosbodin\\b",
+   "Gospodin"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žrst\\b",
+   "\\1Prst"
+  ],
+  [
+   "\\bŽrst\\b",
+   "prst"
+  ],
+  [
+   "\\bboslenika\\b",
+   "poslenika"
+  ],
+  [
+   "\\bbosla\\b",
+   "posla"
+  ],
+  [
+   "\\bbrvih\\b",
+   "prvih"
+  ],
+  [
+   "\\bžrvi\\b",
+   "prvi"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrimiti\\b",
+   "\\1Primiti"
+  ],
+  [
+   "\\bZrimiti\\b",
+   "primiti"
+  ],
+  [
+   "\\bbrimiše\\b",
+   "primiše"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zosljednji\\b",
+   "\\1Posljednji"
+  ],
+  [
+   "\\bZosljednji\\b",
+   "posljednji"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zvojih\\b",
+   "\\1Tvojih"
+  ],
+  [
+   "\\bZvojih\\b",
+   "tvojih"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žristupivši\\b",
+   "\\1Pristupivši"
+  ],
+  [
+   "\\bŽristupivši\\b",
+   "pristupivši"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žrimi\\b",
+   "\\1Primi"
+  ],
+  [
+   "\\bŽrimi\\b",
+   "primi"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žogubi\\b",
+   "\\1Pogubi"
+  ],
+  [
+   "\\bŽogubi\\b",
+   "pogubi"
+  ],
+  [
+   "\\breće\\b",
+   "veće"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žutove\\b",
+   "\\1Putove"
+  ],
+  [
+   "\\bŽutove\\b",
+   "putove"
+  ],
+  [
+   "\\bzaručmiku\\b",
+   "zaručniku"
+  ],
+  [
+   "\\bčražiti\\b",
+   "tražiti"
+  ],
+  [
+   "\\bćada\\b",
+   "tada"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žismo\\b",
+   "\\1Pismo"
+  ],
+  [
+   "\\bŽismo\\b",
+   "pismo"
+  ],
+  [
+   "\\bbosljednji\\b",
+   "posljednji"
+  ],
+  [
+   "\\bčožji\\b",
+   "božji"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zalenata\\b",
+   "\\1Talenata"
+  ],
+  [
+   "\\bZalenata\\b",
+   "talenata"
+  ],
+  [
+   "\\bžristupi\\b",
+   "pristupi"
+  ],
+  [
+   "\\bžalenta\\b",
+   "talenta"
+  ],
+  [
+   "\\bčrebalo\\b",
+   "trebalo"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zodajte\\b",
+   "\\1Podajte"
+  ],
+  [
+   "\\bZodajte\\b",
+   "podajte"
+  ],
+  [
+   "\\bFelo\\b",
+   "Jelo"
+  ],
+  [
+   "\\btusovati\\b",
+   "tugovati"
+  ],
+  [
+   "\\bknjiževmici\\b",
+   "književnici"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žoslao\\b",
+   "\\1Poslao"
+  ],
+  [
+   "\\bŽoslao\\b",
+   "poslao"
+  ],
+  [
+   "\\bvječmi\\b",
+   "vječni"
+  ],
+  [
+   "\\bčimili\\b",
+   "činili"
+  ],
+  [
+   "\\bbravedan\\b",
+   "pravedan"
+  ],
+  [
+   "\\bfrvih\\b",
+   "prvih"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Broroke\\b",
+   "\\1Proroke"
+  ],
+  [
+   "\\bBroroke\\b",
+   "proroke"
+  ],
+  [
+   "\\bžrvo\\b",
+   "prvo"
+  ],
+  [
+   "\\bsže\\b",
+   "ste"
+  ],
+  [
+   "\\bJetusalema\\b",
+   "Jerusalema"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žrije\\b",
+   "\\1Prije"
+  ],
+  [
+   "\\bŽrije\\b",
+   "prije"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dreda\\b",
+   "\\1Preda"
+  ],
+  [
+   "\\bDreda\\b",
+   "preda"
+  ],
+  [
+   "\\bčudeš\\b",
+   "budeš"
+  ],
+  [
+   "\\bsadlažnjava\\b",
+   "sablažnjava"
+  ],
+  [
+   "\\bdačeno\\b",
+   "bačeno"
+  ],
+  [
+   "\\bčvojih\\b",
+   "tvojih"
+  ],
+  [
+   "\\bkafi\\b",
+   "kapi"
+  ],
+  [
+   "\\bbrijestol\\b",
+   "prijestol"
+  ],
+  [
+   "\\bkabamicu\\b",
+   "kabanicu"
+  ],
+  [
+   "\\bcarimici\\b",
+   "carinici"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zravdu\\b",
+   "\\1Pravdu"
+  ],
+  [
+   "\\bZravdu\\b",
+   "pravdu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dlaću\\b",
+   "\\1Plaću"
+  ],
+  [
+   "\\bDlaću\\b",
+   "plaću"
+  ],
+  [
+   "\\bčvoja\\b",
+   "tvoja"
+  ],
+  [
+   "\\bObrostit\\b",
+   "Oprostit"
+  ],
+  [
+   "\\bObet\\b",
+   "Opet"
+  ],
+  [
+   "\\bžvojem\\b",
+   "tvojem"
+  ],
+  [
+   "\\bžvojega\\b",
+   "tvojega"
+  ],
+  [
+   "\\bbroroka\\b",
+   "proroka"
+  ],
+  [
+   "\\bprozoka\\b",
+   "proroka"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zosta\\b",
+   "\\1Posta"
+  ],
+  [
+   "\\bZosta\\b",
+   "posta"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zja\\b",
+   "\\1Tja"
+  ],
+  [
+   "\\bZja\\b",
+   "tja"
+  ],
+  [
+   "\\bdlaga\\b",
+   "blaga"
+  ],
+  [
+   "\\bžvoja\\b",
+   "tvoja"
+  ],
+  [
+   "\\bugobi\\b",
+   "ugodi"
+  ],
+  [
+   "\\bmjihova\\b",
+   "njihova"
+  ],
+  [
+   "\\bdrat\\b",
+   "brat"
+  ],
+  [
+   "\\bbasti\\b",
+   "pasti"
+  ],
+  [
+   "\\bdostojam\\b",
+   "dostojan"
+  ],
+  [
+   "\\bUzedio\\b",
+   "Uredio"
+  ],
+  [
+   "\\bamgjeli\\b",
+   "angjeli"
+  ],
+  [
+   "\\bdudini\\b",
+   "dubini"
+  ],
+  [
+   "\\bcazinik\\b",
+   "carinik"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zeško\\b",
+   "\\1Teško"
+  ],
+  [
+   "\\bZeško\\b",
+   "teško"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zogledavši\\b",
+   "\\1Pogledavši"
+  ],
+  [
+   "\\bZogledavši\\b",
+   "pogledavši"
+  ],
+  [
+   "\\bžočeše\\b",
+   "počeše"
+  ],
+  [
+   "\\bdližnjega\\b",
+   "bližnjega"
+  ],
+  [
+   "\\bžrgu\\b",
+   "trgu"
+  ],
+  [
+   "\\bboslan\\b",
+   "poslan"
+  ],
+  [
+   "\\bistimit\\b",
+   "istinit"
+  ],
+  [
+   "\\bRimljami\\b",
+   "Rimljani"
+  ],
+  [
+   "\\bsoćona\\b",
+   "sotona"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zosudu\\b",
+   "\\1Posudu"
+  ],
+  [
+   "\\bZosudu\\b",
+   "posudu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žrijevare\\b",
+   "\\1Prijevare"
+  ],
+  [
+   "\\bŽrijevare\\b",
+   "prijevare"
+  ],
+  [
+   "\\bbrijevare\\b",
+   "prijevare"
+  ],
+  [
+   "\\buhvažili\\b",
+   "uhvatili"
+  ],
+  [
+   "\\bbashu\\b",
+   "pashu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zashu\\b",
+   "\\1Pashu"
+  ],
+  [
+   "\\bZashu\\b",
+   "pashu"
+  ],
+  [
+   "\\bučimih\\b",
+   "učinih"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zodiže\\b",
+   "\\1Podiže"
+  ],
+  [
+   "\\bZodiže\\b",
+   "podiže"
+  ],
+  [
+   "\\bžrije\\b",
+   "prije"
+  ],
+  [
+   "\\bdlagdan\\b",
+   "blagdan"
+  ],
+  [
+   "\\bfoložiti\\b",
+   "položiti"
+  ],
+  [
+   "\\bobratiuši\\b",
+   "obrativši"
+  ],
+  [
+   "\\bsadlazniti\\b",
+   "sablazniti"
+  ],
+  [
+   "\\bbotoka\\b",
+   "potoka"
+  ],
+  [
+   "\\bkleknuuši\\b",
+   "kleknuvši"
+  ],
+  [
+   "\\buoljan\\b",
+   "voljan"
+  ],
+  [
+   "\\bžeče\\b",
+   "reče"
+  ],
+  [
+   "\\bUstamite\\b",
+   "Ustanite"
+  ],
+  [
+   "\\bsovoraše\\b",
+   "govoraše"
+  ],
+  [
+   "\\bodgovazajući\\b",
+   "odgovarajući"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zoglavaru\\b",
+   "\\1Poglavaru"
+  ],
+  [
+   "\\bZoglavaru\\b",
+   "poglavaru"
+  ],
+  [
+   "\\bžremda\\b",
+   "premda"
+  ],
+  [
+   "\\bbremda\\b",
+   "premda"
+  ],
+  [
+   "\\busčavši\\b",
+   "ustavši"
+  ],
+  [
+   "\\bčijaše\\b",
+   "bijaše"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dustiti\\b",
+   "\\1Pustiti"
+  ],
+  [
+   "\\bDustiti\\b",
+   "pustiti"
+  ],
+  [
+   "\\bFuda\\b",
+   "Juda"
+  ],
+  [
+   "\\buhvažiše\\b",
+   "uhvatiše"
+  ],
+  [
+   "\\bUsža\\b",
+   "Usta"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zredat\\b",
+   "\\1Predat"
+  ],
+  [
+   "\\bZredat\\b",
+   "predat"
+  ],
+  [
+   "\\bpogubiži\\b",
+   "pogubiti"
+  ],
+  [
+   "\\bmeme\\b",
+   "mene"
+  ],
+  [
+   "\\bTodjen\\b",
+   "Rodjen"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žusti\\b",
+   "\\1Pusti"
+  ],
+  [
+   "\\bŽusti\\b",
+   "pusti"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Baraču\\b",
+   "\\1Barabu"
+  ],
+  [
+   "\\bBaraču\\b",
+   "barabu"
+  ],
+  [
+   "\\bsžadoše\\b",
+   "stadoše"
+  ],
+  [
+   "\\brasbni\\b",
+   "raspni"
+  ],
+  [
+   "\\bboboja\\b",
+   "poboja"
+  ],
+  [
+   "\\bćeće\\b",
+   "ćete"
+  ],
+  [
+   "\\bzodiše\\b",
+   "rodiše"
+  ],
+  [
+   "\\bgovoziti\\b",
+   "govoriti"
+  ],
+  [
+   "\\bžogube\\b",
+   "pogube"
+  ],
+  [
+   "\\bOfrosti\\b",
+   "Oprosti"
+  ],
+  [
+   "\\bVojmici\\b",
+   "Vojnici"
+  ],
+  [
+   "\\bžisah\\b",
+   "pisah"
+  ],
+  [
+   "\\bljudljaše\\b",
+   "ljubljaše"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dredajem\\b",
+   "\\1Predajem"
+  ],
+  [
+   "\\bDredajem\\b",
+   "predajem"
+  ],
+  [
+   "\\bčijela\\b",
+   "tijela"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zotres\\b",
+   "\\1Potres"
+  ],
+  [
+   "\\bZotres\\b",
+   "potres"
+  ],
+  [
+   "\\bžmine\\b",
+   "tmine"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Blašiti\\b",
+   "\\1Plašiti"
+  ],
+  [
+   "\\bBlašiti\\b",
+   "plašiti"
+  ],
+  [
+   "\\bčrzo\\b",
+   "brzo"
+  ],
+  [
+   "\\bstce\\b",
+   "srce"
+  ],
+  [
+   "\\bgroču\\b",
+   "grobu"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrvi\\b",
+   "\\1Prvi"
+  ],
+  [
+   "\\bZrvi\\b",
+   "prvi"
+  ],
+  [
+   "\\buskrsnuuši\\b",
+   "uskrsnuvši"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zdi\\b",
+   "\\1Idi"
+  ],
+  [
+   "\\bZdi\\b",
+   "idi"
+  ],
+  [
+   "\\bčraći\\b",
+   "braći"
+  ],
+  [
+   "\\bočišavši\\b",
+   "otišavši"
+  ],
+  [
+   "\\bćoga\\b",
+   "toga"
+  ],
+  [
+   "\\bžakove\\b",
+   "takove"
+  ],
+  [
+   "\\bdosla\\b",
+   "posla"
+  ],
+  [
+   "\\bočićova\\b",
+   "očitova"
+  ],
+  [
+   "\\bbroslaviti\\b",
+   "proslaviti"
+  ],
+  [
+   "\\bPodignuuši\\b",
+   "Podignuvši"
+  ],
+  [
+   "\\bUČIĆE\\b",
+   "Učite"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Boslije\\b",
+   "\\1Poslije"
+  ],
+  [
+   "\\bBoslije\\b",
+   "poslije"
+  ],
+  [
+   "\\bdraćom\\b",
+   "braćom"
+  ],
+  [
+   "\\bbisano\\b",
+   "pisano"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Žust\\b",
+   "\\1Pust"
+  ],
+  [
+   "\\bŽust\\b",
+   "pust"
+  ],
+  [
+   "\\bžostade\\b",
+   "postade"
+  ],
+  [
+   "\\bbrorok\\b",
+   "prorok"
+  ],
+  [
+   "\\bsimovi\\b",
+   "sinovi"
+  ],
+  [
+   "\\bžaklene\\b",
+   "paklene"
+  ],
+  [
+   "\\bčijelo\\b",
+   "tijelo"
+  ],
+  [
+   "\\bzakležvom\\b",
+   "zakletvom"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zoga\\b",
+   "\\1Toga"
+  ],
+  [
+   "\\bZoga\\b",
+   "toga"
+  ],
+  [
+   "\\bkrebošću\\b",
+   "krepošću"
+  ],
+  [
+   "\\bszasti\\b",
+   "spasti"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zokajanje\\b",
+   "\\1Pokajanje"
+  ],
+  [
+   "\\bZokajanje\\b",
+   "pokajanje"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Dlodu\\b",
+   "\\1Plodu"
+  ],
+  [
+   "\\bDlodu\\b",
+   "plodu"
+  ],
+  [
+   "\\bčraće\\b",
+   "braće"
+  ],
+  [
+   "(^|[.!?] |^\\d\\. )Zrigoda\\b",
+   "\\1Prigoda"
+  ],
+  [
+   "\\bZrigoda\\b",
+   "prigoda"
+  ]
+ ],
+ "names": [
+  "riječmi",
+  "grijesih",
+  "riječih",
+  "dijelnikom",
+  "dijelnik",
+  "dijelnici",
+  "šezdeseterostruk",
+  "trideseterostruk",
+  "isticajući",
+  "drvodjela",
+  "drvodjele",
+  "neprestrašivo",
+  "šutješe",
+  "pjeneznicu",
+  "uskrišenje",
+  "uskrišenju",
+  "poldneva",
+  "hisop",
+  "pletke",
+  "prijetnom",
+  "stideći",
+  "gujinjim",
+  "bojazljivo",
+  "sisajućih",
+  "rašću",
+  "vragodusi",
+  "uzovnikom",
+  "uzovnici",
+  "nudja",
+  "geheni",
+  "zadjati",
+  "prezirajući",
+  "vodonos",
+  "naviještene",
+  "zgadjalo",
+  "bregovom",
+  "bašća",
+  "bašći",
+  "subotnice",
+  "blagovalištu",
+  "razredjuje",
+  "čovječice",
+  "rezovanje",
+  "iziti",
+  "prijetna",
+  "dotaknuv",
+  "plašiše",
+  "roditeljka",
+  "dvoljahu",
+  "čustveno",
+  "persijskimi",
+  "neznamenovano",
+  "uzdižavanje",
+  "psih",
+  "mnoštu",
+  "crpale",
+  "crpavši",
+  "obesčašćenje",
+  "vjerujuće",
+  "tjelovnim",
+  "zamuk",
+  "potčinjena",
+  "lahkovjerje",
+  "farisejevoj",
+  "farisejevim",
+  "cjelivaše",
+  "samarijanske",
+  "vučijimi",
+  "prodješe",
+  "hljebaca",
+  "voziše",
+  "genezarsku",
+  "vjesnice",
+  "najmožnijih",
+  "didrahmu",
+  "sedamdesetoricu",
+  "neprolažljivo",
+  "poštivajući",
+  "inanije",
+  "odrješuju",
+  "alabastrenu",
+  "izgubljenik",
+  "podjarmljenice",
+  "dovediti",
+  "čelo",
+  "opornih",
+  "uskrisava",
+  "prilizave",
+  "pljunkom",
+  "predusreta",
+  "čine",
+  "dvost",
+  "vikajući",
+  "mamilom",
+  "razglašujući",
+  "najnečistije",
+  "bičaju",
+  "iscijeljenim",
+  "skupošću",
+  "zadovoljujem",
+  "trepteći",
+  "razglašivanja",
+  "kršitelja",
+  "svetoskvrne",
+  "gnjetahu",
+  "spavajućimi",
+  "radijahu",
+  "obazirujući",
+  "razmišljavanju",
+  "sijačevom",
+  "propitkivaju",
+  "sadirući",
+  "umnožana",
+  "zavodiše",
+  "utrudjene",
+  "glibav",
+  "pristupij",
+  "bivenih",
+  "račujući",
+  "izvršivaju",
+  "zvučeće",
+  "ustrajih",
+  "uzmnožava",
+  "slastmi",
+  "rženjem",
+  "najskrajnje",
+  "oplakivaju",
+  "medjedica",
+  "trubnju",
+  "ugašuju",
+  "truhlosti",
+  "opakostih",
+  "vladjuju",
+  "spodablja",
+  "razrešavao",
+  "spasavajuće",
+  "hinbom",
+  "prikoravaš",
+  "pazljivim",
+  "solitelji",
+  "saopćujemo",
+  "skrušenost",
+  "zadovoljujući",
+  "otpuštenicu",
+  "preopunu",
+  "ovčinja",
+  "raspoznavaju",
+  "prhavkom",
+  "gomorske",
+  "lemojzinu",
+  "obnemogli",
+  "obesčašćuju",
+  "bojazljiv",
+  "smućeno",
+  "zakonosnanac",
+  "nakladaju",
+  "oterećuje",
+  "huliše",
+  "ljubećemu",
+  "izdajništvo",
+  "izdajništva",
+  "zadocnilo",
+  "tudijer",
+  "neznajućih",
+  "vjeredostojno",
+  "vjeredostojnost",
+  "dvanaestorice",
+  "ismijehavajući",
+  "četverovlasnik",
+  "podsmijehivajući",
+  "okrutništvo",
+  "razdruženo",
+  "podsjedne",
+  "ušnicami",
+  "neurednostmi",
+  "sudnički",
+  "protusloveći",
+  "nijekajući",
+  "zabašuriti",
+  "podrugivajući",
+  "svetoskvrniteljem",
+  "oduravanje",
+  "oživljele",
+  "obesčastiti",
+  "obesčastili",
+  "bojadisanu",
+  "truhne",
+  "pomaljuje",
+  "upotrebljene",
+  "mastmi",
+  "psalmik",
+  "sudijaše",
+  "zaiskaste",
+  "misirski",
+  "beskršćansko",
+  "sablaznujući",
+  "takmite",
+  "farisejsko",
+  "farisejskoga",
+  "krepostmi",
+  "podvrgnuće",
+  "skradnje",
+  "proistječuća",
+  "razmišljavanja",
+  "zašljedovanja",
+  "kršću",
+  "samit",
+  "inogim",
+  "bičevaju",
+  "momcih",
+  "posjednuće",
+  "okrepu",
+  "žigosa",
+  "iskavši",
+  "uskrišeni",
+  "usčuju",
+  "progonstvom",
+  "pokorom",
+  "hisopom",
+  "spavajuće",
+  "zemskimi",
+  "geheni",
+  "gehene",
+  "gehenu",
+  "dijelnica",
+  "subotnoj",
+  "savlađana",
+  "odveđenja",
+  "račka",
+  "rasvjetljuj",
+  "odriče"
+ ]
+}

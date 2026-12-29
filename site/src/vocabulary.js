@@ -53,6 +53,7 @@ const HR_STOP = new Set(("i a u o s sa na za od do iz po ne ni li se si sam smo 
   "moju mojih svoj svoja svoje svojim svoju svojeg tvoj tvoja nas nasa kako sto sta zasto kad kada gdje koji koja koje tko da ili ali jer ako dok vec jos samo sve svi sav sva mogu moze mogla mogao moram mora trebam treba zelim zelis hocu necu " +
   "imam imas onome onima onoga  ima nemam nema osjecam osjecati osjecaj reci rekli kazu kaze pred kroz prema nakon prije bez uz protiv tijekom vise previse jako puno malo ovo to taj ta tu ovaj ova ono onaj sta nista nesto netko nekoga nekome covjek ljudi ljude ljudima mi").split(" "));
 
+const HR_ONLY = new Set("da li je sam se su mi ne za kako zasto sto kada kad gdje tko koji koja koje moj moja moje moze mogu mogao smijem trebam treba trebao imam nemam ima nema biti bio bila smo jesam jesi nisam nije nego ili ako vise uvijek nikad sve svoj svoje svoga nam vam mu joj ih od do pri kod bez prema zbog bitno dobro lose".split(" "));
 const plain = (s) => s.replace(/[đĐ]/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 function croatian(q) {
@@ -69,6 +70,7 @@ function croatian(q) {
 export function isCroatian(q, hint = false) {
   if (/[čćšžđ]/i.test(q)) return true;
   const c = croatian(q), en = (q.toLowerCase().match(/[a-z]+/g) || []).filter((w) => isStop(w) && !["i", "a", "me", "do", "on", "to", "o", "so", "bi"].includes(w)).length;
+  if (en === 0 && c.ws.filter((w) => HR_ONLY.has(w)).length > (hint ? 0 : 1)) return true;
   return c.known > 0 && (hint || c.stop > 0) && en === 0 && (c.stop + c.known) / c.ws.length > 0.6 && !c.ws.some((w) => MODERN.has(w));
 }
 
@@ -80,6 +82,6 @@ export function expand(q, hint = false) {
   add(text, 1);
   const extra = [];
   for (const w of new Set(rawWords(text))) { const m = MODERN.get(w); if (m) { add(m, 0.45); extra.push(m); } }
-  return { weights, text, extra: extra.join(" "), hr, sure };
+  return { weights, text, extra: extra.join(" "), foreign: hr, sure };
 }
 export { stem };

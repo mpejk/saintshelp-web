@@ -2,21 +2,26 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT } from "./passages.mjs";
+import { edition } from "./editions.mjs";
 import { library, passageText } from "./library.mjs";
-import { buildPostings } from "./postings.mjs";
+import { buildPostings, letters } from "./postings.mjs";
 import { Search } from "./src/search.js";
 import { Embedder } from "./src/embedder.js";
+import { situations, keys, answers } from "./situations.mjs";
 import { topics, crisis } from "./src/topics.js";
 
-const buf = (f) => { const b = fs.readFileSync(path.join(ROOT, "data", f)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); };
-export function engine() {
-  const { books, total } = library(), texts = books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText)));
-  const shards = buildPostings(texts), info = JSON.parse(fs.readFileSync(path.join(ROOT, "data/search.json"), "utf8"));
-  const e = new Search({ ...info, total, books: books.map((b) => ({ slug: b.slug, author: b.author, title: b.title, shelf: b.shelf, o: b.o, c: b.count })) },
+export function engine(lang = edition().lang) {
+  const E = edition(lang), buf = (f) => { const b = fs.readFileSync(path.join(ROOT, E.data, f)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); };
+  const { books, total } = library(lang), texts = books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText)));
+  const shards = buildPostings(texts, lang), info = JSON.parse(fs.readFileSync(path.join(ROOT, E.data, "search.json"), "utf8"));
+  const e = new Search({ lang, ...info, total, books: books.map((b) => ({ slug: b.slug, author: b.author, title: b.title, shelf: b.shelf, o: b.o, c: b.count })) },
     async (p) => { const s = shards[+p.match(/\d+/)[0]]; return s.buffer.slice(s.byteOffset, s.byteOffset + s.length); });
   e.setVectors(buf("vectors.bin")); e.setPrior(buf("prior.bin"));
-  const m = new Embedder(buf("model.bin"), fs.readFileSync(path.join(ROOT, "data/vocab.txt"), "utf8"));
-  const themes = JSON.parse(fs.readFileSync(path.join(ROOT, "site/themes.json"), "utf8")).groups.flatMap((g) => g.themes), at = Object.fromEntries(books.map((b) => [b.slug, b.o]));
+  if (lang === "hr") e.setLetters(Buffer.from(letters(texts)));
+  const m = new Embedder(buf("model.bin"), fs.readFileSync(path.join(ROOT, E.data, "vocab.txt"), "utf8"), info);
+  { const list = situations(lang), picks = answers(lang), at = new Map(books.map((b) => [b.slug, b.o])); for (const x of list) x.p = (picks[x.id] || []).map(([s, n]) => at.get(s) + n); if (keys(list).join() !== JSON.parse(fs.readFileSync(path.join(ROOT, E.data, "situations.json"), "utf8")).keys.join()) throw new Error(`Run EDITION=${lang} node site/situations.mjs`); e.setSituations(buf("situations.bin"), list); }
+  const themes = JSON.parse(fs.readFileSync(path.join(ROOT, E.themes), "utf8")).groups.flatMap((g) => g.themes), at = Object.fromEntries(books.map((b) => [b.slug, b.o]));
+  e.meta.themes = Object.fromEntries(themes.map((t) => [t.id, { p: t.passages.map(([s, n]) => at[s] + n) }]));
   const first = (q) => topics(q).flatMap((id) => themes.find((t) => t.id === id).passages.map(([s, n]) => at[s] + n));
   return { crisis, topics, search: (q, o = {}) => e.search(q, { embed: (t) => m.embed(t), first: first(q), ...o }), raw: e, model: m, texts, books, bookOf: (id) => books.findLast((b) => b.o <= id) };
 }

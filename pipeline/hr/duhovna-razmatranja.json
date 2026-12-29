@@ -1,0 +1,6137 @@
+{
+ "title": "Duhovna razmatranja o životu, nauku i muci Isusa Krista",
+ "author": "Augustin Marija Ilg",
+ "dates": "",
+ "about": "Razmatranja za svaki dan od Duhova do došašća",
+ "translator": "Ivo Rodić, franjevac",
+ "edition": "Varaždin, Tiskara Stifler, 1910., drugi svezak",
+ "written": "19. stoljeće",
+ "shelf": "sermons",
+ "order": 50,
+ "ia": "duhovna_razmatranja_o_zivotu_nauku_i_muci_isusa_krista_2_svezak_1910-augustin_marija_ilg",
+ "file": 0,
+ "twin": "",
+ "evidence": "DUHOVNA RAZMATRANJA O ŽIVOTU, NAUKU I MUCI ISUSA KRISTA, ZA SVE DANE CRKVENE GODINE. Napisao: O. AUGUSTIN MARIJA ILG, svećenik bavarske kapucinske provincije. Na hrvatski prenio: O. IVO RODIĆ, svećenik hrvatske franjevačke provincije. DRUGI SVEZAK. TISKARA STIFLER, VARAŽDIN. 1910. Imprimatur. Datum Zagrabiae, die 12. Aprilis 1910.",
+ "rights": "Tiskano 1910. Pisac, bavarski kapucin, objavljivao je oko 1879. – 1882.; godina smrti nije nađena. Prevoditelj Ivo (Ivan Rafael) Rodić umro je 1954.",
+ "start": "^§?Molitva prije razm",
+ "stop": "^KAZALO\\.",
+ "text": [
+  [
+   "^Nedjelja prije Duhova\\.\\n\\n\\nO pripravi na došašće Duha Svetoga\\.$",
+   "§Nedjelja prije Duhova. O pripravi na došašće Duha Svetoga.\n"
+  ],
+  [
+   "^Ponedjeljak prije Duhova\\.\\n\\n\\nO smrinom grijehu, koji je glavna zapreka, što\\nne postajemo dionicima duhovskih milosti\\.$",
+   "§Ponedjeljak prije Duhova. O smrtnom grijehu, koji je glavna zapreka, što ne postajemo dionicima duhovskih milosti.\n"
+  ],
+  [
+   "^Utorak prije Duhova\\.\\n\\n\\nO oholosti, koja priječi da postanemo dionicima\\nduhovskih milosti\\.$",
+   "§Utorak prije Duhova. O oholosti, koja priječi da postanemo dionicima duhovskih milosti.\n"
+  ],
+  [
+   "^Srijeda prije Duhova\\.\\n\\n\\nKako je važno, da se pokorimo pobudi Duha\\nSvetoga\\.$",
+   "§Srijeda prije Duhova. Kako je važno, da se pokorimo pobudi Duha Svetoga.\n"
+  ],
+  [
+   "^Četvrtak prije Duhova\\.\\n\\n\\nDa duhovskih milosti postanemo dionicima, nad\\n\\n\\.Svega je potrebito, da budemo bezazlenoga\\ni iskrenoga srca\\.$",
+   "§Četvrtak prije Duhova. Da duhovskih milosti postanemo dionicima, nadsvega je potrebito, da budemo bezazlenoga i iskrenoga srca.\n"
+  ],
+  [
+   "^Petak prije Duhova\\.\\nNauk vjere o Duhu Svetom\\.$",
+   "§Petak prije Duhova. Nauk vjere o Duhu Svetom.\n"
+  ],
+  [
+   "^Subota prije Duhova\\.\\nO došašću Duha Svetoga na apostole\\.$",
+   "§Subota prije Duhova. O došašću Duha Svetoga na apostole.\n"
+  ],
+  [
+   "^Duhovska Nedjelja\\.\\nO došašću Duha Svetoga u obliku vatrenih\\njezika\\.$",
+   "§Duhovska nedjelja. O došašću Duha Svetoga u obliku vatrenih jezika.\n"
+  ],
+  [
+   "^Duhovski Ponedjeljak\\.\\nO Duhu Svotom Rao svijetlosti svijeta\\.$",
+   "§Duhovski ponedjeljak. O Duhu Svetom kao svijetlosti svijeta.\n"
+  ],
+  [
+   "^Duhovski Utorak\\.\\nO Duhu Svetomu kao živom izvoru\\.$",
+   "§Duhovski utorak. O Duhu Svetomu kao živom izvoru.\n"
+  ],
+  [
+   "^Duhovska srijeda\\.\\nO Duhu Svetom kao Utješitelju\\.$",
+   "§Duhovska srijeda. O Duhu Svetom kao Utješitelju.\n"
+  ],
+  [
+   "^Duhovski četvrtak\\.\\nO Duhu Svetom kao Duhu ljubavi\\.$",
+   "§Duhovski četvrtak. O Duhu Svetom kao Duhu ljubavi.\n"
+  ],
+  [
+   "^Duhovski petak\\.\\nO Duhu Svetom kao ocu ubogih\\.$",
+   "§Duhovski petak. O Duhu Svetom kao ocu ubogih.\n"
+  ],
+  [
+   "^Duhovska subota\\.\\nO Duhu Svetomu kao Duhu pokoja\\.$",
+   "§Duhovska subota. O Duhu Svetomu kao Duhu pokoja.\n"
+  ],
+  [
+   "^1\\. Nedjelja poslije Duhova\\.\\n\\n\\nO Trojednom Bogu\\.$",
+   "§1. Nedjelja poslije Duhova.\n\n§Nedjelja. O Trojednom Bogu.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO fBožioj neizmjernosti i posvudašnjosti\\.$",
+   "§Ponedjeljak. O Božjoj neizmjernosti i posvudašnjosti.\n"
+  ],
+  [
+   "^Utorak\\.\\nO Božjoj providnosti\\.$",
+   "§Utorak. O Božjoj providnosti.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO mani staroga i novoga zakona\\.$",
+   "§Srijeda. O mani staroga i novoga zakona.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO neizmjernoj Isusovoj ljubavi u presv\\. Oltar=\\nskom Sakramentu\\.$",
+   "§Četvrtak. O neizmjernoj Isusovoj ljubavi u presv. Oltarskom Sakramentu.\n"
+  ],
+  [
+   "^Petak\\.\\nO presv\\. Oltarskom Sakramentu kao stablu života\\.$",
+   "§Petak. O presv. Oltarskom Sakramentu kao stablu života.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nTko prima presv\\. Oltarski sakramenat, sjedinjuje\\nse s Jsusom\\.$",
+   "§Subota. Tko prima presv. Oltarski sakramenat, sjedinjuje se s Isusom.\n"
+  ],
+  [
+   "^2\\. Nedjelja poslije Duhova\\.\\nO nedostojnoj pričesti\\.$",
+   "§2. Nedjelja poslije Duhova.\n\n§Nedjelja. O nedostojnoj pričesti.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO opačini onih, koji žive u neprijateljstvu, a\\nprimaju presvetu pričest\\. '$",
+   "§Ponedjeljak. O opačini onih, koji žive u neprijateljstvu, a primaju presvetu pričest.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO osobitoj pripravi na sv\\. pričest\\.$",
+   "§Utorak. O osobitoj pripravi na sv. pričest.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nPresv\\. Djevica nas uči kako treba dostojno i\\npobožno primati presv\\. Oltarski Sakramenat\\.$",
+   "§Srijeda. Presv. Djevica nas uči kako treba dostojno i pobožno primati presv. Oltarski Sakramenat.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO pripravi na sv\\. pričest po Isusovom primjeru\\.$",
+   "§Četvrtak. O pripravi na sv. pričest po Isusovom primjeru.\n"
+  ],
+  [
+   "^Petak\\.\\nO Jsusovom srcu\\.$",
+   "§Petak. O Isusovom srcu.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO jakosti ljubavi Ssusovog sreca\\.$",
+   "§Subota. O jakosti ljubavi Isusovog srca.\n"
+  ],
+  [
+   "^8\\. Nedjelja poslije Duhova\\.\\n\\n\\nO neizmjernoj ljubavi Isusovoj, Rao dobrog pa«\\nstira, prama grješnicima\\.$",
+   "§3. Nedjelja poslije Duhova.\n\n§Nedjelja. O neizmjernoj ljubavi Isusovoj, kao dobrog pastira, prama grješnicima.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO izgonu kupaca iz crkve\\.$",
+   "§Ponedjeljak. O izgonu kupaca iz crkve.\n"
+  ],
+  [
+   "^Gtorahk\\.\\n\\n\\nO noćnom Nikodemovom pohodu kod Isusa\\.$",
+   "§Utorak. O noćnom Nikodemovom pohodu kod Isusa.\n"
+  ],
+  [
+   "^Srijeda\\nO utješnoj nauci koju je Jsus Nikodemu podao\\.$",
+   "§Srijeda. O utješnoj nauci koju je Isus Nikodemu podao.\n"
+  ],
+  [
+   "^QZotvrtaR\\.\\n\\n\\n\\* O SJsusu i Samaritanki na Sakobovom zdencu,$",
+   "§Četvrtak. O Isusu i Samaritanki na Jakobovom zdencu.\n"
+  ],
+  [
+   "^O Jsusovom razgovoru sa Samaritankom\\.$",
+   "§Petak. O Isusovom razgovoru sa Samaritankom.\n"
+  ],
+  [
+   "^SŠubota\\.\\n\\n\\nO Samaritankinom obraćenju\\.$",
+   "§Subota. O Samaritankinom obraćenju.\n"
+  ],
+  [
+   "^4\\. Nedjelja poslije Duhova\\.\\nO obilnom ribolovu\\.$",
+   "§4. Nedjelja poslije Duhova.\n\n§Nedjelja. O obilnom ribolovu.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nKako je Isus izliječio bolesnoga sina Rralj\\.\\nčinovnika\\.$",
+   "§Ponedjeljak. Kako je Isus izliječio bolesnoga sina kralj. činovnika.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO savršenoj pravednosti po Jsusovom nauku\\.$",
+   "§Utorak. O savršenoj pravednosti po Isusovom nauku.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO Raznivosti srdžbe\\.$",
+   "§Srijeda. O kažnjivosti srdžbe.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO izbjegavanju isprazne slave, kod obavljanja\\ndobrih djela\\.$",
+   "§Četvrtak. O izbjegavanju isprazne slave, kod obavljanja dobrih djela.\n"
+  ],
+  [
+   "^Petak\\.\\nSamilost naprama susu u mukama\\.$",
+   "§Petak. Samilost naprama Isusu u mukama.\n"
+  ],
+  [
+   "^Subota\\.\\nO večernjoj slici\\.$",
+   "§Subota. O večernjoj slici.\n"
+  ],
+  [
+   "^Peta nedjelja po Duhovima\\.\\nO ponašanju prama uvrijedjenom bližnjemu\\.$",
+   "§Peta nedjelja po Duhovima.\n\n§Nedjelja. O ponašanju prama uvrijedjenom bližnjemu.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nBudi brižan za svoju čistoću!$",
+   "§Ponedjeljak. Budi brižan za svoju čistoću!\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\no ponašanju prema našim neprijateljima ji uvre=\\nditeljima\\.$",
+   "§Utorak. O ponašanju prema našim neprijateljima i uvrediteljima.\n"
+  ],
+  [
+   "^Srijeda\\.\\nKako je Jsus izliječio opsjednutoga\\.$",
+   "§Srijeda. Kako je Isus izliječio opsjednutoga.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO izliječenju Petrove punice\\.$",
+   "§Četvrtak. O izliječenju Petrove punice.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO kajanju, koje Jsusova muRa mora u nama\\n; probuditi\\. '$",
+   "§Petak. O kajanju, koje Isusova muka mora u nama probuditi.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO govoru\\.$",
+   "§Subota. O govoru.\n"
+  ],
+  [
+   "^Šesta Nedjelja poslije Duhova\\.\\n\\n\\nO Isusovoj opomeni, koju je dao puku\\. kad ga\\nje čudovito nahranio\\.$",
+   "§Šesta nedjelja poslije Duhova.\n\n§Nedjelja. O Isusovoj opomeni, koju je dao puku, kad ga je čudovito nahranio.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO Gospodnjoj molitvi\\.$",
+   "§Ponedjeljak. O Gospodnjoj molitvi.\n"
+  ],
+  [
+   "^Gditorahk\\.\\n\\n\\nO trećoj, četvrtoj i petoj prošnji Očenaša\\.$",
+   "§Utorak. O trećoj, četvrtoj i petoj prošnji Očenaša.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO dvjema posljednjim prošnjama Očenaša\\.$",
+   "§Srijeda. O dvjema posljednjim prošnjama Očenaša.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO trostrukoj korisnoj pouci za Jsusovo naslje=\\ndovanje\\.$",
+   "§Četvrtak. O trostrukoj korisnoj pouci za Isusovo nasljedovanje.\n"
+  ],
+  [
+   "^Petak\\.\\nO preziranju svijeta, koje nam pripovijeda Jsu\\-\\nsova muka\\.$",
+   "§Petak. O preziranju svijeta, koje nam pripovijeda Isusova muka.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO paklenim mukama\\.$",
+   "§Subota. O paklenim mukama.\n"
+  ],
+  [
+   "^Sedma nedjelja poslije duhova\\.\\nO današnjem sv\\. \\&vangjelju\\.$",
+   "§Sedma nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem sv. Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO iscijelenju Gerasena, koji bijahu opsjednuti\\nod vraga\\.$",
+   "§Ponedjeljak. O iscijelenju Gerasena, koji bijahu opsjednuti od vraga.\n"
+  ],
+  [
+   "^\\| Gitorahk\\.\\n\\n\\nO Matejevom pozivu\\.$",
+   "§Utorak. O Matejevom pozivu.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO izliječenju žene, koja je trpjela od krvotoka\\.$",
+   "§Srijeda. O izliječenju žene, koja je trpjela od krvotoka.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO čudnovafom kupalištu u Jerusolimu\\.$",
+   "§Četvrtak. O čudnovatom kupalištu u Jerusolimu.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO ljubavi trpećega Jsusa prama bližnjemu\\.$",
+   "§Petak. O ljubavi trpećega Isusa prama bližnjemu.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO vrijednosti nebeskoga kraljevstva\\.$",
+   "§Subota. O vrijednosti nebeskoga kraljevstva.\n"
+  ],
+  [
+   "^Osma nedjelja poslje Duhova\\.\\n\\n\\nO današnjem sv\\. Gvangjelju,$",
+   "§Osma nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem sv. Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\nO izliječenju trideset i osam godišnjeg bolesnika\\.$",
+   "§Ponedjeljak. O izliječenju trideset i osam godišnjeg bolesnika.\n"
+  ],
+  [
+   "^Gitorak\\.\\n\\n\\nO ponašanju Židova prigodom izliječenja trideset\\ni osam godišnjeg bolesnika\\. \\-$",
+   "§Utorak. O ponašanju Židova prigodom izliječenja trideset i osam godišnjeg bolesnika.\n"
+  ],
+  [
+   "^Srjeda\\.\\n\\n\\nO učenicima, kađa su trgali klasje\\.$",
+   "§Srijeda. O učenicima, kada su trgali klasje.\n"
+  ],
+  [
+   "^\\(Četvrtak\\.\\nOizliječenju čovjeka, koji je imao suhu ruku\\.$",
+   "§Četvrtak. O izliječenju čovjeka, koji je imao suhu ruku.\n"
+  ],
+  [
+   "^Petak\\.\\nO poniznosti trpećeg Spasitelja\\.$",
+   "§Petak. O poniznosti trpećeg Spasitelja.\n"
+  ],
+  [
+   "^Šubota\\n\\n\\nO pokornosti, koju nas uči Isus\\.$",
+   "§Subota. O pokornosti, koju nas uči Isus.\n"
+  ],
+  [
+   "^Deveta nedjelja poslije Duhova\\.\\nO današnjom sv\\. evangjelju\\.$",
+   "§Deveta nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem sv. Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO izboru dvanaest Gpostola\\.$",
+   "§Ponedjeljak. O izboru dvanaest Apostola.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO poruci, koju je Jsus dao odabranim apo\\n\\n\\nstolima\\.$",
+   "§Utorak. O poruci, koju je Isus dao odabranim apostolima.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO izliječenju kostobolnog sluge\\.$",
+   "§Srijeda. O izliječenju kostobolnog sluge.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\n“O \\-obraćenju sv\\. Magdalene\\.$",
+   "§Četvrtak. O obraćenju sv. Magdalene.\n"
+  ],
+  [
+   "^Petak\\.\\nO plačućoj Magdđaleni i farizeju\\.$",
+   "§Petak. O plačućoj Magdaleni i farizeju.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO žalosnoj majci pri Isusovoj smrti,$",
+   "§Subota. O žalosnoj majci pri Isusovoj smrti.\n"
+  ],
+  [
+   "^Deseta nedjelja poslije Duhova\\.\\nO cariniku i farizeju\\. \\|$",
+   "§Deseta nedjelja poslije Duhova.\n\n§Nedjelja. O cariniku i farizeju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO Jsusovom pohodu u Martinoj kući\\.$",
+   "§Ponedjeljak. O Isusovom pohodu u Martinoj kući.\n"
+  ],
+  [
+   "^Utorak\\.\\nO ženi, koja je Ssusa javno hvalila\\.$",
+   "§Utorak. O ženi, koja je Isusa javno hvalila.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO ženinoj hvali pogledom na Jsusa\\.$",
+   "§Srijeda. O ženinoj hvali pogledom na Isusa.\n"
+  ],
+  [
+   "^QGetvrtak\\.\\n\\n\\nO ženinoj hvali pogledom na Mariju\\.$",
+   "§Četvrtak. O ženinoj hvali pogledom na Mariju.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO ljubavi propetog Isusa\\.$",
+   "§Petak. O ljubavi propetog Isusa.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO blaženoj smrti\\.$",
+   "§Subota. O blaženoj smrti.\n"
+  ],
+  [
+   "^Jedanaesta Nedelja poslije Duhova\\.\\n\\n\\nO gluho\\-nijemom u Gvangjelju\\.$",
+   "§Jedanaesta nedjelja poslije Duhova.\n\n§Nedjelja. O gluho-nijemom u Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO Židovima, koji traže od Isusa znamenje\\.$",
+   "§Ponedjeljak. O Židovima, koji traže od Isusa znamenje.\n"
+  ],
+  [
+   "^Giarak\\n\\n\\nO prilici: kraljevstvo nebesko prilično je blagu i\\nbiseru\\.$",
+   "§Utorak. O prilici: kraljevstvo nebesko prilično je blagu i biseru.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO pravoj i krivoj učenosti,$",
+   "§Srijeda. O pravoj i krivoj učenosti.\n"
+  ],
+  [
+   "^Četvrtak;\\n\\n\\nO trima Jsusovim naucima\\.$",
+   "§Četvrtak. O trima Isusovim naucima.\n"
+  ],
+  [
+   "^Petak\\.\\nO\\. Jsusovoj muci kao sredstvu, koje nas od\\ngrijeha odvraća\\.$",
+   "§Petak. O Isusovoj muci kao sredstvu, koje nas od grijeha odvraća.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nZašto je Jrud Jvana Rrstitelja umorio\\.$",
+   "§Subota. Zašto je Irud Ivana Krstitelja umorio.\n"
+  ],
+  [
+   "^Dvanaesta nedjelja poslije Duhova\\.\\nO milosrdnom Samaritancu\\.$",
+   "§Dvanaesta nedjelja poslije Duhova.\n\n§Nedjelja. O milosrdnom Samaritancu.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO mreži, kao simbolu kraljestva nebeskog\\.$",
+   "§Ponedjeljak. O mreži, kao simbolu kraljestva nebeskog.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO farizejima, koji okrivljuju Jsusove učenike\\nradi grijeha\\.$",
+   "§Utorak. O farizejima, koji okrivljuju Isusove učenike radi grijeha.\n"
+  ],
+  [
+   "^= Srijeda\\.\\n\\. O Rananejskoj ženi\\.$",
+   "§Srijeda. O Kananejskoj ženi.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO drugom umnožanju kruha\\.$",
+   "§Četvrtak. O drugom umnožanju kruha.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO Ssusovoj muci kao zrcalu ustrpljivosti\\.$",
+   "§Petak. O Isusovoj muci kao zrcalu ustrpljivosti.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO napretku u dobru\\.$",
+   "§Subota. O napretku u dobru.\n"
+  ],
+  [
+   "^Trinaesta nedjelja poslije Duhova\\.\\n\\n\\nO današnjem ovangjelju\\.$",
+   "§Trinaesta nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO skupnoj molitvi\\.$",
+   "§Ponedjeljak. O skupnoj molitvi.\n"
+  ],
+  [
+   "^Utorak\\.\\nO ispovijedi sv\\. Potra\\.$",
+   "§Utorak. O ispovijedi sv. Petra.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO obećanju, koje je Jsus Peru učinio\\.$",
+   "§Srijeda. O obećanju, koje je Isus Petru učinio.\n"
+  ],
+  [
+   "^\\(QŽetvrtak\\.\\nO svagđanjem odricanju samoga sebe\\.$",
+   "§Četvrtak. O svagdanjem odricanju samoga sebe.\n"
+  ],
+  [
+   "^Petak\\.\\nO Jsusovoj smrtnoj\\. postelji\\.$",
+   "§Petak. O Isusovoj smrtnoj postelji.\n"
+  ],
+  [
+   "^Subota\\.\\nO ćeliji i samoći\\.$",
+   "§Subota. O ćeliji i samoći.\n"
+  ],
+  [
+   "^Qetrnaesta nedjelja poslije Duhova\\.\\ni O današnjem sv\\. Gvangjelju\\.$",
+   "§Četrnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem sv. Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO izliječenju mjesečnjaka\\.$",
+   "§Ponedjeljak. O izliječenju mjesečnjaka.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO prepirci učenika rađi prvenstva\\.$",
+   "§Utorak. O prepirci učenika radi prvenstva.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO Jsusovoj opomeni od smutnje\\.$",
+   "§Srijeda. O Isusovoj opomeni od smutnje.\n"
+  ],
+  [
+   "^Qetvrtah\\.\\nO bratinskoj opomeni,$",
+   "§Četvrtak. O bratinskoj opomeni.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO skupocjenoj Isusovoj krvi\\.$",
+   "§Petak. O skupocjenoj Isusovoj krvi.\n"
+  ],
+  [
+   "^Subota\\.\\nO posebnom sudu\\.$",
+   "§Subota. O posebnom sudu.\n"
+  ],
+  [
+   "^Petnaesta nedjelja poslije Duhova\\.\\nO uskrisenju naimskog\\. mladića\\.$",
+   "§Petnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O uskrisenju naimskog mladića.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO fužbi proti ženi preljubnici\\.$",
+   "§Ponedjeljak. O tužbi proti ženi preljubnici.\n"
+  ],
+  [
+   "^Glitorahk\\.\\n\\n\\nO odriješenju preljubnice\\.$",
+   "§Utorak. O odriješenju preljubnice.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO izlječenju slijepa od poroda\\.$",
+   "§Srijeda. O izlječenju slijepa od poroda.\n"
+  ],
+  [
+   "^Qetvrtak\\.\\nO najamniku i dobrom pastiru\\. ,$",
+   "§Četvrtak. O najamniku i dobrom pastiru.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO prežalosnom Jsusovom hodu od gore ofivet\\-\\nske do dnine kuće\\.$",
+   "§Petak. O prežalosnom Isusovom hodu od gore olivetske do Anine kuće.\n"
+  ],
+  [
+   "^Subota\\.\\nO kršćaninu, koji je iunro svijetu\\.$",
+   "§Subota. O kršćaninu, koji je umro svijetu.\n"
+  ],
+  [
+   "^Sesnaesta nedjelja poslije Duhova\\.\\nO današnjem Gvangjelju\\.$",
+   "§Šesnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO bogalom čovjeku, koji je htio veće hambare\\npraviti\\.$",
+   "§Ponedjeljak. O bogatom čovjeku, koji je htio veće hambare praviti.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO pazljivosti\\.$",
+   "§Utorak. O pazljivosti.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO velikoj večeri\\.$",
+   "§Srijeda. O velikoj večeri.\n"
+  ],
+  [
+   "^Četvrtak\\.\\n\\n\\nO mjestu, na kojem je Jsus svoju večeru mu\\nzemlji slavio\\.$",
+   "§Četvrtak. O mjestu, na kojem je Isus svoju večeru na zemlji slavio.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO mjestu na kojem je Jsus prikazao hRrižnu\\nžrtvu\\. 4$",
+   "§Petak. O mjestu na kojem je Isus prikazao križnu žrtvu.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO bogatom rasipniku i ubogom Kazaru\\.$",
+   "§Subota. O bogatom rasipniku i ubogom Lazaru.\n"
+  ],
+  [
+   "^Seda r\\.naesta nedjelja poslije Duhova\\.\\nO najvećoj zapovijedi u današnjem Gvangjelju\\.$",
+   "§Sedamnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O najvećoj zapovijedi u današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO izgubljenom sinu\\.$",
+   "§Ponedjeljak. O izgubljenom sinu.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO povratku izgubljenog sina\\.$",
+   "§Utorak. O povratku izgubljenog sina.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO pravom kajanju za naše grijehe\\.$",
+   "§Srijeda. O pravom kajanju za naše grijehe.\n"
+  ],
+  [
+   "^Qetvrtak\\.\\nO plaći onih\\. koji sve ostavljaju i Isusa\\nnasljeđuju\\.$",
+   "§Četvrtak. O plaći onih, koji sve ostavljaju i Isusa nasljeđuju.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO Jsusovom prijestolju na nebu i na gori Kal\\.\\nvariji\\.$",
+   "§Petak. O Isusovom prijestolju na nebu i na gori Kalvariji.\n"
+  ],
+  [
+   "^Subota\\.\\nO paklu po Ssusovom nauku\\.$",
+   "§Subota. O paklu po Isusovom nauku.\n"
+  ],
+  [
+   "^Osamnaesta nedjelja poslije Duhova\\.\\n\\n\\nO drhtaveu u današnjem Gvangjelju\\.$",
+   "§Osamnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O drhtavcu u današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO Kazarovoj smrti\\.$",
+   "§Ponedjeljak. O Lazarovoj smrti.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO Kazarovom uskrisonju\\.$",
+   "§Utorak. O Lazarovom uskrisenju.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO materi Zebedejaca\\.$",
+   "§Srijeda. O materi Zebedejaca.\n"
+  ],
+  [
+   "^Qetvrtak\\.\\nO Zukejevom obraćenju\\.$",
+   "§Četvrtak. O Zakejevom obraćenju.\n"
+  ],
+  [
+   "^Petak\\. \\.\\nO Jsusovoj muci, kao uzroku našega veselja\\.$",
+   "§Petak. O Isusovoj muci, kao uzroku našega veselja.\n"
+  ],
+  [
+   "^Subota\\.\\nO blaženoj Djevici Mariji po opisu evangjelista\\.$",
+   "§Subota. O blaženoj Djevici Mariji po opisu evangjelista.\n"
+  ],
+  [
+   "^Doevetnaosta nedjelja poslije Duhova\\.\\nO Jsusovim riječima: ,JMnogi su zvani, a malo\\nje odabranih\\.“$",
+   "§Devetnaesta nedjelja poslije Duhova.\n\n§Nedjelja. O Isusovim riječima: „Mnogi su zvani, a malo je odabranih“\n"
+  ],
+  [
+   "^\\*\\. Ponedjeljak\\.\\nO zasjedama, koje su Farizeji Ssusu činili\\.$",
+   "§Ponedjeljak. O zasjedama, koje su Farizeji Isusu činili.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nJsus se uklanja svojim noprijateljima\\.$",
+   "§Utorak. Isus se uklanja svojim neprijateljima.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO Jsusovom pomazanju po Mariji iz \\[Betanije\\.$",
+   "§Srijeda. O Isusovom pomazanju po Mariji iz Betanije.\n"
+  ],
+  [
+   "^Qetortak\\n\\n\\nUčenici se smućuju radi Jsusovog pomazanja '\\n\\n\\npo Jllariji\\.$",
+   "§Četvrtak. Učenici se smućuju radi Isusovog pomazanja po Mariji.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO Jsusovom ponašanju prama učenicima mrmlja«\\njućim radi pomazanja\\.$",
+   "§Petak. O Isusovom ponašanju prama učenicima mrmljajućim radi pomazanja.\n"
+  ],
+  [
+   "^Subota\\.\\nO Božjoj materi\\.$",
+   "§Subota. O Božjoj materi.\n"
+  ],
+  [
+   "^Dvadeseta nedjelja poslije Duhova\\.\\n\\n\\nO kraljevskom činovniku u današnjem Gvangjelju\\.$",
+   "§Dvadeseta nedjelja poslije Duhova.\n\n§Nedjelja. O kraljevskom činovniku u današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\n\\n\\nO\\. uzroku svečanog Isusovog ulaza u Serusolim\\.$",
+   "§Ponedjeljak. O uzroku svečanog Isusovog ulaza u Jerusolim.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO krepostima, koje se pokazuju kod svečanog\\nJsusovog ulaza u Serusolim\\.$",
+   "§Utorak. O krepostima, koje se pokazuju kod svečanog Isusovog ulaza u Jerusolim.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO Jsusu, kako na: magarici ulazi u grad\\.$",
+   "§Srijeda. O Isusu, kako na magarici ulazi u grad.\n"
+  ],
+  [
+   "^Četvrtak\\.\\nO ponašanju puka pri Jsusovom ulazu\\n\\n\\nu Jerusolim\\.$",
+   "§Četvrtak. O ponašanju puka pri Isusovom ulazu u Jerusolim.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO pomješanom vinu sa žučju, koje su trpoćem\\n\\n\\nSsusu pružili\\.$",
+   "§Petak. O pomješanom vinu sa žučju, koje su trpećem Isusu pružili.\n"
+  ],
+  [
+   "^Subota\\.\\n\\n\\nO imenu , Beno“, kojim je Isus svoju mater nazvao\\.$",
+   "§Subota. O imenu „Ženo“, kojim je Isus svoju mater nazvao.\n"
+  ],
+  [
+   "^Dvadeset i prva nedjelja poslije Duhova\\.\\n\\n\\nO nemilosrdnom slugi u današnjem Svangjelju\\.$",
+   "§Dvadeset i prva nedjelja poslije Duhova.\n\n§Nedjelja. O nemilosrdnom slugi u današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeliak\\.\\nO \\-\\.neplodnoj smokvi\\.$",
+   "§Ponedjeljak. O neplodnoj smokvi.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO deblu palme kao primjeru za pravog kršćanina,$",
+   "§Utorak. O deblu palme kao primjeru za pravog kršćanina.\n"
+  ],
+  [
+   "^Srijeda\\.\\nO domaćinu i njegovom vinogradu\\.$",
+   "§Srijeda. O domaćinu i njegovom vinogradu.\n"
+  ],
+  [
+   "^Cetvrtak\\nO pirnoj haljini\\.$",
+   "§Četvrtak. O pirnoj haljini.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nKako je zanijemio čovjek, koji nije imao\\npirna haljinu\\.$",
+   "§Petak. Kako je zanijemio čovjek, koji nije imao pirnu haljinu.\n"
+  ],
+  [
+   "^Subota\\.\\nO nesretnom apostolu uđi\\.$",
+   "§Subota. O nesretnom apostolu Judi.\n"
+  ],
+  [
+   "^Dvadeset i druga nedjelja poslije Duhova\\.\\nO današnjem sv\\. Gvangjelju\\.$",
+   "§Dvadeset i druga nedjelja poslije Duhova.\n\n§Nedjelja. O današnjem sv. Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO mudrim i ludim djevicama, koje čekaju\\nzaručnika\\.$",
+   "§Ponedjeljak. O mudrim i ludim djevicama, koje čekaju zaručnika.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO mudrim i luđima djevicama kod zaručniko=s\\nva dolaska\\. 5$",
+   "§Utorak. O mudrim i ludim djevicama kod zaručnikova dolaska.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\n\\nO Judi koji\\. snuje izdajstvo\\.$",
+   "§Srijeda. O Judi koji snuje izdajstvo.\n"
+  ],
+  [
+   "^Qetvrtak\\.\\n\\n\\nO pripravi za zadnju večeru\\.$",
+   "§Četvrtak. O pripravi za zadnju večeru.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO Jsusu, pravom vazmenom jaganjeu\\.$",
+   "§Petak. O Isusu, pravom vazmenom jaganjcu.\n"
+  ],
+  [
+   "^Subota:\\n\\n\\nO smrti\\.$",
+   "§Subota. O smrti.\n"
+  ],
+  [
+   "^Dvađesetitreća nedjelja poslije Duhova\\.\\n\\n\\nO uskrišenju mrtve djevojčice u današnjem\\n\\&vangjelju\\.$",
+   "§Dvadeset i treća nedjelja poslije Duhova.\n\n§Nedjelja. O uskrišenju mrtve djevojčice u današnjem Evangjelju.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO pranju nogu\\.$",
+   "§Ponedjeljak. O pranju nogu.\n"
+  ],
+  [
+   "^Utorak\\.\\n\\n\\nO sv\\. Petru prigodom pranja nogu\\.$",
+   "§Utorak. O sv. Petru prigodom pranja nogu.\n"
+  ],
+  [
+   "^Srijeda\\.\\nQ Isusovom odgovoru Petru kod pranja nogu\\.$",
+   "§Srijeda. O Isusovom odgovoru Petru kod pranja nogu.\n"
+  ],
+  [
+   "^Qetvrtak\\.\\nO Jsusovoj opomeni poslije pranja nogu\\.$",
+   "§Četvrtak. O Isusovoj opomeni poslije pranja nogu.\n"
+  ],
+  [
+   "^Petak\\.\\n\\n\\nO starozavjetnom značenju Dazma za blago«\\nvanje novozavjetnog\\.$",
+   "§Petak. O starozavjetnom značenju Vazma za blagovanje novozavjetnog.\n"
+  ],
+  [
+   "^SŠubota\\.\\n\\n\\nO zadnjoj Isusovoj opomeni, što je dao svojim:\\n\\n\\nučenicima\\.$",
+   "§Subota. O zadnjoj Isusovoj opomeni, što je dao svojim učenicima.\n"
+  ],
+  [
+   "^Zadnja nedjelja poslije Duhova\\.\\nO znamenjima, koja će doći pred sudnji član\\.$",
+   "§Zadnja nedjelja poslije Duhova.\n\n§Nedjelja. O znamenjima, koja će doći pred sudnji dan.\n"
+  ],
+  [
+   "^Ponedjeljak\\.\\nO uskrsnuću mrivih\\.$",
+   "§Ponedjeljak. O uskrsnuću mrtvih.\n"
+  ],
+  [
+   "^Utorak\\.\\nO znamenju Sina čovječjićga\\.$",
+   "§Utorak. O znamenju Sina čovječjega.\n"
+  ],
+  [
+   "^Srijeda\\.\\n\\nO sudu, i izlučenju dobrih i zločestih\\.$",
+   "§Srijeda. O sudu, i izlučenju dobrih i zločestih.\n"
+  ],
+  [
+   "^= Četvrtak\\.\\nO vječnom životu i vječnoj smrti\\.$",
+   "§Četvrtak. O vječnom životu i vječnoj smrti.\n"
+  ],
+  [
+   "^Petak\\.\\nO Isusu, našem vječnom zagovorniku\\.$",
+   "§Petak. O Isusu, našem vječnom zagovorniku.\n"
+  ],
+  [
+   "^Subota\\.\\nZaključno zazmišljanje\\.$",
+   "§Subota. Zaključno razmišljanje.\n"
+  ],
+  [
+   "^Svetkovina Neoskvrnjenog Začeća\\n\\n\\nBI\\. Dj\\. JItarije\\.\\n\\n\\nO ljepoti članka vjere\\. da je Marija bez grijeha\\nzačeta\\.$",
+   "§Svetkovina Neoskvrnjenog Začeća Bl. Dj. Marije. O ljepoti članka vjere, da je Marija bez grijeha začeta.\n"
+  ],
+  [
+   "^Svetkovina Sv\\. Tranje Saleškog\\.\\n\\n\\nWe, milokronosti sv\\. Franje\\.$",
+   "§Svetkovina Sv. Franje Saleškog. O milokrvnosti sv. Franje.\n"
+  ],
+  [
+   "^Svetkovina Očišćenja bl\\. Djevice Marije\\.\\nO Rrsnoj i smrtnoj svijeći\\.$",
+   "§Svetkovina Očišćenja bl. Djevice Marije. O krsnoj i smrtnoj svijeći.\n"
+  ],
+  [
+   "^Svetkovina Sv\\. Benedikta\\. utemeljitelja\\nreda\\.\\n\\n\\nO borbi Sv\\. Benedikta\\.$",
+   "§Svetkovina Sv. Benedikta, utemeljitelja reda. O borbi Sv. Benedikta.\n"
+  ],
+  [
+   "^Svetkovina Blagovijesti BI\\. Djevice JIRarije\\.\\n\\n\\nO poniznom odgovoru, koji je Marija dngjelu\\ndala\\. E$",
+   "§Svetkovina Blagovijesti Bl. Djevice Marije. O poniznom odgovoru, koji je Marija Angjelu dala.\n"
+  ],
+  [
+   "^Svetkovina Sv\\. Feliksa od Kantalicije\\n\\n\\nO ljubavi Sv\\. Feliksa prama Isusu i Mariji\\. \\.$",
+   "§Svetkovina Sv. Feliksa od Kantalicije. O ljubavi Sv. Feliksa prama Isusu i Mariji.\n"
+  ],
+  [
+   "^Svetkovina Sv\\. dniuna Paduanskog\\.\\nO Sv\\. Gniunu kao svjetskom primjeru kreposti\\.$",
+   "§Svetkovina Sv. Antuna Paduanskog. O Sv. Antunu kao svjetskom primjeru kreposti.\n"
+  ],
+  [
+   "^Svetkovina Sv\\. Tranje Serafinskog\\.\\n\\n\\n\\. O zaručnici sv\\. Franje\\.$",
+   "§Svetkovina Sv. Franje Serafinskog. O zaručnici sv. Franje.\n"
+  ],
+  [
+   "^Molitva\\.\\n+poslije razmatranja\\.",
+   "§Molitva poslije razmatranja."
+  ],
+  [
+   "^IKolitva\\n+prije razmatranja\\.",
+   "§Molitva prije razmatranja."
+  ],
+  [
+   "^IV\\.\\n+(?=§Molitva)",
+   ""
+  ],
+  [
+   "^Duhovski tečaj\\.$",
+   "§Duhovski tečaj."
+  ],
+  [
+   "^O došašću Duha Svetoga, o nauku i\\n+čudesima Isusovim\\.",
+   ""
+  ],
+  [
+   "^DODATAK\\.$",
+   "§Dodatak."
+  ],
+  [
+   "^Sveikovina sv\\. Josipa\\.$",
+   "§Svetkovina sv. Josipa.\n"
+  ],
+  [
+   "^[*'“‘«».,:;>^~=|_•—-]{1,2} ?(?=[A-Za-zČĆŠŽĐčćšžđ]{2})(?<!^»)(?<!^—)(?<!^,)",
+   ""
+  ],
+  [
+   "(?<=\\w[.,;:!?“-]) ?[ '*>|<=_^]+$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ]) [ '*>|<=_^]+$",
+   ""
+  ],
+  [
+   "\\n\\n+(?!.*(?:da|mi|je|se|ga|ti|to|ju|mu|na|ih|im|di|vi|ni|ne)[.!?]?$)\\W*\\w{0,3}\\W{0,3}\\w{0,2}\\W*(?=\\n\\n)",
+   "\n"
+  ],
+  [
+   "(?<=[a-zčćšžđ]{2})(?i:(?<!\\bsv)(?<!\\bbl)(?<!\\bzlat)(?<!\\bpresv)(?<!\\bmat)(?<!\\bluk)(?<!\\bkor)(?<!\\bdjel)(?<!\\bkralj)(?<!\\bmudr)(?<!\\bod)(?<!\\bitd)(?<!\\bknj)(?<!\\bkr)(?<!\\bolt))\\. ?\\n+(?=[a-ik-zčćšžđ])",
+   "\n"
+  ],
+  [
+   "(?<=[a-zčćšžđ]{2})(?i:(?<!\\bsv)(?<!\\bbl)(?<!\\bzlat)(?<!\\bpresv)(?<!\\bmat)(?<!\\bluk)(?<!\\bkor)(?<!\\bdjel)(?<!\\bkralj)(?<!\\bmudr)(?<!\\bod)(?<!\\bitd)(?<!\\bknj)(?<!\\bkr)(?<!\\bolt))\\.-(?=\\n)",
+   "-"
+  ],
+  [
+   "^jedna (?=se nedjelja završuje)",
+   "Jedna "
+  ],
+  [
+   "^i si j lavice$",
+   ""
+  ],
+  [
+   "^ma (?=Kad je Isus dovršio)",
+   ""
+  ],
+  [
+   "^\\W*a?ra\\W*hee .*$",
+   ""
+  ],
+  [
+   "^\\W*Agar vai.*$",
+   ""
+  ],
+  [
+   "^zana$",
+   ""
+  ],
+  [
+   "^sNarodi",
+   "Narodi"
+  ],
+  [
+   "^“?\"?nie Zm.*$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ“,]{3}) —\\n+(?=\\S)",
+   "\n— "
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^§(\\d\\. Ned|\\w+( i \\w+)? nedjelja (po|poslije) Duh|Duhovski teč|Molitva|Dodatak)"
+  ],
+  [
+   2,
+   "^§"
+  ]
+ ],
+ "titled": false,
+ "whole": true,
+ "notes": "^\\*+\\)",
+ "keep": "[^\\W\\d_]{3,}",
+ "fix": [
+  [
+   "(?<=[^\\W\\d_])[|\\]](?=[^\\W\\d_])",
+   "l"
+  ],
+  [
+   "(^| )_+(?=[^\\W\\d_])",
+   "\\1"
+  ],
+  [
+   "(?<=[^\\W\\d_])_+(?= |[^\\W\\d_]|$)",
+   " "
+  ],
+  [
+   "(^|[\\s„(—])[|\\]\\[](?=(eronim|eruz|erus|osip|udu|udi|ude|uda|ako|ob\\b|ona\\b|oš\\b|er\\b|e\\b|ao\\b|esu|oš\\b|osaf))",
+   "\\1J"
+  ],
+  [
+   "(^|[\\s„(—])(J)(?=(er|e|oš|esu)\\b)(?<![.!?„—:] J)(?<!^J)(?=e )",
+   "\\1j"
+  ],
+  [
+   "£\\.? ?t?\\.? ?[jJ|]«?\\.",
+   "t. j."
+  ],
+  [
+   "£\\. \\|\\.",
+   "t. j."
+  ],
+  [
+   " [*<>=~\\\\_]+(?= )",
+   ""
+  ],
+  [
+   "(?<=- )[=*>] ",
+   ""
+  ],
+  [
+   "(?<=\\w)- (?=vljenje|vori:|boljih)",
+   ""
+  ],
+  [
+   "(^|[\\s(—])[,‚»](?=[A-Za-zČĆŠŽĐčćšžđ])",
+   "\\1„"
+  ],
+  [
+   "\\bf\\. ?(?=(j|i|\\||\\]|1|ji)[.,])",
+   "t. "
+  ],
+  [
+   "\\bt\\. (?:\\||i|\\]|1|ji)[.,] ",
+   "t. j. "
+  ],
+  [
+   "\\bf\\. d\\.",
+   "t. d."
+  ],
+  [
+   "\\bprosvijefljenja\\b",
+   "prosvijetljenja"
+  ],
+  [
+   "\\bfi\\b",
+   "ti"
+  ],
+  [
+   "\\bfihoj\\b",
+   "tihoj"
+  ],
+  [
+   "\\bfo\\b",
+   "to"
+  ],
+  [
+   "\\bfe\\b",
+   "te"
+  ],
+  [
+   "\\bofopi\\b",
+   "otopi"
+  ],
+  [
+   "\\bpafriarka\\b",
+   "patriarka"
+  ],
+  [
+   "\\bofklonimo\\b",
+   "otklonimo"
+  ],
+  [
+   "\\bfrapili\\b",
+   "trapili"
+  ],
+  [
+   "\\bfihi\\b",
+   "tihi"
+  ],
+  [
+   "\\bprofivite\\b",
+   "protivite"
+  ],
+  [
+   "\\brasudifi\\b",
+   "rasuditi"
+  ],
+  [
+   "\\bfu\\b",
+   "tu"
+  ],
+  [
+   "\\bodsijevafi\\b",
+   "odsijevati"
+  ],
+  [
+   "\\bšufljiva\\b",
+   "šutljiva"
+  ],
+  [
+   "\\bdorofej\\b",
+   "dorotej"
+  ],
+  [
+   "\\bšufljiv\\b",
+   "šutljiv"
+  ],
+  [
+   "\\bofkupljenju\\b",
+   "otkupljenju"
+  ],
+  [
+   "\\bofpuštenja\\b",
+   "otpuštenja"
+  ],
+  [
+   "\\bofajstveni\\b",
+   "otajstveni"
+  ],
+  [
+   "\\bplamfeći\\b",
+   "plamteći"
+  ],
+  [
+   "\\bpromofri\\b",
+   "promotri"
+  ],
+  [
+   "\\bnajsvjeflije\\b",
+   "najsvjetlije"
+  ],
+  [
+   "\\bprosvijefljenju\\b",
+   "prosvijetljenju"
+  ],
+  [
+   "\\bsvijeflosti\\b",
+   "svijetlosti"
+  ],
+  [
+   "\\bfa\\b",
+   "ta"
+  ],
+  [
+   "\\bbisfri\\b",
+   "bistri"
+  ],
+  [
+   "\\bbisfroj\\b",
+   "bistroj"
+  ],
+  [
+   "\\bsfvaraj\\b",
+   "stvaraj"
+  ],
+  [
+   "\\bufješiteljem\\b",
+   "utješiteljem"
+  ],
+  [
+   "\\bufočištu\\b",
+   "utočištu"
+  ],
+  [
+   "\\bsjefilnoj\\b",
+   "sjetilnoj"
+  ],
+  [
+   "\\bofud\\b",
+   "otud"
+  ],
+  [
+   "\\bufješitelju\\b",
+   "utješitelju"
+  ],
+  [
+   "\\bfopli\\b",
+   "topli"
+  ],
+  [
+   "\\bpamfimo\\b",
+   "pamtimo"
+  ],
+  [
+   "\\bfiho\\b",
+   "tiho"
+  ],
+  [
+   "\\blepfir\\b",
+   "leptir"
+  ],
+  [
+   "\\bpredslavifi\\b",
+   "predslaviti"
+  ],
+  [
+   "\\bsufrašnju\\b",
+   "sutrašnju"
+  ],
+  [
+   "\\bsufrašnja\\b",
+   "sutrašnja"
+  ],
+  [
+   "\\boćufiš\\b",
+   "oćutiš"
+  ],
+  [
+   "\\bfražeć\\b",
+   "tražeć"
+  ],
+  [
+   "\\bprofuslovje\\b",
+   "protuslovje"
+  ],
+  [
+   "\\bfrapnja\\b",
+   "trapnja"
+  ],
+  [
+   "\\bognjevifom\\b",
+   "ognjevitom"
+  ],
+  [
+   "\\bnaplafio\\b",
+   "naplatio"
+  ],
+  [
+   "\\bzlafousni\\b",
+   "zlatousni"
+  ],
+  [
+   "\\bofvorenu\\b",
+   "otvorenu"
+  ],
+  [
+   "\\bsfajafi\\b",
+   "stajati"
+  ],
+  [
+   "\\bufopiš\\b",
+   "utopiš"
+  ],
+  [
+   "\\bpusfolovno\\b",
+   "pustolovno"
+  ],
+  [
+   "\\bofajstvenoj\\b",
+   "otajstvenoj"
+  ],
+  [
+   "\\bfolikima\\b",
+   "tolikima"
+  ],
+  [
+   "\\bsplefen\\b",
+   "spleten"
+  ],
+  [
+   "\\bnajpotrebifiji\\b",
+   "najpotrebitiji"
+  ],
+  [
+   "\\bpočinife\\b",
+   "počinite"
+  ],
+  [
+   "\\bbunfovnog\\b",
+   "buntovnog"
+  ],
+  [
+   "\\bprijafnim\\b",
+   "prijatnim"
+  ],
+  [
+   "\\bmedjufim\\b",
+   "medjutim"
+  ],
+  [
+   "\\bfumara\\b",
+   "tumara"
+  ],
+  [
+   "\\bobrafifi\\b",
+   "obratiti"
+  ],
+  [
+   "\\baugusfinom\\b",
+   "augustinom"
+  ],
+  [
+   "\\bfamnoj\\b",
+   "tamnoj"
+  ],
+  [
+   "\\bpoduzef\\b",
+   "poduzet"
+  ],
+  [
+   "\\bjedinosfi\\b",
+   "jedinosti"
+  ],
+  [
+   "\\brazderafi\\b",
+   "razderati"
+  ],
+  [
+   "\\bpufenog\\b",
+   "putenog"
+  ],
+  [
+   "\\bzagrnufi\\b",
+   "zagrnuti"
+  ],
+  [
+   "\\boglasovifi\\b",
+   "oglasoviti"
+  ],
+  [
+   "\\bpofajne\\b",
+   "potajne"
+  ],
+  [
+   "\\bpofajni\\b",
+   "potajni"
+  ],
+  [
+   "\\bfudjinac\\b",
+   "tudjinac"
+  ],
+  [
+   "\\bofkuda\\b",
+   "otkuda"
+  ],
+  [
+   "\\bbeflehemskoj\\b",
+   "betlehemskoj"
+  ],
+  [
+   "\\bprefrpjelo\\b",
+   "pretrpjelo"
+  ],
+  [
+   "\\bpofrebuješ\\b",
+   "potrebuješ"
+  ],
+  [
+   "\\btimofeju\\b",
+   "timoteju"
+  ],
+  [
+   "\\bufješljivu\\b",
+   "utješljivu"
+  ],
+  [
+   "\\bofpora\\b",
+   "otpora"
+  ],
+  [
+   "\\bnedosfiživim\\b",
+   "nedostiživim"
+  ],
+  [
+   "\\buvredifeljima\\b",
+   "uvrediteljima"
+  ],
+  [
+   "\\bzlaf\\b",
+   "zlat"
+  ],
+  [
+   "\\bopsjednufim\\b",
+   "opsjednutim"
+  ],
+  [
+   "\\bsvijeflošću\\b",
+   "svijetlošću"
+  ],
+  [
+   "\\bfežiš\\b",
+   "težiš"
+  ],
+  [
+   "\\bfakvima\\b",
+   "takvima"
+  ],
+  [
+   "\\bmilosfivu\\b",
+   "milostivu"
+  ],
+  [
+   "\\bsramofnoga\\b",
+   "sramotnoga"
+  ],
+  [
+   "\\bsvjefovafi\\b",
+   "svjetovati"
+  ],
+  [
+   "\\bfraženje\\b",
+   "traženje"
+  ],
+  [
+   "\\bmolifelja\\b",
+   "molitelja"
+  ],
+  [
+   "\\bklecafi\\b",
+   "klecati"
+  ],
+  [
+   "\\bdivofom\\b",
+   "divotom"
+  ],
+  [
+   "\\bprofiviš\\b",
+   "protiviš"
+  ],
+  [
+   "\\bofpuštamo\\b",
+   "otpuštamo"
+  ],
+  [
+   "\\bfifa\\b",
+   "tita"
+  ],
+  [
+   "\\bofpusti\\b",
+   "otpusti"
+  ],
+  [
+   "\\bdjefefom\\b",
+   "djetetom"
+  ],
+  [
+   "\\bnajufješnije\\b",
+   "najutješnije"
+  ],
+  [
+   "\\blefeća\\b",
+   "leteća"
+  ],
+  [
+   "\\bprisfrižena\\b",
+   "pristrižena"
+  ],
+  [
+   "\\bsfavili\\b",
+   "stavili"
+  ],
+  [
+   "\\bslamnafu\\b",
+   "slamnatu"
+  ],
+  [
+   "\\bproklefima\\b",
+   "prokletima"
+  ],
+  [
+   "\\bstrahovifije\\b",
+   "strahovitije"
+  ],
+  [
+   "\\bprisfupljuješ\\b",
+   "pristupljuješ"
+  ],
+  [
+   "\\bumjefnikom\\b",
+   "umjetnikom"
+  ],
+  [
+   "\\bnesrefnicima\\b",
+   "nesretnicima"
+  ],
+  [
+   "\\bofkupiteljeva\\b",
+   "otkupiteljeva"
+  ],
+  [
+   "\\bsufrašnje\\b",
+   "sutrašnje"
+  ],
+  [
+   "\\bbefsaida\\b",
+   "betsaida"
+  ],
+  [
+   "\\bnajsvefijega\\b",
+   "najsvetijega"
+  ],
+  [
+   "\\bpropefog\\b",
+   "propetog"
+  ],
+  [
+   "\\bfridesef\\b",
+   "trideset"
+  ],
+  [
+   "\\bpomiješafi\\b",
+   "pomiješati"
+  ],
+  [
+   "\\bsvjefuj\\b",
+   "svjetuj"
+  ],
+  [
+   "\\bfeškoći\\b",
+   "teškoći"
+  ],
+  [
+   "\\bkrstif\\b",
+   "krstit"
+  ],
+  [
+   "\\bsabaf\\b",
+   "sabat"
+  ],
+  [
+   "\\boskvrnuf\\b",
+   "oskvrnut"
+  ],
+  [
+   "\\bsabafu\\b",
+   "sabatu"
+  ],
+  [
+   "\\bsabafa\\b",
+   "sabata"
+  ],
+  [
+   "\\bzanafom\\b",
+   "zanatom"
+  ],
+  [
+   "\\bspasifeljem\\b",
+   "spasiteljem"
+  ],
+  [
+   "\\bkufa\\b",
+   "kuta"
+  ],
+  [
+   "\\bstrahovifim\\b",
+   "strahovitim"
+  ],
+  [
+   "\\bofprt\\b",
+   "otprt"
+  ],
+  [
+   "\\bfihom\\b",
+   "tihom"
+  ],
+  [
+   "\\bsufonu\\b",
+   "sutonu"
+  ],
+  [
+   "\\bsravnifi\\b",
+   "sravniti"
+  ],
+  [
+   "\\baposfolu\\b",
+   "apostolu"
+  ],
+  [
+   "\\bnepofrebito\\b",
+   "nepotrebito"
+  ],
+  [
+   "\\baposfolove\\b",
+   "apostolove"
+  ],
+  [
+   "\\bstofnikovu\\b",
+   "stotnikovu"
+  ],
+  [
+   "\\bvjefrovima\\b",
+   "vjetrovima"
+  ],
+  [
+   "\\bčudnovaf\\b",
+   "čudnovat"
+  ],
+  [
+   "\\bsfidila\\b",
+   "stidila"
+  ],
+  [
+   "\\bsfojeć\\b",
+   "stojeć"
+  ],
+  [
+   "\\bfrti\\b",
+   "trti"
+  ],
+  [
+   "\\bofkupiteljeve\\b",
+   "otkupiteljeve"
+  ],
+  [
+   "\\bronifi\\b",
+   "roniti"
+  ],
+  [
+   "\\bisplafio\\b",
+   "isplatio"
+  ],
+  [
+   "\\buzdrhfalo\\b",
+   "uzdrhtalo"
+  ],
+  [
+   "\\bfrenufak\\b",
+   "trenutak"
+  ],
+  [
+   "\\bkrofkim\\b",
+   "krotkim"
+  ],
+  [
+   "\\bznafiželjnosti\\b",
+   "znatiželjnosti"
+  ],
+  [
+   "\\bganufljivi\\b",
+   "ganutljivi"
+  ],
+  [
+   "\\bžesfinom\\b",
+   "žestinom"
+  ],
+  [
+   "\\bfrojno\\b",
+   "trojno"
+  ],
+  [
+   "\\bprijefiš\\b",
+   "prijetiš"
+  ],
+  [
+   "\\boslobodifelju\\b",
+   "osloboditelju"
+  ],
+  [
+   "\\brazplamfi\\b",
+   "razplamti"
+  ],
+  [
+   "\\bsfupifi\\b",
+   "stupiti"
+  ],
+  [
+   "\\bočifov\\b",
+   "očitov"
+  ],
+  [
+   "\\bfrojedni\\b",
+   "trojedni"
+  ],
+  [
+   "\\bpromafrajuć\\b",
+   "promatrajuć"
+  ],
+  [
+   "\\bćufilima\\b",
+   "ćutilima"
+  ],
+  [
+   "\\bprofuslovni\\b",
+   "protuslovni"
+  ],
+  [
+   "\\bmlifavost\\b",
+   "mlitavost"
+  ],
+  [
+   "\\bbojaf\\b",
+   "bojat"
+  ],
+  [
+   "\\bnehajnosfi\\b",
+   "nehajnosti"
+  ],
+  [
+   "\\bnadufe\\b",
+   "nadute"
+  ],
+  [
+   "\\bnadufosti\\b",
+   "nadutosti"
+  ],
+  [
+   "\\bufemeljili\\b",
+   "utemeljili"
+  ],
+  [
+   "\\bopferećeni\\b",
+   "opterećeni"
+  ],
+  [
+   "\\bifako\\b",
+   "itako"
+  ],
+  [
+   "\\bneprijafeljskoj\\b",
+   "neprijateljskoj"
+  ],
+  [
+   "\\bpokrjepifi\\b",
+   "pokrjepiti"
+  ],
+  [
+   "\\bofešćava\\b",
+   "otešćava"
+  ],
+  [
+   "\\bkrofkom\\b",
+   "krotkom"
+  ],
+  [
+   "\\bofrovnim\\b",
+   "otrovnim"
+  ],
+  [
+   "\\bofrovu\\b",
+   "otrovu"
+  ],
+  [
+   "\\bpofpiruju\\b",
+   "potpiruju"
+  ],
+  [
+   "\\bzahfjevanu\\b",
+   "zahtjevanu"
+  ],
+  [
+   "\\bufješljiva\\b",
+   "utješljiva"
+  ],
+  [
+   "\\bofkupitelju\\b",
+   "otkupitelju"
+  ],
+  [
+   "\\bprosvjeflila\\b",
+   "prosvjetlila"
+  ],
+  [
+   "\\busfrajna\\b",
+   "ustrajna"
+  ],
+  [
+   "\\bmofreć\\b",
+   "motreć"
+  ],
+  [
+   "\\bnedotaknufo\\b",
+   "nedotaknuto"
+  ],
+  [
+   "\\bizmefom\\b",
+   "izmetom"
+  ],
+  [
+   "\\bgalaf\\b",
+   "galat"
+  ],
+  [
+   "\\bfrajući\\b",
+   "trajući"
+  ],
+  [
+   "\\bofidjite\\b",
+   "otidjite"
+  ],
+  [
+   "\\bfroše\\b",
+   "troše"
+  ],
+  [
+   "\\bnajsvefijim\\b",
+   "najsvetijim"
+  ],
+  [
+   "\\bofajstvenu\\b",
+   "otajstvenu"
+  ],
+  [
+   "\\bpefrovoj\\b",
+   "petrovoj"
+  ],
+  [
+   "\\bshvalifi\\b",
+   "shvaliti"
+  ],
+  [
+   "\\bčudnovifo\\b",
+   "čudnovito"
+  ],
+  [
+   "\\baposfolovu\\b",
+   "apostolovu"
+  ],
+  [
+   "\\buzdrmafi\\b",
+   "uzdrmati"
+  ],
+  [
+   "\\bfrapiš\\b",
+   "trapiš"
+  ],
+  [
+   "\\bsamofni\\b",
+   "samotni"
+  ],
+  [
+   "\\bčudnovafoj\\b",
+   "čudnovatoj"
+  ],
+  [
+   "\\bprakfični\\b",
+   "praktični"
+  ],
+  [
+   "\\bzahfijevam\\b",
+   "zahtijevam"
+  ],
+  [
+   "\\bosvefljivim\\b",
+   "osvetljivim"
+  ],
+  [
+   "\\bofkupljenog\\b",
+   "otkupljenog"
+  ],
+  [
+   "\\bfake\\b",
+   "take"
+  ],
+  [
+   "\\bprifužite\\b",
+   "pritužite"
+  ],
+  [
+   "\\bprofivifi\\b",
+   "protiviti"
+  ],
+  [
+   "\\bopominjaf\\b",
+   "opominjat"
+  ],
+  [
+   "\\bsavijesfi\\b",
+   "savijesti"
+  ],
+  [
+   "\\bpromofriš\\b",
+   "promotriš"
+  ],
+  [
+   "\\bdrzovifih\\b",
+   "drzovitih"
+  ],
+  [
+   "\\bfužitelja\\b",
+   "tužitelja"
+  ],
+  [
+   "\\bfužitelje\\b",
+   "tužitelje"
+  ],
+  [
+   "\\bsagnufi\\b",
+   "sagnuti"
+  ],
+  [
+   "\\bnaslućivafi\\b",
+   "naslućivati"
+  ],
+  [
+   "\\bufješljivo\\b",
+   "utješljivo"
+  ],
+  [
+   "\\busfrpljenjem\\b",
+   "ustrpljenjem"
+  ],
+  [
+   "\\bsljeposfi\\b",
+   "sljeposti"
+  ],
+  [
+   "\\bpljuvofinom\\b",
+   "pljuvotinom"
+  ],
+  [
+   "\\bforbicu\\b",
+   "torbicu"
+  ],
+  [
+   "\\bvremenifoj\\b",
+   "vremenitoj"
+  ],
+  [
+   "\\bokrufniji\\b",
+   "okrutniji"
+  ],
+  [
+   "\\bužefom\\b",
+   "užetom"
+  ],
+  [
+   "\\bslefio\\b",
+   "sletio"
+  ],
+  [
+   "\\bdorofea\\b",
+   "dorotea"
+  ],
+  [
+   "\\bofpravio\\b",
+   "otpravio"
+  ],
+  [
+   "\\bzafočenje\\b",
+   "zatočenje"
+  ],
+  [
+   "\\bpohitifi\\b",
+   "pohititi"
+  ],
+  [
+   "\\bpripasaf\\b",
+   "pripasat"
+  ],
+  [
+   "\\bzasififi\\b",
+   "zasititi"
+  ],
+  [
+   "\\bfaoci\\b",
+   "taoci"
+  ],
+  [
+   "\\bfrapnji\\b",
+   "trapnji"
+  ],
+  [
+   "\\bpofopu\\b",
+   "potopu"
+  ],
+  [
+   "\\blizafi\\b",
+   "lizati"
+  ],
+  [
+   "\\bufire\\b",
+   "utire"
+  ],
+  [
+   "\\bfrepfe\\b",
+   "trepte"
+  ],
+  [
+   "\\bufovljena\\b",
+   "utovljena"
+  ],
+  [
+   "\\bfrulež\\b",
+   "trulež"
+  ],
+  [
+   "\\bpefrom\\b",
+   "petrom"
+  ],
+  [
+   "\\bofkupitelja\\b",
+   "otkupitelja"
+  ],
+  [
+   "\\bnajsramofnijem\\b",
+   "najsramotnijem"
+  ],
+  [
+   "\\bfvorbe\\b",
+   "tvorbe"
+  ],
+  [
+   "\\bzavisifi\\b",
+   "zavisiti"
+  ],
+  [
+   "\\bnesrefnici\\b",
+   "nesretnici"
+  ],
+  [
+   "\\bnesrefnih\\b",
+   "nesretnih"
+  ],
+  [
+   "\\blofovu\\b",
+   "lotovu"
+  ],
+  [
+   "\\bofklonila\\b",
+   "otklonila"
+  ],
+  [
+   "\\bdrhfavca\\b",
+   "drhtavca"
+  ],
+  [
+   "\\bfrpećim\\b",
+   "trpećim"
+  ],
+  [
+   "\\bzahfijevala\\b",
+   "zahtijevala"
+  ],
+  [
+   "\\bfrenutkom\\b",
+   "trenutkom"
+  ],
+  [
+   "\\buprfi\\b",
+   "uprti"
+  ],
+  [
+   "\\bprofimbom\\b",
+   "protimbom"
+  ],
+  [
+   "\\bmaferinu\\b",
+   "materinu"
+  ],
+  [
+   "\\bprofuslove\\b",
+   "protuslove"
+  ],
+  [
+   "\\bfovo\\b",
+   "tovo"
+  ],
+  [
+   "\\bnavrafio\\b",
+   "navratio"
+  ],
+  [
+   "\\bfrpeć\\b",
+   "trpeć"
+  ],
+  [
+   "\\bgolgofu\\b",
+   "golgotu"
+  ],
+  [
+   "\\bprefeškog\\b",
+   "preteškog"
+  ],
+  [
+   "\\bgolgofi\\b",
+   "golgoti"
+  ],
+  [
+   "\\bfrpeću\\b",
+   "trpeću"
+  ],
+  [
+   "\\blomifi\\b",
+   "lomiti"
+  ],
+  [
+   "\\bufočištem\\b",
+   "utočištem"
+  ],
+  [
+   "\\bpriticafi\\b",
+   "priticati"
+  ],
+  [
+   "\\busfrajni\\b",
+   "ustrajni"
+  ],
+  [
+   "\\brasufu\\b",
+   "rasutu"
+  ],
+  [
+   "\\bprisusfvujuć\\b",
+   "prisustvujuć"
+  ],
+  [
+   "\\bteofilakf\\b",
+   "teofilakt"
+  ],
+  [
+   "\\botrfi\\b",
+   "otrti"
+  ],
+  [
+   "\\brazlifi\\b",
+   "razliti"
+  ],
+  [
+   "\\bozloglasifelja\\b",
+   "ozloglasitelja"
+  ],
+  [
+   "\\buzrujanosfi\\b",
+   "uzrujanosti"
+  ],
+  [
+   "\\bfrojednog\\b",
+   "trojednog"
+  ],
+  [
+   "\\bdogadjafi\\b",
+   "dogadjati"
+  ],
+  [
+   "\\bdrhfanju\\b",
+   "drhtanju"
+  ],
+  [
+   "\\bzabrinufog\\b",
+   "zabrinutog"
+  ],
+  [
+   "\\bufješnoj\\b",
+   "utješnoj"
+  ],
+  [
+   "\\bzabifnosti\\b",
+   "zabitnosti"
+  ],
+  [
+   "\\bžrfvene\\b",
+   "žrtvene"
+  ],
+  [
+   "\\bhifiš\\b",
+   "hitiš"
+  ],
+  [
+   "\\bprosfrte\\b",
+   "prostrte"
+  ],
+  [
+   "\\bprostofi\\b",
+   "prostoti"
+  ],
+  [
+   "\\bprivezafi\\b",
+   "privezati"
+  ],
+  [
+   "\\buzdignufim\\b",
+   "uzdignutim"
+  ],
+  [
+   "\\bpufujuća\\b",
+   "putujuća"
+  ],
+  [
+   "\\bsuprofivno\\b",
+   "suprotivno"
+  ],
+  [
+   "\\bofhranila\\b",
+   "othranila"
+  ],
+  [
+   "\\bdavifi\\b",
+   "daviti"
+  ],
+  [
+   "\\bbujnosf\\b",
+   "bujnost"
+  ],
+  [
+   "\\bučistifelj\\b",
+   "učistitelj"
+  ],
+  [
+   "\\bfržio\\b",
+   "tržio"
+  ],
+  [
+   "\\bsazidafi\\b",
+   "sazidati"
+  ],
+  [
+   "\\bplofom\\b",
+   "plotom"
+  ],
+  [
+   "\\bfijesak\\b",
+   "tijesak"
+  ],
+  [
+   "\\bfežacima\\b",
+   "težacima"
+  ],
+  [
+   "\\bfežaci\\b",
+   "težaci"
+  ],
+  [
+   "\\bofvrdnufa\\b",
+   "otvrdnuta"
+  ],
+  [
+   "\\bzabezeknufim\\b",
+   "zabezeknutim"
+  ],
+  [
+   "\\bdeseferim\\b",
+   "deseterim"
+  ],
+  [
+   "\\bzavjefovane\\b",
+   "zavjetovane"
+  ],
+  [
+   "\\bfrnu\\b",
+   "trnu"
+  ],
+  [
+   "\\bfvrgju\\b",
+   "tvrgju"
+  ],
+  [
+   "\\bufovljene\\b",
+   "utovljene"
+  ],
+  [
+   "\\bufemeljenje\\b",
+   "utemeljenje"
+  ],
+  [
+   "\\bpofajnom\\b",
+   "potajnom"
+  ],
+  [
+   "\\bnajstrahovifije\\b",
+   "najstrahovitije"
+  ],
+  [
+   "\\busfi\\b",
+   "usti"
+  ],
+  [
+   "\\bodvrafio\\b",
+   "odvratio"
+  ],
+  [
+   "\\bdrzovitosf\\b",
+   "drzovitost"
+  ],
+  [
+   "\\bsmufila\\b",
+   "smutila"
+  ],
+  [
+   "\\bpočefom\\b",
+   "početom"
+  ],
+  [
+   "\\bslufeći\\b",
+   "sluteći"
+  ],
+  [
+   "\\bslijedif\\b",
+   "slijedit"
+  ],
+  [
+   "\\bsvjeflile\\b",
+   "svjetlile"
+  ],
+  [
+   "\\bfrsteniku\\b",
+   "trsteniku"
+  ],
+  [
+   "\\bpadajfe\\b",
+   "padajte"
+  ],
+  [
+   "\\bfatsku\\b",
+   "tatsku"
+  ],
+  [
+   "\\bfiječi\\b",
+   "tiječi"
+  ],
+  [
+   "\\buzrujafi\\b",
+   "uzrujati"
+  ],
+  [
+   "\\bofvorenoj\\b",
+   "otvorenoj"
+  ],
+  [
+   "\\bodšfetiti\\b",
+   "odštetiti"
+  ],
+  [
+   "\\bzafvorit\\b",
+   "zatvorit"
+  ],
+  [
+   "\\bushifio\\b",
+   "ushitio"
+  ],
+  [
+   "\\bganufo\\b",
+   "ganuto"
+  ],
+  [
+   "\\bforbu\\b",
+   "torbu"
+  ],
+  [
+   "\\bpunosfi\\b",
+   "punosti"
+  ],
+  [
+   "\\bneproklefu\\b",
+   "neprokletu"
+  ],
+  [
+   "\\bkrasofe\\b",
+   "krasote"
+  ],
+  [
+   "\\bmaferinoj\\b",
+   "materinoj"
+  ],
+  [
+   "\\bofkupifelja\\b",
+   "otkupitelja"
+  ],
+  [
+   "\\brasvjeflila\\b",
+   "rasvjetlila"
+  ],
+  [
+   "\\bisfrošiti\\b",
+   "istrošiti"
+  ],
+  [
+   "\\bufrnuo\\b",
+   "utrnuo"
+  ],
+  [
+   "\\bufješenjem\\b",
+   "utješenjem"
+  ],
+  [
+   "\\bsvjefleći\\b",
+   "svjetleći"
+  ],
+  [
+   "\\bfrapljeni\\b",
+   "trapljeni"
+  ],
+  [
+   "\\bzabifnoj\\b",
+   "zabitnoj"
+  ],
+  [
+   "\\bfrapljenju\\b",
+   "trapljenju"
+  ],
+  [
+   "\\bbogafiju\\b",
+   "bogatiju"
+  ],
+  [
+   "\\bšufeć\\b",
+   "šuteć"
+  ],
+  [
+   "\\bfvoiega\\b",
+   "tvojega"
+  ],
+  [
+   "\\bupotfrijebimo\\b",
+   "upotrijebimo"
+  ],
+  [
+   "\\bpromotfri\\b",
+   "promotri"
+  ],
+  [
+   "\\bftakov\\b",
+   "takov"
+  ],
+  [
+   "\\buftješitelja\\b",
+   "utješitelja"
+  ],
+  [
+   "\\bferefom\\b",
+   "teretom"
+  ],
+  [
+   "\\bferef\\b",
+   "teret"
+  ],
+  [
+   "\\bferefa\\b",
+   "tereta"
+  ],
+  [
+   "\\bferel\\b",
+   "teret"
+  ],
+  [
+   "\\btfrudnog\\b",
+   "trudnog"
+  ],
+  [
+   "\\bsakramentfu\\b",
+   "sakramentu"
+  ],
+  [
+   "\\bsakramenaft\\b",
+   "sakramenat"
+  ],
+  [
+   "\\bsefarinskog\\b",
+   "serafinskog"
+  ],
+  [
+   "\\bsmrftnoga\\b",
+   "smrtnoga"
+  ],
+  [
+   "\\bprefthodifi\\b",
+   "prethoditi"
+  ],
+  [
+   "\\biznufira\\b",
+   "iznutra"
+  ],
+  [
+   "\\bslufteć\\b",
+   "sluteć"
+  ],
+  [
+   "\\bftudji\\b",
+   "tudji"
+  ],
+  [
+   "\\bftrnove\\b",
+   "trnove"
+  ],
+  [
+   "\\bsmrfinoga\\b",
+   "smrtnoga"
+  ],
+  [
+   "\\bpresvefto\\b",
+   "presveto"
+  ],
+  [
+   "\\bpuftenim\\b",
+   "putenim"
+  ],
+  [
+   "\\bpoftajne\\b",
+   "potajne"
+  ],
+  [
+   "\\bfrenuiku\\b",
+   "trenutku"
+  ],
+  [
+   "\\bfvoiih\\b",
+   "tvojih"
+  ],
+  [
+   "\\bganutfljivi\\b",
+   "ganutljivi"
+  ],
+  [
+   "\\botfkupitelj\\b",
+   "otkupitelj"
+  ],
+  [
+   "\\bzadovoljnosif\\b",
+   "zadovoljnost"
+  ],
+  [
+   "\\bftudjem\\b",
+   "tudjem"
+  ],
+  [
+   "\\bljubomornosif\\b",
+   "ljubomornost"
+  ],
+  [
+   "\\bangustfin\\b",
+   "augustin"
+  ],
+  [
+   "\\bdotficali\\b",
+   "doticali"
+  ],
+  [
+   "\\botfvoreno\\b",
+   "otvoreno"
+  ],
+  [
+   "\\bftoli\\b",
+   "toli"
+  ],
+  [
+   "\\bpromatfraj\\b",
+   "promatraj"
+  ],
+  [
+   "\\bkleveftnici\\b",
+   "klevetnici"
+  ],
+  [
+   "\\bpromatfrajuć\\b",
+   "promatrajuć"
+  ],
+  [
+   "\\bprosvfjetljeni\\b",
+   "prosvjetljeni"
+  ],
+  [
+   "\\bkrofikost\\b",
+   "krotkost"
+  ],
+  [
+   "\\boholosft\\b",
+   "oholost"
+  ],
+  [
+   "\\bprotfiviš\\b",
+   "protiviš"
+  ],
+  [
+   "\\bdobrofta\\b",
+   "dobrota"
+  ],
+  [
+   "\\bzabrinutf\\b",
+   "zabrinut"
+  ],
+  [
+   "\\bnatfopljeno\\b",
+   "natopljeno"
+  ],
+  [
+   "\\bhrabrosft\\b",
+   "hrabrost"
+  ],
+  [
+   "\\btfrenutak\\b",
+   "trenutak"
+  ],
+  [
+   "\\bžrfiva\\b",
+   "žrtva"
+  ],
+  [
+   "\\bsamoftnog\\b",
+   "samotnog"
+  ],
+  [
+   "\\btfrapnja\\b",
+   "trapnja"
+  ],
+  [
+   "\\bprezirefte\\b",
+   "prezirete"
+  ],
+  [
+   "\\bslaftkosti\\b",
+   "slatkosti"
+  ],
+  [
+   "\\boćuljefi\\b",
+   "oćutjeti"
+  ],
+  [
+   "\\bpromatfranja\\b",
+   "promatranja"
+  ],
+  [
+   "\\bsramotfnoj\\b",
+   "sramotnoj"
+  ],
+  [
+   "\\bsrdifto\\b",
+   "srdito"
+  ],
+  [
+   "\\burlikafti\\b",
+   "urlikati"
+  ],
+  [
+   "\\bftumačenje\\b",
+   "tumačenje"
+  ],
+  [
+   "\\bganutfi\\b",
+   "ganuti"
+  ],
+  [
+   "\\bdostfojanstvom\\b",
+   "dostojanstvom"
+  ],
+  [
+   "\\bvidjeft\\b",
+   "vidjet"
+  ],
+  [
+   "\\bushift\\b",
+   "ushit"
+  ],
+  [
+   "\\bdodjifte\\b",
+   "dodjite"
+  ],
+  [
+   "\\bukratfko\\b",
+   "ukratko"
+  ],
+  [
+   "\\bsavijestf\\b",
+   "savijest"
+  ],
+  [
+   "\\bstfofinu\\b",
+   "stotinu"
+  ],
+  [
+   "\\bustfrpljenje\\b",
+   "ustrpljenje"
+  ],
+  [
+   "\\bpufinika\\b",
+   "putnika"
+  ],
+  [
+   "\\bstfrahovita\\b",
+   "strahovita"
+  ],
+  [
+   "\\bžrivovafi\\b",
+   "žrtvovati"
+  ],
+  [
+   "\\bplamtfeći\\b",
+   "plamteći"
+  ],
+  [
+   "\\btfoli\\b",
+   "toli"
+  ],
+  [
+   "\\bsfrakovitim\\b",
+   "strahovitim"
+  ],
+  [
+   "\\bsmufniu\\b",
+   "smutnju"
+  ],
+  [
+   "\\bočiftovat\\b",
+   "očitovat"
+  ],
+  [
+   "\\bsamotfne\\b",
+   "samotne"
+  ],
+  [
+   "\\bofhranitelju\\b",
+   "othranitelju"
+  ],
+  [
+   "\\bufješilelja\\b",
+   "utješitelja"
+  ],
+  [
+   "\\bfrapnik\\b",
+   "trapnik"
+  ],
+  [
+   "\\bfrapnika\\b",
+   "trapnika"
+  ],
+  [
+   "\\bfrapnikom\\b",
+   "trapnikom"
+  ],
+  [
+   "\\bupofrebljuj\\b",
+   "upotrebljuj"
+  ],
+  [
+   "\\bupofrebljuješ\\b",
+   "upotrebljuješ"
+  ],
+  [
+   "\\bkašfige\\b",
+   "kaštige"
+  ],
+  [
+   "\\bkašfigu\\b",
+   "kaštigu"
+  ],
+  [
+   "\\bkašfigovati\\b",
+   "kaštigovati"
+  ],
+  [
+   "\\bkašfigovan\\b",
+   "kaštigovan"
+  ],
+  [
+   "\\busfrpliv\\b",
+   "ustrpljiv"
+  ],
+  [
+   "\\bapošfolove\\b",
+   "apoštolove"
+  ],
+  [
+   "\\belisabefinoj\\b",
+   "elisabetinoj"
+  ],
+  [
+   "\\bofivefske\\b",
+   "olivetske"
+  ],
+  [
+   "\\bolivefsku\\b",
+   "olivetsku"
+  ],
+  [
+   "\\bofivetske\\b",
+   "olivetske"
+  ],
+  [
+   "\\bfolikratkog\\b",
+   "tolikratkog"
+  ],
+  [
+   "\\bmofnog\\b",
+   "motnog"
+  ],
+  [
+   "\\bfežeće\\b",
+   "težeće"
+  ],
+  [
+   "\\bteofitakt\\b",
+   "teofilakt"
+  ],
+  [
+   "\\bspasifejla\\b",
+   "spasitelja"
+  ],
+  [
+   "\\bsfotnikovo\\b",
+   "stotnikovo"
+  ],
+  [
+   "\\bfugujućima\\b",
+   "tugujućima"
+  ],
+  [
+   "\\bfruneće\\b",
+   "truneće"
+  ],
+  [
+   "\\bneutfješljivost\\b",
+   "neutješljivost"
+  ],
+  [
+   "\\bsakrifosti\\b",
+   "sakritosti"
+  ],
+  [
+   "\\bnadvladjivafi\\b",
+   "nadvladjivati"
+  ],
+  [
+   "\\bprofivmnicima\\b",
+   "protivnicima"
+  ],
+  [
+   "\\bgosifma\\b",
+   "gostima"
+  ],
+  [
+   "\\brasvjeflene\\b",
+   "rasvjetlene"
+  ],
+  [
+   "\\bfoli\\b",
+   "toli"
+  ],
+  [
+   "\\bisfinu\\b",
+   "istinu"
+  ],
+  [
+   "\\bisfina\\b",
+   "istina"
+  ],
+  [
+   "\\bisfine\\b",
+   "istine"
+  ],
+  [
+   "\\bisfini\\b",
+   "istini"
+  ],
+  [
+   "\\bfrake\\b",
+   "trake"
+  ],
+  [
+   "\\bhifi\\b",
+   "hiti"
+  ],
+  [
+   "\\bobrafi\\b",
+   "obrati"
+  ],
+  [
+   "\\bsmufe\\b",
+   "smute"
+  ],
+  [
+   "\\bsfrani\\b",
+   "strani"
+  ],
+  [
+   "\\bfamo\\b",
+   "tamo"
+  ],
+  [
+   "\\bisfoka\\b",
+   "istoka"
+  ],
+  [
+   "\\bfuzi\\b",
+   "tuzi"
+  ],
+  [
+   "\\bfer\\b",
+   "ter"
+  ],
+  [
+   "\\bProsvijefljenja\\b",
+   "Prosvijetljenja"
+  ],
+  [
+   "\\bFi\\b",
+   "Ti"
+  ],
+  [
+   "\\bFihoj\\b",
+   "Tihoj"
+  ],
+  [
+   "\\bFo\\b",
+   "To"
+  ],
+  [
+   "\\bFe\\b",
+   "Te"
+  ],
+  [
+   "\\bOfopi\\b",
+   "Otopi"
+  ],
+  [
+   "\\bOfklonimo\\b",
+   "Otklonimo"
+  ],
+  [
+   "\\bFrapili\\b",
+   "Trapili"
+  ],
+  [
+   "\\bFihi\\b",
+   "Tihi"
+  ],
+  [
+   "\\bProfivite\\b",
+   "Protivite"
+  ],
+  [
+   "\\bFu\\b",
+   "Tu"
+  ],
+  [
+   "\\bOfkupljenju\\b",
+   "Otkupljenju"
+  ],
+  [
+   "\\bOfpuštenja\\b",
+   "Otpuštenja"
+  ],
+  [
+   "\\bOfajstveni\\b",
+   "Otajstveni"
+  ],
+  [
+   "\\bPromofri\\b",
+   "Promotri"
+  ],
+  [
+   "\\bProsvijefljenju\\b",
+   "Prosvijetljenju"
+  ],
+  [
+   "\\bFa\\b",
+   "Ta"
+  ],
+  [
+   "\\bUfješiteljem\\b",
+   "Utješiteljem"
+  ],
+  [
+   "\\bUfočištu\\b",
+   "Utočištu"
+  ],
+  [
+   "\\bOfud\\b",
+   "Otud"
+  ],
+  [
+   "\\bUfješitelju\\b",
+   "Utješitelju"
+  ],
+  [
+   "\\bFopli\\b",
+   "Topli"
+  ],
+  [
+   "\\bFiho\\b",
+   "Tiho"
+  ],
+  [
+   "\\bPredslavifi\\b",
+   "Predslaviti"
+  ],
+  [
+   "\\bFražeć\\b",
+   "Tražeć"
+  ],
+  [
+   "\\bProfuslovje\\b",
+   "Protuslovje"
+  ],
+  [
+   "\\bFrapnja\\b",
+   "Trapnja"
+  ],
+  [
+   "\\bOfvorenu\\b",
+   "Otvorenu"
+  ],
+  [
+   "\\bUfopiš\\b",
+   "Utopiš"
+  ],
+  [
+   "\\bOfajstvenoj\\b",
+   "Otajstvenoj"
+  ],
+  [
+   "\\bFolikima\\b",
+   "Tolikima"
+  ],
+  [
+   "\\bPrijafnim\\b",
+   "Prijatnim"
+  ],
+  [
+   "\\bFumara\\b",
+   "Tumara"
+  ],
+  [
+   "\\bFamnoj\\b",
+   "Tamnoj"
+  ],
+  [
+   "\\bFudjinac\\b",
+   "Tudjinac"
+  ],
+  [
+   "\\bOfkuda\\b",
+   "Otkuda"
+  ],
+  [
+   "\\bPrefrpjelo\\b",
+   "Pretrpjelo"
+  ],
+  [
+   "\\bUfješljivu\\b",
+   "Utješljivu"
+  ],
+  [
+   "\\bOfpora\\b",
+   "Otpora"
+  ],
+  [
+   "\\bFežiš\\b",
+   "Težiš"
+  ],
+  [
+   "\\bFakvima\\b",
+   "Takvima"
+  ],
+  [
+   "\\bFraženje\\b",
+   "Traženje"
+  ],
+  [
+   "\\bProfiviš\\b",
+   "Protiviš"
+  ],
+  [
+   "\\bOfpuštamo\\b",
+   "Otpuštamo"
+  ],
+  [
+   "\\bFifa\\b",
+   "Tita"
+  ],
+  [
+   "\\bOfpusti\\b",
+   "Otpusti"
+  ],
+  [
+   "\\bPrisfrižena\\b",
+   "Pristrižena"
+  ],
+  [
+   "\\bProklefima\\b",
+   "Prokletima"
+  ],
+  [
+   "\\bPrisfupljuješ\\b",
+   "Pristupljuješ"
+  ],
+  [
+   "\\bOfkupiteljeva\\b",
+   "Otkupiteljeva"
+  ],
+  [
+   "\\bPropefog\\b",
+   "Propetog"
+  ],
+  [
+   "\\bFridesef\\b",
+   "Trideset"
+  ],
+  [
+   "\\bFeškoći\\b",
+   "Teškoći"
+  ],
+  [
+   "\\bOfprt\\b",
+   "Otprt"
+  ],
+  [
+   "\\bFihom\\b",
+   "Tihom"
+  ],
+  [
+   "\\bFrti\\b",
+   "Trti"
+  ],
+  [
+   "\\bOfkupiteljeve\\b",
+   "Otkupiteljeve"
+  ],
+  [
+   "\\bIsplafio\\b",
+   "Isplatio"
+  ],
+  [
+   "\\bFrenufak\\b",
+   "Trenutak"
+  ],
+  [
+   "\\bFrojno\\b",
+   "Trojno"
+  ],
+  [
+   "\\bPrijefiš\\b",
+   "Prijetiš"
+  ],
+  [
+   "\\bFrojedni\\b",
+   "Trojedni"
+  ],
+  [
+   "\\bPromafrajuć\\b",
+   "Promatrajuć"
+  ],
+  [
+   "\\bProfuslovni\\b",
+   "Protuslovni"
+  ],
+  [
+   "\\bUfemeljili\\b",
+   "Utemeljili"
+  ],
+  [
+   "\\bOfešćava\\b",
+   "Otešćava"
+  ],
+  [
+   "\\bOfrovnim\\b",
+   "Otrovnim"
+  ],
+  [
+   "\\bOfrovu\\b",
+   "Otrovu"
+  ],
+  [
+   "\\bUfješljiva\\b",
+   "Utješljiva"
+  ],
+  [
+   "\\bOfkupitelju\\b",
+   "Otkupitelju"
+  ],
+  [
+   "\\bProsvjeflila\\b",
+   "Prosvjetlila"
+  ],
+  [
+   "\\bFrajući\\b",
+   "Trajući"
+  ],
+  [
+   "\\bOfidjite\\b",
+   "Otidjite"
+  ],
+  [
+   "\\bFroše\\b",
+   "Troše"
+  ],
+  [
+   "\\bOfajstvenu\\b",
+   "Otajstvenu"
+  ],
+  [
+   "\\bFrapiš\\b",
+   "Trapiš"
+  ],
+  [
+   "\\bPrakfični\\b",
+   "Praktični"
+  ],
+  [
+   "\\bOfkupljenog\\b",
+   "Otkupljenog"
+  ],
+  [
+   "\\bFake\\b",
+   "Take"
+  ],
+  [
+   "\\bPrifužite\\b",
+   "Pritužite"
+  ],
+  [
+   "\\bProfivifi\\b",
+   "Protiviti"
+  ],
+  [
+   "\\bPromofriš\\b",
+   "Promotriš"
+  ],
+  [
+   "\\bFužitelja\\b",
+   "Tužitelja"
+  ],
+  [
+   "\\bFužitelje\\b",
+   "Tužitelje"
+  ],
+  [
+   "\\bUfješljivo\\b",
+   "Utješljivo"
+  ],
+  [
+   "\\bForbicu\\b",
+   "Torbicu"
+  ],
+  [
+   "\\bOfpravio\\b",
+   "Otpravio"
+  ],
+  [
+   "\\bPripasaf\\b",
+   "Pripasat"
+  ],
+  [
+   "\\bFaoci\\b",
+   "Taoci"
+  ],
+  [
+   "\\bFrapnji\\b",
+   "Trapnji"
+  ],
+  [
+   "\\bUfire\\b",
+   "Utire"
+  ],
+  [
+   "\\bFrepfe\\b",
+   "Trepte"
+  ],
+  [
+   "\\bUfovljena\\b",
+   "Utovljena"
+  ],
+  [
+   "\\bFrulež\\b",
+   "Trulež"
+  ],
+  [
+   "\\bOfkupitelja\\b",
+   "Otkupitelja"
+  ],
+  [
+   "\\bFvorbe\\b",
+   "Tvorbe"
+  ],
+  [
+   "\\bOfklonila\\b",
+   "Otklonila"
+  ],
+  [
+   "\\bFrpećim\\b",
+   "Trpećim"
+  ],
+  [
+   "\\bFrenutkom\\b",
+   "Trenutkom"
+  ],
+  [
+   "\\bProfimbom\\b",
+   "Protimbom"
+  ],
+  [
+   "\\bProfuslove\\b",
+   "Protuslove"
+  ],
+  [
+   "\\bFovo\\b",
+   "Tovo"
+  ],
+  [
+   "\\bFrpeć\\b",
+   "Trpeć"
+  ],
+  [
+   "\\bPrefeškog\\b",
+   "Preteškog"
+  ],
+  [
+   "\\bFrpeću\\b",
+   "Trpeću"
+  ],
+  [
+   "\\bUfočištem\\b",
+   "Utočištem"
+  ],
+  [
+   "\\bPriticafi\\b",
+   "Priticati"
+  ],
+  [
+   "\\bPrisusfvujuć\\b",
+   "Prisustvujuć"
+  ],
+  [
+   "\\bFrojednog\\b",
+   "Trojednog"
+  ],
+  [
+   "\\bUfješnoj\\b",
+   "Utješnoj"
+  ],
+  [
+   "\\bProsfrte\\b",
+   "Prostrte"
+  ],
+  [
+   "\\bProstofi\\b",
+   "Prostoti"
+  ],
+  [
+   "\\bPrivezafi\\b",
+   "Privezati"
+  ],
+  [
+   "\\bOfhranila\\b",
+   "Othranila"
+  ],
+  [
+   "\\bFržio\\b",
+   "Tržio"
+  ],
+  [
+   "\\bFijesak\\b",
+   "Tijesak"
+  ],
+  [
+   "\\bFežacima\\b",
+   "Težacima"
+  ],
+  [
+   "\\bFežaci\\b",
+   "Težaci"
+  ],
+  [
+   "\\bOfvrdnufa\\b",
+   "Otvrdnuta"
+  ],
+  [
+   "\\bFrnu\\b",
+   "Trnu"
+  ],
+  [
+   "\\bFvrgju\\b",
+   "Tvrgju"
+  ],
+  [
+   "\\bUfovljene\\b",
+   "Utovljene"
+  ],
+  [
+   "\\bUfemeljenje\\b",
+   "Utemeljenje"
+  ],
+  [
+   "\\bFrsteniku\\b",
+   "Trsteniku"
+  ],
+  [
+   "\\bFatsku\\b",
+   "Tatsku"
+  ],
+  [
+   "\\bFiječi\\b",
+   "Tiječi"
+  ],
+  [
+   "\\bOfvorenoj\\b",
+   "Otvorenoj"
+  ],
+  [
+   "\\bForbu\\b",
+   "Torbu"
+  ],
+  [
+   "\\bOfkupifelja\\b",
+   "Otkupitelja"
+  ],
+  [
+   "\\bIsfrošiti\\b",
+   "Istrošiti"
+  ],
+  [
+   "\\bUfrnuo\\b",
+   "Utrnuo"
+  ],
+  [
+   "\\bUfješenjem\\b",
+   "Utješenjem"
+  ],
+  [
+   "\\bFrapljeni\\b",
+   "Trapljeni"
+  ],
+  [
+   "\\bFrapljenju\\b",
+   "Trapljenju"
+  ],
+  [
+   "\\bFvoiega\\b",
+   "Tvojega"
+  ],
+  [
+   "\\bPromotfri\\b",
+   "Promotri"
+  ],
+  [
+   "\\bFtakov\\b",
+   "Takov"
+  ],
+  [
+   "\\bUftješitelja\\b",
+   "Utješitelja"
+  ],
+  [
+   "\\bFerefom\\b",
+   "Teretom"
+  ],
+  [
+   "\\bFeref\\b",
+   "Teret"
+  ],
+  [
+   "\\bFerefa\\b",
+   "Tereta"
+  ],
+  [
+   "\\bFerel\\b",
+   "Teret"
+  ],
+  [
+   "\\bPrefthodifi\\b",
+   "Prethoditi"
+  ],
+  [
+   "\\bFtudji\\b",
+   "Tudji"
+  ],
+  [
+   "\\bFtrnove\\b",
+   "Trnove"
+  ],
+  [
+   "\\bPresvefto\\b",
+   "Presveto"
+  ],
+  [
+   "\\bFrenuiku\\b",
+   "Trenutku"
+  ],
+  [
+   "\\bFvoiih\\b",
+   "Tvojih"
+  ],
+  [
+   "\\bFtudjem\\b",
+   "Tudjem"
+  ],
+  [
+   "\\bFtoli\\b",
+   "Toli"
+  ],
+  [
+   "\\bPromatfraj\\b",
+   "Promatraj"
+  ],
+  [
+   "\\bPromatfrajuć\\b",
+   "Promatrajuć"
+  ],
+  [
+   "\\bProsvfjetljeni\\b",
+   "Prosvjetljeni"
+  ],
+  [
+   "\\bProtfiviš\\b",
+   "Protiviš"
+  ],
+  [
+   "\\bPrezirefte\\b",
+   "Prezirete"
+  ],
+  [
+   "\\bPromatfranja\\b",
+   "Promatranja"
+  ],
+  [
+   "\\bFtumačenje\\b",
+   "Tumačenje"
+  ],
+  [
+   "\\bOfhranitelju\\b",
+   "Othranitelju"
+  ],
+  [
+   "\\bUfješilelja\\b",
+   "Utješitelja"
+  ],
+  [
+   "\\bFrapnik\\b",
+   "Trapnik"
+  ],
+  [
+   "\\bFrapnika\\b",
+   "Trapnika"
+  ],
+  [
+   "\\bFrapnikom\\b",
+   "Trapnikom"
+  ],
+  [
+   "\\bUpofrebljuj\\b",
+   "Upotrebljuj"
+  ],
+  [
+   "\\bOfivefske\\b",
+   "Olivetske"
+  ],
+  [
+   "\\bOfivetske\\b",
+   "Olivetske"
+  ],
+  [
+   "\\bFolikratkog\\b",
+   "Tolikratkog"
+  ],
+  [
+   "\\bFežeće\\b",
+   "Težeće"
+  ],
+  [
+   "\\bFugujućima\\b",
+   "Tugujućima"
+  ],
+  [
+   "\\bFruneće\\b",
+   "Truneće"
+  ],
+  [
+   "\\bProfivmnicima\\b",
+   "Protivnicima"
+  ],
+  [
+   "\\bFoli\\b",
+   "Toli"
+  ],
+  [
+   "\\bIsfinu\\b",
+   "Istinu"
+  ],
+  [
+   "\\bIsfina\\b",
+   "Istina"
+  ],
+  [
+   "\\bIsfine\\b",
+   "Istine"
+  ],
+  [
+   "\\bIsfini\\b",
+   "Istini"
+  ],
+  [
+   "\\bFrake\\b",
+   "Trake"
+  ],
+  [
+   "\\bFamo\\b",
+   "Tamo"
+  ],
+  [
+   "\\bIsfoka\\b",
+   "Istoka"
+  ],
+  [
+   "\\bFuzi\\b",
+   "Tuzi"
+  ],
+  [
+   "\\bFer\\b",
+   "Ter"
+  ],
+  [
+   "\\blakobovom\\b",
+   "Jakobovom"
+  ],
+  [
+   "\\blakobov\\b",
+   "Jakobov"
+  ],
+  [
+   "\\blona\\b",
+   "Jona"
+  ],
+  [
+   "\\blon\\b",
+   "Jon"
+  ],
+  [
+   "\\blob\\b",
+   "Job"
+  ],
+  [
+   "\\bloba\\b",
+   "Joba"
+  ],
+  [
+   "\\blobu\\b",
+   "Jobu"
+  ],
+  [
+   "\\blosip\\b",
+   "Josip"
+  ],
+  [
+   "\\blosipa\\b",
+   "Josipa"
+  ],
+  [
+   "\\blosipovu\\b",
+   "Josipovu"
+  ],
+  [
+   "\\blordanu\\b",
+   "Jordanu"
+  ],
+  [
+   "\\blerusolim\\b",
+   "Jerusolim"
+  ],
+  [
+   "\\blerusolima\\b",
+   "Jerusolima"
+  ],
+  [
+   "\\blerusolimskoj\\b",
+   "Jerusolimskoj"
+  ],
+  [
+   "\\bleronima\\b",
+   "Jeronima"
+  ],
+  [
+   "\\bler\\b",
+   "Jer"
+  ],
+  [
+   "\\blosafatskoj\\b",
+   "Josafatskoj"
+  ],
+  [
+   "\\blosatatskoj\\b",
+   "Josafatskoj"
+  ],
+  [
+   "\\blozafatsku\\b",
+   "Jozafatsku"
+  ],
+  [
+   "\\blesi\\b",
+   "Jesi"
+  ],
+  [
+   "\\blao\\b",
+   "Jao"
+  ],
+  [
+   "\\blair\\b",
+   "Jair"
+  ],
+  [
+   "\\blustinianski\\b",
+   "Justinianski"
+  ],
+  [
+   "\\blsusu\\b",
+   "Isusu"
+  ],
+  [
+   "\\bpotrebrta\\b",
+   "potrebna"
+  ],
+  [
+   "\\bsvegaj\\b",
+   "svega"
+  ],
+  [
+   "\\bpromislil\\b",
+   "promisli!"
+  ],
+  [
+   "\\bmanikaju\\b",
+   "manjkaju"
+  ],
+  [
+   "\\bmanikala\\b",
+   "manjkala"
+  ],
+  [
+   "\\bnapaiaju\\b",
+   "napajaju"
+  ],
+  [
+   "\\bposirijenja\\b",
+   "posirjenja"
+  ],
+  [
+   "\\boćuljeli\\b",
+   "oćutjeli"
+  ],
+  [
+   "\\brazičitih\\b",
+   "različitih"
+  ],
+  [
+   "\\bčuditil\\b",
+   "čuditi!"
+  ],
+  [
+   "\\bbobožnost\\b",
+   "pobožnost"
+  ],
+  [
+   "\\bjemoje\\b",
+   "je moje"
+  ],
+  [
+   "\\bkolikoputa\\b",
+   "koliko puta"
+  ],
+  [
+   "\\bselarinskoga\\b",
+   "serafinskoga"
+  ],
+  [
+   "\\bsetarinskog\\b",
+   "serafinskog"
+  ],
+  [
+   "\\bseratinski\\b",
+   "serafinski"
+  ],
+  [
+   "\\bseralinskom\\b",
+   "serafinskom"
+  ],
+  [
+   "\\bseralina\\b",
+   "serafina"
+  ],
+  [
+   "\\bsetalinskog\\b",
+   "serafinskog"
+  ],
+  [
+   "\\bblagujei\\b",
+   "blaguje i"
+  ],
+  [
+   "\\bnarijesio\\b",
+   "nariješio"
+  ],
+  [
+   "\\bnarijesiše\\b",
+   "nariješiše"
+  ],
+  [
+   "\\bnačinomveli\\b",
+   "načinom veli"
+  ],
+  [
+   "\\buiješenje\\b",
+   "utješenje"
+  ],
+  [
+   "\\bnedokućivo\\b",
+   "nedokučivo"
+  ],
+  [
+   "\\bnedokućiva\\b",
+   "nedokučiva"
+  ],
+  [
+   "\\bnedokućivom\\b",
+   "nedokučivom"
+  ],
+  [
+   "\\bsvječicu\\b",
+   "svjećicu"
+  ],
+  [
+   "\\bplamlili\\b",
+   "plamtili"
+  ],
+  [
+   "\\bplamltila\\b",
+   "plamtila"
+  ],
+  [
+   "\\bilahkoga\\b",
+   "i lahkoga"
+  ],
+  [
+   "\\bizvranredno\\b",
+   "izvanredno"
+  ],
+  [
+   "\\bpokaino\\b",
+   "pokajno"
+  ],
+  [
+   "\\bnesnoslji\\b",
+   "nesnosni"
+  ],
+  [
+   "\\bnedjelnom\\b",
+   "nedjeljnom"
+  ],
+  [
+   "\\bljubavmožda\\b",
+   "ljubav možda"
+  ],
+  [
+   "\\btibudu\\b",
+   "ti budu"
+  ],
+  [
+   "\\bprefsfojnika\\b",
+   "predstojnika"
+  ],
+  [
+   "\\btarizejskom\\b",
+   "farizejskom"
+  ],
+  [
+   "\\biarizejski\\b",
+   "farizejski"
+  ],
+  [
+   "\\biarizejskog\\b",
+   "farizejskog"
+  ],
+  [
+   "\\biarizej\\b",
+   "farizej"
+  ],
+  [
+   "\\biarizeji\\b",
+   "farizeji"
+  ],
+  [
+   "\\blarizejevo\\b",
+   "farizejevo"
+  ],
+  [
+   "\\biranjevcu\\b",
+   "franjevcu"
+  ],
+  [
+   "\\biranjevačkom\\b",
+   "franjevačkom"
+  ],
+  [
+   "\\biranjevačku\\b",
+   "franjevačku"
+  ],
+  [
+   "\\briesretne\\b",
+   "nesretne"
+  ],
+  [
+   "\\bkroikoga\\b",
+   "krotkoga"
+  ],
+  [
+   "\\bkroikog\\b",
+   "krotkog"
+  ],
+  [
+   "\\bprivlaćiti\\b",
+   "privlačiti"
+  ],
+  [
+   "\\bpribraiao\\b",
+   "pribrajao"
+  ],
+  [
+   "\\bnapadnemožeš\\b",
+   "napadne možeš"
+  ],
+  [
+   "\\bšŠtalici\\b",
+   "štalici"
+  ],
+  [
+   "\\bogorčenjai\\b",
+   "ogorčenja i"
+  ],
+  [
+   "\\bdušel\\b",
+   "duše!"
+  ],
+  [
+   "\\bpfigodom\\b",
+   "prigodom"
+  ],
+  [
+   "\\bsfavili\\b",
+   "stavili"
+  ],
+  [
+   "\\bneprijajelja\\b",
+   "neprijatelja"
+  ],
+  [
+   "\\bubogs\\b",
+   "uboga"
+  ],
+  [
+   "\\bpropepoga\\b",
+   "propetoga"
+  ],
+  [
+   "\\btremutke\\b",
+   "trenutke"
+  ],
+  [
+   "\\btremutak\\b",
+   "trenutak"
+  ],
+  [
+   "\\bfremutku\\b",
+   "trenutku"
+  ],
+  [
+   "\\bsvečenićkoga\\b",
+   "svećeničkoga"
+  ],
+  [
+   "\\bmunogobroj\\b",
+   "mnogobroj"
+  ],
+  [
+   "\\boholnosti\\b",
+   "oholosti"
+  ],
+  [
+   "\\bdjetinszo\\b",
+   "djetinstvo"
+  ],
+  [
+   "\\bdotakruće\\b",
+   "dotaknuće"
+  ],
+  [
+   "\\bkojeglase\\b",
+   "koje glase"
+  ],
+  [
+   "\\bkojite\\b",
+   "koji te"
+  ],
+  [
+   "\\bbogatsvom\\b",
+   "bogatstvom"
+  ],
+  [
+   "\\bmogima\\b",
+   "nogama"
+  ],
+  [
+   "\\bizliječij\\b",
+   "izliječi"
+  ],
+  [
+   "\\bjošimadu\\b",
+   "još imadu"
+  ],
+  [
+   "\\bprigodukoja\\b",
+   "prigodu koja"
+  ],
+  [
+   "\\bedovnika\\b",
+   "redovnika"
+  ],
+  [
+   "\\bedovnik\\b",
+   "redovnik"
+  ],
+  [
+   "\\bslijedilii\\b",
+   "slijedili i"
+  ],
+  [
+   "\\bpomiznosti\\b",
+   "poniznosti"
+  ],
+  [
+   "\\bkaxo\\b",
+   "kako"
+  ],
+  [
+   "\\bzanemarimousprkos\\b",
+   "zanemarimo usprkos"
+  ],
+  [
+   "\\bizbjegavamodjerbuduć\\b",
+   "izbjegavamo, jer buduć"
+  ],
+  [
+   "\\bliječnikaito\\b",
+   "liječnika i to"
+  ],
+  [
+   "\\bćuiljivi\\b",
+   "ćutljivi"
+  ],
+  [
+   "\\bčedfošću\\b",
+   "čednošću"
+  ],
+  [
+   "\\bćustvima\\b",
+   "čuvstvima"
+  ],
+  [
+   "\\buživanjesada\\b",
+   "uživanje sada"
+  ],
+  [
+   "\\bnemogućomdušo\\b",
+   "nemogućom dušo"
+  ],
+  [
+   "\\bofkupiteljeve\\b",
+   "otkupiteljeve"
+  ],
+  [
+   "\\bnebasamog\\b",
+   "neba samog"
+  ],
+  [
+   "\\bblagosovnim\\b",
+   "blagoslovnim"
+  ],
+  [
+   "\\bkiuge\\b",
+   "kuge"
+  ],
+  [
+   "\\bmijosti\\b",
+   "milosti"
+  ],
+  [
+   "\\bnesrefrriku\\b",
+   "nesretniku"
+  ],
+  [
+   "\\bmaterins\\b",
+   "materina"
+  ],
+  [
+   "\\bisamo\\b",
+   "i samo"
+  ],
+  [
+   "\\bjesamo\\b",
+   "je samo"
+  ],
+  [
+   "\\biredovnik\\b",
+   "i redovnik"
+  ],
+  [
+   "\\bblaqu\\b",
+   "blagu"
+  ],
+  [
+   "\\brijegovim\\b",
+   "njegovim"
+  ],
+  [
+   "\\bsvojir\\b",
+   "svojim"
+  ],
+  [
+   "\\bsvojiim\\b",
+   "svojim"
+  ],
+  [
+   "\\bprdpetog\\b",
+   "propetog"
+  ],
+  [
+   "\\bstrahoovito\\b",
+   "strahovito"
+  ],
+  [
+   "\\btebisam\\b",
+   "tebi sam"
+  ],
+  [
+   "\\bvelisv\\b",
+   "veli sv"
+  ],
+  [
+   "\\bkrćani\\b",
+   "kršćani"
+  ],
+  [
+   "\\bdalnjeg\\b",
+   "daljnjeg"
+  ],
+  [
+   "\\bgcdine\\b",
+   "godine"
+  ],
+  [
+   "\\bsvojojdjeci\\b",
+   "svojoj djeci"
+  ],
+  [
+   "\\bpripravnošćn\\b",
+   "pripravnošću"
+  ],
+  [
+   "\\bbrimu\\b",
+   "brinu"
+  ],
+  [
+   "\\binačebuduć\\b",
+   "inače buduć"
+  ],
+  [
+   "\\bdijeteprovidnosti\\b",
+   "dijete providnosti"
+  ],
+  [
+   "\\bzaslužilil\\b",
+   "zaslužili!"
+  ],
+  [
+   "\\bzapustiol\\b",
+   "zapustio!"
+  ],
+  [
+   "\\bipsovke\\b",
+   "i psovke"
+  ],
+  [
+   "\\bsvijetu'je\\b",
+   "svijetu je"
+  ],
+  [
+   "\\bkrstiteti\\b",
+   "krstitelj"
+  ],
+  [
+   "\\baposiolovoj\\b",
+   "apostolovoj"
+  ],
+  [
+   "\\bprestaježivjeti\\b",
+   "prestaje živjeti"
+  ],
+  [
+   "\\bstrarješine\\b",
+   "starješine"
+  ],
+  [
+   "\\bzadna\\b",
+   "zadnja"
+  ],
+  [
+   "\\bzadne\\b",
+   "zadnje"
+  ],
+  [
+   "\\bpriiateljicom\\b",
+   "prijateljicom"
+  ],
+  [
+   "\\buiamo\\b",
+   "ujamo"
+  ],
+  [
+   "\\bstajalapiše\\b",
+   "stajala piše"
+  ],
+  [
+   "\\bprvensvta\\b",
+   "prvenstva"
+  ],
+  [
+   "\\bnameinom\\b",
+   "nametnom"
+  ],
+  [
+   "\\bnepameinom\\b",
+   "nepametnom"
+  ],
+  [
+   "\\bposlušŠati\\b",
+   "poslušati"
+  ],
+  [
+   "\\bćemerom\\b",
+   "čemerom"
+  ],
+  [
+   "\\bnezahwvalnost\\b",
+   "nezahvalnost"
+  ],
+  [
+   "\\bsudsvaki\\b",
+   "sud svaki"
+  ],
+  [
+   "\\bnemilosdna\\b",
+   "nemilosrdna"
+  ],
+  [
+   "\\bubogogog\\b",
+   "ubogog"
+  ],
+  [
+   "\\bgovorilsus\\b",
+   "govori Isus"
+  ],
+  [
+   "\\bgrijejeha\\b",
+   "grijeha"
+  ],
+  [
+   "\\buvijek'na\\b",
+   "uvijek na"
+  ],
+  [
+   "\\brloću\\b",
+   "zloću"
+  ],
+  [
+   "\\brazmišlaj\\b",
+   "razmišljaj"
+  ],
+  [
+   "\\brazimišljaj\\b",
+   "razmišljaj"
+  ],
+  [
+   "\\bramišljaj\\b",
+   "razmišljaj"
+  ],
+  [
+   "\\brasmišljaj\\b",
+   "razmišljaj"
+  ],
+  [
+   "\\brazmišliai\\b",
+   "razmišljaj"
+  ],
+  [
+   "\\bpromailraj\\b",
+   "promatraj"
+  ],
+  [
+   "\\bpomatfraj\\b",
+   "promatraj"
+  ],
+  [
+   "\\bpromatajuć\\b",
+   "promatrajuć"
+  ],
+  [
+   "\\bvoadom\\b",
+   "vodom"
+  ],
+  [
+   "\\bosvrčuć\\b",
+   "osvrćuć"
+  ],
+  [
+   "\\blačama\\b",
+   "laćama"
+  ],
+  [
+   "\\bgrizor\\b",
+   "prizor"
+  ],
+  [
+   "\\bigrajudok\\b",
+   "igraju dok"
+  ],
+  [
+   "\\bpožrivorosti\\b",
+   "požrtvovnosti"
+  ],
+  [
+   "\\bistroošen\\b",
+   "istrošen"
+  ],
+  [
+   "\\bjeuamput\\b",
+   "jedamput"
+  ],
+  [
+   "\\bgnjojnih\\b",
+   "gnojnih"
+  ],
+  [
+   "\\bštupaš\\b",
+   "stupaš"
+  ],
+  [
+   "\\bsućevim\\b",
+   "sučevim"
+  ],
+  [
+   "\\brioječ\\b",
+   "riječ"
+  ],
+  [
+   "\\bjefo\\b",
+   "je to"
+  ],
+  [
+   "\\bbolesfimai\\b",
+   "bolestima i"
+  ],
+  [
+   "\\bkaštije\\b",
+   "kaštige"
+  ],
+  [
+   "\\bdogadlaju\\b",
+   "dogadjaju"
+  ],
+  [
+   "\\bprijaieljevim\\b",
+   "prijateljevim"
+  ],
+  [
+   "\\bpotresaojao\\b",
+   "potresao jao"
+  ],
+  [
+   "\\bgvlog\\b",
+   "golog"
+  ],
+  [
+   "\\bnoćistvorio\\b",
+   "noći stvorio"
+  ],
+  [
+   "\\bposlijegroznog\\b",
+   "poslije groznog"
+  ],
+  [
+   "\\bnepisivoj\\b",
+   "neopisivoj"
+  ],
+  [
+   "\\bobazreosvagdje\\b",
+   "obazreo svagdje"
+  ],
+  [
+   "\\bpomanika\\b",
+   "pomanjka"
+  ],
+  [
+   "\\bvečernoj\\b",
+   "večernjoj"
+  ],
+  [
+   "\\bslobodnovrši\\b",
+   "slobodno vrši"
+  ],
+  [
+   "\\bpustimonastavlja\\b",
+   "pustimo, nastavlja"
+  ],
+  [
+   "\\bbroodolomci\\b",
+   "brodolomci"
+  ],
+  [
+   "\\bspasesenje\\b",
+   "spasenje"
+  ],
+  [
+   "\\bštosv\\b",
+   "što sv"
+  ],
+  [
+   "\\biim\\b",
+   "tim"
+  ],
+  [
+   "\\bproma\\b",
+   "prama"
+  ],
+  [
+   "\\bskupoocjene\\b",
+   "skupocjene"
+  ],
+  [
+   "\\bšuieć\\b",
+   "šuteć"
+  ],
+  [
+   "\\bnasljedovanjasebi\\b",
+   "nasljedovanja sebi"
+  ],
+  [
+   "\\bpripadaiući\\b",
+   "pripadajući"
+  ],
+  [
+   "\\bsa'svom\\b",
+   "sa svom"
+  ],
+  [
+   "\\bi'to\\b",
+   "i to"
+  ],
+  [
+   "\\bsasvinr\\b",
+   "sasvim"
+  ],
+  [
+   "\\bi'nečistoću\\b",
+   "i nečistoću"
+  ],
+  [
+   "\\bčovječanskogplemena\\b",
+   "čovječanskog plemena"
+  ],
+  [
+   "\\bveseiih\\b",
+   "veselih"
+  ],
+  [
+   "\\bčovječariskog\\b",
+   "čovječanskog"
+  ],
+  [
+   "\\bimagarica\\b",
+   "i magarica"
+  ],
+  [
+   "\\bhaljitama\\b",
+   "haljinama"
+  ],
+  [
+   "\\bslapospjev\\b",
+   "slavospjev"
+  ],
+  [
+   "\\boliveiskoj\\b",
+   "olivetskoj"
+  ],
+  [
+   "\\bsudapa\\b",
+   "suda pa"
+  ],
+  [
+   "\\bonomukoji\\b",
+   "onomu koji"
+  ],
+  [
+   "\\boprostii\\b",
+   "oprosti i"
+  ],
+  [
+   "\\bptatifi\\b",
+   "platiti"
+  ],
+  [
+   "\\btamnicehvataš\\b",
+   "tamnice hvataš"
+  ],
+  [
+   "\\bsmokveniča\\b",
+   "smokvenica"
+  ],
+  [
+   "\\bnlodom\\b",
+   "plodom"
+  ],
+  [
+   "\\barizejima\\b",
+   "farizejima"
+  ],
+  [
+   "\\bbrižjivosti\\b",
+   "brižljivosti"
+  ],
+  [
+   "\\bga'izvan\\b",
+   "ga izvan"
+  ],
+  [
+   "\\bneveskog\\b",
+   "nebeskog"
+  ],
+  [
+   "\\bokaljalal\\b",
+   "okaljala!"
+  ],
+  [
+   "\\bizrajelskog\\b",
+   "izraelskog"
+  ],
+  [
+   "\\bnehajstvai\\b",
+   "nehajstva i"
+  ],
+  [
+   "\\blrudovcima\\b",
+   "Irudovcima"
+  ],
+  [
+   "\\bisitnu\\b",
+   "istinu"
+  ],
+  [
+   "\\bupotrebtjuje\\b",
+   "upotrebljuje"
+  ],
+  [
+   "\\bzaručnicuodvede\\b",
+   "zaručnicu odvede"
+  ],
+  [
+   "\\bprubudio\\b",
+   "probudio"
+  ],
+  [
+   "\\bssvjetilje\\b",
+   "svjetilje"
+  ],
+  [
+   "\\bknrist\\b",
+   "korist"
+  ],
+  [
+   "\\bmojarazmišljajuć\\b",
+   "moja razmišljajuć"
+  ],
+  [
+   "\\bnajernjom\\b",
+   "najcrnjom"
+  ],
+  [
+   "\\bnedelji\\b",
+   "nedjelji"
+  ],
+  [
+   "\\bnajbližvj\\b",
+   "najbližoj"
+  ],
+  [
+   "\\bčvrs\\b",
+   "čvrst"
+  ],
+  [
+   "\\bpustaš\\b",
+   "puštaš"
+  ],
+  [
+   "\\bpristvpaš\\b",
+   "pristupaš"
+  ],
+  [
+   "\\braskomađa\\b",
+   "raskomada"
+  ],
+  [
+   "\\bcgnju\\b",
+   "ognju"
+  ],
+  [
+   "\\bživućimpa\\b",
+   "živućim pa"
+  ],
+  [
+   "\\bučeninicima\\b",
+   "učenicima"
+  ],
+  [
+   "\\bponižnnjem\\b",
+   "poniženjem"
+  ],
+  [
+   "\\bpomočniće\\b",
+   "pomoćnice"
+  ],
+  [
+   "\\bveliktći\\b",
+   "veliki"
+  ],
+  [
+   "\\bponizmosfi\\b",
+   "poniznosti"
+  ],
+  [
+   "\\bnapreduiući\\b",
+   "napredujući"
+  ],
+  [
+   "\\boriim\\b",
+   "orlim"
+  ],
+  [
+   "\\bnijei\\b",
+   "nije i"
+  ],
+  [
+   "\\bpotrebitapodigni\\b",
+   "potrebita podigni"
+  ],
+  [
+   "\\bšftolima\\b",
+   "stolima"
+  ],
+  [
+   "\\bpobožnostiali\\b",
+   "pobožnosti ali"
+  ],
+  [
+   "\\bmevolja\\b",
+   "nevolja"
+  ],
+  [
+   "\\bljepotui\\b",
+   "ljepotu i"
+  ],
+  [
+   "\\bpaklčne\\b",
+   "paklene"
+  ],
+  [
+   "\\buškršnuti\\b",
+   "uskrsnuti"
+  ],
+  [
+   "\\bsvjeiliti\\b",
+   "svijetliti"
+  ],
+  [
+   "\\buskrsriutima\\b",
+   "uskrsnutima"
+  ],
+  [
+   "\\bžZnamenje\\b",
+   "znamenje"
+  ],
+  [
+   "\\boveriječi\\b",
+   "ove riječi"
+  ],
+  [
+   "\\biumro\\b",
+   "i umro"
+  ],
+  [
+   "\\bbezbožhima\\b",
+   "bezbožnima"
+  ],
+  [
+   "\\brieprijatelju\\b",
+   "neprijatelju"
+  ],
+  [
+   "\\bmilokrvuo\\b",
+   "milokrvno"
+  ],
+  [
+   "\\bnenrestano\\b",
+   "neprestano"
+  ],
+  [
+   "\\btavernakula\\b",
+   "tabernakula"
+  ],
+  [
+   "\\biabernakulom\\b",
+   "tabernakulom"
+  ],
+  [
+   "\\blususom\\b",
+   "Isusom"
+  ],
+  [
+   "\\bdrhianjem\\b",
+   "drhtanjem"
+  ],
+  [
+   "\\bdrhiavca\\b",
+   "drhtavca"
+  ],
+  [
+   "\\bu'jehe\\b",
+   "utjehe"
+  ],
+  [
+   "\\bsvasenju\\b",
+   "spasenju"
+  ],
+  [
+   "\\bbriježuljku\\b",
+   "brežuljku"
+  ],
+  [
+   "\\bzahvalnimsrcem\\b",
+   "zahvalnim srcem"
+  ],
+  [
+   "\\bmajpotrebitija\\b",
+   "najpotrebitija"
+  ],
+  [
+   "\\bočimaodaberi\\b",
+   "očima, odaberi"
+  ],
+  [
+   "\\bdolikovalio\\b",
+   "dolikovalo"
+  ],
+  [
+   "\\bneositvrnjenu\\b",
+   "neoskvrnjenu"
+  ],
+  [
+   "\\bmeoskvnjenoj\\b",
+   "neoskvrnjenoj"
+  ],
+  [
+   "\\budileliti\\b",
+   "udijeliti"
+  ],
+  [
+   "\\bopribivati\\b",
+   "pribivati"
+  ],
+  [
+   "\\bzemjji\\b",
+   "zemlji"
+  ],
+  [
+   "\\bkrštjenje\\b",
+   "krštenje"
+  ],
+  [
+   "\\bstmutila\\b",
+   "smutila"
+  ],
+  [
+   "\\bljubaviupravi\\b",
+   "ljubavi upravi"
+  ],
+  [
+   "\\bjersv\\b",
+   "jer sv"
+  ],
+  [
+   "\\bvisiki\\b",
+   "visoki"
+  ],
+  [
+   "\\bsiromaštivo\\b",
+   "siromaštvo"
+  ],
+  [
+   "\\bjanječe\\b",
+   "janjeće"
+  ],
+  [
+   "\\bispuniujući\\b",
+   "ispunjujući"
+  ],
+  [
+   "\\bispunijivao\\b",
+   "ispunjivao"
+  ],
+  [
+   "\\bzadubjen\\b",
+   "zadubljen"
+  ],
+  [
+   "\\buzvrženi\\b",
+   "uzvišeni"
+  ],
+  [
+   "\\bprijedjel\\b",
+   "predjel"
+  ],
+  [
+   "\\bizvandvajurazbojnika\\b",
+   "izmedju dvaju razbojnika"
+  ],
+  [
+   "\\bpobibelj\\b",
+   "pogibelj"
+  ],
+  [
+   "\\bdabez\\b",
+   "da bez"
+  ],
+  [
+   "\\bkleveftnici\\b",
+   "klevetnici"
+  ],
+  [
+   "\\blanješce\\b",
+   "janješce"
+  ],
+  [
+   "\\braslijegajući\\b",
+   "razlijegajući"
+  ],
+  [
+   "(?<=[a-zčćšžđ]{2})(?i:(?<!\\bsv)(?<!\\bbl)(?<!\\bzlat)(?<!\\bpresv)(?<!\\bmat)(?<!\\bluk)(?<!\\bkor)(?<!\\bdjel)(?<!\\bkralj)(?<!\\bmudr)(?<!\\bod)(?<!\\bitd)(?<!\\bknj)(?<!\\bkr)(?<!\\bolt))\\. (?=[a-ik-zčćšžđ])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćšžđ])- -(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])- \\.(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=\\.) \\((?=\\d+\\.\\))",
+   " "
+  ],
+  [
+   "(?<=[^\\W\\d_])\\$s",
+   " s"
+  ],
+  [
+   "(?<=[a-zčćšžđ]) i$",
+   "."
+  ],
+  [
+   "(?<=[.!?“]) (?:ć|ji|o|M|J|i|a)$",
+   ""
+  ],
+  [
+   "(?<=[.!?“]) M (?=\\d\\.\\))",
+   " "
+  ],
+  [
+   "^[^\\w„(]+(?=\\w)",
+   ""
+  ],
+  [
+   "\\b\\(?Mai\\. ?(?=\\d)",
+   "Mat. "
+  ],
+  [
+   "\\(Mai\\. ?(?=\\d)",
+   "(Mat. "
+  ],
+  [
+   "\\(\\[?[TI]v[.,] ?(?=\\d)",
+   "(Iv. "
+  ],
+  [
+   "(^|[„(—.!?:] ?)[lI]?la(?= (sam|ću|pako|mislim|im|se|znam|te|ne|vam|nijesam)\\b)",
+   "\\1Ja"
+  ],
+  [
+   "(?<=[.!?“—] )loš (?=više|jedamput)",
+   "Još "
+  ],
+  [
+   "^loš (?=više)",
+   "Još "
+  ],
+  [
+   "\\bšio (?=(je|si|sam|se|su|bi|ti|će|ne|bismo|smo)\\b)",
+   "što "
+  ],
+  [
+   "\\b(da|ne|jer|te|a|tko|koji|što|kako|već|to) ie\\b",
+   "\\1 je"
+  ],
+  [
+   "\\bdušo moia\\b",
+   "dušo moja"
+  ],
+  [
+   "\\b(do|od) smrli\\b",
+   "\\1 smrti"
+  ],
+  [
+   "\\blutrom, piše",
+   "Jutrom, piše"
+  ],
+  [
+   "\\bMedjufim\\b",
+   "Medjutim"
+  ],
+  [
+   "\\bmedjufim\\b",
+   "medjutim"
+  ],
+  [
+   "\\bGolgofu\\b",
+   "Golgotu"
+  ],
+  [
+   "\\bzadovaljan\\b",
+   "zadovoljan"
+  ],
+  [
+   "\\bnioj\\b",
+   "njoj"
+  ],
+  [
+   "\\bzašlo i ti\\b",
+   "zašto i ti"
+  ],
+  [
+   "\\bsw\\. ",
+   "sv. "
+  ],
+  [
+   "\\butanje\\b(?=, da)",
+   "ufanje"
+  ],
+  [
+   "\\bulanje\\b",
+   "ufanje"
+  ],
+  [
+   "\\bIii?\\b(?= (moraš|ne znaš|ćeš))",
+   "Ti"
+  ],
+  [
+   "£ ?d\\.",
+   "t. d."
+  ],
+  [
+   "\\blude, niti\\b",
+   "Jude, niti"
+  ],
+  [
+   "\\bgriieha\\b",
+   "grijeha"
+  ],
+  [
+   "su odredjeni, ie se",
+   "su odredjeni, te se"
+  ],
+  [
+   "odru ležati, ie ću",
+   "odru ležati, te ću"
+  ],
+  [
+   "učini odluku, de ćeš",
+   "učini odluku, da ćeš"
+  ],
+  [
+   "možda bi ii se",
+   "možda bi ti se"
+  ],
+  [
+   "jer će se ii ognju",
+   "jer će se u ognju"
+  ],
+  [
+   "ma zemlju sišao",
+   "na zemlju sišao"
+  ],
+  [
+   ", koji le do onda",
+   ", koji je do onda"
+  ],
+  [
+   "vlasti, io je bol",
+   "vlasti, to je bol"
+  ],
+  [
+   "nego no svoga Otkupitelja",
+   "nego na svoga Otkupitelja"
+  ],
+  [
+   "ovaj misli ma grijeh",
+   "ovaj misli na grijeh"
+  ],
+  [
+   "milosrdja za mas",
+   "milosrdja za nas"
+  ],
+  [
+   "Zar ni je tako",
+   "Zar nije tako"
+  ],
+  [
+   "zar to ni je nedokučiva",
+   "zar to nije nedokučiva"
+  ],
+  [
+   "Bernardo, ier",
+   "Bernardo, jer"
+  ],
+  [
+   "pet\\. O, ii ne",
+   "pet. O, ti ne"
+  ],
+  [
+   "Cini tako i li; ne",
+   "Čini tako i ti; ne"
+  ],
+  [
+   "dobro čuvaš, bili će",
+   "dobro čuvaš, biti će"
+  ],
+  [
+   "neprestano te če u",
+   "neprestano teče u"
+  ],
+  [
+   "pokrivač, ua se",
+   "pokrivač, da se"
+  ],
+  [
+   "obzirom ua vrijeme",
+   "obzirom na vrijeme"
+  ],
+  [
+   "Isusovog nasljedovanja: „Cim",
+   "Isusovog nasljedovanja: „Čim"
+  ],
+  [
+   "si ti, a iko je Isus",
+   "si ti, a tko je Isus"
+  ],
+  [
+   "poreći, iko bi mogao",
+   "poreći, tko bi mogao"
+  ],
+  [
+   "O kake smo mi",
+   "O kako smo mi"
+  ],
+  [
+   "„A traći dan",
+   "„A treći dan"
+  ],
+  [
+   "presv\\. oli sakramenat",
+   "presv. olt. sakramenat"
+  ],
+  [
+   "Ivan Zlal\\.",
+   "Ivan Zlat."
+  ],
+  [
+   "Tko će iu i toliku",
+   "Tko će tu i toliku"
+  ],
+  [
+   "mudrosti — a iebi",
+   "mudrosti — a tebi"
+  ],
+  [
+   "Magdalena, budi sa u",
+   "Magdalena, budi se u"
+  ],
+  [
+   "bolestan u Kalarnaumu",
+   "bolestan u Kafarnaumu"
+  ],
+  [
+   "znamenovanje pranja mogu",
+   "znamenovanje pranja nogu"
+  ],
+  [
+   "pa ćeš vidjeli, da",
+   "pa ćeš vidjeti, da"
+  ],
+  [
+   "samo svi sveli",
+   "samo svi sveti"
+  ],
+  [
+   "biva i; le u",
+   "biva i; te u"
+  ],
+  [
+   "svojoj\\. Đa naime",
+   "svojoj. Da naime"
+  ],
+  [
+   "Bog; le",
+   "Bog; te"
+  ],
+  [
+   "da se ulao u",
+   "da se ufao u"
+  ],
+  [
+   "Jer si se ulao u",
+   "Jer si se ufao u"
+  ],
+  [
+   "visjeli i\\. vise",
+   "visjeli i vise"
+  ],
+  [
+   "Netko veli: ta nebi za",
+   "Netko veli: ja nebi za"
+  ],
+  [
+   "medju nogama bolesnicima",
+   "medju mnogima bolesnicima"
+  ],
+  [
+   "iž političkih",
+   "iz političkih"
+  ],
+  [
+   "raspaljuju \\?2",
+   "raspaljuju?"
+  ],
+  [
+   "gdje ie prispjelo",
+   "gdje je prispjelo"
+  ],
+  [
+   ", ali seje ujedno",
+   ", ali se je ujedno"
+  ],
+  [
+   "novi zazavjet",
+   "novi zavjet"
+  ],
+  [
+   "i prijašnjim poslje dicama",
+   "i prijašnjim posljedicama"
+  ],
+  [
+   "pogubnim poslje dicama",
+   "pogubnim posljedicama"
+  ],
+  [
+   "\\bludinu smrt",
+   "Judinu smrt"
+  ],
+  [
+   "\\bza iebe\\b",
+   "za tebe"
+  ],
+  [
+   "\\bstobom\\b",
+   "s tobom"
+  ],
+  [
+   "\\bune izmjernim",
+   "u neizmjernim"
+  ],
+  [
+   "\\bze Oplamtiti",
+   "plamtiti"
+  ],
+  [
+   "(?<=[.!?“] )jer (?=promatraj)",
+   "Jer "
+  ],
+  [
+   "(?<=[.!?]) (?:«|')(?=[A-ZČŠŽ])",
+   " "
+  ],
+  [
+   "(?<= )['«](?=[a-zčćšž])",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])cim(?![^\\W\\d_])",
+   "čim"
+  ],
+  [
+   "(?<![^\\W\\d_])Cim(?![^\\W\\d_])",
+   "Čim"
+  ],
+  [
+   "(?<![^\\W\\d_])ne uvedi nasu(?![^\\W\\d_])",
+   "ne uvedi nas u"
+  ],
+  [
+   "(?<![^\\W\\d_])Ne uvedi nasu(?![^\\W\\d_])",
+   "Ne uvedi nas u"
+  ],
+  [
+   "(?<![^\\W\\d_])Cini(?![^\\W\\d_])",
+   "Čini"
+  ],
+  [
+   "(?<![^\\W\\d_])Ciniš(?![^\\W\\d_])",
+   "Činiš"
+  ],
+  [
+   "(?<![^\\W\\d_])Cuj(?![^\\W\\d_])",
+   "Čuj"
+  ],
+  [
+   "(?<![^\\W\\d_])Cujte(?![^\\W\\d_])",
+   "Čujte"
+  ],
+  [
+   "(?<![^\\W\\d_])Cuvajte(?![^\\W\\d_])",
+   "Čuvajte"
+  ],
+  [
+   "(?<![^\\W\\d_])Cudi(?![^\\W\\d_])",
+   "Čudi"
+  ],
+  [
+   "(?<![^\\W\\d_])Cista(?![^\\W\\d_])",
+   "Čista"
+  ],
+  [
+   "(?<![^\\W\\d_])cujete(?![^\\W\\d_])",
+   "čujete"
+  ],
+  [
+   "(?<![^\\W\\d_])Cujete(?![^\\W\\d_])",
+   "Čujete"
+  ],
+  [
+   "(?<![^\\W\\d_])iedan(?![^\\W\\d_])",
+   "jedan"
+  ],
+  [
+   "(?<![^\\W\\d_])iebe(?![^\\W\\d_])",
+   "tebe"
+  ],
+  [
+   "(?<![^\\W\\d_])iebi(?![^\\W\\d_])",
+   "tebi"
+  ],
+  [
+   "(?<![^\\W\\d_])ier(?![^\\W\\d_])",
+   "jer"
+  ],
+  [
+   "(?<![^\\W\\d_])koia(?![^\\W\\d_])",
+   "koja"
+  ],
+  [
+   "(?<![^\\W\\d_])moia(?![^\\W\\d_])",
+   "moja"
+  ],
+  [
+   "(?<![^\\W\\d_])znoia(?![^\\W\\d_])",
+   "znoja"
+  ],
+  [
+   "(?<![^\\W\\d_])iake(?![^\\W\\d_])",
+   "jake"
+  ],
+  [
+   "(?<![^\\W\\d_])viečnog(?![^\\W\\d_])",
+   "vječnog"
+  ],
+  [
+   "(?<![^\\W\\d_])tieši(?![^\\W\\d_])",
+   "tješi"
+  ],
+  [
+   "(?<![^\\W\\d_])miesto(?![^\\W\\d_])",
+   "mjesto"
+  ],
+  [
+   "(?<![^\\W\\d_])bližniemu(?![^\\W\\d_])",
+   "bližnjemu"
+  ],
+  [
+   "(?<![^\\W\\d_])sviietu(?![^\\W\\d_])",
+   "svijetu"
+  ],
+  [
+   "(?<![^\\W\\d_])ioj(?![^\\W\\d_])",
+   "joj"
+  ],
+  [
+   "(?<![^\\W\\d_])stania(?![^\\W\\d_])",
+   "stanja"
+  ],
+  [
+   "(?<![^\\W\\d_])evangjelie(?![^\\W\\d_])",
+   "evangjelje"
+  ],
+  [
+   "(?<![^\\W\\d_])hijeti(?![^\\W\\d_])",
+   "htjeti"
+  ],
+  [
+   "(?<![^\\W\\d_])štovali vadi(?![^\\W\\d_])",
+   "štovali radi"
+  ],
+  [
+   "(?<![^\\W\\d_])razboj nika(?![^\\W\\d_])",
+   "razbojnika"
+  ],
+  [
+   "(?<![^\\W\\d_])po svetio(?![^\\W\\d_])",
+   "posvetio"
+  ],
+  [
+   "(?<![^\\W\\d_])novo ga(?![^\\W\\d_])",
+   "novoga"
+  ],
+  [
+   "(?<![^\\W\\d_])Egidi je(?![^\\W\\d_])",
+   "Egidije"
+  ],
+  [
+   "(?<![^\\W\\d_])duhovnog a(?![^\\W\\d_])",
+   "duhovnoga"
+  ],
+  [
+   "(?<![^\\W\\d_])po kajnice(?![^\\W\\d_])",
+   "pokajnice"
+  ],
+  [
+   "(?<![^\\W\\d_])ne sebično(?![^\\W\\d_])",
+   "nesebično"
+  ],
+  [
+   "(?<![^\\W\\d_])za dobiti“(?![^\\W\\d_])",
+   "zadobiti“"
+  ],
+  [
+   "(?<![^\\W\\d_])nastavlja ju oni(?![^\\W\\d_])",
+   "nastavljaju oni"
+  ],
+  [
+   "(?<![^\\W\\d_])Nutarn ji(?![^\\W\\d_])",
+   "Nutarnji"
+  ],
+  [
+   "(?<![^\\W\\d_])bez dvojbeno(?![^\\W\\d_])",
+   "bezdvojbeno"
+  ],
+  [
+   "(?<![^\\W\\d_])staro zavjetni(?![^\\W\\d_])",
+   "starozavjetni"
+  ],
+  [
+   "(?<![^\\W\\d_])la koumno(?![^\\W\\d_])",
+   "lakoumno"
+  ],
+  [
+   "(?<![^\\W\\d_])s poznam(?![^\\W\\d_])",
+   "spoznam"
+  ],
+  [
+   "(?<![^\\W\\d_])po bjede(?![^\\W\\d_])",
+   "pobjede"
+  ],
+  [
+   "(?<![^\\W\\d_])Sta roga(?![^\\W\\d_])",
+   "Staroga"
+  ],
+  [
+   "(?<![^\\W\\d_])Majko cista(?![^\\W\\d_])",
+   "Majko čista"
+  ],
+  [
+   "(?<![^\\W\\d_])dana lsusu(?![^\\W\\d_])",
+   "dana Isusu"
+  ],
+  [
+   "(?<![^\\W\\d_])lsusu(?![^\\W\\d_])",
+   "Isusu"
+  ],
+  [
+   "(?<![^\\W\\d_])Dušo moja, čui(?![^\\W\\d_])",
+   "Dušo moja, čuj"
+  ],
+  [
+   "(?<![^\\W\\d_])budi mi ran(?![^\\W\\d_])",
+   "budi miran"
+  ],
+  [
+   "(?<![^\\W\\d_])o visio(?![^\\W\\d_])",
+   "ovisio"
+  ],
+  [
+   "(?<![^\\W\\d_])oku sio(?![^\\W\\d_])",
+   "okusio"
+  ],
+  [
+   "(?<![^\\W\\d_])piju od iog(?![^\\W\\d_])",
+   "piju od tog"
+  ],
+  [
+   "(?<![^\\W\\d_])gleda iog(?![^\\W\\d_])",
+   "gleda tog"
+  ],
+  [
+   "(?<![^\\W\\d_])ne pazeći šio(?![^\\W\\d_])",
+   "ne pazeći što"
+  ],
+  [
+   "(?<![^\\W\\d_])iz piti i krvi(?![^\\W\\d_])",
+   "iz puti i krvi"
+  ],
+  [
+   "(?<![^\\W\\d_])po piti i svijetu(?![^\\W\\d_])",
+   "po puti i svijetu"
+  ],
+  [
+   "(?<![^\\W\\d_])radi piti, a ne(?![^\\W\\d_])",
+   "radi puti, a ne"
+  ],
+  [
+   "(?<![^\\W\\d_])„leti u subotu slobodno(?![^\\W\\d_])",
+   "„Je li u subotu slobodno"
+  ],
+  [
+   "(?<![^\\W\\d_])kaj še za grijehe(?![^\\W\\d_])",
+   "kaj se za grijehe"
+  ],
+  [
+   "(?<![^\\W\\d_])duševna sri i(?![^\\W\\d_])",
+   "duševna smrt i"
+  ],
+  [
+   "(?<![^\\W\\d_])dobiva movi(?![^\\W\\d_])",
+   "dobiva novi"
+  ],
+  [
+   "(?<![^\\W\\d_])irudom(?![^\\W\\d_])",
+   "Irudom"
+  ],
+  [
+   "(?<![^\\W\\d_])sivor(?![^\\W\\d_])",
+   "stvor"
+  ],
+  [
+   "(?<![^\\W\\d_])vise(?![^\\W\\d_])",
+   "više"
+  ],
+  [
+   "(?<![^\\W\\d_])abrahomovo(?![^\\W\\d_])",
+   "abrahamovo"
+  ]
+ ],
+ "sub": [],
+ "rename": {
+  "§Nedjelja prije Duhova. O pripravi na došašće Duha Svetoga.": "Nedjelja prije Duhova. O pripravi na došašće Duha Svetoga",
+  "§Nedjelja prije Duhova. O pripravi na došašće Duha Svetoga": "Nedjelja prije Duhova. O pripravi na došašće Duha Svetoga",
+  "§Ponedjeljak prije Duhova. O smrtnom grijehu, koji je glavna zapreka, što ne postajemo dionicima duhovskih milosti.": "Ponedjeljak prije Duhova. O smrtnom grijehu, koji je glavna zapreka, što ne postajemo dionicima duhovskih milosti",
+  "§Ponedjeljak prije Duhova. O smrtnom grijehu, koji je glavna zapreka, što ne postajemo dionicima duhovskih milosti": "Ponedjeljak prije Duhova. O smrtnom grijehu, koji je glavna zapreka, što ne postajemo dionicima duhovskih milosti",
+  "§Utorak prije Duhova. O oholosti, koja priječi da postanemo dionicima duhovskih milosti.": "Utorak prije Duhova. O oholosti, koja priječi da postanemo dionicima duhovskih milosti",
+  "§Utorak prije Duhova. O oholosti, koja priječi da postanemo dionicima duhovskih milosti": "Utorak prije Duhova. O oholosti, koja priječi da postanemo dionicima duhovskih milosti",
+  "§Srijeda prije Duhova. Kako je važno, da se pokorimo pobudi Duha Svetoga.": "Srijeda prije Duhova. Kako je važno, da se pokorimo pobudi Duha Svetoga",
+  "§Srijeda prije Duhova. Kako je važno, da se pokorimo pobudi Duha Svetoga": "Srijeda prije Duhova. Kako je važno, da se pokorimo pobudi Duha Svetoga",
+  "§Četvrtak prije Duhova. Da duhovskih milosti postanemo dionicima, nadsvega je potrebito, da budemo bezazlenoga i iskrenoga srca.": "Četvrtak prije Duhova. Da duhovskih milosti postanemo dionicima, nadsvega je potrebito, da budemo bezazlenoga i iskrenoga srca",
+  "§Četvrtak prije Duhova. Da duhovskih milosti postanemo dionicima, nadsvega je potrebito, da budemo bezazlenoga i iskrenoga srca": "Četvrtak prije Duhova. Da duhovskih milosti postanemo dionicima, nadsvega je potrebito, da budemo bezazlenoga i iskrenoga srca",
+  "§Petak prije Duhova. Nauk vjere o Duhu Svetom.": "Petak prije Duhova. Nauk vjere o Duhu Svetom",
+  "§Petak prije Duhova. Nauk vjere o Duhu Svetom": "Petak prije Duhova. Nauk vjere o Duhu Svetom",
+  "§Subota prije Duhova. O došašću Duha Svetoga na apostole.": "Subota prije Duhova. O došašću Duha Svetoga na apostole",
+  "§Subota prije Duhova. O došašću Duha Svetoga na apostole": "Subota prije Duhova. O došašću Duha Svetoga na apostole",
+  "§Duhovska nedjelja. O došašću Duha Svetoga u obliku vatrenih jezika.": "Duhovska nedjelja. O došašću Duha Svetoga u obliku vatrenih jezika",
+  "§Duhovska nedjelja. O došašću Duha Svetoga u obliku vatrenih jezika": "Duhovska nedjelja. O došašću Duha Svetoga u obliku vatrenih jezika",
+  "§Duhovski ponedjeljak. O Duhu Svetom kao svijetlosti svijeta.": "Duhovski ponedjeljak. O Duhu Svetom kao svijetlosti svijeta",
+  "§Duhovski ponedjeljak. O Duhu Svetom kao svijetlosti svijeta": "Duhovski ponedjeljak. O Duhu Svetom kao svijetlosti svijeta",
+  "§Duhovski utorak. O Duhu Svetomu kao živom izvoru.": "Duhovski utorak. O Duhu Svetomu kao živom izvoru",
+  "§Duhovski utorak. O Duhu Svetomu kao živom izvoru": "Duhovski utorak. O Duhu Svetomu kao živom izvoru",
+  "§Duhovska srijeda. O Duhu Svetom kao Utješitelju.": "Duhovska srijeda. O Duhu Svetom kao Utješitelju",
+  "§Duhovska srijeda. O Duhu Svetom kao Utješitelju": "Duhovska srijeda. O Duhu Svetom kao Utješitelju",
+  "§Duhovski četvrtak. O Duhu Svetom kao Duhu ljubavi.": "Duhovski četvrtak. O Duhu Svetom kao Duhu ljubavi",
+  "§Duhovski četvrtak. O Duhu Svetom kao Duhu ljubavi": "Duhovski četvrtak. O Duhu Svetom kao Duhu ljubavi",
+  "§Duhovski petak. O Duhu Svetom kao ocu ubogih.": "Duhovski petak. O Duhu Svetom kao ocu ubogih",
+  "§Duhovski petak. O Duhu Svetom kao ocu ubogih": "Duhovski petak. O Duhu Svetom kao ocu ubogih",
+  "§Duhovska subota. O Duhu Svetomu kao Duhu pokoja.": "Duhovska subota. O Duhu Svetomu kao Duhu pokoja",
+  "§Duhovska subota. O Duhu Svetomu kao Duhu pokoja": "Duhovska subota. O Duhu Svetomu kao Duhu pokoja",
+  "§1. Nedjelja poslije Duhova.": "1. Nedjelja poslije Duhova",
+  "§1. Nedjelja poslije Duhova": "1. Nedjelja poslije Duhova",
+  "§Nedjelja. O Trojednom Bogu.": "Nedjelja. O Trojednom Bogu",
+  "§Nedjelja. O Trojednom Bogu": "Nedjelja. O Trojednom Bogu",
+  "§Ponedjeljak. O Božjoj neizmjernosti i posvudašnjosti.": "Ponedjeljak. O Božjoj neizmjernosti i posvudašnjosti",
+  "§Ponedjeljak. O Božjoj neizmjernosti i posvudašnjosti": "Ponedjeljak. O Božjoj neizmjernosti i posvudašnjosti",
+  "§Utorak. O Božjoj providnosti.": "Utorak. O Božjoj providnosti",
+  "§Utorak. O Božjoj providnosti": "Utorak. O Božjoj providnosti",
+  "§Srijeda. O mani staroga i novoga zakona.": "Srijeda. O mani staroga i novoga zakona",
+  "§Srijeda. O mani staroga i novoga zakona": "Srijeda. O mani staroga i novoga zakona",
+  "§Četvrtak. O neizmjernoj Isusovoj ljubavi u presv. Oltarskom Sakramentu.": "Četvrtak. O neizmjernoj Isusovoj ljubavi u presv. Oltarskom Sakramentu",
+  "§Četvrtak. O neizmjernoj Isusovoj ljubavi u presv. Oltarskom Sakramentu": "Četvrtak. O neizmjernoj Isusovoj ljubavi u presv. Oltarskom Sakramentu",
+  "§Petak. O presv. Oltarskom Sakramentu kao stablu života.": "Petak. O presv. Oltarskom Sakramentu kao stablu života",
+  "§Petak. O presv. Oltarskom Sakramentu kao stablu života": "Petak. O presv. Oltarskom Sakramentu kao stablu života",
+  "§Subota. Tko prima presv. Oltarski sakramenat, sjedinjuje se s Isusom.": "Subota. Tko prima presv. Oltarski sakramenat, sjedinjuje se s Isusom",
+  "§Subota. Tko prima presv. Oltarski sakramenat, sjedinjuje se s Isusom": "Subota. Tko prima presv. Oltarski sakramenat, sjedinjuje se s Isusom",
+  "§2. Nedjelja poslije Duhova.": "2. Nedjelja poslije Duhova",
+  "§2. Nedjelja poslije Duhova": "2. Nedjelja poslije Duhova",
+  "§Nedjelja. O nedostojnoj pričesti.": "Nedjelja. O nedostojnoj pričesti",
+  "§Nedjelja. O nedostojnoj pričesti": "Nedjelja. O nedostojnoj pričesti",
+  "§Ponedjeljak. O opačini onih, koji žive u neprijateljstvu, a primaju presvetu pričest.": "Ponedjeljak. O opačini onih, koji žive u neprijateljstvu, a primaju presvetu pričest",
+  "§Ponedjeljak. O opačini onih, koji žive u neprijateljstvu, a primaju presvetu pričest": "Ponedjeljak. O opačini onih, koji žive u neprijateljstvu, a primaju presvetu pričest",
+  "§Utorak. O osobitoj pripravi na sv. pričest.": "Utorak. O osobitoj pripravi na sv. pričest",
+  "§Utorak. O osobitoj pripravi na sv. pričest": "Utorak. O osobitoj pripravi na sv. pričest",
+  "§Srijeda. Presv. Djevica nas uči kako treba dostojno i pobožno primati presv. Oltarski Sakramenat.": "Srijeda. Presv. Djevica nas uči kako treba dostojno i pobožno primati presv. Oltarski Sakramenat",
+  "§Srijeda. Presv. Djevica nas uči kako treba dostojno i pobožno primati presv. Oltarski Sakramenat": "Srijeda. Presv. Djevica nas uči kako treba dostojno i pobožno primati presv. Oltarski Sakramenat",
+  "§Četvrtak. O pripravi na sv. pričest po Isusovom primjeru.": "Četvrtak. O pripravi na sv. pričest po Isusovom primjeru",
+  "§Četvrtak. O pripravi na sv. pričest po Isusovom primjeru": "Četvrtak. O pripravi na sv. pričest po Isusovom primjeru",
+  "§Petak. O Isusovom srcu.": "Petak. O Isusovom srcu",
+  "§Petak. O Isusovom srcu": "Petak. O Isusovom srcu",
+  "§Subota. O jakosti ljubavi Isusovog srca.": "Subota. O jakosti ljubavi Isusovog srca",
+  "§Subota. O jakosti ljubavi Isusovog srca": "Subota. O jakosti ljubavi Isusovog srca",
+  "§3. Nedjelja poslije Duhova.": "3. Nedjelja poslije Duhova",
+  "§3. Nedjelja poslije Duhova": "3. Nedjelja poslije Duhova",
+  "§Nedjelja. O neizmjernoj ljubavi Isusovoj, kao dobrog pastira, prama grješnicima.": "Nedjelja. O neizmjernoj ljubavi Isusovoj, kao dobrog pastira, prama grješnicima",
+  "§Nedjelja. O neizmjernoj ljubavi Isusovoj, kao dobrog pastira, prama grješnicima": "Nedjelja. O neizmjernoj ljubavi Isusovoj, kao dobrog pastira, prama grješnicima",
+  "§Ponedjeljak. O izgonu kupaca iz crkve.": "Ponedjeljak. O izgonu kupaca iz crkve",
+  "§Ponedjeljak. O izgonu kupaca iz crkve": "Ponedjeljak. O izgonu kupaca iz crkve",
+  "§Utorak. O noćnom Nikodemovom pohodu kod Isusa.": "Utorak. O noćnom Nikodemovom pohodu kod Isusa",
+  "§Utorak. O noćnom Nikodemovom pohodu kod Isusa": "Utorak. O noćnom Nikodemovom pohodu kod Isusa",
+  "§Srijeda. O utješnoj nauci koju je Isus Nikodemu podao.": "Srijeda. O utješnoj nauci koju je Isus Nikodemu podao",
+  "§Srijeda. O utješnoj nauci koju je Isus Nikodemu podao": "Srijeda. O utješnoj nauci koju je Isus Nikodemu podao",
+  "§Četvrtak. O Isusu i Samaritanki na Jakobovom zdencu.": "Četvrtak. O Isusu i Samaritanki na Jakobovom zdencu",
+  "§Četvrtak. O Isusu i Samaritanki na Jakobovom zdencu": "Četvrtak. O Isusu i Samaritanki na Jakobovom zdencu",
+  "§Petak. O Isusovom razgovoru sa Samaritankom.": "Petak. O Isusovom razgovoru sa Samaritankom",
+  "§Petak. O Isusovom razgovoru sa Samaritankom": "Petak. O Isusovom razgovoru sa Samaritankom",
+  "§Subota. O Samaritankinom obraćenju.": "Subota. O Samaritankinom obraćenju",
+  "§Subota. O Samaritankinom obraćenju": "Subota. O Samaritankinom obraćenju",
+  "§4. Nedjelja poslije Duhova.": "4. Nedjelja poslije Duhova",
+  "§4. Nedjelja poslije Duhova": "4. Nedjelja poslije Duhova",
+  "§Nedjelja. O obilnom ribolovu.": "Nedjelja. O obilnom ribolovu",
+  "§Nedjelja. O obilnom ribolovu": "Nedjelja. O obilnom ribolovu",
+  "§Ponedjeljak. Kako je Isus izliječio bolesnoga sina kralj. činovnika.": "Ponedjeljak. Kako je Isus izliječio bolesnoga sina kralj. činovnika",
+  "§Ponedjeljak. Kako je Isus izliječio bolesnoga sina kralj. činovnika": "Ponedjeljak. Kako je Isus izliječio bolesnoga sina kralj. činovnika",
+  "§Utorak. O savršenoj pravednosti po Isusovom nauku.": "Utorak. O savršenoj pravednosti po Isusovom nauku",
+  "§Utorak. O savršenoj pravednosti po Isusovom nauku": "Utorak. O savršenoj pravednosti po Isusovom nauku",
+  "§Srijeda. O kažnjivosti srdžbe.": "Srijeda. O kažnjivosti srdžbe",
+  "§Srijeda. O kažnjivosti srdžbe": "Srijeda. O kažnjivosti srdžbe",
+  "§Četvrtak. O izbjegavanju isprazne slave, kod obavljanja dobrih djela.": "Četvrtak. O izbjegavanju isprazne slave, kod obavljanja dobrih djela",
+  "§Četvrtak. O izbjegavanju isprazne slave, kod obavljanja dobrih djela": "Četvrtak. O izbjegavanju isprazne slave, kod obavljanja dobrih djela",
+  "§Petak. Samilost naprama Isusu u mukama.": "Petak. Samilost naprama Isusu u mukama",
+  "§Petak. Samilost naprama Isusu u mukama": "Petak. Samilost naprama Isusu u mukama",
+  "§Subota. O večernjoj slici.": "Subota. O večernjoj slici",
+  "§Subota. O večernjoj slici": "Subota. O večernjoj slici",
+  "§Peta nedjelja po Duhovima.": "Peta nedjelja po Duhovima",
+  "§Peta nedjelja po Duhovima": "Peta nedjelja po Duhovima",
+  "§Nedjelja. O ponašanju prama uvrijedjenom bližnjemu.": "Nedjelja. O ponašanju prama uvrijedjenom bližnjemu",
+  "§Nedjelja. O ponašanju prama uvrijedjenom bližnjemu": "Nedjelja. O ponašanju prama uvrijedjenom bližnjemu",
+  "§Ponedjeljak. Budi brižan za svoju čistoću!": "Ponedjeljak. Budi brižan za svoju čistoću!",
+  "§Utorak. O ponašanju prema našim neprijateljima i uvrediteljima.": "Utorak. O ponašanju prema našim neprijateljima i uvrediteljima",
+  "§Utorak. O ponašanju prema našim neprijateljima i uvrediteljima": "Utorak. O ponašanju prema našim neprijateljima i uvrediteljima",
+  "§Srijeda. Kako je Isus izliječio opsjednutoga.": "Srijeda. Kako je Isus izliječio opsjednutoga",
+  "§Srijeda. Kako je Isus izliječio opsjednutoga": "Srijeda. Kako je Isus izliječio opsjednutoga",
+  "§Četvrtak. O izliječenju Petrove punice.": "Četvrtak. O izliječenju Petrove punice",
+  "§Četvrtak. O izliječenju Petrove punice": "Četvrtak. O izliječenju Petrove punice",
+  "§Petak. O kajanju, koje Isusova muka mora u nama probuditi.": "Petak. O kajanju, koje Isusova muka mora u nama probuditi",
+  "§Petak. O kajanju, koje Isusova muka mora u nama probuditi": "Petak. O kajanju, koje Isusova muka mora u nama probuditi",
+  "§Subota. O govoru.": "Subota. O govoru",
+  "§Subota. O govoru": "Subota. O govoru",
+  "§Šesta nedjelja poslije Duhova.": "Šesta nedjelja poslije Duhova",
+  "§Šesta nedjelja poslije Duhova": "Šesta nedjelja poslije Duhova",
+  "§Nedjelja. O Isusovoj opomeni, koju je dao puku, kad ga je čudovito nahranio.": "Nedjelja. O Isusovoj opomeni, koju je dao puku, kad ga je čudovito nahranio",
+  "§Nedjelja. O Isusovoj opomeni, koju je dao puku, kad ga je čudovito nahranio": "Nedjelja. O Isusovoj opomeni, koju je dao puku, kad ga je čudovito nahranio",
+  "§Ponedjeljak. O Gospodnjoj molitvi.": "Ponedjeljak. O Gospodnjoj molitvi",
+  "§Ponedjeljak. O Gospodnjoj molitvi": "Ponedjeljak. O Gospodnjoj molitvi",
+  "§Utorak. O trećoj, četvrtoj i petoj prošnji Očenaša.": "Utorak. O trećoj, četvrtoj i petoj prošnji Očenaša",
+  "§Utorak. O trećoj, četvrtoj i petoj prošnji Očenaša": "Utorak. O trećoj, četvrtoj i petoj prošnji Očenaša",
+  "§Srijeda. O dvjema posljednjim prošnjama Očenaša.": "Srijeda. O dvjema posljednjim prošnjama Očenaša",
+  "§Srijeda. O dvjema posljednjim prošnjama Očenaša": "Srijeda. O dvjema posljednjim prošnjama Očenaša",
+  "§Četvrtak. O trostrukoj korisnoj pouci za Isusovo nasljedovanje.": "Četvrtak. O trostrukoj korisnoj pouci za Isusovo nasljedovanje",
+  "§Četvrtak. O trostrukoj korisnoj pouci za Isusovo nasljedovanje": "Četvrtak. O trostrukoj korisnoj pouci za Isusovo nasljedovanje",
+  "§Petak. O preziranju svijeta, koje nam pripovijeda Isusova muka.": "Petak. O preziranju svijeta, koje nam pripovijeda Isusova muka",
+  "§Petak. O preziranju svijeta, koje nam pripovijeda Isusova muka": "Petak. O preziranju svijeta, koje nam pripovijeda Isusova muka",
+  "§Subota. O paklenim mukama.": "Subota. O paklenim mukama",
+  "§Subota. O paklenim mukama": "Subota. O paklenim mukama",
+  "§Sedma nedjelja poslije Duhova.": "Sedma nedjelja poslije Duhova",
+  "§Sedma nedjelja poslije Duhova": "Sedma nedjelja poslije Duhova",
+  "§Nedjelja. O današnjem sv. Evangjelju.": "Nedjelja. O današnjem sv. Evangjelju",
+  "§Nedjelja. O današnjem sv. Evangjelju": "Nedjelja. O današnjem sv. Evangjelju",
+  "§Ponedjeljak. O iscijelenju Gerasena, koji bijahu opsjednuti od vraga.": "Ponedjeljak. O iscijelenju Gerasena, koji bijahu opsjednuti od vraga",
+  "§Ponedjeljak. O iscijelenju Gerasena, koji bijahu opsjednuti od vraga": "Ponedjeljak. O iscijelenju Gerasena, koji bijahu opsjednuti od vraga",
+  "§Utorak. O Matejevom pozivu.": "Utorak. O Matejevom pozivu",
+  "§Utorak. O Matejevom pozivu": "Utorak. O Matejevom pozivu",
+  "§Srijeda. O izliječenju žene, koja je trpjela od krvotoka.": "Srijeda. O izliječenju žene, koja je trpjela od krvotoka",
+  "§Srijeda. O izliječenju žene, koja je trpjela od krvotoka": "Srijeda. O izliječenju žene, koja je trpjela od krvotoka",
+  "§Četvrtak. O čudnovatom kupalištu u Jerusolimu.": "Četvrtak. O čudnovatom kupalištu u Jerusolimu",
+  "§Četvrtak. O čudnovatom kupalištu u Jerusolimu": "Četvrtak. O čudnovatom kupalištu u Jerusolimu",
+  "§Petak. O ljubavi trpećega Isusa prama bližnjemu.": "Petak. O ljubavi trpećega Isusa prama bližnjemu",
+  "§Petak. O ljubavi trpećega Isusa prama bližnjemu": "Petak. O ljubavi trpećega Isusa prama bližnjemu",
+  "§Subota. O vrijednosti nebeskoga kraljevstva.": "Subota. O vrijednosti nebeskoga kraljevstva",
+  "§Subota. O vrijednosti nebeskoga kraljevstva": "Subota. O vrijednosti nebeskoga kraljevstva",
+  "§Osma nedjelja poslije Duhova.": "Osma nedjelja poslije Duhova",
+  "§Osma nedjelja poslije Duhova": "Osma nedjelja poslije Duhova",
+  "§Ponedjeljak. O izliječenju trideset i osam godišnjeg bolesnika.": "Ponedjeljak. O izliječenju trideset i osam godišnjeg bolesnika",
+  "§Ponedjeljak. O izliječenju trideset i osam godišnjeg bolesnika": "Ponedjeljak. O izliječenju trideset i osam godišnjeg bolesnika",
+  "§Utorak. O ponašanju Židova prigodom izliječenja trideset i osam godišnjeg bolesnika.": "Utorak. O ponašanju Židova prigodom izliječenja trideset i osam godišnjeg bolesnika",
+  "§Utorak. O ponašanju Židova prigodom izliječenja trideset i osam godišnjeg bolesnika": "Utorak. O ponašanju Židova prigodom izliječenja trideset i osam godišnjeg bolesnika",
+  "§Srijeda. O učenicima, kada su trgali klasje.": "Srijeda. O učenicima, kada su trgali klasje",
+  "§Srijeda. O učenicima, kada su trgali klasje": "Srijeda. O učenicima, kada su trgali klasje",
+  "§Četvrtak. O izliječenju čovjeka, koji je imao suhu ruku.": "Četvrtak. O izliječenju čovjeka, koji je imao suhu ruku",
+  "§Četvrtak. O izliječenju čovjeka, koji je imao suhu ruku": "Četvrtak. O izliječenju čovjeka, koji je imao suhu ruku",
+  "§Petak. O poniznosti trpećeg Spasitelja.": "Petak. O poniznosti trpećeg Spasitelja",
+  "§Petak. O poniznosti trpećeg Spasitelja": "Petak. O poniznosti trpećeg Spasitelja",
+  "§Subota. O pokornosti, koju nas uči Isus.": "Subota. O pokornosti, koju nas uči Isus",
+  "§Subota. O pokornosti, koju nas uči Isus": "Subota. O pokornosti, koju nas uči Isus",
+  "§Deveta nedjelja poslije Duhova.": "Deveta nedjelja poslije Duhova",
+  "§Deveta nedjelja poslije Duhova": "Deveta nedjelja poslije Duhova",
+  "§Ponedjeljak. O izboru dvanaest Apostola.": "Ponedjeljak. O izboru dvanaest Apostola",
+  "§Ponedjeljak. O izboru dvanaest Apostola": "Ponedjeljak. O izboru dvanaest Apostola",
+  "§Utorak. O poruci, koju je Isus dao odabranim apostolima.": "Utorak. O poruci, koju je Isus dao odabranim apostolima",
+  "§Utorak. O poruci, koju je Isus dao odabranim apostolima": "Utorak. O poruci, koju je Isus dao odabranim apostolima",
+  "§Srijeda. O izliječenju kostobolnog sluge.": "Srijeda. O izliječenju kostobolnog sluge",
+  "§Srijeda. O izliječenju kostobolnog sluge": "Srijeda. O izliječenju kostobolnog sluge",
+  "§Četvrtak. O obraćenju sv. Magdalene.": "Četvrtak. O obraćenju sv. Magdalene",
+  "§Četvrtak. O obraćenju sv. Magdalene": "Četvrtak. O obraćenju sv. Magdalene",
+  "§Petak. O plačućoj Magdaleni i farizeju.": "Petak. O plačućoj Magdaleni i farizeju",
+  "§Petak. O plačućoj Magdaleni i farizeju": "Petak. O plačućoj Magdaleni i farizeju",
+  "§Subota. O žalosnoj majci pri Isusovoj smrti.": "Subota. O žalosnoj majci pri Isusovoj smrti",
+  "§Subota. O žalosnoj majci pri Isusovoj smrti": "Subota. O žalosnoj majci pri Isusovoj smrti",
+  "§Deseta nedjelja poslije Duhova.": "Deseta nedjelja poslije Duhova",
+  "§Deseta nedjelja poslije Duhova": "Deseta nedjelja poslije Duhova",
+  "§Nedjelja. O cariniku i farizeju.": "Nedjelja. O cariniku i farizeju",
+  "§Nedjelja. O cariniku i farizeju": "Nedjelja. O cariniku i farizeju",
+  "§Ponedjeljak. O Isusovom pohodu u Martinoj kući.": "Ponedjeljak. O Isusovom pohodu u Martinoj kući",
+  "§Ponedjeljak. O Isusovom pohodu u Martinoj kući": "Ponedjeljak. O Isusovom pohodu u Martinoj kući",
+  "§Utorak. O ženi, koja je Isusa javno hvalila.": "Utorak. O ženi, koja je Isusa javno hvalila",
+  "§Utorak. O ženi, koja je Isusa javno hvalila": "Utorak. O ženi, koja je Isusa javno hvalila",
+  "§Srijeda. O ženinoj hvali pogledom na Isusa.": "Srijeda. O ženinoj hvali pogledom na Isusa",
+  "§Srijeda. O ženinoj hvali pogledom na Isusa": "Srijeda. O ženinoj hvali pogledom na Isusa",
+  "§Četvrtak. O ženinoj hvali pogledom na Mariju.": "Četvrtak. O ženinoj hvali pogledom na Mariju",
+  "§Četvrtak. O ženinoj hvali pogledom na Mariju": "Četvrtak. O ženinoj hvali pogledom na Mariju",
+  "§Petak. O ljubavi propetog Isusa.": "Petak. O ljubavi propetog Isusa",
+  "§Petak. O ljubavi propetog Isusa": "Petak. O ljubavi propetog Isusa",
+  "§Subota. O blaženoj smrti.": "Subota. O blaženoj smrti",
+  "§Subota. O blaženoj smrti": "Subota. O blaženoj smrti",
+  "§Jedanaesta nedjelja poslije Duhova.": "Jedanaesta nedjelja poslije Duhova",
+  "§Jedanaesta nedjelja poslije Duhova": "Jedanaesta nedjelja poslije Duhova",
+  "§Nedjelja. O gluho-nijemom u Evangjelju.": "Nedjelja. O gluho-nijemom u Evangjelju",
+  "§Nedjelja. O gluho-nijemom u Evangjelju": "Nedjelja. O gluho-nijemom u Evangjelju",
+  "§Ponedjeljak. O Židovima, koji traže od Isusa znamenje.": "Ponedjeljak. O Židovima, koji traže od Isusa znamenje",
+  "§Ponedjeljak. O Židovima, koji traže od Isusa znamenje": "Ponedjeljak. O Židovima, koji traže od Isusa znamenje",
+  "§Utorak. O prilici: kraljevstvo nebesko prilično je blagu i biseru.": "Utorak. O prilici: kraljevstvo nebesko prilično je blagu i biseru",
+  "§Utorak. O prilici: kraljevstvo nebesko prilično je blagu i biseru": "Utorak. O prilici: kraljevstvo nebesko prilično je blagu i biseru",
+  "§Srijeda. O pravoj i krivoj učenosti.": "Srijeda. O pravoj i krivoj učenosti",
+  "§Srijeda. O pravoj i krivoj učenosti": "Srijeda. O pravoj i krivoj učenosti",
+  "§Četvrtak. O trima Isusovim naucima.": "Četvrtak. O trima Isusovim naucima",
+  "§Četvrtak. O trima Isusovim naucima": "Četvrtak. O trima Isusovim naucima",
+  "§Petak. O Isusovoj muci kao sredstvu, koje nas od grijeha odvraća.": "Petak. O Isusovoj muci kao sredstvu, koje nas od grijeha odvraća",
+  "§Petak. O Isusovoj muci kao sredstvu, koje nas od grijeha odvraća": "Petak. O Isusovoj muci kao sredstvu, koje nas od grijeha odvraća",
+  "§Subota. Zašto je Irud Ivana Krstitelja umorio.": "Subota. Zašto je Irud Ivana Krstitelja umorio",
+  "§Subota. Zašto je Irud Ivana Krstitelja umorio": "Subota. Zašto je Irud Ivana Krstitelja umorio",
+  "§Dvanaesta nedjelja poslije Duhova.": "Dvanaesta nedjelja poslije Duhova",
+  "§Dvanaesta nedjelja poslije Duhova": "Dvanaesta nedjelja poslije Duhova",
+  "§Nedjelja. O milosrdnom Samaritancu.": "Nedjelja. O milosrdnom Samaritancu",
+  "§Nedjelja. O milosrdnom Samaritancu": "Nedjelja. O milosrdnom Samaritancu",
+  "§Ponedjeljak. O mreži, kao simbolu kraljestva nebeskog.": "Ponedjeljak. O mreži, kao simbolu kraljestva nebeskog",
+  "§Ponedjeljak. O mreži, kao simbolu kraljestva nebeskog": "Ponedjeljak. O mreži, kao simbolu kraljestva nebeskog",
+  "§Utorak. O farizejima, koji okrivljuju Isusove učenike radi grijeha.": "Utorak. O farizejima, koji okrivljuju Isusove učenike radi grijeha",
+  "§Utorak. O farizejima, koji okrivljuju Isusove učenike radi grijeha": "Utorak. O farizejima, koji okrivljuju Isusove učenike radi grijeha",
+  "§Srijeda. O Kananejskoj ženi.": "Srijeda. O Kananejskoj ženi",
+  "§Srijeda. O Kananejskoj ženi": "Srijeda. O Kananejskoj ženi",
+  "§Četvrtak. O drugom umnožanju kruha.": "Četvrtak. O drugom umnožanju kruha",
+  "§Četvrtak. O drugom umnožanju kruha": "Četvrtak. O drugom umnožanju kruha",
+  "§Petak. O Isusovoj muci kao zrcalu ustrpljivosti.": "Petak. O Isusovoj muci kao zrcalu ustrpljivosti",
+  "§Petak. O Isusovoj muci kao zrcalu ustrpljivosti": "Petak. O Isusovoj muci kao zrcalu ustrpljivosti",
+  "§Subota. O napretku u dobru.": "Subota. O napretku u dobru",
+  "§Subota. O napretku u dobru": "Subota. O napretku u dobru",
+  "§Trinaesta nedjelja poslije Duhova.": "Trinaesta nedjelja poslije Duhova",
+  "§Trinaesta nedjelja poslije Duhova": "Trinaesta nedjelja poslije Duhova",
+  "§Nedjelja. O današnjem Evangjelju.": "Nedjelja. O današnjem Evangjelju",
+  "§Nedjelja. O današnjem Evangjelju": "Nedjelja. O današnjem Evangjelju",
+  "§Ponedjeljak. O skupnoj molitvi.": "Ponedjeljak. O skupnoj molitvi",
+  "§Ponedjeljak. O skupnoj molitvi": "Ponedjeljak. O skupnoj molitvi",
+  "§Utorak. O ispovijedi sv. Petra.": "Utorak. O ispovijedi sv. Petra",
+  "§Utorak. O ispovijedi sv. Petra": "Utorak. O ispovijedi sv. Petra",
+  "§Srijeda. O obećanju, koje je Isus Petru učinio.": "Srijeda. O obećanju, koje je Isus Petru učinio",
+  "§Srijeda. O obećanju, koje je Isus Petru učinio": "Srijeda. O obećanju, koje je Isus Petru učinio",
+  "§Četvrtak. O svagdanjem odricanju samoga sebe.": "Četvrtak. O svagdanjem odricanju samoga sebe",
+  "§Četvrtak. O svagdanjem odricanju samoga sebe": "Četvrtak. O svagdanjem odricanju samoga sebe",
+  "§Petak. O Isusovoj smrtnoj postelji.": "Petak. O Isusovoj smrtnoj postelji",
+  "§Petak. O Isusovoj smrtnoj postelji": "Petak. O Isusovoj smrtnoj postelji",
+  "§Subota. O ćeliji i samoći.": "Subota. O ćeliji i samoći",
+  "§Subota. O ćeliji i samoći": "Subota. O ćeliji i samoći",
+  "§Četrnaesta nedjelja poslije Duhova.": "Četrnaesta nedjelja poslije Duhova",
+  "§Četrnaesta nedjelja poslije Duhova": "Četrnaesta nedjelja poslije Duhova",
+  "§Ponedjeljak. O izliječenju mjesečnjaka.": "Ponedjeljak. O izliječenju mjesečnjaka",
+  "§Ponedjeljak. O izliječenju mjesečnjaka": "Ponedjeljak. O izliječenju mjesečnjaka",
+  "§Utorak. O prepirci učenika radi prvenstva.": "Utorak. O prepirci učenika radi prvenstva",
+  "§Utorak. O prepirci učenika radi prvenstva": "Utorak. O prepirci učenika radi prvenstva",
+  "§Srijeda. O Isusovoj opomeni od smutnje.": "Srijeda. O Isusovoj opomeni od smutnje",
+  "§Srijeda. O Isusovoj opomeni od smutnje": "Srijeda. O Isusovoj opomeni od smutnje",
+  "§Četvrtak. O bratinskoj opomeni.": "Četvrtak. O bratinskoj opomeni",
+  "§Četvrtak. O bratinskoj opomeni": "Četvrtak. O bratinskoj opomeni",
+  "§Petak. O skupocjenoj Isusovoj krvi.": "Petak. O skupocjenoj Isusovoj krvi",
+  "§Petak. O skupocjenoj Isusovoj krvi": "Petak. O skupocjenoj Isusovoj krvi",
+  "§Subota. O posebnom sudu.": "Subota. O posebnom sudu",
+  "§Subota. O posebnom sudu": "Subota. O posebnom sudu",
+  "§Petnaesta nedjelja poslije Duhova.": "Petnaesta nedjelja poslije Duhova",
+  "§Petnaesta nedjelja poslije Duhova": "Petnaesta nedjelja poslije Duhova",
+  "§Nedjelja. O uskrisenju naimskog mladića.": "Nedjelja. O uskrisenju naimskog mladića",
+  "§Nedjelja. O uskrisenju naimskog mladića": "Nedjelja. O uskrisenju naimskog mladića",
+  "§Ponedjeljak. O tužbi proti ženi preljubnici.": "Ponedjeljak. O tužbi proti ženi preljubnici",
+  "§Ponedjeljak. O tužbi proti ženi preljubnici": "Ponedjeljak. O tužbi proti ženi preljubnici",
+  "§Utorak. O odriješenju preljubnice.": "Utorak. O odriješenju preljubnice",
+  "§Utorak. O odriješenju preljubnice": "Utorak. O odriješenju preljubnice",
+  "§Srijeda. O izlječenju slijepa od poroda.": "Srijeda. O izlječenju slijepa od poroda",
+  "§Srijeda. O izlječenju slijepa od poroda": "Srijeda. O izlječenju slijepa od poroda",
+  "§Četvrtak. O najamniku i dobrom pastiru.": "Četvrtak. O najamniku i dobrom pastiru",
+  "§Četvrtak. O najamniku i dobrom pastiru": "Četvrtak. O najamniku i dobrom pastiru",
+  "§Petak. O prežalosnom Isusovom hodu od gore olivetske do Anine kuće.": "Petak. O prežalosnom Isusovom hodu od gore olivetske do Anine kuće",
+  "§Petak. O prežalosnom Isusovom hodu od gore olivetske do Anine kuće": "Petak. O prežalosnom Isusovom hodu od gore olivetske do Anine kuće",
+  "§Subota. O kršćaninu, koji je umro svijetu.": "Subota. O kršćaninu, koji je umro svijetu",
+  "§Subota. O kršćaninu, koji je umro svijetu": "Subota. O kršćaninu, koji je umro svijetu",
+  "§Šesnaesta nedjelja poslije Duhova.": "Šesnaesta nedjelja poslije Duhova",
+  "§Šesnaesta nedjelja poslije Duhova": "Šesnaesta nedjelja poslije Duhova",
+  "§Ponedjeljak. O bogatom čovjeku, koji je htio veće hambare praviti.": "Ponedjeljak. O bogatom čovjeku, koji je htio veće hambare praviti",
+  "§Ponedjeljak. O bogatom čovjeku, koji je htio veće hambare praviti": "Ponedjeljak. O bogatom čovjeku, koji je htio veće hambare praviti",
+  "§Utorak. O pazljivosti.": "Utorak. O pazljivosti",
+  "§Utorak. O pazljivosti": "Utorak. O pazljivosti",
+  "§Srijeda. O velikoj večeri.": "Srijeda. O velikoj večeri",
+  "§Srijeda. O velikoj večeri": "Srijeda. O velikoj večeri",
+  "§Četvrtak. O mjestu, na kojem je Isus svoju večeru na zemlji slavio.": "Četvrtak. O mjestu, na kojem je Isus svoju večeru na zemlji slavio",
+  "§Četvrtak. O mjestu, na kojem je Isus svoju večeru na zemlji slavio": "Četvrtak. O mjestu, na kojem je Isus svoju večeru na zemlji slavio",
+  "§Petak. O mjestu na kojem je Isus prikazao križnu žrtvu.": "Petak. O mjestu na kojem je Isus prikazao križnu žrtvu",
+  "§Petak. O mjestu na kojem je Isus prikazao križnu žrtvu": "Petak. O mjestu na kojem je Isus prikazao križnu žrtvu",
+  "§Subota. O bogatom rasipniku i ubogom Lazaru.": "Subota. O bogatom rasipniku i ubogom Lazaru",
+  "§Subota. O bogatom rasipniku i ubogom Lazaru": "Subota. O bogatom rasipniku i ubogom Lazaru",
+  "§Sedamnaesta nedjelja poslije Duhova.": "Sedamnaesta nedjelja poslije Duhova",
+  "§Sedamnaesta nedjelja poslije Duhova": "Sedamnaesta nedjelja poslije Duhova",
+  "§Nedjelja. O najvećoj zapovijedi u današnjem Evangjelju.": "Nedjelja. O najvećoj zapovijedi u današnjem Evangjelju",
+  "§Nedjelja. O najvećoj zapovijedi u današnjem Evangjelju": "Nedjelja. O najvećoj zapovijedi u današnjem Evangjelju",
+  "§Ponedjeljak. O izgubljenom sinu.": "Ponedjeljak. O izgubljenom sinu",
+  "§Ponedjeljak. O izgubljenom sinu": "Ponedjeljak. O izgubljenom sinu",
+  "§Utorak. O povratku izgubljenog sina.": "Utorak. O povratku izgubljenog sina",
+  "§Utorak. O povratku izgubljenog sina": "Utorak. O povratku izgubljenog sina",
+  "§Srijeda. O pravom kajanju za naše grijehe.": "Srijeda. O pravom kajanju za naše grijehe",
+  "§Srijeda. O pravom kajanju za naše grijehe": "Srijeda. O pravom kajanju za naše grijehe",
+  "§Četvrtak. O plaći onih, koji sve ostavljaju i Isusa nasljeđuju.": "Četvrtak. O plaći onih, koji sve ostavljaju i Isusa nasljeđuju",
+  "§Četvrtak. O plaći onih, koji sve ostavljaju i Isusa nasljeđuju": "Četvrtak. O plaći onih, koji sve ostavljaju i Isusa nasljeđuju",
+  "§Petak. O Isusovom prijestolju na nebu i na gori Kalvariji.": "Petak. O Isusovom prijestolju na nebu i na gori Kalvariji",
+  "§Petak. O Isusovom prijestolju na nebu i na gori Kalvariji": "Petak. O Isusovom prijestolju na nebu i na gori Kalvariji",
+  "§Subota. O paklu po Isusovom nauku.": "Subota. O paklu po Isusovom nauku",
+  "§Subota. O paklu po Isusovom nauku": "Subota. O paklu po Isusovom nauku",
+  "§Osamnaesta nedjelja poslije Duhova.": "Osamnaesta nedjelja poslije Duhova",
+  "§Osamnaesta nedjelja poslije Duhova": "Osamnaesta nedjelja poslije Duhova",
+  "§Nedjelja. O drhtavcu u današnjem Evangjelju.": "Nedjelja. O drhtavcu u današnjem Evangjelju",
+  "§Nedjelja. O drhtavcu u današnjem Evangjelju": "Nedjelja. O drhtavcu u današnjem Evangjelju",
+  "§Ponedjeljak. O Lazarovoj smrti.": "Ponedjeljak. O Lazarovoj smrti",
+  "§Ponedjeljak. O Lazarovoj smrti": "Ponedjeljak. O Lazarovoj smrti",
+  "§Utorak. O Lazarovom uskrisenju.": "Utorak. O Lazarovom uskrisenju",
+  "§Utorak. O Lazarovom uskrisenju": "Utorak. O Lazarovom uskrisenju",
+  "§Srijeda. O materi Zebedejaca.": "Srijeda. O materi Zebedejaca",
+  "§Srijeda. O materi Zebedejaca": "Srijeda. O materi Zebedejaca",
+  "§Četvrtak. O Zakejevom obraćenju.": "Četvrtak. O Zakejevom obraćenju",
+  "§Četvrtak. O Zakejevom obraćenju": "Četvrtak. O Zakejevom obraćenju",
+  "§Petak. O Isusovoj muci, kao uzroku našega veselja.": "Petak. O Isusovoj muci, kao uzroku našega veselja",
+  "§Petak. O Isusovoj muci, kao uzroku našega veselja": "Petak. O Isusovoj muci, kao uzroku našega veselja",
+  "§Subota. O blaženoj Djevici Mariji po opisu evangjelista.": "Subota. O blaženoj Djevici Mariji po opisu evangjelista",
+  "§Subota. O blaženoj Djevici Mariji po opisu evangjelista": "Subota. O blaženoj Djevici Mariji po opisu evangjelista",
+  "§Devetnaesta nedjelja poslije Duhova.": "Devetnaesta nedjelja poslije Duhova",
+  "§Devetnaesta nedjelja poslije Duhova": "Devetnaesta nedjelja poslije Duhova",
+  "§Nedjelja. O Isusovim riječima: „Mnogi su zvani, a malo je odabranih“": "Nedjelja. O Isusovim riječima: „Mnogi su zvani, a malo je odabranih“",
+  "§Ponedjeljak. O zasjedama, koje su Farizeji Isusu činili.": "Ponedjeljak. O zasjedama, koje su Farizeji Isusu činili",
+  "§Ponedjeljak. O zasjedama, koje su Farizeji Isusu činili": "Ponedjeljak. O zasjedama, koje su Farizeji Isusu činili",
+  "§Utorak. Isus se uklanja svojim neprijateljima.": "Utorak. Isus se uklanja svojim neprijateljima",
+  "§Utorak. Isus se uklanja svojim neprijateljima": "Utorak. Isus se uklanja svojim neprijateljima",
+  "§Srijeda. O Isusovom pomazanju po Mariji iz Betanije.": "Srijeda. O Isusovom pomazanju po Mariji iz Betanije",
+  "§Srijeda. O Isusovom pomazanju po Mariji iz Betanije": "Srijeda. O Isusovom pomazanju po Mariji iz Betanije",
+  "§Četvrtak. Učenici se smućuju radi Isusovog pomazanja po Mariji.": "Četvrtak. Učenici se smućuju radi Isusovog pomazanja po Mariji",
+  "§Četvrtak. Učenici se smućuju radi Isusovog pomazanja po Mariji": "Četvrtak. Učenici se smućuju radi Isusovog pomazanja po Mariji",
+  "§Petak. O Isusovom ponašanju prama učenicima mrmljajućim radi pomazanja.": "Petak. O Isusovom ponašanju prama učenicima mrmljajućim radi pomazanja",
+  "§Petak. O Isusovom ponašanju prama učenicima mrmljajućim radi pomazanja": "Petak. O Isusovom ponašanju prama učenicima mrmljajućim radi pomazanja",
+  "§Subota. O Božjoj materi.": "Subota. O Božjoj materi",
+  "§Subota. O Božjoj materi": "Subota. O Božjoj materi",
+  "§Dvadeseta nedjelja poslije Duhova.": "Dvadeseta nedjelja poslije Duhova",
+  "§Dvadeseta nedjelja poslije Duhova": "Dvadeseta nedjelja poslije Duhova",
+  "§Nedjelja. O kraljevskom činovniku u današnjem Evangjelju.": "Nedjelja. O kraljevskom činovniku u današnjem Evangjelju",
+  "§Nedjelja. O kraljevskom činovniku u današnjem Evangjelju": "Nedjelja. O kraljevskom činovniku u današnjem Evangjelju",
+  "§Ponedjeljak. O uzroku svečanog Isusovog ulaza u Jerusolim.": "Ponedjeljak. O uzroku svečanog Isusovog ulaza u Jerusolim",
+  "§Ponedjeljak. O uzroku svečanog Isusovog ulaza u Jerusolim": "Ponedjeljak. O uzroku svečanog Isusovog ulaza u Jerusolim",
+  "§Utorak. O krepostima, koje se pokazuju kod svečanog Isusovog ulaza u Jerusolim.": "Utorak. O krepostima, koje se pokazuju kod svečanog Isusovog ulaza u Jerusolim",
+  "§Utorak. O krepostima, koje se pokazuju kod svečanog Isusovog ulaza u Jerusolim": "Utorak. O krepostima, koje se pokazuju kod svečanog Isusovog ulaza u Jerusolim",
+  "§Srijeda. O Isusu, kako na magarici ulazi u grad.": "Srijeda. O Isusu, kako na magarici ulazi u grad",
+  "§Srijeda. O Isusu, kako na magarici ulazi u grad": "Srijeda. O Isusu, kako na magarici ulazi u grad",
+  "§Četvrtak. O ponašanju puka pri Isusovom ulazu u Jerusolim.": "Četvrtak. O ponašanju puka pri Isusovom ulazu u Jerusolim",
+  "§Četvrtak. O ponašanju puka pri Isusovom ulazu u Jerusolim": "Četvrtak. O ponašanju puka pri Isusovom ulazu u Jerusolim",
+  "§Petak. O pomješanom vinu sa žučju, koje su trpećem Isusu pružili.": "Petak. O pomješanom vinu sa žučju, koje su trpećem Isusu pružili",
+  "§Petak. O pomješanom vinu sa žučju, koje su trpećem Isusu pružili": "Petak. O pomješanom vinu sa žučju, koje su trpećem Isusu pružili",
+  "§Subota. O imenu „Ženo“, kojim je Isus svoju mater nazvao.": "Subota. O imenu „Ženo“, kojim je Isus svoju mater nazvao",
+  "§Subota. O imenu „Ženo“, kojim je Isus svoju mater nazvao": "Subota. O imenu „Ženo“, kojim je Isus svoju mater nazvao",
+  "§Dvadeset i prva nedjelja poslije Duhova.": "Dvadeset i prva nedjelja poslije Duhova",
+  "§Dvadeset i prva nedjelja poslije Duhova": "Dvadeset i prva nedjelja poslije Duhova",
+  "§Nedjelja. O nemilosrdnom slugi u današnjem Evangjelju.": "Nedjelja. O nemilosrdnom slugi u današnjem Evangjelju",
+  "§Nedjelja. O nemilosrdnom slugi u današnjem Evangjelju": "Nedjelja. O nemilosrdnom slugi u današnjem Evangjelju",
+  "§Ponedjeljak. O neplodnoj smokvi.": "Ponedjeljak. O neplodnoj smokvi",
+  "§Ponedjeljak. O neplodnoj smokvi": "Ponedjeljak. O neplodnoj smokvi",
+  "§Utorak. O deblu palme kao primjeru za pravog kršćanina.": "Utorak. O deblu palme kao primjeru za pravog kršćanina",
+  "§Utorak. O deblu palme kao primjeru za pravog kršćanina": "Utorak. O deblu palme kao primjeru za pravog kršćanina",
+  "§Srijeda. O domaćinu i njegovom vinogradu.": "Srijeda. O domaćinu i njegovom vinogradu",
+  "§Srijeda. O domaćinu i njegovom vinogradu": "Srijeda. O domaćinu i njegovom vinogradu",
+  "§Četvrtak. O pirnoj haljini.": "Četvrtak. O pirnoj haljini",
+  "§Četvrtak. O pirnoj haljini": "Četvrtak. O pirnoj haljini",
+  "§Petak. Kako je zanijemio čovjek, koji nije imao pirnu haljinu.": "Petak. Kako je zanijemio čovjek, koji nije imao pirnu haljinu",
+  "§Petak. Kako je zanijemio čovjek, koji nije imao pirnu haljinu": "Petak. Kako je zanijemio čovjek, koji nije imao pirnu haljinu",
+  "§Subota. O nesretnom apostolu Judi.": "Subota. O nesretnom apostolu Judi",
+  "§Subota. O nesretnom apostolu Judi": "Subota. O nesretnom apostolu Judi",
+  "§Dvadeset i druga nedjelja poslije Duhova.": "Dvadeset i druga nedjelja poslije Duhova",
+  "§Dvadeset i druga nedjelja poslije Duhova": "Dvadeset i druga nedjelja poslije Duhova",
+  "§Ponedjeljak. O mudrim i ludim djevicama, koje čekaju zaručnika.": "Ponedjeljak. O mudrim i ludim djevicama, koje čekaju zaručnika",
+  "§Ponedjeljak. O mudrim i ludim djevicama, koje čekaju zaručnika": "Ponedjeljak. O mudrim i ludim djevicama, koje čekaju zaručnika",
+  "§Utorak. O mudrim i ludim djevicama kod zaručnikova dolaska.": "Utorak. O mudrim i ludim djevicama kod zaručnikova dolaska",
+  "§Utorak. O mudrim i ludim djevicama kod zaručnikova dolaska": "Utorak. O mudrim i ludim djevicama kod zaručnikova dolaska",
+  "§Srijeda. O Judi koji snuje izdajstvo.": "Srijeda. O Judi koji snuje izdajstvo",
+  "§Srijeda. O Judi koji snuje izdajstvo": "Srijeda. O Judi koji snuje izdajstvo",
+  "§Četvrtak. O pripravi za zadnju večeru.": "Četvrtak. O pripravi za zadnju večeru",
+  "§Četvrtak. O pripravi za zadnju večeru": "Četvrtak. O pripravi za zadnju večeru",
+  "§Petak. O Isusu, pravom vazmenom jaganjcu.": "Petak. O Isusu, pravom vazmenom jaganjcu",
+  "§Petak. O Isusu, pravom vazmenom jaganjcu": "Petak. O Isusu, pravom vazmenom jaganjcu",
+  "§Subota. O smrti.": "Subota. O smrti",
+  "§Subota. O smrti": "Subota. O smrti",
+  "§Dvadeset i treća nedjelja poslije Duhova.": "Dvadeset i treća nedjelja poslije Duhova",
+  "§Dvadeset i treća nedjelja poslije Duhova": "Dvadeset i treća nedjelja poslije Duhova",
+  "§Nedjelja. O uskrišenju mrtve djevojčice u današnjem Evangjelju.": "Nedjelja. O uskrišenju mrtve djevojčice u današnjem Evangjelju",
+  "§Nedjelja. O uskrišenju mrtve djevojčice u današnjem Evangjelju": "Nedjelja. O uskrišenju mrtve djevojčice u današnjem Evangjelju",
+  "§Ponedjeljak. O pranju nogu.": "Ponedjeljak. O pranju nogu",
+  "§Ponedjeljak. O pranju nogu": "Ponedjeljak. O pranju nogu",
+  "§Utorak. O sv. Petru prigodom pranja nogu.": "Utorak. O sv. Petru prigodom pranja nogu",
+  "§Utorak. O sv. Petru prigodom pranja nogu": "Utorak. O sv. Petru prigodom pranja nogu",
+  "§Srijeda. O Isusovom odgovoru Petru kod pranja nogu.": "Srijeda. O Isusovom odgovoru Petru kod pranja nogu",
+  "§Srijeda. O Isusovom odgovoru Petru kod pranja nogu": "Srijeda. O Isusovom odgovoru Petru kod pranja nogu",
+  "§Četvrtak. O Isusovoj opomeni poslije pranja nogu.": "Četvrtak. O Isusovoj opomeni poslije pranja nogu",
+  "§Četvrtak. O Isusovoj opomeni poslije pranja nogu": "Četvrtak. O Isusovoj opomeni poslije pranja nogu",
+  "§Petak. O starozavjetnom značenju Vazma za blagovanje novozavjetnog.": "Petak. O starozavjetnom značenju Vazma za blagovanje novozavjetnog",
+  "§Petak. O starozavjetnom značenju Vazma za blagovanje novozavjetnog": "Petak. O starozavjetnom značenju Vazma za blagovanje novozavjetnog",
+  "§Subota. O zadnjoj Isusovoj opomeni, što je dao svojim učenicima.": "Subota. O zadnjoj Isusovoj opomeni, što je dao svojim učenicima",
+  "§Subota. O zadnjoj Isusovoj opomeni, što je dao svojim učenicima": "Subota. O zadnjoj Isusovoj opomeni, što je dao svojim učenicima",
+  "§Zadnja nedjelja poslije Duhova.": "Zadnja nedjelja poslije Duhova",
+  "§Zadnja nedjelja poslije Duhova": "Zadnja nedjelja poslije Duhova",
+  "§Nedjelja. O znamenjima, koja će doći pred sudnji dan.": "Nedjelja. O znamenjima, koja će doći pred sudnji dan",
+  "§Nedjelja. O znamenjima, koja će doći pred sudnji dan": "Nedjelja. O znamenjima, koja će doći pred sudnji dan",
+  "§Ponedjeljak. O uskrsnuću mrtvih.": "Ponedjeljak. O uskrsnuću mrtvih",
+  "§Ponedjeljak. O uskrsnuću mrtvih": "Ponedjeljak. O uskrsnuću mrtvih",
+  "§Utorak. O znamenju Sina čovječjega.": "Utorak. O znamenju Sina čovječjega",
+  "§Utorak. O znamenju Sina čovječjega": "Utorak. O znamenju Sina čovječjega",
+  "§Srijeda. O sudu, i izlučenju dobrih i zločestih.": "Srijeda. O sudu, i izlučenju dobrih i zločestih",
+  "§Srijeda. O sudu, i izlučenju dobrih i zločestih": "Srijeda. O sudu, i izlučenju dobrih i zločestih",
+  "§Četvrtak. O vječnom životu i vječnoj smrti.": "Četvrtak. O vječnom životu i vječnoj smrti",
+  "§Četvrtak. O vječnom životu i vječnoj smrti": "Četvrtak. O vječnom životu i vječnoj smrti",
+  "§Petak. O Isusu, našem vječnom zagovorniku.": "Petak. O Isusu, našem vječnom zagovorniku",
+  "§Petak. O Isusu, našem vječnom zagovorniku": "Petak. O Isusu, našem vječnom zagovorniku",
+  "§Subota. Zaključno razmišljanje.": "Subota. Zaključno razmišljanje",
+  "§Subota. Zaključno razmišljanje": "Subota. Zaključno razmišljanje",
+  "§Svetkovina Neoskvrnjenog Začeća Bl. Dj. Marije. O ljepoti članka vjere, da je Marija bez grijeha začeta.": "Svetkovina Neoskvrnjenog Začeća Bl. Dj. Marije. O ljepoti članka vjere, da je Marija bez grijeha začeta",
+  "§Svetkovina Neoskvrnjenog Začeća Bl. Dj. Marije. O ljepoti članka vjere, da je Marija bez grijeha začeta": "Svetkovina Neoskvrnjenog Začeća Bl. Dj. Marije. O ljepoti članka vjere, da je Marija bez grijeha začeta",
+  "§Svetkovina Sv. Franje Saleškog. O milokrvnosti sv. Franje.": "Svetkovina Sv. Franje Saleškog. O milokrvnosti sv. Franje",
+  "§Svetkovina Sv. Franje Saleškog. O milokrvnosti sv. Franje": "Svetkovina Sv. Franje Saleškog. O milokrvnosti sv. Franje",
+  "§Svetkovina Očišćenja bl. Djevice Marije. O krsnoj i smrtnoj svijeći.": "Svetkovina Očišćenja bl. Djevice Marije. O krsnoj i smrtnoj svijeći",
+  "§Svetkovina Očišćenja bl. Djevice Marije. O krsnoj i smrtnoj svijeći": "Svetkovina Očišćenja bl. Djevice Marije. O krsnoj i smrtnoj svijeći",
+  "§Svetkovina Sv. Benedikta, utemeljitelja reda. O borbi Sv. Benedikta.": "Svetkovina Sv. Benedikta, utemeljitelja reda. O borbi Sv. Benedikta",
+  "§Svetkovina Sv. Benedikta, utemeljitelja reda. O borbi Sv. Benedikta": "Svetkovina Sv. Benedikta, utemeljitelja reda. O borbi Sv. Benedikta",
+  "§Svetkovina Blagovijesti Bl. Djevice Marije. O poniznom odgovoru, koji je Marija Angjelu dala.": "Svetkovina Blagovijesti Bl. Djevice Marije. O poniznom odgovoru, koji je Marija Angjelu dala",
+  "§Svetkovina Blagovijesti Bl. Djevice Marije. O poniznom odgovoru, koji je Marija Angjelu dala": "Svetkovina Blagovijesti Bl. Djevice Marije. O poniznom odgovoru, koji je Marija Angjelu dala",
+  "§Svetkovina Sv. Feliksa od Kantalicije. O ljubavi Sv. Feliksa prama Isusu i Mariji.": "Svetkovina Sv. Feliksa od Kantalicije. O ljubavi Sv. Feliksa prama Isusu i Mariji",
+  "§Svetkovina Sv. Feliksa od Kantalicije. O ljubavi Sv. Feliksa prama Isusu i Mariji": "Svetkovina Sv. Feliksa od Kantalicije. O ljubavi Sv. Feliksa prama Isusu i Mariji",
+  "§Svetkovina Sv. Antuna Paduanskog. O Sv. Antunu kao svjetskom primjeru kreposti.": "Svetkovina Sv. Antuna Paduanskog. O Sv. Antunu kao svjetskom primjeru kreposti",
+  "§Svetkovina Sv. Antuna Paduanskog. O Sv. Antunu kao svjetskom primjeru kreposti": "Svetkovina Sv. Antuna Paduanskog. O Sv. Antunu kao svjetskom primjeru kreposti",
+  "§Svetkovina Sv. Franje Serafinskog. O zaručnici sv. Franje.": "Svetkovina Sv. Franje Serafinskog. O zaručnici sv. Franje",
+  "§Svetkovina Sv. Franje Serafinskog. O zaručnici sv. Franje": "Svetkovina Sv. Franje Serafinskog. O zaručnici sv. Franje",
+  "§Molitva poslije razmatranja.": "Molitva poslije razmatranja",
+  "§Molitva poslije razmatranja": "Molitva poslije razmatranja",
+  "§Molitva prije razmatranja.": "Molitva prije razmatranja",
+  "§Molitva prije razmatranja": "Molitva prije razmatranja",
+  "§Duhovski tečaj.": "Duhovski tečaj",
+  "§Duhovski tečaj": "Duhovski tečaj",
+  "§Dodatak.": "Dodatak",
+  "§Dodatak": "Dodatak",
+  "§Svetkovina sv. Josipa.": "Svetkovina sv. Josipa",
+  "§Svetkovina sv. Josipa": "Svetkovina sv. Josipa"
+ },
+ "names": [
+  "trapnik",
+  "trapnika",
+  "trapnikom",
+  "kaštige",
+  "kaštigu",
+  "kaštiga",
+  "kaštigovati",
+  "kaštigovan",
+  "kaštigovanje",
+  "kaštigujemo",
+  "kaštiguju",
+  "kaštiguješ",
+  "olivetskoj",
+  "olivetske",
+  "olivetsku",
+  "olivetska",
+  "jezbina",
+  "jezbinu",
+  "jezbine",
+  "riječih",
+  "pirna",
+  "pirnoj",
+  "pirnog",
+  "pirne",
+  "pirnu",
+  "izliječuje",
+  "razmišljavanja",
+  "razmišljavaj",
+  "razmišljavanju",
+  "neznaboški",
+  "neznaboškom",
+  "neznaboških",
+  "neznaboškima",
+  "neznabožnica",
+  "kempenskog",
+  "sažaljuješ",
+  "sažaljujuć",
+  "pripušća",
+  "pripušćao",
+  "sirće",
+  "poredjuje",
+  "poredjivao",
+  "dirajuću",
+  "dirajuća",
+  "dirajućim",
+  "dirajućem",
+  "dirajuće",
+  "vodobolnog",
+  "vodobolan",
+  "vodobolni",
+  "posvemašno",
+  "posvemašna",
+  "posvemašnom",
+  "truneće",
+  "obramba",
+  "obrambom",
+  "dojduću",
+  "dojdućih",
+  "starozakonske",
+  "ovakovog",
+  "dušobrižnosti",
+  "dušobrižnost",
+  "dušobrižničtvom",
+  "neblagoslovne",
+  "neblagoslovnim",
+  "nahranjuje",
+  "nahranjuješ",
+  "neizcrpive",
+  "neizcrpljivog",
+  "ispunjivanjem",
+  "divjake",
+  "divjaku",
+  "divjaka",
+  "obraćenog",
+  "upotrebljuješ",
+  "upotrebljuj",
+  "upotrebljuje",
+  "pušćaju",
+  "pušćao",
+  "promatrajuća",
+  "pogrdjenog",
+  "jeruzolimski",
+  "jeruzolimske",
+  "jerusolimsku",
+  "predjelju",
+  "ispovijedju",
+  "popušća",
+  "popušćaju",
+  "oplakivajuć",
+  "otešćavala",
+  "paradiza",
+  "paradizu",
+  "mrmljajuće",
+  "prelazeće",
+  "neutješljivost",
+  "neutješljivim",
+  "neutješljivom",
+  "neutješljiv",
+  "utješljivi",
+  "utješljivog",
+  "samoljubavi",
+  "uskrišen",
+  "uskrišenjem",
+  "uskrišenja",
+  "uskrišenju",
+  "ljubećeg",
+  "ljubećim",
+  "iskuvstvu",
+  "umrtvivanje",
+  "umrtvivanju",
+  "umrtvivaš",
+  "nevjestinski",
+  "hajdite",
+  "podvrženom",
+  "podvrženima",
+  "duvanje",
+  "duvanja",
+  "golubina",
+  "dohodećeg",
+  "ustrajalac",
+  "dovršilac",
+  "uništujuć",
+  "uništujuća",
+  "uništujućim",
+  "uništujućeg",
+  "zadubjen",
+  "raspadnuća",
+  "iznevjeriši",
+  "napunjujem",
+  "napunjivala",
+  "izraelitički",
+  "odnešena",
+  "donešene",
+  "justinijanski",
+  "odstupljujući",
+  "odstupljujuć",
+  "kažnje",
+  "ispitavanja",
+  "nazaretskog",
+  "nazaretskom",
+  "kostrijetu",
+  "čudovitog",
+  "dosadanjih",
+  "dosadanjeg",
+  "prodikaonici",
+  "obsjenjuje",
+  "bacujuć",
+  "iscjeluje",
+  "iscjelivanja",
+  "mehanično",
+  "zloglasnici",
+  "zloglasniku",
+  "slušaća",
+  "prepoznadeš",
+  "dobročinioca",
+  "dobročinioc",
+  "dvorjaniku",
+  "dvorjanstvu",
+  "povadja",
+  "praznoća",
+  "napadava",
+  "zadobito",
+  "zadobitog",
+  "snižuješ",
+  "ogrljuješ",
+  "pretjeravaju",
+  "lažcima",
+  "neznabožcima",
+  "druzima",
+  "dovadjaju",
+  "velepogubnu",
+  "neumirljivoj",
+  "malovažna",
+  "malovažno",
+  "okradjuješ",
+  "nesnosljivosti",
+  "gerasenskih",
+  "gramzećih",
+  "pozvatog",
+  "propušćaš",
+  "propušća",
+  "sakrivajuće",
+  "ojačuje",
+  "stupovni",
+  "milostivnom",
+  "poslednjeg",
+  "poslednje",
+  "poslednjem",
+  "spavajućih",
+  "spavajuća",
+  "spavajućeg",
+  "nastojnikom",
+  "nadstojništvo",
+  "nadstojništvu",
+  "propovijedju",
+  "pomenutog",
+  "erusolimski",
+  "ukoravaju",
+  "ozloglasivali",
+  "kominama",
+  "nepredobive",
+  "nadvladjuješ",
+  "najčudotvornijeg",
+  "stotnikovo",
+  "ćutljivim",
+  "odgovaratelju",
+  "napadnika",
+  "svršujuć",
+  "umirajućeg",
+  "umirajućih",
+  "opominjujuć",
+  "redovničtvu",
+  "hvaleće",
+  "mudračeve",
+  "pokajnim",
+  "ženskama",
+  "zakonoznancu",
+  "zakonoznancima",
+  "izovući",
+  "izišav",
+  "uzdišućim",
+  "moljitelj",
+  "neograničnom",
+  "ginuće",
+  "posijava",
+  "prešućenje",
+  "spasavajuća",
+  "smutljivog",
+  "prepirućima",
+  "posprdljivim",
+  "uskrisitelju",
+  "uskrisitelja",
+  "pišućeg",
+  "sveznanstvo",
+  "praotaci",
+  "osvrćuć",
+  "bdijućih",
+  "posvetilišna",
+  "prezirućeg",
+  "dohadjaju",
+  "krivoboštvu",
+  "žudinstvo",
+  "praštajućeg",
+  "zemaljstva",
+  "jednodnog",
+  "živećem",
+  "znajućeg",
+  "uzvrženi",
+  "samomržnju",
+  "drhtavcem",
+  "drhtavac",
+  "drhtavcu",
+  "drhtavca",
+  "sažaljujuće",
+  "tugujućima",
+  "nevjerujućih",
+  "ushtije",
+  "pošasne",
+  "pripriječuješ",
+  "uvrijedjenje",
+  "alabastrenu",
+  "alabastrena",
+  "razlijegajući",
+  "krotkoća",
+  "podlijegaš",
+  "smućujuće",
+  "zanijekuje",
+  "prezirena",
+  "čudnovitim",
+  "nadvladjivati",
+  "veleslavni",
+  "veleslavnog",
+  "nasladjivaj",
+  "prijegorenje",
+  "oćutljivom",
+  "neoćutljivi",
+  "dječijih",
+  "osjećajuće",
+  "činećeg",
+  "otpušćen",
+  "odpušćajuć",
+  "bogogrdjenje",
+  "opažavam",
+  "opažavahu",
+  "opažavao",
+  "opažavaju",
+  "neopažavamo",
+  "nastupljuje",
+  "imajuću",
+  "posvećujućih",
+  "drhtajući",
+  "promišljavaš",
+  "promišljavanja",
+  "bezbožnjaka",
+  "čekajućih",
+  "zbudjenosti",
+  "zadajućim",
+  "zabunjena",
+  "lazećeg",
+  "vjeroispovijednik",
+  "vjeroispovjednik",
+  "prišaptivanja",
+  "laskatelji",
+  "boraveću",
+  "savjesniče",
+  "povredjeno",
+  "čaroslovu",
+  "djetinskim",
+  "saznadeš",
+  "starožidovski",
+  "samouzdanja",
+  "dijelećeg",
+  "zlopakom",
+  "progonećem",
+  "krsnoj",
+  "krsna",
+  "strmoglavljenje",
+  "strmoglavljenja",
+  "velikosvećeničku",
+  "pretećoj",
+  "gojiteljicom",
+  "othranitelju",
+  "žetvujuć",
+  "vošćenica",
+  "čovjekoljubje",
+  "čovjekoljubjem",
+  "spasonosje",
+  "rastajuću",
+  "nesnosljive",
+  "korskog",
+  "korsko",
+  "duhovski",
+  "promišljajuć",
+  "čudovita",
+  "ganutljivi",
+  "mrskoća",
+  "zgroženje",
+  "usplamtiti",
+  "kajnih",
+  "kajnice",
+  "kuhaća",
+  "raskolničkog",
+  "zloglasnik",
+  "plamećak",
+  "zakasnjenje",
+  "oskvrnut"
+ ]
+}

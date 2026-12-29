@@ -1,0 +1,1292 @@
+{
+ "title": "Sveti Ignacije Lojolski",
+ "author": "Josip Predragović",
+ "dates": "",
+ "about": "Svećenik Družbe Isusove, početkom 20. stoljeća u Travniku",
+ "translator": "",
+ "edition": "Sarajevo, Kaptol vrhbosanski, 1902.",
+ "written": "1902.",
+ "shelf": "lives",
+ "order": 30,
+ "ia": "sv_ignacije_lojolski_1902-josip_predragovic",
+ "file": 0,
+ "twin": "",
+ "evidence": "JOSIP PREDRAGOVIĆ D. I. SV. IGNACIJE LOJOLSKI, UTEMELJITELJ DRUŽBE ISUSOVE. DRUGO IZ »VRHBOSNE« PREŠTAMPANO IZDANJE. ODOBRIO PREČASNI ORDINARIJAT VRHBOSANSKI. SARAJEVO. TROŠKOM KAPTOLA VRHBOSANSKOGA. 1902. Imprimatur: Sarajevo, 6. prosinca 1902., Josephus, archiepiscopus.",
+ "rights": "Tiskano 1902. u Sarajevu. Godinu smrti pisca nismo našli; knjiga je starija od 1915., a pisac je već tada bio svećenik.",
+ "text": [
+  [
+   "^oveti Ignacije Lojolski,$",
+   "\n••• Sveti Ignacije Lojolski\n"
+  ],
+  [
+   "^Pewi dio\\.\\n+Vojnik i pokornik\\.\\n+1491\\.—1528\\.$",
+   "\n••• Prvi dio. Vojnik i pokornik\n"
+  ],
+  [
+   "^Poglavlje 1\\.\\n+Mladost sv\\. Ignacija\\.$",
+   "\n•••• Poglavlje 1. Mladost sv. Ignacija\n"
+  ],
+  [
+   "^Poglavlje 2\\.\\n+Bitka kod Pampelone\\.$",
+   "\n•••• Poglavlje 2. Bitka kod Pampelone\n"
+  ],
+  [
+   "^Poglavlje 3\\.\\n+Velike promjene u duši\\.$",
+   "\n•••• Poglavlje 3. Velike promjene u duši\n"
+  ],
+  [
+   "^Poglavlje 4\\n+Na Monseratu\\.$",
+   "\n•••• Poglavlje 4. Na Monseratu\n"
+  ],
+  [
+   "^Poglavlje 5\\.\\n+Manreza\\.$",
+   "\n•••• Poglavlje 5. Manreza\n"
+  ],
+  [
+   "^Poglavlje 6\\.\\n+Napasti i vigjenja\\.$",
+   "\n•••• Poglavlje 6. Napasti i vigjenja\n"
+  ],
+  [
+   "^Poglavlje 7\\.\\n+Duhovne vježbe sv\\. Ignacija\\.$",
+   "\n•••• Poglavlje 7. Duhovne vježbe sv. Ignacija\n"
+  ],
+  [
+   "^Drugi dio\\.\\n+Putnik, gjak 1 apoštol\\.\\n+1529\\.—1541\\.$",
+   "\n••• Drugi dio. Putnik, gjak i apoštol\n"
+  ],
+  [
+   "^Poglavlje 1\\.\\n+Iz Manreze u Barcelonu\\.$",
+   "\n•••• Poglavlje 1. Iz Manreze u Barcelonu\n"
+  ],
+  [
+   "^Poglavlje 2\\.\\n+U Mlecima\\.$",
+   "\n•••• Poglavlje 2. U Mlecima\n"
+  ],
+  [
+   "^Poglavlje 3\\.\\n+Sveti grad Jeruzolim\\.$",
+   "\n•••• Poglavlje 3. Sveti grad Jeruzolim\n"
+  ],
+  [
+   "^Poglavlje 4\\. \\.\\n+Na gimnaziji u Barceloni\\.$",
+   "\n•••• Poglavlje 4. Na gimnaziji u Barceloni\n"
+  ],
+  [
+   "^Ragiaa ije 5\\.\\n+U Alkali na sveučilištu\\.$",
+   "\n•••• Poglavlje 5. U Alkali na sveučilištu\n"
+  ],
+  [
+   "^Poglavlje 6\\.\\n+iz Alkale u Salamanku\\.$",
+   "\n•••• Poglavlje 6. Iz Alkale u Salamanku\n"
+  ],
+  [
+   "^Poglavlje\\n+U Parizu\\.\\n+1528\\.— 1535\\.$",
+   "\n•••• Poglavlje 7. U Parizu\n"
+  ],
+  [
+   "^A\\. Visoke škole\\.$",
+   "\n••••• A. Visoke škole\n"
+  ],
+  [
+   "^B\\. Poniženje i zadovoljština\\.$",
+   "\n••••• B. Poniženje i zadovoljština\n"
+  ],
+  [
+   "^C\\. Novi drugovi\\.$",
+   "\n••••• C. Novi drugovi\n"
+  ],
+  [
+   "^D\\. 15\\. kolovoza g\\. 1584\\.$(?=\\n+Ignacije imao 6 drugova, )",
+   "\n••••• D. 15. kolovoza g. 1534.\n"
+  ],
+  [
+   "^E\\. Nova bura\\.$",
+   "\n••••• E. Nova bura\n"
+  ],
+  [
+   "^Poglavlje 8\\.\\n+Tri mjeseca u svom zavičaju\\.$",
+   "\n•••• Poglavlje 8. Tri mjeseca u svom zavičaju\n"
+  ],
+  [
+   "^Poglavlje 9\\.\\n+Opet u -Mlecima\\.$",
+   "\n•••• Poglavlje 9. Opet u Mlecima\n"
+  ],
+  [
+   "^Poglavlje 10\\.\\n+Prijestolnica kršćanstva\\.$",
+   "\n•••• Poglavlje 10. Prijestolnica kršćanstva\n"
+  ],
+  [
+   "^A\\. Poziv\\.$",
+   "\n••••• A. Poziv\n"
+  ],
+  [
+   "^B\\. Crna kleveta\\.$",
+   "\n••••• B. Crna kleveta\n"
+  ],
+  [
+   "^C\\. Mlada misa\\.$",
+   "\n••••• C. Mlada misa\n"
+  ],
+  [
+   "^Poglavlje 11\\.\\n+Sveta Stolica\\.\\n+o \\(27\\. rujna 1540\\.\\)$",
+   "\n•••• Poglavlje 11. Sveta Stolica (27. rujna 1540.)\n"
+  ],
+  [
+   "^Poglavlje 12\\.\\n+Indija i Irska\\. \\|\\n+\\(1541\\.\\)$",
+   "\n•••• Poglavlje 12. Indija i Irska (1541.)\n"
+  ],
+  [
+   "^\\| Redovnik 1 general\\.\\n+' 1541\\.—1596\\.$",
+   "\n••• Treći dio. Redovnik i general\n"
+  ],
+  [
+   "^Poglavlje 1\\n+Družba Isusova\\.$",
+   "\n•••• Poglavlje 1. Družba Isusova\n"
+  ],
+  [
+   "^' A\\. Ime\\.$",
+   "\n••••• A. Ime\n"
+  ],
+  [
+   "^B\\. Svrha i sredstva\\.$",
+   "\n••••• B. Svrha i sredstva\n"
+  ],
+  [
+   "^Poglavlje 2\\.\\n+Družbi Isusovoj na čelu\\.$",
+   "\n•••• Poglavlje 2. Družbi Isusovoj na čelu\n"
+  ],
+  [
+   "^Poglavlje 8\\.\\n+Dnevni red\\.$",
+   "\n•••• Poglavlje 3. Dnevni red\n"
+  ],
+  [
+   "^Poglavlje 4\\.\\n+Ustanove \\(konstitucije\\) Družbe Isusove\\.$",
+   "\n•••• Poglavlje 4. Ustanove (konstitucije) Družbe Isusove\n"
+  ],
+  [
+   "^Poglavlje 5\\.\\n+Sabor tridentski\\.$",
+   "\n•••• Poglavlje 5. Sabor tridentski\n"
+  ],
+  [
+   "^Poglavlje 6\\.\\n+Progonstva u Francuskoj\\.$",
+   "\n•••• Poglavlje 6. Progonstva u Francuskoj\n"
+  ],
+  [
+   "^Beslanskvo u Abisiniju\\.$",
+   "\n•••• Poglavlje 7. Poslanstvo u Abisiniju\n"
+  ],
+  [
+   "^Poglavlje 8\\.\\n+Škole i uzgoj omladine\\.$",
+   "\n•••• Poglavlje 8. Škole i uzgoj omladine\n"
+  ],
+  [
+   "^A\\. Rimski zavod \\(kolegij\\)\\.$",
+   "\n••••• A. Rimski zavod (kolegij)\n"
+  ],
+  [
+   "^B\\. Njemački zavod\\.$",
+   "\n••••• B. Njemački zavod\n"
+  ],
+  [
+   "^Poglavlje 9\\.\\n+Trst, Beč, Prag\\.$",
+   "\n•••• Poglavlje 9. Trst, Beč, Prag\n"
+  ],
+  [
+   "^Poglavlje 10\\.\\n+Brižljivost očeva\\.$",
+   "\n•••• Poglavlje 10. Brižljivost očeva\n"
+  ],
+  [
+   "^Poglavlje 11\\.\\n+Velikodušnost starješine\\.“$",
+   "\n•••• Poglavlje 11. Velikodušnost starješine\n"
+  ],
+  [
+   "^Poglavlje 12\\.\\n+Redovnička stega\\.$",
+   "\n•••• Poglavlje 12. Redovnička stega\n"
+  ],
+  [
+   "^Poglavlje 13\\.\\n+Domaće neprilike u Portugalskoj\\.$",
+   "\n•••• Poglavlje 13. Domaće neprilike u Portugalskoj\n"
+  ],
+  [
+   "^Poglavlje 14\\.\\n+Bolest i zadnji časovi sv\\. diaseiik,$",
+   "\n•••• Poglavlje 14. Bolest i zadnji časovi sv. Ignacija\n"
+  ],
+  [
+   "^Poglavlje 15\\.\\n+Vijenac neumrle slave\\.$",
+   "\n•••• Poglavlje 15. Vijenac neumrle slave\n"
+  ],
+  [
+   "^a\\. Dar molitve,$",
+   "\n••••• a. Dar molitve\n"
+  ],
+  [
+   "^b\\. Ljubav napram Bogu i bližnjemu\\.$",
+   "\n••••• b. Ljubav napram Bogu i bližnjemu\n"
+  ],
+  [
+   "^6\\. Duboka poniznost\\.$",
+   "\n••••• c. Duboka poniznost\n"
+  ],
+  [
+   "^d Neograničeno pouzdanje u Boga\\.$",
+   "\n••••• d. Neograničeno pouzdanje u Boga\n"
+  ],
+  [
+   "^e\\. Prijegori samozataja\\.$",
+   "\n••••• e. Prijegor i samozataja\n"
+  ],
+  [
+   "^f\\. Razboritost u duhovnim stvarima\\.$",
+   "\n••••• f. Razboritost u duhovnim stvarima\n"
+  ],
+  [
+   "^Četvrti dio\\.\\n+Čudotvorac i odabranik Božji\\.$",
+   "\n••• Četvrti dio. Čudotvorac i odabranik Božji\n"
+  ],
+  [
+   "^Poglavlje 1\\.\\n+Svetac na zemlji\\.$",
+   "\n•••• Poglavlje 1. Svetac na zemlji\n"
+  ],
+  [
+   "^Poglavlje 2\\.\\n+Vanredni darovi milosti\\.$",
+   "\n•••• Poglavlje 2. Vanredni darovi milosti\n"
+  ],
+  [
+   "^Poglavlje 3\\.\\n+Bana\\. čudesa\\.$",
+   "\n•••• Poglavlje 3. Razna čudesa\n"
+  ],
+  [
+   "^Poglavlje 4\\.\\n+Ignacije se proglasuje blaženikom\\.\\n+\\(1609\\.\\)$",
+   "\n•••• Poglavlje 4. Ignacije se proglasuje blaženikom (1609.)\n"
+  ],
+  [
+   "^Poglavlje 5\\.\\n+BI\\. Ignacije proglašen svecem\\.\\n+\\(1622\\.\\)$",
+   "\n•••• Poglavlje 5. Bl. Ignacije proglašen svecem (1622.)\n"
+  ],
+  [
+   "^Poglavlje 6\\.\\n+6\\. Blagoslovena vođa sv\\. Ignacija\\.$",
+   "\n•••• Poglavlje 6. Blagoslovena voda sv. Ignacija\n"
+  ],
+  [
+   "(?<=[^\\W\\d_]-\\n)(?:[Iil1\\W]{1,3} )(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=treba i )Treći dio\\.$",
+   ""
+  ],
+  [
+   "(?:(?<=[\\s(—-])|^)[,‚](?: ?,)?(?=[^\\W\\d_])",
+   "„"
+  ],
+  [
+   "^(?:KAKAA KAKAA AKA AAA MAMA|VLA KEIRA KAIRA TERI NINI|BRE EEE E KP PP E E EEE S|PRI PIR I RI III III|SORA OR RR OR RA RR|PPI PIPI IPB III SVI III IRIS III IIS IRI JIIIIIJIIII A|PAROH RPR PRE PP PRE RARP ARO REVEL|TTTTVTVVTTVTTVTTVNTTV|TTTITITITTTTITTT|JV O JN I VJ O JV OVO|RABAR AARAARARA RAMA ARARA AARAARANAJ|PARMA LAKA KALIJA|NOM TOTTI TTTTTOTTOT TT TIT TITO TOTTI TIT TIT TT ET PT|VTVTTTITITIT TT TV TTITITTTTTTNTITTT|TTTTTTTT TT TT TVT TTVYVTTTVTV VTV|I OLI AAA MAMMA AJA AMARA SA|OTT HITITITTTTTTITTITI TIT TV TIT TIT TT|ARARA RA RARARARAĐARALAMA|a 9990000909909999059|dd a ps o i ps|NEZ Rak En SV X|\\* \\. \\. ri \\. ža|A KAKAA AKO AAA MAMA U ire KWD dah U MRA US JL S Us tl DUGIH|NAAA JZ NA ZNNZA ZO Az rk sk uk tko“|\\| NAAA JZ NA ZNNZA ZO Az < rk sk uk tko“|: ofojo SRE ego eekERESEReFIJoSTi oy9|KoloXo ojoloKo\\) OOOBOOOOE KofoXxc stetetsrje \\\\ojolo srejersve|zo in vi i i uši dm AŠNE|\\[ača MANS NA Vau\\) MMI Kal KAMINA nike PANEM NA lj|POT TIT HTTP Pr|OOBOOE COPE ODGO GOOVOBBEPSEE BoOBEPE ==|RDA TETI TO TO UD ERO m Tra o|no a o m m Ee e e ave|A A AAA mA KA|Ze a\\? a ES ZV|OPA Je\\) Učka Nike PRVE Va ke ke|RR oo PORIV VP RIA|\" u AR RAAGRAKA|2 S a Rea|poe ES e|indi EV: RRR GRA GANA RAD AE ROMEA S EA ji\\]|AtaanAaA PARANA \\.|nav E SLANA 36\\)|11 a preža dd|MONA Mih|TZV NIKONIEA\\|i|lojolo|Eon:|Xolofofoi|neni|Lei\\.|šišlii|Yrrrrrv|1 Mu|Lai|Ros|VN ELEK)$",
+   ""
+  ],
+  [
+   "(?<=\\n\\n)(?:Š|m cd|= m\\.|sn\\)|Si|s|DLS|eg|cz|D4|E|dd a ps o i ps|D8|f 67|ES|T4|BB|vi|J|MB|La|\\|\\. I|mx|S|Sp|m am|\\. Ld8|m|sA|_ M|e|o|Ž|a\\.|Pi|= SE\\)|bo|g|BE|GA O|QA:|sa|a|P=|M|x i|io\\*|Va|Q|——=s-——|ii|Ta|BM|—— =BE-——|O|DI|=\\. m|e=|Mi\\. tt|-— mz —--|= mu|mi ES Ee a|zm|ša|Iž E aj|me\\.\\)|\\* \\. \\. ri \\. ža|_mn\\.|KA JI vvrr|A A AAA mA KA|Ze a\\? a ES ZV|2 S a Rea|poe ES e|Ser op sa E|i I Paaina 1|11 a preža dd|MONA Mih|TZV NIKONIEA\\|i|lojolo|Eon:|Xolofofoi|neni|Lei\\.|šišlii|Yrrrrrv|1 Mu|Lai|Ros|VN ELEK)(?=\\n\\n)",
+   ""
+  ],
+  [
+   "25\\. siječnja 1587",
+   "25. siječnja 1537"
+  ],
+  [
+   "22\\. srpnja 1584",
+   "22. srpnja 1534"
+  ],
+  [
+   "Koncem ožujka 1584",
+   "Koncem ožujka 1534"
+  ],
+  [
+   "lipnja 1582",
+   "lipnja 1532"
+  ],
+  [
+   "kraj g\\. 1585\\. :",
+   "kraj g. 1535.:"
+  ],
+  [
+   "u proljeće g\\. 1588",
+   "u proljeće g. 1538"
+  ],
+  [
+   "Pred Uskrs g\\. 1588",
+   "Pred Uskrs g. 1538"
+  ],
+  [
+   "1588\\. pišući velikoj",
+   "1538. pišući velikoj"
+  ],
+  [
+   "18\\. studenoga 1588",
+   "18. studenoga 1538"
+  ],
+  [
+   "Na Božić 1588",
+   "Na Božić 1538"
+  ],
+  [
+   "15\\. travnja 1589",
+   "15. travnja 1539"
+  ],
+  [
+   "8\\. rujna 1589",
+   "8. rujna 1539"
+  ],
+  [
+   "koncem god\\. 1589",
+   "koncem god. 1539"
+  ],
+  [
+   "cenci g\\. 1587",
+   "cenci g. 1537"
+  ],
+  [
+   "g\\. 1993\\., za dužda",
+   "g. 1553., za dužda"
+  ],
+  [
+   "siječnja god\\. 1528",
+   "siječnja god. 1523"
+  ],
+  [
+   "14\\. srpnja 1528",
+   "14. srpnja 1523"
+  ],
+  [
+   "80\\. kolovoza 1866",
+   "30. kolovoza 1866"
+  ],
+  [
+   "(?<=u Vi-)\\.$",
+   ""
+  ],
+  [
+   "^: , “<MB\\n",
+   ""
+  ],
+  [
+   "14\\. veljače 1691",
+   "14. veljače 1621"
+  ],
+  [
+   "^«(?=[Ll]?j?[a-zL])",
+   ""
+  ],
+  [
+   "^U ire KWD dah U MRA US JL S Us tl DUGIH\\n+KA\\nJI\\nvvrr$",
+   ""
+  ],
+  [
+   "(?<=jedino Bogu\\.) di$",
+   ""
+  ],
+  [
+   "(?<=izbiti i na javu\\.“) \\| ge$",
+   ""
+  ],
+  [
+   "(?<=uzeo na se\\.“) i$",
+   ""
+  ],
+  [
+   "(?<=bio je drigočije) miradis$",
+   ""
+  ],
+  [
+   "(?<=\\n\\n)(?:kojim|sme|sko,)(?=\\n\\n)",
+   ""
+  ]
+ ],
+ "start": "^••• Sveti Ignacije",
+ "stop": "^Dodatak\\. d",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "run": "^\\W{0,4}Sv\\W{1,2}Ignacije Lojolski\\W{0,4}.{0,5}$",
+ "sub": [
+  [
+   "^(?!•••)(?:[ \\'’,.;:•■^|/\\\\_*°~<>{}\\[\\]-]+)(?=\\w)",
+   ""
+  ],
+  [
+   "^[jrft] (?=[a-zčćšžđ]{2,}[^\\n]{25})",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_.,;:!?\"“”])[;:,.]{0,1}[\\^■•♦®\\\\{}<>|_~©°*/]+(?=[\\s,.;:?!]|$)",
+   ""
+  ],
+  [
+   "(?<=[\\s„(-])[\\^■•♦®\\\\{}<>|_~©°*/]+ ?(?=[^\\W\\d_])",
+   ""
+  ],
+  [
+   "(?<=[.,;:!?\"“”])\\s?[\\'’‘\\-]{0,2}[\\^■•♦®\\\\{}<>|_~©°*/]+\\)?(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=\\s)[\\^■•♦®\\\\{}<>|_~©°*/]+(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_])[}’\\']+\\)|(?<=\\d)\\}\\)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_]-) [\\'’^]$",
+   ""
+  ],
+  [
+   "(?<=[\\s])['’](?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])['’](?=[\\s,.;])",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘]+$",
+   ""
+  ],
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘](?=\\s)",
+   ""
+  ],
+  [
+   "\\s[«=\\-—_•■]+$",
+   ""
+  ],
+  [
+   "(?<=\\s)[.,;:](?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])[,:;]\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.[,;](?=\\s)",
+   "."
+  ],
+  [
+   "(?<!\\w)Kua(?!\\w)",
+   "Kad"
+  ],
+  [
+   "(?<!\\w)dječakonr(?!\\w)",
+   "dječakom"
+  ],
+  [
+   "(?<!\\w)španjolskomkralju(?!\\w)",
+   "španjolskom kralju"
+  ],
+  [
+   "(?<!\\w)španjoski(?!\\w)",
+   "španjolski"
+  ],
+  [
+   "_de(?!\\w)",
+   "de"
+  ],
+  [
+   "(?<!\\w)u'običaju(?!\\w)",
+   "u običaju"
+  ],
+  [
+   "(?<!\\w)gitenih(?!\\w)",
+   "sitnih"
+  ],
+  [
+   "(?<!\\w)prezrevži(?!\\w)",
+   "prezrevši"
+  ],
+  [
+   "(?<!\\w)sestriu(?!\\w)",
+   "sestri u"
+  ],
+  [
+   "(?<!\\w)bosdesnu(?!\\w)",
+   "bos, desnu"
+  ],
+  [
+   "(?<!\\w)pokopalidržeći(?!\\w)",
+   "pokopali držeći"
+  ],
+  [
+   "(?<!\\w)erješnika(?!\\w)",
+   "grješnika"
+  ],
+  [
+   "(?<!\\w)angjelf(?!\\w)",
+   "angjela"
+  ],
+  [
+   "(?<!\\w)nam'se(?!\\w)",
+   "nam se"
+  ],
+  [
+   "(?<!\\w)lenaeije(?!\\w)",
+   "Ignacije"
+  ],
+  [
+   "(?<!\\w)raskolniki(?!\\w)",
+   "raskolnika i"
+  ],
+  [
+   "(?<!\\w)njegapomoći(?!\\w)",
+   "njega pomoći"
+  ],
+  [
+   "(?<!\\w)iizjavi(?!\\w)",
+   "i izjavi"
+  ],
+  [
+   "(?<!\\w)nakanenjegove(?!\\w)",
+   "nakane njegove"
+  ],
+  [
+   "(?<!\\w)gvjedodžbe(?!\\w)",
+   "svjedodžbe"
+  ],
+  [
+   "(?<!\\w)jagnibe(?!\\w)",
+   "izgube"
+  ],
+  [
+   "(?<!\\w)zauštavili(?!\\w)",
+   "zaustavili"
+  ],
+  [
+   "(?<!\\w)drigočije(?!\\w)",
+   "drugačije"
+  ],
+  [
+   "(?<!\\w)dotna(?!\\w)",
+   "doma"
+  ],
+  [
+   "(?<!\\w)idruge(?!\\w)",
+   "i druge"
+  ],
+  [
+   "(?<!\\w)brzomegju(?!\\w)",
+   "brzo megju"
+  ],
+  [
+   "(?<!\\w)Talijaneima(?!\\w)",
+   "Talijancima"
+  ],
+  [
+   "(?<!\\w)lathiski(?!\\w)",
+   "latinski"
+  ],
+  [
+   "(?<!\\w)gimnazijaleem(?!\\w)",
+   "gimnazijalcem"
+  ],
+  [
+   "(?<!\\w)pomnjomn(?!\\w)",
+   "pomnjom"
+  ],
+  [
+   "(?<!\\w)ertice(?!\\w)",
+   "crtice"
+  ],
+  [
+   "(?<!\\w)ertiee(?!\\w)",
+   "crtice"
+  ],
+  [
+   "(?<!\\w)ertiea(?!\\w)",
+   "crtica"
+  ],
+  [
+   "(?<!\\w)ertu(?!\\w)",
+   "crtu"
+  ],
+  [
+   "(?<!\\w)erta(?!\\w)",
+   "crta"
+  ],
+  [
+   "(?<!\\w)ertaju(?!\\w)",
+   "crtaju"
+  ],
+  [
+   "(?<!\\w)ertajuć(?!\\w)",
+   "crtajuć"
+  ],
+  [
+   "(?<!\\w)vidjelii(?!\\w)",
+   "vidjeli i"
+  ],
+  [
+   "(?<!\\w)lldefonza(?!\\w)",
+   "Ildefonza"
+  ],
+  [
+   "(?<!\\w)jećan(?!\\w)",
+   "jedan"
+  ],
+  [
+   "(?<!\\w)ojačiu(?!\\w)",
+   "ojači u"
+  ],
+  [
+   "(?<!\\w)priojatelj(?!\\w)",
+   "prijatelj"
+  ],
+  [
+   "(?<!\\w)uejepljuje(?!\\w)",
+   "ucjepljuje"
+  ],
+  [
+   "(?<!\\w)jeidošao(?!\\w)",
+   "je i došao"
+  ],
+  [
+   "(?<!\\w)dominikanae(?!\\w)",
+   "dominikanac"
+  ],
+  [
+   "(?<!\\w)dominikaneu(?!\\w)",
+   "dominikancu"
+  ],
+  [
+   "(?<!\\w)prizhavajuć(?!\\w)",
+   "priznavajuć"
+  ],
+  [
+   "(?<!\\w)otkrićanovih(?!\\w)",
+   "otkrića novih"
+  ],
+  [
+   "(?<!\\w)podnedrži(?!\\w)",
+   "podne drži"
+  ],
+  [
+   "(?<!\\w)ve'eći(?!\\w)",
+   "veleći"
+  ],
+  [
+   "(?<!\\w)najelasovitiji(?!\\w)",
+   "najglasovitiji"
+  ],
+  [
+   "(?<!\\w)bi'Ignacije(?!\\w)",
+   "bi Ignacije"
+  ],
+  [
+   "(?<!\\w)osimotkup(?!\\w)",
+   "osim otkup"
+  ],
+  [
+   "(?<!\\w)iZapoštoli(?!\\w)",
+   "i apoštoli"
+  ],
+  [
+   "(?<!\\w)yživota(?!\\w)",
+   "života"
+  ],
+  [
+   "(?<!\\w)nikap(?!\\w)",
+   "nikad"
+  ],
+  [
+   "(?<!\\w)gvečevu(?!\\w)",
+   "svečevu"
+  ],
+  [
+   "(?<!\\w)u'obližnju(?!\\w)",
+   "u obližnju"
+  ],
+  [
+   "(?<!\\w)brđine(?!\\w)",
+   "brdine"
+  ],
+  [
+   "(?<!\\w)vjožaba(?!\\w)",
+   "vježaba"
+  ],
+  [
+   "(?<!\\w)nigurno(?!\\w)",
+   "Sigurno"
+  ],
+  [
+   "(?<!\\w)davnopisao(?!\\w)",
+   "davno pisao"
+  ],
+  [
+   "(?<!\\w)bijednivima(?!\\w)",
+   "bijednicima"
+  ],
+  [
+   "(?<!\\w)uzdržavatiu(?!\\w)",
+   "uzdržavati u"
+  ],
+  [
+   "(?<!\\w)acecipias(?!\\w)",
+   "accipias"
+  ],
+  [
+   "(?<!\\w)Ecelesia&",
+   "Ecclesiae"
+  ],
+  [
+   "(?<!\\w)čistočui(?!\\w)",
+   "čistoću i"
+  ],
+  [
+   "(?<!\\w)doživoino(?!\\w)",
+   "doživotno"
+  ],
+  [
+   "(?<!\\w)savršenostili(?!\\w)",
+   "savršenost ili"
+  ],
+  [
+   "(?<!\\w)proevasti(?!\\w)",
+   "procvasti"
+  ],
+  [
+   "(?<!\\w)saćuvale(?!\\w)",
+   "sačuvale"
+  ],
+  [
+   "(?<!\\w)nedostojani(?!\\w)",
+   "nedostojan i"
+  ],
+  [
+   "(?<!\\w)kojemugod(?!\\w)",
+   "kojemu god"
+  ],
+  [
+   "(?<!\\w)črugi(?!\\w)",
+   "drugi"
+  ],
+  [
+   "(?<!\\w)biimolio(?!\\w)",
+   "bi i molio"
+  ],
+  [
+   "(?<!\\w)savremnenici(?!\\w)",
+   "savremenici"
+  ],
+  [
+   "(?<!\\w)igleda(?!\\w)",
+   "izgleda"
+  ],
+  [
+   "(?<!\\w)odeovaraju(?!\\w)",
+   "odgovaraju"
+  ],
+  [
+   "(?<!\\w)samo-: ljublje(?!\\w)",
+   "samoljublje"
+  ],
+  [
+   "(?<!\\w)možejiz(?!\\w)",
+   "može i iz"
+  ],
+  [
+   "(?<!\\w)inajučeniji(?!\\w)",
+   "i najučeniji"
+  ],
+  [
+   "(?<!\\w)kojina(?!\\w)",
+   "kojima"
+  ],
+  [
+   "(?<!\\w)iponiznosti(?!\\w)",
+   "i poniznosti"
+  ],
+  [
+   "(?<!\\w)ćemoupotrebiti(?!\\w)",
+   "ćemo upotrebiti"
+  ],
+  [
+   "(?<!\\w)samoda(?!\\w)",
+   "samo da"
+  ],
+  [
+   "(?<!\\w)svezanoi(?!\\w)",
+   "svezano i"
+  ],
+  [
+   "(?<!\\w)razriješišna(?!\\w)",
+   "razriješiš na"
+  ],
+  [
+   "(?<!\\w)razriješenoi(?!\\w)",
+   "razriješeno i"
+  ],
+  [
+   "(?<!\\w)initko(?!\\w)",
+   "i nitko"
+  ],
+  [
+   "(?<!\\w)ovčinjaki(?!\\w)",
+   "ovčinjak i"
+  ],
+  [
+   "(?<!\\w)sieurnim(?!\\w)",
+   "sigurnim"
+  ],
+  [
+   "(?<!\\w)tkovasprezire(?!\\w)",
+   "tko vas prezire"
+  ],
+  [
+   "(?<!\\w)osimonoga(?!\\w)",
+   "osim onoga"
+  ],
+  [
+   "(?<!\\w)evale(?!\\w)",
+   "cvale"
+  ],
+  [
+   "(?<!\\w)evao(?!\\w)",
+   "cvao"
+  ],
+  [
+   "(?<!\\w)erpli(?!\\w)",
+   "crpli"
+  ],
+  [
+   "(?<!\\w)licemjerei(?!\\w)",
+   "licemjerci"
+  ],
+  [
+   "(?<!\\w)upravoono(?!\\w)",
+   "upravo ono"
+  ],
+  [
+   "(?<!\\w)pojćdnako(?!\\w)",
+   "pojednako"
+  ],
+  [
+   "(?<!\\w)lineznatnija(?!\\w)",
+   "i neznatnija"
+  ],
+  [
+   "(?<!\\w)iuzdržava(?!\\w)",
+   "i uzdržava"
+  ],
+  [
+   "(?<!\\w)ugledonr(?!\\w)",
+   "ugledom"
+  ],
+  [
+   "(?<!\\w)hoć€",
+   "hoće"
+  ],
+  [
+   "(?<!\\w)gabirati(?!\\w)",
+   "sabirati"
+  ],
+  [
+   "(?<!\\w)iskrmjega(?!\\w)",
+   "iskrnjega"
+  ],
+  [
+   "(?<!\\w)gahtio(?!\\w)",
+   "zahtio"
+  ],
+  [
+   "(?<!\\w)dvorei(?!\\w)",
+   "dvorce i"
+  ],
+  [
+   "(?<!\\w)ičitavo(?!\\w)",
+   "i čitavo"
+  ],
+  [
+   "(?<!\\w)bogonog(?!\\w)",
+   "bosonog"
+  ],
+  [
+   "(?<!\\w)kevlju(?!\\w)",
+   "krvlju"
+  ],
+  [
+   "(?<!\\w)ustrajatiu(?!\\w)",
+   "ustrajati u"
+  ],
+  [
+   "(?<!\\w)iskreaše(?!\\w)",
+   "iskrcaše"
+  ],
+  [
+   "(?<!\\w)suoni(?!\\w)",
+   "su oni"
+  ],
+  [
+   "(?<!\\w)usrdnemolbe(?!\\w)",
+   "usrdne molbe"
+  ],
+  [
+   "(?<!\\w)ogobitom(?!\\w)",
+   "osobitom"
+  ],
+  [
+   "(?<!\\w)muževii(?!\\w)",
+   "muževi i"
+  ],
+  [
+   "(?<!\\w)kolisti(?!\\w)",
+   "koristi"
+  ],
+  [
+   "(?<!\\w)medaljiea(?!\\w)",
+   "medaljica"
+  ],
+  [
+   "(?<!\\w)šišieu(?!\\w)",
+   "šišicu"
+  ],
+  [
+   "(?<!\\w)eeclegiae(?!\\w)",
+   "ecclesiae"
+  ],
+  [
+   "(?<!\\w)dostojangtvena(?!\\w)",
+   "dostojanstvena"
+  ],
+  [
+   "(?<!\\w)opšimnije(?!\\w)",
+   "opširnije"
+  ],
+  [
+   "(?<!\\w)divioi(?!\\w)",
+   "divio i"
+  ],
+  [
+   "(?<!\\w)konćem(?!\\w)",
+   "koncem"
+  ],
+  [
+   "(?<!\\w)naslučivao(?!\\w)",
+   "naslućivao"
+  ],
+  [
+   "(?<!\\w)meoju(?!\\w)",
+   "megju"
+  ],
+  [
+   "(?<!\\w)goneralov(?!\\w)",
+   "generalov"
+  ],
+  [
+   "(?<!\\w)erkvenome(?!\\w)",
+   "crkvenome"
+  ],
+  [
+   "(?<!\\w)jelenacije(?!\\w)",
+   "Ignacije"
+  ],
+  [
+   "(?<!\\w)swift(?!\\w)",
+   "svih"
+  ],
+  [
+   "(?<!\\w)apoštols(?!\\w)",
+   "apoštola"
+  ],
+  [
+   "(?<!\\w)krsniću(?!\\w)",
+   "krsnicu"
+  ],
+  [
+   "(?<!\\w)vj rske(?!\\w)",
+   "vjerske"
+  ],
+  [
+   "(?<!\\w)kralj evstva(?!\\w)",
+   "kraljevstva"
+  ],
+  [
+   "(?<!\\w)val\\.ntinske(?!\\w)",
+   "valentinske"
+  ],
+  [
+   "(?<!\\w)s\\.nrtnicima(?!\\w)",
+   "smrtnicima"
+  ],
+  [
+   "(?<!\\w)čud esima(?!\\w)",
+   "čudesima"
+  ],
+  [
+   "(?<!\\w)pr ekršajima,",
+   "prekršajima"
+  ],
+  [
+   "(?<!\\w)Jgnaciju(?!\\w)",
+   "Ignaciju"
+  ],
+  [
+   "(?<!\\w)Odnoš# šaj(?!\\w)",
+   "Odnošaj"
+  ],
+  [
+   "(?<!\\w)gai poticala(?!\\w)",
+   "ga i poticala"
+  ],
+  [
+   "(?<!\\w)bure ioluje(?!\\w)",
+   "bure i oluje"
+  ],
+  [
+   "(?<!\\w)sve t& mnogobrojne(?!\\w)",
+   "sve te mnogobrojne"
+  ],
+  [
+   "(?<!\\w)Presgv\\. Trojstvu(?!\\w)",
+   "Presv. Trojstvu"
+  ],
+  [
+   "(?<!\\w)Nu raha mu(?!\\w)",
+   "Nu rana mu"
+  ],
+  [
+   "(?<!\\w)imat ćeš djecom(?!\\w)",
+   "imat će s djecom"
+  ],
+  [
+   "\\b(?:[lIjJ]e[nl]+|leg|lgn|Ien|Len|Leg)ac(ij[aeuiomv]+|ijevu|ijevim|ijevih|ijevoga|ijevo[mj]|ijevog)\\b",
+   "Ignac\\1"
+  ],
+  [
+   "\\b[Il]e?gnacij",
+   "Ignacij"
+  ],
+  [
+   "\\bIgnasije",
+   "Ignacije"
+  ],
+  [
+   "(?<!\\d)\\b0\\. (?=[A-ZČŠŽĐ][a-zčšž])",
+   "O. "
+  ],
+  [
+   "^«(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=boriti\\.) (?:di|ge|i)$",
+   ""
+  ],
+  [
+   "“\\\\4 (?=Ovoj se)",
+   ""
+  ]
+ ],
+ "names": [
+  "redodržavnik",
+  "redodržavnika",
+  "redodržavniku",
+  "redodržavnici",
+  "redodržavnicima",
+  "redodržavnikov",
+  "redodržavnikove",
+  "redodržavnikom",
+  "redodržavnike",
+  "redodržave",
+  "redodržava",
+  "vježaba",
+  "glasovnice",
+  "germanika",
+  "germanici",
+  "brzoplovka",
+  "sažaljivali",
+  "zavjetovanici",
+  "patrijarove",
+  "revnujući",
+  "plemče",
+  "pobjegjenika",
+  "nojonskom",
+  "zauzev",
+  "zaklev",
+  "posvedbu",
+  "prezrevši",
+  "razgovorniji",
+  "mejdanu",
+  "gjavaoskih",
+  "proustio",
+  "dosadanjeg",
+  "manreškoj",
+  "manrešku",
+  "htjednemo",
+  "najljubeznijega",
+  "škrupulima",
+  "dadnemo",
+  "kardonskoga",
+  "odrazivale",
+  "blanchas",
+  "zdogovore",
+  "zdogovoriv",
+  "preporučna",
+  "htijuć",
+  "šestnedjeljnog",
+  "jeruzolimskim",
+  "razjašnjivao",
+  "slovnička",
+  "klauzura",
+  "odnemarila",
+  "govorionicu",
+  "toletskoj",
+  "toletskim",
+  "toletski",
+  "toletskog",
+  "toletskoga",
+  "toletskih",
+  "navarskog",
+  "navarskoga",
+  "navarske",
+  "navarskom",
+  "džepati",
+  "ensacados",
+  "neznaniku",
+  "prezrev",
+  "opunovlastiv",
+  "barutnicu",
+  "učevnih",
+  "primarius",
+  "lapideum",
+  "sleznu",
+  "gospoštine",
+  "genovsku",
+  "arbaški",
+  "ovčijoj",
+  "lomaći",
+  "obnemoglih",
+  "voljnike",
+  "doprinesla",
+  "doprinesle",
+  "pretresivali",
+  "uplivisalo",
+  "upliviše",
+  "militantis",
+  "iustum",
+  "zlaćenoj",
+  "postulanta",
+  "dispenzovati",
+  "coadjutores",
+  "školastici",
+  "pariski",
+  "pariskom",
+  "pariskoj",
+  "pariskih",
+  "pariskome",
+  "modenski",
+  "imadnete",
+  "saopćujete",
+  "saopćiše",
+  "augzburški",
+  "augzburškoga",
+  "lombardijskom",
+  "pravoslovac",
+  "florentskog",
+  "lovanjsko",
+  "negus",
+  "sizala",
+  "muslimskih",
+  "nicejskim",
+  "bijerapolskim",
+  "ključane",
+  "natpastirima",
+  "punovlast",
+  "patrijarske",
+  "raspitkivao",
+  "papinovcima",
+  "germanicum",
+  "hungaricum",
+  "gandijski",
+  "gandijskoga",
+  "visokorodni",
+  "posvjetovao",
+  "mukotrpnika",
+  "dušobudni",
+  "doteščalo",
+  "vjeresiju",
+  "pisaonika",
+  "presvjedovao",
+  "spoljašnostih",
+  "pregnuli",
+  "odnemarivali",
+  "začuv",
+  "samotvoran",
+  "sladošću",
+  "nadrirevnost",
+  "nadriponiznosti",
+  "blagoslovenog",
+  "odašljem",
+  "balzamuje",
+  "hramljao",
+  "pampelonske",
+  "lebdjelo",
+  "gdjekojiput",
+  "fundatori",
+  "preljubeznog",
+  "obeselila",
+  "barnabite",
+  "znadne",
+  "dobromišljenicima",
+  "izvinjati",
+  "sljepočnica",
+  "prsobolja",
+  "jošjače",
+  "karmelitskoga",
+  "vasionoj",
+  "humanitetske",
+  "ispovjeđalac",
+  "hrišćani",
+  "vaskolikoj",
+  "dextrum",
+  "maiorem",
+  "odrazivala",
+  "oteščaje",
+  "opetovanju",
+  "napredak",
+  "daštoda",
+  "računstvo",
+  "prijateljiči",
+  "natruhlo",
+  "ognju",
+  "ionako",
+  "kapitanu",
+  "potćinjenoj",
+  "hrlili",
+  "smućivali",
+  "štopa",
+  "naprama",
+  "gradić",
+  "devetdnevnog",
+  "privagjao",
+  "mnogoštovana",
+  "presjeko",
+  "stegu",
+  "pestinju"
+ ],
+ "whole": true
+}

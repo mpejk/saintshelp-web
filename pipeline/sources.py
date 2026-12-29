@@ -14,7 +14,7 @@ NP2 = "Nicene and Post-Nicene Fathers, Second Series"
 AN = "Ante-Nicene Fathers"
 
 BOOKS = {
- "douay-rheims-bible": ("The Holy Bible (Douay-Rheims)", "Sacred Scripture", "revised by Bishop Richard Challoner", "1752", "", "scripture", ("pg", 8300), {"bible": 1, "source": {"name": "Project Gutenberg, eBook 1581", "url": "https://www.gutenberg.org/ebooks/1581"}}),
+ "douay-rheims-bible": ("The Holy Bible (Douay-Rheims)", "Sacred Scripture", "revised by Bishop Richard Challoner", "1752", "", "scripture", ("pg", 8300), {"bible": 1, "short": "Douay-Rheims", "source": {"name": "Project Gutenberg, eBook 1581", "url": "https://www.gutenberg.org/ebooks/1581"}}),
  # ---- Fathers -------------------------------------------------------------------------------
  "augustine-confessions": ("The Confessions", "St. Augustine", "J. G. Pilkington", "1886", "c. 400", F, ("hcf", ["Augustine of Hippo/Confessions"]), {"ed": NP1}),
  "augustine-city-of-god": ("The City of God", "St. Augustine", "Marcus Dods", "1887", "413–426", F, ("hcf", ["Augustine of Hippo/The City of God"]), {"ed": NP1}),

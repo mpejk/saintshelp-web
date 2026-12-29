@@ -1,6 +1,8 @@
 # SaintsHelp
 
-**The counsel of the saints, in their own words.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written or summarised by AI.
+**The counsel of the saints, in their own words.** Ask a question in your own words and read passages from Scripture, the Church Fathers and the saints, word for word, each with its source. Nothing is written, translated or summarised by AI.
+
+The site is two complete editions: English at `/` and Croatian at `/hr/`. Each has its own books, printed in that language before 1930, and its own search. Nothing is translated from one to the other.
 
 Live: [www.saintshelp.com](https://www.saintshelp.com/)
 
@@ -27,19 +29,25 @@ checks the texts, the search and the built site.
 | Folder | What it holds |
 |---|---|
 | `library/texts/` | One text file per book. This is the only source of every quotation on the site. |
+| `library/hr/` | The same for the Croatian books. |
 | `library/catalog.json` | Title, author, translator, edition, year and origin of each book. The readable version is [CATALOGUE.md](CATALOGUE.md). |
-| `data/` | What the search needs: one small vector per passage, and a small language model that turns a question into a vector. |
-| `site/` | The generator (`build.mjs`), the browser code (`src/`), and the chosen passages for each subject (`themes.json`), the feasts of the Roman calendar of 1954 (`calendar.txt`). |
-| `pipeline/` | Python scripts that import books and compute `data/`. Needed only when books change. |
+| `data/`, `data/hr/` | What the search needs in each language: one small vector per passage, and a small language model that turns a question into a vector. |
+| `site/` | The generator (`build.mjs`), the browser code (`src/`), the two editions (`editions.mjs`), the chosen passages for each subject (`themes.json`, `themes.hr.json`), everyday situations that steer the search (`situations*.txt`), the feasts of the Roman calendar of 1954 (`calendar.txt`). |
+| `pipeline/`, `pipeline/hr/` | Python scripts that import books and compute `data/`. Needed only when books change. |
 | `test/` | The automated checks. |
 
 ### The search
 
 1. The question is matched by wording (an ordinary word index, instant).
 2. A small model, running in the visitor's browser, compares its meaning with every passage.
-3. The two are combined, at most two passages per author are shown first, and weak matches are left out. If nothing is close enough, the site says so.
+3. The same model finds the everyday situation the question is about ("should I exercise" is about care of health and recreation, not "spiritual exercises"), and the search also looks for the way old books speak of that matter. The situations are only used to find passages; they are never shown.
+4. All of this is combined, at most two passages per author are shown first, and weak matches are left out. If nothing is close enough, the site says so.
 
-The model can compare texts. It cannot write any. Questions never leave the device. Croatian questions are matched to English search words (`site/src/vocabulary.js`); quotations are not translated.
+The model can compare texts. It cannot write any. Questions never leave the device. Questions typed in the other language are matched to search words of the books' language (`site/src/vocabulary.js`, `site/src/question-hr.js`); quotations are not translated.
+
+### The notebook
+
+The page "Notebook" keeps the visitor's questions with the first three passages they were given, and the passages they saved. It is stored in the browser only, can be exported or cleared, and never records a question about suicide or violence.
 
 ## Add a book
 
@@ -47,7 +55,9 @@ The model can compare texts. It cannot write any. Questions never leave the devi
 2. Put the downloaded original in the raw folder and run `pipeline/refresh.sh RAW_FOLDER MODEL_FOLDER`.
 3. Read a few pages of the result, then run `npm test`.
 
-`node site/try.mjs "your question"` prints what the site would answer.
+For a Croatian book: write `pipeline/hr/<slug>.json` (title, author, translator, edition, how the scan is laid out), then run `pipeline/refresh_hr.sh RAW_FOLDER MODEL_FOLDER slug`.
+
+`node site/try.mjs "your question"` (with `EDITION=hr` for the Croatian books) prints what the site would answer.
 
 Passage numbers can shift when a book's text changes. `site/themes.json` refers to passages by number, and `pipeline/refresh.sh` moves those references along with the text.
 

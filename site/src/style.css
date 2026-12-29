@@ -18,7 +18,7 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding:120px 0 140px;overflow-x:clip}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 var(--ui);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
-[data-lang=en] [data-l=hr],[data-lang=hr] [data-l=en],[hidden]{display:none!important}
+[hidden]{display:none!important}
 main{width:100%;max-width:704px;margin:0 auto;padding:36px var(--gut) 72px;flex:1}
 h1{font:400 clamp(31px,7.6vw,44px)/1.16 var(--head);margin:0 0 14px;text-align:center;text-wrap:balance}
 h2{font:400 23px/1.3 var(--head);color:var(--red);margin:44px 0 12px}
@@ -45,7 +45,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 .nav{display:flex;gap:26px;margin-left:auto}
 .nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}.nav .i{display:none}
 .nav a:hover,.nav [aria-current]{color:var(--red)}
-.prefs{display:flex;align-items:center;gap:6px;color:var(--soft)}.prefs button{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}.prefs button:hover{color:var(--red)}
+.prefs{display:flex;align-items:center;gap:6px;color:var(--soft)}.prefs button,.prefs a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}.prefs a{text-decoration:none}.prefs button:hover,.prefs a:hover{color:var(--red)}
 .foot{padding:24px var(--gut) 40px;color:var(--soft);font-size:16px;text-align:center}.foot p{margin:0}
 @media(max-width:760px){
   .top{padding:10px var(--gut)}.prefs{margin-left:auto}
@@ -117,6 +117,14 @@ details{border-top:1px solid var(--line)}summary{padding:10px 0;cursor:pointer}s
 .note{margin:20px 0 0;font-size:16px;color:var(--soft)}
 #resume{margin:20px 0 0}#resume a{display:inline-flex;align-items:center;min-height:44px}
 
+/* the notebook */
+.before{margin-top:34px;text-align:center}.before h2{margin:0 0 4px}.before ul{list-style:none;margin:0;padding:0}.before li a{display:block;padding:9px 0;font:400 20px/1.35 var(--read);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.before li a:hover{color:var(--red)}
+.tabs{display:flex;justify-content:center;gap:8px 32px;margin:0 0 22px;border-bottom:1px solid var(--line)}.tabs button{min-height:50px;font:400 21px/1.2 var(--head);color:var(--soft);border-bottom:2px solid transparent;margin-bottom:-1px}.tabs [aria-selected=true]{color:var(--red);border-color:var(--red)}
+.day{font-size:19px;margin:34px 0 8px}.day:first-child{margin-top:0}
+.q summary{padding:14px 0 14px 20px;position:relative;list-style:none}.q summary::-webkit-details-marker{display:none}.q summary::before{content:"";position:absolute;left:2px;top:24px;border:5px solid transparent;border-left:7px solid var(--red)}.q[open] summary::before{transform:rotate(90deg);left:0;top:26px}.q summary b{display:block;font:400 21px/1.4 var(--read);overflow-wrap:anywhere}.q summary small{display:block;margin:3px 0 0}.q[open] summary b{color:var(--red)}.q .a{padding:0 0 20px}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 28px}.tools .link,.q .go .link{min-height:44px;color:var(--soft)}.q .go .link{margin-left:24px}
+.end{text-align:center;margin-top:20px}.status a{display:inline-flex;align-items:center;min-height:44px}
+
 /* reading */
 .bar{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:16px;background:var(--paper);border-bottom:1px solid var(--line);margin:0 0 20px;min-height:52px}
 .bar a{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none;color:var(--soft);padding:10px 0}.bar b{color:var(--ink)}
@@ -132,5 +140,5 @@ details{border-top:1px solid var(--line)}summary{padding:10px 0;cursor:pointer}s
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.top,.nav,.foot,.row,.bar,.turn,.pick{display:none!important}}
 b,strong{font-weight:400}.lead b{font:400 1.05em/1.3 var(--head);color:var(--ink)}.bar b{font:400 19px/1.3 var(--head)}
-#resume,#empty,.lead+.go,.lead+#resume+.go{text-align:center}
+#resume,.empty,.lead+.go,.lead+#resume+.go{text-align:center}
 [data-act=save] .on,[data-act=save][aria-pressed=true] .off{display:none}[data-act=save][aria-pressed=true] .on{display:inline}

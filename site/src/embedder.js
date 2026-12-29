@@ -13,7 +13,7 @@ export class Embedder {
     this.h = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n)));
     this.buf = buf; this.base = 4 + n; this.t = {};
     for (const t of this.h.tensors) this.t[t.n] = t;
-    this.ids = new Map(vocab.split("\n").map((w, i) => [w, i]));
+    if (vocab.startsWith("unigram\n")) this.pieces(vocab); else this.ids = new Map(vocab.split("\n").map((w, i) => [w, i]));
     this.w = {};
     for (const t of this.h.tensors) if (t.n !== "emb") this.w[t.n] = this.read(t);
   }
@@ -26,7 +26,32 @@ export class Embedder {
     else { const v = new Uint8Array(this.buf, d, size / 2); for (let i = 0; i < total; i++) { const k = from + i, b = v[k >> 1]; out[i] = ((k & 1 ? b >> 4 : b & 15) - 8) * f16[sc[k >> 5]]; } }
     return out;
   }
+  // The Croatian model reads word pieces with a likelihood each; a word is cut where the pieces together are likeliest (see pipeline/hr_model.py).
+  pieces(vocab) {
+    this.ids = new Map(); this.score = []; this.long = 0; let s = 0;
+    vocab.split("\n").slice(1).forEach((l, i) => { const k = l.lastIndexOf(" "), w = l.slice(0, k); this.ids.set(w, i); this.score.push((s -= l.slice(k + 1)) / 1000); if (i > 2) this.long = Math.max(this.long, w.length); });
+    this.rare = this.score.at(-1) - 10;
+  }
+  cut(text, max) {
+    const out = [0], clean = text.replace(/[\u0000-\u0008\u000b\u000e-\u001f\u007f\u008f\u009f]/g, "").replace(/[\u200b-\u200f\u2028\u2029\ufeff]/g, " ").normalize("NFKC");
+    for (const w of clean.split(/\s+/)) if (w) {
+      const c = Array.from("\u2581" + w), n = c.length, best = Array(n + 1).fill(-Infinity), from = Array(n + 1), id = Array(n + 1); best[0] = 0;
+      for (let i = 0; i < n; i++) {
+        let p = "", single = false;
+        for (let j = i; j < n && p.length < this.long; j++) {
+          p += c[j]; const k = this.ids.get(p); if (k === undefined || k < 3) continue;
+          if (j === i) single = true;
+          const s = best[i] + this.score[k]; if (s > best[j + 1]) { best[j + 1] = s; from[j + 1] = i; id[j + 1] = k; }
+        }
+        const s = best[i] + this.rare; if (!single && s > best[i + 1]) { best[i + 1] = s; from[i + 1] = i; id[i + 1] = 2; }
+      }
+      const sub = []; for (let i = n; i > 0; i = from[i]) if (id[i] !== 2 || sub.at(-1) !== 2) sub.push(id[i]);      // unknown signs in a row count as one
+      out.push(...sub.reverse()); if (out.length >= max - 1) { out.length = max - 1; break; }
+    }
+    out.push(1); return out;
+  }
   tokenize(text, max = 64) {
+    if (this.score) return this.cut(text, max);
     const clean = text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const out = [this.ids.get("[CLS]")];
     for (const w of clean.match(/[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu) || []) {
@@ -90,8 +115,8 @@ export class Embedder {
     }
     const out = new Float32Array(D), n = pool === "cls" ? 1 : L;
     for (let i = 0; i < n; i++) for (let k = 0; k < D; k++) out[k] += x[i * D + k];
-    let s = 0; for (const a of out) s += a * a; s = 1 / Math.sqrt(s);
-    return out.map((a) => a * s);
+    const unit = (v) => { let s = 0; for (const a of v) s += a * a; s = 1 / Math.sqrt(s); return v.map((a) => a * s); };
+    return this.w.mean ? unit(unit(out).map((a, k) => a - this.w.mean[k])) : unit(out);      // what all questions have in common says nothing (Croatian model)
   }
 }
 function gelu(x) {                                 // exact form, via the error function

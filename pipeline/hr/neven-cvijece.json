@@ -1,0 +1,267 @@
+{
+ "title": "Neven cvijeće",
+ "author": "Kršćanska škola",
+ "about": "Pouke i savjeti kršćanskim djevojkama; pisac nije naveden",
+ "edition": "Zagreb, tisak Antuna Scholza, 1904.",
+ "shelf": "sermons",
+ "order": 15,
+ "ia": "neven_cvijece_pouke_i_savjeti_krscanskim_djevojkama_1904-krscanska_skola",
+ "evidence": "Neven cvijeće. Pouke i savjeti kršćanskim djevojkama. Izdala „Kršćanska škola“. Zagreb. Tisak Antuna Scholza. 1904.",
+ "rights": "Pisac nije naveden; tiskano 1904.",
+ "start": "^Vrijeme i vječnost\\.",
+ "stop": "^SADRŽAJ",
+ "heads": [
+  [
+   1,
+   "^(?:Vrijeme i vječnost|Spasi dušu svoju|Vjera|Dužnosti|Molitva|Presveti oltarski sakramenat|Blažena djevica Marija|Sveti|Roditelji|Zahvalnost|Prijateljstvo|Božji blagoslov|Neokaljana savjest|Samozataja i odricanje|Samoća|Mučanje|Istina i laž|Zabave|Korov i koprive|Poniznost|Ljiljan čistoće|Djevičanstvo|Strpljivost|U križu je spasenje|Ustrajnost)[.!]?$"
+  ]
+ ],
+ "titled": false,
+ "poems": 48,
+ "text": [
+  [
+   "^(Ako ne budete kao jedan od ovih)\\s+kraljevstvo nebesko\\.\\s+malenih, ne ćete ući u\\s+",
+   "\\1\\nmalenih, ne ćete ući u\\nkraljevstvo nebesko.\\n"
+  ],
+  [
+   "(sve krugove društva)\\s+__ osobito",
+   "\\1\\nosobito"
+  ],
+  [
+   "^Bariheh$",
+   ""
+  ],
+  [
+   "^§pasi dušu.*$",
+   "Spasi dušu svoju."
+  ],
+  [
+   "^prestMi oltarski.*$",
+   "Presveti oltarski sakramenat."
+  ],
+  [
+   "^Blajena Djedica Marija\\.$",
+   "Blažena djevica Marija."
+  ],
+  [
+   "^§\\\\}eti\\.$",
+   "Sveti."
+  ],
+  [
+   "^Sa\\^alnost\\.$",
+   "Zahvalnost."
+  ],
+  [
+   "^prijateljstOo\\.$",
+   "Prijateljstvo."
+  ],
+  [
+   "^Bo\\^ji blagoslov\\)\\.$",
+   "Božji blagoslov."
+  ],
+  [
+   "^j\\^GoRcvljctna\\. savjest\\.$",
+   "Neokaljana savjest."
+  ],
+  [
+   "^\\^amo\\^afaja i odricanje\\.$",
+   "Samozataja i odricanje."
+  ],
+  [
+   "^Mucanje\\.$",
+   "Mučanje."
+  ],
+  [
+   "^Istina i laj\\.$",
+   "Istina i laž."
+  ],
+  [
+   "^2>a baOe\\.$",
+   "Zabave."
+  ],
+  [
+   "^Koro\\\\\\) i kojDrkte\\.$",
+   "Korov i koprive."
+  ],
+  [
+   "^poniznost\\.$",
+   "Poniznost."
+  ],
+  [
+   "^bjiljan čistoće\\.$",
+   "Ljiljan čistoće."
+  ],
+  [
+   "^DjetfičanstOo\\.$",
+   "Djevičanstvo."
+  ],
+  [
+   "^(— 82 —)\\s*\\n+(?=Strpljivost je grmak)",
+   "\\1\n\nStrpljivost.\n\n"
+  ],
+  [
+   "^0 kriju je spasenje\\.$",
+   "U križu je spasenje."
+  ],
+  [
+   "^, (Sv\\. Ivan Klimak\\.) *\\n+izabranik\\.",
+   "izabranik.\n\n\\1"
+  ],
+  [
+   "^(X|JU|EH|juj|1|i)$",
+   ""
+  ],
+  [
+   "\\n+(?:(?:zzzz)|\\W{0,3}\\d{1,3}\\W{0,3})(?:\\n+(?:(?:zzzz)|\\W{0,3}\\d{1,3}\\W{0,3}))*\\n+(?=[a-zčćžšđ])",
+   "\n"
+  ]
+ ],
+ "sub": [
+  [
+   " [—–-]$",
+   " — "
+  ]
+ ],
+ "fix": [
+  [
+   "učenicom \\\\+“",
+   "učenicom.“"
+  ],
+  [
+   "(^|[.!?] )0(?=,? [a-zčš])",
+   "\\1O"
+  ],
+  [
+   "\\\\nII (?=[a-zčš])",
+   "\\\\nIl "
+  ],
+  [
+   "P° oj",
+   "pokoj"
+  ],
+  [
+   "život> ",
+   "život, "
+  ],
+  [
+   "počinak",
+   "počinak"
+  ],
+  [
+   "^idorfer",
+   ""
+  ],
+  [
+   "u 11(?=[ .])",
+   "u“"
+  ],
+  [
+   "([a-zš]) 11(?=[ .,])",
+   "\\1“"
+  ],
+  [
+   "\\bA1 ",
+   "Al "
+  ],
+  [
+   "\\bda 1’",
+   "da l’"
+  ],
+  [
+   "\\bođ\\b",
+   "od"
+  ],
+  [
+   "itstrpljiva",
+   "ustrpljiva"
+  ],
+  [
+   "^Zlatna zrnca:$",
+   "Zlatna zrnca:"
+  ],
+  [
+   "biedno",
+   "biedno"
+  ],
+  [
+   "svetice'",
+   "svetice"
+  ],
+  [
+   "đjevojče",
+   "djevojče"
+  ]
+ ],
+ "names": [
+  "hiti",
+  "hud",
+  "sreta",
+  "reć",
+  "konjik",
+  "čeg",
+  "povećajem",
+  "boguodano",
+  "nebištu",
+  "živovanje",
+  "upotrebljeno",
+  "ogr’jeva",
+  "zemskom",
+  "zemske",
+  "uzimadeš",
+  "najkrjepčija",
+  "valovje",
+  "mrjet",
+  "sizale",
+  "razjašnjujem",
+  "veljeg",
+  "idejalnim",
+  "idejalne",
+  "sveudiljne",
+  "snašaš",
+  "odrazujuć",
+  "besnenih",
+  "prokušava",
+  "mnilo",
+  "dragomast",
+  "doseć",
+  "pramaljeću",
+  "ružični",
+  "sapuničnih",
+  "čarniji",
+  "snov",
+  "staniš",
+  "lepire",
+  "alpinskih",
+  "alpinsku",
+  "bjelolist",
+  "obnemogla",
+  "blagosovno",
+  "dotičnici",
+  "šutjet",
+  "poučat",
+  "posrnuc",
+  "krioca",
+  "jogunica",
+  "nakosuri",
+  "neizbježljivo",
+  "mrmljava",
+  "vrtlarica",
+  "jedljivosti",
+  "trništu",
+  "kret",
+  "velepjesan",
+  "odorica",
+  "cvatna",
+  "mukotrpnika",
+  "nerazrješljive",
+  "neuvehli",
+  "zaronjuje",
+  "velko",
+  "ljubežljivosti"
+ ],
+ "translator": "",
+ "dates": "",
+ "written": "",
+ "twin": "",
+ "file": 0
+}

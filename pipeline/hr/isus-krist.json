@@ -1,0 +1,4624 @@
+{
+ "title": "Isus Krist. Život Spasitelja svijeta",
+ "author": "Rudolf Vimer",
+ "dates": "1863. – 1933.",
+ "about": "Zagrebački kanonik i profesor Svetoga pisma na Bogoslovnom fakultetu u Zagrebu",
+ "translator": "",
+ "edition": "Zagreb, Hrvatsko književno društvo sv. Jeronima, 1925.",
+ "written": "1925.",
+ "shelf": "lives",
+ "order": 10,
+ "ia": "isus_krist_1925_komplet_knjige_1-3-rudolf_vimer",
+ "file": 0,
+ "twin": "",
+ "evidence": "ISUS KRIST. ŽIVOT SPASITELJA SVIJETA. NAPISAO Dr RUDOLF VIMER. SA SLIKAMA. IZDANJE HRV. KNJIŽEV. DRUŠTVA SV. JERONIMA U ZAGREBU. JERONIMSKA KNJIŽNICA, KNJIGA DVIJESTA JEDANAESTA (PRVA KNJIGA), DVJESTA DEVETNAESTA (DRUGA KNJIGA), DVIJESTA TRIDESET I TREĆA (TREĆA KNJIGA). Imprimatur: Zagreb, 14. kolovoza 1925., Dr Dominicus Premuš, vicarius generalis.",
+ "rights": "Tiskano 1925. u Zagrebu; pisac umro 28. listopada 1933. (više od 70 godina).",
+ "text": [
+  [
+   "^[^\\n]{3,90}\\n\\n\\(?(Naslikao|U đakovačkoj katedrali|U zagrebačkoj crkvi)[^\\n]*$",
+   ""
+  ],
+  [
+   "^(Trnovom krunom okrunjen\\.\\nNaslikao Guido Reni\\.|Zadnja večera\\.\\nNaslikao Rubens\\.|[Ii]sus na Križu\\.|Ruševine crkve na mjestu, gdje je Isus uzašao na nebo\\.|fsus razgovara s Nikodemom\\.)$",
+   ""
+  ],
+  [
+   "^SKROVNI ŽIVOT$",
+   "\n••• Prvi dio. Skrovni život\n"
+  ],
+  [
+   "^Navještenje rođenja Ivanova\\.$\\n+ram(?=\\W|$)",
+   "\n•••• Navještenje rođenja Ivanova\n\nHram"
+  ],
+  [
+   "^Anđeo naviješta rođenje Isusovo\\.$\\n+rošlo(?=\\W|$)",
+   "\n•••• Anđeo naviješta rođenje Isusovo\n\nProšlo"
+  ],
+  [
+   "^Pohod Elisabeti\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Pohod Elisabeti\n\nKad"
+  ],
+  [
+   "^Rođenje Ivanovo\\.$\\n+danas(?=\\W|$)",
+   "\n•••• Rođenje Ivanovo\n\nI danas"
+  ],
+  [
+   "^Vjenčanje Blažene Djevice Marije,$\\n+lažena(?=\\W|$)",
+   "\n•••• Vjenčanje Blažene Djevice Marije\n\nBlažena"
+  ],
+  [
+   "^Rođenje Isusovo\\.$\\n+ve(?=\\W|$)",
+   "\n•••• Rođenje Isusovo\n\nSve"
+  ],
+  [
+   "^Pastiri\\.$\\n+a(?=\\W|$)",
+   "\n•••• Pastiri\n\nNa"
+  ],
+  [
+   "^Obrezanje\\.$\\n+veta(?=\\W|$)",
+   "\n•••• Obrezanje\n\nSveta"
+  ],
+  [
+   "^Prikazanje u hramu\\.$\\n+arod(?=\\W|$)",
+   "\n•••• Prikazanje u hramu\n\nNarod"
+  ],
+  [
+   "^Mudraci\\.$\\n+sus(?=\\W|$)",
+   "\n•••• Mudraci\n\nIsus"
+  ],
+  [
+   "^Bijeg u Egipat\\.$\\n+udraci(?=\\W|$)",
+   "\n•••• Bijeg u Egipat\n\nMudraci"
+  ],
+  [
+   "^Pokolj nevine dječice\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Pokolj nevine dječice\n\nKad"
+  ],
+  [
+   "^Povratak iz Egipta\\.$\\n+erod(?=\\W|$)",
+   "\n•••• Povratak iz Egipta\n\nHerod"
+  ],
+  [
+   "^Dvanaestogodišnji Isus u hramu\\.$\\n+djetinjstvu(?=\\W|$)",
+   "\n•••• Dvanaestogodišnji Isus u hramu\n\nO djetinjstvu"
+  ],
+  [
+   "^Život u Nazaretu\\.$\\n+Betlehemu(?=\\W|$)",
+   "\n•••• Život u Nazaretu\n\nU Betlehemu"
+  ],
+  [
+   "^DRUGI DIO\\n+JAVNI ŽIVOT\\n+I\\. Od propovijedanja Ivanova do prve pashe\\.$",
+   "\n••• Drugi dio. Javni život\n"
+  ],
+  [
+   "^Propovijedanje Ivanovo\\.$\\n+nogo(?=\\W|$)",
+   "\n•••• Propovijedanje Ivanovo\n\nMnogo"
+  ],
+  [
+   "^Krštenje\\.$\\n+vrijeme(?=\\W|$)",
+   "\n•••• Krštenje\n\nU vrijeme"
+  ],
+  [
+   "^Kušanje\\.$\\n+dmah(?=\\W|$)",
+   "\n•••• Kušanje\n\nOdmah"
+  ],
+  [
+   "^Svjedočanstvo Ivanovo\\.$\\n+rštenjem(?=\\W|$)",
+   "\n•••• Svjedočanstvo Ivanovo\n\nKrštenjem"
+  ],
+  [
+   "^Jaganjac Božji\\.$\\n+sus(?=\\W|$)",
+   "\n•••• Jaganjac Božji\n\nIsus"
+  ],
+  [
+   "^Prvi učenici\\.$\\n+»a \\^vise(?=\\W|$)",
+   "\n•••• Prvi učenici\n\nNa više"
+  ],
+  [
+   "^Svadba u Kani\\.$\\n+ruštvo(?=\\W|$)",
+   "\n•••• Svadba u Kani\n\nDruštvo"
+  ],
+  [
+   "^Isus tjera trgovce iz hrama\\.$\\n+Z(?=\\W|$)",
+   "\n•••• Isus tjera trgovce iz hrama\n\nIz"
+  ],
+  [
+   "^Ni kod em\\.$\\n+a(?=\\W|$)",
+   "\n•••• Nikodem\n\nZa"
+  ],
+  [
+   "^Posljednje svjedočanstvo Ivanovo\\.$\\n+vaj(?=\\W|$)",
+   "\n•••• Posljednje svjedočanstvo Ivanovo\n\nOvaj"
+  ],
+  [
+   "^Žena Samarijka\\.$\\n+aj(?=\\W|$)",
+   "\n•••• Žena Samarijka\n\nNaj"
+  ],
+  [
+   "^Sin kraljeva čovjeka\\.$\\n+susu(?=\\W|$)",
+   "\n•••• Sin kraljeva čovjeka\n\nIsusu"
+  ],
+  [
+   "^U Nazaretu\\.$",
+   "\n•••• U Nazaretu\n"
+  ],
+  [
+   "^Kafarnaum\\.$\\n+azaret(?=\\W|$)",
+   "\n•••• Kafarnaum\n\nNazaret"
+  ],
+  [
+   "^Čovjek s nečistim duhom\\.$\\n+rva(?=\\W|$)",
+   "\n•••• Čovjek s nečistim duhom\n\nPrva"
+  ],
+  [
+   "^Petrova svekrva\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Petrova svekrva\n\nKad"
+  ],
+  [
+   "^Po Galileji\\.$\\n+utradan(?=\\W|$)",
+   "\n•••• Po Galileji\n\nSutradan"
+  ],
+  [
+   "^Gubavac\\.$\\n+jednom(?=\\W|$)",
+   "\n•••• Gubavac\n\nU jednom"
+  ],
+  [
+   "^Galilejsko, jezero\\.$\\n+iser(?=\\W|$)",
+   "\n•••• Galilejsko jezero\n\nBiser"
+  ],
+  [
+   "^Obilan ribolov\\.$\\n+fulje(?=\\W|$)",
+   "\n•••• Obilan ribolov\n\nDulje"
+  ],
+  [
+   "^Uzeti\\.$\\n+ednoga(?=\\W|$)",
+   "\n•••• Uzeti\n\nJednoga"
+  ],
+  [
+   "^Mate\\],$\\n+d(?=\\W|$)",
+   "\n•••• Matej\n\nOd"
+  ],
+  [
+   "^Trideset i osam godišnji bolesnik\\.$\\n+opet(?=\\W|$)",
+   "\n•••• Trideset i osam godišnji bolesnik\n\nI opet"
+  ],
+  [
+   "^Farizejska zanovijetanja\\.$\\n+oslije(?=\\W|$)",
+   "\n•••• Farizejska zanovijetanja\n\nPoslije"
+  ],
+  [
+   "^Čovjek s usahlom rukom\\.$\\n+ruge(?=\\W|$)",
+   "\n•••• Čovjek s usahlom rukom\n\nDruge"
+  ],
+  [
+   "^Izbor apostola\\.$\\n+sus(?=\\W|$)",
+   "\n•••• Izbor apostola\n\nIsus"
+  ],
+  [
+   "^Govor na brdu\\.$\\n+iše(?=\\W|$)",
+   "\n•••• Govor na brdu\n\nViše"
+  ],
+  [
+   "^1\\. Osam blaženstva\\*$",
+   "\n••••• 1. Osam blaženstva\n"
+  ],
+  [
+   "^2\\* Pouka apostolima\\.$",
+   "\n••••• 2. Pouka apostolima\n"
+  ],
+  [
+   "^3, Stari Zavjet prema Novome\\*$",
+   "\n••••• 3. Stari Zavjet prema Novome\n"
+  ],
+  [
+   "^4\\. Ubojstvo\\.$",
+   "\n••••• 4. Ubojstvo\n"
+  ],
+  [
+   "^5\\* Preljuba\\.$",
+   "\n••••• 5. Preljuba\n"
+  ],
+  [
+   "^6\\. Prisega\\*$",
+   "\n••••• 6. Prisega\n"
+  ],
+  [
+   "^7\\. Osveta\\*$",
+   "\n••••• 7. Osveta\n"
+  ],
+  [
+   "^8\\. Ljubav k neprijatelju\\.$",
+   "\n••••• 8. Ljubav k neprijatelju\n"
+  ],
+  [
+   "^9, Milostinja,$",
+   "\n••••• 9. Milostinja\n"
+  ],
+  [
+   "^10, Molitva,$",
+   "\n••••• 10. Molitva\n"
+  ],
+  [
+   "^12\\* Različne opomene\\.$",
+   "\n••••• 12. Različne opomene\n"
+  ],
+  [
+   "^13\\* Zaglavak\\*$",
+   "\n••••• 13. Zaglavak\n"
+  ],
+  [
+   "^Stotnikov sluga\\.$\\n+jajan(?=\\W|$)",
+   "\n•••• Stotnikov sluga\n\nSjajan"
+  ],
+  [
+   "^Mladić iz Naima\\.$\\n+i ekako(?=\\W|$)",
+   "\n•••• Mladić iz Naima\n\nNekako"
+  ],
+  [
+   "^Ivanovi učenici$\\n+vrda(?=\\W|$)",
+   "\n•••• Ivanovi učenici\n\nTvrda"
+  ],
+  [
+   "^Grešnica\\.$\\n+to(?=\\W|$)",
+   "\n•••• Grešnica\n\nU to"
+  ],
+  [
+   "^Putovanje po Galileji\\.$",
+   "\n•••• Putovanje po Galileji\n"
+  ],
+  [
+   "^Belzebub\\.$\\n+to(?=\\W|$)",
+   "\n•••• Belzebub\n\nU to"
+  ],
+  [
+   "^Blažena majka\\.$\\n+to(?=\\W|$)",
+   "\n•••• Blažena majka\n\nU to"
+  ],
+  [
+   "^Jonin znak\\.$",
+   "\n•••• Jonin znak\n"
+  ],
+  [
+   "^Braća Isusova\\.$\\n+fsus(?=\\W|$)",
+   "\n•••• Braća Isusova\n\nIsus"
+  ],
+  [
+   "^Kraljevstvo Božje u pričama\\.$\\n+daslanici(?=\\W|$)",
+   "\n•••• Kraljevstvo Božje u pričama\n\nPoslanici"
+  ],
+  [
+   "^2\\. Sjeme\\*$",
+   "\n••••• 2. Sjeme\n"
+  ],
+  [
+   "^3\\. Kukolj\\.$",
+   "\n••••• 3. Kukolj\n"
+  ],
+  [
+   "^4\\. Zrno gorušičino\\*$",
+   "\n••••• 4. Zrno gorušičino\n"
+  ],
+  [
+   "^5\\. Kvasac\\.$",
+   "\n••••• 5. Kvasac\n"
+  ],
+  [
+   "^6\\. Blago\\.$",
+   "\n••••• 6. Blago\n"
+  ],
+  [
+   "^7\\. Biser\\.$",
+   "\n••••• 7. Biser\n"
+  ],
+  [
+   "^8\\. Mreža\\.$",
+   "\n••••• 8. Mreža\n"
+  ],
+  [
+   "^Oluja\\.$\\n+a(?=\\W|$)",
+   "\n•••• Oluja\n\nNa"
+  ],
+  [
+   "^U zemlji Gerasinskoj\\.$\\n+ad(?=\\W|$)",
+   "\n•••• U zemlji Gerasinskoj\n\nKad"
+  ],
+  [
+   "^Kći jairova\\.$\\n+utovanje(?=\\W|$)",
+   "\n•••• Kći Jairova\n\nPutovanje"
+  ],
+  [
+   "^Isus šalje apostole\\.$\\n+a(?=\\W|$)",
+   "\n•••• Isus šalje apostole\n\nNa"
+  ],
+  [
+   "^Smrt sv\\. Ivana Krstitelja\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Smrt sv. Ivana Krstitelja\n\nKad"
+  ],
+  [
+   "^Prvo umnažanje kruha\\.$\\n+opet(?=\\W|$)",
+   "\n•••• Prvo umnažanje kruha\n\nI opet"
+  ],
+  [
+   "^Isus hoda po vodi\\.$\\n+eško(?=\\W|$)",
+   "\n•••• Isus hoda po vodi\n\nTeško"
+  ],
+  [
+   "^Kruh za život$\\n+d(?=\\W|$)",
+   "\n•••• Kruh za život\n\nOd"
+  ],
+  [
+   "^Pranje ruku\\.$\\n+pet(?=\\W|$)",
+   "\n•••• Pranje ruku\n\nOpet"
+  ],
+  [
+   "^Kananejka\\.$\\n+osljednjim(?=\\W|$)",
+   "\n•••• Kananejka\n\nPosljednjim"
+  ],
+  [
+   "^Gluhonijemi\\.$\\n+amo(?=\\W|$)",
+   "\n•••• Gluhonijemi\n\nSamo"
+  ],
+  [
+   "^Drugo umnažanje kruha\\.$\\n+krajevima(?=\\W|$)",
+   "\n•••• Drugo umnažanje kruha\n\nU krajevima"
+  ],
+  [
+   "^Židovi ištu znak s neba\\.$\\n+sus(?=\\W|$)",
+   "\n•••• Židovi ištu znak s neba\n\nIsus"
+  ],
+  [
+   "^Slijepac u Betsaidi\\.$\\n+fovezavši(?=\\W|$)",
+   "\n•••• Slijepac u Betsaidi\n\nDovezavši"
+  ],
+  [
+   "^Isus obećaje Petru prvenstvo\\.$\\n+ražeći(?=\\W|$)",
+   "\n•••• Isus obećaje Petru prvenstvo\n\nTražeći"
+  ],
+  [
+   "^Isus proriče svoju muku\\.$\\n+arod(?=\\W|$)",
+   "\n•••• Isus proriče svoju muku\n\nNarod"
+  ],
+  [
+   "^Preobraženje\\.$\\n+ako(?=\\W|$)",
+   "\n•••• Preobraženje\n\nKako"
+  ],
+  [
+   "^Mjesečnjak\\.$\\n+ovrh(?=\\W|$)",
+   "\n•••• Mjesečnjak\n\nPovrh"
+  ],
+  [
+   "^Isus nanovo proriče muku svoju\\.$\\n+spod(?=\\W|$)",
+   "\n•••• Isus nanovo proriče muku svoju\n\nIspod"
+  ],
+  [
+   "^Porez na hram\\.$\\n+ada(?=\\W|$)",
+   "\n•••• Porez na hram\n\nSada"
+  ],
+  [
+   "^Sablazan\\.$\\n+eć(?=\\W|$)",
+   "\n•••• Sablazan\n\nVeć"
+  ],
+  [
+   "^Bratska opomena\\.$\\n+♦ osad(?=\\W|$)",
+   "\n•••• Bratska opomena\n\nDosad"
+  ],
+  [
+   "^Nemilosrdni sluga\\.$\\n+etar(?=\\W|$)",
+   "\n•••• Nemilosrdni sluga\n\nPetar"
+  ],
+  [
+   "^Samarijani ne primaju Isusa\\.$",
+   "\n•••• Samarijani ne primaju Isusa\n"
+  ],
+  [
+   "^Tri poziva\\.$\\n+vanđelje(?=\\W|$)",
+   "\n•••• Tri poziva\n\nEvanđelje"
+  ],
+  [
+   "^Isus šalje sedamdeset i dva učenika\\.$\\n+ve(?=\\W|$)",
+   "\n•••• Isus šalje sedamdeset i dva učenika\n\nSve"
+  ],
+  [
+   "^Učenici se vratiše\\.$\\n+e(?=\\W|$)",
+   "\n•••• Učenici se vratiše\n\nNe"
+  ],
+  [
+   "^Milosrdni Samarjanin\\.$\\n+dući(?=\\W|$)",
+   "\n•••• Milosrdni Samarjanin\n\nIdući"
+  ],
+  [
+   "^Marta i Marija\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Marta i Marija\n\nKad"
+  ],
+  [
+   "^Praznik od sjenica\\.$\\n+aš(?=\\W|$)",
+   "\n•••• Praznik od sjenica\n\nBaš"
+  ],
+  [
+   "^Posljednji dan svetkovine sjenica\\.$\\n+\"\\^\\^\"vetkovina(?=\\W|$)",
+   "\n•••• Posljednji dan svetkovine sjenica\n\nSvetkovina"
+  ],
+  [
+   "^Preljubnica\\.$\\n+reko(?=\\W|$)",
+   "\n•••• Preljubnica\n\nPreko"
+  ],
+  [
+   "^Raspre sa Židovima\\.$\\n+hramu(?=\\W|$)",
+   "\n•••• Raspre sa Židovima\n\nU hramu"
+  ],
+  [
+   "^Slijepac od rođenja\\.$\\n+a(?=\\W|$)",
+   "\n•••• Slijepac od rođenja\n\n»Ja"
+  ],
+  [
+   "^Dobri pastir\\.$\\n+lijepca(?=\\W|$)",
+   "\n•••• Dobri pastir\n\nSlijepca"
+  ],
+  [
+   "^Očenaš$\\n+oslije(?=\\W|$)",
+   "\n•••• Očenaš\n\nPoslije"
+  ],
+  [
+   "^UVOD \\*$",
+   "\n••••• Uvod\n"
+  ],
+  [
+   "^2\\. Dođi kraljevstvo Tvoje \\.$",
+   "\n••••• 2. Dođi kraljevstvo Tvoje\n"
+  ],
+  [
+   "^Svojstva dobre molitve\\.$\\n+eliku(?=\\W|$)",
+   "\n•••• Svojstva dobre molitve\n\nVeliku"
+  ],
+  [
+   "^Lakomstvo\\.$",
+   "\n•••• Lakomstvo\n"
+  ],
+  [
+   "^Prekomjerna briga za život\\.$\\n+♦ vije(?=\\W|$)",
+   "\n•••• Prekomjerna briga za život\n\nDvije"
+  ],
+  [
+   "^Budnost\\.$\\n+čenici(?=\\W|$)",
+   "\n•••• Budnost\n\nUčenici"
+  ],
+  [
+   "^Znak vremena\\.$\\n+apokon(?=\\W|$)",
+   "\n•••• Znak vremena\n\nNapokon"
+  ],
+  [
+   "^Potreba pokore\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Potreba pokore\n\nKad"
+  ],
+  [
+   "^Nerodna smokva\\.$\\n+osljednje(?=\\W|$)",
+   "\n•••• Nerodna smokva\n\nPosljednje"
+  ],
+  [
+   "^Zgrčena žena\\*$\\n+fani(?=\\W|$)",
+   "\n•••• Zgrčena žena\n\nDani"
+  ],
+  [
+   "^Svetkovina posvete hrama\\.$\\n+mjesecu(?=\\W|$)",
+   "\n•••• Svetkovina posvete hrama\n\nU mjesecu"
+  ],
+  [
+   "^Herodove zasjede\\.$\\n+pet(?=\\W|$)",
+   "\n•••• Herodove zasjede\n\nOpet"
+  ],
+  [
+   "^Isus izliječio vodenu bolest\\.$\\n+edne(?=\\W|$)",
+   "\n•••• Isus izliječio vodenu bolest\n\nJedne"
+  ],
+  [
+   "^Poniznost i ljubav\\.$\\n+sus(?=\\W|$)",
+   "\n•••• Poniznost i ljubav\n\nIsus"
+  ],
+  [
+   "^Priča o gozbi\\.$\\n+pomenuvši(?=\\W|$)",
+   "\n•••• Priča o gozbi\n\nSpomenuvši"
+  ],
+  [
+   "^Kako treba ići za Isusom\\?$\\n+arizeji(?=\\W|$)",
+   "\n•••• Kako treba ići za Isusom?\n\nFarizeji"
+  ],
+  [
+   "^Izgubljena ovca\\.$",
+   "\n•••• Izgubljena ovca\n"
+  ],
+  [
+   "^Nađeni dram\\.$\\n+jubav(?=\\W|$)",
+   "\n•••• Nađeni dram\n\nLjubav"
+  ],
+  [
+   "^Rasipni sin\\.$\\n+trećoj(?=\\W|$)",
+   "\n•••• Rasipni sin\n\nU trećoj"
+  ],
+  [
+   "^Nepravedni upravitelj\\.$\\n+va(?=\\W|$)",
+   "\n•••• Nepravedni upravitelj\n\nOva"
+  ],
+  [
+   "^Bogatun i prosjak\\.$\\n+fok(?=\\W|$)",
+   "\n•••• Bogatun i prosjak\n\nDok"
+  ],
+  [
+   "^Uskrsenje Lazarevo\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Uskrsenje Lazarevo\n\nKad"
+  ],
+  [
+   "^Židovski glavari odlučiše Isusa ubiti\\.$\\n+zmeđu(?=\\W|$)",
+   "\n•••• Židovski glavari odlučiše Isusa ubiti\n\nIzmeđu"
+  ],
+  [
+   "^Deset gubavaca\\.$\\n+ako(?=\\W|$)",
+   "\n•••• Deset gubavaca\n\nKako"
+  ],
+  [
+   "^Nepravedni sudac$\\n+ričom(?=\\W|$)",
+   "\n•••• Nepravedni sudac\n\nPričom"
+  ],
+  [
+   "^Farizej i carinik\\.$\\n+ko(?=\\W|$)",
+   "\n•••• Farizej i carinik\n\nOko"
+  ],
+  [
+   "^Ženidbena rastava\\.$\\n+“ a(?=\\W|$)",
+   "\n•••• Ženidbena rastava\n\nNa"
+  ],
+  [
+   "^Isus voli malene\\.$\\n+alo(?=\\W|$)",
+   "\n•••• Isus voli malene\n\nMalo"
+  ],
+  [
+   "^Bogati mladić\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Bogati mladić\n\nKad"
+  ],
+  [
+   "^Radnici u vinogradu\\*$\\n+o(?=\\W|$)",
+   "\n•••• Radnici u vinogradu\n\nTo"
+  ],
+  [
+   "^Isus javlja treći put Svoju muku i smrt\\.$\\n+ilo(?=\\W|$)",
+   "\n•••• Isus javlja treći put Svoju muku i smrt\n\nBilo"
+  ],
+  [
+   "^Sinovi Zebedejevi\\.$\\n+a(?=\\W|$)",
+   "\n•••• Sinovi Zebedejevi\n\nDa"
+  ],
+  [
+   "^Slijepac iz Jerihona\\.$\\n+' a(?=\\W|$)",
+   "\n•••• Slijepac iz Jerihona\n\nNa"
+  ],
+  [
+   "^Za kej\\.$\\n+erihon(?=\\W|$)",
+   "\n•••• Zakej\n\nJerihon"
+  ],
+  [
+   "^Priča o minama\\.$\\n+zoru(?=\\W|$)",
+   "\n•••• Priča o minama\n\nU zoru"
+  ],
+  [
+   "^Pomazanje u Betaniji\\.$\\n+eć(?=\\W|$)",
+   "\n•••• Pomazanje u Betaniji\n\nVeć"
+  ],
+  [
+   "^Svečani ulaz u Jerusolim,$\\n+fdođe(?=\\W|$)",
+   "\n•••• Svečani ulaz u Jerusolim\n\nDođe"
+  ],
+  [
+   "^Ukleta smokva\\.$\\n+arod(?=\\W|$)",
+   "\n•••• Ukleta smokva\n\nNarod"
+  ],
+  [
+   "^Isus izgoni oskvrnitelje iz hrama\\.$\\n+rispjevši(?=\\W|$)",
+   "\n•••• Isus izgoni oskvrnitelje iz hrama\n\nPrispjevši"
+  ],
+  [
+   "^Pouzdanje u Boga\\.$\\n+utorak(?=\\W|$)",
+   "\n•••• Pouzdanje u Boga\n\nU utorak"
+  ],
+  [
+   "^Odakle Isusu vlast\\?$\\n+fsusa(?=\\W|$)",
+   "\n•••• Odakle Isusu vlast?\n\nIsusa"
+  ],
+  [
+   "^Nejednaka braća\\.$\\n+idjevši(?=\\W|$)",
+   "\n•••• Nejednaka braća\n\nVidjevši"
+  ],
+  [
+   "^Opaki vinogradari\\.$\\n+azloživši(?=\\W|$)",
+   "\n•••• Opaki vinogradari\n\nRazloživši"
+  ],
+  [
+   "^Kraljevska svadba\\.$",
+   "\n•••• Kraljevska svadba\n"
+  ],
+  [
+   "^Porezni novac\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Porezni novac\n\nKad"
+  ],
+  [
+   "^Saduceji i uskrsnuće\\.$\\n+Taduceji(?=\\W|$)",
+   "\n•••• Saduceji i uskrsnuće\n\nSaduceji"
+  ],
+  [
+   "^Najveća zapovijed\\.$\\n+arizeji(?=\\W|$)",
+   "\n•••• Najveća zapovijed\n\nFarizeji"
+  ],
+  [
+   "^Mesija sin Davidov\\.$\\n+udući(?=\\W|$)",
+   "\n•••• Mesija sin Davidov\n\nBudući"
+  ],
+  [
+   "^Isus osuđuje farizeje\\.$\\n+oglavice(?=\\W|$)",
+   "\n•••• Isus osuđuje farizeje\n\nPoglavice"
+  ],
+  [
+   "^Teško vama, farizeji i književnici!$\\n+daljnjem(?=\\W|$)",
+   "\n•••• Teško vama, farizeji i književnici!\n\nU daljnjem"
+  ],
+  [
+   "^Prilog udovičin\\.$\\n+ak°n(?=\\W|$)",
+   "\n•••• Prilog udovičin\n\nNakon"
+  ],
+  [
+   "^Krivobošci traže Isusa\\.$\\n+fsus(?=\\W|$)",
+   "\n•••• Krivobošci traže Isusa\n\nIsus"
+  ],
+  [
+   "^Proroštva i opomene\\.$\\n+oš(?=\\W|$)",
+   "\n•••• Proroštva i opomene\n\nJoš"
+  ],
+  [
+   "^Razorenje Jerusolima\\.$\\n+ovoreći(?=\\W|$)",
+   "\n•••• Razorenje Jerusolima\n\nGovoreći"
+  ],
+  [
+   "^Konac svijeta\\.$\\n+t ako(?=\\W|$)",
+   "\n•••• Konac svijeta\n\nTako"
+  ],
+  [
+   "^Priča o djevicama\\.$\\n+fanam(?=\\W|$)",
+   "\n•••• Priča o djevicama\n\nDa nam"
+  ],
+  [
+   "^Kako će biti na sudnjemu danu\\?$\\n+f'sus(?=\\W|$)",
+   "\n•••• Kako će biti na sudnjemu danu?\n\nIsus"
+  ],
+  [
+   "^Juda se ponudio, da će Isusa izdati\\.$\\n+une(?=\\W|$)",
+   "\n•••• Juda se ponudio, da će Isusa izdati\n\nPune"
+  ],
+  [
+   "^Priprava za Pashu\\.$\\n+»ajveća(?=\\W|$)",
+   "\n•••• Priprava za Pashu\n\nNajveća"
+  ],
+  [
+   "^Posljednja večera\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Posljednja večera\n\nKad"
+  ],
+  [
+   "^Kršćanski poglavar je sluga\\.$\\n+postoli(?=\\W|$)",
+   "\n••••• Kršćanski poglavar je sluga\n\nApostoli"
+  ],
+  [
+   "^Isus pere apostolima noge\\.$\\n+fsus(?=\\W|$)",
+   "\n•••• Isus pere apostolima noge\n\nIsus"
+  ],
+  [
+   "^Isus prokazuje izdajnika\\.$\\n+, ošto(?=\\W|$)",
+   "\n•••• Isus prokazuje izdajnika\n\nPošto"
+  ],
+  [
+   "^Euharistija\\.$\\n+ć(?=\\W|$)",
+   "\n•••• Euharistija\n\nVeć"
+  ],
+  [
+   "^Novi zakon ljubavi\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Novi zakon ljubavi\n\nKad"
+  ],
+  [
+   "^Isus nalaže Petru, da učvrsti braću\\.$\\n+#ok(?=\\W|$)",
+   "\n•••• Isus nalaže Petru, da učvrsti braću\n\nDok"
+  ],
+  [
+   "^Mač\\.$\\n+pasitelj(?=\\W|$)",
+   "\n•••• Mač\n\nSpasitelj"
+  ],
+  [
+   "^Oprcsni govor\\.$",
+   "\n•••• Oprosni govor\n"
+  ],
+  [
+   "^Uvod\\.$\\n+rije(?=\\W|$)",
+   "\n••••• Uvod\n\nPrije"
+  ],
+  [
+   "^Pogled u nebo\\.$",
+   "\n••••• Pogled u nebo\n"
+  ],
+  [
+   "^Pogled u budućnost na zemlji\\.$",
+   "\n••••• Pogled u budućnost na zemlji\n"
+  ],
+  [
+   "^Čokot i loza\\.$",
+   "\n••••• Čokot i loza\n"
+  ],
+  [
+   "^Bratska ljubav\\.$",
+   "\n••••• Bratska ljubav\n"
+  ],
+  [
+   "^Svjetska mržnja\\.$",
+   "\n••••• Svjetska mržnja\n"
+  ],
+  [
+   "^Isus obećaje Duha Svetoga\\.$",
+   "\n••••• Isus obećaje Duha Svetoga\n"
+  ],
+  [
+   "^Isusov povratak\\.$",
+   "\n••••• Isusov povratak\n"
+  ],
+  [
+   "^Završetak\\.$",
+   "\n••••• Završetak\n"
+  ],
+  [
+   "^Molitva\\.$",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Apostoli će Isusa ostaviti, a Petar zatajiti\\.$\\n+apokon(?=\\W|$)",
+   "\n•••• Apostoli će Isusa ostaviti, a Petar zatajiti\n\nNapokon"
+  ],
+  [
+   "^TREĆI DIO\\n+MUKA I SLAVA$",
+   "\n••• Treći dio. Muka i slava\n"
+  ],
+  [
+   "^Maslinska gora\\.$\\n+ko(?=\\W|$)",
+   "\n•••• Maslinska gora\n\nOko"
+  ],
+  [
+   "^U Getsemaniju\\.$\\n+ilo(?=\\W|$)",
+   "\n•••• U Getsemaniju\n\nBilo"
+  ],
+  [
+   "^Izdaja\\.$\\n+tok(?=\\W|$)",
+   "\n•••• Izdaja\n\nDok"
+  ],
+  [
+   "^Pred Anom\\.$\\n+velikim(?=\\W|$)",
+   "\n•••• Pred Anom\n\nS velikim"
+  ],
+  [
+   "^Veliko vijeće\\.$\\n+eliko(?=\\W|$)",
+   "\n•••• Veliko vijeće\n\nVeliko"
+  ],
+  [
+   "^Isus pred Velikim vijećem\\.$\\n+ajfin(?=\\W|$)",
+   "\n•••• Isus pred Velikim vijećem\n\nKajfin"
+  ],
+  [
+   "^Petar\\.$\\n+isti(?=\\W|$)",
+   "\n•••• Petar\n\nU isti"
+  ],
+  [
+   "^Jutarnja sjednica\\.$\\n+o(?=\\W|$)",
+   "\n•••• Jutarnja sjednica\n\nPo"
+  ],
+  [
+   "^Pred Pilatom\\.$\\n+imski(?=\\W|$)",
+   "\n•••• Pred Pilatom\n\nRimski"
+  ],
+  [
+   "^Pred Herodom\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Pred Herodom\n\nKad"
+  ],
+  [
+   "^Opet pred Pilatom\\.$\\n+eđutim(?=\\W|$)",
+   "\n•••• Opet pred Pilatom\n\nMeđutim"
+  ],
+  [
+   "^Bičevanje\\.$\\n+tazan(?=\\W|$)",
+   "\n•••• Bičevanje\n\nKazan"
+  ],
+  [
+   "^Trnova kruna\\.$\\n+ilat(?=\\W|$)",
+   "\n•••• Trnova kruna\n\nPilat"
+  ],
+  [
+   "^Smrtna osuda\\.$\\n+ože(?=\\W|$)",
+   "\n•••• Smrtna osuda\n\nMože"
+  ],
+  [
+   "^Priprave\\.$\\n+suđeni(?=\\W|$)",
+   "\n•••• Priprave\n\nOsuđeni"
+  ],
+  [
+   "^Križni put\\.$\\n+tok(?=\\W|$)",
+   "\n•••• Križni put\n\nDok"
+  ],
+  [
+   "^Na Kalvariji\\.$\\n+apokon(?=\\W|$)",
+   "\n•••• Na Kalvariji\n\nNapokon"
+  ],
+  [
+   "^Razapinjanje\\.$\\n+ošavši(?=\\W|$)",
+   "\n•••• Razapinjanje\n\nDošavši"
+  ],
+  [
+   "^Ruganje\\.$\\n+Z(?=\\W|$)",
+   "\n•••• Ruganje\n\nIz"
+  ],
+  [
+   "^Sedam riječi na križu\\.$\\n+azapeti(?=\\W|$)",
+   "\n•••• Sedam riječi na križu\n\nRazapeti"
+  ],
+  [
+   "^Čudesni događaji\\.$\\n+ad(?=\\W|$)",
+   "\n•••• Čudesni događaji\n\nKad"
+  ],
+  [
+   "^Presveto Srce Isusovo\\.$",
+   "\n•••• Presveto Srce Isusovo\n"
+  ],
+  [
+   "^Ukop\\.$\\n+imljani(?=\\W|$)",
+   "\n•••• Ukop\n\nRimljani"
+  ],
+  [
+   "^Straža\\.$\\n+»veče(?=\\W|$)",
+   "\n•••• Straža\n\nU veče"
+  ],
+  [
+   "^Uskrsnuće\\.$\\n+Isusom(?=\\W|$)",
+   "\n•••• Uskrsnuće\n\nS Isusom"
+  ],
+  [
+   "^Žene idu na grob Isusov\\.$\\n+fobcžne(?=\\W|$)",
+   "\n•••• Žene idu na grob Isusov\n\nPobožne"
+  ],
+  [
+   "^Kako je Isus uskrsnuo\\?$\\n+frije(?=\\W|$)",
+   "\n•••• Kako je Isus uskrsnuo?\n\nPrije"
+  ],
+  [
+   "^Anđeo se javlja ženama\\.$\\n+tad(?=\\W|$)",
+   "\n•••• Anđeo se javlja ženama\n\nKad"
+  ],
+  [
+   "^Petar i Ivan idu na sveti grob\\.$\\n+fgledavši(?=\\W|$)",
+   "\n•••• Petar i Ivan idu na sveti grob\n\nUgledavši"
+  ],
+  [
+   "^Isus se javi Mariji Magdaleni\\.$\\n+as koro(?=\\W|$)",
+   "\n•••• Isus se javi Mariji Magdaleni\n\nNaskoro"
+  ],
+  [
+   "^Isus se ukaza ženama na putu\\.$\\n+frugarice(?=\\W|$)",
+   "\n•••• Isus se ukaza ženama na putu\n\nDrugarice"
+  ],
+  [
+   "^Isus se javi Blaženoj Djevici Mariji\\.$\\n+eđu(?=\\W|$)",
+   "\n•••• Isus se javi Blaženoj Djevici Mariji\n\nMeđu"
+  ],
+  [
+   "^Isus se prikaza svetom Petru\\.$\\n+fsus(?=\\W|$)",
+   "\n•••• Isus se prikaza svetom Petru\n\nIsus"
+  ],
+  [
+   "^Židovske poglavice i stražari\\.$\\n+f jutro(?=\\W|$)",
+   "\n•••• Židovske poglavice i stražari\n\nU jutro"
+  ],
+  [
+   "^Isus na putu u Emaus\\.$\\n+ri(?=\\W|$)",
+   "\n•••• Isus na putu u Emaus\n\nTri"
+  ],
+  [
+   "^Isus se javlja apostolima\\.$\\n+vojica(?=\\W|$)",
+   "\n•••• Isus se javlja apostolima\n\nDvojica"
+  ],
+  [
+   "^Isus se javlja apostolu Tomi\\.$\\n+vi(?=\\W|$)",
+   "\n•••• Isus se javlja apostolu Tomi\n\nSvi"
+  ],
+  [
+   "^Isus se javi nekim apostolima u Galileji\\.$\\n+akon(?=\\W|$)",
+   "\n•••• Isus se javi nekim apostolima u Galileji\n\nNakon"
+  ],
+  [
+   "^Isus proriče sv\\. Petru mučeničku smrt\\.$\\n+elika(?=\\W|$)",
+   "\n•••• Isus proriče sv. Petru mučeničku smrt\n\nVelika"
+  ],
+  [
+   "^Isus šalje apostole\\.$\\n+nđeo(?=\\W|$)",
+   "\n•••• Isus šalje apostole\n\nAnđeo"
+  ],
+  [
+   "^Uzašašće\\.$\\n+emlja(?=\\W|$)",
+   "\n•••• Uzašašće\n\nZemlja"
+  ],
+  [
+   "^Izbor apostola Matije\\.$\\n+tad(?=\\W|$)",
+   "\n•••• Izbor apostola Matije\n\nKad"
+  ],
+  [
+   "^Dolazak Duha svetoga\\.$\\n+fza(?=\\W|$)",
+   "\n•••• Dolazak Duha svetoga\n\nIza"
+  ],
+  [
+   "^Isus s nama\\.$\\n+vu(?=\\W|$)",
+   "\n•••• Isus s nama\n\nOvu"
+  ],
+  [
+   "^u\\* Post\\*$",
+   "\n••••• 11. Post\n"
+  ],
+  [
+   "^Obećanje presvetog Oltarskog\\n+Sakramenta\\.$\\n+ve(?=\\W|$)",
+   "\n•••• Obećanje presvetog Oltarskog Sakramenta\n\nSve"
+  ],
+  [
+   "^i\\. Sveti se ime Tvoje \\.$",
+   "\n••••• 1. Sveti se ime Tvoje\n"
+  ],
+  [
+   "^3\\. Budi volja Tvoja , kako na nebu, tako na\\n+zemlji \\.$",
+   "\n••••• 3. Budi volja Tvoja, kako na nebu, tako na zemlji\n"
+  ],
+  [
+   "^4\\. Krah naš svagdanji daj nam danas\\.$",
+   "\n••••• 4. Kruh naš svagdanji daj nam danas\n"
+  ],
+  [
+   "^5\\. Otpusti nam duge naše, kako i mi otpuštamo duž-\\n+nicima svojim\\.$",
+   "\n••••• 5. Otpusti nam duge naše, kako i mi otpuštamo dužnicima svojim\n"
+  ],
+  [
+   "^6\\. Ne uvedi nas u napast\\.$",
+   "\n••••• 6. Ne uvedi nas u napast\n"
+  ],
+  [
+   "^7\\* Nego izbavi nas oda zla \\*$",
+   "\n••••• 7. Nego izbavi nas oda zla\n"
+  ],
+  [
+   "^juda\\.$\\n+eć(?=\\W|$)",
+   "\n•••• Juda\n\nVeć"
+  ],
+  [
+   "^Isus postavlja sv\\. Petra za poglavicu\\n+crkve svoje\\.$\\n+oslije(?=\\W|$)",
+   "\n•••• Isus postavlja sv. Petra za poglavicu crkve svoje\n\nPoslije"
+  ],
+  [
+   "^i\\. Sijač\\.$",
+   "\n••••• 1. Sijač\n"
+  ],
+  [
+   "^(III\\. Druga godina javnog djelovanja Isusova|IV\\. Od treće pashe do blagdana sjenica|IV\\. Od blagdana sjenica do svetkovine posvete hrama)[ .]*$",
+   ""
+  ],
+  [
+   "^V\\. Od svetkovine posvete hrama do posljednjega\\nputovanja u Jerusolim ?\\.$",
+   ""
+  ],
+  [
+   "^VI\\. Od posljednjega, putovanja u Jeruso/tm do\\nposljednje večere ?\\.$",
+   ""
+  ],
+  [
+   "^(Hram židovski u vrijeme Kristovo\\.|Jsrusolim u doba Kristovo[^\\n]*|Današnj[ia] (Jerihon|Betan\\w+)\\.|Betlehem\\.|Nazaret\\.|Gora blaženstva\\.|Prilog siromašne udovice\\.|Isus plače nad Jerusolimom\\.|Vrt Getsemani i Maslinska gora\\.|Lazar ev grob u Betaniji\\.|\\(U sredini zapuštena džamija\\.\\)|\\(Beuronska umjetnost\\.\\))$",
+   ""
+  ],
+  [
+   "^Plan jerusolimskoga hrama\\.\\n[\\s\\S]*?C\\. Žrtvenik\\.$",
+   ""
+  ],
+  [
+   "^Isus Krist[ .IVX\\d(-]*$|^I sus Krist 1 7$|^Krist II\\.$",
+   ""
+  ],
+  [
+   "^\\n?dana\\.\\n\\n\\nogađaji čudesni",
+   "Događaji čudesni"
+  ],
+  [
+   "(?<=^Tako je Isus opisao, kako će propasti Jeru-\\n)5 solim",
+   "solim"
+  ],
+  [
+   "^\\^st°ku veliko",
+   "istoku veliko"
+  ],
+  [
+   "(?<=duboko usi-\\n)• ječe",
+   "ječe"
+  ],
+  [
+   " ?\\$(\\*|\\[)?(«|\\\\<|\\\\c)",
+   "?«"
+  ],
+  [
+   "(?<=[^\\W\\d_])(?: \\^\\*?| ?[;?]?'| [sS]1| <\\\\)«",
+   "?«"
+  ],
+  [
+   "<\\\\<",
+   "?«"
+  ],
+  [
+   "(?<=[^\\W\\d_]) [\\^$] (?=[A-ZČĆŠŽĐ»])",
+   "? "
+  ],
+  [
+   " i (?=(?:Zar|Kako|Ako|A|I|Ali|Što|Tko|Jer|Da|Nije|Ne|On|To|Zato|Zaista|Nego|Odakle|Gdje) )",
+   "? "
+  ],
+  [
+   "^Kraljevstvo nebesko, što ga je Isus naviještao,\\n",
+   "Kraljevstvo nebesko, što ga je Isus naviještao, "
+  ],
+  [
+   "(?<=[a-zčćšžđ]) i (?=U Ži-)",
+   "? "
+  ],
+  [
+   "«\\*(?=\\s|$)",
+   "«."
+  ],
+  [
+   "\\*«",
+   ".«"
+  ],
+  [
+   "(?<=[^\\W\\d_])««(?=\\s|$)",
+   ".«"
+  ],
+  [
+   "(?<=[^\\W\\d_])\\*(?=\\s+[»„]?[A-ZČĆŠŽĐ]|$)",
+   "."
+  ],
+  [
+   "(?<=\\d)\\*(?= [a-zčćž])",
+   "."
+  ],
+  [
+   "(?<=[^\\W\\d_]) i a$|(?<=[^\\W\\d_]) (i|U)«",
+   "?«"
+  ],
+  [
+   "«[1I]$",
+   "«"
+  ],
+  [
+   "^v ?(?=»? ?[A-ZČĆŠŽĐ])",
+   ""
+  ]
+ ],
+ "start": "^••• Prvi dio",
+ "stop": "^\\(KONAC TREĆE I POSLJEDNJE KNJIGE",
+ "cuts": [
+  [
+   "^\\(KONAC PRVE KNJIGE",
+   "^•••• Pranje ruku"
+  ],
+  [
+   "^\\(KONAC DRUGE KNJIGE",
+   "^•••• Priprava za Pashu"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "whole": true,
+ "alike": true,
+ "fix": [
+  [
+   "Taj bosanski zakon",
+   "Taj božanski zakon"
+  ],
+  [
+   "(?<=[a-zčćšžđ] )Za(?= )",
+   "za"
+  ],
+  [
+   "\\bsato\\b",
+   "zato"
+  ],
+  [
+   "\\b(ne)?sna(n?)([jk])",
+   "\\1zna\\2\\3"
+  ],
+  [
+   "\\bnjesin",
+   "njezin"
+  ],
+  [
+   "\\brasum",
+   "razum"
+  ],
+  [
+   "\\bsemlj",
+   "zemlj"
+  ],
+  [
+   "\\bnesnabo",
+   "neznabo"
+  ],
+  [
+   "\\bs(vanj[eau]m?|aprek|apovije|aslužil|apriječ|atvor|aboravi)",
+   "z\\1"
+  ],
+  [
+   "»([^»«§]*)«",
+   "»\\1§"
+  ],
+  [
+   "(»[^§»«]*[^\\W\\d_])§( [A-ZČĆŠŽĐ][^§»«]*«)",
+   "\\1.\\2"
+  ],
+  [
+   "([^\\W\\d_])« (?=[»„]?[A-ZČĆŠŽĐ])",
+   "\\1. "
+  ],
+  [
+   "([^\\W\\d_])«$",
+   "\\1."
+  ],
+  [
+   "§",
+   "«"
+  ],
+  [
+   "\\^(?=«)",
+   "?"
+  ],
+  [
+   "(?<=[^\\W\\d_])[\\^](?=[^\\W\\d_]{2})",
+   " "
+  ],
+  [
+   "(?<=[\\s„»(-])\\^(?=[^\\W\\d_])",
+   ""
+  ],
+  [
+   "(?<![\\w])2(?=[a-zčćšžđ])",
+   "z"
+  ],
+  [
+   "(?<=[a-zčćšžđ])2(?=[a-zčćšžđ])",
+   "z"
+  ],
+  [
+   "(?<=[^\\W\\d_])[\\^*•♦■®\\\\~_]+(?=[\\s,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=\\s)[\\^*•♦■®\\\\~_£<>|{}]+(?=\\s)",
+   ""
+  ],
+  [
+   "(?<=[\\s»„])[*•♦■®\\\\~_£<>|{}]+(?=[^\\W\\d_]{2})",
+   ""
+  ],
+  [
+   "^[)*•♦■®\\\\~_£<>|{}\\^]+ ?(?=[»„\\w])",
+   ""
+  ],
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘]+$",
+   ""
+  ],
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘](?=\\s)",
+   ""
+  ],
+  [
+   "\\s[«=\\-—_•■]+$",
+   ""
+  ],
+  [
+   "(?<=\\s)[.,;:](?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])[,:;]\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.[,;](?=\\s)",
+   "."
+  ],
+  [
+   "(?<!\\w)pa uci, kako(?!\\w)",
+   "pa ući, kako"
+  ],
+  [
+   "(?<!\\w)opadti(?!\\w)",
+   "opaziti"
+  ],
+  [
+   "(?<!\\w)snao(?!\\w)",
+   "znao"
+  ],
+  [
+   "(?<!\\w)ivzi v\\.rijama(?!\\w)",
+   "rezbarijama"
+  ],
+  [
+   "(?<!\\w)itr(?!\\w)",
+   "ih"
+  ],
+  [
+   "(?<!\\w)oslobodise(?!\\w)",
+   "oslobodiše"
+  ],
+  [
+   "(?<!\\w)poraui(?!\\w)",
+   "poradi"
+  ],
+  [
+   "(?<!\\w)stirom(?!\\w)",
+   "starom"
+  ],
+  [
+   "(?<!\\w)l’udima(?!\\w)",
+   "ljudima"
+  ],
+  [
+   "(?<!\\w)diugovi(?!\\w)",
+   "drugovi"
+  ],
+  [
+   "(?<!\\w)usmi(?!\\w)",
+   "uzmi"
+  ],
+  [
+   "(?<!\\w)prijateljina(?!\\w)",
+   "prijateljima"
+  ],
+  [
+   "(?<!\\w)vasnije(?!\\w)",
+   "važnije"
+  ],
+  [
+   "(?<!\\w)Samari jcima(?!\\w)",
+   "Samarijcima"
+  ],
+  [
+   "(?<!\\w)rasnesoše(?!\\w)",
+   "raznesoše"
+  ],
+  [
+   "(?<!\\w)tekliča(?!\\w)",
+   "teklića"
+  ],
+  [
+   "(?<!\\w)teklič(?!\\w)",
+   "teklić"
+  ],
+  [
+   "(?<!\\w)krič(?!\\w)",
+   "krik"
+  ],
+  [
+   "(?<!\\w)opasila(?!\\w)",
+   "opazila"
+  ],
+  [
+   "(?<!\\w)sapeklo(?!\\w)",
+   "zapeklo"
+  ],
+  [
+   "(?<!\\w)jerusohmskom(?!\\w)",
+   "jerusolimskom"
+  ],
+  [
+   "(?<!\\w)cimle(?!\\w)",
+   "činile"
+  ],
+  [
+   "(?<!\\w)sagrađujes(?!\\w)",
+   "sagrađuješ"
+  ],
+  [
+   "(?<!\\w)povjerovase(?!\\w)",
+   "povjerovaše"
+  ],
+  [
+   "(?<!\\w)isađe(?!\\w)",
+   "izađe"
+  ],
+  [
+   "(?<!\\w)piovilo(?!\\w)",
+   "plovilo"
+  ],
+  [
+   "(?<!\\w)nosiii(?!\\w)",
+   "nosili"
+  ],
+  [
+   "(?<!\\w)lstrgnuo(?!\\w)",
+   "istrgnuo"
+  ],
+  [
+   "(?<!\\w)livot(?!\\w)",
+   "život"
+  ],
+  [
+   "(?<!\\w)dovucem(?!\\w)",
+   "dovučem"
+  ],
+  [
+   "(?<!\\w)istočn jacima(?!\\w)",
+   "istočnjacima"
+  ],
+  [
+   "(?<!\\w)plohađao(?!\\w)",
+   "pohađao"
+  ],
+  [
+   "(?<!\\w)strašmje(?!\\w)",
+   "strašnije"
+  ],
+  [
+   "(?<!\\w)zacao(?!\\w)",
+   "žacao"
+  ],
+  [
+   "(?<!\\w)savrijedila(?!\\w)",
+   "zavrijedila"
+  ],
+  [
+   "(?<!\\w)snesveta(?!\\w)",
+   "nesveta"
+  ],
+  [
+   "(?<!\\w)grisnje(?!\\w)",
+   "grižnje"
+  ],
+  [
+   "(?<!\\w)usor(?!\\w)",
+   "uzor"
+  ],
+  [
+   "(?<!\\w)saposlen(?!\\w)",
+   "zaposlen"
+  ],
+  [
+   "(?<!\\w)pokasivao(?!\\w)",
+   "pokazivao"
+  ],
+  [
+   "(?<!\\w)sadaći(?!\\w)",
+   "zadaći"
+  ],
+  [
+   "(?<!\\w)posvao(?!\\w)",
+   "pozvao"
+  ],
+  [
+   "(?<!\\w)ra'zabire(?!\\w)",
+   "razabire"
+  ],
+  [
+   "(?<!\\w)setve(?!\\w)",
+   "sjetve"
+  ],
+  [
+   "(?<!\\w)savrši(?!\\w)",
+   "završi"
+  ],
+  [
+   "(?<!\\w)sašto(?!\\w)",
+   "zašto"
+  ],
+  [
+   "(?<!\\w)rasvoju(?!\\w)",
+   "razvoju"
+  ],
+  [
+   "(?<!\\w)nesnatni(?!\\w)",
+   "neznatni"
+  ],
+  [
+   "(?<!\\w)presrenom(?!\\w)",
+   "prezrenom"
+  ],
+  [
+   "(?<!\\w)ladama(?!\\w)",
+   "lađama"
+  ],
+  [
+   "(?<!\\w)pređusreo(?!\\w)",
+   "predusreo"
+  ],
+  [
+   "(?<!\\w)mobao(?!\\w)",
+   "mogao"
+  ],
+  [
+   "(?<!\\w)srnalakšu(?!\\w)",
+   "smalakšu"
+  ],
+  [
+   "(?<!\\w)probuđiše(?!\\w)",
+   "probudiše"
+  ],
+  [
+   "(?<!\\w)preobrazenju(?!\\w)",
+   "preobraženju"
+  ],
+  [
+   "(?<!\\w)upotrijebise(?!\\w)",
+   "upotrijebiše"
+  ],
+  [
+   "(?<!\\w)pouzdaS(?!\\w)",
+   "pouzdaš"
+  ],
+  [
+   "(?<!\\w)veci(?!\\w)",
+   "veći"
+  ],
+  [
+   "(?<!\\w)odsuđujemo(?!\\w)",
+   "osuđujemo"
+  ],
+  [
+   "(?<!\\w)nebesk’h(?!\\w)",
+   "nebeskih"
+  ],
+  [
+   "(?<!\\w)zemaski(?!\\w)",
+   "zemaljski"
+  ],
+  [
+   "(?<!\\w)privesao(?!\\w)",
+   "privezao"
+  ],
+  [
+   "(?<!\\w)sahvalu(?!\\w)",
+   "zahvalu"
+  ],
+  [
+   "(?<!\\w)rjieči(?!\\w)",
+   "riječi"
+  ],
+  [
+   "(?<!\\w)dokasivati(?!\\w)",
+   "dokazivati"
+  ],
+  [
+   "(?<!\\w)dokasivanje(?!\\w)",
+   "dokazivanje"
+  ],
+  [
+   "(?<!\\w)ispoređio(?!\\w)",
+   "isporedio"
+  ],
+  [
+   "(?<!\\w)za s tolom(?!\\w)",
+   "za stolom"
+  ],
+  [
+   "(?<!\\w)prereše(?!\\w)",
+   "prezreše"
+  ],
+  [
+   "(?<!\\w)zelt(?!\\w)",
+   "želi"
+  ],
+  [
+   "(?<!\\w)uništitio(?!\\w)",
+   "uništio"
+  ],
+  [
+   "(?<!\\w)krm(?!\\w)",
+   "krivi"
+  ],
+  [
+   "(?<!\\w)svrnje(?!\\w)",
+   "svinje"
+  ],
+  [
+   "(?<!\\w)stekuu(?!\\w)",
+   "steknu"
+  ],
+  [
+   "(?<!\\w)podadose(?!\\w)",
+   "podadoše"
+  ],
+  [
+   "(?<!\\w)predavajuci(?!\\w)",
+   "predavajući"
+  ],
+  [
+   "(?<!\\w)čuvstvemja(?!\\w)",
+   "čuvstvenija"
+  ],
+  [
+   "(?<!\\w)Cvije tnicu(?!\\w)",
+   "Cvijetnicu"
+  ],
+  [
+   "(?<!\\w)saista(?!\\w)",
+   "zaista"
+  ],
+  [
+   "(?<!\\w)preobrasi(?!\\w)",
+   "preobrazi"
+  ],
+  [
+   "(?<!\\w)nekcm(?!\\w)",
+   "nekom"
+  ],
+  [
+   "(?<!\\w)primjetise(?!\\w)",
+   "primijetiše"
+  ],
+  [
+   "(?<!\\w)skovase(?!\\w)",
+   "skovaše"
+  ],
+  [
+   "(?<!\\w)smislise(?!\\w)",
+   "smisliše"
+  ],
+  [
+   "(?<!\\w)humskomu(?!\\w)",
+   "hramskomu"
+  ],
+  [
+   "(?<!\\w)porumemh(?!\\w)",
+   "porumenili"
+  ],
+  [
+   "(?<!\\w)sapao(?!\\w)",
+   "zapao"
+  ],
+  [
+   "(?<!\\w)saložiti(?!\\w)",
+   "založiti"
+  ],
+  [
+   "(?<!\\w)useše(?!\\w)",
+   "uzeše"
+  ],
+  [
+   "(?<!\\w)pokasivahu(?!\\w)",
+   "pokazivahu"
+  ],
+  [
+   "(?<!\\w)snalice(?!\\w)",
+   "znalice"
+  ],
+  [
+   "(?<!\\w)posavjetovase(?!\\w)",
+   "posavjetovaše"
+  ],
+  [
+   "(?<!\\w)Bo-iih(?!\\w)",
+   "Božjih"
+  ],
+  [
+   "(?<!\\w)strajie(?!\\w)",
+   "strane"
+  ],
+  [
+   "(?<!\\w)krivobosci(?!\\w)",
+   "krivobošci"
+  ],
+  [
+   "(?<!\\w)blisini(?!\\w)",
+   "blizini"
+  ],
+  [
+   "(?<!\\w)zaviadao(?!\\w)",
+   "zavladao"
+  ],
+  [
+   "(?<!\\w)čovjiek(?!\\w)",
+   "čovjek"
+  ],
+  [
+   "(?<!\\w)umnozit(?!\\w)",
+   "umnožit"
+  ],
+  [
+   "(?<!\\w)krivoboscima(?!\\w)",
+   "krivobošcima"
+  ],
+  [
+   "(?<!\\w)dolivjeli(?!\\w)",
+   "doživjeli"
+  ],
+  [
+   "(?<!\\w)livjeli(?!\\w)",
+   "živjeli"
+  ],
+  [
+   "(?<!\\w)lenili(?!\\w)",
+   "ženili"
+  ],
+  [
+   "(?<!\\w)zaručmkovu(?!\\w)",
+   "zaručnikovu"
+  ],
+  [
+   "(?<!\\w)izađose(?!\\w)",
+   "izađoše"
+  ],
+  [
+   "(?<!\\w)nadolijev le(?!\\w)",
+   "nadolijevale"
+  ],
+  [
+   "(?<!\\w)stici(?!\\w)",
+   "stići"
+  ],
+  [
+   "(?<!\\w)zaođjenuste(?!\\w)",
+   "zaodjenuste"
+  ],
+  [
+   "(?<!\\w)Prokle tnici(?!\\w)",
+   "Prokletnici"
+  ],
+  [
+   "(?<!\\w)etirati(?!\\w)",
+   "otirati"
+  ],
+  [
+   "(?<!\\w)ucimh(?!\\w)",
+   "učinih"
+  ],
+  [
+   "(?<!\\w)nijesečina(?!\\w)",
+   "mjesečina"
+  ],
+  [
+   "(?<!\\w)uzdigavsi(?!\\w)",
+   "uzdigavši"
+  ],
+  [
+   "(?<!\\w)pecme(?!\\w)",
+   "pećine"
+  ],
+  [
+   "(?<!\\w)rasKalasenost(?!\\w)",
+   "raskalašenost"
+  ],
+  [
+   "(?<!\\w)satajiti(?!\\w)",
+   "zatajiti"
+  ],
+  [
+   "(?<!\\w)sapjevati(?!\\w)",
+   "zapjevati"
+  ],
+  [
+   "(?<!\\w)uposori(?!\\w)",
+   "upozori"
+  ],
+  [
+   "(?<!\\w)sasužnjili(?!\\w)",
+   "zasužnjili"
+  ],
+  [
+   "(?<!\\w)izvrleni(?!\\w)",
+   "izvrženi"
+  ],
+  [
+   "(?<!\\w)okrvariše(?!\\w)",
+   "okrvaviše"
+  ],
+  [
+   "(?<!\\w)prorostvu(?!\\w)",
+   "proroštvu"
+  ],
+  [
+   "(?<!\\w)prolao(?!\\w)",
+   "prošao"
+  ],
+  [
+   "(?<!\\w)izda! svog(?!\\w)",
+   "izda svog"
+  ],
+  [
+   "(?<!\\w)pdsjeći(?!\\w)",
+   "odsjeći"
+  ],
+  [
+   "(?<!\\w)polučic(?!\\w)",
+   "polučio"
+  ],
+  [
+   "(?<!\\w)neznabostva(?!\\w)",
+   "neznaboštva"
+  ],
+  [
+   "(?<!\\w)njesen(?!\\w)",
+   "riješen"
+  ],
+  [
+   "(?<!\\w)ohirai(?!\\w)",
+   "ohira"
+  ],
+  [
+   "(?<!\\w)grđe(?!\\w)",
+   "grde"
+  ],
+  [
+   "(?<!\\w)cuse(?!\\w)",
+   "čuše"
+  ],
+  [
+   "/\\.agorja(?!\\w)",
+   "Zagorja"
+  ],
+  [
+   "(?<!\\w)priznadose(?!\\w)",
+   "priznadoše"
+  ],
+  [
+   "(?<!\\w)covje r(?!\\w)",
+   "čovjek"
+  ],
+  [
+   "(?<!\\w)razgalise(?!\\w)",
+   "razgališe"
+  ],
+  [
+   "(?<!\\w)opogamh(?!\\w)",
+   "opoganili"
+  ],
+  [
+   "(?<!\\w)opogamh, nego(?!\\w)",
+   "opoganili, nego"
+  ],
+  [
+   "(?<!\\w)podmetnuse(?!\\w)",
+   "podmetnuše"
+  ],
+  [
+   "(?<!\\w)đodađe(?!\\w)",
+   "dodade"
+  ],
+  [
+   "(?<!\\w)potrudise(?!\\w)",
+   "potrudiše"
+  ],
+  [
+   "(?<!\\w)poiugljivo(?!\\w)",
+   "porugljivo"
+  ],
+  [
+   "(?<!\\w)zapovjeđjo(?!\\w)",
+   "zapovjedio"
+  ],
+  [
+   "(?<!\\w)neznabosca(?!\\w)",
+   "neznabošca"
+  ],
+  [
+   "(?<!\\w)đalnjega(?!\\w)",
+   "daljnjega"
+  ],
+  [
+   "(?<!\\w)nagme(?!\\w)",
+   "nagrne"
+  ],
+  [
+   "(?<!\\w)bclom(?!\\w)",
+   "bolom"
+  ],
+  [
+   "(?<!\\w)sasutio(?!\\w)",
+   "zašutio"
+  ],
+  [
+   "(?<!\\w)case(?!\\w)",
+   "čaše"
+  ],
+  [
+   "(?<!\\w)zakrece(?!\\w)",
+   "zakreće"
+  ],
+  [
+   "(?<!\\w)sapitao(?!\\w)",
+   "zapitao"
+  ],
+  [
+   "(?<!\\w)samisli(?!\\w)",
+   "zamisli"
+  ],
+  [
+   "(?<!\\w)popese(?!\\w)",
+   "popeše"
+  ],
+  [
+   "(?<!\\w)zavezase(?!\\w)",
+   "zavezaše"
+  ],
+  [
+   "(?<!\\w)zatvotili(?!\\w)",
+   "zatvorili"
+  ],
+  [
+   "(?<!\\w)potegose(?!\\w)",
+   "potegoše"
+  ],
+  [
+   "(?<!\\w)zapečatise(?!\\w)",
+   "zapečatiše"
+  ],
+  [
+   "(?<!\\w)pcđe(?!\\w)",
+   "pođe"
+  ],
+  [
+   "(?<!\\w)omjemile(?!\\w)",
+   "onijemile"
+  ],
+  [
+   "(?<!\\w)rastuzene(?!\\w)",
+   "rastužene"
+  ],
+  [
+   "(?<!\\w)okohm(?!\\w)",
+   "okolini"
+  ],
+  [
+   "(?<!\\w)ucem(?!\\w)",
+   "učeni"
+  ],
+  [
+   "(?<!\\w)isceznuo(?!\\w)",
+   "iščeznuo"
+  ],
+  [
+   "(?<!\\w)covj eku(?!\\w)",
+   "čovjeku"
+  ],
+  [
+   "(?<!\\w)dodadose(?!\\w)",
+   "dodadoše"
+  ],
+  [
+   "(?<!\\w)noc(?!\\w)",
+   "noć"
+  ],
+  [
+   "(?<!\\w)negovoj(?!\\w)",
+   "njegovoj"
+  ],
+  [
+   "(?<!\\w)ostaris(?!\\w)",
+   "ostariš"
+  ],
+  [
+   "(?<!\\w)dosastoga(?!\\w)",
+   "došastoga"
+  ],
+  [
+   "(?<!\\w)izvojstio(?!\\w)",
+   "izvojštio"
+  ],
+  [
+   "(?<!\\w)kmnu(?!\\w)",
+   "krunu"
+  ],
+  [
+   "(?<!\\w)ovrsenu(?!\\w)",
+   "ovršenu"
+  ],
+  [
+   "(?<!\\w)ohla4fe»",
+   "ohladne."
+  ],
+  [
+   "(?<!\\w)lidovski(?!\\w)",
+   "židovski"
+  ],
+  [
+   "(?<!\\w)erusolimu(?!\\w)",
+   "Jerusolimu"
+  ],
+  [
+   "(?<!\\w)mnogovrojnoj(?!\\w)",
+   "mnogobrojnoj"
+  ],
+  [
+   "(?<!\\w)rebalo(?!\\w)",
+   "trebalo"
+  ],
+  [
+   "(?<!\\w)mesopotamski(?!\\w)",
+   "mezopotamski"
+  ],
+  [
+   "(?<!\\w)semaljski(?!\\w)",
+   "zemaljski"
+  ],
+  [
+   "(?<!\\w)bogatda(?!\\w)",
+   "bogat da"
+  ],
+  [
+   "(?<!\\w)podvrlen(?!\\w)",
+   "podvržen"
+  ],
+  [
+   "(?<!\\w)isras(?!\\w)",
+   "izraz"
+  ],
+  [
+   "(?<!\\w)jesera(?!\\w)",
+   "jezera"
+  ],
+  [
+   "(?<!\\w)farizeTpa(?!\\w)",
+   "farizeji pa"
+  ],
+  [
+   "(?<!\\w)zazornof(?!\\w)",
+   "zazorno"
+  ],
+  [
+   "(?<!\\w)fcao(?!\\w)",
+   "kao"
+  ],
+  [
+   "(?<!\\w)aastirala(?!\\w)",
+   "zastirala"
+  ],
+  [
+   "(?<!\\w)saboravlja(?!\\w)",
+   "zaboravlja"
+  ],
+  [
+   "(?<!\\w)mastoji(?!\\w)",
+   "nastoji"
+  ],
+  [
+   "(?<!\\w)prejjubu(?!\\w)",
+   "preljubu"
+  ],
+  [
+   "(?<!\\w)hažem(?!\\w)",
+   "kažem"
+  ],
+  [
+   "(?<!\\w)sramjpriznati(?!\\w)",
+   "sram priznati"
+  ],
+  [
+   "(?<!\\w)grešnikunije(?!\\w)",
+   "grešniku nije"
+  ],
+  [
+   "(?<!\\w)sadovoljstvo(?!\\w)",
+   "zadovoljstvo"
+  ],
+  [
+   "(?<!\\w)sadovoljstva(?!\\w)",
+   "zadovoljstva"
+  ],
+  [
+   "(?<!\\w)snačilo(?!\\w)",
+   "značilo"
+  ],
+  [
+   "(?<!\\w)lopstvo(?!\\w)",
+   "ropstvo"
+  ],
+  [
+   "(?<!\\w)njihovejdevete(?!\\w)",
+   "njihove devete"
+  ],
+  [
+   "(?<!\\w)nikajtve(?!\\w)",
+   "nikakve"
+  ],
+  [
+   "(?<!\\w)sločinac(?!\\w)",
+   "zločinac"
+  ],
+  [
+   "(?<!\\w)podsemne(?!\\w)",
+   "podzemne"
+  ],
+  [
+   "(?<!\\w)osnačivali(?!\\w)",
+   "označivali"
+  ],
+  [
+   "(?<!\\w)obsir(?!\\w)",
+   "obzir"
+  ],
+  [
+   "(?<!\\w)njeginoj(?!\\w)",
+   "njezinoj"
+  ],
+  [
+   "(?<!\\w)pridruliše(?!\\w)",
+   "pridružiše"
+  ],
+  [
+   "(?<!\\w)jssno(?!\\w)",
+   "jasno"
+  ],
+  [
+   "(?<!\\w)dvBnatst(?!\\w)",
+   "dvanaest"
+  ],
+  [
+   "(?<!\\w)apostclima(?!\\w)",
+   "apostolima"
+  ],
+  [
+   "(?<!\\w)slulbi(?!\\w)",
+   "službi"
+  ],
+  [
+   "(?<!\\w)zaslulena(?!\\w)",
+   "zaslužena"
+  ],
+  [
+   "(?<!\\w)drlali(?!\\w)",
+   "držali"
+  ],
+  [
+   "(?<!\\w)leljnih(?!\\w)",
+   "željnih"
+  ],
+  [
+   "(?<!\\w)fstina(?!\\w)",
+   "istina"
+  ],
+  [
+   "(?<!\\w)mbze(?!\\w)",
+   "može"
+  ],
+  [
+   "(?<!\\w)zablazniše(?!\\w)",
+   "sablazniše"
+  ],
+  [
+   "(?<!\\w)krscanke(?!\\w)",
+   "kršćanke"
+  ],
+  [
+   "(?<!\\w)laspušteni(?!\\w)",
+   "raspušteni"
+  ],
+  [
+   "(?<!\\w)slijepomepostepeno(?!\\w)",
+   "slijepome postepeno"
+  ],
+  [
+   "(?<!\\w)padf(?!\\w)",
+   "pade"
+  ],
+  [
+   "(?<!\\w)eledao(?!\\w)",
+   "gledao"
+  ],
+  [
+   "(?<!\\w)apostoima(?!\\w)",
+   "apostolima"
+  ],
+  [
+   "(?<!\\w)jošPpodmetnuli(?!\\w)",
+   "još podmetnuli"
+  ],
+  [
+   "(?<!\\w)pomzm(?!\\w)",
+   "ponizni"
+  ],
+  [
+   "(?<!\\w)zlocm(?!\\w)",
+   "zločin"
+  ],
+  [
+   "(?<!\\w)gnjesmk(?!\\w)",
+   "griješnik"
+  ],
+  [
+   "(?<!\\w)smilovahs(?!\\w)",
+   "smilovah"
+  ],
+  [
+   "(?<!\\w)ttebale(?!\\w)",
+   "trebale"
+  ],
+  [
+   "(?<!\\w)verselje(?!\\w)",
+   "veselje"
+  ],
+  [
+   "(?<!\\w)živjetiu(?!\\w)",
+   "živjeti u"
+  ],
+  [
+   "(?<!\\w)pfičao(?!\\w)",
+   "pričao"
+  ],
+  [
+   "(?<!\\w)spemio(?!\\w)",
+   "spremio"
+  ],
+  [
+   "(?<!\\w)jeskobne(?!\\w)",
+   "tjeskobne"
+  ],
+  [
+   "(?<!\\w)rasdrasenih(?!\\w)",
+   "razdraženih"
+  ],
+  [
+   "(?<!\\w)saslusio(?!\\w)",
+   "zaslužio"
+  ],
+  [
+   "(?<!\\w)dokasuju(?!\\w)",
+   "dokazuju"
+  ],
+  [
+   "(?<!\\w)uposnate(?!\\w)",
+   "upoznate"
+  ],
+  [
+   "(?<!\\w)kažesam(?!\\w)",
+   "kaže sam"
+  ],
+  [
+   "(?<!\\w)zaklanotele(?!\\w)",
+   "zaklano tele"
+  ],
+  [
+   "(?<!\\w)grijesmk(?!\\w)",
+   "griješnik"
+  ],
+  [
+   "(?<!\\w)zgubljenom(?!\\w)",
+   "izgubljenom"
+  ],
+  [
+   "(?<!\\w)prijaeljstvo(?!\\w)",
+   "prijateljstvo"
+  ],
+  [
+   "(?<!\\w)htjed(?!\\w)",
+   "htjede"
+  ],
+  [
+   "(?<!\\w)gubavacbio(?!\\w)",
+   "gubavac bio"
+  ],
+  [
+   "(?<!\\w)farisejevu(?!\\w)",
+   "farizejevu"
+  ],
+  [
+   "(?<!\\w)jpočetka(?!\\w)",
+   "početka"
+  ],
+  [
+   "(?<!\\w)napQkon(?!\\w)",
+   "napokon"
+  ],
+  [
+   "(?<!\\w)odrekaoblaga(?!\\w)",
+   "odrekao blaga"
+  ],
+  [
+   "(?<!\\w)fteška(?!\\w)",
+   "teška"
+  ],
+  [
+   "(?<!\\w)isnemogne(?!\\w)",
+   "iznemogne"
+  ],
+  [
+   "(?<!\\w)semaljsko(?!\\w)",
+   "zemaljsko"
+  ],
+  [
+   "(?<!\\w)sasnati(?!\\w)",
+   "saznati"
+  ],
+  [
+   "(?<!\\w)hoćus(?!\\w)",
+   "hoćeš"
+  ],
+  [
+   "(?<!\\w)posjjednji(?!\\w)",
+   "posljednji"
+  ],
+  [
+   "(?<!\\w)ovulijepu(?!\\w)",
+   "ovu lijepu"
+  ],
+  [
+   "(?<!\\w)čovjejt(?!\\w)",
+   "čovjek"
+  ],
+  [
+   "(?<!\\w)budemkralj(?!\\w)",
+   "budem kralj"
+  ],
+  [
+   "(?<!\\w)velikitjedan(?!\\w)",
+   "veliki tjedan"
+  ],
+  [
+   "(?<!\\w)kaljevstvo(?!\\w)",
+   "kraljevstvo"
+  ],
+  [
+   "(?<!\\w)zapashu(?!\\w)",
+   "za pashu"
+  ],
+  [
+   "(?<!\\w)njimaucinio(?!\\w)",
+   "njima učinio"
+  ],
+  [
+   "(?<!\\w)sapovjedio(?!\\w)",
+   "zapovjedio"
+  ],
+  [
+   "(?<!\\w)sauvijek(?!\\w)",
+   "zauvijek"
+  ],
+  [
+   "(?<!\\w)nadovesali(?!\\w)",
+   "nadovezali"
+  ],
+  [
+   "(?<!\\w)raslog(?!\\w)",
+   "razlog"
+  ],
+  [
+   "(?<!\\w)nevaljalcsti(?!\\w)",
+   "nevaljalosti"
+  ],
+  [
+   "(?<!\\w)našli jedise(?!\\w)",
+   "naslijediše"
+  ],
+  [
+   "(?<!\\w)vsvih(?!\\w)",
+   "svih"
+  ],
+  [
+   "(?<!\\w)posiusati(?!\\w)",
+   "poslušati"
+  ],
+  [
+   "(?<!\\w)uaovice(?!\\w)",
+   "udovice"
+  ],
+  [
+   "(?<!\\w)otadzbenistva(?!\\w)",
+   "otadžbeništva"
+  ],
+  [
+   "(?<!\\w)uzasasce(?!\\w)",
+   "uzašašće"
+  ],
+  [
+   "(?<!\\w)sagrmio(?!\\w)",
+   "zagrmio"
+  ],
+  [
+   "(?<!\\w)gcvorio(?!\\w)",
+   "govorio"
+  ],
+  [
+   "(?<!\\w)sulnje(?!\\w)",
+   "sumnje"
+  ],
+  [
+   "(?<!\\w)zacuse(?!\\w)",
+   "začuše"
+  ],
+  [
+   "(?<!\\w)nftkog(?!\\w)",
+   "nitkog"
+  ],
+  [
+   "(?<!\\w)apostohvidjeis(?!\\w)",
+   "apostoli vidješe"
+  ],
+  [
+   "(?<!\\w)tnogls(?!\\w)",
+   "mogla"
+  ],
+  [
+   "(?<!\\w)cistiliste(?!\\w)",
+   "čistilište"
+  ],
+  [
+   "(?<!\\w)nasva(?!\\w)",
+   "nazva"
+  ],
+  [
+   "(?<!\\w)sigurnots(?!\\w)",
+   "sigurnost"
+  ],
+  [
+   "(?<!\\w)jejfsus(?!\\w)",
+   "je Isus"
+  ],
+  [
+   "(?<!\\w)rijejka(?!\\w)",
+   "rijeka"
+  ],
+  [
+   "(?<!\\w)jsrca(?!\\w)",
+   "srca"
+  ],
+  [
+   "(?<!\\w)dcbrim(?!\\w)",
+   "dobrim"
+  ],
+  [
+   "(?<!\\w)zaborajvio(?!\\w)",
+   "zaboravio"
+  ],
+  [
+   "(?<!\\w)kalel(?!\\w)",
+   "kalež"
+  ],
+  [
+   "(?<!\\w)cjelovcm(?!\\w)",
+   "cjelovom"
+  ],
+  [
+   "(?<!\\w)izđajel(?!\\w)",
+   "izdaje"
+  ],
+  [
+   "(?<!\\w)zaltiti(?!\\w)",
+   "zaštiti"
+  ],
+  [
+   "(?<!\\w)grjelnika(?!\\w)",
+   "grješnika"
+  ],
+  [
+   "(?<!\\w)svijejt(?!\\w)",
+   "svijet"
+  ],
+  [
+   "(?<!\\w)grješniijma(?!\\w)",
+   "grješnicima"
+  ],
+  [
+   "(?<!\\w)piotiv(?!\\w)",
+   "protiv"
+  ],
+  [
+   "(?<!\\w)svoif(?!\\w)",
+   "svoj"
+  ],
+  [
+   "(?<!\\w)pnvrzenika(?!\\w)",
+   "privrženika"
+  ],
+  [
+   "(?<!\\w)pcsavjetuju(?!\\w)",
+   "posavjetuju"
+  ],
+  [
+   "(?<!\\w)nesjtalan(?!\\w)",
+   "nestalan"
+  ],
+  [
+   "(?<!\\w)pnnuka(?!\\w)",
+   "prinuka"
+  ],
+  [
+   "(?<!\\w)pnsvojise(?!\\w)",
+   "prisvojiše"
+  ],
+  [
+   "(?<!\\w)pnjateljevati(?!\\w)",
+   "prijateljevati"
+  ],
+  [
+   "(?<!\\w)raddo(?!\\w)",
+   "rad do"
+  ],
+  [
+   "(?<!\\w)optuzise(?!\\w)",
+   "optužiše"
+  ],
+  [
+   "(?<!\\w)dovesjti(?!\\w)",
+   "dovesti"
+  ],
+  [
+   "(?<!\\w)ilatove(?!\\w)",
+   "Pilatove"
+  ],
+  [
+   "(?<!\\w)tcliko(?!\\w)",
+   "toliko"
+  ],
+  [
+   "(?<!\\w)skcči(?!\\w)",
+   "skoči"
+  ],
+  [
+   "(?<!\\w)razabiremoiz(?!\\w)",
+   "razabiremo iz"
+  ],
+  [
+   "(?<!\\w)kodnas(?!\\w)",
+   "kod nas"
+  ],
+  [
+   "(?<!\\w)pomoTtakovu(?!\\w)",
+   "pomoć takovu"
+  ],
+  [
+   "(?<!\\w)pridruzise(?!\\w)",
+   "pridružiše"
+  ],
+  [
+   "(?<!\\w)sahtjevu(?!\\w)",
+   "zahtjevu"
+  ],
+  [
+   "(?<!\\w)osnačiti(?!\\w)",
+   "označiti"
+  ],
+  [
+   "(?<!\\w)jporugljivo(?!\\w)",
+   "porugljivo"
+  ],
+  [
+   "(?<!\\w)citajuci(?!\\w)",
+   "čitajući"
+  ],
+  [
+   "(?<!\\w)prijestoljevBožje(?!\\w)",
+   "prijestolje Božje"
+  ],
+  [
+   "(?<!\\w)pomcdriše(?!\\w)",
+   "pomodriše"
+  ],
+  [
+   "(?<!\\w)kršćarfin(?!\\w)",
+   "kršćanin"
+  ],
+  [
+   "(?<!\\w)jDtvoreni(?!\\w)",
+   "otvoreni"
+  ],
+  [
+   "(?<!\\w)ohcloga(?!\\w)",
+   "ohologa"
+  ],
+  [
+   "(?<!\\w)nekolkio(?!\\w)",
+   "nekoliko"
+  ],
+  [
+   "(?<!\\w)isnoreditri(?!\\w)",
+   "isporediti"
+  ],
+  [
+   "(?<!\\w)goaini(?!\\w)",
+   "godini"
+  ],
+  [
+   "(?<!\\w)zakcn(?!\\w)",
+   "zakon"
+  ],
+  [
+   "(?<!\\w)pololiše(?!\\w)",
+   "položiše"
+  ],
+  [
+   "(?<!\\w)ajpečat(?!\\w)",
+   "a pečat"
+  ],
+  [
+   "(?<!\\w)gaVeselo(?!\\w)",
+   "ga veselo"
+  ],
+  [
+   "(?<!\\w)sahramse(?!\\w)",
+   "sahraniše"
+  ],
+  [
+   "(?<!\\w)plobožnim(?!\\w)",
+   "pobožnim"
+  ],
+  [
+   "(?<!\\w)razapeji(?!\\w)",
+   "razapeti"
+  ],
+  [
+   "(?<!\\w)zcve(?!\\w)",
+   "zove"
+  ],
+  [
+   "(?<!\\w)pcsve(?!\\w)",
+   "posve"
+  ],
+  [
+   "(?<!\\w)riapominje(?!\\w)",
+   "napominje"
+  ],
+  [
+   "(?<!\\w)govcri(?!\\w)",
+   "govori"
+  ],
+  [
+   "(?<!\\w)uvjense(?!\\w)",
+   "uvjeriše"
+  ],
+  [
+   "(?<!\\w)milcst(?!\\w)",
+   "milost"
+  ],
+  [
+   "(?<!\\w)grjesmka(?!\\w)",
+   "grješnika"
+  ],
+  [
+   "(?<!\\w)bvijet(?!\\w)",
+   "svijet"
+  ],
+  [
+   "(?<!\\w)navrsise(?!\\w)",
+   "navršiše"
+  ],
+  [
+   "(?<!\\w)slozise(?!\\w)",
+   "složiše"
+  ],
+  [
+   "(?<!\\w)ljepševi(?!\\w)",
+   "ljepše vi"
+  ],
+  [
+   "(?<!\\w)dojvijeka(?!\\w)",
+   "do vijeka"
+  ],
+  [
+   "(?<!\\w)ckrunio(?!\\w)",
+   "okrunio"
+  ],
+  [
+   "(?<!\\w)farisej(?!\\w)",
+   "farizej"
+  ],
+  [
+   "(?<!\\w)Zele(?!\\w)",
+   "žele"
+  ],
+  [
+   "(?<!\\w)Zidovi(?!\\w)",
+   "Židovi"
+  ],
+  [
+   "(?<!\\w)Zidove(?!\\w)",
+   "Židove"
+  ],
+  [
+   "(?<!\\w)Zidov(?!\\w)",
+   "Židov"
+  ],
+  [
+   "(?<!\\w)Zidovima(?!\\w)",
+   "Židovima"
+  ],
+  [
+   "(?<!\\w)nepovjerljivo;kad(?!\\w)",
+   "nepovjerljivo; kad"
+  ],
+  [
+   "(?<!\\w)mofe(?!\\w)",
+   "more"
+  ],
+  [
+   "(?<!\\w)kakcvu(?!\\w)",
+   "kakvu"
+  ],
+  [
+   "(?<!\\w)zabiiještile(?!\\w)",
+   "zabliještile"
+  ],
+  [
+   "(?<!\\w)cimle(?!\\w)",
+   "činile"
+  ],
+  [
+   "(?<!\\w)naučah(?!\\w)",
+   "naučali"
+  ],
+  [
+   "(?<!\\w)po Ito(?!\\w)",
+   "po što"
+  ],
+  [
+   "(?<!\\w)zapamtih(?!\\w)",
+   "zapamtili"
+  ],
+  [
+   "(?<!\\w)ka- 2ivao(?!\\w)",
+   "kazivao"
+  ],
+  [
+   "(?<!\\w)Ni jesu(?!\\w)",
+   "Nijesu"
+  ],
+  [
+   "(?<!\\w)ni jesu(?!\\w)",
+   "nijesu"
+  ],
+  [
+   "(?<!\\w)ne ce(?!\\w)",
+   "ne će"
+  ],
+  [
+   "(?<!\\w)sto cuse(?!\\w)",
+   "što čuše"
+  ],
+  [
+   "(?<!\\w)proda va ju(?!\\w)",
+   "prodavaju"
+  ],
+  [
+   "(?<!\\w)kr al je vstvo(?!\\w)",
+   "kraljevstvo"
+  ],
+  [
+   "(?<!\\w)kr al je vs t vo Izr aels ko(?!\\w)",
+   "kraljevstvo Izraelsko"
+  ],
+  [
+   "(?<!\\w)nikako ve krivice(?!\\w)",
+   "nikakove krivice"
+  ],
+  [
+   "(?<!\\w)krijeso vi(?!\\w)",
+   "krijesovi"
+  ],
+  [
+   "(?<!\\w)Zidovi(?!\\w)",
+   "Židovi"
+  ],
+  [
+   "(?<!\\w)Zidova(?!\\w)",
+   "Židova"
+  ],
+  [
+   "(?<!\\w)teiet(?!\\w)",
+   "teret"
+  ],
+  [
+   "(?<!\\w)pchulio(?!\\w)",
+   "pohulio"
+  ],
+  [
+   "(?<!\\w)yehke(?!\\w)",
+   "velike"
+  ],
+  [
+   "(?<!\\w)an\\?e> kokko(?!\\w)",
+   "koliko"
+  ],
+  [
+   "(?<!\\w)ovajhtjev(?!\\w)",
+   "ovaj htjev"
+  ],
+  [
+   "(?<!\\w)tiielo(?!\\w)",
+   "tijelo"
+  ],
+  [
+   "(?<!\\w)tiielu(?!\\w)",
+   "tijelu"
+  ],
+  [
+   "(?<!\\w)kriza(?!\\w)",
+   "križa"
+  ],
+  [
+   "(?<!\\w)pecat(?!\\w)",
+   "pečat"
+  ],
+  [
+   "(?<!\\w)pruzi(?!\\w)",
+   "pruži"
+  ],
+  [
+   "(?<!\\w)isrečene(?!\\w)",
+   "izrečene"
+  ],
+  [
+   "(?<!\\w)kako se sove(?!\\w)",
+   "kako se zove"
+  ],
+  [
+   "(?<!\\w)Nasarećanin(?!\\w)",
+   "Nazarećanin"
+  ],
+  [
+   "(?<!\\w)odu š ka(?!\\w)",
+   "oduška"
+  ],
+  [
+   "(?<!\\w)on sam i i roditelji(?!\\w)",
+   "on sam ili roditelji"
+  ],
+  [
+   "(?<!\\w)zavri jedili(?!\\w)",
+   "zavrijedili"
+  ],
+  [
+   "(?<!\\w)pređašnim(?!\\w)",
+   "pređašnjim"
+  ],
+  [
+   "(?<!\\w)Zaista, saista(?!\\w)",
+   "Zaista, zaista"
+  ],
+  [
+   "(?<!\\w)va ljubav i dobrota privlačila(?!\\w)",
+   "Ova ljubav i dobrota privlačila"
+  ],
+  [
+   "(?<!\\w)a pređašnjim dvjema(?!\\w)",
+   "Za pređašnjim dvjema"
+  ],
+  [
+   "(?<!\\w)umukoše farizeji, što(?!\\w)",
+   "Umukoše farizeji, što"
+  ],
+  [
+   "(?<!\\w)to se približio židovski blagdan(?!\\w)",
+   "Uto se približio židovski blagdan"
+  ],
+  [
+   "(?<!\\w)h Rekavši(?!\\w)",
+   "Rekavši"
+  ],
+  [
+   "(?<!\\w)pod kraj druge godine svog javnog(?!\\w)",
+   "Pod kraj druge godine svog javnog"
+  ],
+  [
+   "(?<!\\w)živo\\.t(?!\\w)",
+   "život"
+  ],
+  [
+   "\\\\i svakoj(?!\\w)",
+   "u svakoj"
+  ],
+  [
+   "\\\\!a\\.te HJeci(?!\\w)",
+   "Na te riječi"
+  ],
+  [
+   "(?<!\\w)kako \\\\m je(?!\\w)",
+   "kako im je"
+  ],
+  [
+   "(?<!\\w)s\\\\ijeta(?!\\w)",
+   "svijeta"
+  ],
+  [
+   "(?<!\\w)s\\\\oju(?!\\w)",
+   "svoju"
+  ],
+  [
+   "(?<!\\w)0\\\\i se kršćani(?!\\w)",
+   "Ovi se kršćani"
+  ],
+  [
+   "(?<!\\w)jcš nam(?!\\w)",
+   "još nam"
+  ],
+  [
+   "(?<!\\w)i t tjeskobne(?!\\w)",
+   "i tjeskobne"
+  ],
+  [
+   "(?<!\\w)A1 sve(?!\\w)",
+   "Al sve"
+  ],
+  [
+   "(?<!\\w)A1 na jednu(?!\\w)",
+   "Al na jednu"
+  ],
+  [
+   "(?<!\\w)ne mcže(?!\\w)",
+   "ne može"
+  ],
+  [
+   "(?<!\\w)ni -vremenita(?!\\w)",
+   "ni vremenita"
+  ],
+  [
+   "(?<!\\w)pohodi ti Što(?!\\w)",
+   "pohoditi Što"
+  ],
+  [
+   "(?<!\\w)da moji za oprošten je(?!\\w)",
+   "da moli za oproštenje"
+  ],
+  [
+   "(?<!\\w)hvali dalde Isus(?!\\w)",
+   "hvali dakle Isus"
+  ],
+  [
+   "(?<!\\w)Elise ja(?!\\w)",
+   "Eliseja"
+  ],
+  [
+   "(?<!\\w)izvoj štiti(?!\\w)",
+   "izvojštiti"
+  ],
+  [
+   "(?<!\\w)is raste(?!\\w)",
+   "israste"
+  ],
+  [
+   "(?<!\\w)Mojsi ja(?!\\w)",
+   "Mojsija"
+  ],
+  [
+   "(?<!\\w)razoren ja(?!\\w)",
+   "razorenja"
+  ],
+  [
+   "(?<!\\w)grij ešnici(?!\\w)",
+   "griješnici"
+  ],
+  [
+   "(?<!\\w)us krsnu(?!\\w)",
+   "uskrsnu"
+  ],
+  [
+   "(?<!\\w)val jada(?!\\w)",
+   "valjada"
+  ],
+  [
+   "(?<!\\w)trn ja(?!\\w)",
+   "trnja"
+  ],
+  [
+   "(?<!\\w)obdari t(?!\\w)",
+   "obdarit"
+  ],
+  [
+   "(?<!\\w)van ju(?!\\w)",
+   "vanju"
+  ],
+  [
+   "(?<!\\w)pr ivine(?!\\w)",
+   "privine"
+  ],
+  [
+   "(?<!\\w)Spasi teljev(?!\\w)",
+   "Spasiteljev"
+  ],
+  [
+   "(?<!\\w)Samari ju(?!\\w)",
+   "Samariju"
+  ],
+  [
+   "(?<!\\w)zem aljskoj(?!\\w)",
+   "zemaljskoj"
+  ],
+  [
+   "(?<!\\w)Are te(?!\\w)",
+   "Arete"
+  ],
+  [
+   "(?<!\\w)pogibeljni ji(?!\\w)",
+   "pogibeljniji"
+  ],
+  [
+   "(?<!\\w)Naj kraći(?!\\w)",
+   "Najkraći"
+  ],
+  [
+   "(?<!\\w)Samari jka(?!\\w)",
+   "Samarijka"
+  ],
+  [
+   "(?<!\\w)Samari jci(?!\\w)",
+   "Samarijci"
+  ],
+  [
+   "(?<!\\w)Samari jku(?!\\w)",
+   "Samarijku"
+  ],
+  [
+   "(?<!\\w)Samari jke(?!\\w)",
+   "Samarijke"
+  ],
+  [
+   "(?<!\\w)naučan ja(?!\\w)",
+   "naučanja"
+  ],
+  [
+   "(?<!\\w)previ jao(?!\\w)",
+   "previjao"
+  ],
+  [
+   "(?<!\\w)čirov i(?!\\w)",
+   "čirovi"
+  ],
+  [
+   "(?<!\\w)razli čnih(?!\\w)",
+   "različnih"
+  ],
+  [
+   "(?<!\\w)pismoznan ci(?!\\w)",
+   "pismoznanci"
+  ],
+  [
+   "(?<!\\w)Ose ja(?!\\w)",
+   "Oseja"
+  ],
+  [
+   "(?<!\\w)uvjeren ju(?!\\w)",
+   "uvjerenju"
+  ],
+  [
+   "(?<!\\w)šil jatom(?!\\w)",
+   "šiljatom"
+  ],
+  [
+   "(?<!\\w)So čuva(?!\\w)",
+   "Sočuva"
+  ],
+  [
+   "(?<!\\w)pro su(?!\\w)",
+   "prosu"
+  ],
+  [
+   "(?<!\\w)ob uze(?!\\w)",
+   "obuze"
+  ],
+  [
+   "(?<!\\w)nezn abožaca(?!\\w)",
+   "neznabožaca"
+  ],
+  [
+   "(?<!\\w)Idi te(?!\\w)",
+   "Idite"
+  ],
+  [
+   "(?<!\\w)idi te(?!\\w)",
+   "idite"
+  ],
+  [
+   "(?<!\\w)so tonsko(?!\\w)",
+   "sotonsko"
+  ],
+  [
+   "(?<!\\w)doka z(?!\\w)",
+   "dokaz"
+  ],
+  [
+   "(?<!\\w)Alfe ja(?!\\w)",
+   "Alfeja"
+  ],
+  [
+   "(?<!\\w)pro klijala(?!\\w)",
+   "proklijala"
+  ],
+  [
+   "(?<!\\w)odgovor iše(?!\\w)",
+   "odgovoriše"
+  ],
+  [
+   "(?<!\\w)Odlični ji(?!\\w)",
+   "Odličniji"
+  ],
+  [
+   "(?<!\\w)otvor iše(?!\\w)",
+   "otvoriše"
+  ],
+  [
+   "(?<!\\w)vri jedni(?!\\w)",
+   "vrijedni"
+  ],
+  [
+   "(?<!\\w)prestupa ju(?!\\w)",
+   "prestupaju"
+  ],
+  [
+   "(?<!\\w)razumi j(?!\\w)",
+   "razumij"
+  ],
+  [
+   "(?<!\\w)is korjenit(?!\\w)",
+   "iskorjenit"
+  ],
+  [
+   "(?<!\\w)Samari jskih(?!\\w)",
+   "Samarijskih"
+  ],
+  [
+   "(?<!\\w)mjesečn jakom(?!\\w)",
+   "mjesečnjakom"
+  ],
+  [
+   "(?<!\\w)gen ovoj(?!\\w)",
+   "genovoj"
+  ],
+  [
+   "(?<!\\w)gr ešnika(?!\\w)",
+   "grešnika"
+  ],
+  [
+   "(?<!\\w)svije tom(?!\\w)",
+   "svijetom"
+  ],
+  [
+   "(?<!\\w)vid jeli(?!\\w)",
+   "vidjeli"
+  ],
+  [
+   "(?<!\\w)Ni kodemova(?!\\w)",
+   "Nikodemova"
+  ],
+  [
+   "(?<!\\w)izvan jim(?!\\w)",
+   "izvanjim"
+  ],
+  [
+   "(?<!\\w)zagrezl i(?!\\w)",
+   "zagrezli"
+  ],
+  [
+   "(?<!\\w)mogućni ci(?!\\w)",
+   "mogućnici"
+  ],
+  [
+   "(?<!\\w)neznab ošci(?!\\w)",
+   "neznabošci"
+  ],
+  [
+   "(?<!\\w)ovčin jak(?!\\w)",
+   "ovčinjak"
+  ],
+  [
+   "(?<!\\w)koji n(?!\\w)",
+   "kojin"
+  ],
+  [
+   "(?<!\\w)zeml ji(?!\\w)",
+   "zemlji"
+  ],
+  [
+   "(?<!\\w)spase mo(?!\\w)",
+   "spasemo"
+  ],
+  [
+   "(?<!\\w)obi jedili(?!\\w)",
+   "obijedili"
+  ],
+  [
+   "(?<!\\w)objed ili(?!\\w)",
+   "objedili"
+  ],
+  [
+   "(?<!\\w)j arama(?!\\w)",
+   "jarama"
+  ],
+  [
+   "(?<!\\w)poz vu(?!\\w)",
+   "pozvu"
+  ],
+  [
+   "(?<!\\w)time m(?!\\w)",
+   "timem"
+  ],
+  [
+   "(?<!\\w)im adu(?!\\w)",
+   "imadu"
+  ],
+  [
+   "(?<!\\w)Laz ar(?!\\w)",
+   "Lazar"
+  ],
+  [
+   "(?<!\\w)umi riše(?!\\w)",
+   "umiriše"
+  ],
+  [
+   "(?<!\\w)uči ta(?!\\w)",
+   "učita"
+  ],
+  [
+   "(?<!\\w)Upu tiše(?!\\w)",
+   "Uputiše"
+  ],
+  [
+   "(?<!\\w)zaiskat i(?!\\w)",
+   "zaiskati"
+  ],
+  [
+   "(?<!\\w)pohođen ja(?!\\w)",
+   "pohođenja"
+  ],
+  [
+   "(?<!\\w)misi jonari(?!\\w)",
+   "misijonari"
+  ],
+  [
+   "(?<!\\w)naj krajnju(?!\\w)",
+   "najkrajnju"
+  ],
+  [
+   "(?<!\\w)pre tvori(?!\\w)",
+   "pretvori"
+  ],
+  [
+   "(?<!\\w)valni jem(?!\\w)",
+   "valnijem"
+  ],
+  [
+   "(?<!\\w)razli jegati(?!\\w)",
+   "razlijegati"
+  ],
+  [
+   "(?<!\\w)uli jeva(?!\\w)",
+   "ulijeva"
+  ],
+  [
+   "(?<!\\w)muklo j(?!\\w)",
+   "mukloj"
+  ],
+  [
+   "(?<!\\w)zli ma(?!\\w)",
+   "zlima"
+  ],
+  [
+   "(?<!\\w)sara ja(?!\\w)",
+   "saraja"
+  ],
+  [
+   "(?<!\\w)potjera lo(?!\\w)",
+   "potjeralo"
+  ],
+  [
+   "(?<!\\w)grješni ke(?!\\w)",
+   "grješnike"
+  ],
+  [
+   "(?<!\\w)pre zirati(?!\\w)",
+   "prezirati"
+  ],
+  [
+   "(?<!\\w)vratari ci(?!\\w)",
+   "vratarici"
+  ],
+  [
+   "(?<!\\w)star ješine(?!\\w)",
+   "starješine"
+  ],
+  [
+   "(?<!\\w)uže tima(?!\\w)",
+   "užetima"
+  ],
+  [
+   "(?<!\\w)gd jetko(?!\\w)",
+   "gdjetko"
+  ],
+  [
+   "(?<!\\w)nabijan ja(?!\\w)",
+   "nabijanja"
+  ],
+  [
+   "(?<!\\w)raspu kle(?!\\w)",
+   "raspukle"
+  ],
+  [
+   "(?<!\\w)t jela(?!\\w)",
+   "tjela"
+  ],
+  [
+   "(?<!\\w)pre kratko(?!\\w)",
+   "prekratko"
+  ],
+  [
+   "(?<!\\w)ja godi(?!\\w)",
+   "jagodi"
+  ],
+  [
+   "(?<!\\w)doda va(?!\\w)",
+   "dodava"
+  ],
+  [
+   "(?<!\\w)komori ci(?!\\w)",
+   "komorici"
+  ],
+  [
+   "(?<!\\w)odi jele(?!\\w)",
+   "odijele"
+  ],
+  [
+   "(?<!\\w)nat jecahu(?!\\w)",
+   "natjecahu"
+  ],
+  [
+   "(?<!\\w)pre poznali(?!\\w)",
+   "prepoznali"
+  ],
+  [
+   "(?<!\\w)uče nike(?!\\w)",
+   "učenike"
+  ],
+  [
+   "(?<!\\w)znade š(?!\\w)",
+   "znadeš"
+  ],
+  [
+   "(?<!\\w)naučan ju(?!\\w)",
+   "naučanju"
+  ],
+  [
+   "(?<!\\w)zareda ju(?!\\w)",
+   "zaredaju"
+  ],
+  [
+   "(?<!\\w)Njego va(?!\\w)",
+   "Njegova"
+  ],
+  [
+   "(?<!\\w)pomazani kom(?!\\w)",
+   "pomazanikom"
+  ],
+  [
+   "(?<!\\w)srebrni ka(?!\\w)",
+   "srebrnika"
+  ],
+  [
+   "(?<!\\w)Zanema riti(?!\\w)",
+   "Zanemariti"
+  ],
+  [
+   "(?<!\\w)spol ja(?!\\w)",
+   "spolja"
+  ],
+  [
+   "(?<!\\w)Kod te(?!\\w)",
+   "Kodte"
+  ],
+  [
+   "(?<!\\w)Pompe ja(?!\\w)",
+   "Pompeja"
+  ],
+  [
+   "(?<!\\w)pos to(?!\\w)",
+   "posto"
+  ],
+  [
+   "(?<!\\w)ka vši(?!\\w)",
+   "kavši"
+  ],
+  [
+   "(?<!\\w)Zove te(?!\\w)",
+   "Zovete"
+  ],
+  [
+   "(?<!\\w)amo novi(?!\\w)",
+   "amonovi"
+  ],
+  [
+   "(?<=[aeiou]) še(?= |[,.;:!?«]|$)",
+   "še"
+  ],
+  [
+   "(?<!\\w)is(?= [a-zčćžšđ]{3})",
+   "iz"
+  ],
+  [
+   "(?<!\\w)ce(?=[ ,.:;?!«]|$)",
+   "će"
+  ],
+  [
+   "(?<!\\w)sto(?= (?:je|ih|ga|se|su|ce|će|im|Mu|mu|mi|ti|nam|vi|vam|ju|Ga|Ih|Joj|joj|bi|to|ne|da|nijesu|znače|imaju|čuše|treba|dajete|Bog|ima|sam|sad|zna|me|Me|hoće|htjedoše|mogoše|biva|tko|ulovili|pripadaju|mole|vidje|vrijedi|drugi|dulje|apostoli|apostolima|vise|više|stojite)(?![\\w]))",
+   "što"
+  ],
+  [
+   "(?<!\\w)Sto(?= (?:je|ih|ga|se|su|ce|će|im|Mu|mu|mi|ti|nam|vi|vam|ju|Ga|Ih|Joj|joj|bi|to|ne|da|nijesu|znače|imaju|čuše|treba|dajete|Bog|ima|sam|sad|zna|me|Me|hoće|htjedoše|mogoše|biva|tko|ulovili|pripadaju|mole|vidje|vrijedi|drugi|dulje|apostoli|apostolima|vise|više|stojite)(?![\\w]))",
+   "Što"
+  ],
+  [
+   "puta- Što",
+   "puta. Što"
+  ],
+  [
+   "Spoek[\\s\\S]*?retck' P3 56 i2Vozil u",
+   ""
+  ],
+  [
+   "ie zat narod[\\s\\S]*?Uz to je Gali-",
+   "[…] U vrijeme kralja Aleksandra Velikoga doseliše se u Galileju silni krivobošci, što ih je dovabila plodna zemlja, trgovina i obrt."
+  ],
+  [
+   "!elaJ[\\s\\S]*?°jima je Prola\\?lla ™ba",
+   "[…]"
+  ],
+  [
+   "Sredozemno more\\.[\\s\\S]*?ega naroaa",
+   "[…] U Galileji je bilo toliko […] naroda"
+  ],
+  [
+   " Galileja\\. a",
+   " Galileja."
+  ],
+  [
+   "D\\[“žećl[\\s\\S]*?zablh Samanjci,",
+   "[…] Samarijanci,"
+  ],
+  [
+   "Jeruso hmom",
+   "Jerusolimom"
+  ],
+  [
+   "vjere Farizeji",
+   "vjere. Farizeji"
+  ],
+  [
+   "zazorno/sto j Isus",
+   "zazorno, što je Isus"
+  ],
+  [
+   "dielovao",
+   "djelovao"
+  ],
+  [
+   ", jf lU Pokrahne gotovo[\\s\\S]*?Isusovi apostoli",
+   ". […] gotovo svi Isusovi apostoli"
+  ],
+  [
+   "p!m Je suvs st\\.upio",
+   "Čim je Isus stupio"
+  ],
+  [
+   "Tako se \\[ danas",
+   "Tako se i danas"
+  ],
+  [
+   "Židovske zbornice, bogomolje ili sina-[\\s\\S]*?naltadoSe u vriieme",
+   "[…] u vrijeme"
+  ],
+  [
+   "babilonskoga Kad",
+   "babilonskoga. Kad"
+  ],
+  [
+   "nijesu ff-'[\\s\\S]*?Pocilgose",
+   "[…]"
+  ],
+  [
+   "k ijima d Si proroci, da ih pute",
+   "k njima dolazili proroci, da ih upute"
+  ],
+  [
+   "dob™ pa 2 počeše",
+   "doba, pa počeše"
+  ],
+  [
+   "i zakon Mni sijev",
+   "i zakon Mojsijev"
+  ],
+  [
+   "pSe sve ko-' vati",
+   "[…]"
+  ],
+  [
+   "o ne je ino sastajanje[\\s\\S]*?mnoso",
+   "[…]"
+  ],
+  [
+   "sa™",
+   "samo"
+  ],
+  [
+   "Bofu",
+   "Bogu"
+  ],
+  [
+   "Pi\\^i naucali",
+   "Pismo, naučali"
+  ],
+  [
+   "Mesiii Zbornice su[\\s\\S]*?lo,i Su bili vas«“i PO",
+   "Mesiji. […]"
+  ],
+  [
+   "izr U[\\s\\S]*?zakon Mojsijev\\.",
+   "[…]"
+  ],
+  [
+   "zTčLnkTvetoeaP™ p0višen, pod'",
+   "[…]"
+  ],
+  [
+   "bilo nekoliko u azu[\\s\\S]*?5sto za druge članove,",
+   "bilo […]"
+  ],
+  [
+   "°n su leđa[\\s\\S]*?i jciie",
+   "[…] Ženske su bile odijeljene"
+  ],
+  [
+   "ie nadu V1riW>[\\s\\S]*?lešl'",
+   "[…]"
+  ],
+  [
+   "Bolest ,e",
+   "Bolest je"
+  ],
+  [
+   "jV n;\\.™BOr[\\s\\S]*?okazao, kako strpljivo",
+   "?« […]"
+  ],
+  [
+   "IslTLZ[\\s\\S]*? u vodu, kad se uzbiba",
+   "[…]"
+  ],
+  [
+   "‘  kano",
+   ""
+  ],
+  [
+   "Boga\\. Te[\\s\\S]*?a\\. v može Sin da učini",
+   "[…]"
+  ],
+  [
+   "»Zaista, zaista v\\^m[\\s\\S]*?mrtvaci bez z  koji Mu",
+   ""
+  ],
+  [
+   "Iju čut će se[\\s\\S]*?kao preporođeni\\. ",
+   "[…] "
+  ],
+  [
+   "vise ne ulazi ega Sliišaiući",
+   "više ne ulazi u njega. Slušajući"
+  ],
+  [
+   "bez; daha i raširenim Srna",
+   "bez daha i raširenim […]"
+  ],
+  [
+   "te napo on nade predPnogelsusove",
+   "te napokon pade pred noge Isusove"
+  ],
+  [
+   "viši valjao",
+   "više valjao"
+  ],
+  [
+   "i mnog rekoše »",
+   "i mnogi rekoše: »"
+  ],
+  [
+   "za ru fdjSa'k ustane[\\s\\S]*?ci istjerao iz dječak\\.",
+   "za ruku […]"
+  ],
+  [
+   "na nije išlo[\\s\\S]*?ne, upitaše Ga nasamu\\.",
+   "[…] nije išlo u glavu, zašto nijesu oni mogli da izliječe dječaka. Kad se narod razišao, […] upitaše Ga nasamu."
+  ],
+  [
+   "iSsa",
+   "Isusa"
+  ],
+  [
+   "pouzdaš[\\s\\S]*?sus slikovno riječima\\.",
+   "[…]"
+  ],
+  [
+   "Tai čas gdje",
+   "Taj čas, gdje"
+  ],
+  [
+   "da, opet polieti",
+   "da opet podsjeti"
+  ],
+  [
+   " Zato tm",
+   ""
+  ],
+  [
+   ": dobro gvu[\\s\\S]*? za Svoju muku i smrt\\.",
+   ". […]"
+  ],
+  [
+   "\\. Ne Zašto[\\s\\S]*?Isusa, što će trpjeti\\.",
+   ". […]"
+  ],
+  [
+   "što čovjeku[\\s\\S]*?olili Isusa, da lmS  I",
+   ""
+  ],
+  [
+   "sszr",
+   ""
+  ],
+  [
+   "kako b Sin",
+   "kako bi Sin"
+  ],
+  [
+   "kralj n i zemlji  I Petra",
+   "kralj neba i zemlje? I Petra"
+  ],
+  [
+   "živoga, i na slavlS!",
+   "živoga, i na slavlje,"
+  ],
+  [
+   "vjeri 1 a novo pokaže",
+   "vjeri i nanovo pokaže"
+  ],
+  [
+   ", čudom, ko»P mirio porez",
+   ", čudom, kojim je namirio porez"
+  ],
+  [
+   "a drug nijesu vierovali",
+   "a drugi nijesu vjerovali"
+  ],
+  [
+   "bi u još podmetnuli",
+   "bi mu još podmetnuli"
+  ],
+  [
+   "bogosl žje",
+   "bogoslužje"
+  ],
+  [
+   "gospo- Hnvati[\\s\\S]*?Tedfai'put koji vod\\. u",
+   "[…] ne će nikad unići u društvo odabranih u nebu. Jedini put, koji vodi u"
+  ],
+  [
+   "po- £o diie e Dijete",
+   "[…] Dijete"
+  ],
+  [
+   "i -ra zlobu Tako",
+   "ni za zlobu. Tako"
+  ],
+  [
+   "poniS&'dS nesebfeni",
+   "ponizni i nesebični"
+  ],
+  [
+   "pokaza prema svomu",
+   "pokazao prema svomu"
+  ],
+  [
+   "Zakupnike",
+   "zakupnike"
+  ],
+  [
+   "dužan;«",
+   "dužan?«"
+  ],
+  [
+   "koro va\\^p šenice",
+   "kora pšenice"
+  ],
+  [
+   "hekto-\\. ara re\\^e",
+   "hektolitara. I reče"
+  ],
+  [
+   "»U zvcii",
+   "»Uzmi"
+  ],
+  [
+   "su \\.\\^Kupa s njime",
+   "su skupa s njime"
+  ],
+  [
+   "\\?voi orPt r[\\s\\S]*?Martm- ",
+   "[…] "
+  ],
+  [
+   "On će oPP1™\\?[\\s\\S]*?d“ “ “ bi kaal°' kat \\*",
+   "[…]"
+  ],
+  [
+   "uskrsnuti a\\^a£a\\? živa",
+   "[…] živa"
+  ],
+  [
+   "u se tlo",
+   "u selo,"
+  ],
+  [
+   "dođe Manja",
+   "dođe Marija"
+  ],
+  [
+   "da nance",
+   "da nariče"
+  ],
+  [
+   "da i om budu",
+   "da i oni budu"
+  ],
+  [
+   "nočivaiu",
+   "počivaju"
+  ],
+  [
+   "još \\?oče",
+   "još jače"
+  ],
+  [
+   "prijatelji svnlin\\^- To jeo i opet",
+   "prijatelji […] To je i opet"
+  ],
+  [
+   "koje zali i „i Tako",
+   "koje žali i […] Tako"
+  ],
+  [
+   "Suze busove pokazivale[\\s\\S]*?u nježno srce, ali kak",
+   "[…]"
+  ],
+  [
+   "’C VKadIvidferše",
+   "Kad vidješe"
+  ],
+  [
+   "ljubio l«[\\s\\S]*?tvrdokornošću  g židovski",
+   "ljubio!« […] Židovski"
+  ],
+  [
+   "reče Isus kratko i odlucn\\.",
+   "reče Isus kratko i odlučno: […]"
+  ],
+  [
+   "° OdvStf[\\s\\S]*? pa da_se o da «\\*»\\. £\\*",
+   ""
+  ],
+  [
+   "&S «-[\\s\\S]*?voga\\. Držala ie, da Is",
+   ""
+  ],
+  [
+   "SSKSff SuTaza ts\\.\\. dan\\.",
+   ""
+  ],
+  [
+   ", Bari\" zeji",
+   ". Farizeji"
+  ],
+  [
+   "tik ,€ ljU-bar Prema Bo«u",
+   "[…] ljubav prema Bogu"
+  ],
+  [
+   "svesti „a dvije",
+   "svesti na dvije"
+  ],
+  [
+   ", jer prve tri[\\s\\S]*?sldam kaft",
+   ". […]"
+  ],
+  [
+   "stavfmfe[\\s\\S]*?v bio tako jasan liien",
+   "[…]"
+  ],
+  [
+   "I odmcan[\\s\\S]*?mogao ništa primjetit\\?",
+   ""
+  ],
+  [
+   "Uz to\\.se zakonoznanca silno dojmila Isusova “čnost\\.",
+   ""
+  ],
+  [
+   "I namjerni[\\s\\S]*? Preobratiše u Njegove",
+   ""
+  ],
+  [
+   "Krijefim![\\s\\S]*?Upo- ",
+   ""
+  ],
+  [
+   "Bog da nema",
+   "Bog i da nema"
+  ],
+  [
+   "svim fffiL’33 ra“ i svom[\\s\\S]*?v\\)abl bližnjega",
+   "svim […] i svom dušom i svom snagom, i ljubiti bližnjega"
+  ],
+  [
+   "svih k,e[\\s\\S]*? pale B°S“ “ i darova,",
+   "svih […]"
+  ],
+  [
+   "S ov\\.v,[\\s\\S]*?zakonoznanac oopro shvatio\\.",
+   "[…]"
+  ],
+  [
+   "mržnia[\\s\\S]*?OVI IsUSa'",
+   "mržnja […]"
+  ],
+  [
+   "Pokazao P raiJ i",
+   "pokazao […] i"
+  ],
+  [
+   "riječima: 8",
+   "riječima:"
+  ],
+  [
+   "da učim samo",
+   "da učini samo"
+  ],
+  [
+   "prizna da ,e Isus obećam Mesija i Sin Bolji",
+   "prizna, da je Isus obećani Mesija i Sin Božji"
+  ],
+  [
+   "toga  moje",
+   "toga ne može"
+  ],
+  [
+   "\\.\\. 9d toS[\\s\\S]*?tel1' da se s",
+   "Od toga časa nijesu se usudili Židovi više ništa […] da se s"
+  ],
+  [
+   "škakljiva nitania",
+   "škakljiva pitanja […]"
+  ],
+  [
+   "NjSaC[\\s\\S]*?te lažima i klevetama\\.",
+   ""
+  ],
+  [
+   "r\"-N\\]av",
+   "»Na"
+  ],
+  [
+   "štuje fari-[\\s\\S]*?Pokorava- ",
+   "štuje […] "
+  ],
+  [
+   "nemojte raditi\\.« P",
+   "nemojte raditi.«"
+  ],
+  [
+   "I°rt7[\\s\\S]*?propovjednici naviještaju",
+   "[…] naviještaju"
+  ],
+  [
+   "Treba odvojiti",
+   "Treba odvojiti […]"
+  ],
+  [
+   "ZgZT[\\s\\S]*?nieP’ ",
+   "[…] "
+  ],
+  [
+   "toga no\\*ĆL[\\s\\S]*?vjednikove, ",
+   "toga ne će smetati pogrješke propovjednikove, "
+  ],
+  [
+   "nevrijednih[\\s\\S]*?grijeha!   3 ČUV3ti se",
+   "nevrijednih […]"
+  ],
+  [
+   "da-dignem t€Jet> Pomamo",
+   "[…] Primamo"
+  ],
+  [
+   ", Ffn\\?fJ1, ne rade",
+   ". […] ne rade"
+  ],
+  [
+   "gf' da lh ljudi Vide r hvale",
+   "[…] da ih ljudi vide i hvale"
+  ],
+  [
+   "navodi sus",
+   "navodi Isus"
+  ],
+  [
+   "fZTrK-° Sp°r°'i smrti Svojoj'",
+   "[…] smrti Svojoj,"
+  ],
+  [
+   "ne is- od\\^' °Staje samo",
+   "ne istrune, ostaje samo"
+  ],
+  [
+   "rodit će mnogi",
+   "rodit će mnogi […]"
+  ],
+  [
+   "građevine i Ma",
+   "građevine? Ma"
+  ],
+  [
+   "za kasni se",
+   "zakasniše"
+  ],
+  [
+   " 4 1 \\.v",
+   "."
+  ],
+  [
+   "pnpa- Vid ulja! da su što mislile\\. No",
+   "pripraviti ulja, da su što mislile. No"
+  ],
+  [
+   "čeka jug od",
+   "čekajući"
+  ],
+  [
+   "a napokon Poza\\^P jer",
+   "a napokon pozaspaše, jer"
+  ],
+  [
+   "dosaa mladoženja",
+   "došao mladoženja"
+  ],
+  [
+   ", e to svatova",
+   ", eto svatova"
+  ],
+  [
+   "gozbu, °Pa®f ponajprije",
+   "gozbu, opaziše ponajprije"
+  ],
+  [
+   "začuše i pod cikivanje",
+   "začuše i podcikivanje"
+  ],
+  [
+   "nado\\.ij ulja",
+   "nadoliju ulja"
+  ],
+  [
+   "moliti drU«»Dajte",
+   "moliti druge: »Dajte"
+  ],
+  [
+   "podije lile ulie",
+   "podijelile ulje"
+  ],
+  [
+   "prispije mladozenj, te",
+   "prispije mladoženja, te"
+  ],
+  [
+   "ko e su",
+   "koje su"
+  ],
+  [
+   "a tko zao i Anđeli",
+   "a tko zao? Anđeli"
+  ],
+  [
+   "Oca Moga U Bog",
+   "Oca Moga!« Bog"
+  ],
+  [
+   "svet°““ Ivanu",
+   "svetomu Ivanu"
+  ],
+  [
+   "vidješe j u",
+   "vidješe u"
+  ],
+  [
+   "vi\\^e",
+   "više"
+  ],
+  [
+   "jjLJT[\\s\\S]*?Put> da",
+   "[…] da"
+  ],
+  [
+   "za ođ s\\.rca",
+   "iz srca"
+  ],
+  [
+   "kri- Z m Isusovim",
+   "križem Isusovim"
+  ],
+  [
+   "sto se sin na svijetu;'",
+   "što se širi na svijetu."
+  ],
+  [
+   "sustavi ja",
+   "sustavlja"
+  ],
+  [
+   "u vječnost[\\s\\S]*?koristi m°lltVa' P°St i dru«a",
+   "[…] molitva, post i druga"
+  ],
+  [
+   "u\\?kha[\\s\\S]*?mat£re",
+   "[…] matere"
+  ],
+  [
+   "Kak je svako™ ™la utjeha\\. kad",
+   "Kako je svakomu mila utjeha: kad"
+  ],
+  [
+   "moju Presveta",
+   "moju. Presveta"
+  ],
+  [
+   "sa žrttemlta",
+   "sa žrtvenika"
+  ],
+  [
+   "(?<=isa i najbolje sredstvo, )da",
+   "da […]"
+  ],
+  [
+   "\\]Waa\\?m[\\s\\S]*?isProsimo",
+   "[…] isprosimo"
+  ],
+  [
+   "T kćerima: »Ovo",
+   "[…] riječima: »Ovo"
+  ],
+  [
+   "sb‘ ‘ na",
+   "stajati na"
+  ],
+  [
+   "u presvetoj pri- /rl nrZe- Z«rnZU\\*mo s Isus°m-",
+   "u presvetoj pričesti […] s Isusom."
+  ],
+  [
+   "rekao: Tko",
+   "rekao: »Tko"
+  ],
+  [
+   "J3\\?V[\\s\\S]*?mn°g bolju",
+   "[…] dao mnogo bolju"
+  ],
+  [
+   "nije bSflr ZTt °dvSmrt1' a P° bjelu",
+   "nije […] od smrti, a po tijelu"
+  ],
+  [
+   "jie ka se ne pousdaje[\\s\\S]*?P°raoć Božju",
+   "neka se ne pouzdaje toliko u sebe, […] pomoć Božju"
+  ],
+  [
+   "učvrsti t će",
+   "učvrstit će"
+  ],
+  [
+   "svomu stistrati[\\s\\S]*?siedl' sa",
+   "svomu […] sa"
+  ],
+  [
+   "Desni piše govore i",
+   "Desni piše govore […]"
+  ],
+  [
+   "r\\.0\\)1[\\s\\S]*?enomu u prilog; lijevi",
+   "[…] glasove, koji su okrivljenomu u prilog; lijevi […]"
+  ],
+  [
+   "To će reći, prisvaja si",
+   "To će reći, prisvaja si"
+  ],
+  [
+   "S jioba[\\s\\S]*? i h i mfJnju i gnjev\\.",
+   "[…]"
+  ],
+  [
+   "jutro\\. Uglavivši[\\s\\S]*?nili dotJo i ZSŠSodSl\\.",
+   ""
+  ],
+  [
+   "odvedu aatvort[\\s\\S]*?a V  I13\\? neko čuvstvo",
+   ""
+  ],
+  [
+   "Zatvor,[\\s\\S]*?šakam/t,Vređu poštenim",
+   ""
+  ],
+  [
+   "Tijelo Sam svo   sai,a onima, koji Me ćuškahu",
+   "Tijelo Sam svoje […] onima, koji Me ćuškahu"
+  ],
+  [
+   "Ovdje docu",
+   "Ovdje doču"
+  ],
+  [
+   "(?<=ku vraćao im je trideset )srebrni ka",
+   "srebrnika"
+  ],
+  [
+   "puste kusa",
+   "puste Isusa"
+  ],
+  [
+   "prezirno i »Što",
+   "prezirno: »Što"
+  ],
+  [
+   "da će Mu srcu",
+   "da će mu srcu"
+  ],
+  [
+   "zivormja",
+   "životinja"
+  ],
+  [
+   "°ndaOvako",
+   "Ovako"
+  ],
+  [
+   "od ucise Židovi",
+   "odlučiše Židovi"
+  ],
+  [
+   "kralja vašega Židovi",
+   "kralja vašega? Židovi"
+  ],
+  [
+   "bcckanje",
+   "bockanje"
+  ],
+  [
+   "l&ko",
+   "kako"
+  ],
+  [
+   "u istinu\\?1",
+   "u istinu?"
+  ],
+  [
+   "čovjeka k~u se",
+   "čovjeka, koji se"
+  ],
+  [
+   "upr„/o stao",
+   "upravo stao"
+  ],
+  [
+   "Onamo ilo se",
+   "Onamo bilo se"
+  ],
+  [
+   "bio jeiSimon kojega",
+   "bio je i Simon, kojega"
+  ],
+  [
+   "kad buk vatra",
+   "kad bukne vatra"
+  ],
+  [
+   "Poovom P\\[\\|vu sad",
+   "Po ovom […] sad"
+  ],
+  [
+   "A Isus Ga ,e bogato",
+   "A Isus ga je bogato"
+  ],
+  [
+   "obitelj! D\\?a",
+   "obitelj! Dva"
+  ],
+  [
+   "niše sveti",
+   "piše sveti"
+  ],
+  [
+   "poslanici Kanima",
+   "poslanici Rimljanima"
+  ],
+  [
+   "a nije m slutio",
+   "a nije ni slutio"
+  ],
+  [
+   "Gdjegod se ota ili",
+   "Gdjegod se čita ili"
+  ],
+  [
+   "spominje ume",
+   "spominje ime"
+  ],
+  [
+   "usp\\.nj Isus",
+   "uspinje se Isus"
+  ],
+  [
+   "danas< Jier",
+   "danas, jer"
+  ],
+  [
+   "koj je da ne će[\\s\\S]*?sto je pružim",
+   "koji […] ne će ostati dužan ni čaše vode, što je pružimo"
+  ],
+  [
+   "Kako je objem rukama",
+   "Kako je objema rukama"
+  ],
+  [
+   "da otare znob ostad na",
+   "da otare znoj, ostade na"
+  ],
+  [
+   "nevjerojatno« imade",
+   "nevjerojatno, imade"
+  ],
+  [
+   "desne strane u ubosli",
+   "desne strane. Ubo"
+  ],
+  [
+   "jc probo",
+   "je probo"
+  ],
+  [
+   "svi u vjeri še",
+   "svi uvjeriše"
+  ],
+  [
+   "(?<=e, primi se rukom za nj, )za vikne",
+   "zavikne"
+  ],
+  [
+   "jedan I\\?S1-P- 5fr\\.cnik1",
+   "jedan Josip, zaručnik"
+  ],
+  [
+   "svijeta' Zvao se Josip\\. & ’ ' qmrt\\|Vel!ikoj žalosti",
+   "svijeta, zvao se Josip. […] žalosti"
+  ],
+  [
+   "a u nje niti ima",
+   "a ona niti ima"
+  ],
+  [
+   "tijelo b;J<c°V°Ym dia \\?kopa\\. Kad bi tQga",
+   "tijelo […] Kad bi toga"
+  ],
+  [
+   "Zato se baa\\.Sina",
+   "[…] Sina"
+  ],
+  [
+   "rv D°k1I»u \\.\\.ovakve[\\s\\S]*?je vicu",
+   "Dok su ovakve tužne brige ubijale Blaženu Djevicu"
+  ],
+  [
+   "Anmatejskoga",
+   "Arimatejskoga"
+  ],
+  [
+   ", ad3ye[\\s\\S]*?P°«reb- ",
+   ". […] "
+  ],
+  [
+   "n sad se",
+   "I sad se"
+  ],
+  [
+   "one ca\\\\le",
+   "one čavle"
+  ],
+  [
+   "druei",
+   "drugi"
+  ],
+  [
+   "u 0dn»Mnm« se PnP°vijeda",
+   "[…] se pripovijeda"
+  ],
+  [
+   "Sfftl[\\s\\S]*?Jedin°ga",
+   "[…] jedinoga"
+  ],
+  [
+   "naručju pokro- 5'\\?  t'kjedo lice",
+   "naručju […] lice"
+  ],
+  [
+   "isporediti kako",
+   "isporediti, kako"
+  ],
+  [
+   "utješiti\\. Djevice,",
+   "utješiti, Djevice, […]"
+  ],
+  [
+   "Sl°nsvka Žalost",
+   "[…] Žalost"
+  ],
+  [
+   "Plač vrtv Bo2\\^\\.P°tresao ie",
+   "Plač […] potresao je"
+  ],
+  [
+   "navrjese",
+   "navriješe"
+  ],
+  [
+   "kad »paziše",
+   "kad opaziše"
+  ],
+  [
+   "prča tom",
+   "pečatom"
+  ],
+  [
+   "p\\^-ca o velikoga",
+   "pečatom velikoga"
+  ],
+  [
+   "desno\\) strani",
+   "desnoj strani"
+  ],
+  [
+   "pusta mk°ga veselo",
+   "pušta nikoga. […] veselo"
+  ],
+  [
+   "gro i pokažu",
+   "grob i pokažu"
+  ],
+  [
+   "bilo m zadržati",
+   "bilo ni zadržati"
+  ],
+  [
+   "okamemse P°sc-a to",
+   "okameniše. Nešto"
+  ],
+  [
+   "Isu Nazarećanina, kojfje razapet\\.",
+   "Isusa Nazarećanina, koji je razapet.«"
+  ],
+  [
+   "reče:\\.\\. _\\., <",
+   "reče:"
+  ],
+  [
+   "Om treba da se boj\\. koji su Isusa razapeti\\.[\\s\\S]*? nevjernim Židovima\\.«,",
+   "Oni treba da se boje, koji su Isusa razapeli.«"
+  ],
+  [
+   "Kalva- arija Magdalena[\\s\\S]*?S n ma Sr°b Isusov, A",
+   "Kalvariju Marija Magdalena te je razgledala s njima grob Isusov. A"
+  ],
+  [
+   "odoše u Sred",
+   "odoše u grad"
+  ],
+  [
+   "I\\?ne znadoše",
+   "I ne znadoše"
+  ],
+  [
+   "izvuci iz ne- PnllNo tko",
+   "izvući iz neprilike. No tko"
+  ],
+  [
+   "Zato fe trebalo",
+   "Zato je trebalo"
+  ],
+  [
+   "zaspala Rimskim",
+   "zaspala. Rimskim"
+  ],
+  [
+   "j P novac",
+   "je novac"
+  ],
+  [
+   "podmitih nešto u2;nemiri lo je vojnike",
+   "podmitiše […] nešto uznemirilo je vojnike"
+  ],
+  [
+   "Ako bi to dočuo Pilat, om  Naookon urediti[\\s\\S]*?poglavic AkoTom ne potuže",
+   "Ako bi to dočuo Pilat, oni će […] urediti stvar, da vojnicima ništa ne bude. Napokon su vojnici na grobu bili u službi židovskih poglavica. Ako se oni ne potuže"
+  ],
+  [
+   "pitao Pilata Pilat",
+   "pitao Pilata? Pilat"
+  ],
+  [
+   "dozlogrdila p\\? su[\\s\\S]*?šut jelo\\.",
+   "dozlogrdila. […]"
+  ],
+  [
+   "vojnici\\?' Ali straža da je zenaia 1 Apostoli bi se dakle pnšuljah ka",
+   "vojnici? […] Apostoli bi se dakle prišuljali ka"
+  ],
+  [
+   "vojnfk odsmže toga čuo nije'",
+   "vojnik od straže toga čuo nije!"
+  ],
+  [
+   "Isusovo Nije",
+   "Isusovo? Nije"
+  ],
+  [
+   "nose Isusa i Zašto",
+   "nose Isusa? Zašto"
+  ],
+  [
+   "njihov pečati",
+   "njihov pečat?"
+  ],
+  [
+   "mrtav i",
+   "mrtav?"
+  ],
+  [
+   "Isus ,1 Htio da zh,ec\\. rane",
+   "Isus […] htio da zaliječi rane"
+  ],
+  [
+   "nad sm i paQ eselja\\) što isus stoji",
+   "nad smrti i […] što Isus stoji"
+  ],
+  [
+   "(?<=postoli vjerovali svojim )psima",
+   "ušima"
+  ],
+  [
+   "covj teško",
+   "čovjek teško"
+  ],
+  [
+   "Kad je napokon nas[\\s\\S]*?gso’pmvSL Tako",
+   "Kad je napokon […] Tako"
+  ],
+  [
+   "od vcse ,a\\? jerovao",
+   "od veselja vjerovao"
+  ],
+  [
+   "pomrsi\\. da",
+   "pomisli, da"
+  ],
+  [
+   "blažen, u nebu",
+   "blaženi u nebu"
+  ],
+  [
+   "c vječje",
+   "čovječje"
+  ],
+  [
+   "i lo, a",
+   "tijelo, a"
+  ],
+  [
+   "da\\. i pravo",
+   "da ima i pravo"
+  ],
+  [
+   "korak \\?ačao njiho\\\\u",
+   "korak jačao njihovu"
+  ],
+  [
+   "da e doista",
+   "da je doista"
+  ],
+  [
+   "njihov Uc, telT",
+   "njihov Učitelj"
+  ],
+  [
+   "nejnira",
+   "nemira"
+  ],
+  [
+   "radosPu Isus",
+   "radost.« Isus"
+  ],
+  [
+   "to u cm u",
+   "to učinili u"
+  ],
+  [
+   "za vesla se na pucinu, e",
+   "zaveslaše na pučinu, te"
+  ],
+  [
+   "™oradoše",
+   "moradoše"
+  ],
+  [
+   "S pravom su dakle zaslužili, da ih Bog odbaci\\.",
+   "[…]"
+  ],
+  [
+   "Židovi ustrajaše u tvrdokornosti[\\s\\S]*?hram razoren\\.",
+   "[…]"
+  ],
+  [
+   "Rimljani su bili samo[\\s\\S]*? a Jerusolim razorili\\.",
+   "[…]"
+  ],
+  [
+   "Propast Jerusolima bit će[\\s\\S]*?ao između svih naroda\\.",
+   "[…]"
+  ],
+  [
+   ", jer to su bili dani[\\s\\S]*?razapeo Mesiju\\.",
+   ". […]"
+  ],
+  [
+   "To će reći: mi zahtijevamo[\\s\\S]*?, nego i naše potomke\\.",
+   "[…]"
+  ],
+  [
+   "Rijetki su primjeri[\\s\\S]*? nas i na djecu našu\\.«",
+   ""
+  ],
+  [
+   "Nije dugo potrajalo[\\s\\S]*?ti u ruke Boga živoga!",
+   ""
+  ],
+  [
+   "Ali kakogod je strašna[\\s\\S]*?tako je i pravedna\\.",
+   "[…]"
+  ],
+  [
+   "Kad Židovi razapinju Ne krivoga[\\s\\S]*?i Ga osudi še na smrt\\.",
+   "[…]"
+  ],
+  [
+   "Pokraj svih čudesa ustrajali[\\s\\S]*?nevjernika",
+   "[…]"
+  ],
+  [
+   "U tim riječima vidi se[\\s\\S]*?lukavost\\.",
+   "[…]"
+  ],
+  [
+   "Mržnja Židova[\\s\\S]*?ko brzo ostavili živa\\.",
+   "[…]"
+  ],
+  [
+   "Bilo je majka, fef su",
+   "Bilo je majka, koje su"
+  ],
+  [
+   "Zarobljenih dr[\\s\\S]*?rva za križeve",
+   "Zarobljenih […] toliko raspeto na križ, da već nije bilo drva za križeve"
+  ],
+  [
+   "pre rpio",
+   "pretrpio"
+  ],
+  [
+   "I da se om dam ne skrate ne bi",
+   "I da se oni dani ne skrate, ne bi"
+  ],
+  [
+   "dS\\?°dl \\?‘ Jerus,oli,m Je Pao Prije",
+   "[…] Jerusolim je pao prije"
+  ],
+  [
+   "vođa lit",
+   "vođa Tit"
+  ],
+  [
+   "kula sV »Ali",
+   "kula?« »Ali"
+  ],
+  [
+   "(?<= skratit će se dani oni\\.«) Bila",
+   " […]"
+  ],
+  [
+   "\\?Z'-Ja v\\?ija,\\.da",
+   "[…] da"
+  ],
+  [
+   "obra ti se",
+   "obratiše"
+  ],
+  [
+   "Jerusolmp",
+   "Jerusolim"
+  ],
+  [
+   "prodavah su",
+   "prodavali su"
+  ],
+  [
+   "Pnstale",
+   "Pristale"
+  ],
+  [
+   "(?:\\[…\\][ .]*){2,}",
+   "[…] "
+  ]
+ ],
+ "names": [
+  "krivobošci",
+  "krivobošca",
+  "krivobošcima",
+  "krivobošce",
+  "krivoboški",
+  "krivoboškoga",
+  "zakonoznanca",
+  "zakonoznanac",
+  "vrzu",
+  "narijekalice",
+  "narjekalica",
+  "potsjetio",
+  "potsjeti",
+  "potsjetiti",
+  "beskvasan",
+  "usplamte",
+  "izakako",
+  "žrijebom",
+  "kadionom",
+  "raspršala",
+  "zagrezli",
+  "ozvanjaju",
+  "ozvanjale",
+  "šekelja",
+  "dvodram",
+  "dvodrama",
+  "djeverusa",
+  "sjutrašnjega",
+  "misirskoga",
+  "doksat",
+  "doksata",
+  "uprepastiše",
+  "stislo",
+  "jerusalimskom",
+  "cedronskom",
+  "rođaki",
+  "krivobožačke"
+ ]
+}

@@ -1,0 +1,1350 @@
+{
+ "title": "Na pragu vječnosti",
+ "author": "Jedan misionar u Oceaniji",
+ "dates": "",
+ "about": "Pisac nije htio da mu se zna ime; družbenik reda Družbe Marijine",
+ "translator": "dr. Ivan Dujmušić",
+ "edition": "Sarajevo, Hrvatska tiskara, 1927.",
+ "written": "",
+ "shelf": "sermons",
+ "order": 30,
+ "ia": "na_pragu_vjecnosti_1927-ivan_dujmusic",
+ "evidence": "Na Pragu Vječnosti. Razmišljanja, Primjeri i Molitve. Talijanski napisao Jedan Misionar u Oceaniji. Hrvatski priredio i izdao Dr. Ivan Dujmušić. Sarajevo 1927. Hrvatska Tiskara d. d. IMPRIMATUR. Sarajevi 19. Martii 1927. Joannes Archiepiscopus.",
+ "rights": "Prevoditelj Ivan Dujmušić, svećenik vrhbosanske nadbiskupije, umro 1937. (vrhbosanska-nadbiskupija.org, In memoriam). Pisac nepotpisan. Tiskano 1927.",
+ "start": "^PRVI DIO",
+ "stop": "^SADRŽAJ",
+ "cuts": [
+  [
+   "^Litanije o Presvetom",
+   "^Molitva Isusu u"
+  ],
+  [
+   "^OČITOVANJE PISCA",
+   "^DRUGI DIO"
+  ],
+  [
+   "^— Koji su upisani",
+   "^SV\\. PRIČEST ZA"
+  ],
+  [
+   "^Litanije Lauretan",
+   "^Molitva za umiru"
+  ],
+  [
+   "^Litanije o avetom",
+   "^Prcmili Patrij"
+  ],
+  [
+   "^II\\. Molitve nad umir",
+   "^JUTARNJE MOLITVE"
+  ],
+  [
+   "^Sad« si ispitaj",
+   "^Pokajanje i odluka"
+  ],
+  [
+   "^LITANIJE SV\\. JOSIPU ZA",
+   "^MOLITVA SV\\. JOSIPU ZA"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^(PRVI|DRUGI) DIO"
+  ],
+  [
+   2,
+   "^POGLAVLJE [A-ZČĆŠŽ]{4}"
+  ],
+  [
+   3,
+   "^Primjer[.,]$"
+  ],
+  [
+   2,
+   "^(?:MOLITVE POD SV\\. MISOM|SV\\. PRIČEST ZA|PRESV\\. SRCU|PRECISTOJ DJEVICI|SV\\. JOSIPU\\.|JUTARNJE MOLITVE|RAZMIŠLJANJE O SMRTI|ISPOVJEDNE MOLITVE|PRIĆESNE MOLITVE|MOLITVA BL\\. GOSPI|LITANIJE SV\\. JOSIPU ZA|MOLITVA SV\\. JOSIPU ZA|MOLITVE$|OPORUKA DUHOVNA|VEČERNJA MOLITVA|Druga molitva B|Molitva prije sv\\. Krunice)"
+  ],
+  [
+   3,
+   "^(?:Na (početak Mise|Opću|Kyrie|Molitve i|Evanđelje|Prikazanje|Pranje|Molite|Svet|Spomen|Podizanje|Oče naš|Jaganjče)|Iza (Pretvorbe|Pričesti)|Pred Pričest|Priprav[an]|Zahvala\\.|Pokajanje i odluka|Poslije ispovjedi|Probudi ).{0,14}$"
+  ]
+ ],
+ "number": [],
+ "titled": "p",
+ "run": "^(?:Čudoviti ribolov-|čudoviti ribolov|Pijo X\\. i Ben.{0,60}135|Sv\\. Ivan Franjo R[cg]\\S*.? D\\. I\\.)$|^\\d* ?(Poglavlje|Molitve . pobožno|D.{1,3}sretn. umremo).{0,30}$|^(?:184\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|188\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|198\\ Poglavlje\\ Dvadeset\\ I\\ šesto|206\\ Poglavlje\\ Dvadeset\\ i\\ Sedmo|214\\ Poglavlje\\ Dvadeset\\ i\\ Osmo|240\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|242\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|244\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|246\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|248\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|250\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|252\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|254\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|256\\ Molitve\\ 1\\ pobožnosti\\ za\\ umiruće|258\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|260\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|262\\ Molitve\\ 1\\ pobožno\\*ti\\ za\\ umiruće|264\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|266\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|268\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|Avcllino\\ \\(f\\ 1609\\.\\)\\ 205|BI\\.\\ Josip\\ B\\.\\ Cottolengo|BI\\.\\ Josip\\ Cafasso|BI\\.\\ Josip\\ Cafasso\\ —\\ Žrtva\\ sv\\.\\ Mise\\ 119|BI\\.\\ Petar\\ Chancl|BI\\.\\ Petar\\ Chanel|BL\\ Josip\\ B\\.\\ Cottolengo|Budite\\ pripravili|Budite\\ pripravni|Cafasso\\ \\(t\\ 1860\\.\\)\\.\\ 112|Champagnat\\ \\(f\\ 1840\\.\\)\\ \\.\\.\\.\\.\\ 228|Colin\\ \\(f\\ 1875\\.\\)\\ 220|Cottolengo\\ \\(f\\ 1842\\.\\)\\ \\.\\.\\.\\.\\ 83|Da\\ sretna\\ umremo|Da\\ sretno\\ umremo|Da\\ sretnu\\ umremo|Da\\.\\ sretno\\ umremo|Don\\ Andrija\\ Beltrami|Don\\ Ivan\\ Bosco|Don\\ Luigi\\ G\\ u\\*nella|Druga\\ molitva\\ Hl\\.\\ Gospi\\.306|Duhovna\\ oporuka\\.315|Dva\\ obraćenja|Dvije\\ bitke\\ i\\ dvije\\ pobjede|Dvije\\ bitke\\ i\\ dvije\\ pobjede\\ \\.\\ \\.\\ 61|D«\\ sretno\\ umremo|Fr\\.\\ Regis\\ \\(\\+\\ 1680\\.\\)\\.\\ 75|Genima\\ Galgani|Guanella\\ \\(t\\ 1915\\.\\)\\.\\ 9|Ima\\ pakao|Ispovjedne\\ molitve|Ispovjedne\\ molitve\\ \\.289|Ivan\\ Klaudio\\ Colin|Ivan\\ Vianney\\ \\(f\\ 1859\\.\\)\\ \\.\\.\\.\\ 198|Jutarnja\\ molitva|Jutarnja\\ molitva\\ \\.278|Ka\\ d\\ je\\ blizu\\ izdahnućc\\.272|Kada\\ se\\ odijeli\\ duša\\ od\\ tijela\\.276|Kako\\ ćeš\\ pomoći\\ umirućima|Ključ\\ raja|Kratka\\ molitva\\ za\\ umiruće\\ \\.\\.\\.\\.\\ 257|Krunica|Ksav\\.\\ \\(f\\ 1552\\.\\)\\ 39|Laki\\ načini\\ zadovoljštine|Litanije\\ Lauretanske\\ B\\.\\ D\\.\\ M\\.\\ \\.\\ \\.\\ \\.\\ 258|Litanije\\ o\\ Presv\\.\\ Srcu\\ Isusovu\\ \\.\\ \\.\\ \\.\\ 253|Litanije\\ o\\ sv\\.\\ Josipu\\ \\.\\.\\.\\.\\.\\.\\.\\.\\ 264|Litanije\\ sv\\.\\ Josipu|Loj\\.\\ \\(\\+\\ 1556\\.\\)\\.\\ 31|Marcclin\\ Champagnat|Marcelin\\ Champagnat|Milosrđe\\ Božje|Molenje\\ Casoslova|Molenje\\ časoslova|Molitva\\ BI\\.\\ Gospi|Molitva\\ Isusu\\ u\\ Presv\\.\\ Sakramentu\\ 255|Molitva\\ sv\\.\\ Josipu|Molitva\\ za\\ umiruće\\.262|Molitve\\ BI\\.\\ Djevici\\ Mariji|Molitve\\ nad\\ umirućim|Molitve\\ pod\\ sv\\.\\ Misom|Molitve\\ pod\\ sv\\.\\ Misom\\.239|Molitve\\ sv\\.\\ Josipu|Mons\\.\\ de\\ Sćgur|Nad\\*\\ u\\ pomoć\\ Marijinu|Nada\\ u\\ pomoć\\ Marijinu\\ —\\ Krunica\\ 167|Najpreča\\ stvar|Ne\\ treba\\ zdvajati|Niša\\ svrha|O\\.\\ Damjan\\ De\\ Veuster|Oporuka\\ duhovna|Otkupljenje|Očitovanje\\ pisca\\ \\.236|Pijo\\ X\\.\\ i\\ Bcncdikt\\ XV\\.\\ —\\ Sv\\.\\ Pričest\\ 135|Pijo\\ X\\.\\ i\\ Benedikt\\ XV\\.\\ \\.\\ \\.\\ \\.\\ 127|Pobožno\\ Društvo\\ Smrti\\ sv\\.\\ Josipa\\ 15|Pobožno\\ slušanje\\ sv\\.\\ Mise|Poglavlje\\ Deseto|Poglavlje\\ Devetnaesto|Poglavlje\\ Deveto|Poglavlje\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Deveto|Poglavlje\\ Dvadeset\\ i\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Osmo|Poglavlje\\ Dvadeset\\ i\\ Peto|Poglavlje\\ Dvadeset\\ i\\ Prvo|Poglavlje\\ Dvadeset\\ i\\ Seato|Poglavlje\\ Dvadeset\\ i\\ Sedmo|Poglavlje\\ Dvadeset\\ i\\ Treće|Poglavlje\\ Dvadeset\\ i\\ Četvrto|Poglavlje\\ Dvadeset\\ i\\ Šesto|Poglavlje\\ Dvadeseto|Poglavlje\\ Dvanaesto|Poglavlje\\ Jedanaesto|Poglavlje\\ Osamnaesto|Poglavlje\\ Osmo|Poglavlje\\ Petnaesto|Poglavlje\\ Peto|Poglavlje\\ Prvo|Poglavlje\\ Sedamnaesto|Poglavlje\\ Sedmo|Poglavlje\\ Treće|Poglavlje\\ Triaaesto|Poglavlje\\ Trideseto|Poglavlje\\ Trinaesto|Poglavlje\\ Četrnaesto|Poglavlje\\ Četvrto|Poglavlje\\ četrnaesto|Poglavlje\\ četvrto|Poglavlje\\ Šesnaesto|Poglavlje\\ Šesto|Poglavlje\\ šesnaesto|Povratak\\ izgubljenog\\ sina|Poziv\\ anđela|Poziv\\ anđela\\ —\\ Molenje\\ Časoslova\\ 143|Prcsv\\.\\ Srcu\\ Isusovu|Predgovor\\ \\.\\ 5|Preporuka\\ duie|Preporuka\\ duše|Preporuka\\ duše\\.\\ Litanije\\.270|Presv\\.\\ Srcu\\ Isusovu|Presveto\\ Srce|Prečistoj\\ Djevici\\ Mariji|Prićesnc\\ molitve|Prićesne\\ molitve|Pričesnc\\ molitve|Pričesne\\ molitve|Pričesne\\ molitve\\ \\.295|Putovi\\ Providnosti|Razmišljanje\\ o\\ smrti|Razmišljanje\\ o\\ smrti\\.282|Sadržaj|Slavlje\\ amrti|Sotona\\ i\\ njegovi\\ pomogači|Spašeni\\ u\\ zadnji\\ čas|St\\.\\ Ignacij\\ Lojolskl|St\\.\\ Karlo\\ BoromeJ|Strjelovitc\\ molitve\\ \\.252|Strjelovitc\\ molitvice|Strjelovite\\ molitvice|Sv\\.\\ Alfonzo\\ M\\.\\ Ligori|Sv\\.\\ Alfonzo\\ M\\.\\ Ligorl|Sv\\.\\ Andrija\\ Avcllino|Sv\\.\\ Andrija\\ Avellino|Sv\\.\\ Ivan\\ Viannev\\ —\\ U\\ naš\\ čas\\ 205|Sv\\.\\ Ivan\\ Vianney|Sv\\.\\ Karlo\\ Boromcj|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina\\ 137|Sv\\.\\ Pričest\\ za\\ umiruće|Sv\\.\\ Pričest\\ za\\ umiruće\\.248|Sv\\.\\ fgnaclj\\ Lojolaki|Sveopće\\ apoštolstvo|Sveta\\ Terezi\\ ja|Sveta\\ Terezija|Sćgur\\ \\(f\\ 1881\\.\\)\\.213|Tajna\\ milosti|Tri\\ molitve\\ Zaštitniku\\ umirućih\\ \\.\\ \\.\\ 266|U\\ naš\\ čas|Uzdasi\\ najposljcdnji\\.275|Vapaj\\ sa\\ smrtne\\ postelje|Veleban\\ naum|Veleban\\ naum\\ —\\ Pobožno\\ slušanje\\ sv\\.\\ Mise\\ 127|Večernja\\ molitva|Večernja\\ molitva\\.319|Vječna\\ nagrada|Vječnost\\ muka|Vježbanje\\ u\\ savršenosti|Vrata\\ nebeska|Vrijednost\\ duše|XXII\\.\\ Krunica\\ —\\ Tajna\\ milosti\\ \\.\\ \\.\\ \\.\\ 167|ZaStitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 177|Zakon\\ zadovoljštine|Zaštitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 175|Đavao\\ kod\\ smrtne\\ postelje|Žrtva\\ sv\\.\\ Mise|Žrtve\\ grijeha)$",
+ "alike": true,
+ "untitled": "^(?!POGL|Primjer|PRESV|DRUGI|PRVI|SV\\. PRI|SV\\. J)",
+ "text": [
+  [
+   "\\n+(?:(?:(?:184\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|188\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|198\\ Poglavlje\\ Dvadeset\\ I\\ šesto|206\\ Poglavlje\\ Dvadeset\\ i\\ Sedmo|214\\ Poglavlje\\ Dvadeset\\ i\\ Osmo|240\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|242\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|244\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|246\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|248\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|250\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|252\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|254\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|256\\ Molitve\\ 1\\ pobožnosti\\ za\\ umiruće|258\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|260\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|262\\ Molitve\\ 1\\ pobožno\\*ti\\ za\\ umiruće|264\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|266\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|268\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|Avcllino\\ \\(f\\ 1609\\.\\)\\ 205|BI\\.\\ Josip\\ B\\.\\ Cottolengo|BI\\.\\ Josip\\ Cafasso|BI\\.\\ Josip\\ Cafasso\\ —\\ Žrtva\\ sv\\.\\ Mise\\ 119|BI\\.\\ Petar\\ Chancl|BI\\.\\ Petar\\ Chanel|BL\\ Josip\\ B\\.\\ Cottolengo|Budite\\ pripravili|Budite\\ pripravni|Cafasso\\ \\(t\\ 1860\\.\\)\\.\\ 112|Champagnat\\ \\(f\\ 1840\\.\\)\\ \\.\\.\\.\\.\\ 228|Colin\\ \\(f\\ 1875\\.\\)\\ 220|Cottolengo\\ \\(f\\ 1842\\.\\)\\ \\.\\.\\.\\.\\ 83|Da\\ sretna\\ umremo|Da\\ sretno\\ umremo|Da\\ sretnu\\ umremo|Da\\.\\ sretno\\ umremo|Don\\ Andrija\\ Beltrami|Don\\ Ivan\\ Bosco|Don\\ Luigi\\ G\\ u\\*nella|Druga\\ molitva\\ Hl\\.\\ Gospi\\.306|Duhovna\\ oporuka\\.315|Dva\\ obraćenja|Dvije\\ bitke\\ i\\ dvije\\ pobjede|Dvije\\ bitke\\ i\\ dvije\\ pobjede\\ \\.\\ \\.\\ 61|D«\\ sretno\\ umremo|Fr\\.\\ Regis\\ \\(\\+\\ 1680\\.\\)\\.\\ 75|Genima\\ Galgani|Guanella\\ \\(t\\ 1915\\.\\)\\.\\ 9|Ima\\ pakao|Ispovjedne\\ molitve|Ispovjedne\\ molitve\\ \\.289|Ivan\\ Klaudio\\ Colin|Ivan\\ Vianney\\ \\(f\\ 1859\\.\\)\\ \\.\\.\\.\\ 198|Jutarnja\\ molitva|Jutarnja\\ molitva\\ \\.278|Ka\\ d\\ je\\ blizu\\ izdahnućc\\.272|Kada\\ se\\ odijeli\\ duša\\ od\\ tijela\\.276|Kako\\ ćeš\\ pomoći\\ umirućima|Ključ\\ raja|Kratka\\ molitva\\ za\\ umiruće\\ \\.\\.\\.\\.\\ 257|Krunica|Ksav\\.\\ \\(f\\ 1552\\.\\)\\ 39|Laki\\ načini\\ zadovoljštine|Litanije\\ Lauretanske\\ B\\.\\ D\\.\\ M\\.\\ \\.\\ \\.\\ \\.\\ 258|Litanije\\ o\\ Presv\\.\\ Srcu\\ Isusovu\\ \\.\\ \\.\\ \\.\\ 253|Litanije\\ o\\ sv\\.\\ Josipu\\ \\.\\.\\.\\.\\.\\.\\.\\.\\ 264|Litanije\\ sv\\.\\ Josipu|Loj\\.\\ \\(\\+\\ 1556\\.\\)\\.\\ 31|Marcclin\\ Champagnat|Marcelin\\ Champagnat|Milosrđe\\ Božje|Molenje\\ Casoslova|Molenje\\ časoslova|Molitva\\ BI\\.\\ Gospi|Molitva\\ Isusu\\ u\\ Presv\\.\\ Sakramentu\\ 255|Molitva\\ sv\\.\\ Josipu|Molitva\\ za\\ umiruće\\.262|Molitve\\ BI\\.\\ Djevici\\ Mariji|Molitve\\ nad\\ umirućim|Molitve\\ pod\\ sv\\.\\ Misom|Molitve\\ pod\\ sv\\.\\ Misom\\.239|Molitve\\ sv\\.\\ Josipu|Mons\\.\\ de\\ Sćgur|Nad\\*\\ u\\ pomoć\\ Marijinu|Nada\\ u\\ pomoć\\ Marijinu\\ —\\ Krunica\\ 167|Najpreča\\ stvar|Ne\\ treba\\ zdvajati|Niša\\ svrha|O\\.\\ Damjan\\ De\\ Veuster|Oporuka\\ duhovna|Otkupljenje|Očitovanje\\ pisca\\ \\.236|Pijo\\ X\\.\\ i\\ Bcncdikt\\ XV\\.\\ —\\ Sv\\.\\ Pričest\\ 135|Pijo\\ X\\.\\ i\\ Benedikt\\ XV\\.\\ \\.\\ \\.\\ \\.\\ 127|Pobožno\\ Društvo\\ Smrti\\ sv\\.\\ Josipa\\ 15|Pobožno\\ slušanje\\ sv\\.\\ Mise|Poglavlje\\ Deseto|Poglavlje\\ Devetnaesto|Poglavlje\\ Deveto|Poglavlje\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Deveto|Poglavlje\\ Dvadeset\\ i\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Osmo|Poglavlje\\ Dvadeset\\ i\\ Peto|Poglavlje\\ Dvadeset\\ i\\ Prvo|Poglavlje\\ Dvadeset\\ i\\ Seato|Poglavlje\\ Dvadeset\\ i\\ Sedmo|Poglavlje\\ Dvadeset\\ i\\ Treće|Poglavlje\\ Dvadeset\\ i\\ Četvrto|Poglavlje\\ Dvadeset\\ i\\ Šesto|Poglavlje\\ Dvadeseto|Poglavlje\\ Dvanaesto|Poglavlje\\ Jedanaesto|Poglavlje\\ Osamnaesto|Poglavlje\\ Osmo|Poglavlje\\ Petnaesto|Poglavlje\\ Peto|Poglavlje\\ Prvo|Poglavlje\\ Sedamnaesto|Poglavlje\\ Sedmo|Poglavlje\\ Treće|Poglavlje\\ Triaaesto|Poglavlje\\ Trideseto|Poglavlje\\ Trinaesto|Poglavlje\\ Četrnaesto|Poglavlje\\ Četvrto|Poglavlje\\ četrnaesto|Poglavlje\\ četvrto|Poglavlje\\ Šesnaesto|Poglavlje\\ Šesto|Poglavlje\\ šesnaesto|Povratak\\ izgubljenog\\ sina|Poziv\\ anđela|Poziv\\ anđela\\ —\\ Molenje\\ Časoslova\\ 143|Prcsv\\.\\ Srcu\\ Isusovu|Predgovor\\ \\.\\ 5|Preporuka\\ duie|Preporuka\\ duše|Preporuka\\ duše\\.\\ Litanije\\.270|Presv\\.\\ Srcu\\ Isusovu|Presveto\\ Srce|Prečistoj\\ Djevici\\ Mariji|Prićesnc\\ molitve|Prićesne\\ molitve|Pričesnc\\ molitve|Pričesne\\ molitve|Pričesne\\ molitve\\ \\.295|Putovi\\ Providnosti|Razmišljanje\\ o\\ smrti|Razmišljanje\\ o\\ smrti\\.282|Sadržaj|Slavlje\\ amrti|Sotona\\ i\\ njegovi\\ pomogači|Spašeni\\ u\\ zadnji\\ čas|St\\.\\ Ignacij\\ Lojolskl|St\\.\\ Karlo\\ BoromeJ|Strjelovitc\\ molitve\\ \\.252|Strjelovitc\\ molitvice|Strjelovite\\ molitvice|Sv\\.\\ Alfonzo\\ M\\.\\ Ligori|Sv\\.\\ Alfonzo\\ M\\.\\ Ligorl|Sv\\.\\ Andrija\\ Avcllino|Sv\\.\\ Andrija\\ Avellino|Sv\\.\\ Ivan\\ Viannev\\ —\\ U\\ naš\\ čas\\ 205|Sv\\.\\ Ivan\\ Vianney|Sv\\.\\ Karlo\\ Boromcj|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina\\ 137|Sv\\.\\ Pričest\\ za\\ umiruće|Sv\\.\\ Pričest\\ za\\ umiruće\\.248|Sv\\.\\ fgnaclj\\ Lojolaki|Sveopće\\ apoštolstvo|Sveta\\ Terezi\\ ja|Sveta\\ Terezija|Sćgur\\ \\(f\\ 1881\\.\\)\\.213|Tajna\\ milosti|Tri\\ molitve\\ Zaštitniku\\ umirućih\\ \\.\\ \\.\\ 266|U\\ naš\\ čas|Uzdasi\\ najposljcdnji\\.275|Vapaj\\ sa\\ smrtne\\ postelje|Veleban\\ naum|Veleban\\ naum\\ —\\ Pobožno\\ slušanje\\ sv\\.\\ Mise\\ 127|Večernja\\ molitva|Večernja\\ molitva\\.319|Vječna\\ nagrada|Vječnost\\ muka|Vježbanje\\ u\\ savršenosti|Vrata\\ nebeska|Vrijednost\\ duše|XXII\\.\\ Krunica\\ —\\ Tajna\\ milosti\\ \\.\\ \\.\\ \\.\\ 167|ZaStitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 177|Zakon\\ zadovoljštine|Zaštitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 175|Đavao\\ kod\\ smrtne\\ postelje|Žrtva\\ sv\\.\\ Mise|Žrtve\\ grijeha)|Čudoviti ribolov-|čudoviti ribolov|Pijo X\\. i Ben.{0,60}135|Sv\\. Ivan Franjo R[cg]\\S*.? D\\. I\\.|\\d* ?(?:Poglavlje|Molitve . pobožno|D.{1,3}sretn. umremo).{0,30})|\\W{0,3}\\d{1,3}\\W{0,3})(?:\\n+(?:(?:(?:184\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|188\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|198\\ Poglavlje\\ Dvadeset\\ I\\ šesto|206\\ Poglavlje\\ Dvadeset\\ i\\ Sedmo|214\\ Poglavlje\\ Dvadeset\\ i\\ Osmo|240\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|242\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|244\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|246\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|248\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|250\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|252\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|254\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|256\\ Molitve\\ 1\\ pobožnosti\\ za\\ umiruće|258\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|260\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|262\\ Molitve\\ 1\\ pobožno\\*ti\\ za\\ umiruće|264\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|266\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|268\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|Avcllino\\ \\(f\\ 1609\\.\\)\\ 205|BI\\.\\ Josip\\ B\\.\\ Cottolengo|BI\\.\\ Josip\\ Cafasso|BI\\.\\ Josip\\ Cafasso\\ —\\ Žrtva\\ sv\\.\\ Mise\\ 119|BI\\.\\ Petar\\ Chancl|BI\\.\\ Petar\\ Chanel|BL\\ Josip\\ B\\.\\ Cottolengo|Budite\\ pripravili|Budite\\ pripravni|Cafasso\\ \\(t\\ 1860\\.\\)\\.\\ 112|Champagnat\\ \\(f\\ 1840\\.\\)\\ \\.\\.\\.\\.\\ 228|Colin\\ \\(f\\ 1875\\.\\)\\ 220|Cottolengo\\ \\(f\\ 1842\\.\\)\\ \\.\\.\\.\\.\\ 83|Da\\ sretna\\ umremo|Da\\ sretno\\ umremo|Da\\ sretnu\\ umremo|Da\\.\\ sretno\\ umremo|Don\\ Andrija\\ Beltrami|Don\\ Ivan\\ Bosco|Don\\ Luigi\\ G\\ u\\*nella|Druga\\ molitva\\ Hl\\.\\ Gospi\\.306|Duhovna\\ oporuka\\.315|Dva\\ obraćenja|Dvije\\ bitke\\ i\\ dvije\\ pobjede|Dvije\\ bitke\\ i\\ dvije\\ pobjede\\ \\.\\ \\.\\ 61|D«\\ sretno\\ umremo|Fr\\.\\ Regis\\ \\(\\+\\ 1680\\.\\)\\.\\ 75|Genima\\ Galgani|Guanella\\ \\(t\\ 1915\\.\\)\\.\\ 9|Ima\\ pakao|Ispovjedne\\ molitve|Ispovjedne\\ molitve\\ \\.289|Ivan\\ Klaudio\\ Colin|Ivan\\ Vianney\\ \\(f\\ 1859\\.\\)\\ \\.\\.\\.\\ 198|Jutarnja\\ molitva|Jutarnja\\ molitva\\ \\.278|Ka\\ d\\ je\\ blizu\\ izdahnućc\\.272|Kada\\ se\\ odijeli\\ duša\\ od\\ tijela\\.276|Kako\\ ćeš\\ pomoći\\ umirućima|Ključ\\ raja|Kratka\\ molitva\\ za\\ umiruće\\ \\.\\.\\.\\.\\ 257|Krunica|Ksav\\.\\ \\(f\\ 1552\\.\\)\\ 39|Laki\\ načini\\ zadovoljštine|Litanije\\ Lauretanske\\ B\\.\\ D\\.\\ M\\.\\ \\.\\ \\.\\ \\.\\ 258|Litanije\\ o\\ Presv\\.\\ Srcu\\ Isusovu\\ \\.\\ \\.\\ \\.\\ 253|Litanije\\ o\\ sv\\.\\ Josipu\\ \\.\\.\\.\\.\\.\\.\\.\\.\\ 264|Litanije\\ sv\\.\\ Josipu|Loj\\.\\ \\(\\+\\ 1556\\.\\)\\.\\ 31|Marcclin\\ Champagnat|Marcelin\\ Champagnat|Milosrđe\\ Božje|Molenje\\ Casoslova|Molenje\\ časoslova|Molitva\\ BI\\.\\ Gospi|Molitva\\ Isusu\\ u\\ Presv\\.\\ Sakramentu\\ 255|Molitva\\ sv\\.\\ Josipu|Molitva\\ za\\ umiruće\\.262|Molitve\\ BI\\.\\ Djevici\\ Mariji|Molitve\\ nad\\ umirućim|Molitve\\ pod\\ sv\\.\\ Misom|Molitve\\ pod\\ sv\\.\\ Misom\\.239|Molitve\\ sv\\.\\ Josipu|Mons\\.\\ de\\ Sćgur|Nad\\*\\ u\\ pomoć\\ Marijinu|Nada\\ u\\ pomoć\\ Marijinu\\ —\\ Krunica\\ 167|Najpreča\\ stvar|Ne\\ treba\\ zdvajati|Niša\\ svrha|O\\.\\ Damjan\\ De\\ Veuster|Oporuka\\ duhovna|Otkupljenje|Očitovanje\\ pisca\\ \\.236|Pijo\\ X\\.\\ i\\ Bcncdikt\\ XV\\.\\ —\\ Sv\\.\\ Pričest\\ 135|Pijo\\ X\\.\\ i\\ Benedikt\\ XV\\.\\ \\.\\ \\.\\ \\.\\ 127|Pobožno\\ Društvo\\ Smrti\\ sv\\.\\ Josipa\\ 15|Pobožno\\ slušanje\\ sv\\.\\ Mise|Poglavlje\\ Deseto|Poglavlje\\ Devetnaesto|Poglavlje\\ Deveto|Poglavlje\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Deveto|Poglavlje\\ Dvadeset\\ i\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Osmo|Poglavlje\\ Dvadeset\\ i\\ Peto|Poglavlje\\ Dvadeset\\ i\\ Prvo|Poglavlje\\ Dvadeset\\ i\\ Seato|Poglavlje\\ Dvadeset\\ i\\ Sedmo|Poglavlje\\ Dvadeset\\ i\\ Treće|Poglavlje\\ Dvadeset\\ i\\ Četvrto|Poglavlje\\ Dvadeset\\ i\\ Šesto|Poglavlje\\ Dvadeseto|Poglavlje\\ Dvanaesto|Poglavlje\\ Jedanaesto|Poglavlje\\ Osamnaesto|Poglavlje\\ Osmo|Poglavlje\\ Petnaesto|Poglavlje\\ Peto|Poglavlje\\ Prvo|Poglavlje\\ Sedamnaesto|Poglavlje\\ Sedmo|Poglavlje\\ Treće|Poglavlje\\ Triaaesto|Poglavlje\\ Trideseto|Poglavlje\\ Trinaesto|Poglavlje\\ Četrnaesto|Poglavlje\\ Četvrto|Poglavlje\\ četrnaesto|Poglavlje\\ četvrto|Poglavlje\\ Šesnaesto|Poglavlje\\ Šesto|Poglavlje\\ šesnaesto|Povratak\\ izgubljenog\\ sina|Poziv\\ anđela|Poziv\\ anđela\\ —\\ Molenje\\ Časoslova\\ 143|Prcsv\\.\\ Srcu\\ Isusovu|Predgovor\\ \\.\\ 5|Preporuka\\ duie|Preporuka\\ duše|Preporuka\\ duše\\.\\ Litanije\\.270|Presv\\.\\ Srcu\\ Isusovu|Presveto\\ Srce|Prečistoj\\ Djevici\\ Mariji|Prićesnc\\ molitve|Prićesne\\ molitve|Pričesnc\\ molitve|Pričesne\\ molitve|Pričesne\\ molitve\\ \\.295|Putovi\\ Providnosti|Razmišljanje\\ o\\ smrti|Razmišljanje\\ o\\ smrti\\.282|Sadržaj|Slavlje\\ amrti|Sotona\\ i\\ njegovi\\ pomogači|Spašeni\\ u\\ zadnji\\ čas|St\\.\\ Ignacij\\ Lojolskl|St\\.\\ Karlo\\ BoromeJ|Strjelovitc\\ molitve\\ \\.252|Strjelovitc\\ molitvice|Strjelovite\\ molitvice|Sv\\.\\ Alfonzo\\ M\\.\\ Ligori|Sv\\.\\ Alfonzo\\ M\\.\\ Ligorl|Sv\\.\\ Andrija\\ Avcllino|Sv\\.\\ Andrija\\ Avellino|Sv\\.\\ Ivan\\ Viannev\\ —\\ U\\ naš\\ čas\\ 205|Sv\\.\\ Ivan\\ Vianney|Sv\\.\\ Karlo\\ Boromcj|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina\\ 137|Sv\\.\\ Pričest\\ za\\ umiruće|Sv\\.\\ Pričest\\ za\\ umiruće\\.248|Sv\\.\\ fgnaclj\\ Lojolaki|Sveopće\\ apoštolstvo|Sveta\\ Terezi\\ ja|Sveta\\ Terezija|Sćgur\\ \\(f\\ 1881\\.\\)\\.213|Tajna\\ milosti|Tri\\ molitve\\ Zaštitniku\\ umirućih\\ \\.\\ \\.\\ 266|U\\ naš\\ čas|Uzdasi\\ najposljcdnji\\.275|Vapaj\\ sa\\ smrtne\\ postelje|Veleban\\ naum|Veleban\\ naum\\ —\\ Pobožno\\ slušanje\\ sv\\.\\ Mise\\ 127|Večernja\\ molitva|Večernja\\ molitva\\.319|Vječna\\ nagrada|Vječnost\\ muka|Vježbanje\\ u\\ savršenosti|Vrata\\ nebeska|Vrijednost\\ duše|XXII\\.\\ Krunica\\ —\\ Tajna\\ milosti\\ \\.\\ \\.\\ \\.\\ 167|ZaStitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 177|Zakon\\ zadovoljštine|Zaštitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 175|Đavao\\ kod\\ smrtne\\ postelje|Žrtva\\ sv\\.\\ Mise|Žrtve\\ grijeha)|Čudoviti ribolov-|čudoviti ribolov|Pijo X\\. i Ben.{0,60}135|Sv\\. Ivan Franjo R[cg]\\S*.? D\\. I\\.|\\d* ?(?:Poglavlje|Molitve . pobožno|D.{1,3}sretn. umremo).{0,30})|\\W{0,3}\\d{1,3}\\W{0,3}))*\\n+(?=[a-zčćžšđ])",
+   "\n"
+  ],
+  [
+   "svetoj duši\\. Don Luigi\\s+124\\s+Poglavlje šesnaesto\\s+Guan",
+   "svetoj duši. Don Luigi Guan"
+  ],
+  [
+   "^poglavlje sesnaesto\\.",
+   "POGLAVLJE ŠESNAESTO."
+  ],
+  [
+   "^Veleban naum\\.\\n",
+   "Veleban naum.\n\n"
+  ],
+  [
+   "^Primjer,$",
+   "Primjer."
+  ],
+  [
+   "^Putovi Providnosti$",
+   "Putovi Providnosti."
+  ],
+  [
+   "nijesu ta ;o",
+   "nijesu tako"
+  ],
+  [
+   "^gjSog.*\\n+Molitve pod sv\\. Misom\\n",
+   ""
+  ],
+  [
+   "^I\\. Molitve I Pobožnostl\\n+c« umiruće\\.",
+   ""
+  ],
+  [
+   "^POGLAVLJE ([A-ZČŠŽĆ]+) 1 ",
+   "POGLAVLJE \\1 I "
+  ],
+  [
+   "^III\\. Molitve I PobožnostI, da\\s+sretno umremo\\.",
+   ""
+  ],
+  [
+   "^(Jaganj[čć]e Božji, koji oduzima)j",
+   "\\1š"
+  ],
+  [
+   "zahva\\. ?\\nlim",
+   "zahvalim"
+  ]
+ ],
+ "sub": [
+  [
+   "^((?:[^»«]|»[^«]*«)*[a-zčćžšđA-Z])[«*><»]$",
+   "\\1-"
+  ],
+  [
+   "([a-zčćžšđ])[«*><](?=[a-zčćžšđ])",
+   "\\1-"
+  ],
+  [
+   "\\bsc\\b",
+   "se"
+  ],
+  [
+   "\\bjc\\b",
+   "je"
+  ],
+  [
+   "\\bnc\\b",
+   "ne"
+  ],
+  [
+   "\\btc\\b",
+   "te"
+  ],
+  [
+   "\\bžc\\b",
+   "že"
+  ],
+  [
+   "\\bBI\\. ",
+   "Bl. "
+  ],
+  [
+   "\\bbi\\. (?=[A-Z])",
+   "bl. "
+  ],
+  [
+   "\\bAmcn\\b",
+   "Amen"
+  ],
+  [
+   "(?<=[a-z])S(?=[a-zčćžšđ ])",
+   "š"
+  ],
+  [
+   "\\b2(?=ao |ivot|rtv|elj)",
+   "Ž"
+  ],
+  [
+   "^\\(\\) ",
+   "O "
+  ],
+  [
+   "\\bGospodine!\\s?$",
+   "Gospodine!"
+  ],
+  [
+   "\\bSto(?= )",
+   "Što"
+  ],
+  [
+   "\\biivot",
+   "život"
+  ],
+  [
+   "([a-zčćžšđ](?:[bdfghjklmnprstvzčćđšž]))c\\b",
+   "\\1e"
+  ],
+  [
+   "\\bnc(?=[a-zčćžšđ]{4})",
+   "ne"
+  ],
+  [
+   "\\bprc(?=[a-zčćžšđ]{4})",
+   "pre"
+  ],
+  [
+   "([bdfgklmnprstvzčćđšž]j|ij|lj|nj)c(?=[a-zčćžšđ]{2})",
+   "\\1e"
+  ],
+  [
+   "\\bBcn",
+   "Ben"
+  ]
+ ],
+ "fix": [
+  [
+   "vrJi",
+   "vrši"
+  ],
+  [
+   "Apo-? ?Jtolima",
+   "Apostolima"
+  ],
+  [
+   "duJama",
+   "dušama"
+  ],
+  [
+   "ne\\. baci",
+   "ne odbaci"
+  ],
+  [
+   "popo svojem",
+   "po svojem"
+  ],
+  [
+   "udoatoj",
+   "udostoj"
+  ],
+  [
+   "žeđu moju",
+   "žeđu moju"
+  ],
+  [
+   "grjcšniei|grjcšnici|grješniei",
+   "grješnici"
+  ],
+  [
+   "osudenja",
+   "osuđenja"
+  ],
+  [
+   "osudenih",
+   "osuđenih"
+  ],
+  [
+   "dcvctnicu",
+   "devetnicu"
+  ],
+  [
+   "\\breće\\b",
+   "reče"
+  ],
+  [
+   "mojal\\b",
+   "moja!"
+  ],
+  [
+   "poočimc",
+   "poočime"
+  ],
+  [
+   "osnovatclj",
+   "osnovatelj"
+  ],
+  [
+   "nebol\\b",
+   "nebo!"
+  ],
+  [
+   "znanjal\\b",
+   "znanja!"
+  ],
+  [
+   "l’mirući|l'mirući",
+   "Umirući"
+  ],
+  [
+   "takodcr",
+   "također"
+  ],
+  [
+   "saućešć",
+   "saučešć"
+  ],
+  [
+   "ćitajuć",
+   "čitajuć"
+  ],
+  [
+   "Iju(?=[bd])",
+   "lju"
+  ],
+  [
+   "smilu« jem",
+   "smilujem"
+  ],
+  [
+   "Osipi toga",
+   "Osim toga"
+  ],
+  [
+   "[Iſl]’avl",
+   "Pavl"
+  ],
+  [
+   "umirueih",
+   "umirućih"
+  ],
+  [
+   "nolitvicu",
+   "molitvicu"
+  ],
+  [
+   "pooćime",
+   "pooćime"
+  ],
+  [
+   "obnovitcljica",
+   "obnoviteljica"
+  ],
+  [
+   "([a-zčćžšđ])A\\\\b",
+   "\\1a"
+  ],
+  [
+   "svu Naiu",
+   "svu Našu"
+  ],
+  [
+   "\\bćc\\b",
+   "će"
+  ],
+  [
+   "\\bdode\\b",
+   "dođe"
+  ],
+  [
+   "\\bdogada\\b",
+   "događa"
+  ],
+  [
+   "\\bizmedu\\b",
+   "između"
+  ],
+  [
+   "\\bmedu(?= \\w)",
+   "među"
+  ],
+  [
+   "\\bni jesu\\b",
+   "nijesu"
+  ],
+  [
+   "\\bpO\\b",
+   "po"
+  ],
+  [
+   "Slična Je\\b",
+   "Slična je"
+  ],
+  [
+   "pro> vcdcnih",
+   "provedenih"
+  ],
+  [
+   "neumorao",
+   "neumorno"
+  ],
+  [
+   "dje« vieama",
+   "djevicama"
+  ],
+  [
+   "neprcvarljiv",
+   "neprevarljiv"
+  ],
+  [
+   "pozyane",
+   "pozvane"
+  ],
+  [
+   "proputnieu",
+   "proputnicu"
+  ],
+  [
+   "ncizvjesnosti",
+   "neizvjesnosti"
+  ],
+  [
+   "dragocjcnost",
+   "dragocjenost"
+  ],
+  [
+   "događajcm",
+   "događajem"
+  ],
+  [
+   "gojcnica",
+   "gojenica"
+  ],
+  [
+   "gojenicc",
+   "gojenice"
+  ],
+  [
+   "jdušu",
+   "dušu"
+  ],
+  [
+   "tojiko",
+   "toliko"
+  ],
+  [
+   "zatećcni",
+   "zatečeni"
+  ],
+  [
+   "otvorcnih",
+   "otvorenih"
+  ],
+  [
+   "ribarieom",
+   "ribaricom"
+  ],
+  [
+   "najgruhiju",
+   "najgrubiju"
+  ],
+  [
+   "\\bhcz\\b",
+   "bez"
+  ],
+  [
+   "proccsiji",
+   "procesiji"
+  ],
+  [
+   "\\bcslo\\b",
+   "čelo"
+  ],
+  [
+   "Guanclla",
+   "Guanella"
+  ],
+  [
+   "Sćgur",
+   "Ségur"
+  ],
+  [
+   "Timotcju",
+   "Timoteju"
+  ],
+  [
+   "Bencdikt",
+   "Benedikt"
+  ],
+  [
+   "bijcdnici",
+   "bijednici"
+  ],
+  [
+   "Prcslatko",
+   "Preslatko"
+  ],
+  [
+   "Gctsemani",
+   "Getsemani"
+  ],
+  [
+   "rasvi« ?jetli",
+   "rasvijetli"
+  ],
+  [
+   "gčinke",
+   "učinke"
+  ],
+  [
+   "dopriprinosi",
+   "doprinosi"
+  ],
+  [
+   "Portu« galaca\\b",
+   "Portugalaca"
+  ],
+  [
+   "oslo« bodiš\\b",
+   "oslobodiš"
+  ],
+  [
+   "opra« štam\\b",
+   "opraštam"
+  ],
+  [
+   "Pro pelo\\b",
+   "Propelo"
+  ],
+  [
+   "bla« gosloviti\\b",
+   "blagosloviti"
+  ],
+  [
+   "što\\. vatelja\\b",
+   "štovatelja"
+  ],
+  [
+   "otvo« rivši\\b",
+   "otvorivši"
+  ],
+  [
+   "ispo vijedite\\b",
+   "ispovijedite"
+  ],
+  [
+   "mo\\. ralnim\\b",
+   "moralnim"
+  ],
+  [
+   "dobro« činstvima\\b",
+   "dobročinstvima"
+  ],
+  [
+   "zahva ljivao\\b",
+   "zahvaljivao"
+  ],
+  [
+   "po sljednje\\b",
+   "posljednje"
+  ],
+  [
+   "os tatak\\b",
+   "ostatak"
+  ],
+  [
+   "(?<![^\\W\\d_])ljabio(?![^\\W\\d_])",
+   "ljubio"
+  ],
+  [
+   "(?<![^\\W\\d_])dpšama(?![^\\W\\d_])",
+   "dušama"
+  ],
+  [
+   "(?<![^\\W\\d_])svetiir(?![^\\W\\d_])",
+   "svetim"
+  ],
+  [
+   "(?<![^\\W\\d_])širomasnim(?![^\\W\\d_])",
+   "siromašnim"
+  ],
+  [
+   "(?<![^\\W\\d_])blagoslivajućl(?![^\\W\\d_])",
+   "blagoslivajući"
+  ],
+  [
+   "(?<![^\\W\\d_])čekičem(?![^\\W\\d_])",
+   "čekićem"
+  ],
+  [
+   "(?<![^\\W\\d_])mlsionara(?![^\\W\\d_])",
+   "misionara"
+  ],
+  [
+   "(?<![^\\W\\d_])blagotvomo(?![^\\W\\d_])",
+   "blagotvorno"
+  ],
+  [
+   "(?<![^\\W\\d_])zadohijem(?![^\\W\\d_])",
+   "zadobijem"
+  ],
+  [
+   "(?<![^\\W\\d_])vrijedali(?![^\\W\\d_])",
+   "vrijeđali"
+  ],
+  [
+   "(?<![^\\W\\d_])icznuo(?![^\\W\\d_])",
+   "čeznuo"
+  ],
+  [
+   "(?<![^\\W\\d_])ustavljcn(?![^\\W\\d_])",
+   "ustavljen"
+  ],
+  [
+   "(?<![^\\W\\d_])ncpripravnih(?![^\\W\\d_])",
+   "nepripravnih"
+  ],
+  [
+   "(?<![^\\W\\d_])ncizmjernih(?![^\\W\\d_])",
+   "neizmjernih"
+  ],
+  [
+   "(?<![^\\W\\d_])svojet(?![^\\W\\d_])",
+   "svoje!"
+  ],
+  [
+   "(?<![^\\W\\d_])oprastanjem(?![^\\W\\d_])",
+   "opraštanjem"
+  ],
+  [
+   "(?<![^\\W\\d_])krštcniku(?![^\\W\\d_])",
+   "kršteniku"
+  ],
+  [
+   "(?<![^\\W\\d_])blaženstvol(?![^\\W\\d_])",
+   "blaženstvo!"
+  ],
+  [
+   "(?<![^\\W\\d_])saučešćcm(?![^\\W\\d_])",
+   "saučešćem"
+  ],
+  [
+   "(?<![^\\W\\d_])picmonteškog(?![^\\W\\d_])",
+   "piemonteškog"
+  ],
+  [
+   "(?<![^\\W\\d_])osudenika(?![^\\W\\d_])",
+   "osuđenika"
+  ],
+  [
+   "(?<![^\\W\\d_])jzvršcne(?![^\\W\\d_])",
+   "izvršene"
+  ],
+  [
+   "(?<![^\\W\\d_])poklonstvcnoj(?![^\\W\\d_])",
+   "poklonstvenoj"
+  ],
+  [
+   "(?<![^\\W\\d_])medaljicc(?![^\\W\\d_])",
+   "medaljice"
+  ],
+  [
+   "(?<![^\\W\\d_])okvasene(?![^\\W\\d_])",
+   "okvašene"
+  ],
+  [
+   "(?<![^\\W\\d_])izvadcniih(?![^\\W\\d_])",
+   "izvađenih"
+  ],
+  [
+   "(?<![^\\W\\d_])preijubljenoga(?![^\\W\\d_])",
+   "preljubljenoga"
+  ],
+  [
+   "(?<![^\\W\\d_])neprijatcljskom(?![^\\W\\d_])",
+   "neprijateljskom"
+  ],
+  [
+   "(?<![^\\W\\d_])pcdesctgodišnjicc(?![^\\W\\d_])",
+   "pedesetgodišnjice"
+  ],
+  [
+   "(?<![^\\W\\d_])haronicc(?![^\\W\\d_])",
+   "barunice"
+  ],
+  [
+   "(?<![^\\W\\d_])picd(?![^\\W\\d_])",
+   "pred"
+  ],
+  [
+   "(?<![^\\W\\d_])sluibo(?![^\\W\\d_])",
+   "službo"
+  ],
+  [
+   "(?<![^\\W\\d_])ra'do(?![^\\W\\d_])",
+   "rado"
+  ],
+  [
+   "(?<![^\\W\\d_])dvorcnju(?![^\\W\\d_])",
+   "dvorenju"
+  ],
+  [
+   "(?<![^\\W\\d_])gubavcc(?![^\\W\\d_])",
+   "gubavce"
+  ],
+  [
+   "(?<![^\\W\\d_])svijcr(?![^\\W\\d_])",
+   "zvijer"
+  ],
+  [
+   "(?<![^\\W\\d_])razdcrala(?![^\\W\\d_])",
+   "razderala"
+  ],
+  [
+   "(?<![^\\W\\d_])štovatcljima(?![^\\W\\d_])",
+   "štovateljima"
+  ],
+  [
+   "(?<![^\\W\\d_])raširivii(?![^\\W\\d_])",
+   "raširivši"
+  ],
+  [
+   "(?<![^\\W\\d_])odazivljcm(?![^\\W\\d_])",
+   "odazivljem"
+  ],
+  [
+   "(?<![^\\W\\d_])blagoslovcnu(?![^\\W\\d_])",
+   "blagoslovenu"
+  ],
+  [
+   "(?<![^\\W\\d_])udarajuč(?![^\\W\\d_])",
+   "udarajuć"
+  ],
+  [
+   "(?<![^\\W\\d_])dlspenzu(?![^\\W\\d_])",
+   "dispenzu"
+  ],
+  [
+   "(?<![^\\W\\d_])cjclovu(?![^\\W\\d_])",
+   "cjelovu"
+  ],
+  [
+   "(?<![^\\W\\d_])cjclov(?![^\\W\\d_])",
+   "cjelov"
+  ],
+  [
+   "(?<![^\\W\\d_])hožna(?![^\\W\\d_])",
+   "božna"
+  ],
+  [
+   "(?<![^\\W\\d_])d’Agrcda(?![^\\W\\d_])",
+   "d’Agreda"
+  ],
+  [
+   "(?<![^\\W\\d_])nezmjerno(?![^\\W\\d_])",
+   "neizmjerno"
+  ],
+  [
+   "(?<![^\\W\\d_])zcslijepljena(?![^\\W\\d_])",
+   "zaslijepljena"
+  ],
+  [
+   "(?<![^\\W\\d_])rasrden(?![^\\W\\d_])",
+   "rasrđen"
+  ],
+  [
+   "(?<![^\\W\\d_])odiomaka(?![^\\W\\d_])",
+   "odlomaka"
+  ],
+  [
+   "(?<![^\\W\\d_])dobročinitcljica(?![^\\W\\d_])",
+   "dobročiniteljica"
+  ],
+  [
+   "(?<![^\\W\\d_])došac(?![^\\W\\d_])",
+   "došao"
+  ],
+  [
+   "(?<![^\\W\\d_])upiruč(?![^\\W\\d_])",
+   "upiruć"
+  ],
+  [
+   "(?<![^\\W\\d_])preodredenja(?![^\\W\\d_])",
+   "preodređenja"
+  ],
+  [
+   "(?<![^\\W\\d_])preodrcdenja(?![^\\W\\d_])",
+   "preodređenja"
+  ],
+  [
+   "(?<![^\\W\\d_])preodredenje(?![^\\W\\d_])",
+   "preodređenje"
+  ],
+  [
+   "(?<![^\\W\\d_])nebul(?![^\\W\\d_])",
+   "nebu!"
+  ],
+  [
+   "(?<![^\\W\\d_])srnijeikom(?![^\\W\\d_])",
+   "smiješkom"
+  ],
+  [
+   "(?<![^\\W\\d_])osladena(?![^\\W\\d_])",
+   "oslađena"
+  ],
+  [
+   "(?<![^\\W\\d_])štićcnici(?![^\\W\\d_])",
+   "štićenici"
+  ],
+  [
+   "(?<![^\\W\\d_])izadoše(?![^\\W\\d_])",
+   "izađoše"
+  ],
+  [
+   "(?<![^\\W\\d_])otcglo(?![^\\W\\d_])",
+   "oteglo"
+  ],
+  [
+   "(?<![^\\W\\d_])isporcđuje(?![^\\W\\d_])",
+   "ispoređuje"
+  ],
+  [
+   "(?<![^\\W\\d_])bolnićarki(?![^\\W\\d_])",
+   "bolničarki"
+  ],
+  [
+   "(?<![^\\W\\d_])uzbudenosti(?![^\\W\\d_])",
+   "uzbuđenosti"
+  ],
+  [
+   "(?<![^\\W\\d_])uzbudenost(?![^\\W\\d_])",
+   "uzbuđenost"
+  ],
+  [
+   "(?<![^\\W\\d_])savrienu(?![^\\W\\d_])",
+   "savršenu"
+  ],
+  [
+   "(?<![^\\W\\d_])sluic(?![^\\W\\d_])",
+   "služe"
+  ],
+  [
+   "(?<![^\\W\\d_])ponizujcm(?![^\\W\\d_])",
+   "ponizujem"
+  ],
+  [
+   "(?<![^\\W\\d_])zadobijcm(?![^\\W\\d_])",
+   "zadobijem"
+  ],
+  [
+   "(?<![^\\W\\d_])čijeloga(?![^\\W\\d_])",
+   "cijeloga"
+  ],
+  [
+   "(?<![^\\W\\d_])umilostivljcn(?![^\\W\\d_])",
+   "umilostivljen"
+  ],
+  [
+   "(?<![^\\W\\d_])krvu(?![^\\W\\d_])",
+   "krvi"
+  ],
+  [
+   "(?<![^\\W\\d_])živogal(?![^\\W\\d_])",
+   "živoga!"
+  ],
+  [
+   "(?<![^\\W\\d_])umirul(?![^\\W\\d_])",
+   "umiru!"
+  ],
+  [
+   "(?<![^\\W\\d_])vcdri(?![^\\W\\d_])",
+   "vedri"
+  ],
+  [
+   "(?<![^\\W\\d_])blagosivuti(?![^\\W\\d_])",
+   "blagosivati"
+  ],
+  [
+   "(?<![^\\W\\d_])duie(?![^\\W\\d_])",
+   "duše"
+  ],
+  [
+   "(?<![^\\W\\d_])svctijom(?![^\\W\\d_])",
+   "svetijom"
+  ],
+  [
+   "(?<![^\\W\\d_])požcljenja(?![^\\W\\d_])",
+   "poželjenja"
+  ],
+  [
+   "(?<![^\\W\\d_])nasladal(?![^\\W\\d_])",
+   "naslada!"
+  ],
+  [
+   "(?<![^\\W\\d_])svijeBt(?![^\\W\\d_])",
+   "svijest"
+  ],
+  [
+   "(?<![^\\W\\d_])htjednei(?![^\\W\\d_])",
+   "htjedneš"
+  ],
+  [
+   "(?<![^\\W\\d_])ovriiti(?![^\\W\\d_])",
+   "ovršiti"
+  ],
+  [
+   "(?<![^\\W\\d_])opraitaš(?![^\\W\\d_])",
+   "opraštaš"
+  ],
+  [
+   "(?<![^\\W\\d_])sjedinii(?![^\\W\\d_])",
+   "sjediniš"
+  ],
+  [
+   "(?<![^\\W\\d_])neoskvmjenoga(?![^\\W\\d_])",
+   "neoskvrnjenoga"
+  ],
+  [
+   "(?<![^\\W\\d_])grješnikal(?![^\\W\\d_])",
+   "grješnika!"
+  ],
+  [
+   "(?<![^\\W\\d_])neizrećena(?![^\\W\\d_])",
+   "neizrečena"
+  ],
+  [
+   "(?<![^\\W\\d_])neprocjcnljiva(?![^\\W\\d_])",
+   "neprocjenljiva"
+  ],
+  [
+   "(?<![^\\W\\d_])tješiteljicc(?![^\\W\\d_])",
+   "tješiteljice"
+  ],
+  [
+   "(?<![^\\W\\d_])hranitclj(?![^\\W\\d_])",
+   "hranitelj"
+  ],
+  [
+   "(?<![^\\W\\d_])druitva(?![^\\W\\d_])",
+   "društva"
+  ],
+  [
+   "(?<![^\\W\\d_])uvrijediol(?![^\\W\\d_])",
+   "uvrijedio!"
+  ],
+  [
+   "(?<![^\\W\\d_])najtaćnije(?![^\\W\\d_])",
+   "najtačnije"
+  ],
+  [
+   "(?<![^\\W\\d_])milđst(?![^\\W\\d_])",
+   "milost"
+  ],
+  [
+   "(?<![^\\W\\d_])apoštostvu(?![^\\W\\d_])",
+   "apoštolstvu"
+  ],
+  [
+   "(?<![^\\W\\d_])jrj(?![^\\W\\d_])",
+   "jer"
+  ],
+  [
+   "(?<![^\\W\\d_])žetcocima(?![^\\W\\d_])",
+   "žeteocima"
+  ],
+  [
+   "(?<![^\\W\\d_])l’mirući(?![^\\W\\d_])",
+   "Umirući"
+  ],
+  [
+   "(?<![^\\W\\d_])dužarna(?![^\\W\\d_])",
+   "dušama"
+  ],
+  [
+   "(?<![^\\W\\d_])dogada(?![^\\W\\d_])",
+   "događa"
+  ],
+  [
+   "(?<![^\\W\\d_])svetacal(?![^\\W\\d_])",
+   "svetaca!"
+  ],
+  [
+   "(?<![^\\W\\d_])korajk(?![^\\W\\d_])",
+   "korak"
+  ],
+  [
+   "(?<![^\\W\\d_])Svcče(?![^\\W\\d_])",
+   "Sveče"
+  ],
+  [
+   "(?<![^\\W\\d_])Lcpanta(?![^\\W\\d_])",
+   "Lepanta"
+  ],
+  [
+   "(?<![^\\W\\d_])Cottolcngo(?![^\\W\\d_])",
+   "Cottolengo"
+  ],
+  [
+   "(?<![^\\W\\d_])Agnczom(?![^\\W\\d_])",
+   "Agnezom"
+  ],
+  [
+   "(?<![^\\W\\d_])Gcrtruda(?![^\\W\\d_])",
+   "Gertruda"
+  ],
+  [
+   "(?<![^\\W\\d_])Bcllcv(?![^\\W\\d_])",
+   "Belley"
+  ],
+  [
+   "Joelpe, pooćime Iauaa",
+   "Josipe, poočime Isusa"
+  ],
+  [
+   "^u čast sedam žalosti i sedam radosti Sv\\. Josipa\\.$",
+   ""
+  ],
+  [
+   "volju Božju f8$",
+   "volju Božju."
+  ],
+  [
+   "[<]$",
+   ""
+  ],
+  [
+   "zazivajuć\\.c$",
+   "zazivajuć.«"
+  ],
+  [
+   "moja_dođi",
+   "moja, dođi"
+  ],
+  [
+   "po« božna",
+   "pobožna"
+  ],
+  [
+   "ispo vijedite",
+   "ispovijedite"
+  ],
+  [
+   "ope« tujte",
+   "opetujte"
+  ],
+  [
+   "zahva ljivao",
+   "zahvaljivao"
+  ],
+  [
+   "ncpre» ?«? kidne",
+   "neprekidne"
+  ],
+  [
+   "ispovijedipripovijedao",
+   "ispovijedi pripovijedao"
+  ],
+  [
+   "Beno dikt",
+   "Benedikt"
+  ],
+  [
+   "saobra< čaju",
+   "saobraćaju"
+  ],
+  [
+   "■",
+   ""
+  ],
+  [
+   "•(?=[A-Z])",
+   ""
+  ],
+  [
+   "dobročinstavs",
+   "dobročinstava"
+  ],
+  [
+   "groklctnika",
+   "prokletnika"
+  ],
+  [
+   "dupače",
+   "dapače"
+  ],
+  [
+   "đonijet",
+   "donijet"
+  ],
+  [
+   "razumljcn",
+   "razumljen"
+  ],
+  [
+   "marcć",
+   "mareć"
+  ],
+  [
+   "ričuči",
+   "ričući"
+  ],
+  [
+   "tiaje",
+   "traje"
+  ],
+  [
+   "Pariš«",
+   "Pariza"
+  ],
+  [
+   "o£ima",
+   "očima"
+  ],
+  [
+   "o£i(?= )",
+   "oči"
+  ],
+  [
+   "pod slu- Sati",
+   "slušati"
+  ],
+  [
+   "slu- Sati",
+   "slušati"
+  ],
+  [
+   "opro- Stcni",
+   "oprošteni"
+  ],
+  [
+   "pra- Stani",
+   "praštani"
+  ],
+  [
+   "uzaza",
+   "uzaza"
+  ],
+  [
+   "2alosne",
+   "Žalosne"
+  ],
+  [
+   "2rtava",
+   "Žrtava"
+  ],
+  [
+   "2edan",
+   "Žedan"
+  ],
+  [
+   "K&avcrij",
+   "Ksaverij"
+  ],
+  [
+   "novo-krštc",
+   "novokršte"
+  ],
+  [
+   "\\*Rado",
+   "»Rado"
+  ],
+  [
+   "Tkogod će pomisl",
+   "Tkogod će pomisl"
+  ],
+  [
+   "^kad je Isus",
+   "Kad je Isus"
+  ],
+  [
+   "^što (?=pako da reč|da reč)",
+   "Što "
+  ],
+  [
+   ",(?= (?:Ali|To|Tu|Ja|On|Ona|Oni|Ovo|Ova|Ovaj|Ove|Ovi|Ovako|Kada|Kad|Kao|Ne|Da|Što|Zato|Pita|Taj|Ta|Bio|Bila|Bilo|Mi|Tko|Ko|Jer|Tako|Nije|Nema|Tim|Odmah|Stoga|Dakle|Ako|Samo|Pošto|Sve|Kako|Gdje|Radi|Jedan|Jeste|Jest|Toga|Onaj|Nego|Neka|Zar|Imade|Ima|Osim|Odatle|Donapokon|Napokon|Vidi|Znadu|Ovdje|Zašto|Čovjek|Tijelo|Svatko|Kakav|Ta|Te|Pa|Možda|Kroz|Pred|Pod|Bit|Inače|Riječi|Poslije) )",
+   "."
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=(?:što|štono|da|koji|koja|koje|kojim|kojima|koju|kojega|ali|nego|jer|ako|kad|kada|kako|gdje|dok|te|pa|ni|niti|a|kao)\\b)",
+   ", "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=[a-zčćžšđ])",
+   " "
+  ]
+ ],
+ "rename": {
+  "PRVI DIO. RAZMIŠLJANJA I PRIMJERI": "Prvi dio. Razmišljanja i primjeri",
+  "Drugi dio. Molitve I pobožnosti": "Drugi dio. Molitve i pobožnosti",
+  "Prvi dio. Razmišljanja I primjeri": "Prvi dio. Razmišljanja i primjeri",
+  "Na Evanđelje I Vjerovanje": "Na Evanđelje i Vjerovanje",
+  "Na Molite braćo": "Na Molite braćo",
+  "PRESV. SRCU ISUSOVU": "Presv. Srcu Isusovu",
+  "PRECISTOJ DJEVICI MARIJI": "Prečistoj Djevici Mariji",
+  "Precistoj djevici Mariji": "Prečistoj Djevici Mariji",
+  "Prićesne molitve": "Pričesne molitve",
+  "Oporuka duhovna": "Oporuka duhovna",
+  "Molitva bl. Gospi za sretnu smrt": "Molitva Bl. Gospi za sretnu smrt",
+  "Molitve": "Molitve u čast sedam žalosti i sedam radosti sv. Josipa",
+  "POGLAVLJE PRVO. Slavlje smrti": "Poglavlje prvo. Slavlje smrti",
+  "Primjer. Sluga Božji Don Luigl Guanella (f 1915.)": "Primjer. Sluga Božji Don Luigi Guanella († 1915.) i Pobožno Društvo Smrti sv. Josipa",
+  "POGLAVLJE DRUGO. Žrtve grijeha": "Poglavlje drugo. Žrtve grijeha",
+  "POGLAVLJE TREĆE. Ima pakao": "Poglavlje treće. Ima pakao",
+  "Primjer. Sveta Terezija (t 1582.)": "Primjer. Sveta Terezija († 1582.)",
+  "POGLAVLJE ČETVRTO. Vječnost muka": "Poglavlje četvrto. Vječnost muka",
+  "Primjer. Sv. Ignacij Lojolskl (f 1556.)": "Primjer. Sv. Ignacij Lojolski († 1556.)",
+  "POGLAVLJE PETO. Vrijednost dule": "Poglavlje peto. Vrijednost duše",
+  "Primjer. Sv. Franjo Ksaverij, apoitol Indije i Japana": "Primjer. Sv. Franjo Ksaverij, apoštol Indije i Japana",
+  "POGLAVLJE ŠESTO. Otkupljenje": "Poglavlje šesto. Otkupljenje",
+  "Primjer. Sv. Alfonzo Marija Llgori (f 1787.)": "Primjer. Sv. Alfonzo Marija Ligori († 1787.)",
+  "POGLAVLJE SEDMO. Naia svrha": "Poglavlje sedmo. Naša svrha",
+  "Primjer. Prvi mučenik Oceanije Bl. Petar Chanel, Mariata (f 1*41.)": "Primjer. Prvi mučenik Oceanije Bl. Petar Chanel, Marista († 1841.)",
+  "POGLAVLJE OSMO. Sotona i njegovi pomagači": "Poglavlje osmo. Sotona i njegovi pomagači",
+  "POGLAVLJE DEVETO. Najpreča stvar": "Poglavlje deveto. Najpreča stvar",
+  "Primjer. Vapaj aa smrtne postelje": "Primjer. Vapaj sa smrtne postelje",
+  "POGLAVLJE DESETO. Sveopće apoitolatvo": "Poglavlje deseto. Sveopće apoštolstvo",
+  "Primjer. Sv. Ivaa Franjo Regia D. I. (f 1690.)": "Primjer. Sv. Ivan Franjo Regis D. I.",
+  "POGLAVLJE JEDANAESTO. Čudoviti ribolov": "Poglavlje jedanaesto. Čudoviti ribolov",
+  "Primjer. Bl. Joaip Benedikt Cottolengo (t 1842.)": "Primjer. Bl. Josip Benedikt Cottolengo († 1842.)",
+  "POGLAVLJE DVANAESTO. Milosrđe Božje": "Poglavlje dvanaesto. Milosrđe Božje",
+  "POGLAVLJE TRINAESTO. Ne treba zdvajati o spasenju nijedne duše": "Poglavlje trinaesto. Ne treba zdvajati o spasenju nijedne duše",
+  "Primjer. Sv. Karlo Boromej, nadb. i kard. (f 1584.)": "Primjer. Sv. Karlo Boromej, nadb. i kard. († 1584.)",
+  "POGLAVLJE PETNAESTO. Strjelovite molitvice": "Poglavlje petnaesto. Strjelovite molitvice",
+  "Primjer. Blaženi Josip Cafaaao (f 1860.)": "Primjer. Blaženi Josip Cafasso († 1860.)",
+  "POGLAVLJE ŠESNAESTO. Žrtva av. Mise": "Poglavlje šesnaesto. Žrtva sv. Mise",
+  "POGLAVLJE SEDAMNAESTO. Pobožno alušanje av. Mise": "Poglavlje sedamnaesto. Pobožno slušanje sv. Mise",
+  "Primjer. Pijo X. i Benedikt XV": "Primjer. Pijo X. i Benedikt XV.",
+  "POGLAVLJE OSAMNAESTO. Sv. Pričest i av. Popudbina": "Poglavlje osamnaesto. Sv. Pričest i sv. Popudbina",
+  "POGLAVLJE DEVETNAESTO. Molenje Časoslova": "Poglavlje devetnaesto. Molenje Časoslova",
+  "Primjer. O. Damjan De Veuster (f 1889.)": "Primjer. O. Damjan De Veuster († 1889.)",
+  "POGLAVLJE DVADESETO. Presveto Srce i oni, koji su u smrtnoj borbi": "Poglavlje dvadeseto. Presveto Srce i oni, koji su u smrtnoj borbi",
+  "Primjer. Povratak Izgubljenog sina": "Primjer. Povratak izgubljenog sina",
+  "POGLAVLJE DVADESET I PRVO. Vrata nebeska": "Poglavlje dvadeset i prvo. Vrata nebeska",
+  "Primjer. Nad« u pomoć Marijinu": "Primjer. Nada u pomoć Marijinu",
+  "Poglavlje dvadeset I drugo. Krunica": "Poglavlje dvadeset i drugo. Krunica",
+  "POGLAVLJE DVADESET I TREĆE. Zaštitnik onima, koji su na umoru": "Poglavlje dvadeset i treće. Zaštitnik onima, koji su na umoru",
+  "POGLAVLJE DVADESET I ČETVRTO. Zakon zadovoljštine": "Poglavlje dvadeset i četvrto. Zakon zadovoljštine",
+  "Primjer. Službenica Božja Gemma Galgani <t 1903.)": "Primjer. Službenica Božja Gemma Galgani († 1903.)",
+  "POGLAVLJE DVADESET I PETO. Laki načini zadovoljštine": "Poglavlje dvadeset i peto. Laki načini zadovoljštine",
+  "Primjer. Don Ivan Boaco (t 1888.) i Don Andrija Beltrami (f 1897.)": "Primjer. Don Ivan Bosco († 1888.) i Don Andrija Beltrami († 1897.)",
+  "POGLAVLJE DVADESET I ŠESTO. Vježbanje u savršenosti": "Poglavlje dvadeset i šesto. Vježbanje u savršenosti",
+  "Primjer. Sv. Ivan Vianney, župnik Araa (f 1859.)": "Primjer. Sv. Ivan Vianney, župnik Arsa († 1859.)",
+  "Poglavlje dvadeset I sedmo. U naš čas": "Poglavlje dvadeset i sedmo. U naš čas",
+  "Primjer. Sv. Andrija Avellino (f 1609.)": "Primjer. Sv. Andrija Avellino († 1609.)",
+  "POGLAVLJE DVADESET I OSMO. Vječna nagrada": "Poglavlje dvadeset i osmo. Vječna nagrada",
+  "Primjer. Monaignore de Sćgur (f 1881.)": "Primjer. Monsignore de Ségur († 1881.)",
+  "POGLAVLJE DVADESET I DEVETO. Kako ćei pomoći onima, koji au na umoru?": "Poglavlje dvadeset i deveto. Kako ćeš pomoći onima, koji su na umoru?",
+  "Primjer. Ivan Klaudlo Colln (t 1875.)": "Primjer. Ivan Klaudio Colin († 1875.)",
+  "POGLAVLJE TRIDESETO. Budite pripravni!": "Poglavlje trideseto. Budite pripravni!",
+  "Primjer. Mercelln Champagnat (f 1840.)": "Primjer. Marcelin Champagnat († 1840.)"
+ },
+ "names": [
+  "ovake",
+  "ovaka",
+  "nemo",
+  "tačna",
+  "tačka",
+  "olt",
+  "apoštola",
+  "apoštolska",
+  "apoštolima",
+  "apoštolske",
+  "apoštolskoga",
+  "apoštolsko",
+  "apoštolski",
+  "raskolništva",
+  "triumfiraju",
+  "zdogovori",
+  "karmelitskom",
+  "nevjerovatnoj",
+  "nevjerovatno",
+  "nevjerovatnim",
+  "nevjerovatne",
+  "vjerovatnog",
+  "vjerovatnosti",
+  "propudaju",
+  "kršitelje",
+  "nahudimo",
+  "študenat",
+  "ozvanjaju",
+  "prišapćuju",
+  "pljeskaju",
+  "odaslanstva",
+  "pokrajnoj",
+  "odnemarila",
+  "odnemario",
+  "neutrudivi",
+  "turinskog",
+  "ovdješnju",
+  "investituru",
+  "karmeličanka",
+  "liturgičnoj",
+  "pobjedonosnija",
+  "anglikanizam",
+  "sufragana",
+  "udihavanje",
+  "arški",
+  "skapulare",
+  "čovječunstvo",
+  "raskajanog",
+  "čudovitoj",
+  "saopćava",
+  "uslišanija",
+  "dušeku",
+  "pozlije",
+  "žaloviti",
+  "žalovitu",
+  "ritualistima",
+  "ogubao",
+  "najobilatijih",
+  "poboljšica",
+  "ponajglavniju",
+  "katehumen",
+  "katehista",
+  "katehisti",
+  "novopokrštenima",
+  "revniteljica",
+  "popunjam",
+  "nadopunjka",
+  "unidoše",
+  "unideš",
+  "pasionist",
+  "pasionistu",
+  "koraćaja",
+  "radioničama",
+  "suspasitelji",
+  "osnovateljem",
+  "osnovatelju",
+  "pljuštila",
+  "kapucinka",
+  "najružičastijim",
+  "ustrgli",
+  "ovakima",
+  "najbožanstvenija",
+  "cjelovu",
+  "vlastodržača",
+  "zatočništva",
+  "službeništva",
+  "iskucavanje",
+  "kojedinomu",
+  "neprocjenivoj",
+  "ushtjedneš",
+  "vrijedam",
+  "ljubezljivijim",
+  "ograničuju",
+  "smetlje",
+  "bodniji",
+  "časiti",
+  "misionski",
+  "najgrubiju",
+  "piemonteškog",
+  "poklonstvenoj",
+  "odazivljem",
+  "štrašilu",
+  "neprocjenljiva",
+  "najtačnije",
+  "misirski",
+  "ražasutih",
+  "salazimo",
+  "salaze",
+  "uspirivao",
+  "misionskog",
+  "miljardu",
+  "miljarde",
+  "apoštolstvu",
+  "osvježuju"
+ ],
+ "twin": "",
+ "file": 0
+}

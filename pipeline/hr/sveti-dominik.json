@@ -1,0 +1,1817 @@
+{
+ "title": "Život svetoga Dominika",
+ "author": "Henri-Dominique Lacordaire",
+ "dates": "1802. – 1861.",
+ "about": "Francuski dominikanac i propovjednik, obnovitelj Reda svetoga Dominika u Francuskoj",
+ "translator": "prevoditelji nisu navedeni",
+ "edition": "Dubrovnik, Jadran, 1921.",
+ "written": "oko 1840.",
+ "shelf": "lives",
+ "order": 20,
+ "ia": "sveti_dominik_1921-lacordaire",
+ "file": 0,
+ "twin": "",
+ "evidence": "O. H. D. LACORDAIRE O. P., ČLAN AKADEMIJE. Sveti Dominik (1170-1221). PRIJEVOD S FRANCUSKOGA. DUBROVNIK, 1921 — NAKLADNA KNJIŽARA „JADRAN“. Štamparija de Giulli i drug. Imprimatur: Split, 22. siječnja 1921.; Dubrovnik, 31. siječnja 1921.",
+ "rights": "Tiskano 1921. u Dubrovniku; pisac umro 1861. Prevoditelji se u knjizi ne imenuju („Predgovor prevodilaca“), pa se prijevod računa od godine tiska.",
+ "text": [
+  [
+   "^GLAVA VIII\\.$(?=\\n+114 Sveti Dominik)",
+   ""
+  ],
+  [
+   "^Chronica, u Predgovoru\\.$",
+   ""
+  ],
+  [
+   "^t\\) Petar de Vaulx-Cernay, Povijest Albigežana, jgfl\\. VIII\\.$",
+   ""
+  ],
+  [
+   "^Kod Maiiiauhi-ja, Ljetopisi[^\\n]*\\nsv\\., dodatak, str\\. 70\\.$",
+   ""
+  ],
+  [
+   "^Sv Bonaventura, Život sv\\. Franje, gl\\. II\\.$",
+   ""
+  ],
+  [
+   "^9 (?=luku, i drži)",
+   ""
+  ],
+  [
+   "^STANJE CRKVE PRI KONCU DVANAESTOG VIJEKA\\.$",
+   "\n••• Glava I. Stanje Crkve pri koncu dvanaestog vijeka\n"
+  ],
+  [
+   "^POROD I PRIPRAVA SVETOG DOMINIKA\\.'\\)$",
+   "\n••• Glava II. Porod i priprava svetog Dominika\n"
+  ],
+  [
+   "^r\\n+DOLAZAK SVETOG DOMINIKA U FRANCUSKU\\. PRVO\\n+PUTOVANJE U RIM\\. SASTANAK U MONTPELLIER-U\\.\\n+V$",
+   "\n••• Glava III. Dolazak svetog Dominika u Francusku. Prvo putovanje u Rim. Sastanak u Montpellier-u\n"
+  ],
+  [
+   "^apostolsko djelovanje svetog DOMINIKA OD SA-\\n+STANKA U MONTPELLIER-U DO POČETKA ALBIGEŠKOG\\n+RATA\\. - OSNUTAK SAMOSTANA KOD GOSPE PRO-\\n+UILLE-SKE\\.$",
+   "\n••• Glava IV. Apostolsko djelovanje svetog Dominika od sastanka u Montpellier-u do početka albigeškog rata. Osnutak samostana kod Gospe Prouille-ske\n"
+  ],
+  [
+   "^ALBIGEŠKI RAT\\.i\\)$",
+   "\n••• Glava V. Albigeški rat\n"
+  ],
+  [
+   "^APOSTOLSKO DJELOVANJE SV\\. DOMINIKA OD POČETKA\\n+albigeškoga rata do Četvrtoga lateranskog\\n+• sabora\\. USTANOVLJENJE SV\\. RUZARIJA\\. SV\\. DOMINIK$",
+   "\n••• Glava VI. Apostolsko djelovanje sv. Dominika od početka albigeškoga rata do četvrtoga lateranskog sabora. Ustanovljenje sv. Ruzarija. Sv. Dominik i njegovi prvi učenici u Toulouse-i\n"
+  ],
+  [
+   "^DRUGO PUTOVANJE SV\\. DOMINIKA U RIM\\. INOCENCIJE\\n+III\\. PRIVREMENO POTVRĐUJE RED BRAĆE PROPOVJED-\\n+NIKA\\. SUSRET SV\\. DOMINIKA I SV\\. FRANJE ASISKOG,$",
+   "\n••• Glava VII. Drugo putovanje sv. Dominika u Rim. Inocencije III. privremeno potvrđuje Red Braće Propovjednika. Susret sv. Dominika i sv. Franje Asiskog\n"
+  ],
+  [
+   "^SASTANAK SV\\. DOMINIKA 1 NJEGOVIH UČENIKA U PROU-\\n+ille-skom svetištu, pravila i ustanove braće\\n+PROPOVJEDNIKA\\. UTEMELJENJE SAMOSTANA SV\\. ROMA-$",
+   "\n••• Glava VIII. Sastanak sv. Dominika i njegovih učenika u prouilleskom svetištu. Pravila i ustanove Braće Propovjednika. Utemeljenje samostana sv. Romana u Toulouse-i\n"
+  ],
+  [
+   "^TREĆE PUTOVANJE SV\\. DOMINIKA U RIM\\. HONORIjE III\\.\\n+POTVRĐUJE RED BRAĆE PROPOVJEDNIKA\\. SV\\. DOMINIK\\n+POUČAVA NA PAPINSKOM DVORU\\.$",
+   "\n••• Glava IX. Treće putovanje sv. Dominika u Rim. Honorije III. potvrđuje Red Braće Propovjednika. Sv. Dominik poučava na papinskom dvoru\n"
+  ],
+  [
+   "^PONOVNI SASTANAK BRAĆE PROPOVJEDNIKA U PROUIL-\\n+LESKOM SVETIŠTU\\. NJIHOVO RASPRŠENJE PO EVROPI\\.$",
+   "\n••• Glava X. Ponovni sastanak Braće Propovjednika u prouilleskom svetištu. Njihovo raspršenje po Evropi\n"
+  ],
+  [
+   "^ČETVRTO PUTOVANJE DOMINIKOVO U RIM\\. UTEMELJE-\\n+NJE SAMOSTANA ŠV\\. SIKSTA I SV\\. SABINE\\. ČUDESA, ŠTO\\n+SE ZBIŠE ZA NJIHOVA OSNIVANJA\\.$",
+   "\n••• Glava XI. Četvrto putovanje Dominikovo u Rim. Utemeljenje samostana sv. Siksta i sv. Sabine. Čudesa, što se zbiše za njihova osnivanja\n"
+  ],
+  [
+   "^BORAVAK SV\\. DOMINIKA U SVETOJ SABINI\\. SV\\. JACINT\\n+I BLAŽENI ČESLAV STUPAJU U RED\\. BL\\. GOSPA MAŽE\\n+ČUDNOVATOM POMAŠĆU BL\\. REGINALDA$",
+   "\n••• Glava XII. Boravak sv. Dominika u svetoj Sabini. Sv. Jacint i blaženi Česlav stupaju u Red. Bl. Gospa maže čudnovatom pomašću bl. Reginalda\n"
+  ],
+  [
+   "^UTEMELJENJE SAMOSTANA SV\\. JAKOVA U PARIZU I\\n+SV\\. NIKOLE U BOLONJI\\.$",
+   "\n••• Glava XIII. Utemeljenje samostana sv. Jakova u Parizu i sv. Nikole u Bolonji\n"
+  ],
+  [
+   "^PUT DOMINIKOV U ŠPANJOLSKU I FRANCUSKU\\. NJEGOVA\\n+BDJENJA U SEGOVSKOJ SPILJI\\. NAČIN, KAKO JE PUTO-\\n+VAO I ŽIVIO\\.$",
+   "\n••• Glava XIV. Put Dominikov u Španjolsku i Francusku. Njegova bdjenja u segovskoj spilji. Način, kako je putovao i živio\n"
+  ],
+  [
+   "^PETO PUTOVANJE SV\\. DOMINIKA U RIM\\. SMRT BL\\. REGI-\\n+NALDA\\. BL\\. JORDAN SAKSONAC STUPA U RED\\.$",
+   "\n••• Glava XV. Peto putovanje sv. Dominika u Rim. Smrt bl. Reginalda. Bl. Jordan Saksonac stupa u Red\n"
+  ],
+  [
+   "^PRVI OPĆENI ZBOR REDA\\. BORAVAK SV\\. DOMINIKA U\\n+LOMBARDIJI\\. USTANOVLJENJE TREĆEGA REDA\\.$",
+   "\n••• Glava XVI. Prvi općeni zbor Reda. Boravak sv. Dominika u Lombardiji. Ustanovljenje trećega Reda\n"
+  ],
+  [
+   "^ŠESTO I ZADNJE DOMINIKOVO PUTOVANJE U RIM\\. DRUGI\\n+OPĆENI ZBOR\\. BOLEST I SMRT SVETOG PATRIJARHA,$",
+   "\n••• Glava XVII. Šesto i zadnje Dominikovo putovanje u Rim. Drugi općeni zbor. Bolest i smrt svetog Patrijarha\n"
+  ],
+  [
+   "^PRIJENOS TIJELA SVETOGA DOMINIKA I NJEGOVO\\n+PROGLAŠENJE SVECEM\\.$",
+   "\n••• Glava XVIII. Prijenos tijela svetoga Dominika i njegovo proglašenje svecem\n"
+  ],
+  [
+   "^Pismo kardinalu Okiavifanu\\.\\n[\\s\\S]{0,69}?^•\\^\\) Pismo 42\\., upravljeno Henriku, nadbiskupu Sens-a\\.$",
+   ""
+  ],
+  [
+   "^V Sv\\. Matej, gl\\. 23, r\\. 10\\.$",
+   ""
+  ],
+  [
+   "^'\\) Na svrsi ćemo knjige dodati popis savremenih pisaca, iz\\n[\\s\\S]{0,589}?^\\($",
+   ""
+  ],
+  [
+   "^7, 1\\) Vidi latinsku raspravu Oca Bremond-a s natpisom: De\\n[\\s\\S]{0,358}?^kritički ovo pitanje, koje je predanje već odavna riješilo\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Ivanka bi proglašena blaženom od pape Lava XII\\. god\\.\\n[\\s\\S]{0,681}?^obitelj! \\(Opaska prevodilaca\\)\\.$",
+   ""
+  ],
+  [
+   "^Konstantin iz Orvieta, Život sv\\. Dominika, br\\. 3\\.$",
+   ""
+  ],
+  [
+   "^'\\) Učio je t\\. ZV\\. artes • liberales, što su obuhvatale trivium\\n[\\s\\S]{0,366}?^prev\\.\\)$",
+   ""
+  ],
+  [
+   "^Teodorik iz Apolde, Život sv\\. Dominika, gl\\. 1, br\\. 17 i 18\\.\\n[\\s\\S]{0,101}?^-\\) Proces u Bolonji, svjedočanstvo Brata Stjepana, br\\. 1\\.$",
+   ""
+  ],
+  [
+   "^' \\.Život svetog Dominika, gi\\. I\\. br\\. 8 i-slijed\\.$",
+   ""
+  ],
+  [
+   "^1\\) Sv\\. Mate/, gl\\. 10, r\\. 12, 13\\.$",
+   ""
+  ],
+  [
+   "^\\^ \\*\\) Pisma Inocencija III,, knj\\. VII\\., pismo 75\\.\\n[\\s\\S]{0,90}?^■-\\) Sv\\. Matej, gl\\. VII\\., r\\. 16\\.$",
+   ""
+  ],
+  [
+   "^1\\) Život sv\\. Dominika, gl\\. I\\., br\\. 16 i sijed\\.$",
+   ""
+  ],
+  [
+   "^'\\) Život svetog Dominika, gl\\. I\\., br\\. 20\\.$",
+   ""
+  ],
+  [
+   "^Bilo je kuća, u kojima su se uzgajale „savršene\", t\\. j\\. one, štb\\n[\\s\\S]{0,514}?^god\\. 1206\\. \\(Op\\. prevod\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^BI\\. Humbert, Život sv\\. Dominika, br\\. 44\\.\\n[\\s\\S]{0,84}?^Tav\\. II-$",
+   ""
+  ],
+  [
+   "^BI\\. Jprdan Saksonac, Život sv\\. Dominika, gl\\. I\\., br\\. 1\\.$",
+   ""
+  ],
+  [
+   "^1\\) Španjolska era prije popravka započinjala je 38 godina\\n[\\s\\S]{0,98}?^prije kršćanske, i tako je Don Diego preminuo god\\. 1207\\.$",
+   ""
+  ],
+  [
+   "^1\\) Glavni su savremeni povjesnici albigeškoga rata: Petar\\n[\\s\\S]{0,1166}?^boli\\) ili prijevara\\. Svijet je stvoren od zla početka, to jest od$",
+   ""
+  ],
+  [
+   "^đavla\\. Život je najveće zlo,, pa je sotonske djelo umnažati ga, a\\n[\\s\\S]{0,1189}?^rečemo okrutna, ali ih ne smijemo mjeriti današnjim mjerilom\\. Va-$",
+   ""
+  ],
+  [
+   "^Ijalo je da prođe nekoliko vijekova, dok smo do današnjeg napretka\\n[\\s\\S]{0,1193}?^ravljajući njezine dobre strane\\. U svakoj pšenici ima kukolja,\\* i u$",
+   ""
+  ],
+  [
+   "^svakoj ljudskoj ustanovi ima manjkavosti i nesavršenosti\\. \\.Mi pro-\\n[\\s\\S]{0,1176}?^Tr,ennung, sv\\. II, 1864/5, str\\. 21\\.$",
+   ""
+  ],
+  [
+   "^1\\) Čitatelj ne smije zaboraviti, da je Lacordaire pisao god\\.\\n[\\s\\S]{0,551}?^prev\\.\\)$",
+   ""
+  ],
+  [
+   "^Pisma Inocenci/a III\\., knj\\. X\\., pisnio 69\\. \\^$",
+   ""
+  ],
+  [
+   "^0 Knj\\. XI\\., pismo, 26\\., 27\\. i 28\\.$",
+   ""
+  ],
+  [
+   "^Sv\\. Matej gl\\. 23\\., r\\. 12\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Knjiga XIII\\., pismo 88\\.”“$",
+   ""
+  ],
+  [
+   "^1\\) Knj\\. XV\\., pismo 212\\.\\n[\\s\\S]{0,65}?^\"\\) Knj\\. XV\\., pismo 213\\.$",
+   ""
+  ],
+  [
+   "^Knj\\. XV\\. pismo 215\\.$",
+   ""
+  ],
+  [
+   "^Knj\\. XV\\., pismo 48\\.\\n[\\s\\S]{0,61}?^\\*\\) Petar de Vaulx-Cernay, Povijest Albigeiana, gl\\. LXXI\\.$",
+   ""
+  ],
+  [
+   "^Srv\\. Sabori od Lahbc-a\\^ sv\\. Xin\\., str\\. 888\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Opća povijest Lingvadoke, sv\\. IH\\.$",
+   ""
+  ],
+  [
+   "^Petar de Vaulx-Cernay Povijest Alhigežana gl\\. LXXXV1\\.$",
+   ""
+  ],
+  [
+   "^1\\) Sv\\. Luka, gl\\. 13\\., r\\. 33\\.\\n[\\s\\S]{0,70}?^-\\) Sv\\. Mat\\., gl\\. 24\\., r\\. 6\\.$",
+   ""
+  ],
+  [
+   "^Sv\\. Mat\\., gl\\., 5\\. r\\. 4\\.\\n[\\s\\S]{0,66}?^ova$",
+   ""
+  ],
+  [
+   "^\\*\\) Kronika, br\\. 2\\.\\n[\\s\\S]{0,115}?^■\\) N\\. mj\\., br\\. 12\\.$",
+   ""
+  ],
+  [
+   "^\\^\\) N\\. mj\\., br\\. 44\\.$",
+   ""
+  ],
+  [
+   "^Život sv\\. Dominika, ff!\\. II\\. br\\. 35\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) N\\. mj\\. gl\\. IV\\., br\\. 54\\.$",
+   ""
+  ],
+  [
+   "^Kao što Lacordaire nije smatrao potrebnim da izravno\\n[\\s\\S]{0,1915}?^upotrebljavati tu ustanovu protiv svojih političkih protivnika, papa$",
+   ""
+  ],
+  [
+   "^Grgtir IX\\. uzme god\\. 1232\\. stvar u svoje ruke i osnuje t\\. z\\.\\n[\\s\\S]{0,1952}?^govornosti službu, a neke je od njih Crkva postavila i na oltare;$",
+   ""
+  ],
+  [
+   "^tako n\\. pr\\. bi\\. Gvalu \\(f 1244\\), bi\\. Ivana, iz Salerna, bi\\. Ajmona\\n[\\s\\S]{0,1886}?^vali kao vještaci u teološkim i kanonskim pitanjima\\. \\(Op\\. prev\\.j\\.$",
+   ""
+  ],
+  [
+   "^\\^\\) Echard, Pisci damin\\. Reda, sv\\. 1\\., str\\. 9\\. u bilješci\\.\\n[\\s\\S]{0,127}?^t$",
+   ""
+  ],
+  [
+   "^Proces u Toulouse-i, br\\. 15\\.\\n[\\s\\S]{0,70}?^BI\\. Humbert, Život sv, Dominika, br\\. 39\\.$",
+   ""
+  ],
+  [
+   "^Teodorik iz Apolde, Život sv\\. Dominika, gl\\. III\\., br\\. 48\\.\\n[\\s\\S]{0,100}?^L$",
+   ""
+  ],
+  [
+   "^BI\\. Humbert, Život sv\\. Dominika, br\\. 48\\.$",
+   ""
+  ],
+  [
+   "^Sv\\. Luka, gl, 1\\., r\\. 28\\.$",
+   ""
+  ],
+  [
+   "^O postanku Ruzarija vidi raspravu o\\. Mamachi-ja u An-\\n[\\s\\S]{0,1277}?^J<>s ne bi bio Ruzarij, kojemu jezgra sastoji u razmišljaniu o taj$",
+   ""
+  ],
+  [
+   "^stava Otkupljenja roda ljudskoga\\. Ova bi otajstva — u početku ih\\n[\\s\\S]{0,1396}?^r$",
+   ""
+  ],
+  [
+   "^_ » \\.\\n[\\s\\S]{0,1319}?^L$",
+   ""
+  ],
+  [
+   "^lj Echard, Pisci Reda Propovjednika, sv\\. I\\., str\\. 2\\. u bilješci\\.\\n[\\s\\S]{0,166}?^sv\\. Dominika, gl\\. III\\., br\\. 45; Nikola de Treveth, Kronika\\.$",
+   ""
+  ],
+  [
+   "^1\\) Psalam 54\\., r\\. 23\\.$",
+   ""
+  ],
+  [
+   "^li Gerard iz Frachet-a, Životi Braće, knj\\. I\\., gl\\. 1\\.$",
+   ""
+  ],
+  [
+   "^1\\) Poslije zadnjeg ukinuća Redova u Italiji \\(1860—1873\\)\\n[\\s\\S]{0,352}?^Vitale, i odatle ide u sv\\. Antuna\\. \\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^V Konstitucije Reda Braće Propovjednika, Prolog, br\\. 3\\.$",
+   ""
+  ],
+  [
+   "^Bullarium Ord\\. Praed\\., sv\\. I\\., str\\. 2\\.$",
+   ""
+  ],
+  [
+   "^Bullarmm Ord\\. Praed\\., sv\\. I\\., str\\. 2\\.$",
+   ""
+  ],
+  [
+   "^2\\) Stjepan iz Salanhac-a, „Četiri stvari, u kojima je Bog\\n[\\s\\S]{0,98}?^odlikovao Red Braće Propovjednika\"\\.$",
+   ""
+  ],
+  [
+   "^Biillarium Ord\\. Praed\\., sv\\. I\\. str\\. 4\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, drugo svjedočanstvo\\. \\.\\n[\\s\\S]{0,85}?^-\\) BI\\. Humbert, Život sv\\. Dominika, br, 26\\.$",
+   ""
+  ],
+  [
+   "^Papa Lav XIII\\. svečano je potvrdio starodrevno štovanje\\n[\\s\\S]{0,399}?^svom Cartulaire-u, sv\\. 1\\. \\(Op\\. l\\)rev\\.\\)$",
+   ""
+  ],
+  [
+   "^Život sv\\. Dominika, gl\\. I\\.$",
+   ""
+  ],
+  [
+   "^Proces u Bolonji, svjedočanstvo Ivana iz Novarre, br, 2\\n[\\s\\S]{0,98}?^O njemu vidi bilješku na str\\. 21 \\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^1\\) Kostantin iz Orvieta, br\\. 21; bi\\. Humbert, br\\. 26\\.$",
+   ""
+  ],
+  [
+   "^1\\) Rukopis u Prouille-i, tiskan u „Spomenici tuiuskog sa-\\n[\\s\\S]{0,140}?^2 \\) Sv\\. Luka, gl\\. XIX\\. r\\. 42-44\\.$",
+   ""
+  ],
+  [
+   "^1\\) Budući da je povijest izgubila s oka sv\\. Dominika do\\n[\\s\\S]{0,416}?^ma i čak — u Splitu\\. Taj pisac u istom djelu \\(Annales Ord-$",
+   ""
+  ],
+  [
+   "^Praed\\., Napulj 1627\\. pod god\\. 1217\\. str\\. 196a\\) kaže, da je splitski\\n[\\s\\S]{0,1019}?^Listinu on dopušta mogućnost, da su ga utemeljili ti redovnici —$",
+   ""
+  ],
+  [
+   "^ta u prvo doba svi su samostani po Jugoslaviji spadali pod ugarsku\\n[\\s\\S]{0,998}?^Guncel u nekoj parnici između vranjskih Templara i rogovskog$",
+   ""
+  ],
+  [
+   "^opata imenuje kao suce i dva dominikanca \\(Srv\\. Smičiklas T\\.,\\n[\\s\\S]{0,1076}?^Smotri god\\. 1917\\. \\(Op\\. prev\\.\\)$",
+   ""
+  ],
+  [
+   "^Izvještaj Sestre Cecilije, br\\. 3\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a, Životi Braće, knj\\. IV\\. gl\\. 14\\.$",
+   ""
+  ],
+  [
+   "^V Izvještaj sestre Cecilije, br\\. 1\\.$",
+   ""
+  ],
+  [
+   "^1\\) To je jedna od onih t\\. zv\\. aheiropo'ietoi eikones Slika je\\n[\\s\\S]{0,491}?^1920\\., uvod prvoga sveska\\. \\(Op\\. prev\\.\\)$",
+   ""
+  ],
+  [
+   "^y Izvještaj sestre Cecilije, br\\. 18\\.$",
+   ""
+  ],
+  [
+   "^Izvještaj sestče Cecilije; br\\. 2\\.\\n[\\s\\S]{0,77}?^\\}$",
+   ""
+  ],
+  [
+   "^1\\) Sestra Cecilija Frangipani, zajedno s drugaricama Dianom\\n[\\s\\S]{0,160}?^Spomen se slavi na 9 lipnja\\. -\\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^1\\) Izvještaj sestre Cecilije, br\\. 14\\.$",
+   ""
+  ],
+  [
+   "^Bio je premješten iz Krakova na nadbiskupsku stolicu u\\n[\\s\\S]{0,95}?^\\^nježnu, te je početkom gfod\\. 1220\\. došao u Rim\\. \\(Op\\. prev\\.\\)\\. \\.$",
+   ""
+  ],
+  [
+   "^-\\) „Dirarum nidis domus opporiuna volucnim\"\\. Virg\\. Aen-,\\n[\\s\\S]{0,97}?^lib\\. Vili\\.$",
+   ""
+  ],
+  [
+   "^BI\\. Humbert, Život sv\\. Dominika\\^ br\\. 27\\.$",
+   ""
+  ],
+  [
+   "^9 Izvještaj sestre Cecilije, br\\. 7\\. \\^\\n[\\s\\S]{0,79}?^“\\) Izvještaj sestre Cecilije, br\\. 7\\.$",
+   ""
+  ],
+  [
+   "^1\\) Izvještaj sestre Cecilije, br\\. 6\\.$",
+   ""
+  ],
+  [
+   "^j\\* 1\\) U zadnje doba \\(od god\\. 1893\\.\\) nastanile su se u jednom\\n[\\s\\S]{0,842}?^\\*, 1897\\. \\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^Crkva sv\\. Sabine obnovljena je od god\\. 1914\\. do 1919\\.\\n[\\s\\S]{0,830}?^J\\., O\\. P\\., L Eglise de Sainie Sabine, Rim 1910\\. \\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a, Životi Braće, knj\\. IV\\., gl\\. 13\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a, Životi Braće, knj\\. I\\. gl\\. 5\\.$",
+   ""
+  ],
+  [
+   "^V Gerard iz Frachet-a, Životi Braće, knj\\. IV\\., gl\\. 10\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Gerard iz Fraehet-a, Životi Braće, knj\\. I\\., gl\\. 3\\.\\n[\\s\\S]{0,95}?^2\\) N\\. mj\\.$",
+   ""
+  ],
+  [
+   "^9 Gerard iz Frachet-a, Životi Braće, knj\\. I\\., gl\\. 3\\.$",
+   ""
+  ],
+  [
+   "^1\\) Gerard iz Frachet-a Životi Braće knj\\. IV\\., gl\\. 2\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a, Životi Braće, knj\\. I\\., g-l\\. 5\\.\\n[\\s\\S]{0,93}?^-\\) Ovaj je natpis sastavio Santeuil\\.$",
+   ""
+  ],
+  [
+   "^’ 1\\) Nijesu se zapravo Jakobinci sastajali u sv\\. Jakovu, već u\\n[\\s\\S]{0,165}?^\\(Op\\. prey\\.\\)\\.$",
+   ""
+  ],
+  [
+   "^Petar Cali\\. Život SV, Dominika\\^ br, 20\\.$",
+   ""
+  ],
+  [
+   "^1\\) Gerard iz Frachet-a, Životi Braće, knj\\. II\\., gl\\. 6\\.\\n[\\s\\S]{0,96}?^N\\. mj\\., knj\\. II\\., gl\\^ 7\\.$",
+   ""
+  ],
+  [
+   "^Proces a BolonjL svjedočanstvo brata Venture, br\\. 9\\.$",
+   ""
+  ],
+  [
+   "^1\\) Mamachi, Ljetopisi Reda Propovjednika \\(Annales Ord\\.\\n[\\s\\S]{0,95}?^Praed\\.\\) sv\\. 1\\., str\\. 60\\. Dodatka\\.$",
+   ""
+  ],
+  [
+   "^1 '■\\) Vincencije iz Beauvais-a, Speculam historiale, knj\\. XXX ,\\n[\\s\\S]{0,117}?^' -\\) Gerai'd' iz Frachet-a, Životi Braće, knj\\. IL, gl\\. 5\\.$",
+   ""
+  ],
+  [
+   "^'\\) Gerard iz Frachet-a, Životi Braće, knj\\. II\\., gl\\. 10\\.\\n[\\s\\S]{0,98}?^'X$",
+   ""
+  ],
+  [
+   "^\\*\\) Gerard iz Frachet-a, Životi Braće, knj\\. IL, gl\\. 6\\.\\n[\\s\\S]{0,214}?^1\\) Bernard Guidonis, Catalogus Magistroriim Ordinis\\.$",
+   ""
+  ],
+  [
+   "^Proces u Bolonji, svjedočanstvo Ivana iz Navarre, br\\. 3\\.\\n[\\s\\S]{0,99}?^1\\) Gerard iz Frachet-a, Životi Braće, knj\\. II\\., g-l\\. 25\\.$",
+   ""
+  ],
+  [
+   "^I 1\\) Proces u Bolonji, svjedočanstvo Rudolfa iz Faenze, br\\. 2\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, svjedočanstvo Stjepana iz Španjolske,\\n[\\s\\S]{0,100}?^br\\. 2\\.$",
+   ""
+  ],
+  [
+   "^Život sv, Dominikaf gl\\. II\\., br\\. 45\\.$",
+   ""
+  ],
+  [
+   "^Konstantin iz Orvieta, Život sv\\. Dominika, br\\. 37\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a, Životi Braće, knj\\. V\\., gl\\. 2\\.$",
+   ""
+  ],
+  [
+   "^BI\\. Jordan Saksonac, Život sv\\. Dominika, gl\\. III\\., br\\. 46\\.$",
+   ""
+  ],
+  [
+   "^1\\) Ove se riječi odnose samo na javno štovanje, potvrđeno\\n[\\s\\S]{0,219}?^svečanost pada na 12 veljače\\. \\(Op\\. prev\\.\\)$",
+   ""
+  ],
+  [
+   "^1\\) Gl\\. 50\\., r\\. 4, 5\\.$",
+   ""
+  ],
+  [
+   "^Život sv Dominika, g-I\\. IIL, br\\. 47 i slj\\.$",
+   ""
+  ],
+  [
+   "^Proces u Bolonji, svjedočanstvo Rudolfa ia Faenze, br\\. 4\\.\\n[\\s\\S]{0,99}?^-\\) N\\. mj\\., svjedočanstvo Pavla Mlečanina, br\\. 3\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, svjedočanstvo brata Bonvisi-ja, br\\. 3\\.\\n[\\s\\S]{0,145}?^BI, Humbert, Život sv\\. Dominika, br\\. 51\\.$",
+   ""
+  ],
+  [
+   "^1\\) Rodrig iz Cerrat-a, Život sv\\. Dominika, br\\. 31\\.\\n[\\s\\S]{0,93}?^IS$",
+   ""
+  ],
+  [
+   "^Teodorik iz Apolde, Život sv\\. Dominika, g\\^l\\. XVn, br\\. 209\\.\\n[\\s\\S]{0,145}?^BI\\. Humbert, Život sv\\. Dominika, br\\. 50\\.$",
+   ""
+  ],
+  [
+   "^2\\) Život sv\\. Dominika, gl\\. XVl, br\\. 186 i 187\\.$",
+   ""
+  ],
+  [
+   "^Život sv\\. Dominika, gl\\. XV\\. br\\. 174 i 175\\.$",
+   ""
+  ],
+  [
+   "^-\\) Povjesnici se ne slažu g-ledom na vrijeme, kad je bila os-\\n[\\s\\S]{0,825}?^je nastao, i mjesta, gdje je postao treći Red, već uopće sumnjaju,$",
+   ""
+  ],
+  [
+   "^da li ga je sv\\. Dominik ustanovio\\. Stvar konačno još nije riješena\\.\\n[\\s\\S]{0,793}?^tovnjaci u mnogim mjestima bili prisvojili dobra crkovna i ostav-$",
+   ""
+  ],
+  [
+   "^Ijali ih u nasljedstvo kao svoja vlastita\\.\\. Biskupi, prisiljeni prosjačiti,\\n[\\s\\S]{0,975}?^Dominici svojim su istraživanjem potvrdili navode bi\\. Rajmunda\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, svjedočanstvo Stjepana Španjolca br\\. 4\\.$",
+   ""
+  ],
+  [
+   "^Teodorik iz \\.\\^polde\\. Život sw\\. Dominika, gl\\. XXVII\\. br\\.\\n[\\s\\S]{0,162}?^tt\\) Gerard iz Frachet-a, Život Braće, knj\\. II\\., gl\\. 27\\.$",
+   ""
+  ],
+  [
+   "^Teodorik iz Apolde, Život sv\\. Dominika\\^ gl\\. XX\\. br\\. 234\\.\\n[\\s\\S]{0,215}?^BI\\. Humbert, Život sv\\. Dominika, br\\. 53\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, svjedočanstvo brata Venture, br\\. 7\\.\\n[\\s\\S]{0,240}?^3\\) N\\. mj\\. i br\\.$",
+   ""
+  ],
+  [
+   "^1\\) Proces u Bolonji, svjedočanstvo brata Venturs br\\. 7\\.\\n[\\s\\S]{0,97}?^-\\) N\\. mj\\. i br\\.$",
+   ""
+  ],
+  [
+   "^Gerard iz Frachet-a\\. Životi Braće, knj\\. II\\., gl\\. 29\\.\\n[\\s\\S]{0,95}?^1\\) Gerard iz Frachet-a, Životi Braće, knj, II\\., gl\\. 23\\.$",
+   ""
+  ],
+  [
+   "^1\\) Život sv\\. Dominika, gl\\. IV\\., br\\. 75 i slj\\.$",
+   ""
+  ],
+  [
+   "^V Okružno pismo Braći, u Ada Sandoram Bollandista, I\\.i\\n[\\s\\S]{0,120}?^N\\. mj\\., i str\\.$",
+   ""
+  ],
+  [
+   "^Stjepan iz Salanhac-a, četiri stvari, kojima je Bog pro-\\n[\\s\\S]{0,129}?^2\\) Gl\\. 6\\.$",
+   ""
+  ],
+  [
+   "^Dan je svečanosti sv\\. Dominika bio zapremljen od svet-\\n[\\s\\S]{0,162}?^stavi u taj dan svečanost Preobraženja Isusova na uspomenu po-$",
+   ""
+  ],
+  [
+   "^bjede sv\\. Ivana Kapistrana i Sibinjanin - Janka pod Beogradom\\n[\\s\\S]{0,529}?^Pontificum, br\\. 9489\\. \\(Op\\. prev\\.\\)$",
+   ""
+  ],
+  [
+   "^1\\) Radnja je bila povjerena glasovitom umjetniku Nikoli iz\\n[\\s\\S]{0,962}?^\\(Op\\. prev\\.\\)\\.$",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_]-\\n)(?:[Iil1\\W]{1,3} )(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "^(?:„|\\.\\.|,,)(?=[a-zčćšžđ])(?!„već je veselo|„u Betaniju|„da prenesu)",
+   ""
+  ],
+  [
+   "^„(?=Roger-a, koji|Božić, kad|Red bio u mnogim|Istine hodeći)",
+   ""
+  ],
+  [
+   "(?<=pomagali poslanike\\.) Puk\\nje pak tako prezirao[\\s\\S]{0,700}?koga su mogli“[^ \\n]*",
+   " […]\n\n"
+  ]
+ ],
+ "start": "^••• Glava I",
+ "stop": "^SVRHA$",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "run": "^\\W*(\\d+\\W*)?(Sv.{1,4}i D[a-z.]+k?|Svet! Dominik|Glav. [XVIlnm]+\\W{0,3}( ?\\d+)?\\W*)$|^SVRHA|^Tav\\. ",
+ "fix": [
+  [
+   "[’'‘]?\\^\\)|\\*\\*-\\)|“\\)| \\^(?=\\s|$)",
+   ""
+  ],
+  [
+   "■ ?",
+   ""
+  ],
+  [
+   "(?<!\\w)kbncu(?!\\w)",
+   "koncu"
+  ],
+  [
+   "(?<!\\w)kišćanski(?!\\w)",
+   "kršćanski"
+  ],
+  [
+   "(?<!\\w)nastojahja(?!\\w)",
+   "nastojanja"
+  ],
+  [
+   "(?<!\\w)j’nvestiture(?!\\w)",
+   "investiture"
+  ],
+  [
+   "(?<!\\w)bogfomo-'",
+   "bogomo-"
+  ],
+  [
+   "(?<!\\w)kioz(?!\\w)",
+   "kroz"
+  ],
+  [
+   "(?<!\\w)Kioz(?!\\w)",
+   "Kroz"
+  ],
+  [
+   "(?<!\\w)heieza(?!\\w)",
+   "hereza"
+  ],
+  [
+   "(?<!\\w)većtamo(?!\\w)",
+   "već tamo"
+  ],
+  [
+   "(?<!\\w)otvorao(?!\\w)",
+   "otvarao"
+  ],
+  [
+   "(?<!\\w)velikv(?!\\w)",
+   "veliku"
+  ],
+  [
+   "(?<!\\w)pijelog(?!\\w)",
+   "cijelog"
+  ],
+  [
+   "(?<!\\w)pi'ovodio(?!\\w)",
+   "provodio"
+  ],
+  [
+   "(?<!\\w)iipoznanje(?!\\w)",
+   "upoznanje"
+  ],
+  [
+   "(?<!\\w)ižvršivanja(?!\\w)",
+   "izvršivanja"
+  ],
+  [
+   "(?<!\\w)posijeđelom(?!\\w)",
+   "posijeđelom"
+  ],
+  [
+   "(?<!\\w)step'ona(?!\\w)",
+   "stepena"
+  ],
+  [
+   "(?<!\\w)valja'ipred(?!\\w)",
+   "valja i pred"
+  ],
+  [
+   "(?<!\\w)podstarješin'om(?!\\w)",
+   "podstarješinom"
+  ],
+  [
+   "(?<!\\w)lijetko(?!\\w)",
+   "rijetko"
+  ],
+  [
+   "(?<!\\w)jzaželjeti(?!\\w)",
+   "zaželjeti"
+  ],
+  [
+   "(?<!\\w)srcu'rastužiše(?!\\w)",
+   "srcu rastužiše"
+  ],
+  [
+   "(?<!\\w)btje(?!\\w)",
+   "htje"
+  ],
+  [
+   "(?<!\\w)biskuji(?!\\w)",
+   "biskup"
+  ],
+  [
+   "(?<!\\w)niu(?!\\w)",
+   "mu"
+  ],
+  [
+   "(?<!\\w)pozoino(?!\\w)",
+   "pozorno"
+  ],
+  [
+   "(?<!\\w)otimljuči(?!\\w)",
+   "otimljući"
+  ],
+  [
+   "(?<!\\w)kojima’se(?!\\w)",
+   "kojima se"
+  ],
+  [
+   "(?<!\\w)fse(?!\\w)",
+   "se"
+  ],
+  [
+   "(?<!\\w)kbću(?!\\w)",
+   "kuću"
+  ],
+  [
+   "(?<!\\w)gqtovo(?!\\w)",
+   "gotovo"
+  ],
+  [
+   "(?<!\\w)vksteoskih(?!\\w)",
+   "vlasteoskih"
+  ],
+  [
+   "(?<!\\w)sttaha(?!\\w)",
+   "straha"
+  ],
+  [
+   "(?<!\\w)rođenpj(?!\\w)",
+   "rođenoj"
+  ],
+  [
+   "(?<!\\w)gkvu(?!\\w)",
+   "glavu"
+  ],
+  [
+   "(?<!\\w)prostodusnoscu(?!\\w)",
+   "prostodušnošću"
+  ],
+  [
+   "(?<!\\w)jgfl(?!\\w)",
+   "gl"
+  ],
+  [
+   "(?<!\\w)svhkom(?!\\w)",
+   "svakom"
+  ],
+  [
+   "(?<!\\w)rfedjelje(?!\\w)",
+   "nedjelje"
+  ],
+  [
+   "(?<!\\w)crkovrilm(?!\\w)",
+   "crkovnim"
+  ],
+  [
+   "(?<!\\w)stmteške(?!\\w)",
+   "strateške"
+  ],
+  [
+   "(?<!\\w)bic\\?",
+   "bio"
+  ],
+  [
+   "(?<!\\w)mi\\.šljenja(?!\\w)",
+   "mišljenja"
+  ],
+  [
+   "(?<!\\w)bio'živ(?!\\w)",
+   "bio živ"
+  ],
+  [
+   "(?<!\\w)vratitna(?!\\w)",
+   "vratima"
+  ],
+  [
+   "(?<!\\w)odtžati(?!\\w)",
+   "održati"
+  ],
+  [
+   "(?<!\\w)btvoriše(?!\\w)",
+   "otvoriše"
+  ],
+  [
+   "(?<!\\w)srčariijega(?!\\w)",
+   "srčanijega"
+  ],
+  [
+   "(?<!\\w)negfo(?!\\w)",
+   "nego"
+  ],
+  [
+   "(?<!\\w)bild(?!\\w)",
+   "bilo"
+  ],
+  [
+   "(?<!\\w)uiahnitom(?!\\w)",
+   "mahnitom"
+  ],
+  [
+   "(?<!\\w)tdga(?!\\w)",
+   "toga"
+  ],
+  [
+   "(?<!\\w)vojnikadapače(?!\\w)",
+   "vojnika, dapače"
+  ],
+  [
+   "(?<!\\w)tgluskoj(?!\\w)",
+   "tuluskoj"
+  ],
+  [
+   "(?<!\\w)kardinala'Bertranda(?!\\w)",
+   "kardinala Bertranda"
+  ],
+  [
+   "(?<!\\w)uvjerlše(?!\\w)",
+   "uvjeriše"
+  ],
+  [
+   "(?<!\\w)pokrov'ha(?!\\w)",
+   "pokrov na"
+  ],
+  [
+   "(?<!\\w)zeihlje(?!\\w)",
+   "zemlje"
+  ],
+  [
+   "(?<!\\w)g\\^rada(?!\\w)",
+   "grada"
+  ],
+  [
+   "(?<!\\w)plmala(?!\\w)",
+   "Imala"
+  ],
+  [
+   "(?<!\\w)ubijad\\)",
+   "ubija."
+  ],
+  [
+   "(?<!\\w)skkdu(?!\\w)",
+   "skladu"
+  ],
+  [
+   "(?<!\\w)ženamaZ\\)",
+   "ženama.\""
+  ],
+  [
+   "(?<!\\w)naćem(?!\\w)",
+   "mačem"
+  ],
+  [
+   "(?<!\\w)grrofa(?!\\w)",
+   "grofa"
+  ],
+  [
+   "(?<!\\w)vrijl\\^e(?!\\w)",
+   "vrijeme"
+  ],
+  [
+   "(?<!\\w)neizmjemosti(?!\\w)",
+   "neizmjernosti"
+  ],
+  [
+   "(?<!\\w)pi'iti(?!\\w)",
+   "primiti"
+  ],
+  [
+   "(?<!\\w)samostait(?!\\w)",
+   "samostan"
+  ],
+  [
+   "(?<!\\w)ošlm(?!\\w)",
+   "osim"
+  ],
+  [
+   "(?<!\\w)bishupa(?!\\w)",
+   "biskupa"
+  ],
+  [
+   "(?<!\\w)razlićnosti(?!\\w)",
+   "različnosti"
+  ],
+  [
+   "(?<!\\w)trijemov'a(?!\\w)",
+   "trijemova"
+  ],
+  [
+   "(?<!\\w)su'stare(?!\\w)",
+   "su stare"
+  ],
+  [
+   "(?<!\\w)neka'siđe(?!\\w)",
+   "neka siđe"
+  ],
+  [
+   "(?<!\\w)riamislio(?!\\w)",
+   "namislio"
+  ],
+  [
+   "(?<!\\w)suprotlvštinama(?!\\w)",
+   "suprotivštinama"
+  ],
+  [
+   "(?<!\\w)jjne(?!\\w)",
+   "ime"
+  ],
+  [
+   "(?<!\\w)vrijerhe(?!\\w)",
+   "vrijeme"
+  ],
+  [
+   "(?<!\\w)3siskoga(?!\\w)",
+   "Asiskoga"
+  ],
+  [
+   "(?<!\\w)njima'bukti(?!\\w)",
+   "njima bukti"
+  ],
+  [
+   "(?<!\\w)papipskom(?!\\w)",
+   "papinskom"
+  ],
+  [
+   "(?<!\\w)narodiiha(?!\\w)",
+   "narodima"
+  ],
+  [
+   "(?<!\\w)svojon\\)",
+   "svojom"
+  ],
+  [
+   "(?<!\\w)krepostijj(?!\\w)",
+   "kreposti."
+  ],
+  [
+   "(?<!\\w)da'uživa(?!\\w)",
+   "da uživa"
+  ],
+  [
+   "(?<!\\w)sakupilo'u(?!\\w)",
+   "sakupilo u"
+  ],
+  [
+   "(?<!\\w)k'onak(?!\\w)",
+   "konak"
+  ],
+  [
+   "(?<!\\w)jjdijelio(?!\\w)",
+   "udijelio"
+  ],
+  [
+   "(?<!\\w)veorila(?!\\w)",
+   "veoma"
+  ],
+  [
+   "(?<!\\w)obllažahu(?!\\w)",
+   "obilažahu"
+  ],
+  [
+   "(?<!\\w)pbžuriše(?!\\w)",
+   "požuriše"
+  ],
+  [
+   "(?<!\\w)cestej(?!\\w)",
+   "ceste"
+  ],
+  [
+   "(?<!\\w)uski'isT(?!\\w)",
+   "uskrisi"
+  ],
+  [
+   "(?<!\\w)g'las(?!\\w)",
+   "glas"
+  ],
+  [
+   "(?<!\\w)pokajase(?!\\w)",
+   "pokajaše"
+  ],
+  [
+   "(?<!\\w)kljuće(?!\\w)",
+   "ključe"
+  ],
+  [
+   "(?<!\\w)rorieći(?!\\w)",
+   "roneći"
+  ],
+  [
+   "(?<!\\w)stanovafa(?!\\w)",
+   "stanovala"
+  ],
+  [
+   "(?<!\\w)minioišla(?!\\w)",
+   "mimoišla"
+  ],
+  [
+   "(?<!\\w)prisuthosti(?!\\w)",
+   "prisutnosti"
+  ],
+  [
+   "(?<!\\w)pi'vi(?!\\w)",
+   "prvi"
+  ],
+  [
+   "(?<!\\w)vrhovno'g(?!\\w)",
+   "vrhovnog"
+  ],
+  [
+   "(?<!\\w)ćisterciski(?!\\w)",
+   "cisterciski"
+  ],
+  [
+   "(?<!\\w)takđ(?!\\w)",
+   "tako"
+  ],
+  [
+   "(?<!\\w)pretvoritspilju(?!\\w)",
+   "pretvori spilju"
+  ],
+  [
+   "(?<!\\w)uifaekšati(?!\\w)",
+   "umekšati"
+  ],
+  [
+   "(?<!\\w)pokorasačuvala(?!\\w)",
+   "pokora sačuvala"
+  ],
+  [
+   "(?<!\\w)pjjsmu(?!\\w)",
+   "pismu"
+  ],
+  [
+   "(?<!\\w)otputol(?!\\w)",
+   "otputo"
+  ],
+  [
+   "(?<!\\w)fnalo(?!\\w)",
+   "malo"
+  ],
+  [
+   "(?<!\\w)je'odjeven(?!\\w)",
+   "je odjeven"
+  ],
+  [
+   "(?<!\\w)zanepiarivao(?!\\w)",
+   "zanemarivao"
+  ],
+  [
+   "(?<!\\w)da'se(?!\\w)",
+   "da se"
+  ],
+  [
+   "(?<!\\w)maJiao(?!\\w)",
+   "mahao"
+  ],
+  [
+   "(?<!\\w)uša'o(?!\\w)",
+   "ušao"
+  ],
+  [
+   "(?<!\\w)odfazivala(?!\\w)",
+   "odrazivala"
+  ],
+  [
+   "(?<!\\w)rhoć(?!\\w)",
+   "moć"
+  ],
+  [
+   "(?<!\\w)razdijejiše(?!\\w)",
+   "razdijeliše"
+  ],
+  [
+   "(?<!\\w)moćnirh(?!\\w)",
+   "moćnim"
+  ],
+  [
+   "(?<!\\w)ipratio(?!\\w)",
+   "pratio"
+  ],
+  [
+   "(?<!\\w)tajnuj(?!\\w)",
+   "tajnu,"
+  ],
+  [
+   "(?<!\\w)presahhe(?!\\w)",
+   "presahne"
+  ],
+  [
+   "(?<!\\w)tbga(?!\\w)",
+   "toga"
+  ],
+  [
+   "(?<!\\w)nala'žaše(?!\\w)",
+   "nalažaše"
+  ],
+  [
+   "(?<!\\w)krepbsti(?!\\w)",
+   "kreposti"
+  ],
+  [
+   "(?<!\\w)kohversima(?!\\w)",
+   "konversima"
+  ],
+  [
+   "(?<!\\w)i\\^rosi(?!\\w)",
+   "isprosi"
+  ],
+  [
+   "(?<!\\w)bfat(?!\\w)",
+   "brat"
+  ],
+  [
+   "(?<!\\w)mog\\^i(?!\\w)",
+   "mogli"
+  ],
+  [
+   "(?<!\\w)stalfeža(?!\\w)",
+   "staleža"
+  ],
+  [
+   "(?<!\\w)mu'u(?!\\w)",
+   "mu u"
+  ],
+  [
+   "(?<!\\w)tiiluski(?!\\w)",
+   "tuluski"
+  ],
+  [
+   "(?<!\\w)d\\^et(?!\\w)",
+   "deset"
+  ],
+  [
+   "(?<!\\w)drffgog(?!\\w)",
+   "drugog"
+  ],
+  [
+   "(?<!\\w)SV\\.",
+   "sv."
+  ],
+  [
+   "(?<!\\w)na ćelu vojnika(?!\\w)",
+   "na čelu vojnika"
+  ],
+  [
+   "(?<!\\w)vojnUj(?!\\w)",
+   "vojnu"
+  ],
+  [
+   "(?<!\\w)prigol vorima(?!\\w)",
+   "prigovorima"
+  ],
+  [
+   "(?<!\\w)otputol vaše(?!\\w)",
+   "otputovaše"
+  ],
+  [
+   "(?<!\\w)Rjmundima(?!\\w)",
+   "Rajmundima"
+  ],
+  [
+   "(?<!\\w)fJune(?!\\w)",
+   "pune"
+  ],
+  [
+   "(?<!\\w)prostodusnoscu(?!\\w)",
+   "prostodušnošću"
+  ],
+  [
+   "(?<!\\w)zanemarivao(?!\\w)",
+   "zanemarivao"
+  ],
+  [
+   "(?<!\\w)pripomagahif(?!\\w)",
+   "pripomagahu"
+  ],
+  [
+   "(?<!\\w)vidjetiuvede(?!\\w)",
+   "vidjeti uvede"
+  ],
+  [
+   "(?<!\\w)podizvjesno(?!\\w)",
+   "pod izvjesno"
+  ],
+  [
+   "(?<!\\w)tii(?!\\w)",
+   "tu"
+  ],
+  [
+   "(?<!\\w)lajprometniji(?!\\w)",
+   "najprometniji"
+  ],
+  [
+   "(?<!\\w)jveseo(?!\\w)",
+   "veseo"
+  ],
+  [
+   "(?<!\\w)vbde(?!\\w)",
+   "vode"
+  ],
+  [
+   "(?<!\\w)odv\\^fć(?!\\w)",
+   "odveć"
+  ],
+  [
+   "(?<!\\w)havješćivati(?!\\w)",
+   "naviješćivati"
+  ],
+  [
+   "(?<!\\w)nć\\\\slijede(?!\\w)",
+   "naslijede"
+  ],
+  [
+   "(?<!\\w)l\\^ao(?!\\w)",
+   "kao"
+  ],
+  [
+   "(?<!\\w)odvojitijer(?!\\w)",
+   "odvojiti, jer"
+  ],
+  [
+   "(?<!\\w)pobožhost(?!\\w)",
+   "pobožnost"
+  ],
+  [
+   "(?<!\\w)koja\\^sastoji(?!\\w)",
+   "koja sastoji"
+  ],
+  [
+   "(?<!\\w)zadiioj(?!\\w)",
+   "zadnjoj"
+  ],
+  [
+   "(?<!\\w)l>ilo(?!\\w)",
+   "bilo"
+  ],
+  [
+   "(?<!\\w)čudnova,to(?!\\w)",
+   "čudnovato"
+  ],
+  [
+   "(?<!\\w)Isukri\\^te(?!\\w)",
+   "Isukriste"
+  ],
+  [
+   "(?<!\\w)c\\^vako(?!\\w)",
+   "ovako"
+  ],
+  [
+   "(?<!\\w)osta\\\\iti(?!\\w)",
+   "ostaviti"
+  ],
+  [
+   "(?<!\\w)ra,zvije(?!\\w)",
+   "razvije"
+  ],
+  [
+   "(?<!\\w)daq,a(?!\\w)",
+   "dana"
+  ],
+  [
+   "(?<!\\w)bolesn’og(?!\\w)",
+   "bolesnog"
+  ],
+  [
+   "(?<!\\w)radost'Braće(?!\\w)",
+   "radost Braće"
+  ],
+  [
+   "(?<!\\w)hovijih(?!\\w)",
+   "novijih"
+  ],
+  [
+   "(?<!\\w)bf(?!\\w)",
+   "bi"
+  ],
+  [
+   "(?<!\\w)izglođanp(?!\\w)",
+   "izglođano"
+  ],
+  [
+   "(?<!\\w)čavlć(?!\\w)",
+   "čavle"
+  ],
+  [
+   "(?<!\\w)poljup>cima(?!\\w)",
+   "poljupcima"
+  ],
+  [
+   "(?<!\\w)jacunditatem(?!\\w)",
+   "jucunditatem"
+  ],
+  [
+   "(?<!\\w)svetogf(?!\\w)",
+   "svetog"
+  ],
+  [
+   "(?<!\\w)svjedočaoSjtva(?!\\w)",
+   "svjedočanstva"
+  ],
+  [
+   "(?<!\\w)pjegove(?!\\w)",
+   "njegove"
+  ],
+  [
+   "(?<!\\w)ostvarenjp(?!\\w)",
+   "ostvarenju"
+  ],
+  [
+   "(?<!\\w)prfprosto(?!\\w)",
+   "priprosto"
+  ],
+  [
+   "(?<!\\w)nijeniima(?!\\w)",
+   "nijemima"
+  ],
+  [
+   "(?<!\\w)tunijiu(?!\\w)",
+   "tuniku"
+  ],
+  [
+   "(?<!\\w)se'u(?!\\w)",
+   "se u"
+  ],
+  [
+   "(?<!\\w)odv\\^fć(?!\\w)",
+   "odveć"
+  ],
+  [
+   "(?<!\\w)du\\^om(?!\\w)",
+   "dugom"
+  ],
+  [
+   "(?<!\\w)pi\\^t(?!\\w)",
+   "put"
+  ],
+  [
+   "(?<!\\w)nije\\^se(?!\\w)",
+   "nije se"
+  ],
+  [
+   "(?<!\\w)Pi'ijateljstvo(?!\\w)",
+   "Prijateljstvo"
+  ],
+  [
+   "(?<!\\w)Božjega'u(?!\\w)",
+   "Božjega u"
+  ],
+  [
+   "(?<!\\w)obećao‘ono(?!\\w)",
+   "obećao ono"
+  ],
+  [
+   "(?<!\\w)bit'ali(?!\\w)",
+   "bit' ali"
+  ],
+  [
+   "»\\^a(?!\\w)",
+   "»da"
+  ],
+  [
+   "(?<!\\w)Boga,\\*njegov(?!\\w)",
+   "Boga, njegov"
+  ],
+  [
+   "(?<!\\w)y\\\\tanazija(?!\\w)",
+   "Atanazija"
+  ],
+  [
+   "(?<!\\w)rahe(?!\\w)",
+   "rane"
+  ],
+  [
+   "(?<!\\w)bogomo- ljama(?!\\w)",
+   "bogomoljama"
+  ],
+  [
+   "(?<!\\w)bre- žuljaka(?!\\w)",
+   "brežuljaka"
+  ],
+  [
+   "(?<!\\w)ve-, likodušni(?!\\w)",
+   "velikodušni"
+  ],
+  [
+   "(?<!\\w)ygospodin(?!\\w)",
+   "gospodin"
+  ],
+  [
+   "\"lolitva(?!\\w)",
+   "\"molitva"
+  ],
+  [
+   "(?<!\\w)paso-n(?!\\w)",
+   "pasom"
+  ],
+  [
+   "(?<!\\w)di-ugog(?!\\w)",
+   "drugog"
+  ],
+  [
+   "(?<!\\w)Dominil(?!\\w)",
+   "Dominik"
+  ],
+  [
+   "(?<!\\w)u\\. Mletke(?!\\w)",
+   "u Mletke"
+  ],
+  [
+   "(?<!\\w)prehranu he pouzdava(?!\\w)",
+   "prehranu ne pouzdava"
+  ],
+  [
+   "(?<!\\w)luteranskog sabora(?!\\w)",
+   "lateranskog sabora"
+  ],
+  [
+   "\\bBI\\. ",
+   "Bl. "
+  ],
+  [
+   "\\bbi\\. (?=[A-ZČĆŠŽ])",
+   "bl. "
+  ],
+  [
+   " (?=“$|\"$)",
+   ""
+  ],
+  [
+   "(^|[.!?:„\"“»] ?)Ij(?=[aeiouš])",
+   "\\1Lj"
+  ],
+  [
+   "\\bIj(?=[aeiouš])",
+   "lj"
+  ],
+  [
+   "\\b(dru|ne|njihovo|njezino|sveto|njego|nje|sta|dugo|kako|bla|to|sto)g-(?=[aeiouolr])",
+   "\\1g"
+  ],
+  [
+   "svečev go\\\\nor",
+   "svečev govor"
+  ],
+  [
+   "spro\\\\eo",
+   "sproveo"
+  ]
+ ],
+ "names": [
+  "tuluski",
+  "tuluskoj",
+  "tuluskog",
+  "tuluskoga",
+  "tuluske",
+  "tulusku",
+  "tuluska",
+  "tuluskom",
+  "tuluskih",
+  "tuluskim",
+  "aragonskoga",
+  "naplećak",
+  "univerzi",
+  "cisterciskog",
+  "cisterciski",
+  "cisterciskom",
+  "cisterciskoj",
+  "cisterciske",
+  "apijske",
+  "apijsku",
+  "podpriora",
+  "podpriorom",
+  "pratijaše",
+  "narbonske",
+  "narbonski",
+  "narbonskoj",
+  "narbonska",
+  "grofiju",
+  "albigeški",
+  "albigeškoga",
+  "albigeška",
+  "albigeškoj",
+  "albigeškog",
+  "markizat",
+  "pridavaju",
+  "asiskim",
+  "asiskog",
+  "sedamstoljetnog",
+  "dijecezanskom",
+  "dijecezanskog",
+  "interdikt",
+  "interdiktom",
+  "hotjele",
+  "blagosivljala",
+  "konversa",
+  "konvers",
+  "konverasa",
+  "konversima",
+  "nemrsenja",
+  "nemrsenje",
+  "nemrsu",
+  "nadživje",
+  "cemenat",
+  "jeruzolimskih",
+  "izvjedljivca",
+  "valdeske",
+  "obrazine",
+  "okrabuljiše",
+  "prodičena",
+  "podvrgnućem",
+  "dogotovljavao",
+  "evropskog",
+  "saradnja",
+  "onamošnjeg",
+  "dominikanke",
+  "kastilskog",
+  "obnovne",
+  "cjelovao",
+  "heroičku",
+  "lebdijaše",
+  "povrnuta",
+  "obaznaše",
+  "zgraditi",
+  "suproćstavite",
+  "suproćstaviti",
+  "burgundijskih",
+  "circulus",
+  "vitiosus",
+  "hajahu",
+  "izrugavala",
+  "apostolstvom",
+  "tumačiteljica",
+  "pirenejskih",
+  "sagrađenja",
+  "konseranskog",
+  "foix",
+  "najodličnijoj",
+  "catholici",
+  "nedokučljivim",
+  "zamjernijom",
+  "raspršalo",
+  "rvajući",
+  "uapšenje",
+  "kolnskoga",
+  "afektovani",
+  "četrnaestgodišnjega",
+  "zamjenitim",
+  "viskont",
+  "vojskovođ",
+  "razložitijim",
+  "vjerolomštva",
+  "burgunski",
+  "cijeniše",
+  "interesovani",
+  "uplićalo",
+  "dvouman",
+  "sporazumka",
+  "rasparčana",
+  "valjujući",
+  "bjegtinaca",
+  "ištekavši",
+  "lionske",
+  "gilles",
+  "posvjedočavali",
+  "prouilleske",
+  "prouille",
+  "susreše",
+  "obijeđeni",
+  "obijeđenje",
+  "dušeke",
+  "motaka",
+  "obezbjedio",
+  "bretonskoga",
+  "harnoj",
+  "vienskoga",
+  "sveudiljnost",
+  "bisaga",
+  "crevlje",
+  "ubuhvatiše",
+  "pramaljeća",
+  "cenobiske",
+  "koralnoj",
+  "koralne",
+  "koralni",
+  "capitulum",
+  "culparum",
+  "hijerarhičke",
+  "uzlazeči",
+  "odaslanikom",
+  "takmenjem",
+  "kapituli",
+  "premonstrateška",
+  "spratove",
+  "pribjeglice",
+  "gorerečenog",
+  "osamnaestorice",
+  "homagijalnog",
+  "uzmnožavate",
+  "konzistoriju",
+  "popunjale",
+  "vršilac",
+  "ostijskog",
+  "bogoljubnijim",
+  "montfortski",
+  "prujskom",
+  "nomentanske",
+  "dominikankinja",
+  "tuskulanskog",
+  "nepoznancem",
+  "uskolebaše",
+  "rekluze",
+  "rekluza",
+  "krakovskog",
+  "krakovske",
+  "krakovskim",
+  "uskrsenju",
+  "ivanovcem",
+  "dopunjkom",
+  "vajana",
+  "statio",
+  "orleanskim",
+  "orleanska",
+  "grnjahu",
+  "stirps",
+  "conditur",
+  "incunabula",
+  "zgledajući",
+  "svagdane",
+  "bićevao",
+  "segovijska",
+  "zasnovatelju",
+  "bakalaurejem",
+  "đakonata",
+  "lombardijske",
+  "lombardijskih",
+  "lombardijsku",
+  "lombardijskoj",
+  "vazdašnja",
+  "nevjerovatnu",
+  "svakoje",
+  "hrek",
+  "naseljivati",
+  "vlasnosti",
+  "kostrijetom",
+  "definitori",
+  "obađe",
+  "orto",
+  "premučao",
+  "kažnjivaše",
+  "spavalištu",
+  "ukoravana",
+  "uskrisao",
+  "katedratičko",
+  "savremeni",
+  "burgundijskih",
+  "razasla",
+  "hlepili",
+  "investiture",
+  "prouilleskom",
+  "posvjedočavala",
+  "zbjegoše",
+  "potićaje",
+  "podstarješinom",
+  "poglaviče",
+  "izrugavala",
+  "prkosnika",
+  "naviješćaju",
+  "usve",
+  "ostranite",
+  "segovskoj",
+  "obnemoglost",
+  "bdijaše",
+  "problijeđuju",
+  "difinitorima",
+  "odvjetovanja",
+  "ispadak",
+  "arhiprezbiterima",
+  "prepozitima",
+  "riđasti",
+  "vođima",
+  "glusima",
+  "iscjelivaše",
+  "neprispodobljivu",
+  "crkovnog",
+  "odrazivala",
+  "prodičiše",
+  "ucvijeljenosti",
+  "uobrazivanja",
+  "poglavitija",
+  "htjedbude",
+  "jucunditatem",
+  "izočnost",
+  "otimljući",
+  "posijeđelom"
+ ],
+ "sub": [
+  [
+   "^(?!•••)(?:[ \\'’,.;:•■^|/\\\\_*°~<>{}\\[\\]-]+)(?=\\w)",
+   ""
+  ],
+  [
+   "^[jrft] (?=[a-zčćšžđ]{2,}[^\\n]{25})",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_.,;:!?\"“”])[;:,.]{0,1}[\\^■•♦®\\\\{}<>|_~©°*/]+(?=[\\s,.;:?!]|$)",
+   ""
+  ],
+  [
+   "(?<=[\\s„(-])[\\^■•♦®\\\\{}<>|_~©°*/]+ ?(?=[^\\W\\d_])",
+   ""
+  ],
+  [
+   "(?<=[.,;:!?\"“”])\\s?[\\'’‘\\-]{0,2}[\\^■•♦®\\\\{}<>|_~©°*/]+\\)?(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=\\s)[\\^■•♦®\\\\{}<>|_~©°*/]+(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_])[}’\\']+\\)|(?<=\\d)\\}\\)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_]-) [\\'’^]$",
+   ""
+  ],
+  [
+   "(?<=[\\s])['’](?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])['’](?=[\\s,.;])",
+   ""
+  ]
+ ],
+ "rename": {
+  "Glava VI. Apostolsko djelovanje sv. Dominika od početka albigeškoga rata do četvrtoga lateranskog sabora. Ustanovljenje sv. Ruzarija. Sv. Dominik i nj": "Glava VI. Apostolsko djelovanje sv. Dominika od početka albigeškoga rata do četvrtoga lateranskog sabora. Ustanovljenje sv. Ruzarija. Sv. Dominik i njegovi prvi učenici u Toulouse-i"
+ }
+}

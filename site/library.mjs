@@ -1,5 +1,6 @@
 // Loads every book, numbers its passages and lays it out on reader pages.
 import { loadCatalog, loadBook, words } from "./passages.mjs";
+import { edition } from "./editions.mjs";
 
 const AIM = 2300, LIMIT = 3600;
 export const SHELVES = [
@@ -35,15 +36,15 @@ export function verses(p) {                                   // [first, last] v
 
 export function sectionRef(book, s) {
   if (book.shelf !== "scripture") return s.path.join(", ");
-  return s.path[0] + " " + s.path[1].replace(/\D+/g, "");
+  return s.path[0] + " " + s.path[1].replace(/\D+/g, "");      // "Matthew 5"
 }
 
-let memo;
-export function library() {
-  if (memo) return memo;
+const memo = {};
+export function library(lang = edition().lang) {
+  if (memo[lang]) return memo[lang];
   let o = 0;
-  const books = loadCatalog().map((c) => { const b = loadBook(c); b.pages = paginate(b); b.o = o; o += b.count; return b; });
+  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); b.pages = paginate(b); b.o = o; o += b.count; return b; });
   books.sort((a, b) => a.o - b.o);
-  return (memo = { books, total: o });
+  return (memo[lang] = { books, total: o });
 }
 export const passageText = (p) => p.parts.map((x) => x.text).join(" ").replace(/\\n/g, " ");

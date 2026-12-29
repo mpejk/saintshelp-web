@@ -1,0 +1,810 @@
+{
+ "title": "Lijek duševnim bolima",
+ "author": "Urban Talija",
+ "dates": "1859. – 1943.",
+ "about": "Franjevac iz Dubrovnika, profesor bogoslovlja",
+ "edition": "Split, Hrvatska knjižara, 1929.",
+ "written": "1929.",
+ "shelf": "sermons",
+ "order": 20,
+ "ia": "lijek_dusevnim_bolima_1929-u_talija",
+ "evidence": "LIJEK DUŠEVNIM BOLIMA. SPLIT, NAKLADA HRVATSKE KNJIŽARE. Neka se tiska! Od Biskupskog Ordinarijata. Split, 8. veljače 1929. Biskup: Dr. Kv. Kl. Bonefačić. LEONOVA TISKARA, SPLIT, 1929.",
+ "rights": "Pisac umro 22. studenoga 1943. (hr.wikipedia.org/wiki/Urban_Talija). Tiskano 1929.",
+ "start": "^I\\. DIO",
+ "stop": "^SADRŽAJ",
+ "cuts": [
+  [
+   "^.{0,3}Opažaju se i nijesu",
+   "^8\\. NEPRED"
+  ],
+  [
+   "^\\. — I između ispovjednika",
+   "^—_ 8"
+  ],
+  [
+   "^mjenjivanju shodnih",
+   "^Da bi bili svi"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^II?\\. DIO\\.$"
+  ],
+  [
+   2,
+   "^\\d+\\. [A-ZŠČ]{1,}[A-ZŠČŽĆĐ. ]+|^SV, ISPOVIJED U KRŠĆANSKOJ|^10\\. U BOGA"
+  ]
+ ],
+ "titled": true,
+ "sub": [
+  [
+   "^kada\\ bi\\ ovaj\\ Prijatelj\\ bio\\ vezan\\ svezom\\ neraskidivim",
+   ""
+  ],
+  [
+   "^;\\ božanskoga\\ sakramenta\\ i\\ obvezan\\ da\\ vam\\ bude\\ vjeran",
+   ""
+  ],
+  [
+   "^ljepše\\ od\\ vjerna\\ prijatelja,\\ što\\ bi\\ se\\ moralo\\ kazati",
+   "ljepše od vjerna prijatelja, što bi se moralo kazati kada bi ovaj prijatelj bio vezan svezom neraskidivim božanskoga sakramenta i obvezan da vam bude vjeran"
+  ],
+  [
+   "^drži\\ nekih\\ zakona:\\ to\\ su\\ državne\\ prilike\\.",
+   "drži nekih zakona: to su državne prilike. Religija,"
+  ],
+  [
+   "^Religija,\\ \\|",
+   ""
+  ],
+  [
+   "^sam\\ nevoljna\\ ,\\ ,\\ smetena\\ sam\\.\\.\\.",
+   "sam nevoljna.. smetena sam... ovdje sam došla,"
+  ],
+  [
+   "^\\.\\ ovdje\\ sam\\ došla\\ ,",
+   ""
+  ],
+  [
+   "^\"praška,\\ što",
+   "praška, što"
+  ],
+  [
+   "^čovjekom\\ oženjenim\\.\\ Taj\\ sastanak\\ nije\\ bio\\ ni\\ pred\\-",
+   "čovjekom oženjenim. Taj sastanak nije bio ni predviđen, još manje ugovoren."
+  ],
+  [
+   "^viđen,\\ još\\ manje\\ ugovoren\\.",
+   ""
+  ],
+  [
+   "^se\\ navesti\\ jedini\\ razlog,\\ da\\ on\\ to\\ ne\\ može\\ da\\ shvati,\\ a\\ NEPREDVIĐENI\\ PREOKRETI\\ U\\ SAVJESTI\\.",
+   "se navesti jedini razlog, da on to ne može da shvati."
+  ],
+  [
+   "^Ne;\\ u\\ prirodi\\ je\\ nemoguće\\ naći\\ izvor\\ nekim\\ biio",
+   "8. NEPREDVIĐENI PREOKRETI U SAVJESTI."
+  ],
+  [
+   "^postepenim,\\ bilo\\ naglim\\ preokretima\\ savjesti\\.",
+   ""
+  ],
+  [
+   "^sam\\ se\\ rodio\\?\\ Pa\\ čemu\\?\\ Roditelji\\ su\\ mi\\ izumrli,\\ svojte",
+   "sam se rodio? Pa čemu? Roditelji su mi izumrli, svojte nemam, malo me ko pozna..., šta ću tamo?.. Od-"
+  ],
+  [
+   "^\\.\\ Od\\-",
+   ""
+  ],
+  [
+   "^nemam,\\ malo\\ me\\ ko\\ pozna\\.\\.\\.",
+   ""
+  ],
+  [
+   "^,\\ šta\\ ću\\ tamo\\?\\.\\.",
+   ""
+  ],
+  [
+   "^Ispovijedi,\\ jest\\ na\\ prvomu\\ mjestu:\\ ispovijed\\ ponizuje",
+   "Ispovijedi, jest na prvomu mjestu: ispovijed ponizuje čovjeka. Svatko drži do svoga ugleda; to je čovjeku"
+  ],
+  [
+   "^jeka,\\ Svatko\\ drži\\ do\\ svoga\\ ugleda;\\ to\\ je\\ čovjeku:",
+   ""
+  ],
+  [
+   "^ornjuje,\\ a\\ tim",
+   "ocrnjuje, a tim"
+  ],
+  [
+   "^je\\ ko\\ drugi\\ ponizi",
+   "da je ko drugi ponizi"
+  ],
+  [
+   "^protiv\\ naravi\\.\\ Ispovijed\\ ne",
+   "je protiv naravi. Ispovijed ne"
+  ],
+  [
+   "^ponižen,\\ pitanje\\ je,\\ na\\ koje\\ bi\\ se\\ imalo\\ odgovoriti\\ ne\\-",
+   "ponižen, pitanje je, na koje bi se imalo odgovoriti nega-"
+  ],
+  [
+   "^ivno\\.\\ Ako\\ je",
+   "tivno. Ako je"
+  ],
+  [
+   "^azloga,\\ to\\ je",
+   "razloga, to je"
+  ],
+  [
+   "^jeku,\\ jer\\ ga",
+   "čovjeku, jer ga"
+  ],
+  [
+   "^posnu\\ čovjeku,\\ već",
+   "kreposnu čovjeku, već"
+  ],
+  [
+   "^koči,\\ kao\\ što",
+   "iskoči, kao što"
+  ],
+  [
+   "^dskoči\\ u\\ relijefu",
+   "odskoči u relijefu"
+  ],
+  [
+   "^norao\\ imati",
+   "morao imati"
+  ],
+  [
+   "^jek\\ prizna\\ svoju",
+   "čovjek prizna svoju"
+  ],
+  [
+   "^sam,\\ žalim;\\ tim",
+   "šio sam, žalim; tim"
+  ],
+  [
+   "^avjesti\\ i\\ pred\\ drugima,\\ Atleta",
+   "savjesti i pred drugima. Atleta"
+  ],
+  [
+   "^njega\\ poniženje;\\ ali\\ ako\\ se",
+   "za njega poniženje; ali ako se"
+  ],
+  [
+   "^bi\\ ti\\ vođom",
+   "biti vođom"
+  ],
+  [
+   "^sn\\ iješ\\ raditi",
+   "smiješ raditi"
+  ],
+  [
+   "^jest\\ stoji\\ pod",
+   "savjest stoji pod"
+  ],
+  [
+   "^ogu\\ —\\ kao\\ što",
+   "mogu — kao što"
+  ],
+  [
+   "^jest,\\ nju\\ potamniti",
+   "vjest, nju potamniti"
+  ],
+  [
+   "^di\\ kojih\\ je\\ nešto",
+   "radi kojih je nešto"
+  ],
+  [
+   "^Srješno\\ ili",
+   "grješno ili"
+  ],
+  [
+   "^ovjeku\\ trebuje",
+   "Čovjeku trebuje"
+  ],
+  [
+   "^čno\\ težinu",
+   "točno težinu"
+  ],
+  [
+   "^jegov\\ um\\.\\ A",
+   "njegov um. A"
+  ],
+  [
+   "^am\\ sebi;\\ on",
+   "sam sebi; on"
+  ],
+  [
+   "^rješnik\\ kao",
+   "grješnik kao"
+  ],
+  [
+   "^e\\ da\\ bude\\ imati",
+   "je da bude imati"
+  ],
+  [
+   "^pas\\ duša;",
+   "spas duša;"
+  ],
+  [
+   "^vjednik\\ suvišna",
+   "ispovjednik suvišna"
+  ],
+  [
+   "^iji\\ uz\\ sve",
+   "siji uz sve"
+  ],
+  [
+   "^rotesija\\ proglasi",
+   "profesija proglasi"
+  ],
+  [
+   "^eđu\\ liječnicima",
+   "među liječnicima"
+  ],
+  [
+   "^Brješku,\\ te\\ koji",
+   "grješku, te koji"
+  ],
+  [
+   "^Otom\\ nastradao",
+   "votom nastradao"
+  ],
+  [
+   "^6lasi\\ štetnim\\?\\ Toga\\ niko\\ pametan\\ ne\\ će\\ se\\ usuditi",
+   "proglasi štetnim?"
+  ],
+  [
+   "^Govor\\ je",
+   ""
+  ],
+  [
+   "^a\\ to\\ Koncilij\\ motivira\\ ovako:\\ »jer\\ nijesu\\ dostojni\\ da\\ ,",
+   ""
+  ],
+  [
+   "^času\\ smrti\\ onim,\\ koji\\ se\\ nijesu\\ htjeli\\ podvrći\\ pokori;",
+   "času smrti onim, koji se nijesu htjeli podvrći pokori; a to Koncilij motivira ovako: »jer nijesu dostojni da"
+  ],
+  [
+   "^između\\ ispovjednika\\.\\ Da\\ bi",
+   "Da bi"
+  ],
+  [
+   "^ime\\ mi",
+   ""
+  ],
+  [
+   "^tim\\ fini",
+   ""
+  ],
+  [
+   "^Učinke\\ sv\\.\\ Ispovijedi\\ razmatrao\\ sam\\ sa\\ historij\\-",
+   "Učinke sv. Ispovijedi razmatrao sam sa historijskog i psihološkog stanovišta. Tim nije sve iscrpljeno. Tu imade nešto, što racijonalistično oko ne će da vidi."
+  ],
+  [
+   "^skog\\ i\\ psihološkog\\ stanovišta\\.\\ Tim\\ nije\\ sve\\ iscrpljeno,",
+   ""
+  ],
+  [
+   "^Tu\\ imade\\ nešto,\\ što\\ racijonalistično\\ oko\\ ne\\ će\\ da\\ vidi,",
+   ""
+  ],
+  [
+   "^U\\ dokumentima\\ crkvene\\ predaje\\ nalazimo\\ opisane",
+   "U dokumentima crkvene predaje nalazimo opisane živote svetih otaca, njihova djela, njihovu smrt; ali ne nalazimo da su se ti sveti oci na času smrti ispovije-"
+  ],
+  [
+   "^živote\\ svetih\\ otaca,\\ njihova\\ djela,\\ njihovu\\ smrt;\\ ali\\ ne\\.",
+   ""
+  ],
+  [
+   "^nalazimo\\ da\\ su\\ se\\ ti\\ sveti\\ oci\\ na\\ času\\ smrti\\ ispovije\\-",
+   ""
+  ],
+  [
+   "^\\|\\ poput\\ mrtvaca",
+   "poput mrtvaca"
+  ],
+  [
+   "^PE\\ aEk\\.",
+   ""
+  ],
+  [
+   "^Trident\\.\\ je",
+   ""
+  ],
+  [
+   "^“Ali\\ ipak",
+   "Ali ipak"
+  ],
+  [
+   "^pa\\ tu\\ činjenicu\\ možemo\\ i\\ sami\\ iskusiti\\.\\ Preokret\\ “pije",
+   "pa tu činjenicu možemo i sami iskusiti. Preokret mo-"
+  ],
+  [
+   "^šuvati\\?\\ Kada",
+   "čuvati? Kada"
+  ],
+  [
+   "^imatere\\ njegove",
+   "matere njegove"
+  ],
+  [
+   "^i\\ ja\\.sam\\ se",
+   "i ja sam se"
+  ],
+  [
+   "^Uvrstilo\\ u",
+   ""
+  ],
+  [
+   "^uvrstilo\\ u\\ drugu\\ kategoriju\\.\\ Ne\\ smije\\ se\\ omalovažiti\\.\\ \\|",
+   "uvrstilo u drugu kategoriju. Ne smije se omalovažiti"
+  ],
+  [
+   "^tetnu\\ Crkvi",
+   "štetnu Crkvi"
+  ],
+  [
+   "^šaj,\\ običaj\\ slobodan",
+   "čaj, običaj slobodan"
+  ],
+  [
+   "^posti\\ i\\ ugušiti",
+   "nosti i ugušiti"
+  ],
+  [
+   "^neuredposti",
+   ""
+  ],
+  [
+   "^iizađi\\.\\.\\.",
+   "i izađi..."
+  ],
+  [
+   "^jećuju",
+   ""
+  ],
+  [
+   "^»Ivoja\\ je",
+   "»Tvoja je"
+  ],
+  [
+   "^oftrivijalno\\.\\.",
+   ""
+  ],
+  [
+   "^izmijenjen",
+   ""
+  ],
+  [
+   "^e\\ ispovijeda\\ svjetovnjaku",
+   "se ispovijeda svjetovnjaku"
+  ],
+  [
+   "^#\\) Trident.*",
+   ""
+  ],
+  [
+   "^[.,;:|»«'“] ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   " [.|]$",
+   ""
+  ],
+  [
+   " —$",
+   " — "
+  ],
+  [
+   "^;,(?=[A-Z])",
+   "„"
+  ],
+  [
+   "^[\\W\\d]{0,4}(mx|m|E|e|s|ma)[\\W\\d]{0,3}$",
+   ""
+  ],
+  [
+   "#osp\\.|\\$osp\\.",
+   "gosp."
+  ],
+  [
+   "\\bS(ri[jh]e[hš]|rješ)",
+   "G\\1"
+  ],
+  [
+   "\\$(?=[a-z])",
+   "g"
+  ],
+  [
+   "(?<=[a-z]),(?=\\d)",
+   ", "
+  ],
+  [
+   "^(\\d+), (?=[A-ZIŠČ]{2})",
+   "\\1. "
+  ],
+  [
+   "^(\\d)\\. SV, ",
+   "\\1. SV. "
+  ],
+  [
+   "\\b(sv|Sv), (?=[A-Z])",
+   "\\1. "
+  ],
+  [
+   "^= ",
+   ""
+  ],
+  [
+   " ,,(?=[A-ZČŠŽa-z])",
+   " „"
+  ],
+  [
+   "^,(?=[A-ZČŠŽ])",
+   "„"
+  ],
+  [
+   "(?<=: ),(?=[A-ZČŠŽ])",
+   "„"
+  ],
+  [
+   "Isp»-",
+   "Ispo-"
+  ]
+ ],
+ "fix": [
+  [
+   "svećen\\. kom",
+   "svećenikom"
+  ],
+  [
+   "nad\\. prirodnoj",
+   "nadprirodnoj"
+  ],
+  [
+   "skruše\\. nomu",
+   "skrušenomu"
+  ],
+  [
+   "mla\\. dića",
+   "mladića"
+  ],
+  [
+   "astronomij\\.? \\.? ?ski",
+   "astronomijski"
+  ],
+  [
+   "carigrad\\. ski",
+   "carigradski"
+  ],
+  [
+   "valja dali odgovor",
+   "valja dati odgovor"
+  ],
+  [
+   "se ima činili",
+   "se ima činiti"
+  ],
+  [
+   "se ima postupali",
+   "se ima postupati"
+  ],
+  [
+   "počeli živjeli sa",
+   "počeli živjeti sa"
+  ],
+  [
+   "za živola",
+   "za života"
+  ],
+  [
+   "će ona postupali",
+   "će ona postupati"
+  ],
+  [
+   "socijalnih ou ?nosti",
+   "socijalnih dužnosti"
+  ],
+  [
+   "Išnorancija",
+   "Ignorancija"
+  ],
+  [
+   "i6noranciji|i noranciji",
+   "ignoranciji"
+  ],
+  [
+   "što što",
+   "što"
+  ],
+  [
+   "^mx\\. pam$",
+   ""
+  ],
+  [
+   "biva umanjena\\. nk",
+   "biva umanjena."
+  ],
+  [
+   "iskustvom\\. dugih",
+   "iskustvom dugih"
+  ],
+  [
+   "podržaje\\. osvježuje",
+   "podržaje, osvježuje"
+  ],
+  [
+   "tuđa imovina bran\\S* ?ena|imovina brani ona",
+   "tuđa imovina branjena"
+  ],
+  [
+   "svakoga pobožna",
+   "svakoga pobožna"
+  ],
+  [
+   "ne- \\* stane",
+   "nestane"
+  ],
+  [
+   "krjeposii",
+   "krjeposti"
+  ],
+  [
+   "korisii",
+   "koristi"
+  ],
+  [
+   "relisijozne",
+   "religijozne"
+  ],
+  [
+   "filizofija",
+   "filozofija"
+  ],
+  [
+   "što će se zgoditi",
+   "što će se zgoditi"
+  ],
+  [
+   "grijehal",
+   "grijeha!"
+  ],
+  [
+   "zaputilesvojim",
+   "zaputile svojim"
+  ],
+  [
+   "olputovao",
+   "otputovao"
+  ],
+  [
+   "Srijeha",
+   "grijeha"
+  ],
+  [
+   "međicamentum",
+   "medicamentum"
+  ],
+  [
+   "Tuga me\\. je",
+   "Tuga me je"
+  ],
+  [
+   "da se\\. diskr",
+   "da se diskr"
+  ],
+  [
+   "budimo iza\\. sna",
+   "budimo iza sna"
+  ],
+  [
+   "Njegovi sa\\. vjeti",
+   "Njegovi savjeti"
+  ],
+  [
+   "Oficijozna\\. ",
+   "Oficijozna "
+  ],
+  [
+   "bilo\\. sao.*?žlegtoptskna šetača|XX",
+   ""
+  ],
+  [
+   "i\\.zaglaviti",
+   "zaglaviti"
+  ],
+  [
+   "i\\. bude",
+   "i bude"
+  ],
+  [
+   "što naadšee “ stavi",
+   "nastavi"
+  ],
+  [
+   "naadšee “ stavi",
+   "nastavi"
+  ],
+  [
+   "no- Sama",
+   "nogama"
+  ],
+  [
+   " Srijeha",
+   " grijeha"
+  ],
+  [
+   " i Prvi moralni",
+   " Prvi moralni"
+  ],
+  [
+   "se\\. ne može",
+   "se ne može"
+  ],
+  [
+   "i u\\. tijelu",
+   "i u tijelu"
+  ],
+  [
+   "et\\. mandato",
+   "et mandato"
+  ],
+  [
+   "služi liko kojom\\.? ilustruje",
+   "služi slikom, kojom ilustruje"
+  ],
+  [
+   "ali ako\\. ih",
+   "ako ih"
+  ],
+  [
+   "ili ako\\. ih",
+   "ili ako ih"
+  ],
+  [
+   "razbježi,\\.",
+   "razbježi."
+  ],
+  [
+   "počinjena zla",
+   "počinjena zla"
+  ],
+  [
+   "Gli ko drugi",
+   "ili ko drugi"
+  ],
+  [
+   "Ovemogu",
+   "Ove mogu"
+  ],
+  [
+   "stanje Svoje",
+   "stanje svoje"
+  ],
+  [
+   "duševnim — savj",
+   "duševnim — savj"
+  ],
+  [
+   "Čovjek U oluji",
+   "Čovjek u oluji"
+  ],
+  [
+   "prijatelja, KOJI",
+   "prijatelja, koji"
+  ],
+  [
+   "-okrijepiti",
+   "okrijepiti"
+  ],
+  [
+   "jer_on",
+   "jer on"
+  ],
+  [
+   "Pokornikov",
+   "pokornikov"
+  ],
+  [
+   "a \\.to",
+   "a to"
+  ],
+  [
+   " je- je ",
+   " je "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=(?:što|štono|da|koji|koja|koje|kojim|kojima|koju|kojega|ali|nego|jer|ako|kad|kada|kako|gdje|dok|te|pa|ni|niti|a|kao)\\b)",
+   ", "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   ",(?= (?:Ali|To|Tu|Ja|On|Ona|Oni|Ovo|Ova|Ovaj|Ove|Ovi|Ovako|Kada|Kad|Kao|Ne|Da|Što|Zato|Pita|Taj|Ta|Bio|Bila|Bilo|Mi|Tko|Ko|Jer|Tako|Nije|Nema|Tim|Odmah|Stoga|Dakle|Ako|Samo|Pošto|Sve|Kako|Gdje|Radi|Jedan|Jeste|Jest|Toga|Onaj|Nego|Neka|Zar|Imade|Ima|Osim|Odatle|Donapokon|Napokon|Vidi|Znadu|Ovdje|Zašto|Čovjek|Tijelo|Svatko|Kakav|Ta|Te|Pa|Možda|Kroz|Pred|Pod|Bit|Inače|Riječi|Poslije) )",
+   "."
+  ],
+  [
+   ",$",
+   "."
+  ],
+  [
+   " ['’:|.]+$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])[,;] ?['’]$",
+   "."
+  ],
+  [
+   "\\bizmeu\\b",
+   "između"
+  ],
+  [
+   "(?<=\\w) \\.(?= [a-zčćžšđ])",
+   ""
+  ]
+ ],
+ "rename": {
+  "4. Još jedan prigovor I odgovor": "4. Još jedan prigovor i odgovor",
+  "4. Sv. Ispovijed osvježuje savjest": "4. Sv. ispovijed osvježuje savjest",
+  "1. Sv. Je ispovijed spasonosni odušak. Jadima ljudskoga srca": "1. Sv. je ispovijed spasonosni odušak jadima ljudskoga srca",
+  "3. U ispovijedi se nalazi savjetnika,. *koji rasvijetljuje stazu života": "3. U ispovijedi se nalazi savjetnika, koji rasvijetljuje stazu života",
+  "5. Što su mislili neki duboki umovi. O sv, ispovijedi": "5. Što su mislili neki duboki umovi o sv. ispovijedi",
+  "6. Ispovijed stišava uzbunjene valove. Nemirne savjesti": "6. Ispovijed stišava uzbunjene valove nemirne savjesti",
+  "7. U sv. Ispovijedi imade nešto, što ne vidi. Racijonalizam": "7. U sv. ispovijedi imade nešto, što ne vidi racijonalizam",
+  "10. U Boga se ima prositi oprost, stoga. Se Bogu ima ispovijediti. Ovaj prigovor; ne stoji": "10. U Boga se ima prositi oprost, stoga se Bogu ima ispovijediti. Ovaj prigovor ne stoji",
+  "11. Čemu da otkrijem svoje grijehe. Umrlomu čovjeku? Odgovor": "11. Čemu da otkrijem svoje grijehe umrlomu čovjeku? Odgovor",
+  "Sv, ispovijed u kršćanskoj povijesti": "1. Sv. ispovijed u kršćanskoj povijesti",
+  "2. Sv. Ispovijed I u sv. Pismu 1 u naj-. Starijoj predaji imade jaki oslon": "2. Sv. ispovijed i u sv. Pismu i u najstarijoj predaji imade jaki oslon",
+  "3. Prigovori iz crkvene predaje. Protiv ispovijedi I odgovori": "3. Prigovori iz crkvene predaje protiv ispovijedi i odgovori",
+  "6. Sv. Ispovijed uvod u blagi san. Vječnoga blaženstva": "6. Sv. ispovijed uvod u blagi san vječnoga blaženstva",
+  "I. Dio": "I. dio",
+  "II. Dio": "II. dio"
+ },
+ "names": [
+  "rehabilitovan",
+  "uvjetovno",
+  "sekularcima",
+  "sekularaca",
+  "monaka",
+  "armoniju",
+  "universalnu",
+  "uzbujane",
+  "odušuje",
+  "izdušuje",
+  "izdušuju",
+  "opetovani",
+  "caklenim",
+  "anarkozom",
+  "dječina",
+  "preporučana",
+  "predusreta",
+  "rasijao",
+  "obuzdaje",
+  "rekoncilijacija",
+  "emancipovana",
+  "sankcijonirale",
+  "sankcijonirani",
+  "oficijozna",
+  "neoficijozna",
+  "neoficijozne",
+  "oficijozne",
+  "pedepsama",
+  "tužaljivo",
+  "utješljivom",
+  "resignacije",
+  "ekvilibracija"
+ ],
+ "translator": "",
+ "twin": "",
+ "file": 0
+}

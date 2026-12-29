@@ -1,0 +1,627 @@
+{
+ "author": "Vinko Pulišić",
+ "dates": "1853. – 1936.",
+ "about": "Nadbiskup zadarski. Nekoliko rečenica i odlomaka o drugim narodima i o ratnim pobjedama izostavljeno je; mjesta izostavljenih rečenica označena su s […]. Izostavljene su i bilješke ispod teksta",
+ "translator": "",
+ "written": "",
+ "shelf": "sermons",
+ "twin": "",
+ "whole": true,
+ "title": "Pouka o molitvi",
+ "edition": "Zadar, Tisak S. Artale, 1919.",
+ "order": 30,
+ "rights": "Tiskano 1919.; pisac, zadarski nadbiskup, umro 6. veljače 1936.",
+ "ia": "PoukaOMolitviPastirskiListZaKorizmu1919VinkoPulisic",
+ "file": 0,
+ "evidence": "POUKA O MOLITVI. PASTIRSKI LIST PREUZVIŠENOGA NADBISKUPA D.RA VINKA PULIŠIĆA VJERNICIM ZADARSKE NADBISKUPIJE ZA KORIZMU GODINE 1919. ZADAR. Tisk. S. Artale. 1919. Br. 303.",
+ "cuts": [
+  [
+   "^Mons\\. Baunard, rektor",
+   "^Iza kako sam vam sa povjes"
+  ],
+  [
+   "^pod naslovom U dubbio",
+   "^sti, koja čini da se s Njim"
+  ]
+ ],
+ "notes": "^1\\) Gen\\.",
+ "fix": [
+  [
+   "srpnja 153b",
+   "srpnja 1535."
+  ],
+  [
+   "\\$s?trjelovite",
+   "Strjelovite"
+  ],
+  [
+   "\\boitara\\b",
+   "oltara"
+  ],
+  [
+   "^Prelazeći od uma na srce, povijest.*$",
+   " […] "
+  ],
+  [
+   "^Ako su Rimljani god\\. 170.*$",
+   " […] "
+  ],
+  [
+   "^Junački sugradjani Vilhelma.*$",
+   " […] "
+  ],
+  [
+   "vam m govoriti",
+   "vam govoriti"
+  ],
+  [
+   "upada L u ovoj",
+   "upada u ovoj"
+  ],
+  [
+   "priznademo \\\\ našu",
+   "priznademo našu"
+  ],
+  [
+   "\\^izbjegava",
+   "izbjegava"
+  ],
+  [
+   "\\$strjelovite molitve jesu",
+   "Strjelovite molitve jesu"
+  ],
+  [
+   "Dosvećujuća",
+   "posvećujuća"
+  ],
+  [
+   "Vestfalskcg",
+   "Vestfalskog"
+  ],
+  [
+   "izrazujcmo",
+   "izrazujemo"
+  ],
+  [
+   "\\bIjubezno",
+   "ljubezno"
+  ],
+  [
+   "jest oria koju",
+   "jest ona koju"
+  ],
+  [
+   "je aoi znakovao",
+   "je on znakovao"
+  ],
+  [
+   "\\boitara\\b",
+   "oltara"
+  ],
+  [
+   "dokj se",
+   "dok se"
+  ],
+  [
+   "javvim putevima",
+   "javnim putevima"
+  ],
+  [
+   "što\\'\\' izmedju",
+   "što izmedju"
+  ],
+  [
+   "da /su molitve",
+   "da su molitve"
+  ],
+  [
+   "nije dobar\\' ili",
+   "nije dobar ili"
+  ],
+  [
+   "\\bmislim \\) na",
+   "mislimo na"
+  ],
+  [
+   "i u strajnosti",
+   "i ustrajnosti"
+  ],
+  [
+   "že- i ljeti",
+   "željeti"
+  ],
+  [
+   "dobra i\\) kad molimo za u druge",
+   "dobra i kad molimo za druge"
+  ],
+  [
+   "uždignuće",
+   "uzdignuće"
+  ],
+  [
+   "nam je potrebito » osobito",
+   "nam je potrebito, osobito"
+  ],
+  [
+   "(\\d)\\. \\)",
+   "\\1.)"
+  ],
+  [
+   "^I oput razmatranja",
+   "Poput razmatranja"
+  ],
+  [
+   "očituje\\' u",
+   "očituje u"
+  ],
+  [
+   "neizrecivu\\' radost",
+   "neizrecivu radost"
+  ],
+  [
+   "svoje Čuvstva",
+   "svoja čuvstva"
+  ],
+  [
+   "Filibert Vrati",
+   "Filibert Vrau"
+  ],
+  [
+   "mješte da",
+   "mjesto da"
+  ],
+  [
+   "kod Bog budući",
+   "kod Boga budući"
+  ],
+  [
+   "i štonam pomaže",
+   "i što nam pomaže"
+  ],
+  [
+   "(?<=[a-zčćžšđ]) O (?=[a-zčćžšđ])",
+   " o "
+  ],
+  [
+   ", O (?=grijesima)",
+   ", o "
+  ],
+  [
+   " i O neharnosti",
+   " i o neharnosti"
+  ],
+  [
+   " i, dobročinitelju",
+   " i dobročinitelju"
+  ],
+  [
+   "\\(lv\\. 17",
+   "(Iv. 17"
+  ],
+  [
+   "o- ?\\^ ?bjavio",
+   "objavio"
+  ],
+  [
+   "\\(Conf\\. L\\. 9",
+   ""
+  ],
+  [
+   "\\bpre[đd]jusretnemo|pređusretnemo",
+   "predusretnemo"
+  ],
+  [
+   "afrikanskoni",
+   "afrikanskom"
+  ],
+  [
+   "laliki",
+   "lahki"
+  ],
+  [
+   "sastcji",
+   "sastoji"
+  ],
+  [
+   "pobožuostima",
+   "pobožnostima"
+  ],
+  [
+   "blagosldvio",
+   "blagoslovio"
+  ],
+  [
+   "svećertik",
+   "svećenik"
+  ],
+  [
+   "\\bjh\\b",
+   "ih"
+  ],
+  [
+   "sadjemo na",
+   "sadjemo na"
+  ],
+  [
+   "crkovn jači|crkovn jaci",
+   "crkovnjaci"
+  ],
+  [
+   "\\btrjelovite",
+   "strjelovite"
+  ],
+  [
+   "Mole Turci i pogani iz dalekih.*$",
+   " […] "
+  ],
+  [
+   "^Ovaj barbar imao je sto razloga.*?(?:svemira\\.|$)",
+   " […] "
+  ],
+  [
+   "Kad godine 1456 sv\\. Ivan.*?str\\. 22\\)\\. ?",
+   " […] "
+  ],
+  [
+   "(?<=što je Gospodin upravio) na tvrdokorne Židove ?[;:]",
+   " […]:"
+  ],
+  [
+   " x \\) ",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ]) ;",
+   ";"
+  ],
+  [
+   " ([:;!?])",
+   "\\1"
+  ],
+  [
+   "\\b11 ?a\\b",
+   "na"
+  ],
+  [
+   "(?<=\\s)1(?= (?:zaista|ako|sami|od)\\b)",
+   "I"
+  ],
+  [
+   "(?<=\\s)0(?= [a-zčćžšđ])",
+   "o"
+  ],
+  [
+   "k\\)ga",
+   "koga"
+  ],
+  [
+   "tnilosrdja",
+   "milosrdja"
+  ],
+  [
+   "Bogjm",
+   "Bogom"
+  ],
+  [
+   "molitv\\^",
+   "molitva"
+  ],
+  [
+   "mclitva",
+   "molitva"
+  ],
+  [
+   "snprotivi",
+   "suprotivi"
+  ],
+  [
+   "tudjern",
+   "tudjem"
+  ],
+  [
+   "zdrav, lje",
+   "zdravlje"
+  ],
+  [
+   "tiaj olja",
+   "najbolja"
+  ],
+  [
+   "^1 oput",
+   "Poput"
+  ],
+  [
+   "Izniedju",
+   "Izmedju"
+  ],
+  [
+   "crkov-?n jaci",
+   "crkovnjaci"
+  ],
+  [
+   "odk\\.kama",
+   "odlukama"
+  ],
+  [
+   "inilosrdje",
+   "milosrdje"
+  ],
+  [
+   "n išim",
+   "našim"
+  ],
+  [
+   "sin \\) vi",
+   "sinovi"
+  ],
+  [
+   "X\\* pak cilj evi ie su",
+   "Ti pak ciljevi jesu"
+  ],
+  [
+   "BI\\. ",
+   "Bl. "
+  ],
+  [
+   "svlavu",
+   "slavu"
+  ],
+  [
+   "^3 Osobito",
+   "Osobito"
+  ],
+  [
+   "\\$trjelovite_molitve",
+   "Strjelovite molitve"
+  ],
+  [
+   "hoda ima moć",
+   "voda ima moć"
+  ],
+  [
+   "Bavio",
+   "bavio"
+  ],
+  [
+   "\\bg\\)dine",
+   "godine"
+  ],
+  [
+   "“ ?\\. ?“",
+   "“"
+  ],
+  [
+   "\\b([ŽžKkSsNn])akogjer",
+   "takogjer"
+  ],
+  [
+   "\\b[Šš]akogjer",
+   "takogjer"
+  ],
+  [
+   "(?<=[a-zčćžšđ,]) [+#€] (?=[a-zčćžšđ]{2})",
+   " i "
+  ],
+  [
+   "\\bICrist",
+   "Krist"
+  ],
+  [
+   "(?<=[a-zčćžšđ]),+\\.$",
+   "."
+  ],
+  [
+   "»([^«“”»„]{1,900})“",
+   "„\\1“"
+  ],
+  [
+   "\\((?:(?:f|T|£|t|\\$|ł) ?(?=\\d{3,4}\\.?\\))|[741] ?(?=1\\d{3}\\.?\\)))",
+   "(† "
+  ],
+  [
+   "\\b8 (?=(?:Bogom|Kristom|njim|njima|kojim|kojima|tim|nama|vama)\\b)",
+   "s "
+  ],
+  [
+   "\\b([Bb])lišnj",
+   "\\1ližnj"
+  ],
+  [
+   "\\bšrtv",
+   "žrtv"
+  ],
+  [
+   "\\bŠrtv",
+   "Žrtv"
+  ],
+  [
+   "\\bšivot",
+   "život"
+  ],
+  [
+   "\\bŠivot",
+   "Život"
+  ],
+  [
+   "\\b([Bb])lašen",
+   "\\1lažen"
+  ],
+  [
+   "\\bmoše(?=\\b|mo\\b|te\\b|š\\b)",
+   "može"
+  ],
+  [
+   "\\bkriš(?=u\\b|a\\b|em\\b|ev|n)",
+   "križ"
+  ],
+  [
+   "\\b([Dd])ušnost",
+   "\\1užnost"
+  ],
+  [
+   "\\bdušn(?=[aeio]\\b)",
+   "dužn"
+  ],
+  [
+   "\\b([Vv])ašn",
+   "\\1ažn"
+  ],
+  [
+   "\\bnušn",
+   "nužn"
+  ],
+  [
+   "\\bstaleš",
+   "stalež"
+  ],
+  [
+   "\\bslušb",
+   "služb"
+  ],
+  [
+   "\\bSlušb",
+   "Služb"
+  ],
+  [
+   "\\bdršav",
+   "držav"
+  ],
+  [
+   "\\bdršat",
+   "držat"
+  ],
+  [
+   "\\bšenidb",
+   "ženidb"
+  ],
+  [
+   "\\bšelj",
+   "želj"
+  ],
+  [
+   "\\bBošj",
+   "Božj"
+  ],
+  [
+   "\\bdrčav",
+   "držav"
+  ],
+  [
+   "\\bblačen",
+   "blažen"
+  ],
+  [
+   "\\bčenidb",
+   "ženidb"
+  ],
+  [
+   "\\b(jeru|izra|kr)šen",
+   "\\1šen"
+  ],
+  [
+   "(?<=\\w)-(?=\\s*$)",
+   ""
+  ],
+  [
+   "\\b([Ii])sejelj",
+   "\\1scjelj"
+  ],
+  [
+   "\\s*\\[…\\](?:\\s*\\[…\\])*\\s*",
+   " […] "
+  ],
+  [
+   " (?=[.,;:!?](?:\\s|$))",
+   ""
+  ],
+  [
+   "^\\s+|\\s+$",
+   ""
+  ],
+  [
+   "^\\[…\\]$",
+   ""
+  ]
+ ],
+ "start": "^•••\\|Pouka o molitvi",
+ "nth": 0,
+ "stop": "^•END•$",
+ "heads": [
+  [
+   1,
+   "^•••\\|"
+  ],
+  [
+   2,
+   "^••\\|"
+  ],
+  [
+   3,
+   "^•\\|"
+  ]
+ ],
+ "titled": false,
+ "sub": [
+  [
+   "^LJUBLJENIM VJERNICIM SVOJE NADBISKUPIJE$",
+   "•••|Pouka o molitvi"
+  ],
+  [
+   "^POZDRAV I MIR OD GOSPODINA\\.$",
+   ""
+  ],
+  [
+   "^Zadar , 2 veljače 1919\\.$",
+   "•END•"
+  ],
+  [
+   "_",
+   " "
+  ],
+  [
+   "(?<=\\w[ ,.]) ?[>|<\\\\] (?=\\w)",
+   " "
+  ],
+  [
+   "\\((?:#|\\$|%|T|£) ?(?=\\d{3,4}\\.?\\))",
+   "(† "
+  ],
+  [
+   ",[.:;]$",
+   ","
+  ],
+  [
+   "(?<!\\w)[pnm](?=[ČŠŽA-Z][a-zčćšžđ])",
+   "„"
+  ],
+  [
+   "(?<=\\w)--+$",
+   "-"
+  ],
+  [
+   "\\s+[|'`*_~•‘]{1,2}$",
+   ""
+  ],
+  [
+   "(?<=[.!?“)])\\s+[,:;.*'|]{1,2}$",
+   ""
+  ],
+  [
+   "^[.:;'`|*_~•]{1,2} ?(?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "^[,‚] ?(?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<=[:.(“] )[,‚] (?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<=[\\s(—])[,‚](?=[A-ZČĆŠŽĐa-zčćšžđ])",
+   "„"
+  ]
+ ],
+ "names": []
+}

@@ -1,0 +1,2241 @@
+{
+ "title": "Život svetog Alojzija Gonzage",
+ "author": "Virgilio Cepari",
+ "dates": "oko 1564. – 1631.",
+ "about": "Talijanski isusovac, drug svetoga Alojzija iz rimskoga kolegija i duhovni pisac",
+ "translator": "Dr. Josip Lang",
+ "edition": "Zagreb, Scholz i Kralj, 1891.",
+ "written": "1606.",
+ "shelf": "lives",
+ "order": 40,
+ "ia": "zivot_svetog_alojzija_gonzage_uzora_i_zastitnika_krscanske_mladezi_1891-v.cepari",
+ "file": 0,
+ "twin": "",
+ "evidence": "ŽIVOT SVETOG ALOJZIJA GONZAGE, UZORA I ZAŠTITNIKA KRŠĆANSKE MLADEŽI. Talijanski napisao V. CEPARI, Isusovac. Za proslavu tristogodišnjice blažene smrti Alojzijeve preveo i popunio DR. JOSIP LANG, duhovnik milosrdnica. Odobrila duhovna oblast u Zagrebu. U ZAGREBU 1891. TISAK I NAKLADA SCHOLZA I KRALJA.",
+ "rights": "Tiskano 1891. u Zagrebu. Virgilio Cepari umro je 1631., prevoditelj dr. Josip Lang 1924.",
+ "text": [
+  [
+   "^PRVI DIO\\.\\n+ALOJZIJE U SVIETU\\.$",
+   "\n••• Prvi dio. Alojzije u svietu\n"
+  ],
+  [
+   "^GLAVA I\\.\\n+o porodu i porieklu sv\\. Alojzija\\.$",
+   "\n•••• Glava I. O porodu i porieklu sv. Alojzija\n"
+  ],
+  [
+   "^GLAVA II\\.\\n+Kako su uzgajali Alojzija do njegove 7 \\. godine\\.$",
+   "\n•••• Glava II. Kako su uzgajali Alojzija do njegove 7. godine\n"
+  ],
+  [
+   "^GLAVA III\\.\\n+Alojzije se u Firenci zavjetiiie na vjekovito djevi-\\n+čanstvo i napreduje vrlo u duhovnom životu\\.$",
+   "\n•••• Glava III. Alojzije se u Firenci zavjetuje na vjekovito djevičanstvo i napreduje vrlo u duhovnom životu\n"
+  ],
+  [
+   "^GLAVA IV\\.\\n+Alojzije polazi u Mantovu i tuj odlučuje postati\\n+službenikom crkve\\.$",
+   "\n•••• Glava IV. Alojzije polazi u Mantovu i tuj odlučuje postati službenikom crkve\n"
+  ],
+  [
+   "^GLAVA V\\.\\n+Alojzije dobiva od Boga dar razmatranja i pristupa\\n+k stolu Gospodnjem\\.$",
+   "\n•••• Glava V. Alojzije dobiva od Boga dar razmatranja i pristupa k stolu Gospodnjem\n"
+  ],
+  [
+   "^GLAVA VI\\.\\n+Alojzije odlučuje postati redovnikom\\.$",
+   "\n•••• Glava VI. Alojzije odlučuje postati redovnikom\n"
+  ],
+  [
+   "^GLAVA VII\\.\\n+Alojzije vraća se u Castiglione; tuj živi život veoma\\n+oštar i spasi se kao čudom od požara\\.$",
+   "\n•••• Glava VII. Alojzije vraća se u Castiglione; tuj živi život veoma oštar i spasi se kao čudom od požara\n"
+  ],
+  [
+   "^GLAVA VIII\\.\\n+Alojzije polazi s otcem u Španiju; vvdje na kra-\\n+ljevskom dvoru živi vrlo sveto\\.$",
+   "\n•••• Glava VIII. Alojzije polazi s otcem u Španiju; ovdje na kraljevskom dvoru živi vrlo sveto\n"
+  ],
+  [
+   "^GLAVA IX\\.\\n+Alojzije odlučuje unići u družbu Isusovu i odkriva\\n+ovu odluku svojim roditeljem\\.$",
+   "\n•••• Glava IX. Alojzije odlučuje unići u družbu Isusovu i odkriva ovu odluku svojim roditeljem\n"
+  ],
+  [
+   "^GLAVA X\\.\\n+Alojzije vraća se u Italiju i s nova se bori za\\n+svoje zvanje\\.$",
+   "\n•••• Glava X. Alojzije vraća se u Italiju i s nova se bori za svoje zvanje\n"
+  ],
+  [
+   "^GLAVA XI\\.\\n+Alojziju se u Castiglionu prave nove težkoće;\\n+konačno izprosi od otca, da smije unići u red\\.$",
+   "\n•••• Glava XI. Alojziju se u Castiglionu prave nove težkoće; konačno izprosi od otca, da smije unići u red\n"
+  ],
+  [
+   "^GLAVA XII\\.\\n+Otac šalje Alojzija u Milan, da mjesto njega\\n+obavi njeki posao\\.$",
+   "\n•••• Glava XII. Otac šalje Alojzija u Milan, da mjesto njega obavi njeki posao\n"
+  ],
+  [
+   "^GLAVA XIII\\.\\n+Alojzije ima se ponovno boriti za svoje zvanje, nu\\n+on pobjedjuje\\.$",
+   "\n•••• Glava XIII. Alojzije ima se ponovno boriti za svoje zvanje, nu on pobjedjuje\n"
+  ],
+  [
+   "^GLAVA XIV\\.\\n+Alojzije ide u Mantovu, da ondje obavi duhovne\\n+vježbe, za tim se vraća u Castiglione\\.$",
+   "\n•••• Glava XIV. Alojzije ide u Mantovu, da ondje obavi duhovne vježbe, za tim se vraća u Castiglione\n"
+  ],
+  [
+   "^GLAVA XV\\.\\n+Alojzije vojuje po zadnji put za svoje zvanje\\.$",
+   "\n•••• Glava XV. Alojzije vojuje po zadnji put za svoje zvanje\n"
+  ],
+  [
+   "^GLAVA XVI\\.\\n+Alojzije odriče se konačno markgrofije i zaodieva\\n+se u redovničko odielo\\.$",
+   "\n•••• Glava XVI. Alojzije odriče se konačno markgrofije i zaodieva se u redovničko odielo\n"
+  ],
+  [
+   "^CLAVA XVII\\.\\n+Alojzije se oprašta od svojih i ulazi u Rim u\\n+družbu Isusovu\\.$",
+   "\n•••• Glava XVII. Alojzije se oprašta od svojih i ulazi u Rim u družbu Isusovu\n"
+  ],
+  [
+   "^DRUGI DIO\\.\\n+Alojzije u družbi Isusovoj\\.$",
+   "\n••• Drugi dio. Alojzije u družbi Isusovoj\n"
+  ],
+  [
+   "^GLAVA i\\.\\n+Alojzije u kući novaka\\.$",
+   "\n•••• Glava I. Alojzije u kući novaka\n"
+  ],
+  [
+   "^GLAVA II\\.\\n+Kako se Alojzije ponio, primivši viest, da mu je\\n+otac umro\\.$",
+   "\n•••• Glava II. Kako se Alojzije ponio, primivši viest, da mu je otac umro\n"
+  ],
+  [
+   "^GLAVA III\\.\\n+Alojzije kao novak revno se odaje trapnji i pokori\\.$",
+   "\n•••• Glava III. Alojzije kao novak revno se odaje trapnji i pokori\n"
+  ],
+  [
+   "^GLAVA IV\\.\\n+Alojzije u kući zavjetovanika\\. Njegova odlična\\n+pobožnost k presvetom oltamom Sakramentu\\.$",
+   "\n•••• Glava IV. Alojzije u kući zavjetovanika. Njegova odlična pobožnost k presvetom oltarnom Sakramentu\n"
+  ],
+  [
+   "^GLAVA V\\. '\\n+Kako je živio Alojzije, dok je boravio u kući zavje-\\n+tovanika\\.$",
+   "\n•••• Glava V. Kako je živio Alojzije, dok je boravio u kući zavjetovanika\n"
+  ],
+  [
+   "^GLAVA VI\\.\\n+Alojzije đovinuo se već kao novak divnoj sa-\\n+vršenosti\\.$",
+   "\n•••• Glava VI. Alojzije dovinuo se već kao novak divnoj savršenosti\n"
+  ],
+  [
+   "^GLAVA VII\\.\\n+O gorljivosti Alojzijevoi u molitvi\\.$",
+   "\n•••• Glava VII. O gorljivosti Alojzijevoj u molitvi\n"
+  ],
+  [
+   "^GLAVA VIII\\.\\n+Alojzije trsi se posliediti nastavnika novakom čo-\\n+vjeka vele pobožna i kriepostna\\.$",
+   "\n•••• Glava VIII. Alojzije trsi se posliediti nastavnika novakom čovjeka vele pobožna i kriepostna\n"
+  ],
+  [
+   "^GLAVA IX\\.\\n+Alojzije u Napulju\\.$",
+   "\n•••• Glava IX. Alojzije u Napulju\n"
+  ],
+  [
+   "^GLAVA X\\.\\n+Alojzije u kolegiju Isusovaca u Rimu\\.$",
+   "\n•••• Glava X. Alojzije u kolegiju Isusovaca u Rimu\n"
+  ],
+  [
+   "^GLAVA XI\\.\\n+Alojzije čini zavjete i dobiva niže redove\\.$",
+   "\n•••• Glava XI. Alojzije čini zavjete i dobiva niže redove\n"
+  ],
+  [
+   "^GLAVA XII\\.\\n+O dubokoj poniznosti Alojzijevoj\\.$",
+   "\n•••• Glava XII. O dubokoj poniznosti Alojzijevoj\n"
+  ],
+  [
+   "^GLAVA XIII\\.\\n+O savršenoj poslušnosti Alojzijevoj\\.$",
+   "\n•••• Glava XIII. O savršenoj poslušnosti Alojzijevoj\n"
+  ],
+  [
+   "^GLAVA XIV\\.\\n+O podpunom siromaštvu Alojzijevu\\.$",
+   "\n•••• Glava XIV. O podpunom siromaštvu Alojzijevu\n"
+  ],
+  [
+   "^GLAVA XV\\.\\n+O angjeoskoj čistoći i pokorničkom duhu Alozijevu\\.$",
+   "\n•••• Glava XV. O angjeoskoj čistoći i pokorničkom duhu Alojzijevu\n"
+  ],
+  [
+   "^GLAVA XVI\\.\\n+Kako je Alojzije cienio duhovne vježbe sv\\. Ignacija\\.$",
+   "\n•••• Glava XVI. Kako je Alojzije cienio duhovne vježbe sv. Ignacija\n"
+  ],
+  [
+   "^GLAVA XVII\\.\\n+O žarkoj ljubavi Alojzijevoj prema Bogu i bližnjemu\\.$",
+   "\n•••• Glava XVII. O žarkoj ljubavi Alojzijevoj prema Bogu i bližnjemu\n"
+  ],
+  [
+   "^GLAVA XVIII\\.\\n+Alojzije, angjeo mironos\\.$",
+   "\n•••• Glava XVIII. Alojzije, angjeo mironos\n"
+  ],
+  [
+   "^GLAVA XIX\\.\\n+Kako je Alojzije živio u Castiglionu i na drugim\\n+mjestima\\.$",
+   "\n•••• Glava XIX. Kako je Alojzije živio u Castiglionu i na drugim mjestima\n"
+  ],
+  [
+   "^GLAVA XX\\.\\n+Alojzije uspjeva sretno u zamršenu poslu\\.$",
+   "\n•••• Glava XX. Alojzije uspjeva sretno u zamršenu poslu\n"
+  ],
+  [
+   "^GLAVA XXI\\.\\n+Alojzije u kolegiju Isusovaca u Milanu\\.$",
+   "\n•••• Glava XXI. Alojzije u kolegiju Isusovaca u Milanu\n"
+  ],
+  [
+   "^GLAVA XXII\\.\\n+Bog objavljuje Alojziju, da će do skora umrieti\\.$",
+   "\n•••• Glava XXII. Bog objavljuje Alojziju, da će do skora umrieti\n"
+  ],
+  [
+   "^GLAVA XXIII\\.\\n+O savršenoj svetosti Alojzijevoj\\.$",
+   "\n•••• Glava XXIII. O savršenoj svetosti Alojzijevoj\n"
+  ],
+  [
+   "^GLAVA XXIV\\.\\n+Alojzije se posvećuje njegi bolestnika\\.$",
+   "\n•••• Glava XXIV. Alojzije se posvećuje njegi bolestnika\n"
+  ],
+  [
+   "^GLAVA XXV\\.\\n+Alojzije oboli na smrt\\.$",
+   "\n•••• Glava XXV. Alojzije oboli na smrt\n"
+  ],
+  [
+   "^GLAVA XXVI\\.\\n+Alojzijeva se bolest zategne\\. On i u težkoj bo-\\n+lesti sjaje kršćanskom krieposti\\.$",
+   "\n•••• Glava XXVI. Alojzijeva se bolest zategne. On i u težkoj bolesti sjaje kršćanskom krieposti\n"
+  ],
+  [
+   "^GLAVA XXVII\\.\\n+Dva lista, što ih Alojzije u bolesti piša majci svojoj\\.$",
+   "\n•••• Glava XXVII. Dva lista, što ih Alojzije u bolesti piša majci svojoj\n"
+  ],
+  [
+   "^GLAVA XXVIII\\.\\n+Alojzije se pripravlja na smrt\\.$",
+   "\n•••• Glava XXVIII. Alojzije se pripravlja na smrt\n"
+  ],
+  [
+   "^GLAVA XXIX\\.\\n+Alojzije umire blaženo\\.$",
+   "\n•••• Glava XXIX. Alojzije umire blaženo\n"
+  ],
+  [
+   "^GLAVA XXX\\.\\n+Zadušnice i pogreb\\.$",
+   "\n•••• Glava XXX. Zadušnice i pogreb\n"
+  ],
+  [
+   "^TREĆI DIO\\.\\n+ALOJZIJE U NEBESKOJ SLAVI\\.$",
+   "\n••• Treći dio. Alojzije u nebeskoj slavi\n"
+  ],
+  [
+   "^GLAVA I\\.\\n+Kako se sudilo o svetosti Alojzijevoj umah iza\\n+njegove smrti\\.$",
+   "\n•••• Glava I. Kako se sudilo o svetosti Alojzijevoj umah iza njegove smrti\n"
+  ],
+  [
+   "^GLAVA II\\.\\n+Marija Mandaljena đe’ Pazzi gleda u vidjenju\\n+slavu Alojzijevu\\. Malo za tim dogodi se po zago-\\n+voru Alojzijevu čudo u samostanu iste svetice\\.$",
+   "\n•••• Glava II. Marija Mandaljena de’ Pazzi gleda u vidjenju slavu Alojzijevu. Malo za tim dogodi se po zagovoru Alojzijevu čudo u samostanu iste svetice\n"
+  ],
+  [
+   "^GLAVA III\\.\\n+Sv\\. Alojzije čudotvorac\\.$",
+   "\n•••• Glava III. Sv. Alojzije čudotvorac\n"
+  ],
+  [
+   "^GLAVA IV\\.\\n+Alojzije se proglasuje blaženim\\.$",
+   "\n•••• Glava IV. Alojzije se proglasuje blaženim\n"
+  ],
+  [
+   "^GLAVA V\\.\\n+Grob Alojzijev\\. Zadruga djevica Isusovih\\. Kako\\n+se izjavilo o svetosti Alojzijevoj vrhovno crkveno\\n+sudište\\.$",
+   "\n•••• Glava V. Grob Alojzijev. Zadruga djevica Isusovih. Kako se izjavilo o svetosti Alojzijevoj vrhovno crkveno sudište\n"
+  ],
+  [
+   "^GLAVA VI\\.\\n+Alojzije se proglasuje svetcem\\.$",
+   "\n•••• Glava VI. Alojzije se proglasuje svetcem\n"
+  ],
+  [
+   "^MOLITVE\\.$",
+   "\n••• Molitve\n"
+  ],
+  [
+   "^Posveta sv\\. Alojziju\\.$",
+   "\n•••• Posveta sv. Alojziju\n"
+  ],
+  [
+   "^Molitva,\\n+koju\\. je sv\\. AlOjzije običavao moliti Majci Božjoj\\.$",
+   "\n•••• Molitva, koju je sv. Alojzije običavao moliti Majci Božjoj\n"
+  ],
+  [
+   "^Litanije o sv\\. Alojziju\\.$",
+   "\n•••• Litanije o sv. Alojziju\n"
+  ],
+  [
+   "^Molitva sv\\. Alojziju\\n+za svaki dan\\.$",
+   "\n•••• Molitva sv. Alojziju za svaki dan\n"
+  ],
+  [
+   "^' Molitva sv\\. Alojziju\\n+za ljubav k Bogu\\.$",
+   "\n•••• Molitva sv. Alojziju za ljubav k Bogu\n"
+  ],
+  [
+   "^■ Molitva za ljubav k Isusu\\n+u presvetom oltarnom Sakramentu\\.$",
+   "\n•••• Molitva za ljubav k Isusu u presvetom oltarnom Sakramentu\n"
+  ],
+  [
+   "^t Molitva sv\\. Alojziju\\n+za ljuba v k Maj ki Božjoj\\.$",
+   "\n•••• Molitva sv. Alojziju za ljubav k Majki Božjoj\n"
+  ],
+  [
+   "^h Molitva sv\\. Alojziju\\n+za nevinost ili čistoću\\.$",
+   "\n•••• Molitva sv. Alojziju za nevinost ili čistoću\n"
+  ],
+  [
+   "^\\^ Molitva sv\\. Alojziju\\n+za zaštitu u nauk u\\.$",
+   "\n•••• Molitva sv. Alojziju za zaštitu u nauku\n"
+  ],
+  [
+   "^\\\\ Molitva sv\\. Alojziju\\n+za postojanost u dobru\\.$",
+   "\n•••• Molitva sv. Alojziju za postojanost u dobru\n"
+  ],
+  [
+   "^Molitva sv\\. Alojziju\\n+na nj e g o v blagdan\\.$",
+   "\n•••• Molitva sv. Alojziju na njegov blagdan\n"
+  ],
+  [
+   "^n \\(Jastiglione bijaše gradić sa više tisuća stanovnika,\\n[\\s\\S]{0,652}?^kovaomca novca pisama sa krasnim triemom na stu-$",
+   ""
+  ],
+  [
+   "^pove, stan markgrofov i dvorska crkva sv\\. Sebastijana\\.\\n[\\s\\S]{0,552}?^sa svojom bogoljubnom suprugom, donom Martom\\.$",
+   ""
+  ],
+  [
+   "^x \\) Ime Alojzije izvedeno je od rieči Aloigi ili Aluigi\\n[\\s\\S]{0,197}?^Aloisio,$",
+   ""
+  ],
+  [
+   "^J \\) Grad Tunis i okružje na berberskoj obali Afrike,\\n[\\s\\S]{0,517}?^nad jednim dielom pomorske vojske\\.$",
+   ""
+  ],
+  [
+   "^J \\) Sbilja buknu strašna kuga, koja je ustravila cielu\\n[\\s\\S]{0,610}?^stara vremera\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Središte sve slave Toskani bijaše Firenca nazvana\\n[\\s\\S]{0,805}?^milolika cvieća i slastna voća — to je onaj dražestni pe«$",
+   ""
+  ],
+  [
+   "^danj zemlje, kamo je Alojzije za svog boravka u Firenci\\n[\\s\\S]{0,649}?^da je Alojzije ondje stanovao\\.$",
+   ""
+  ],
+  [
+   "^a \\) Kod utrkivanja i obđulja u ono doba obično se\\n[\\s\\S]{0,144}?^ii zelene svile ili pak od ziatuoga brokata\\.$",
+   ""
+  ],
+  [
+   "^J \\) Markgrofija montferratska sterala se izmea Ge-\\n[\\s\\S]{0,147}?^mantovanskomu\\.$",
+   ""
+  ],
+  [
+   "^J \\) Bijaše ta Kristina, kći Kristijana, kralja danskoga,\\n[\\s\\S]{0,374}?^pala Kristini kano udovština\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Godine 1681\\. pisao je zahvalni pitomac svom uz-\\n[\\s\\S]{0,407}?^svakom mjestu biti će mi draga i mila uspomena na$",
+   ""
+  ],
+  [
+   "^Vas Ja sam onih 75 soldina, što sam Vam bio dužan,\\n[\\s\\S]{0,191}?^Bastijanu, gospoji Mariji i malomu Ivanu i Angjelinu\\.$",
+   ""
+  ],
+  [
+   "^'\\) Pratiocem na putu imao biti prijašnji uzgojitelj\\n[\\s\\S]{0,619}?^želimo\\.$",
+   ""
+  ],
+  [
+   "^Vrieme prolazilo, a del Turca ne bude\\. 25\\. lipnja\\n[\\s\\S]{0,204}?^došao, nije poznato\\.$",
+   ""
+  ],
+  [
+   "^l \\) U isusovačkoj crkvi u Madridu bude postavljena\\n[\\s\\S]{0,422}?^Alojziju, nek unidje u družbu Isusovu\\.«$",
+   ""
+  ],
+  [
+   "^b Ovaj Franjevac bijaše sin Karla Gonzage, kneza\\n[\\s\\S]{0,257}?^Franjo$",
+   ""
+  ],
+  [
+   "^\\*\\) U Saragosi pristane markgrof i svrati se sa svo-\\n[\\s\\S]{0,320}?^palače\\.$",
+   ""
+  ],
+  [
+   "^J \\) U Ferrari, građu sa mnogo palaca, al malo života,\\n[\\s\\S]{0,868}?^nio glavnim gradom sv T oje vojvodine\\.$",
+   ""
+  ],
+  [
+   "^1 Soba ova obstoji još i rlanas, a dielom i ona sta-\\n[\\s\\S]{0,147}?^u Castiglionu, što no se zovu »djevice Isusove«\\.$",
+   ""
+  ],
+  [
+   "^\\]\\) Katarina bila najmlaclja kćerka Filipa II\\., kralja\\n[\\s\\S]{0,147}?^Emanuela$",
+   ""
+  ],
+  [
+   "^1 Posebna vrst nosiljke, što je uređjena ta\\^o, da ju\\n[\\s\\S]{0,93}?^mogu mulci nositi\\.$",
+   ""
+  ],
+  [
+   "^1 Sto je Alojzije manje mario za krasote u Napulju,\\n[\\s\\S]{0,308}?^velike do današnjega dana\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Od onoga vremena, veli o\\. Cepari, pisac života\\n[\\s\\S]{0,311}?^onda stao bilježiti njegove rieči i njegova djela\\.$",
+   ""
+  ],
+  [
+   "^J \\) Vojvoda Vilim, njezin suprug, umrie 14\\. kolovoza\\n[\\s\\S]{0,94}?^I587\\*$",
+   ""
+  ],
+  [
+   "^\\*\\) Ono mjesto, gdje se Gospodin udostojao objaviti\\n[\\s\\S]{0,258}?^na ovaj divni dogodjaj\\.$",
+   ""
+  ],
+  [
+   "^\\*\\) Boli\\., svez\\. 4, str\\. 178\\.$",
+   ""
+  ],
+  [
+   "^9 Milo nam je spomenuti, kako se Alojzija stalo rano\\n[\\s\\S]{0,520}?^družbe Isusove, naime Stanislava Kostku, koji umrie u$",
+   ""
+  ],
+  [
+   "^Rimu kao novak one iste godine, u kojoj se Alojzije\\n[\\s\\S]{0,260}?^Alojzija već nakon 13 godina\\.$",
+   ""
+  ],
+  [
+   "^9 Ova kapelica nađkriljuje sjajem i bogatstvom sva\\n[\\s\\S]{0,707}?^vinost i pokoru\\. Izmed stupova izklesan je u mramornoj$",
+   ""
+  ],
+  [
+   "^ploči kip Alojzijev kako se diže sav preobražen u nebesa,\\n[\\s\\S]{0,1063}?^kazuju razne sgode iz života Alojzijeva\\.$",
+   ""
+  ],
+  [
+   "^J \\) Oko toga, da se Alojzije svetcem proglasi, na-\\n[\\s\\S]{0,381}?^kanu sv\\. otca \\(n\\. pr\\. 5 ili 6 Otče naša\\)\\.$",
+   ""
+  ],
+  [
+   "^x \\) Ova se pobožnost obavlja na uspomenu onih 6 go-\\n[\\s\\S]{0,352}?^niti ovo:$",
+   ""
+  ],
+  [
+   "^1\\) Na svaku se od ovih šest nedjelja dostojno izpo-\\n[\\s\\S]{0,330}?^OtČenaša i šest »Zdravo Marija\\.«$",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_]-\\n)(?:[Iil1\\W]{1,3} )(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "^Alojzije prima prvi put sv\\. pričest\\.$",
+   ""
+  ],
+  [
+   "^Alojzije u slavi\\.$",
+   ""
+  ],
+  [
+   "^Alojzije, ljubitelj mladeži\\.$",
+   ""
+  ],
+  [
+   "\\(Oprost\\n?od 200 dana: jedan put na dan\\. Leo XIII\\. 15\\.\\nožujka g\\. 1890\\.\\)",
+   ""
+  ],
+  [
+   "^[»>]\\s?(?=Ovi su otcevi prosti svij|pripinju o sviet; ovi su |griešna svieta i daleko s|čovjeka mami na grieh\\. Dr|ga ljudi ovoga svieta u l|dobri prolaznimi i naslad|ovo upotrebljuju i sticu |te su sigurni, da njihova|da ih tlači pohota i stra|častmi, oni ne precienjuj|dobra, niti zavidjaju svj|selje i sreću\\. Njim je je|a Bogu služiti znači kral|po tom, ako su vazda vese|ne bage ni smrti, ni suda|je čista\\. Oni si danju i |j vazda posvećuju sile sv|s Bogom ii za Boga\\. Svjed|vješti podaje im onaj mir|s kojega potiče ona vedri|s njihova iica\\. Ona čvrst|nebeska dobra, ono vjekov|je onaj komu služe, i na |koga da ne utješi \\? A ti,|što misliš, za čim ideš t|mogao odabrati za se taki|ona velika dobra, koja im|Gledj, kako bi lagodno mo|pobožnosti, a da te nitko|li ustupiš tvoju markgrof|kako si već odlučio, a ip|možda ćeš vidjeti koješta|budeš li tada šutio, eto |li govorio, ili će ti pri|Sve ako i postaneš svećen|što želiš: tako bi se obv|živjeti, nego li moraju s|ostao u istih pogibeljih,|u gdjekbjih stvarih bio b|napastim\\. Na svaki način |zireš i na sviet i morat |ovomu sad onomu\\. Ako ne b|gospodje, svoje rodjakinj|li ih pak pohadjao i s nj|se svojoj prvoj odluci\\. P|biti ćeš zapleten u poslo|nego sada; ako li ih odbi|te za nitkovića, govorit |i silit će te na sto nači|li pak redovnikom, evo, u|si sve ove zapreke, zatvo|beljim, otepao se svih lj|gućio se, da vazda uživaš|Bogu svom savršenosti\\.«|jer«, reče, »kad činim sv|vidjeh tri puta Corbinell|Prvi put mi reče: — Brate|me od srca preporučite Bo|stojao, podieliti mi uztr|za težku i pogibeljnu bie|pim, jer se bojim, da bez|ne ću imati dovoljno snag|se probudim i pomislim si|sam sebi: — Bolje bi učin|se maštanja — Malo za tim|mi se ukaže otac po drugi|usrdnije nego li prije, d|rim s lahkoumnosti te odl|prositi pokoru, što ne sl|vare, koji mi zapoviedaju|opet usnuo, po treći put |reče mi: — Predragi brate|ovoga bieđnoga života, mo|sretno preminem i da me d|srdju svojom primi u vječ|ne ću zaboravit moliti se|probudim i niesam mogao v|oka stisnuti, već mi se n|oko onih čudnovatih prika)",
+   ""
+  ],
+  [
+   "^,(?=(?:u Mantovi, i kao|više kratila))",
+   ""
+  ],
+  [
+   "^;(?= radi i s toga)",
+   ""
+  ],
+  [
+   "^'(?= gospodine, kada|krojaču)",
+   ""
+  ],
+  [
+   "^\\*o čvrst",
+   "tako čvrst"
+  ],
+  [
+   "^\\'\"(?=sagraditi)",
+   ""
+  ],
+  [
+   "o\\^akovu",
+   "ovakovu"
+  ],
+  [
+   "orno\\*\\n+»?gućio",
+   "omogućio"
+  ]
+ ],
+ "start": "^••• Prvi dio",
+ "stop": "^Obnova zavjeta",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "run": "^\\W*([\\dlSsoO>]{1,4}|so-)\\W*$",
+ "sub": [
+  [
+   "^(?!•••)(?:[ \\'’,.;:•■^|/\\\\_*°~<>{}\\[\\]-]+)(?=\\w)",
+   ""
+  ],
+  [
+   "^[jrft] (?=[a-zčćšžđ]{2,}[^\\n]{25})",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_.,;:!?\"“”])[;:,.]{0,1}[\\^■•♦®\\\\{}<>|_~©°*/]+(?=[\\s,.;:?!]|$)",
+   ""
+  ],
+  [
+   "(?<=[\\s„(-])[\\^■•♦®\\\\{}<>|_~©°*/]+ ?(?=[^\\W\\d_])",
+   ""
+  ],
+  [
+   "(?<=[.,;:!?\"“”])\\s?[\\'’‘\\-]{0,2}[\\^■•♦®\\\\{}<>|_~©°*/]+\\)?(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=\\s)[\\^■•♦®\\\\{}<>|_~©°*/]+(?=\\s|$)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_])[}’\\']+\\)|(?<=\\d)\\}\\)",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_]-) [\\'’^]$",
+   ""
+  ],
+  [
+   "(?<=[\\s])['’](?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])['’](?=[\\s,.;])",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "Đ",
+   "D"
+  ],
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘]+$",
+   ""
+  ],
+  [
+   "(?<=[\\w.,;:!?“”])\\s+['’‘](?=\\s)",
+   ""
+  ],
+  [
+   "\\s[«=\\-—_•■]+$",
+   ""
+  ],
+  [
+   "(?<=\\s)[.,;:](?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])[,:;]\\.$",
+   "."
+  ],
+  [
+   "(?<=[a-zčćšžđ])\\.[,;](?=\\s)",
+   "."
+  ],
+  [
+   "(?<!\\w)pokroci(?!\\w)",
+   "pokroči"
+  ],
+  [
+   "(?<!\\w)zinrska(?!\\w)",
+   "zimska"
+  ],
+  [
+   "(?<!\\w)ne r a zimska(?!\\w)",
+   "ne razmrska"
+  ],
+  [
+   "(?<!\\w)nago vi eštali(?!\\w)",
+   "nagoviještali"
+  ],
+  [
+   "(?<!\\w)nepomčno(?!\\w)",
+   "nepomično"
+  ],
+  [
+   "(?<!\\w)velevojvodij(?!\\w)",
+   "velevojvoda"
+  ],
+  [
+   "(?<!\\w)jeivljate(?!\\w)",
+   "javljate"
+  ],
+  [
+   "(?<!\\w)žaobenici(?!\\w)",
+   "žalobnici"
+  ],
+  [
+   "(?<!\\w)sličmmi(?!\\w)",
+   "sličnimi"
+  ],
+  [
+   "(?<!\\w)djevieanstvu(?!\\w)",
+   "djevičanstvu"
+  ],
+  [
+   "(?<!\\w)zabimjen(?!\\w)",
+   "zabunjen"
+  ],
+  [
+   "(?<!\\w)seijaditi(?!\\w)",
+   "se i jaditi"
+  ],
+  [
+   "(?<!\\w)brunšvičkom(?!\\w)",
+   "brunsvičkom"
+  ],
+  [
+   "(?<!\\w)razsvietljeri(?!\\w)",
+   "razsvietljen"
+  ],
+  [
+   "(?<!\\w)bpduće(?!\\w)",
+   "buduće"
+  ],
+  [
+   "(?<!\\w)castigiionske(?!\\w)",
+   "castiglionske"
+  ],
+  [
+   "(?<!\\w)citajuci(?!\\w)",
+   "čitajući"
+  ],
+  [
+   "(?<!\\w)diuge(?!\\w)",
+   "duge"
+  ],
+  [
+   "(?<!\\w)boo-oljubne(?!\\w)",
+   "bogoljubne"
+  ],
+  [
+   "(?<!\\w)kndolfu(?!\\w)",
+   "Rudolfu"
+  ],
+  [
+   "(?<!\\w)aglje(?!\\w)",
+   "laglje"
+  ],
+  [
+   "(?<!\\w)uinieće(?!\\w)",
+   "umieće"
+  ],
+  [
+   "(?<!\\w)užrasao(?!\\w)",
+   "uzrasao"
+  ],
+  [
+   "(?<!\\w)žrasao(?!\\w)",
+   "uzrasao"
+  ],
+  [
+   "(?<!\\w)čćsto(?!\\w)",
+   "često"
+  ],
+  [
+   "(?<!\\w)đuvao(?!\\w)",
+   "duvao"
+  ],
+  [
+   "(?<!\\w)drujjorodjenca(?!\\w)",
+   "drugorodjenca"
+  ],
+  [
+   "(?<!\\w)gdjekbjih(?!\\w)",
+   "gdjekojih"
+  ],
+  [
+   "(?<!\\w)latno\\^sam(?!\\w)",
+   "latno sam"
+  ],
+  [
+   "(?<!\\w)najsmjernpe(?!\\w)",
+   "najsmjernije"
+  ],
+  [
+   "(?<!\\w)gođma(?!\\w)",
+   "godina"
+  ],
+  [
+   "(?<!\\w)godma(?!\\w)",
+   "godina"
+  ],
+  [
+   "(?<!\\w)Aojzijeva(?!\\w)",
+   "Alojzijeva"
+  ],
+  [
+   "(?<!\\w)markgroficaCepari(?!\\w)",
+   "markgrofica Cepari"
+  ],
+  [
+   "(?<!\\w)veiečedan(?!\\w)",
+   "velečedan"
+  ],
+  [
+   "(?<!\\w)srnješeći(?!\\w)",
+   "smješeći"
+  ],
+  [
+   "(?<!\\w)srnješeći(?!\\w)",
+   "smiešeći"
+  ],
+  [
+   "(?<!\\w)propov'eda(?!\\w)",
+   "propovieda"
+  ],
+  [
+   "(?<!\\w)pnetnje(?!\\w)",
+   "prietnje"
+  ],
+  [
+   "(?<!\\w)puno'dob(?!\\w)",
+   "punodob"
+  ],
+  [
+   "(?<!\\w)znadjase(?!\\w)",
+   "znadjaše"
+  ],
+  [
+   "(?<!\\w)žalolanoj(?!\\w)",
+   "žalobnoj"
+  ],
+  [
+   "(?<!\\w)govoiahu(?!\\w)",
+   "govorahu"
+  ],
+  [
+   "(?<!\\w)pooožnost(?!\\w)",
+   "pobožnost"
+  ],
+  [
+   "(?<!\\w)potvrcia(?!\\w)",
+   "potvrda"
+  ],
+  [
+   "(?<!\\w)daio(?!\\w)",
+   "dao"
+  ],
+  [
+   "(?<!\\w)nailaže(?!\\w)",
+   "nalaže"
+  ],
+  [
+   "(?<!\\w)kostebolja(?!\\w)",
+   "kostobolja"
+  ],
+  [
+   "(?<!\\w)bogoslovee(?!\\w)",
+   "bogoslovce"
+  ],
+  [
+   "(?<!\\w)zvapju(?!\\w)",
+   "zvanju"
+  ],
+  [
+   "(?<!\\w)t'me(?!\\w)",
+   "time"
+  ],
+  [
+   "(?<!\\w)opazkaini(?!\\w)",
+   "opazkami"
+  ],
+  [
+   "(?<!\\w)kcko(?!\\w)",
+   "kako"
+  ],
+  [
+   "(?<!\\w)fm čudnovatije(?!\\w)",
+   "tim čudnovatije"
+  ],
+  [
+   "(?<!\\w)dvoroyih(?!\\w)",
+   "dvorovih"
+  ],
+  [
+   "(?<!\\w)snrri(?!\\w)",
+   "smiri"
+  ],
+  [
+   "(?<!\\w)postifc(?!\\w)",
+   "postići"
+  ],
+  [
+   "(?<!\\w)raznielp(?!\\w)",
+   "raznielo"
+  ],
+  [
+   "\\\\ko(?!\\w)",
+   "ko"
+  ],
+  [
+   "(?<!\\w)ondjcšni(?!\\w)",
+   "ondješni"
+  ],
+  [
+   "(?<!\\w)bollicah(?!\\w)",
+   "bolnicah"
+  ],
+  [
+   "(?<!\\w)odcicpi(?!\\w)",
+   "odciepi"
+  ],
+  [
+   "(?<!\\w)nrslo(?!\\w)",
+   "mislo"
+  ],
+  [
+   "(?<!\\w)dadunajtrošnije(?!\\w)",
+   "dadu najtrošnije"
+  ],
+  [
+   "(?<!\\w)jsve(?!\\w)",
+   "sve"
+  ],
+  [
+   "(?<!\\w)knjekomu(?!\\w)",
+   "k njekomu"
+  ],
+  [
+   "(?<!\\w)pobožnostf(?!\\w)",
+   "pobožnosti"
+  ],
+  [
+   "(?<!\\w)neo'o(?!\\w)",
+   "nego"
+  ],
+  [
+   "(?<!\\w)obć'li(?!\\w)",
+   "obćili"
+  ],
+  [
+   "(?<!\\w)nas ikati(?!\\w)",
+   "naslikati"
+  ],
+  [
+   "(?<!\\w)sladkocu(?!\\w)",
+   "sladkoću"
+  ],
+  [
+   "(?<!\\w)sebeu(?!\\w)",
+   "sebe u"
+  ],
+  [
+   "(?<!\\w)mukonl(?!\\w)",
+   "mukom"
+  ],
+  [
+   "(?<!\\w)hepih(?!\\w)",
+   "liepih"
+  ],
+  [
+   "(?<!\\w)lospodinu(?!\\w)",
+   "Gospodinu"
+  ],
+  [
+   "(?<!\\w)izprčavajući(?!\\w)",
+   "izpričavajući"
+  ],
+  [
+   "(?<!\\w)bilb(?!\\w)",
+   "bilo"
+  ],
+  [
+   "(?<!\\w)pogriešib(?!\\w)",
+   "pogrieši"
+  ],
+  [
+   "(?<!\\w)svojun(?!\\w)",
+   "svojim"
+  ],
+  [
+   "(?<!\\w)brizljivosti(?!\\w)",
+   "brižljivosti"
+  ],
+  [
+   "(?<!\\w)poč'nek(?!\\w)",
+   "počinek"
+  ],
+  [
+   "(?<!\\w)utisaju(?!\\w)",
+   "utišaju"
+  ],
+  [
+   "(?<!\\w)ulzire(?!\\w)",
+   "uzire"
+  ],
+  [
+   "(?<!\\w)čin'o(?!\\w)",
+   "činio"
+  ],
+  [
+   "(?<!\\w)b’jaše(?!\\w)",
+   "bijaše"
+  ],
+  [
+   "(?<!\\w)preslad'kom(?!\\w)",
+   "presladkom"
+  ],
+  [
+   "(?<!\\w)šlabić(?!\\w)",
+   "slabić"
+  ],
+  [
+   "(?<!\\w)už’vao(?!\\w)",
+   "uživao"
+  ],
+  [
+   "(?<!\\w)pripovienalo(?!\\w)",
+   "pripoviedalo"
+  ],
+  [
+   "(?<!\\w)dodie(?!\\w)",
+   "dodje"
+  ],
+  [
+   "(?<!\\w)učen'kom(?!\\w)",
+   "učenikom"
+  ],
+  [
+   "(?<!\\w)pnhvatao(?!\\w)",
+   "prihvatao"
+  ],
+  [
+   "(?<!\\w)poirzno(?!\\w)",
+   "pobožno"
+  ],
+  [
+   "(?<!\\w)oštroumijem(?!\\w)",
+   "oštroumljem"
+  ],
+  [
+   "(?<!\\w)sviiko(?!\\w)",
+   "svako"
+  ],
+  [
+   "(?<!\\w)slicditi(?!\\w)",
+   "sliediti"
+  ],
+  [
+   "(?<!\\w)najmže(?!\\w)",
+   "najniže"
+  ],
+  [
+   "(?<!\\w)nr'lost(?!\\w)",
+   "milost"
+  ],
+  [
+   "(?<!\\w)redovncka(?!\\w)",
+   "redovnička"
+  ],
+  [
+   "(?<!\\w)vneio(?!\\w)",
+   "vrelo"
+  ],
+  [
+   "(?<!\\w)vneme(?!\\w)",
+   "vrieme"
+  ],
+  [
+   "(?<!\\w)najchvniji(?!\\w)",
+   "najdivniji"
+  ],
+  [
+   "(?<!\\w)naz va'a(?!\\w)",
+   "naziva"
+  ],
+  [
+   "(?<!\\w)onm(?!\\w)",
+   "onim"
+  ],
+  [
+   "(?<!\\w)vojvodarm(?!\\w)",
+   "vojvodami"
+  ],
+  [
+   "(?<!\\w)liečmku(?!\\w)",
+   "liečniku"
+  ],
+  [
+   "(?<!\\w)oč'šćavanju(?!\\w)",
+   "očišćavanju"
+  ],
+  [
+   "(?<!\\w)odielus(?!\\w)",
+   "odielu s"
+  ],
+  [
+   "(?<!\\w)mectju(?!\\w)",
+   "medju"
+  ],
+  [
+   "(?<!\\w)vanredaa(?!\\w)",
+   "vanredna"
+  ],
+  [
+   "(?<!\\w)rieccom(?!\\w)",
+   "riečcom"
+  ],
+  [
+   "(?<!\\w)dieiu(?!\\w)",
+   "dielu"
+  ],
+  [
+   "(?<!\\w)izpovjedmku(?!\\w)",
+   "izpovjedniku"
+  ],
+  [
+   "(?<!\\w)pdoožnu(?!\\w)",
+   "pobožnu"
+  ],
+  [
+   "(?<!\\w)s'gurno(?!\\w)",
+   "sigurno"
+  ],
+  [
+   "(?<!\\w)oporu'nju(?!\\w)",
+   "oporučnju"
+  ],
+  [
+   "(?<!\\w)nodieljene(?!\\w)",
+   "podieljene"
+  ],
+  [
+   "(?<!\\w)skrhase(?!\\w)",
+   "skrhaše"
+  ],
+  [
+   "(?<!\\w)sladkoin(?!\\w)",
+   "sladkom"
+  ],
+  [
+   "(?<!\\w)šljepar(?!\\w)",
+   "sljepar"
+  ],
+  [
+   "(?<!\\w)aevnovanju(?!\\w)",
+   "revnovanju"
+  ],
+  [
+   "(?<!\\w)početn'k(?!\\w)",
+   "početnik"
+  ],
+  [
+   "(?<!\\w)mantcvanskoga(?!\\w)",
+   "mantovanskoga"
+  ],
+  [
+   "(?<!\\w)živahnue(?!\\w)",
+   "živahnije"
+  ],
+  [
+   "(?<!\\w)svojuicielo(?!\\w)",
+   "svoju i cielo"
+  ],
+  [
+   "(?<!\\w)zagruvajn(?!\\w)",
+   "zagruvaju"
+  ],
+  [
+   "(?<!\\w)markgrofiea(?!\\w)",
+   "markgrofica"
+  ],
+  [
+   "(?<!\\w)dapočitanje(?!\\w)",
+   "da počitanje"
+  ],
+  [
+   "(?<!\\w)sklcnuo(?!\\w)",
+   "sklonuo"
+  ],
+  [
+   "(?<!\\w)ob’čaj(?!\\w)",
+   "običaj"
+  ],
+  [
+   "(?<!\\w)o eem(?!\\w)",
+   "o čem"
+  ],
+  [
+   "(?<!\\w)htjje(?!\\w)",
+   "htije"
+  ],
+  [
+   "(?<!\\w)gospodai’om(?!\\w)",
+   "gospodarom"
+  ],
+  [
+   "(?<!\\w)ponizmmi(?!\\w)",
+   "poniznimi"
+  ],
+  [
+   "(?<!\\w)markgrola(?!\\w)",
+   "markgrofa"
+  ],
+  [
+   "(?<!\\w)markgrofsa(?!\\w)",
+   "markgrof sa"
+  ],
+  [
+   "(?<!\\w)tiš’ni(?!\\w)",
+   "tišini"
+  ],
+  [
+   "(?<!\\w)uzldiknu(?!\\w)",
+   "uzkliknu"
+  ],
+  [
+   "(?<!\\w)odeiepi(?!\\w)",
+   "odciepi"
+  ],
+  [
+   "(?<!\\w)naviastice(?!\\w)",
+   "navlastice"
+  ],
+  [
+   "(?<!\\w)rvoje(?!\\w)",
+   "svoje"
+  ],
+  [
+   "(?<!\\w)n jegove(?!\\w)",
+   "njegove"
+  ],
+  [
+   "(?<!\\w)radosc(?!\\w)",
+   "radost"
+  ],
+  [
+   "(?<!\\w)boljeutisne(?!\\w)",
+   "bolje utisne"
+  ],
+  [
+   "(?<!\\w)pomijprije pomnjiv prije(?!\\w)",
+   "pomijprije"
+  ],
+  [
+   "(?<!\\w)bolnieah(?!\\w)",
+   "bolnicah"
+  ],
+  [
+   "(?<!\\w)najs'adje(?!\\w)",
+   "najsladje"
+  ],
+  [
+   "(?<!\\w)ostat’m(?!\\w)",
+   "ostalim"
+  ],
+  [
+   "(?<!\\w)mlad'ća(?!\\w)",
+   "mladića"
+  ],
+  [
+   "(?<!\\w)danm(?!\\w)",
+   "dan."
+  ],
+  [
+   "(?<!\\w)pnkaze(?!\\w)",
+   "prikaze"
+  ],
+  [
+   "(?<!\\w)bolni'čar(?!\\w)",
+   "bolničar"
+  ],
+  [
+   "(?<!\\w)vnedi(?!\\w)",
+   "vriedi"
+  ],
+  [
+   "(?<!\\w)najpazljivije(?!\\w)",
+   "najpažljivije"
+  ],
+  [
+   "(?<!\\w)ejelov(?!\\w)",
+   "cjelov"
+  ],
+  [
+   "(?<!\\w)šzručam(?!\\w)",
+   "izručam"
+  ],
+  [
+   "(?<!\\w)uč’ni(?!\\w)",
+   "učini"
+  ],
+  [
+   "(?<!\\w)pomiesalo(?!\\w)",
+   "pomiešalo"
+  ],
+  [
+   "(?<!\\w)nagme(?!\\w)",
+   "nagrne"
+  ],
+  [
+   "(?<!\\w)jnajku(?!\\w)",
+   "majku"
+  ],
+  [
+   "(?<!\\w)duhovrrh(?!\\w)",
+   "duhovnih"
+  ],
+  [
+   "(?<!\\w)kardnalom(?!\\w)",
+   "kardinalom"
+  ],
+  [
+   "(?<!\\w)doiikuje(?!\\w)",
+   "dolikuje"
+  ],
+  [
+   "(?<!\\w)č'uo(?!\\w)",
+   "čuo"
+  ],
+  [
+   "(?<!\\w)bogaljubno(?!\\w)",
+   "bogoljubno"
+  ],
+  [
+   "(?<!\\w)boga’jubno(?!\\w)",
+   "bogoljubno"
+  ],
+  [
+   "(?<!\\w)nj’hovo(?!\\w)",
+   "njihovo"
+  ],
+  [
+   "(?<!\\w)uclielilo(?!\\w)",
+   "udielilo"
+  ],
+  [
+   "(?<!\\w)už’že(?!\\w)",
+   "užiže"
+  ],
+  [
+   "(?<!\\w)imamoju(?!\\w)",
+   "ima moju"
+  ],
+  [
+   "(?<!\\w)ž'vota(?!\\w)",
+   "života"
+  ],
+  [
+   "(?<!\\w)s’lom(?!\\w)",
+   "silom"
+  ],
+  [
+   "(?<!\\w)prinrla(?!\\w)",
+   "primila"
+  ],
+  [
+   "(?<!\\w)pronrenila(?!\\w)",
+   "promienila"
+  ],
+  [
+   "(?<!\\w)hodočastiia(?!\\w)",
+   "hodočastila"
+  ],
+  [
+   "(?<!\\w)manto vanskoga(?!\\w)",
+   "mantovanskoga"
+  ],
+  [
+   "(?<!\\w)lziieči(?!\\w)",
+   "Izlieči"
+  ],
+  [
+   "(?<!\\w)najsiadji(?!\\w)",
+   "najsladji"
+  ],
+  [
+   "(?<!\\w)priinakne(?!\\w)",
+   "primakne"
+  ],
+  [
+   "(?<!\\w)ibilo(?!\\w)",
+   "bilo"
+  ],
+  [
+   "(?<!\\w)biedt(?!\\w)",
+   "biedi"
+  ],
+  [
+   "(?<!\\w)Hodajući dako(?!\\w)",
+   "Hodajući tako"
+  ],
+  [
+   "(?<!\\w)onidje(?!\\w)",
+   "ondje"
+  ],
+  [
+   "(?<!\\w)razboin’ke(?!\\w)",
+   "razbojnike"
+  ],
+  [
+   "(?<!\\w)rieč’ma(?!\\w)",
+   "riečima"
+  ],
+  [
+   "(?<!\\w)300 f rinti(?!\\w)",
+   "300 forinti"
+  ],
+  [
+   "(?<!\\w)liečn’čku(?!\\w)",
+   "liečničku"
+  ],
+  [
+   "(?<!\\w)crkvuBožjuu(?!\\w)",
+   "crkvu Božju u"
+  ],
+  [
+   "(?<!\\w)ičudo(?!\\w)",
+   "čudo"
+  ],
+  [
+   "(?<!\\w)dobroč’nitelj(?!\\w)",
+   "dobročinitelj"
+  ],
+  [
+   "(?<!\\w)grnilo(?!\\w)",
+   "grnulo"
+  ],
+  [
+   "(?<!\\w)zavriedto(?!\\w)",
+   "zavriedio"
+  ],
+  [
+   "(?<!\\w)sl'ku(?!\\w)",
+   "sliku"
+  ],
+  [
+   "(?<!\\w)bolestiizreče(?!\\w)",
+   "bolesti izreče"
+  ],
+  [
+   "(?<!\\w)svjet’im(?!\\w)",
+   "svjetlim"
+  ],
+  [
+   "(?<!\\w)svetgem(?!\\w)",
+   "svetom"
+  ],
+  [
+   "(?<!\\w)angjeskoga(?!\\w)",
+   "angjeoskoga"
+  ],
+  [
+   "(?<!\\w)tristogoclišnjica(?!\\w)",
+   "tristogodišnjica"
+  ],
+  [
+   "(?<!\\w)sjajeŠ(?!\\w)",
+   "sjaješ"
+  ],
+  [
+   "(?<!\\w)životop\\.’sac(?!\\w)",
+   "životopisac"
+  ],
+  [
+   "(?<!\\w)svetČev(?!\\w)",
+   "svetčev"
+  ],
+  [
+   "(?<!\\w)n'kada(?!\\w)",
+   "nikada"
+  ],
+  [
+   "(?<!\\w)pr’nuždeni(?!\\w)",
+   "prinuždeni"
+  ],
+  [
+   "(?<!\\w)pridruž'la(?!\\w)",
+   "pridružila"
+  ],
+  [
+   "(?<!\\w)pr’skoči(?!\\w)",
+   "priskoči"
+  ],
+  [
+   "(?<!\\w)razš’ri(?!\\w)",
+   "razširi"
+  ],
+  [
+   "(?<!\\w)najč'stija(?!\\w)",
+   "najčistija"
+  ],
+  [
+   "(?<!\\w)sjat'lo(?!\\w)",
+   "sjatilo"
+  ],
+  [
+   "(?<!\\w)č\\*ne(?!\\w)",
+   "čine"
+  ],
+  [
+   "(?<!\\w)o-ovorilo(?!\\w)",
+   "govorilo"
+  ],
+  [
+   "(?<!\\w)to\\*",
+   "to"
+  ],
+  [
+   "(?<!\\w)srca\\*",
+   "srca"
+  ],
+  [
+   "(?<!\\w)tako\\*",
+   "tako"
+  ],
+  [
+   "(?<!\\w)orno»gućio(?!\\w)",
+   "omogućio"
+  ],
+  [
+   "(?<!\\w)đelo(?!\\w)",
+   "djelo"
+  ],
+  [
+   "(?<!\\w)nieste(?!\\w)",
+   "niste"
+  ],
+  [
+   "(?<!\\w)dŽ\\^imirivali(?!\\w)",
+   "uznemirivali"
+  ],
+  [
+   "(?<!\\w)kojoirumu(?!\\w)",
+   "kojom mu"
+  ],
+  [
+   "(?<!\\w)b ogo 1 j ub an(?!\\w)",
+   "bogoljuban"
+  ],
+  [
+   "(?<!\\w)obuzdaj e svoga j ezika(?!\\w)",
+   "obuzdaje svoga jezika"
+  ],
+  [
+   "(?<!\\w)k o misli(?!\\w)",
+   "ko misli"
+  ],
+  [
+   "(?<!\\w)priprostoćl(?!\\w)",
+   "priprostoći."
+  ],
+  [
+   "(?<!\\w)ezika(?!\\w)",
+   "jezika"
+  ],
+  [
+   "(?<!\\w)koriš tnije(?!\\w)",
+   "koristnije"
+  ],
+  [
+   "(?<!\\w)too'a(?!\\w)",
+   "toga"
+  ],
+  [
+   "(?<!\\w)laoja(?!\\w)",
+   "koja"
+  ],
+  [
+   "(?<!\\w)raznol kim(?!\\w)",
+   "raznolikim"
+  ],
+  [
+   "(?<!\\w)saš i(?!\\w)",
+   "sašli"
+  ],
+  [
+   "(?<!\\w)nevna(?!\\w)",
+   "nevina"
+  ],
+  [
+   "(?<!\\w)iprisi iz(?!\\w)",
+   "i prisižem"
+  ],
+  [
+   "(?<!\\w)stogodj(?!\\w)",
+   "štogodj"
+  ],
+  [
+   "(?<!\\w)A ojzijeva(?!\\w)",
+   "Alojzijeva"
+  ],
+  [
+   "(?<!\\w)A i ojzija(?!\\w)",
+   "Alojzija"
+  ],
+  [
+   "(?<!\\w)kojoj je Alojzj’e i niro(?!\\w)",
+   "kojoj je Alojzije i umro"
+  ],
+  [
+   "(?<!\\w)Alojzj’e(?!\\w)",
+   "Alojzije"
+  ],
+  [
+   "(?<!\\w)c!o aknuli(?!\\w)",
+   "dotaknuli"
+  ],
+  [
+   "£a(?!\\w)",
+   "za"
+  ],
+  [
+   "(?<!\\w)Wo!fgang(?!\\w)",
+   "Wolfgang"
+  ],
+  [
+   "(?<!\\w)obz: rce(?!\\w)",
+   "obzirce"
+  ],
+  [
+   "(?<!\\w)pretvoriš#",
+   "pretvoriše"
+  ],
+  [
+   "(?<!\\w)brerom(?!\\w)",
+   "breveom"
+  ],
+  [
+   "(?<!\\w)pontihkalnom(?!\\w)",
+   "pontifikalnom"
+  ],
+  [
+   "(?<!\\w)01 ympia(?!\\w)",
+   "Olympia"
+  ],
+  [
+   "(?<!\\w)šestnedjeljnju(?!\\w)",
+   "šestnedjeljnu"
+  ],
+  [
+   "(?<!\\w)dobljena(?!\\w)",
+   "dobivena"
+  ],
+  [
+   "(?<!\\w)ubojnieke(?!\\w)",
+   "ubojničke"
+  ],
+  [
+   "(?<!\\w)odlanejoš odlane još(?!\\w)",
+   "odlanejoš"
+  ],
+  [
+   "(?<!\\w)ćovječi(?!\\w)",
+   "čovječi"
+  ],
+  [
+   "(?<!\\w)Božj\\*‘,",
+   "Božji,"
+  ],
+  [
+   "(?<!\\w)mnoo-ih(?!\\w)",
+   "mnogih"
+  ],
+  [
+   "(?<!\\w)koleo-iju(?!\\w)",
+   "kolegiju"
+  ],
+  [
+   "(?<!\\w)najo-ore(?!\\w)",
+   "najgore"
+  ],
+  [
+   "(?<!\\w)bo oslovske(?!\\w)",
+   "bogoslovske"
+  ],
+  [
+   "(?<!\\w)saucenikorn(?!\\w)",
+   "saučenikom"
+  ],
+  [
+   "(?<!\\w)fiorentins koga(?!\\w)",
+   "fiorentinskoga"
+  ],
+  [
+   "(?<!\\w)c,e oga(?!\\w)",
+   "cieloga"
+  ],
+  [
+   "(?<!\\w)mladjernu(?!\\w)",
+   "mladjemu"
+  ],
+  [
+   "(?<!\\w)mislo(?!\\w)",
+   "mislio"
+  ],
+  [
+   "(?<!\\w)svko(?!\\w)",
+   "svako"
+  ],
+  [
+   "(?<!\\w)dćina(?!\\w)",
+   "dana"
+  ],
+  [
+   "(?<!\\w)udovojje(?!\\w)",
+   "udovolje"
+  ],
+  [
+   "(?<!\\w)žai(?!\\w)",
+   "žar"
+  ],
+  [
+   "(?<!\\w)gor ljivost(?!\\w)",
+   "gorljivost"
+  ],
+  [
+   "(?<!\\w)či!o(?!\\w)",
+   "čilo"
+  ],
+  [
+   "(?<!\\w)viiii(?!\\w)",
+   "villi"
+  ],
+  [
+   "(?<!\\w)priznijem,",
+   "priznajem,"
+  ],
+  [
+   "(?<!\\w)priznijem(?!\\w)",
+   "priznajem"
+  ],
+  [
+   "(?<!\\w)svećeirka(?!\\w)",
+   "svećenika"
+  ],
+  [
+   "(?<!\\w)uzmognev(?!\\w)",
+   "uzmogne"
+  ],
+  [
+   "(?<!\\w)njezn(?!\\w)",
+   "njezin"
+  ],
+  [
+   "(?<!\\w)uz vinu se(?!\\w)",
+   "uzvinu se"
+  ],
+  [
+   "(?<!\\w)uz visio(?!\\w)",
+   "uzvisio"
+  ],
+  [
+   "(?<!\\w)oii(?!\\w)",
+   "oči"
+  ],
+  [
+   "(?<!\\w)pobied,",
+   "pobiedi"
+  ],
+  [
+   "(?<!\\w)nalož:",
+   "naloži"
+  ],
+  [
+   "(?<!\\w)Cospodnjeva(?!\\w)",
+   "Gospodnjeva"
+  ],
+  [
+   "(?<!\\w)nebeskog Otea(?!\\w)",
+   "nebeskog Otca"
+  ],
+  [
+   "(?<!\\w)istinitije \\]j reći(?!\\w)",
+   "istinitije reći"
+  ],
+  [
+   "»Otče naš,' koji(?!\\w)",
+   "»Otče naš, koji"
+  ],
+  [
+   "(?<!\\w)po mi losti(?!\\w)",
+   "po milosti"
+  ],
+  [
+   "(?<!\\w)nego h će(?!\\w)",
+   "nego li će"
+  ],
+  [
+   "(?<!\\w)Ijubljasmo(?!\\w)",
+   "ljubljasmo"
+  ],
+  [
+   "(?<!\\w)majci io\\. travnja(?!\\w)",
+   "majci 10. travnja"
+  ],
+  [
+   "(?<!\\w)Bellarmino,’ kad(?!\\w)",
+   "Bellarmino, kad"
+  ],
+  [
+   "Poslije toga oc otac \\.Inisl[\\s\\S]*?\\bbij (?=One iste)",
+   "[…] "
+  ],
+  [
+   "(?<=\\w)\\^(?=\\w)",
+   " "
+  ],
+  [
+   "(?<!\\w)[\\^\\*#](?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[bčdnst])['’](?=[lntčšvs][aeiou])",
+   "i"
+  ],
+  [
+   "Alojzije k v\\.\\\\o mu milo",
+   "Alojzije […] mu milo"
+  ]
+ ],
+ "names": [
+  "markgrofica",
+  "markgrofice",
+  "markgrofici",
+  "markgroficu",
+  "markgroficom",
+  "markgrofić",
+  "markgrofija",
+  "markgrofije",
+  "markgrofiji",
+  "markgrofiju",
+  "markgrofovija",
+  "markgrofovije",
+  "markgrofoviji",
+  "markgrofoviju",
+  "velevojvoda",
+  "velevojvode",
+  "velevojvodi",
+  "velevojvodu",
+  "velevojvodom",
+  "velevojvodinje",
+  "velevojvodinjom",
+  "velevojvodini",
+  "vojvodinja",
+  "vojvodinje",
+  "vojvodinji",
+  "vojvodinju",
+  "vojvodinjom",
+  "nadvojvodinje",
+  "nadvojvodinjom",
+  "mantovanski",
+  "mantovanska",
+  "mantovanske",
+  "mantovanskoga",
+  "mantovanskomu",
+  "mantovanskim",
+  "mantovanskimi",
+  "mantovanskom",
+  "mantovanskoj",
+  "matovanski",
+  "mantovskim",
+  "castiglionski",
+  "castiglionska",
+  "castiglionske",
+  "castiglionskoga",
+  "francezka",
+  "francezkoga",
+  "štogodj",
+  "tkogodj",
+  "svetčev",
+  "svetčeva",
+  "svetčevom",
+  "svetčanim",
+  "svetčanoga",
+  "bogoslovju",
+  "zobunac",
+  "zobunca",
+  "gospojica",
+  "gospojice",
+  "gospojicu",
+  "gospojicom",
+  "gospojami",
+  "nazrievao",
+  "nazrieva",
+  "samomilje",
+  "samomilja",
+  "samomilju",
+  "samomiljem",
+  "hodnicih",
+  "čižme",
+  "čižmami",
+  "oposljeduju",
+  "oposljeduje",
+  "kanonizuje",
+  "kanonizovao",
+  "kanonizovala",
+  "kanonizuju",
+  "počitavao",
+  "počitavati",
+  "počitavaju",
+  "počitavali",
+  "počitovao",
+  "počituju",
+  "družtvance",
+  "družtvanca",
+  "odoricu",
+  "odorica",
+  "privadjati",
+  "vjeroviestnika",
+  "dražestna",
+  "dražestno",
+  "dražestnom",
+  "razpelce",
+  "razpelcem",
+  "najrevnostnije",
+  "obaznao",
+  "obaznadu",
+  "gustokrat",
+  "vremence",
+  "tajom",
+  "plemče",
+  "plemčad",
+  "viedati",
+  "odrečnica",
+  "odrečnicu",
+  "odrečnice",
+  "infanti",
+  "infante",
+  "fratelli",
+  "pretresivao",
+  "pretresivalo",
+  "pretresivale",
+  "živovanje",
+  "kajalice",
+  "onesvjesnuo",
+  "professa",
+  "trpezaru",
+  "novakovanja",
+  "novakovanje",
+  "novakovat",
+  "požarice",
+  "najnuždnije",
+  "nuždnije",
+  "nuždnimi",
+  "nuždnoj",
+  "počastni",
+  "počastna",
+  "počastno",
+  "počastnom",
+  "neci",
+  "dvojačami",
+  "kolesnice",
+  "povrstanih",
+  "bolnike",
+  "bolniku",
+  "uzkos",
+  "tronuće",
+  "blagosljivam",
+  "blagoslivljući",
+  "veltlinskoj",
+  "vidjevalo",
+  "vidjevala",
+  "kneževstvo",
+  "kneževstva",
+  "turinskomu",
+  "brescianskoj",
+  "brešanskoj",
+  "bresciansku",
+  "kutice",
+  "malića",
+  "kopljić",
+  "barutnjače",
+  "pokazivajuć",
+  "utrudjen",
+  "taracanih",
+  "karakterišu",
+  "korutu",
+  "onakovimi",
+  "baretu",
+  "dvorjansko",
+  "servitska",
+  "santissima",
+  "tracih",
+  "vjekovitim",
+  "uronuo",
+  "nećutljivosti",
+  "razgnjevljen",
+  "razgnevljen",
+  "ubjegne",
+  "ubjegli",
+  "zapovjedajućim",
+  "razokrivena",
+  "nejačkoj",
+  "montferratske",
+  "punana",
+  "nudjale",
+  "docnio",
+  "najizvrstnijih",
+  "blagoviestnika",
+  "lorensku",
+  "visitator",
+  "velekoristno",
+  "silomice",
+  "odašlje",
+  "bage",
+  "nitkovića",
+  "sgrnila",
+  "prvorodjenak",
+  "prvorodienac",
+  "namjestničtva",
+  "uzglavjem",
+  "činije",
+  "poklekli",
+  "dopanuo",
+  "plazenje",
+  "uzdahnuv",
+  "napanuti",
+  "ostrvcu",
+  "računstvo",
+  "dispute",
+  "disputi",
+  "sukromnih",
+  "četrnaestgodišnjega",
+  "trinajestgodišnjega",
+  "veleznamenito",
+  "promatrajućem",
+  "jeretike",
+  "najsavjestnije",
+  "slavohlepju",
+  "njekadanjih",
+  "njekadanji",
+  "njekadanjim",
+  "njekadašnji",
+  "njekadašnjem",
+  "veleugodno",
+  "savojskoga",
+  "savojskog",
+  "savojskoj",
+  "postignuv",
+  "veleugledni",
+  "otčinskog",
+  "odkrilit",
+  "odkrilio",
+  "odkrilila",
+  "drevnine",
+  "ljetnik",
+  "ljetnika",
+  "velekriepostna",
+  "prećerivao",
+  "prećeruje",
+  "brinit",
+  "brinio",
+  "premišljavalo",
+  "tužaljivo",
+  "najneporočnijim",
+  "veledušju",
+  "veledušnoga",
+  "preradostni",
+  "izčekivao",
+  "neizčekivano",
+  "ponajodličnijom",
+  "ponajodličniji",
+  "stišljivim",
+  "gostonicu",
+  "radostnice",
+  "nebesnije",
+  "olahkotit",
+  "trapnjami",
+  "posmješkujući",
+  "osmješkujuć",
+  "zvjedljivosti",
+  "slastno",
+  "slastna",
+  "saletale",
+  "bisagama",
+  "bisagami",
+  "bisage",
+  "uzdržaljiv",
+  "ugledavati",
+  "ugledavala",
+  "častoljubije",
+  "dovjekovali",
+  "sakristanu",
+  "nadzirač",
+  "sebimilje",
+  "bezćutan",
+  "štokakve",
+  "izpitavanjih",
+  "izpitavanja",
+  "velečašćen",
+  "velečastnost",
+  "zatajavao",
+  "vedrost",
+  "lebdeć",
+  "ukrasivao",
+  "dotežčava",
+  "uputljivu",
+  "uputljiv",
+  "prezirač",
+  "drugovanjem",
+  "vrstnim",
+  "nadhitriti",
+  "oprovrgavao",
+  "bolesljivosti",
+  "pokladniku",
+  "pokladska",
+  "pokladsko",
+  "ikrieposti",
+  "krunisani",
+  "obdržajem",
+  "bezkoristnoga",
+  "bezkoristnih",
+  "vojničtvu",
+  "izpovjedaocem",
+  "izpovjedalaca",
+  "boljkava",
+  "oštroumje",
+  "težatak",
+  "bogatnik",
+  "bogatnika",
+  "žejaše",
+  "spočituju",
+  "sirotče",
+  "milodarkom",
+  "usposobilo",
+  "revnostno",
+  "kojekave",
+  "zasramljuje",
+  "exercicija",
+  "eksercicije",
+  "ozdravljenikom",
+  "ozdravljenika",
+  "najvrlija",
+  "sunovak",
+  "sunovaku",
+  "sunovaci",
+  "samoslovje",
+  "samoslovja",
+  "primjerić",
+  "dvorječnost",
+  "vodiljicom",
+  "pobožnostih",
+  "odličniju",
+  "ovdješnjem",
+  "sastanuo",
+  "silesija",
+  "njekakova",
+  "njekakovu",
+  "njekakov",
+  "neoklevice",
+  "rubenine",
+  "fontanelu",
+  "samopreziru",
+  "trapež",
+  "poldrugi",
+  "otčevine",
+  "pritajao",
+  "okrnili",
+  "razgrijavati",
+  "stvarča",
+  "nazidavao",
+  "prestance",
+  "krepkoćom",
+  "genovljanske",
+  "postanuo",
+  "luknja",
+  "pjeneznice",
+  "milostinjarom",
+  "krilatije",
+  "ovjekovječuje",
+  "suhobolju",
+  "suhobolna",
+  "suhobolje",
+  "bolestničkoj",
+  "bolestnom",
+  "bolestnikovu",
+  "siromaštinu",
+  "izvještivat",
+  "smijućke",
+  "svikolići",
+  "janješće",
+  "brašančeva",
+  "naručbe",
+  "naručbinu",
+  "proglašivao",
+  "sienskoga",
+  "fiorentinskomu",
+  "fiorentinski",
+  "nesavršenostmi",
+  "tjelovska",
+  "tjelovskoj",
+  "svuju",
+  "maknuv",
+  "pritomne",
+  "pritomni",
+  "pritomnih",
+  "mnijući",
+  "primistno",
+  "heroička",
+  "mladenačtva",
+  "spjevi",
+  "prekidce",
+  "neprekidce",
+  "ekstasa",
+  "artiji",
+  "glavanci",
+  "zakriljivao",
+  "mnogovrstnost",
+  "neozledjeno",
+  "palermitanskom",
+  "gubivao",
+  "deruću",
+  "čući",
+  "oslepljele",
+  "pokućtvom",
+  "štititelju",
+  "zasramljujete",
+  "čudestvene",
+  "sgodjaje",
+  "premučao",
+  "sgrudjene",
+  "uzdarje",
+  "diecezanski",
+  "katedralke",
+  "katedralki",
+  "katedralci",
+  "sladkobolno",
+  "nadžupnik",
+  "triumfe",
+  "mocetu",
+  "povladila",
+  "parmenski",
+  "dvorjaničtvo",
+  "ferrarska",
+  "knieginje",
+  "uzhićeno",
+  "jantarovih",
+  "svećnjaka",
+  "mirisar",
+  "profumiere",
+  "sviećavoštanica",
+  "zaodjeta",
+  "uvrštuju",
+  "kadiva",
+  "funt",
+  "možnoga",
+  "markez",
+  "medaljici",
+  "cjelivanje",
+  "monarkije",
+  "šestonedjeljnom",
+  "tristogodišnjicu",
+  "prabratovštinu",
+  "uzornika",
+  "zadahnjuje",
+  "ojačila",
+  "ustidjen",
+  "mrzkost",
+  "lahkouman",
+  "terrarsku",
+  "castigliona",
+  "sgnječene",
+  "polagacko",
+  "lagacko",
+  "raztjelesne",
+  "nudjali",
+  "izgubije",
+  "otcevom",
+  "rezinu",
+  "začinjerno",
+  "vitežtvo",
+  "pomnoža",
+  "vidjeva",
+  "razmetamo",
+  "latno",
+  "posumja",
+  "častnimi",
+  "prouča",
+  "kam",
+  "šutenje",
+  "uledenio",
+  "novačtvo",
+  "nebje",
+  "uvidit",
+  "velečedan",
+  "mladjernu",
+  "punodob",
+  "ovomi",
+  "pripisavale",
+  "upotrebljivali",
+  "uzneo",
+  "opetovanja",
+  "uci",
+  "spješi",
+  "obudovljelu",
+  "uspieva",
+  "svlač",
+  "dragomast",
+  "dopanuli",
+  "sleć",
+  "njekadanjeg",
+  "nejednaci",
+  "vrzale",
+  "liesovih",
+  "uzpisa",
+  "vovanje",
+  "dječarak",
+  "armonje",
+  "svietao",
+  "kašteo",
+  "boljezni",
+  "taoc",
+  "kinilo",
+  "blagoslovljenijom",
+  "razkajan",
+  "pledenjela",
+  "odrezivat",
+  "voštenicu",
+  "ondješni",
+  "uzire",
+  "oteevi",
+  "bolježljivost",
+  "šutjeo",
+  "savjetnost",
+  "dialeka",
+  "ponajodličnija",
+  "najradostniju",
+  "barma",
+  "vechio",
+  "extasi",
+  "išto"
+ ],
+ "skip": "Litanije o sv\\. Alojziju"
+}

@@ -1,6 +1,6 @@
 // Keeps what you have used available: search data and model for good, pages and scripts refreshed when online.
-const V = "__SITE__", BASE = "__BASE__", KEEP = "saintshelp-data", PAGES = "saintshelp-" + V, NOW = ["d/__DATA__/", "m/__MODEL__/"];
-const SHELL = ["", "themes/", "library/", "saved/", "about/", "emblem.svg", "style.css?" + V, ..."__SCRIPTS__".split(" ").map((f) => `js/${f}?${V}`)];
+const V = "__SITE__", BASE = "__BASE__", KEEP = "saintshelp-data", PAGES = "saintshelp-" + V, NOW = "__NOW__".split(" ");
+const SHELL = [...["", "hr/"].flatMap((h) => ["", "themes/", "library/", "saved/", "about/"].map((p) => h + p)), "emblem.svg", "style.css?" + V, ..."__SCRIPTS__".split(" ").map((f) => `js/${f}?${V}`)];
 // All or nothing, and past the browser's own cache: half a shell, or one of two releases, would not work offline.
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(SHELL.map((p) => new Request(BASE + p, { cache: "reload" }))))); });
 self.addEventListener("activate", (e) => e.waitUntil((async () => {
@@ -9,7 +9,7 @@ self.addEventListener("activate", (e) => e.waitUntil((async () => {
   const c = await caches.open(KEEP);                                          // and the search data of older releases
   for (const r of await c.keys()) { const p = new URL(r.url).pathname.slice(BASE.length); if (/^[dm]\//.test(p) && !NOW.some((x) => p.startsWith(x))) await c.delete(r); }
   await self.clients.claim();
-  if (renewed) for (const w of await self.clients.matchAll({ type: "window" })) if (w.url === self.location.origin + BASE) w.navigate(w.url).catch(() => {});      // the old front page is on the screen: show the new one
+  if (renewed) for (const w of await self.clients.matchAll({ type: "window" })) if ([BASE, BASE + "hr/"].includes(w.url.slice(self.location.origin.length))) w.navigate(w.url).catch(() => {});      // the old front page is on the screen: show the new one
 })()));
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin || !u.pathname.startsWith(BASE)) return;
@@ -23,6 +23,6 @@ self.addEventListener("fetch", (e) => {
     const c = await caches.open(PAGES), page = e.request.mode === "navigate" || u.pathname.endsWith("/"), key = page ? u.pathname : u.pathname + u.search;      // never the question itself
     try { const r = await fetch(e.request, page ? { cache: "no-cache" } : undefined);      // a new release shows at the next visit, not ten minutes later
       if (r.ok) e.waitUntil(c.put(key, r.clone()).catch(() => {})); return r; }
-    catch (err) { const hit = await c.match(key); if (hit) return hit; if (e.request.mode === "navigate") { const h = await c.match(BASE); if (h) return h; } throw err; }
+    catch (err) { const hit = await c.match(key); if (hit) return hit; if (e.request.mode === "navigate") { const h = await c.match(BASE + (p.startsWith("hr/") ? "hr/" : "")); if (h) return h; } throw err; }
   })());
 });

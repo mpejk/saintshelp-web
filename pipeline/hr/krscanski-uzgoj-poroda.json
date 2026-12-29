@@ -1,0 +1,357 @@
+{
+ "author": "Vinko Pulišić",
+ "dates": "1853. – 1936.",
+ "about": "Nadbiskup zadarski. Izostavljene su bilješke ispod teksta",
+ "translator": "",
+ "written": "",
+ "shelf": "sermons",
+ "twin": "",
+ "whole": true,
+ "title": "Kršćanski uzgoj poroda",
+ "edition": "Zadar, Tiskara Schönfeld & Co., 1917.",
+ "order": 31,
+ "rights": "Tiskano 1917.; pisac, zadarski nadbiskup, umro 6. veljače 1936.",
+ "ia": "KrscanskiUzgojPorodaPastirskiList1917VinkoPulisic",
+ "file": 0,
+ "evidence": "KRŠĆANSKI UZGOJ PORODA. PASTIRSKI LIST D.RA VINKA PULIŠIĆA ZADARSKOGA NADBISKUPA VJERNICIM SVOJE NADBISKUPIJE ZA KORIZMU GODINE 1917. ZADAR. Tiskara Schönfeld & Co. 1917. Br. 315.",
+ "notes": "^(\\W{0,3} ?\\)|[JaOž0-9’'‘\\-\\] ]{1,4}\\)|0 (Eccl|Matt|Sap)|Conf\\. L\\.)",
+ "sub": [
+  [
+   "^LJUBLJENIM VJERNICIMA SVOJE NADBISKUPIJE$",
+   "•••|Kršćanski uzgoj poroda"
+  ],
+  [
+   "^POZDRAV I MIR OD GOSPODINA\\.$",
+   ""
+  ],
+  [
+   "^ZADAR, 2\\. veljače 1917\\.$",
+   "•END•"
+  ],
+  [
+   "^-? ?\\d{1,2} ?—$|^— ?-? ?\\d{1,2}$|^- 25 —$",
+   ""
+  ],
+  [
+   "^[❖*•]? ?[❖*]? ?[❖*]?$",
+   ""
+  ],
+  [
+   "^\\W{0,2}[JaOž0-9’\\'‘\\-\\] ]{0,2} ?\\) .{0,60}$|^\\*\\) .*$|^0 (Eccl|Matt|Sap).*$|^(Conf\\. L\\. 9|II\\. ediz|IX\\. Aufl|1916, str\\. 17).*$",
+   ""
+  ],
+  [
+   "_",
+   " "
+  ],
+  [
+   "(?<=\\w[ ,.]) ?[>|<\\\\] (?=\\w)",
+   " "
+  ],
+  [
+   "\\((?:#|\\$|%|T|£) ?(?=\\d{3,4}\\.?\\))",
+   "(† "
+  ],
+  [
+   ",[.:;]$",
+   ","
+  ],
+  [
+   "(?<!\\w)[pnm](?=[ČŠŽA-Z][a-zčćšžđ])",
+   "„"
+  ],
+  [
+   "(?<=\\w)--+$",
+   "-"
+  ],
+  [
+   "\\s+[|'`*_~•‘]{1,2}$",
+   ""
+  ],
+  [
+   "(?<=[.!?“)])\\s+[,:;.*'|]{1,2}$",
+   ""
+  ],
+  [
+   "^[.:;'`|*_~•]{1,2} ?(?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "^[,‚] ?(?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<=[:.(“] )[,‚] (?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<=[\\s(—])[,‚](?=[A-ZČĆŠŽĐa-zčćšžđ])",
+   "„"
+  ]
+ ],
+ "fix": [
+  [
+   "\\(\\W{0,2}j\\W{0,2} ?(?=oko|\\d{3,4})",
+   "(† "
+  ],
+  [
+   "(1905\\.\\)) ?l ?,",
+   "\\1,"
+  ],
+  [
+   "\\b(Danom)ično",
+   "Danomično"
+  ],
+  [
+   "(?<=[.,;”\"“']) ?(?:[*’‘'!JxžŽ^]|[123]) ?\\)(?!\\))",
+   ""
+  ],
+  [
+   "\\(\\*?[\"„“”\\']?(?:[jf]\\*|[}f][\"“”]|•\\)\\*|[f]|j“|•„?)[\"“”]? ?(?=oko|\\d{3,4})",
+   "(† "
+  ],
+  [
+   "(?<=[.“\"!?]) ?\\^",
+   ""
+  ],
+  [
+   " ([:;!?])",
+   "\\1"
+  ],
+  [
+   "(?<=\\s)1(?= danas| ove| ako| dok)",
+   "I"
+  ],
+  [
+   "„Oraju biti razborite",
+   "moraju biti razborite"
+  ],
+  [
+   "kojih's'u",
+   "koji su"
+  ],
+  [
+   "\\bcgluši",
+   "ogluši"
+  ],
+  [
+   "obi\\'elji",
+   "obitelji"
+  ],
+  [
+   "uzg-oju",
+   "uzgoju"
+  ],
+  [
+   "uvijek\\*! ",
+   "uvijek "
+  ],
+  [
+   "\\^riješili",
+   "griješili"
+  ],
+  [
+   "iLOstiji",
+   "u Ostiji"
+  ],
+  [
+   "nevjernika\\*\\'",
+   "nevjernika“"
+  ],
+  [
+   "\\(•\\)\\* ?402",
+   "(† 402"
+  ],
+  [
+   "1905\\.\\) ?l ,",
+   "1905.),"
+  ],
+  [
+   "čovjenčanstvu",
+   "čovječanstvu"
+  ],
+  [
+   "trgovanjeljudskom",
+   "trgovanje ljudskom"
+  ],
+  [
+   "vratom?\\b(?!)",
+   ""
+  ],
+  [
+   "Danomi \\',e",
+   "Danomice"
+  ],
+  [
+   "uvijek „ ",
+   "uvijek "
+  ],
+  [
+   "\\bosioboditi",
+   "osloboditi"
+  ],
+  [
+   "\\bpoputljivosti",
+   "popustljivosti"
+  ],
+  [
+   "\\bnepastima",
+   "napastima"
+  ],
+  [
+   "\\b([ŽžKkSsNn])akogjer",
+   "takogjer"
+  ],
+  [
+   "\\b[Šš]akogjer",
+   "takogjer"
+  ],
+  [
+   "(?<=[a-zčćžšđ,]) [+#€] (?=[a-zčćžšđ]{2})",
+   " i "
+  ],
+  [
+   "\\bICrist",
+   "Krist"
+  ],
+  [
+   "(?<=[a-zčćžšđ]),+\\.$",
+   "."
+  ],
+  [
+   "»([^«“”»„]{1,900})“",
+   "„\\1“"
+  ],
+  [
+   "\\((?:(?:f|T|£|t|\\$|ł) ?(?=\\d{3,4}\\.?\\))|[741] ?(?=1\\d{3}\\.?\\)))",
+   "(† "
+  ],
+  [
+   "\\b8 (?=(?:Bogom|Kristom|njim|njima|kojim|kojima|tim|nama|vama)\\b)",
+   "s "
+  ],
+  [
+   "\\b([Bb])lišnj",
+   "\\1ližnj"
+  ],
+  [
+   "\\bšrtv",
+   "žrtv"
+  ],
+  [
+   "\\bŠrtv",
+   "Žrtv"
+  ],
+  [
+   "\\bšivot",
+   "život"
+  ],
+  [
+   "\\bŠivot",
+   "Život"
+  ],
+  [
+   "\\b([Bb])lašen",
+   "\\1lažen"
+  ],
+  [
+   "\\bmoše(?=\\b|mo\\b|te\\b|š\\b)",
+   "može"
+  ],
+  [
+   "\\bkriš(?=u\\b|a\\b|em\\b|ev|n)",
+   "križ"
+  ],
+  [
+   "\\b([Dd])ušnost",
+   "\\1užnost"
+  ],
+  [
+   "\\bdušn(?=[aeio]\\b)",
+   "dužn"
+  ],
+  [
+   "\\b([Vv])ašn",
+   "\\1ažn"
+  ],
+  [
+   "\\bnušn",
+   "nužn"
+  ],
+  [
+   "\\bstaleš",
+   "stalež"
+  ],
+  [
+   "\\bslušb",
+   "služb"
+  ],
+  [
+   "\\bSlušb",
+   "Služb"
+  ],
+  [
+   "\\bdršav",
+   "držav"
+  ],
+  [
+   "\\bdršat",
+   "držat"
+  ],
+  [
+   "\\bšenidb",
+   "ženidb"
+  ],
+  [
+   "\\bšelj",
+   "želj"
+  ],
+  [
+   "\\bBošj",
+   "Božj"
+  ],
+  [
+   "\\bdrčav",
+   "držav"
+  ],
+  [
+   "\\bblačen",
+   "blažen"
+  ],
+  [
+   "\\bčenidb",
+   "ženidb"
+  ],
+  [
+   "\\b(jeru|izra|kr)šen",
+   "\\1šen"
+  ],
+  [
+   "(?<=\\w)-(?=\\s*$)",
+   ""
+  ],
+  [
+   "\\b([Ii])sejelj",
+   "\\1scjelj"
+  ]
+ ],
+ "start": "^•••\\|Kršćanski uzgoj poroda",
+ "nth": 0,
+ "stop": "^•END•$",
+ "heads": [
+  [
+   1,
+   "^•••\\|"
+  ],
+  [
+   2,
+   "^••\\|"
+  ],
+  [
+   3,
+   "^•\\|"
+  ]
+ ],
+ "titled": false,
+ "names": []
+}

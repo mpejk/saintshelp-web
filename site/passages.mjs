@@ -1,38 +1,41 @@
-// Splits the texts in library/texts into passages: whole sentences, never overlapping, never re-ordered.
+// Splits the texts of an edition (library/texts, library/hr/texts) into passages: whole sentences, never overlapping, never re-ordered.
 // Joining a section's passages back together gives the section's text exactly (test/integrity.test.mjs checks this).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { edition } from "./editions.mjs";
 
 export const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MIN = 45, TARGET = 105, MAX = 165;
 export const words = (s) => (s.match(/\S+/g) || []).length;
 
-const ABBR = /(?:\b(?:St|Ss|SS|Sts|Mr|Mrs|Dr|Fr|Rev|Bp|Ps|Pss|Matt|Mt|Mk|Lk|Jn|Gen|Exod?|Lev|Num|Deut|Josh|Judg|Sam|Kin|Kings|Chron|Prov|Eccl|Eccles|Ecclus|Wisd|Isa|Is|Jer|Lam|Ezek|Dan|Hos|Zech|Mal|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Tit|Heb|Pet|Jas|Apoc|Rev|Acts|Cant|chap|ch|cap|lib|vol|vv?|p|pp|sec|cf|i\.e|e\.g|viz|etc|No|A\.D|B\.C|b|c|q|art|a)|\b[A-Z]|\b[ivxlc]+)\.$/;
+const KNOWN = /(?:\b(?:St|Ss|SS|Sts|Mr|Mrs|Dr|Fr|Rev|Bp|Ps|Pss|Matt|Mt|Mk|Lk|Jn|Gen|Exod?|Lev|Num|Deut|Josh|Judg|Sam|Kin|Kings|Chron|Prov|Eccl|Eccles|Ecclus|Wisd|Isa|Is|Jer|Lam|Ezek|Dan|Hos|Zech|Mal|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Tit|Heb|Pet|Jas|Apoc|Rev|Acts|Cant|chap|ch|cap|lib|vol|vv?|p|pp|sec|cf|i\.e|e\.g|viz|etc|No|A\.D|B\.C|b|c|q|art|a)|\b[A-Z]|\b[ivxlc]+)\.$/;
 
-export function sentences(text) {
-  const out = []; let start = 0;
-  const re = /[.!?]+["”’')\]]*\s+(?=["“‘'(\[]*[A-ZÆŒÀ-Þ0-9])/g; let m;
+const KRATICE = /(?:(?:^|[^\p{L}])(?:sv|bl|bž|svet|preč|dr|o|oo|t|j|gl|knj|str|br|god|čl|pogl|razm|usp|sr|vidi|npr|pr|n|itd|i dr|r|v|st|sl|ap|apost|blaž|gosp|preuzv|vlč|kan|prir|izd|sv\. pis|Mat|Mt|Mk|Mark|Lk|Luk|Iv|Ivan|Dj|Djel|Rim|Kor|Gal|Ef|Efež|Fil|Filip|Kol|Sol|Tim|Tit|Hebr|Žid|Jak|Petr?|Jud|Otkr|Apok|Post|Gen|Izl|Lev|Br|Pnz|Jš|Suci|Sam|Kralj|Ljet|Tob|Jud|Est|Jer|Job|Ps|Psal|Izr|Prič|Prop|Mudr|Sir|Ekl|Is|Iz|Izaj|Jerem|Plač|Ez|Ezek|Dan|Oz|Joel|Am|Jon|Mih|Zah|Mal|Mak)|(?:^|[^\p{L}])\p{Lu}|(?:^|[^\p{L}])[ivxlc]+)\.$/iu;
+
+export function sentences(text, lang = "en") {
+  const out = []; let start = 0; const ABBR = lang === "hr" ? KRATICE : KNOWN;
+  const re = lang === "hr" ? /[.!?…]+["”“»’')\]]*\s+(?=["“„»«‘'(\[—–-]*\s?[\p{Lu}0-9])/gu : /[.!?]+["”’')\]]*\s+(?=["“‘'(\[]*[A-ZÆŒÀ-Þ0-9])/g; let m;
   while ((m = re.exec(text))) {
     const end = m.index + m[0].length, s = text.slice(start, end);
-    const bare = s.trimEnd().replace(/["”’')\]]+$/, "");
+    const bare = s.trimEnd().replace(/["”“»’')\]]+$/, "");
     if (bare.endsWith(".") && ABBR.test(bare)) continue;
     if (/^\s*\d+\.\s*$/.test(s)) continue;            // "3. " paragraph numbers stay with their sentence
     out.push(s); start = end;
   }
   if (start < text.length) out.push(text.slice(start));
   // A few old authors write sentences of several hundred words: allow a break after a semicolon or colon there.
-  return out.flatMap((s) => (words(s) > MAX ? s.split(/(?<=[;:]["”’]?\s+)/) : [s]));
+  return out.flatMap((s) => (words(s) > MAX ? s.split(/(?<=[;:]["”“»’]?\s+)/) : [s]));
 }
 
 // A passage is a list of parts; each part is { par, text } where par is the paragraph index it belongs to.
-export function split(paras) {
+export function split(paras, lang = "en") {
   const units = [];
   paras.forEach((t, par) => {
     const n = words(t);
     if (n <= MAX) { units.push([{ par, text: t, n }]); return; }
     const pieces = Math.max(2, Math.round(n / TARGET)), aim = n / pieces;
-    const ss = t.includes("\\n") ? t.split(/(?<=\\n)/) : sentences(t);
+    const ss = t.includes("\\n") ? t.split(/(?<=\\n)/) : sentences(t, lang);
     let cur = "", c = 0;
     for (const s of ss) {
       const k = words(s);
@@ -56,10 +59,10 @@ export function split(paras) {
   return out;
 }
 
-export function loadCatalog() { return JSON.parse(fs.readFileSync(path.join(ROOT, "library/catalog.json"), "utf8")); }
+export function loadCatalog(lang) { return JSON.parse(fs.readFileSync(path.join(ROOT, edition(lang).catalog), "utf8")); }
 
-export function loadText(slug) {
-  const t = fs.readFileSync(path.join(ROOT, "library/texts", slug + ".txt"), "utf8");
+export function loadText(slug, lang) {
+  const t = fs.readFileSync(path.join(ROOT, edition(lang).texts, slug + ".txt"), "utf8");
   return t.split(/^# /m).slice(1).map((s) => {
     const [head, ...paras] = s.replace(/\n+$/, "").split("\n");
     return { path: head.split(" > "), paras: paras.filter(Boolean) };
@@ -71,17 +74,17 @@ function splitBible(paras) {
   const out = []; let cur = [], c = 0;
   paras.forEach((t, par) => {
     const n = words(t); cur.push({ par, text: t, n }); c += n;
-    const closed = /[.!?]["”’)]*$/.test(t);
+    const closed = /[.!?]["”“»’)]*$/.test(t);
     if ((c >= 70 && closed) || c >= 120) { out.push(cur); cur = []; c = 0; }
   });
   if (cur.length) { if (c < 35 && out.length) out.at(-1).push(...cur); else out.push(cur); }
   return out;
 }
 
-export function loadBook(book) {
-  const sections = loadText(book.slug); let n = 0;
+export function loadBook(book, lang = edition().lang) {
+  const sections = loadText(book.slug, lang); let n = 0;
   for (const s of sections) {
-    s.passages = (book.shelf === "scripture" ? splitBible(s.paras) : split(s.paras)).map((parts) => ({ n: n++, parts }));
+    s.passages = (book.shelf === "scripture" ? splitBible(s.paras) : split(s.paras, lang)).map((parts) => ({ n: n++, parts }));
   }
   return { ...book, sections, count: n };
 }

@@ -1,0 +1,972 @@
+{
+ "title": "Propovijedi za razne prigode",
+ "author": "Martin Štiglić",
+ "dates": "",
+ "about": "Profesor pastoralnoga bogoslovlja u Zagrebu",
+ "translator": "",
+ "edition": "Treći svezak. Zagreb, F. Suppan (R. F. Auer), 1897.",
+ "written": "1897",
+ "shelf": "sermons",
+ "order": 10,
+ "ia": "propovijedi_za_razne_prigode_1897-martin_stiglic",
+ "file": 0,
+ "twin": "",
+ "evidence": "PROPOVIJEDI ZA SVE NEDJELJE, BLAGDANE I RAZNE PRIGODE. NAPISAO DR. MARTIN ŠTIGLIĆ. TREĆI SVEZAK. PROPOVIJEDI ZA RAZNE PRIGODE. U ZAGREBU 1897. — kr. sveučilišni profesor pastirskoga bogoslovja, pedagogike i kateketike, počasni kanonik sv. Jeronima ilirskoga u Rimu i prisjednik biskupskoga stola senjskoga i modruškoga. S dopuštenjem preč. duhovne oblasti u Zagrebu. Nakladom kr. sveuč. knjižare Franje Suppana (R. F. Auer). — Imprimatur, 11. prosinca 1896., Georgius Archiepiscopus. — Bilješka: „Propovijedi za patrocinije izragjene su većinom po Königsdorferu a za razne blagoslove po Kroheu.“",
+ "rights": "Tiskano 1897.; pisac je bio profesor već prije 1887.; godina smrti nije nađena.",
+ "start": "^PROPOVIJED BR 1$",
+ "stop": "^KAZALO",
+ "cuts": [
+  [
+   "^Na dan sv\\. Tome",
+   "^PROPOVIJED BR 3$"
+  ]
+ ],
+ "text": [
+  [
+   "starješine puka *\\n+> padini voki že *\\n+a “ *\\n+De the *\\n+4 *\\n+na uzvišenje svetoga križa\\. I4I *\\n+",
+   "starješine puka\n"
+  ],
+  [
+   "Koliko vas\\.\\s*\\n+\\.?BOog ljubi",
+   "Koliko vas Bog ljubi"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Andrije\\ apostola\\.\\*\\n+Sv\\.\\ Andrija\\ pravi\\ pristaša\\ Isusov\\.$",
+   "\nPROPOVIJED BR 1\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Nikole\\ biskupa\\.\\n+Sv\\.\\ Nikola\\ bijaše\\ evangjeoski\\ milostinjar\\.$",
+   "\nPROPOVIJED BR 2\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Matije\\ apostola,\\n+Pad\\ Judin\\ i\\ izbor\\ sv\\.\\ Matije\\.$",
+   "\nPROPOVIJED BR 3\n"
+  ],
+  [
+   "(?m)^Na\\ pepelnicu\\.\\*\\)\\n+Postanak\\ i\\ svrha\\ pepeljenja\\.$",
+   "\nPROPOVIJED BR 4\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Gjurgja\\.\\n+O\\ potrebi\\ milosti\\.$",
+   "\nPROPOVIJED BR 5\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ ss\\.\\ apostola\\ Filipa\\ i\\ Jakova\\.\\n+O\\ božanstvu\\ Isusa\\ Krista\\.$",
+   "\nPROPOVIJED BR 6\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ našašća\\ sv\\.\\ Križa\\.\\n+Zašto\\ je\\ Sin\\ Božji\\ bio\\ raspet\\?$",
+   "\nPROPOVIJED BR 7\n"
+  ],
+  [
+   "(?m)^Na\\ presveto\\ srce\\ Isusovo\\.\\n+O\\ pobožnosti\\ k\\ srcu\\ Isusovu\\.$",
+   "\nPROPOVIJED BR 8\n"
+  ],
+  [
+   "(?m)^Na\\ prečisto\\ srce\\ Marijino\\.\\n+O\\ svetosti\\ i\\ ljubavi\\ srca\\ Marijina\\.$",
+   "\nPROPOVIJED BR 9\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Alojzija\\.\\n+O\\ nevinosti\\ sv\\.\\ Alojzija\\.$",
+   "\nPROPOVIJED BR 10\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ rogjenja\\ sv\\.\\ Ivana\\ Krstitelja\\.\\n+Sv\\.\\ Ivan\\ je\\ naš\\ vogja\\ u\\ nebo\\.$",
+   "\nPROPOVIJED BR 11\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ pohoda\\ bl\\.\\ dj\\.\\ Marije\\.\\n+Kako\\ svet\\ bijaše\\ Marijin\\ pohod\\.$",
+   "\nPROPOVIJED BR 12\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ skapularske\\ majke\\ Božje\\.\\n+O\\ našljedovanju\\ bl\\.\\ dj,\\ Marije\\.$",
+   "\nPROPOVIJED BR 13\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Marije\\ Magdalene\\.\\n+O\\ obraćenju\\ ove\\ pokornice\\.$",
+   "\nPROPOVIJED BR 14\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Jakova\\ Starijega\\ apostola\\.\\n+Sv\\.\\ Jakov\\ kao\\ čovjek\\ i\\ kao\\ svetac\\.$",
+   "\nPROPOVIJED BR 15\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Ane,\\ matere\\ bl\\.\\ dj\\.\\ Marije\\.\\n+Priča\\ o\\ sakrivenom\\ blagu\\.$",
+   "\nPROPOVIJED BR 16\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Lavrencija\\.\\n+O\\ zrnu\\ pšeničnom\\.$",
+   "\nPROPOVIJED BR 17\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Roka\\.\\n+Pravila\\ sv\\.\\ pisma\\ za\\ zdravlje\\.$",
+   "\nPROPOVIJED BR 18\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Bartolomeja\\.\\n+O\\ izboru\\ apostola\\.$",
+   "\nPROPOVIJED BR 19\n"
+  ],
+  [
+   "(?m)^Na\\ uzvišenje\\ svetoga\\ križa\\.\\n+O\\ sedam\\ riječima\\ IaGaovin\\ na\\ križu\\.$",
+   "\nPROPOVIJED BR 20\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Mateja\\ apostola\\.\\n+O\\ obraćenju\\ ovoga\\ carinika\\.$",
+   "\nPROPOVIJED BR 21\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Mihaela\\ arkangjela\\.\\n+O\\ štovanju\\ i\\ prizivanju\\ sv\\.\\ Mihaela\\.$",
+   "\nPROPOVIJED BR 22\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ ss\\.\\ apostola\\ Simona\\ i\\ Jude\\ Tadeja\\.\\n+O\\ imenu,\\ rodu\\ i\\ revnosti\\ ovih\\ dviju\\ apostola\\.$",
+   "\nPROPOVIJED BR 23\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Martina\\ biskupa\\ ispovjednika\\.\\n+Sv\\.\\ Martin\\ uzor\\ djeci,\\ gospodarima\\ i\\ umirućima\\.$",
+   "\nPROPOVIJED BR 24\n"
+  ],
+  [
+   "(?m)^Na\\ dan\\ sv\\.\\ Katarine\\ djevice\\ i\\ mučenice\\.\\n+Priča\\ o\\ deset\\ djevicama\\.$",
+   "\nPROPOVIJED BR 25\n"
+  ],
+  [
+   "(?m)^Na\\ prvi\\ dan\\ klečanja\\.\\n+Dobri\\ pastir\\ boravi\\ megju\\ nama,$",
+   "\nPROPOVIJED BR 26\n"
+  ],
+  [
+   "(?m)^Na\\ drugi\\ dan\\ klečanja\\.\\n+Dobri\\ pastir\\ hrani\\ nas\\.$",
+   "\nPROPOVIJED BR 27\n"
+  ],
+  [
+   "(?m)^Na\\ treći\\ dan\\ klečanja\\.\\n+Dobri\\ pastir\\ žrtvuje\\ se\\ za\\ nas\\.$",
+   "\nPROPOVIJED BR 28\n"
+  ],
+  [
+   "(?m)^Na\\ mladu\\ misu\\.\\*\\n+Mlada\\ misa,\\ svečanost\\ Svećenička,\\ obiteljska,\\ pučka\\.$",
+   "\nPROPOVIJED BR 29\n"
+  ],
+  [
+   "(?m)^Kod\\ vjenčanja\\.\\n+\\(Prvi\\ govor\\.\\)\\n+O\\ uzvišenosti\\ ženidbenog\\ blagoslova\\.$",
+   "\nPROPOVIJED BR 30\n"
+  ],
+  [
+   "(?m)^Kod\\ vjenčanja\\.\\n+\\(Drugi,\\ govor\\.\\)\\n+O\\ moći\\ ženidbenog\\ blagoslova\\.$",
+   "\nPROPOVIJED BR 31\n"
+  ],
+  [
+   "(?m)^Kod\\ vjenčanja\\.\\n+\\(Treći\\ govor\\.\\)\\n+Vjenčani\\ prsten\\ znamen\\ vjernosti,\\ mira\\ i\\ ljubavi\\.$",
+   "\nPROPOVIJED BR 32\n"
+  ],
+  [
+   "(?m)^Kod\\ odijevanja\\ duvna\\.\\n+O\\ posveti\\ duvna,$",
+   "\nPROPOVIJED BR 33\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ postavlja\\ temeljni\\ kamen\\ za\\ novu\\n+crkvu\\.\\n+O\\ blagoslovu\\.\\ temeljnoga\\ kamena\\ i\\ temelja\\.$",
+   "\nPROPOVIJED BR 34\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ posvećuje\\ crkva\\.\\n+O\\ obredima\\ svećenja\\ crkve\\.$",
+   "\nPROPOVIJED BR 35\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ posvećuje\\ oltar\\.\\n+O\\ obredima,\\ kojima\\ se\\ posvećuje\\ oltar\\.$",
+   "\nPROPOVIJED BR 36\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ novo\\ groblje\\ blagoslivlje\\.\\n+Groblje\\ promatrano\\ u\\ svjetlu\\ vjere\\.$",
+   "\nPROPOVIJED BR 37\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ zvona\\ blagoslivljaju\\.\\*\\)\\n+\\.Na\\ što\\ nas\\ sjećaju\\ zvona\\?$",
+   "\nPROPOVIJED BR 38\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ novi\\ križ\\ blagoslivlje\\.\\ \\|\\n+Na\\ što\\ nas\\ križ\\ sjeća\\?$",
+   "\nPROPOVIJED BR 39\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ slika\\ blagoslivlje\\.\\n+O\\ moći\\ blagoslovljenih\\ slika\\.$",
+   "\nPROPOVIJED BR 40\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ orgulje\\ blagoslivljaju\\.\\n+Znamenitost\\ orgulja\\ za\\ službu\\ Božju\\ i\\ nabožnost\\ vjer\\-\\n+nika\\.$",
+   "\nPROPOVIJED BR 41\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ svećeničko\\ ruho\\ blagoslivlje,\\n+Znamenitost\\ svećeničkoga\\ ruha\\ za\\ nogu\\ i\\ sve\\-\\n+ćenika\\.$",
+   "\nPROPOVIJED BR 42\n"
+  ],
+  [
+   "(?m)^Kad\\ se\\ bojna\\ zastava\\ blagoslivlje\\.\\n+Blagoslovljena\\ zastava\\ znak\\ boja\\ i\\ pobjede\\.$",
+   "\nPROPOVIJED BR 43\n"
+  ],
+  [
+   "(?<=[a-zčćžšđ]),?\\.+(?=\\n\\n+(?:[^\\n]{1,3}\\n+)?[a-zčćžšđ]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])-[.,:' ]+(?=\\n)",
+   "-"
+  ],
+  [
+   "\\n[^\\n]*Propovijedi za patrocinije[^\\n]*\\n+[^\\n]+\\n+[^\\n]+\\n+[^\\n]*Predigten[^\\n]*\\n",
+   "\n"
+  ],
+  [
+   "(?<=[a-zčćžšđ,])\\n\\n+(?=(Božj[eo]|Bogu|Boga|Bog, |Isus |Gospodinu|Salomonovu|Marija uzor|Ksaverija|Judin\\.|Ilija|Djevica još))",
+   "\n"
+  ],
+  [
+   "\\n[^\\n]*Rečena u mjestu X[^\\n]*\\n",
+   "\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^PROPOVIJED BR \\d+$"
+  ]
+ ],
+ "sub": [
+  [
+   "^.? ?padini voki že$",
+   ""
+  ],
+  [
+   "^\\W*([IlL]{1,3}|IV|min)\\.?\\W*$",
+   ""
+  ],
+  [
+   "^[.*“„'_:-]{1,2} ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<= )\\.(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^na dan sv, Gjurgja\\.$",
+   ""
+  ],
+  [
+   "^[a-zčćžšđ]{0,2}\\W*$",
+   ""
+  ],
+  [
+   "^>",
+   "»"
+  ],
+  [
+   "[“”\\\"_|%{}\\[\\]€]+",
+   " "
+  ],
+  [
+   "(?<=[.;,!?«:)]) ['>j=+*i-]+$",
+   ""
+  ],
+  [
+   "^['>=+*-]+ (?=\\w)",
+   ""
+  ],
+  [
+   "(?<= )[=+*]+ ",
+   ""
+  ],
+  [
+   " [';:.]+(?=[a-zčćžšđ]{2})",
+   " "
+  ],
+  [
+   "^Dr\\. ?M\\. ?Š.igli.*Propov.*$",
+   ""
+  ],
+  [
+   "^[A-Z]{1,3} *$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ]) [.,:']$",
+   ""
+  ]
+ ],
+ "titled": false,
+ "alike": true,
+ "run": "^\\W*(na|kad|kod|o) .{3,60}[ ,.]+[0-9IOlLSGbg]{1,4}\\W*$|^\\W*[0-9IOlLSGBr]{1,4} (Propovijed|Govor)\\W*$|^(Propovijed|Govor)\\W*[0-9IOlL]{1,3}\\W*$|^na dan [^,]{5,50}\\.( ska)?$|^na uzvišenje svetoga križa\\.$|^kod vjenčanja\\..*$",
+ "notes": "^\\W*Pareneza",
+ "rename": {
+  "PROPOVIJED BR 1": "Na dan sv. Andrije apostola. Sv. Andrija pravi pristaša Isusov",
+  "PROPOVIJED BR 2": "Na dan sv. Nikole biskupa. Sv. Nikola bijaše evangjeoski milostinjar",
+  "PROPOVIJED BR 3": "Na dan sv. Matije apostola. Pad Judin i izbor sv. Matije",
+  "PROPOVIJED BR 4": "Na pepelnicu. Postanak i svrha pepeljenja",
+  "PROPOVIJED BR 5": "Na dan sv. Gjurgja. O potrebi milosti",
+  "PROPOVIJED BR 6": "Na dan ss. apostola Filipa i Jakova. O božanstvu Isusa Krista",
+  "PROPOVIJED BR 7": "Na dan našašća sv. Križa. Zašto je Sin Božji bio raspet?",
+  "PROPOVIJED BR 8": "Na presveto srce Isusovo. O pobožnosti k srcu Isusovu",
+  "PROPOVIJED BR 9": "Na prečisto srce Marijino. O svetosti i ljubavi srca Marijina",
+  "PROPOVIJED BR 10": "Na dan sv. Alojzija. O nevinosti sv. Alojzija",
+  "PROPOVIJED BR 11": "Na dan rogjenja sv. Ivana Krstitelja. Sv. Ivan je naš vogja u nebo",
+  "PROPOVIJED BR 12": "Na dan pohoda bl. dj. Marije. Kako svet bijaše Marijin pohod",
+  "PROPOVIJED BR 13": "Na dan skapularske Majke Božje. O nasljedovanju bl. dj. Marije",
+  "PROPOVIJED BR 14": "Na dan sv. Marije Magdalene. O obraćenju ove pokornice",
+  "PROPOVIJED BR 15": "Na dan sv. Jakova Starijega apostola. Sv. Jakov kao čovjek i kao svetac",
+  "PROPOVIJED BR 16": "Na dan sv. Ane, matere bl. dj. Marije. Priča o sakrivenom blagu",
+  "PROPOVIJED BR 17": "Na dan sv. Lavrencija. O zrnu pšeničnom",
+  "PROPOVIJED BR 18": "Na dan sv. Roka. Pravila sv. pisma za zdravlje",
+  "PROPOVIJED BR 19": "Na dan sv. Bartolomeja. O izboru apostola",
+  "PROPOVIJED BR 20": "Na uzvišenje svetoga križa. O sedam riječima Isusovim na križu",
+  "PROPOVIJED BR 21": "Na dan sv. Mateja apostola. O obraćenju ovoga carinika",
+  "PROPOVIJED BR 22": "Na dan sv. Mihaela arkangjela. O štovanju i prizivanju sv. Mihaela",
+  "PROPOVIJED BR 23": "Na dan ss. apostola Simona i Jude Tadeja. O imenu, rodu i revnosti ovih dviju apostola",
+  "PROPOVIJED BR 24": "Na dan sv. Martina biskupa ispovjednika. Sv. Martin uzor djeci, gospodarima i umirućima",
+  "PROPOVIJED BR 25": "Na dan sv. Katarine djevice i mučenice. Priča o deset djevicama",
+  "PROPOVIJED BR 26": "Na prvi dan klečanja. Dobri pastir boravi megju nama",
+  "PROPOVIJED BR 27": "Na drugi dan klečanja. Dobri pastir hrani nas",
+  "PROPOVIJED BR 28": "Na treći dan klečanja. Dobri pastir žrtvuje se za nas",
+  "PROPOVIJED BR 29": "Na mladu misu. Mlada misa, svečanost svećenička, obiteljska, pučka",
+  "PROPOVIJED BR 30": "Kod vjenčanja (prvi govor). O uzvišenosti ženidbenog blagoslova",
+  "PROPOVIJED BR 31": "Kod vjenčanja (drugi govor). O moći ženidbenog blagoslova",
+  "PROPOVIJED BR 32": "Kod vjenčanja (treći govor). Vjenčani prsten znamen vjernosti, mira i ljubavi",
+  "PROPOVIJED BR 33": "Kod odijevanja duvna. O posveti duvna",
+  "PROPOVIJED BR 34": "Kad se postavlja temeljni kamen za novu crkvu. O blagoslovu temeljnoga kamena i temelja",
+  "PROPOVIJED BR 35": "Kad se posvećuje crkva. O obredima svećenja crkve",
+  "PROPOVIJED BR 36": "Kad se posvećuje oltar. O obredima, kojima se posvećuje oltar",
+  "PROPOVIJED BR 37": "Kad se novo groblje blagoslivlje. Groblje promatrano u svjetlu vjere",
+  "PROPOVIJED BR 38": "Kad se zvona blagoslivljaju. Na što nas sjećaju zvona?",
+  "PROPOVIJED BR 39": "Kad se novi križ blagoslivlje. Na što nas križ sjeća?",
+  "PROPOVIJED BR 40": "Kad se slika blagoslivlje. O moći blagoslovljenih slika",
+  "PROPOVIJED BR 41": "Kad se orgulje blagoslivljaju. Znamenitost orgulja za službu Božju i nabožnost vjernika",
+  "PROPOVIJED BR 42": "Kad se svećeničko ruho blagoslivlje. Znamenitost svećeničkoga ruha za bogoslužje i svećenika",
+  "PROPOVIJED BR 43": "Kad se bojna zastava blagoslivlje. Blagoslovljena zastava znak boja i pobjede"
+ },
+ "fix": [
+  [
+   "đd|dđ",
+   "d"
+  ],
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "(?<!\\w)bošanski(?!\\w)",
+   "božanski"
+  ],
+  [
+   "(?<!\\w)redo(?!\\w)",
+   "rado"
+  ],
+  [
+   "(?<!\\w)zislijepi(?!\\w)",
+   "zaslijepi"
+  ],
+  [
+   "(?<!\\w)aebu(?!\\w)",
+   "nebu"
+  ],
+  [
+   "(?<!\\w)novahu(?!\\w)",
+   "stanovahu"
+  ],
+  [
+   "(?<!\\w)grudđu(?!\\w)",
+   "grudu"
+  ],
+  [
+   "(?<!\\w)posv\\ ećujuća(?!\\w)",
+   "posvećujuća"
+  ],
+  [
+   "(?<!\\w)tailosti\\ su(?!\\w)",
+   "milosti su"
+  ],
+  [
+   "(?<!\\w)pvotrebita(?!\\w)",
+   "potrebita"
+  ],
+  [
+   "(?<!\\w)bogohuljeem(?!\\w)",
+   "bogohuljcem"
+  ],
+  [
+   "(?<!\\w)tvoriol(?!\\w)",
+   "tvorio!"
+  ],
+  [
+   "(?<!\\w)srcimal(?!\\w)",
+   "srcima!"
+  ],
+  [
+   "(?<!\\w)pobožkosti(?!\\w)",
+   "pobožnosti"
+  ],
+  [
+   "(?<!\\w)razmotimo(?!\\w)",
+   "razmotrimo"
+  ],
+  [
+   "(?<!\\w)povećujućoj(?!\\w)",
+   "posvećujućoj"
+  ],
+  [
+   "(?<!\\w)moragjaše(?!\\w)",
+   "moradjaše"
+  ],
+  [
+   "(?<!\\w)zavođdnici(?!\\w)",
+   "zavodnici"
+  ],
+  [
+   "(?<!\\w)pošne\\ i\\ nemrsne(?!\\w)",
+   "posne i nemrsne"
+  ],
+  [
+   "(?<!\\w)puhim\\ pravom(?!\\w)",
+   "punim pravom"
+  ],
+  [
+   "(?<!\\w)uiješite(?!\\w)",
+   "utješite"
+  ],
+  [
+   "(?<!\\w)udoviće(?!\\w)",
+   "udovice"
+  ],
+  [
+   "(?<!\\w)pokornića(?!\\w)",
+   "pokornica"
+  ],
+  [
+   "(?<!\\w)većustrajno(?!\\w)",
+   "već ustrajno"
+  ],
+  [
+   "(?<!\\w)iMofele\\ li(?!\\w)",
+   "Možete li"
+  ],
+  [
+   "(?<!\\w)apoetelom(?!\\w)",
+   "apostolom"
+  ],
+  [
+   "(?<!\\w)dop\\ usti(?!\\w)",
+   "dopusti"
+  ],
+  [
+   "(?<!\\w)kraljsvstvo(?!\\w)",
+   "kraljevstvo"
+  ],
+  [
+   "(?<!\\w)rasvijetlii(?!\\w)",
+   "rasvijetli i"
+  ],
+  [
+   "(?<!\\w)valjevstvo(?!\\w)",
+   "kraljevstvo"
+  ],
+  [
+   "(?<!\\w)obećasje(?!\\w)",
+   "obećanje"
+  ],
+  [
+   "(?<!\\w)isejelivaše(?!\\w)",
+   "iscjelivaše"
+  ],
+  [
+   "(?<!\\w)propo\\+\\ vjedaonica(?!\\w)",
+   "propovjedaonica"
+  ],
+  [
+   "(?<!\\w)propo\\ vjedaonica(?!\\w)",
+   "propovjedaonica"
+  ],
+  [
+   "(?<!\\w)ilsusovih(?!\\w)",
+   "Isusovih"
+  ],
+  [
+   "(?<!\\w)injega(?!\\w)",
+   "i njega"
+  ],
+  [
+   "(?<!\\w)isvomu(?!\\w)",
+   "svomu"
+  ],
+  [
+   "(?<!\\w)isv\\.",
+   "i sv."
+  ],
+  [
+   "(?<!\\w)lagjuioca(?!\\w)",
+   "lagju i oca"
+  ],
+  [
+   "(?<!\\w)rugalii(?!\\w)",
+   "rugali i"
+  ],
+  [
+   "(?<!\\w)kulikim(?!\\w)",
+   "kolikim"
+  ],
+  [
+   "(?<!\\w)knjemu(?!\\w)",
+   "k njemu"
+  ],
+  [
+   "(?<!\\w)dakje(?!\\w)",
+   "dakle"
+  ],
+  [
+   "(?<!\\w)čtititi(?!\\w)",
+   "štititi"
+  ],
+  [
+   "(?<!\\w)ljuobavlju(?!\\w)",
+   "ljubavlju"
+  ],
+  [
+   "(?<!\\w)laskagjem(?!\\w)",
+   "laskanjem"
+  ],
+  [
+   "(?<!\\w)lačju\\ vjere(?!\\w)",
+   "lučju vjere"
+  ],
+  [
+   "(?<!\\w)ižrtvuje(?!\\w)",
+   "i žrtvuje"
+  ],
+  [
+   "(?<!\\w)atoje(?!\\w)",
+   "a to je"
+  ],
+  [
+   "(?<!\\w)ozabavil(?!\\w)",
+   "o zabavi!"
+  ],
+  [
+   "(?<!\\w)čistinasod(?!\\w)",
+   "čisti nas od"
+  ],
+  [
+   "(?<!\\w)savršenostkršćanske(?!\\w)",
+   "savršenost kršćanske"
+  ],
+  [
+   "(?<!\\w)itreba(?!\\w)",
+   "i treba"
+  ],
+  [
+   "(?<!\\w)s\\. čanost(?!\\w)",
+   "svečanost"
+  ],
+  [
+   "(?<!\\w)mlađdomisniče(?!\\w)",
+   "mladomisniče"
+  ],
+  [
+   "(?<!\\w)danprisustvovati(?!\\w)",
+   "dan prisustvovati"
+  ],
+  [
+   "(?<!\\w)blagcslov(?!\\w)",
+   "blagoslov"
+  ],
+  [
+   "(?<!\\w)zapovjeđan(?!\\w)",
+   "zapovjedan"
+  ],
+  [
+   "(?<!\\w)visii(?!\\w)",
+   "visi i"
+  ],
+  [
+   "(?<!\\w)vasoba(?!\\w)",
+   "vas oba"
+  ],
+  [
+   "(?<!\\w)šenidbu(?!\\w)",
+   "ženidbu"
+  ],
+  [
+   "(?<!\\w)jenakan(?!\\w)",
+   "je nakan"
+  ],
+  [
+   "(?<!\\w)putpjevajući(?!\\w)",
+   "put pjevajući"
+  ],
+  [
+   "(?<!\\w)svietj(?!\\w)",
+   "svijet"
+  ],
+  [
+   "(?<!\\w)nebeskal(?!\\w)",
+   "nebeska!"
+  ],
+  [
+   "(?<!\\w)svečaso(?!\\w)",
+   "svečano"
+  ],
+  [
+   "(?<!\\w)dnesne(?!\\w)",
+   "desne"
+  ],
+  [
+   "(?<!\\w)avjetske(?!\\w)",
+   "svjetske"
+  ],
+  [
+   "(?<!\\w)zvonazvoniti(?!\\w)",
+   "zvona zvoniti"
+  ],
+  [
+   "(?<!\\w)na'groblju(?!\\w)",
+   "na groblju"
+  ],
+  [
+   "(?<!\\w)onisav(?!\\w)",
+   "on i sav"
+  ],
+  [
+   "(?<!\\w)dsti(?!\\w)",
+   "dati"
+  ],
+  [
+   "(?<!\\w)oganjbaciti(?!\\w)",
+   "oganj baciti"
+  ],
+  [
+   "(?<!\\w)tugei(?!\\w)",
+   "tuge i"
+  ],
+  [
+   "(?<!\\w)tnnom(?!\\w)",
+   "mnom"
+  ],
+  [
+   "(?<!\\w)p'esmama(?!\\w)",
+   "pjesmama"
+  ],
+  [
+   "(?<!\\w)duhcvnom(?!\\w)",
+   "duhovnom"
+  ],
+  [
+   "(?<!\\w)crkvel(?!\\w)",
+   "crkve!"
+  ],
+  [
+   "(?<!\\w)obredon(?!\\w)",
+   "obredom"
+  ],
+  [
+   "(?<!\\w)tedo(?!\\w)",
+   "te do"
+  ],
+  [
+   "(?<!\\w)pobhoti(?!\\w)",
+   "pohoti"
+  ],
+  [
+   "(?<!\\w)ihna\\ ime(?!\\w)",
+   "ih na ime"
+  ],
+  [
+   "(?<!\\w)zemju(?!\\w)",
+   "zemlju"
+  ],
+  [
+   "(?<!\\w)pomože\\ til\\ Idi(?!\\w)",
+   "pomože ti! Idi"
+  ],
+  [
+   "(?<!\\w)ujelui\\ ama(?!\\w)",
+   "u jelu i ama"
+  ],
+  [
+   "(?<!\\w)ujelui(?!\\w)",
+   "u jelu i"
+  ],
+  [
+   "(?<!\\w)Kkletstva(?!\\w)",
+   "kletstva"
+  ],
+  [
+   "(?<!\\w)isvetice(?!\\w)",
+   "i svetice"
+  ],
+  [
+   "(?<!\\w)rarobi(?!\\w)",
+   "zarobi"
+  ],
+  [
+   "(?<!\\w)tko!\\ učenik(?!\\w)",
+   "tko učenik"
+  ],
+  [
+   "(?<!\\w)Spesiteljevih(?!\\w)",
+   "Spasiteljevih"
+  ],
+  [
+   "(?<!\\w)ro\\ quadragena(?!\\w)",
+   "10 quadragena"
+  ],
+  [
+   "(?<!\\w)osamdđesetgodišnjom(?!\\w)",
+   "osamdesetgodišnjom"
+  ],
+  [
+   "(?<!\\w)nijeni(?!\\w)",
+   "nije ni"
+  ],
+  [
+   "(?<=[ (.])IO(?=[,.) ])",
+   "10"
+  ],
+  [
+   "(?<=[ (.])I([0-9])(?=[,.) ])",
+   "1\\1"
+  ],
+  [
+   "(?<=[ (.])Ig(?=[,.) ])",
+   "19"
+  ],
+  [
+   "^['.,;:-] ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])l«",
+   "!«"
+  ],
+  [
+   " ' ",
+   " "
+  ],
+  [
+   " '$",
+   ""
+  ],
+  [
+   "^j (?=[A-ZŠČŽ])",
+   ""
+  ],
+  [
+   "^((?:sE mae|ra dZib|NA Aa|= hoodia|> padini).*)$",
+   ""
+  ],
+  [
+   "(?<!\\w)[iI]s (?=kod vjenčanja)",
+   ""
+  ],
+  [
+   "\\(Mar\\. ?$",
+   "(Mar."
+  ],
+  [
+   ", (?=I k preslavnomu)",
+   ", "
+  ],
+  [
+   "isv(?=\\. )",
+   "i sv"
+  ],
+  [
+   "(?<=[a-zčćžšđ])-\\. (?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "»Ženo, eto ti sinai«",
+   "»Ženo, eto ti sina!«"
+  ],
+  [
+   "»Očel u ruke",
+   "»Oče! u ruke"
+  ],
+  [
+   "Blugoslovi",
+   "Blagoslovi"
+  ],
+  [
+   "drugonu",
+   "drugomu"
+  ],
+  [
+   "Isusnvu",
+   "Isusovu"
+  ],
+  [
+   "koji u uj vjeruje",
+   "koji u nj vjeruje"
+  ],
+  [
+   "reče Bog: >Idi",
+   "reče Bog: »Idi"
+  ],
+  [
+   "reče: >»",
+   "reče: »"
+  ]
+ ],
+ "names": [
+  "zaručnico",
+  "uljenicama",
+  "zavjetnika",
+  "zavjetnik",
+  "istruhne",
+  "iscjelivaše",
+  "katekumenskim",
+  "katekumenskoga",
+  "glazbila",
+  "glazbilima",
+  "paradizu",
+  "paradiza",
+  "kvatrima",
+  "pepeljenje",
+  "pepeljenja",
+  "pepeljenju",
+  "pepelili",
+  "pepelimo",
+  "udovstvu",
+  "udovstvo",
+  "zenicu",
+  "obraćenomu",
+  "poljodjeljstvom",
+  "patrijarku",
+  "ismijevali",
+  "podgradnjom",
+  "pokrepom",
+  "kojigoder",
+  "junčje",
+  "jarčju",
+  "krepčinom",
+  "osiromašenega",
+  "najtjesnijega",
+  "urivavao",
+  "narivavati",
+  "posipljimo",
+  "sipljuć",
+  "bogohuljac",
+  "bogohuljcem",
+  "ogladnjelog",
+  "iscijelivao",
+  "krakovski",
+  "uzveruje",
+  "komadičak",
+  "cjelivanje",
+  "prefaciji",
+  "prefaciju",
+  "prikazajući",
+  "moradjaše",
+  "sirotstvo",
+  "nebeščane",
+  "nebeščanima",
+  "markgrofica",
+  "srtala",
+  "obdržavajte",
+  "celicom",
+  "uzhićenjem",
+  "ugledavamo",
+  "ugledavaš",
+  "žuhak",
+  "mnogocjeno",
+  "pijanštinama",
+  "mrzlini",
+  "nazrijevala",
+  "skapularsku",
+  "udovičnom",
+  "posvemašno",
+  "osamdesetgodišnjom",
+  "odilazaše",
+  "raskostrešenom",
+  "mejdane",
+  "svijećnacima",
+  "prijanjati",
+  "ubijstvu",
+  "malaksaju",
+  "kidiše",
+  "nečisnici",
+  "povrtlje",
+  "pljuvanku",
+  "tvaranja",
+  "vazdašnjom",
+  "zagovarajućim",
+  "odabiralcu",
+  "kateketske",
+  "gatališta",
+  "drijevo",
+  "zdvojite",
+  "uporavite",
+  "uporavimo",
+  "isporegjivao",
+  "znamenosac",
+  "dijelnicima",
+  "porijetlu",
+  "monak",
+  "monaka",
+  "proćerali",
+  "opornoga",
+  "ukorjeloga",
+  "bestijo",
+  "komadiće",
+  "rastriskalo",
+  "zadrijemaše",
+  "quadragena",
+  "zametavaju",
+  "jačimo",
+  "nepreosušivo",
+  "naregjujuć",
+  "misništvu",
+  "mladomisniče",
+  "djedi",
+  "uskipilo",
+  "ženitbenim",
+  "ledičnom",
+  "doživotnu",
+  "drobnoj",
+  "treptećim",
+  "zamjenitu",
+  "nerazvezivo",
+  "stupajnice",
+  "graduala",
+  "dušobudnu",
+  "dušobudne",
+  "dirajuću",
+  "prezvela",
+  "gizdosti",
+  "dojdućeg",
+  "prikazava",
+  "ugalnoga",
+  "nedostizive",
+  "uznapregjuje",
+  "slavoslovlje",
+  "janjčjom",
+  "usmrćujućemu",
+  "zavjetniku",
+  "zatajanjem",
+  "svećenju",
+  "očuvajuću",
+  "trorožan",
+  "bjeliji",
+  "iščekivaju",
+  "stoječke",
+  "mjedena",
+  "usade",
+  "ugodnike",
+  "stopedesetoga",
+  "potpomažujući",
+  "sprovadjaju",
+  "najraznija",
+  "razlijegaju",
+  "napunjavala",
+  "mnijahu",
+  "prezirate",
+  "nepovredivu",
+  "Antuna",
+  "Klementa",
+  "Štiglić"
+ ],
+ "skip": "Kad se bojna zastava"
+}

@@ -1,0 +1,750 @@
+{
+ "title": "Kako da uzljubimo Isusa Krista",
+ "author": "Sv. Alfonso Marija de Liguori",
+ "dates": "1696. – 1787.",
+ "about": "Biskup, crkveni naučitelj i osnivač redemptorista",
+ "translator": "Zbor duhovne mladeži u Senju",
+ "edition": "Rijeka, Tiskarski umjetnički zavod „Miriam“, 1912. (drugo, ispravljeno izdanje)",
+ "written": "1768.",
+ "shelf": "saints",
+ "order": 20,
+ "ia": "KakoDaUzljubimoIsusaKristaAlfonsoMariaDeLiguori",
+ "file": 0,
+ "twin": "",
+ "evidence": "Kako da uzljubimo ISUSA KRISTA. Napisao Sv. Alfonso M. de Liguori, biskup i naučitelj sv. crkve. Pohrvatio „Zbor duhovne mladeži u Senju“. Drugo ispravljeno izdanje. RIJEKA, 1912. Tiskarski umjetnički zavod „Miriam“. — Nihil obstat: Flumine, 20 decembris 1912., P. Bernardinus, censor. Imprimatur: Segniae, 20 januarii 1913., Rochus, Episcopus.",
+ "rights": "Sv. Alfonso † 1787. Prijevod je zajedničko djelo Zbora duhovne mladeži u Senju, objavljeno 1912. bez imena prevoditelja; rok za bezimeno djelo teče od objave.",
+ "start": "^•Poglavje",
+ "stop": "^MOLITVE$",
+ "notes": "^@@",
+ "text": [
+  [
+   "^[•■♦ ]+",
+   ""
+  ],
+  [
+   "^[~—IrVWT.„*-]*[ -]*\\d{1,3} ?[—~-]?[ »]*$",
+   ""
+  ],
+  [
+   "^[^\\w\\n]*POGLAVL?JE *([IVX1]+)\\.[^\\w\\n]*$",
+   "\n•Poglavje. \n"
+  ],
+  [
+   "^Prijegle. vrlina,\\n+o Itaj.*\\n+mora žiu.*$",
+   "\n••Pregled vrlina, o kojima govorasmo u ovoj knjizi\n"
+  ],
+  [
+   "^SakTh’(?:.*\\n)+?.*Protivstine\\.",
+   "[…]"
+  ],
+  [
+   "^\\\"T’ da \\\"aS.*$",
+   "da nas Bog ljubi i da nas želi"
+  ],
+  [
+   "^5 z\\? m,ih.*\\n+30\\] volji",
+   "[…] volji"
+  ],
+  [
+   "^žio\\?avoHB.*\\n+n \\. 0 JI; Jer",
+   "[…] jer"
+  ],
+  [
+   "^knSan‘ Ma.*$",
+   "Isusa i Marije. Tko moli, slavno pobjeđuje;"
+  ],
+  [
+   "^hzfoTR0(?:.*\\n)+?najvećim",
+   "[…] najvećim"
+  ],
+  [
+   "griješnicima, i da dobre volje p™\\n+vTV.*$",
+   "griješnicima, […]"
+  ],
+  [
+   "^manaj,\\].*\\n+ki ukor",
+   "[…]ki ukor"
+  ],
+  [
+   "^čašćn Tdn.*\\n+eascu",
+   "[…]"
+  ],
+  [
+   "^nismo msta",
+   "nismo ništa"
+  ],
+  [
+   "^ouma\\. Jos",
+   "očima. Još"
+  ],
+  [
+   "^voljeda SC.*$",
+   "volje da se oduševiš za podnašanje svake ne-"
+  ],
+  [
+   "^sadno' Št°.*$",
+   "[…]"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\ radi\\ lju\\-\\n+bavi,\\ što\\ ju\\ je\\ za\\ nas\\ zasvjedočio\\ u\\ svojoj\\n+muci\\.\\n",
+   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je za nas zasvjedočio u svojoj muci\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\ radi\\n+ljubavi,\\ što\\ ju\\ je\\ zasvjedočio\\ naređenjem\\n+Presvetoga\\ Oltarskoga\\ Otajstva\\.\\n",
+   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je zasvjedočio naređenjem Presvetoga Oltarskoga Otajstva\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Ljubav\\ božja\\ potvrđena\\ mnogim\\ dobročin\\-\\n+stvima\\ mora\\ da\\ u\\ nas\\ ulije\\ veliko\\ pouzdanje\\n+u\\ božju\\ dobrotu\\.\\n",
+   "•Poglavje. Ljubav božja potvrđena mnogim dobročinstvima mora da u nas ulije veliko pouzdanje u božju dobrotu\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\.\\n",
+   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ je\\ ljubav\\ ustrpljiva\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ ljubi\\ i\\ trpljenje\\.\\n",
+   "•Poglavje. Kršćanska je ljubav ustrpljiva. Tko ljubi Isusa Krista, ljubi i trpljenje\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ je\\ ljubav\\ dobrotvorna\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ prema\\ svakome\\ je\\ ljubezan\\.\\n",
+   "•Poglavje. Kršćanska je ljubav dobrotvorna. Tko ljubi Isusa Krista, prema svakome je ljubezan\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ zavidna\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ ne\\ zaviđa\\ sreći\\ velikaša,\\ nego\\ sre\\-\\n+ći\\ onih,\\ koji\\ ljube\\ Isusa\\ Krista,\\n",
+   "•Poglavje. Kršćanska ljubav nije zavidna. Tko ljubi Isusa Krista, ne zaviđa sreći velikaša, nego sreći onih, koji ljube Isusa Krista\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ preuzetna\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ izbjegava\\ duševnu\\ mlakost,\\ a\\ traži\\n+savršenstvo\\.\\ Sredstva,\\ koja\\ vode\\ do\\ savršen\\-\\n+stva,\\ jesu:\\ 1\\.\\ želja,\\ 2\\.\\ odluka,\\ 3,\\ razmišljanje,\\n+4\\.\\ pričest,\\ 5\\.\\ molitva\\.\\n",
+   "•Poglavje. Kršćanska ljubav nije preuzetna. Tko ljubi Isusa Krista, izbjegava duševnu mlakost, a traži savršenstvo. Sredstva, koja vode do savršenstva, jesu: 1. želja, 2. odluka, 3. razmišljanje, 4. pričest, 5. molitva\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ ohola\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ ne\\ ponosi\\ se\\ svojini\\ dobrim\\ svojstvi\\-\\n+ma,\\ nego\\ se\\ ponizuje\\ i\\ milo\\ mu\\ je\\ biti\\ poni\\-\\n+žen\\.\\n",
+   "•Poglavje. Kršćanska ljubav nije ohola. Tko ljubi Isusa Krista, ne ponosi se svojim dobrim svojstvima, nego se ponizuje i milo mu je biti ponižen\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ slavična\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ želi\\ samo\\ ono,\\ što\\ želi\\ Isus\\n+Krist\\.\\n",
+   "•Poglavje. Kršćanska ljubav nije slavična. Tko ljubi Isusa Krista, želi samo ono, što želi Isus Krist\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ sebična\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ odt\\^ja\\ od\\ sebe\\ naklonost\\ k\\ zemalj\\-\\n+skim\\ stvarima\\.\\n",
+   "•Poglavje. Kršćanska ljubav nije sebična. Tko ljubi Isusa Krista, odbija od sebe naklonost k zemaljskim stvarima\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ ne\\ poznaje\\ srčbe\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ nikad\\ se\\ ne\\ srdi\\ na\\ svoga\\ bliž\\-\\n+njega\\.\\n",
+   "•Poglavje. Kršćanska ljubav ne poznaje srčbe. Tko ljubi Isusa Krista, nikad se ne srdi na svoga bližnjega\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ ne\\ misli\\ zlo\\ i\\ ne\\ raduje\\ se\\n+opačini;\\ nego\\ se\\ veseli\\ istini\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ želi\\ ono,\\ što\\ želi\\ Isus\\ Krist\\.\\n",
+   "•Poglavje. Kršćanska ljubav ne misli zlo i ne raduje se opačini; nego se veseli istini. Tko ljubi Isusa Krista, želi ono, što želi Isus Krist\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ podnosi\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ sve\\ trpi\\ za\\ Isusa\\ Krista,\\ osobito\\n+bolesti,\\ siromaštvo\\ i\\ prezir\\.\\n",
+   "•Poglavje. Kršćanska ljubav sve podnosi. Tko ljubi Isusa Krista, sve trpi za Isusa Krista, osobito bolesti, siromaštvo i prezir\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ vjeruje\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ vjeruje\\ u\\ sve\\ njegove\\ riječi\\.\\n",
+   "•Poglavje. Kršćanska ljubav sve vjeruje. Tko ljubi Isusa Krista, vjeruje u sve njegove riječi\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ svemu\\ se\\ nada\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ svu\\ nadu\\ u\\ njega\\ polaže\\.\\n",
+   "•Poglavje. Kršćanska ljubav svemu se nada. Tko ljubi Isusa Krista, svu nadu u njega polaže\n\n"
+  ],
+  [
+   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ podnosi\\.\\ Tko\\ vruće\\ lju\\-\\n+bi\\ Isusa\\ Krista,\\ ne\\ prestaje\\ ga\\ ljubiti\\ ni\\ u\\ na\\-\\n+pasti\\ ni\\ u\\ duševnoj\\ tuzi\\.\\n",
+   "•Poglavje. Kršćanska ljubav sve podnosi. Tko vruće ljubi Isusa Krista, ne prestaje ga ljubiti ni u napasti ni u duševnoj tuzi\n\n"
+  ],
+  [
+   "^tako\\ zvanih\\ rnaterijalista,\\ inđiferentista,\\ doi\\-$",
+   "[…]"
+  ],
+  [
+   "^htebe'\\^\\ n\\ \\*\\ r°đ,are’\\ Z,a\\ dobročinitelje,\\ za\\ pri\\-$",
+   "[…]"
+  ],
+  [
+   "^čamnbaZnnĆi\\ •'\\ R°V\"\\ slavnu\\ žrtvu,\\ preporu\\-$",
+   "[…]"
+  ],
+  [
+   "^IX\\.\\ Stajalište\\.\\ r$",
+   "[…]"
+  ],
+  [
+   "^Krist\\ •\\ •\\ •\\ •\\ •\\ :$",
+   "[…]"
+  ],
+  [
+   "\\[…\\](?:\\s*\\n+\\s*\\[…\\])+",
+   "[…]"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ],
+  [
+   3,
+   "^•••"
+  ]
+ ],
+ "number": [
+  [
+   1,
+   "Poglavje {r}"
+  ]
+ ],
+ "fix": [
+  [
+   "(?<=\\w)[-—]+(?=[.,;:!?])",
+   ""
+  ],
+  [
+   "(?<![\\w-])okolnosti\\-\\ ma(?![\\w-])",
+   "okolnostima"
+  ],
+  [
+   "(?<![\\w-])opa\\-\\ i(?![\\w-])",
+   "opai"
+  ],
+  [
+   "(?<![\\w-])sve\\-\\ ći(?![\\w-])",
+   "sveći"
+  ],
+  [
+   "(?<![\\w-])mi\\-\\ j(?![\\w-])",
+   "mij"
+  ],
+  [
+   "(?<![\\w-])rana\\-\\ ma(?![\\w-])",
+   "ranama"
+  ],
+  [
+   "(?<![\\w-])ži\\-\\ viti(?![\\w-])",
+   "živiti"
+  ],
+  [
+   "(?<![\\w-])ustrp\\-\\ ljivosti(?![\\w-])",
+   "ustrpljivosti"
+  ],
+  [
+   "(?<![\\w-])Pa\\-\\ nlo(?![\\w-])",
+   "Pa nlo"
+  ],
+  [
+   "(?<![\\w-])bi\\-\\ j(?![\\w-])",
+   "bij"
+  ],
+  [
+   "(?<![\\w-])prijatelj\\-\\ stvo(?![\\w-])",
+   "prijateljstvo"
+  ],
+  [
+   "(?<![\\w-])nagra\\-\\ dom(?![\\w-])",
+   "nagradom"
+  ],
+  [
+   "(?<![\\w-])ko\\-\\ jj(?![\\w-])",
+   "ko jj"
+  ],
+  [
+   "(?<![\\w-])po\\-\\ i(?![\\w-])",
+   "poi"
+  ],
+  [
+   "(?<![\\w-])Bo\\-\\ j(?![\\w-])",
+   "Boj"
+  ],
+  [
+   "(?<![\\w-])Ni\\-\\ ada(?![\\w-])",
+   "Ni ada"
+  ],
+  [
+   "(?<![\\w-])ne\\-\\ uko(?![\\w-])",
+   "neuko"
+  ],
+  [
+   "[■•♦►]+(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=\\w)[\\^~■•♦►*]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(?<=[,.;:!?\\\"“])[\\^~■•♦►*\\\\}{|]+",
+   ""
+  ],
+  [
+   " [\\^~■•♦►*\\\\}{|_»«]*[\\^~■•♦►*\\\\}{|_]+[-'\\^.]*(?= |$)",
+   ""
+  ],
+  [
+   "^[\\^~■•♦►*\\\\}{|_]+ ?",
+   ""
+  ],
+  [
+   " \\^+(?=\\w)",
+   " "
+  ],
+  [
+   "(?<=[.!?][\\\"“”]) ?[a-zA-Z1•■'’`,.;:-]$|(?<=[.!?]) ?[a-zA-Z1•■'’`,.;:-]$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])[\\^~](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ],
+  [
+   " -(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ])'(?= )",
+   ""
+  ],
+  [
+   "(?<= )[_|*#«<>]+(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=\\w)[|_*]+(?=[ ,.;:])",
+   ""
+  ],
+  [
+   "[,„»]0,? (?=[A-ZČĆŽŠĐa-zčćžšđ])",
+   "„O "
+  ],
+  [
+   ":;$",
+   ":"
+  ],
+  [
+   "(?<=[a-zčćžšđ.,]) ?[-—/]$",
+   ""
+  ],
+  [
+   "^[.,:;'\\\"“ ]+(?=[A-Za-zČĆŽŠĐčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[\\s(]),,? ?(?=[A-Za-zČĆŽŠĐčćžšđ][^,„“]*(?:,[^„“,]*){0,6}“)",
+   "„"
+  ],
+  [
+   ",\\. (?=[a-zčćžšđ])",
+   ", "
+  ],
+  [
+   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})[.:] (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ])\\.(?=[a-zčćžšđ]{2})",
+   " "
+  ],
+  [
+   "(?<= )[.:'](?=[a-zčćžšđ]{2})",
+   ""
+  ],
+  [
+   "^[a-zA-Z] (?=[A-ZČĆŽŠĐ])",
+   ""
+  ],
+  [
+   "(?<=[.!?“]) [:'|.,;#-]+$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ]) [:'|.;#—»«<>]+ (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<!\\w)dodem(?!\\w)",
+   "dođem"
+  ],
+  [
+   "(?<!\\w)dodoše(?!\\w)",
+   "dođoše"
+  ],
+  [
+   "(?<!\\w)trpiia(?!\\w)",
+   "trpila"
+  ],
+  [
+   "(?<!\\w)najblažcniji(?!\\w)",
+   "najblaženiji"
+  ],
+  [
+   "(?<!\\w)strjelieama(?!\\w)",
+   "strjelicama"
+  ],
+  [
+   "(?<!\\w)jcrno(?!\\w)",
+   "jerno"
+  ],
+  [
+   "(?<!\\w)ičešćujerno(?!\\w)",
+   "ičešćujemo"
+  ],
+  [
+   "(?<!\\w)pričcšćujem(?!\\w)",
+   "pričešćujem"
+  ],
+  [
+   "(?<!\\w)đigosrno(?!\\w)",
+   "digosmo"
+  ],
+  [
+   "(?<!\\w)navučcmo(?!\\w)",
+   "navučemo"
+  ],
+  [
+   "(?<!\\w)posumnjafe(?!\\w)",
+   "posumnjate"
+  ],
+  [
+   "(?<!\\w)najposlrje(?!\\w)",
+   "najposlije"
+  ],
+  [
+   "(?<!\\w)prctrpila(?!\\w)",
+   "pretrpila"
+  ],
+  [
+   "(?<!\\w)zadobijetno(?!\\w)",
+   "zadobijemo"
+  ],
+  [
+   "(?<!\\w)iztnoli(?!\\w)",
+   "izmoli"
+  ],
+  [
+   "(?<!\\w)srđitošću(?!\\w)",
+   "srditošću"
+  ],
+  [
+   "(?<!\\w)vežcš(?!\\w)",
+   "vežeš"
+  ],
+  [
+   "(?<!\\w)gvožde(?!\\w)",
+   "gvožđe"
+  ],
+  [
+   "(?<!\\w)uvruedilo(?!\\w)",
+   "uvrijedilo"
+  ],
+  [
+   "(?<!\\w)liubi(?!\\w)",
+   "ljubi"
+  ],
+  [
+   "(?<!\\w)uzljubitm(?!\\w)",
+   "uzljubim,"
+  ],
+  [
+   "(?<!\\w)nstuk(?!\\w)",
+   "ustuk"
+  ],
+  [
+   "(?<!\\w)nakionošću(?!\\w)",
+   "naklonošću"
+  ],
+  [
+   "(?<!\\w)pielaze(?!\\w)",
+   "prelaze"
+  ],
+  [
+   "(?<!\\w)vojniksvi(?!\\w)",
+   "vojnik svi"
+  ],
+  [
+   "(?<!\\w)ćutliivoj(?!\\w)",
+   "ćutljivoj"
+  ],
+  [
+   "(?<!\\w)duvnarna(?!\\w)",
+   "duvnama"
+  ],
+  [
+   "(?<!\\w)blodom(?!\\w)",
+   "plodom"
+  ],
+  [
+   "(?<!\\w)značipokazati(?!\\w)",
+   "znači pokazati"
+  ],
+  [
+   "(?<!\\w)pričcšćivanje(?!\\w)",
+   "pričešćivanje"
+  ],
+  [
+   "(?<!\\w)neuzđržljivost(?!\\w)",
+   "neuzdržljivost"
+  ],
+  [
+   "(?<!\\w)ispovieđnik(?!\\w)",
+   "ispovijednik"
+  ],
+  [
+   "(?<!\\w)nričest(?!\\w)",
+   "pričest"
+  ],
+  [
+   "(?<!\\w)đostrnan(?!\\w)",
+   "dostojan"
+  ],
+  [
+   "(?<!\\w)udaliuiete(?!\\w)",
+   "udaljujete"
+  ],
+  [
+   "(?<!\\w)počiriit(?!\\w)",
+   "počinit"
+  ],
+  [
+   "(?<!\\w)oogriieške(?!\\w)",
+   "pogriješke"
+  ],
+  [
+   "(?<!\\w)oočiniene(?!\\w)",
+   "počinjene"
+  ],
+  [
+   "(?<!\\w)našol(?!\\w)",
+   "našoj"
+  ],
+  [
+   "(?<!\\w)nniveća(?!\\w)",
+   "najveća"
+  ],
+  [
+   "(?<!\\w)onasno(?!\\w)",
+   "opasno"
+  ],
+  [
+   "(?<!\\w)govoreslušat(?!\\w)",
+   "govore slušat"
+  ],
+  [
+   "(?<!\\w)molišodbit(?!\\w)",
+   "moliš dobit"
+  ],
+  [
+   "(?<!\\w)cijejoga(?!\\w)",
+   "cijeloga"
+  ],
+  [
+   "(?<!\\w)ieđina(?!\\w)",
+   "jedina"
+  ],
+  [
+   "(?<!\\w)prinravio(?!\\w)",
+   "pripravio"
+  ],
+  [
+   "(?<!\\w)pođvrženo(?!\\w)",
+   "podvrženo"
+  ],
+  [
+   "(?<!\\w)odgovuriti(?!\\w)",
+   "odgovoriti"
+  ],
+  [
+   "(?<!\\w)pnnuzdeni(?!\\w)",
+   "prinuzdeni"
+  ],
+  [
+   "(?<!\\w)hilgida(?!\\w)",
+   "hiljada"
+  ],
+  [
+   "(?<!\\w)prcđuzimlje(?!\\w)",
+   "preduzimlje"
+  ],
+  [
+   "(?<!\\w)naprcdovat(?!\\w)",
+   "napredovat"
+  ],
+  [
+   "(?<!\\w)razlajrao(?!\\w)",
+   "razlagao"
+  ],
+  [
+   "(?<!\\w)napađoše(?!\\w)",
+   "napadoše"
+  ],
+  [
+   "(?<!\\w)ubla'ži(?!\\w)",
+   "ublaži"
+  ],
+  [
+   "(?<!\\w)odabranieima(?!\\w)",
+   "odabranicima"
+  ],
+  [
+   "(?<!\\w)bvandelje(?!\\w)",
+   "evanđelje"
+  ],
+  [
+   "(?<!\\w)podhranjujc(?!\\w)",
+   "podhranjuje"
+  ],
+  [
+   "(?<!\\w)ncrazdružive(?!\\w)",
+   "nerazdružive"
+  ],
+  [
+   "(?<!\\w)nerazđruživa(?!\\w)",
+   "nerazdruživa"
+  ],
+  [
+   "(?<!\\w)neizbjcživoj(?!\\w)",
+   "neizbježivoj"
+  ],
+  [
+   "(?<!\\w)srećegledati(?!\\w)",
+   "sreće gledati"
+  ],
+  [
+   "(?<!\\w)uzdisalc(?!\\w)",
+   "uzdisale"
+  ],
+  [
+   "(?<!\\w)užljubio(?!\\w)",
+   "uzljubio"
+  ],
+  [
+   "(?<!\\w)zazivljirno(?!\\w)",
+   "zazivljimo"
+  ],
+  [
+   "(?<!\\w)trapljenjn(?!\\w)",
+   "trapljenju"
+  ],
+  [
+   "(?<!\\w)upiiala(?!\\w)",
+   "upirala"
+  ],
+  [
+   "(?<!\\w)đusevnoga(?!\\w)",
+   "duševnoga"
+  ],
+  [
+   "(?<!\\w)tiapljenje(?!\\w)",
+   "trapljenje"
+  ],
+  [
+   "(?<!\\w)pođnesimo(?!\\w)",
+   "podnesimo"
+  ],
+  [
+   "(?<!\\w)tudincima(?!\\w)",
+   "tuđincima"
+  ],
+  [
+   "(?<!\\w)razđraženu(?!\\w)",
+   "razdraženu"
+  ],
+  [
+   "(?<!\\w)miost(?!\\w)",
+   "milost"
+  ],
+  [
+   "(?<!\\w)bogatstTOm(?!\\w)",
+   "bogatstvom"
+  ],
+  [
+   "(?<!\\w)ovq(?!\\w)",
+   "ove"
+  ],
+  [
+   "(?<!\\w)večre(?!\\w)",
+   "večere"
+  ],
+  [
+   "(?<!\\w)snžaljuju(?!\\w)",
+   "sažaljuju"
+  ],
+  [
+   "(?<!\\w)lrud(?!\\w)",
+   "Irud"
+  ],
+  [
+   "(?<!\\w)ruts(?!\\w)",
+   "nas"
+  ],
+  [
+   "(?<!\\w)dragoeijeno(?!\\w)",
+   "dragocijeno"
+  ],
+  [
+   "(?<!\\w)đijelenju(?!\\w)",
+   "dijelenju"
+  ],
+  [
+   "(?<!\\w)prestašio(?!\\w)",
+   "prestrašio"
+  ]
+ ],
+ "names": [
+  "usplamtimo",
+  "jednobitnosa",
+  "uskliknimo",
+  "ljubeznijim",
+  "prezajmo",
+  "ucviljujem",
+  "ljubljeniku",
+  "slavična",
+  "rascviljuju",
+  "turinška",
+  "vjerovijesnik",
+  "vjerovijesnike",
+  "vjerovijesnici",
+  "neutješljive",
+  "neutješljivi",
+  "najprotivnije",
+  "zapušćamo",
+  "okorišćuje",
+  "omilenja",
+  "starešinstvo",
+  "raspuštenjak",
+  "dalnjega",
+  "ushtijemo",
+  "otimljem",
+  "podloženju",
+  "podloženje",
+  "imadahu",
+  "pomnažaju",
+  "pomnažahu",
+  "carcer",
+  "honoratus",
+  "prepirajući",
+  "živile",
+  "najshodniji",
+  "krnjava",
+  "ćutljivoga",
+  "ćutljivom",
+  "obastiraše",
+  "ukoravamo",
+  "uvrijeđljivo",
+  "dogodaj",
+  "dogodaje",
+  "bašćom",
+  "razmatrajmo"
+ ],
+ "titled": false
+}

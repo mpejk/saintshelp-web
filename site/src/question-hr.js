@@ -1,0 +1,67 @@
+// A question put to the Croatian books.
+//   OLD     – today's words → the words the old books use
+//   ENGLISH – an English question is looked up by its Croatian words (the quotations are never translated, only the question's words are)
+//   letters – people often type without č, ć, š, ž, đ: the library's own words tell where they belong
+import { terms, words, stem, fold, isStop } from "./croatian.js";
+import { isStop as englishStop, rawWords, stem as englishStem } from "./text.js";
+
+const table = (s) => s.trim().split(/[\n|]/).map((x) => x.trim()).filter(Boolean).map((x) => x.split(":").map((y) => y.trim()));
+
+const OLD = new Map(table(`
+tjeskoba:briga zabrinutost nemir skrb|zabrinut:briga skrb|brinuti:briga skrb|stres:briga nemir muka|panika:strah nemir|depresija:žalost potištenost tuga|depresivan:žalost potištenost|tuga:žalost|tužan:žalost žalostan|nesretan:žalost nesreća|usamljen:samoća osamljen ostavljen|usamljenost:samoća|sam:samoća
+ljut:srdžba gnjev|ljutnja:srdžba gnjev|bijes:srdžba gnjev|bijesan:srdžba gnjev|nervozan:nestrpljivost srdžba|živčan:nestrpljivost srdžba|vičem:srdžba blagost|svađa:prepirka mir|svađati:prepirka mir
+oprostiti:oproštenje uvrjeda neprijatelj|oprost:oproštenje uvrjeda|osveta:neprijatelj uvrjeda|povrijediti:uvrjeda nepravda|izdati:uvrjeda nepravda|prevariti:nevjera brak|vrijeđati:uvrjeda pogrda
+pornografija:bludnost nečistoća požuda|porno:bludnost nečistoća požuda|masturbacija:nečistoća bludnost|seks:bludnost čistoća|požuda:pohota bludnost nečistoća|predbračni:čistoća brak bludnost
+ovisnost:navika zla strast|ovisan:navika strast|alkohol:pijanstvo piće|alkoholizam:pijanstvo|pijem:pijanstvo piće|pušenje:navika|kockanje:igra navika|kocka:igra|mobitel:rastresenost dokolica vrijeme|internet:radoznalost dokolica
+ogovaranje:kleveta jezik govor|ogovarati:kleveta jezik|tračanje:ogovaranje kleveta jezik|trač:ogovaranje kleveta|psovanje:psovka kletva|psujem:psovka kletva|laž:lagati istina|lažem:laž istina
+ljubomora:zavist|ljubomoran:zavist|zavidan:zavist nenavist|ohol:oholost ponos taština|ego:samoljublje oholost|sebičan:samoljublje|sebičnost:samoljublje|taština:slava oholost|pohlepa:lakomost škrtost|škrt:škrtost lakomost|novac:bogatstvo blago|dug:siromaštvo|dugovi:siromaštvo briga
+lijen:lijenost dokolica|lijenost:nemar dokolica|odgađati:odgoda sutra vrijeme|motivacija:revnost gorljivost|volja:volja|koncentracija:sabranost pažnja|rastresen:rastresenost misli pažnja|rastresenost:misli sabranost
+posao:rad zvanje služba|otkaz:siromaštvo providnost nevolja|nezaposlen:siromaštvo providnost|šef:gospodar poglavar|kolega:bližnji|karijera:zvanje rad
+muž:brak supruga ženidba|žena:brak suprug ženidba|suprug:brak žena|supruga:brak muž|razvod:brak rastava|rastava:brak|dečko:čistoća mladić|cura:čistoća djevojka|vjenčanje:ženidba brak|obitelj:roditelji djeca kuća
+odgoj:odgajati djeca roditelji uzgoj|odgajati:odgoj uzgoj djeca|tinejdžer:mladić mladež|klinci:djeca|beba:dijete
+umro:smrt pokojnik|umrla:smrt pokojnik|preminuo:smrt pokojnik|žalovanje:smrt žalost pokojnik|sprovod:smrt grob|pobačaj:dijete nevino smrt|sahrana:grob smrt
+bolest:bolesnik bol trpljenje|bolestan:bolest bolesnik|rak:bolest trpljenje|bolnica:bolesnik|bol:trpljenje muka|patnja:trpljenje muka križ|patiti:trpljenje muka|trpjeti:trpljenje strpljivost
+grižnja:savjest grijeh|krivnja:savjest grijeh kajanje|sram:stid|skrupule:savjest tjeskoba|savjest:savjest
+ispovijed:ispovjednik pokora grijeh|ispovjediti:ispovijed grijeh|misa:žrtva oltar|pričest:sakramenat tijelo|euharistija:sakramenat pričest|krunica:ružarij marija|klanjanje:sakramenat|post:postiti|meditacija:razmatranje|razmišljanje:razmatranje
+suhoća:suša bez utjehe pobožnost|dosadno:mlakost suhoća|dosada:mlakost lijenost|mlakost:mlak nemar
+sumnja:vjera|ateist:nevjernik vjera|vjerovati:vjera|očaj:očajanje ufanje|beznadno:očajanje ufanje|nada:ufanje|nadati:ufanje|odustati:ustrajnost klonuti|obeshrabren:malodušnost ustrajnost|obeshrabrenost:malodušnost|neuspjeh:pad ustrajnost|umoran:klonuti malodušnost
+povjerenje:ufanje pouzdanje|pouzdanje:ufanje|predanje:volja božja|providnost:promisao providnost|budućnost:briga sutra providnost|odluka:savjet izbor zvanje|odlučiti:savjet izbor|poziv:zvanje|zvanje:stalež
+sreća:blaženstvo radost|sretan:blaženstvo radost|radost:veselje|zahvalnost:zahvaliti harnost|zahvalan:harnost|ljubaznost:blagost ljubav|mir:pokoj|strpljenje:strpljivost ustrpljivost|strpljiv:strpljivost ustrpljivost|nestrpljiv:nestrpljivost strpljivost
+napast:kušnja iskušenje|iskušenje:napast kušnja|kušnja:napast|ponizan:poniznost|poniznost:poniženje|raj:nebo blaženstvo|nebo:raj|čistilište:duše|đavao:sotona napast|sotona:đavao`));
+
+const ENGLISH = new Map(table(`
+forgive:oprostiti neprijatelju|forgiving:oprostiti|forgiveness:oproštenje|angry:srdžba gnjev|anger:srdžba gnjev|mad:srdžba|temper:srdžba blagost|yell:srdžba|worry:briga tjeskoba|worried:briga tjeskoba|worrying:briga tjeskoba|anxiety:briga tjeskoba nemir|anxious:briga tjeskoba nemir|stress:briga nemir|afraid:strah bojati se|fear:strah|scared:strah
+death:smrt|die:umrijeti smrt|died:umro smrt pokojnik|dying:umiranje smrt|dead:pokojni mrtvi|grief:žalost za pokojnikom|grieving:žalost za pokojnikom|funeral:smrt grob|mother:majka|father:otac|husband:muž suprug|wife:žena supruga|son:sin|daughter:kći|child:dijete|children:djeca|kids:djeca|parents:roditelji|parent:roditelji|family:obitelj|brother:brat|sister:sestra|baby:dijete|raise:odgojiti|bring:odgojiti|friend:prijatelj|friends:prijatelji|friendship:prijateljstvo|neighbor:bližnji|neighbour:bližnji|enemy:neprijatelj|enemies:neprijatelji|people:ljudi|someone:bližnji
+marriage:brak ženidba|married:brak|divorce:brak rastava|love:ljubav|lonely:samoća|loneliness:samoća|alone:samoća|sad:žalost tuga|sadness:žalost tuga|depressed:žalost potištenost|depression:žalost potištenost|unhappy:žalost|discouraged:malodušnost klonuti|despair:očajanje|hopeless:očajanje|hope:ufanje nada|tired:umoran klonuti|failure:pad ustrajnost|suffering:trpljenje patnja|suffer:trpjeti|pain:bol trpljenje|sick:bolest bolesnik|sickness:bolest|illness:bolest|cancer:bolest|cross:križ
+prayer:molitva|pray:moliti molitva|praying:moliti molitva|distracted:rastresenost u molitvi|distractions:rastresenost u molitvi|distraction:rastresenost|dryness:suhoća u molitvi|dry:suhoća|nothing:suhoća|meditation:razmatranje|rosary:krunica|mary:Marija|lady:Gospa Marija|mass:sveta misa|communion:sveta pričest|eucharist:presveti oltarski sakramenat|confession:ispovijed|confess:ispovjediti grijehe|priest:svećenik|church:crkva|bible:Sveto pismo|fasting:post|fast:post
+sin:grijeh|sins:grijesi|sinner:grešnik|temptation:napast|temptations:napasti|tempted:napast|lust:bludnost požuda|porn:bludnost nečistoća|pornography:bludnost nečistoća|masturbation:nečistoća|chastity:čistoća|impure:nečistoća|sex:bludnost čistoća|habit:navika|habits:navike|addiction:zla navika|addicted:zla navika|drinking:pijanstvo|alcohol:pijanstvo|drunk:pijanstvo|gambling:igra navika|conscience:savjest|guilt:savjest krivnja|guilty:savjest krivnja|shame:stid|scruples:tjeskobna savjest|repent:kajanje pokora|repentance:pokora kajanje|conversion:obraćenje|start:početi
+pride:oholost|proud:ohol oholost|humility:poniznost|humble:ponizan poniznost|vanity:taština|envy:zavist|jealous:zavist|jealousy:zavist|greed:lakomost|money:novac bogatstvo|rich:bogatstvo|poor:siromasi|alms:milostinja|charity:ljubav milosrđe|gossip:ogovaranje|lying:laž|lie:laž|swearing:psovka|judge:suditi bližnjega|judging:suditi bližnjega|insult:uvrjeda|insulted:uvrjeda|hurt:uvrjeda|criticism:prijekor|patience:strpljivost|patient:strpljivost|gentle:blagost|gentleness:blagost|kind:blagost|kindness:blagost|work:rad posao|job:posao rad|lazy:lijenost|laziness:lijenost|time:vrijeme|wasting:gubiti|waste:gubiti|silence:šutnja|simple:jednostavnost|obedience:posluh|eating:jelo umjerenost|gluttony:neumjerenost u jelu
+god:Bog|god's:Božji|lord:Gospodin|jesus:Isus|christ:Krist|spirit:Duh Sveti|will:volja|trust:pouzdanje ufanje|providence:providnost|faith:vjera|believe:vjerovati|doubt:sumnja vjera|doubts:sumnja vjera|mercy:milosrđe|grace:milost|soul:duša|heart:srce|life:život|live:živjeti|heaven:nebo raj|hell:pakao|purgatory:čistilište|judgment:sud|devil:đavao|angel:anđeo|angels:anđeli|saint:svetac|saints:sveci|holy:svet|holiness:svetost|peace:mir|joy:radost|happy:sreća radost|happiness:sreća blaženstvo|gratitude:zahvalnost|thankful:zahvalnost|decision:odluka savjet|decide:odluka savjet|vocation:zvanje|calling:zvanje|purpose:svrha|future:budućnost|world:svijet|truth:istina|perseverance:ustrajnost|resurrection:uskrsnuće|passion:muka Isusova|angry:srdžba`));
+
+// č, š, ž… mean Croatian; words that exist in both languages decide nothing. hint: the visitor comes from the English books.
+const BOTH = new Set("a i o u do on to me ti bi he so us od no as im in up it at an am or mi sin sad son mad time post most more tu ne da ni si".split(" "));
+export function isEnglish(q, hint = false) {
+  if (/[čćšžđ]/i.test(q)) return false;
+  const w = rawWords(q), own = w.filter((x) => !BOTH.has(x)); if (!own.length) return hint && w.some((x) => ENGLISH.has(x));
+  const known = own.filter((x) => ENGLISH.has(x) || englishStop(x)).length;
+  return known > 0 && !own.some((x) => !ENGLISH.has(x) && isStop(x)) && known >= own.length / 3;
+}
+
+let letters = new Map();                                      // "cistoca" → "čistoća", from the words of the library
+export const setLetters = (list) => { letters = new Map(list.filter(Boolean).map((w) => [bare(w), w])); for (const k of OLD.keys()) if (bare(k) !== k && !letters.has(bare(k))) letters.set(bare(k), k); };
+const bare = (w) => w.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+const spell = (q) => (/[čćšžđ]/i.test(q) ? q : q.replace(/[a-z]+/gi, (w) => { const x = letters.get(w.toLowerCase()) || letters.get(w.toLowerCase().replace(/dj/g, "d")); return x ? (w[0] !== w[0].toLowerCase() ? x[0].toUpperCase() + x.slice(1) : x) : w; }));
+
+const BY_STEM = new Map([...OLD].map(([k, v]) => [stem(k), v]));
+export function expand(q, hint = false) {
+  const weights = new Map(), add = (w, x) => { for (const t of terms(w)) if (!(weights.get(t) >= x)) weights.set(t, x); };
+  const foreign = isEnglish(q, hint); let text = q.trim(), sure = false;
+  if (foreign) {
+    const w = rawWords(q), hit = w.map((x) => ENGLISH.get(x) || (englishStop(x) ? "" : [...ENGLISH].find(([k]) => k.length > 3 && englishStem(k) === englishStem(x))?.[1] || "")).filter(Boolean);
+    sure = hit.length > 1; text = [...new Set(hit)].join(", "); if (!hit.length) { text = q.trim(); }
+  } else text = spell(text);
+  add(text, 1);
+  for (const t of [...weights.keys()]) { const m = BY_STEM.get(t); if (m) add(m, 0.45); }
+  return { weights, text, foreign, sure };
+}
+export { terms, fold };

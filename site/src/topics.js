@@ -4,27 +4,28 @@ const plain = (s) => s.replace(/[đĐ]/g, "d").replace(/[’`]/g, "'").normalize
 
 // theme → words; "stem*" matches any ending. The first line that matches wins, a second match is added after it.
 const T = `
+our-lady: moli* krunic* | (pray|say) the rosary
 prayer-for-the-dead: purgatory | holy souls | (last|without the) (sacraments|rites) | (pray|prayer|prayers|praying|mass|masses) (said |offered )?for (the |my |a )?(dead|departed|deceased|late) | soul of my | cistilis* | za (pokojn*|mrtve) | posljednj* .{0,12}(pomast*|pomazanj*|sakrament*) | bez sakramenata
 mercy: god (is|be|was|must be) (so |very )?(angry|mad|disappointed|furious) | god hates me | god .{0,12}punish* me | bog .{0,12}(ljut*|kaznjava*|mrzi) | boji*m se .{0,6}boga
-trust: lost my job | losing my job | unemploy* | got fired | izgubi* posao | nezaposlen* | otkaz | divorc* | rastav* se | razvod* | razveden* | razvel*
-grief: (mother|father|mom|mum|dad|husband|wife|son|daughter|child|baby|brother|sister|friend|parent|grandmother|grandfather)\\b.{0,20} (died|passed away|death|is dead) | grief | grieving | mourning | bereave* | miscarriage | someone i love died | umrl* | preminu* | tugujem | tuga za | zalovanj* | sprovod* | pobacaj sam
+trust: lost my job | losing my job | unemploy* | got fired | izgubi* posao | nezaposlen* | otkaz* | bez posla | divorc* | rastav* se | razvod* | razveden* | razvel*
+grief: (mother|father|mom|mum|dad|husband|wife|son|daughter|child|baby|brother|sister|friend|parent|grandmother|grandfather)\\b.{0,20} (died|passed away|death|is dead) | grief | grieving | mourning | bereave* | miscarriage | someone i love died | umrl* | umro | umrije (mi|nam) | preminu* | pokojn* | smrt (moje|moga|mog|majke|oca|muza|zene|djeteta) | tugujem | tuga za | zalovanj* | sprovod* | spontan* pobac* | izgubil* (sam |smo )?(dijete|bebu|sina|kcer|majku|oca|muza|zenu)
 illness: cancer | sick | sickness | illness | i'm ill | i am ill | disease | in pain | chronic pain | hospital | bolest* | bolesn* | rak | u bolnici | bolovi*
 forgiveness: forgiv* (?!.*confess) | revenge | resent* | grudge | my enem* | betray* | cheat(s|ed|ing)? on me | having an affair | unfaithful* | adulter* | hurt me | oprosti* | oprast* | osvet* | neprijatelj* | povrijedi* | izda* me | me vara | vara me | prevario | prevarila | preljub*
 anger: angry | anger | furious | rage | temper | yell* | shout* at | ljut* | gnjev* | bijes* | srdzb* | vicem | nervoz*
 lust: porn* | lust* | masturbat* | sexual* | chastity | impure thought* | impurity | pornogr* | pozud* | cistoc* | bludn* | masturb* | necist*
 bad-habits: addict* | bad habit* | drink too much | drinking | alcohol* | drunk* | gambl* | same sin | smoking | ovisn* | navik* | alkohol* | pijem | pijan* | kocka* | isti grijeh
-marriage: my (husband|wife|marriage) | married | marriage | get married | spouse | brak* | bracn* | moj muz | muzem | moja zena | zenom | suprug* | vjenca*
-children: (my|raise|raising|our) (son|daughter|child|children|kids|kid|teenager)s? | parenting | good (mother|father|parent) | bad (mother|father|parent) | upbringing | djec* | dijete* | djetet* | odgoj* | odgaj* | moj sin | moja kci | roditelj*
-anxiety: anxi* | worr* | stress* | overwhelm* | nervous | panic* | tjeskob* | zabrinut* | brige | brinem | stres*
-loneliness: lonely | loneliness | alone | nobody (loves|understands) me | no one (loves|understands) me | nitko (me )?ne (voli|razumije) | nitko me ne | no friends | abandoned | usamljen* | samoc* | sama sam | sam sam | napusten*
+marriage: my (husband|wife|marriage) | married | marriage | get married | spouse | brak* | bracn* | moj muz | muzem | moja zena | zenom | suprug* | vjenca* | udati | udaj* | ozenit* | zenidb*
+children: (my|raise|raising|our) (son|daughter|child|children|kids|kid|teenager)s? | parenting | good (mother|father|parent) | bad (mother|father|parent) | upbringing | djec* | dijete* | djetet* | odgoj* | odgaj* | moj sin | moja kci | roditelj* | (bolji|bolja|dobar|dobra) (otac|tata|majka|mama)
+anxiety: anxi* | worr* | stress* | overwhelm* | nervous | panic* | tjeskob* | zabrinut* | brige | briga | brinem* | stres*
+loneliness: lonely | loneliness | alone | nobody (loves|understands) me | no one (loves|understands) me | nitko (me )?ne (voli|razumije) | nitko me ne | no friends | abandoned | usamljen* | samoc* | sama sam | sam sam | osjecam se (tako |jako )?(sam|sama) | nemam prijatelj* | napusten*
 sadness: sad | sadness | depress* | unhappy | melancholy | tired of everything | tuzan | tuzn* | zalost* | depres* | nesretn*
-discouragement: exhausted | burn(ed|t)? ?out | worn out | iscrpljen* | discourag* | give up | giving up | worthless | i failed | failure* | i keep failing | obeshrabr* | odustat* | bezvrijed* | neuspjeh*
-death: dying | afraid of death | fear of death | prepare for death | good death | what happens after death | smrt | smrti | smrcu | umiranj*
+discouragement: exhausted | burn(ed|t)? ?out | worn out | iscrpljen* | discourag* | give up | giving up | worthless | umoran | umorna | i failed | failure* | i keep failing | obeshrabr* | odustat* | bezvrijed* | neuspjeh*
+death: dying | afraid of death | fear of death | prepare for death | good death | what happens after death | smrt | smrti | smrcu | umiranj* | umire*
 fear: afraid | scared | fear | courage | frighten* | strah* | bojim | hrabrost*
 envy: compar* (myself|me|my) | usporeduj* | jealous* | envy | envious | zavist* | zavid* | ljubomor*
 pride: pride | proud | arrogan* | vanity | vainglory | ego | ohol* | ponos* | tastin*
 guilt: guilt* | scrupl* | scrupul* | can't forgive myself | forgive myself | regret* | ashamed of | shame | krivnj* | grizodusj* | skrupul* | sram*
-gossip: i swear | swearing | cursing | psuj* | psovk* | gossip* | slander* | backbit* | detraction | speak ill | ogovar* | trac* | klevet* | klevec*
+gossip: i swear | swearing | cursing | psuj* | psov* | gossip* | slander* | backbit* | detraction | speak ill | ogovar* | trac* | klevet* | klevec*
 judging: judg* (other|people|my|him|her|them|rash)* | stop judging | osudivat* | osudjivat* | sudim drug*
 insults: insult* | criticis* | criticiz* | humiliat* | contempt | bullied | bully* | vrijeda* | uvred* | kritik*
 difficult-people: difficult people | annoy* | irritat* | my boss | coworker* | co-worker* | colleague* | in-law* | sefom | moj sef | kolega* | kolegic* | teski ljudi | naporn*
@@ -52,17 +53,17 @@ trust: trust* | providence | surrender* | everything goes wrong | pouzda* | povj
 gods-will: god's will | will of god | boz* volj* | volj* boz*
 confession: confess* | ispovij* | ispovjed*
 communion: communion | eucharist* | blessed sacrament | pricest* | pricesc* | euharist*
-faith-and-doubt: doubt* | lost my faith | losing my faith | unbelie* | is god real | does god exist | left the church | sumnj* | gubim vjeru | izgubi* vjeru | postoji li bog
+faith-and-doubt: doubt* | ne vjerujem | lost my faith | losing my faith | unbelie* | is god real | does god exist | left the church | sumnj* | gubim vjeru | izgubi* vjeru | postoji li bog
 humility: humility | humble* | ponizn*
 our-lady: mary | our lady | rosary | mother of god | marij* | gosp[aeiou] | krunic*
 heaven: heaven | eternal life | raj | raju | vjecni zivot
-mercy: abortion | abortus* | pobacila sam | god's mercy | mercy | milosrd*
+mercy: abortion | abortus* | pobacila sam | pobacaj* | god's mercy | mercy | milosrd*
 starting-again: start again | start over | begin again | conversion | convert(ed|ing)?( to| back)? (god|christ|the faith|the church|catholic*) | converted | come back to god | ispocetka | obracenj* | vratiti bogu
 perseverance: persever* | keep going | ustraj*
 peace: peace | mir | spokoj*
 joy: joy* | happy | happiness | cheerful* | rados* | sretan | sretn* | sreca | srecu
 gratitude: grateful* | gratitude | thankful* | give thanks | zahval*
-love-of-god: love god | loving god | god .{0,8}love me | love of god | ljubiti boga | ljubav* (prema )?bo*
+love-of-god: love god | loving god | god .{0,8}love me | love of god | ljubiti boga | (voljeti|volim|volio|voljela) boga | ljubav* (prema )?bo*
 how-to-pray: pray* | moli* | molitv*
 `;
 const rule = (s) => new RegExp("(?:^|[^a-z'])(?:" + s.trim().split(" | ").map((x) => x.trim().replace(/([a-z])\*(?=$|[\s|)])/g, "$1[a-z']*")).join("|") + ")(?![a-z])");
