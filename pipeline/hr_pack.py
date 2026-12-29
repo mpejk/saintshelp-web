@@ -23,7 +23,7 @@ NOT_AN_ANSWER = {
     "zivot-svetoga-josipa": ["Hoćemo li da prosudimo", "je svjedok rodjenja Hristova"],
     "sveti-antun-padovanski": ["Jedna pobožna žena jedino", "da im je život odveć", "divojka u gradu Napulju"],
     "propoviedi-o-nauku-krscanskom-4": ["Simon — aru noć", "tudji grieh ne pokarati", "Sdvajati o milosrdju Božjem"],
-    "propoviedi-o-nauku-krscanskom-5": ["jo nau — ju", "Zašto se Krist Nazarejin", "Poviest svih vremena", "A ito se je opazilo", "da je proklet", "Još bolie može se spoznati"],
+    "propoviedi-o-nauku-krscanskom-5": ["Zašto se Krist Nazarejin", "Poviest svih vremena", "A ito se je opazilo", "da je proklet", "Još bolie može se spoznati"],
     "propoviedi-o-nauku-krscanskom-6": ["Stjepan neće prestati", "gospodovati nad tobom", "Bit će naime medju njimi"],
     "propoviedi-o-nauku-krscanskom-8": ["Bič drugi, kojim Bog"],
     "pastirski-list-za-korizmu-1915": ["naredila naravni post", "Bezbožni Voltaire", "Duhovnu Pričest u velike"],
