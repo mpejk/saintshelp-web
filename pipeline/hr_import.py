@@ -229,8 +229,11 @@ if __name__ == "__main__":
             continue
         t = book(root, slug, o, W)
         if o.get("second"):
-            import hr_second; t, seen, log, _ = hr_second.second(t, hr_second.reading(f"{root}/hr/txt/{o['second']}.txt"), W, o.get("names", [])); hr_second.remember(slug, seen); print("   second reading:", dict(log))
-        open(f"{LIB}/texts/{slug}.txt", "w", encoding="utf8").write("\n".join(t) + "\n")
+            import hr_second; t, seen, log, _ = hr_second.second(t, hr_second.reading(f"{root}/hr/txt/{o['second']}.txt"), W, o.get("names", []), hr_second.Pairs(root)); hr_second.remember(slug, seen); print("   second reading:", dict(log))
+        import hr_proof, hr_tidy; T = hr_proof.apply(slug, "\n".join(t) + "\n", json.load(open(hr_proof.FILE, encoding="utf8")).get(slug, []))[0]
+        if not slug.startswith("sveto-pismo"): T = hr_tidy.rules(T, W)[0]
+        t = T.rstrip("\n").split("\n")
+        open(f"{LIB}/texts/{slug}.txt", "w", encoding="utf8").write(T)
         ps = [l for l in t if l and not l.startswith("# ")]; bad = [doubtful(p, W) for p in ps]; n = sum(len(p.split()) for p in ps)
         print(f"{slug}: {n} words, {sum(l.startswith('# ') for l in t)} sections, {len(ps)} paragraphs, {sum(not b for b in bad) * 100 // max(1, len(ps))}% without a doubtful word")
         if "--check" in opts:
