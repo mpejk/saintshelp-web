@@ -91,7 +91,15 @@ def skaric(root, slug, reads, lines, back, W, LONG, write):
         if count[x] < 2 and len(x) > 4 and (y := max((x[:i] + v + x[i + 1:] for i, c in enumerate(x) for v in {"c": "čć", "s": "š", "z": "ž"}.get(c, "")), key=lambda z: count[z], default="")) and count[y] > 5: k = next(i for i, c in enumerate(x) if y[i] != c); return w[:k] + (y[k].upper() if w[k].isupper() else y[k]) + w[k + 1:]      # "cinjeni": a hook the reader passed over
         if re.search(r"[bdghjklmnprstvzžš]č$", x) and not count[x] and (count[x[:-1] + "e"] or W.known(x[:-1] + "e")): return w[:-1] + "e"
         return w
-    def tidy(t): t = re.sub(r" ?Poglavje [IVXLC1l]+\.(?: ?\d{1,3}(?!\d))?", "", t); t = re.sub(r",(?=[a-zčćžšđ])", ", ", t); return re.sub(rf"[{L}]+(?:-[{L}]+)*", print_, t).strip()
+    def slips(m):                                                                                 # one part of a word: "dadč" is "dade", "sakdpi" is "sakupi"
+        w = m.group(); x = w.lower()
+        if re.search(r"[bdghjklmnprstvzžš]č$", x) and not count[x]: return w[:-1] + "e"
+        if len(x) > 3 and not count[x] or len(x) > 5 and count[x] < 2:
+            for a, b in (("d", "u"), ("ii", "u"), ("č", "e"), ("é", "e"), ("0", "o"), ("tj", "ti"), ("l", "i"), ("i", "l"), ("e", "c"), ("c", "e"), ("n", "u"), ("u", "n"), ("j", "i")):
+                z = {x[:i] + b + x[i + len(a):] for i in range(1, len(x)) if x.startswith(a, i)}; z = [y for y in z if count[y] > 5 and (count[y] > 25 or a in ("d", "č", "0", "ii"))]
+                if len(z) == 1 and not W.known(x): return z[0].capitalize() if w[0].isupper() else z[0]
+        return w
+    def tidy(t): t = re.sub(r" ?\b(?:[Il1]{1,3}\. )?(?:Knjiga|Poslanica|Evanjelje) [A-ZČĆŽŠĐ]\w+(?=[ .]|$)(?! \d)", "", t) if not t.startswith("Knjiga") else t; t = re.sub(r"^T (?=[a-zčćžšđ])", "I ", t); t = re.sub(rf"[{L}é0]+", slips, t); t = re.sub(r" ?Poglavje [IVXLC1l]+\.(?: ?\d{1,3}(?!\d))?", "", t); t = re.sub(r",(?=[a-zčćžšđ])", ", ", t); return re.sub(rf"[{L}]+(?:-[{L}]+)*", print_, t).strip()
     for rd in reads:
         B = numbered(open(f"{root}/hr/txt/{rd}.txt", encoding="utf8", errors="replace").read()); U = []; lb = []
         for m in re.finditer(r"¶ @(\d+) ([^¶]*)", B):                                                    # every numbered paragraph
@@ -100,8 +108,14 @@ def skaric(root, slug, reads, lines, back, W, LONG, write):
         for u, (_, _, a, k, _) in enumerate(U): owner.update((j, u) for j in range(a, a + k))
         both = {w for w in count if len(w) > 3} & set(lb); known = lambda w: W.known(w) or count[w.lower()] > 1 or w.lower() in both
         bad = lambda s: [w for w in WORD.findall(s) if len(w) > 1 and not known(w)]
-        def odd(s): return re.search(r"\b[A-ZČĆŽŠĐ]{2,}\b|[\d|_~*^°§<>=\\/+&£®©%$#@{}\[\]•■€«»„“”\"]|\?[a-zčćžšđ]|[.,;:]{2}|[a-zčćžšđ][A-ZČĆŽŠĐ]|[a-zčćžšđ]- | -|\. [a-zčćžšđ]| [.,;:]|(?<![\w'’-])[b-hj-np-rtvxyzčćžšđ](?![\w'’-])", s) or not re.match(r"[A-ZČĆŽŠĐ(]", s) or not re.search(r"[.!?:;,)]$", s)
+        def odd(s): return re.search(r"\b[A-ZČĆŽŠĐ]{2,}\b|[\d|_~*^°§<>=\\/+&£®©%$#@{}\[\]•■€«»„“”\"]|\?[a-zčćžšđ]|[.,;:]{2}|[a-zčćžšđ][A-ZČĆŽŠĐ]|[a-zčćžšđ]- | -|\. [a-zčćžšđ]| [.,;:]|(?<![\w'’-])[b-hj-np-rtvxyzčćžšđ](?![\w'’-])|(?:Knjiga|Poglavje)|\w[ ,;]+(?:[A-ZŠŽČ]\w+ )?Proroka(?= [a-zčćžšđ]|[.,;:]?$)", s) or not re.match(r"[A-ZČĆŽŠĐ(]", s) or not re.search(r"[.!?:;,)]$", s)
         both2 = collections.Counter(lb) + count
+        def lost(old, x):                                                                             # words that only one of the two has: a running head, a phrase gone
+            a, b = [w for w in re.split(r"[\W_]+", old.lower()) if w], [w for w in re.split(r"[\W_]+", x.lower()) if w]
+            for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+                u, v = "".join(a[i1:i2]), "".join(b[j1:j2])
+                if op != "equal" and max(len(u), len(v)) > 3 and difflib.SequenceMatcher(None, u, v, autojunk=False).ratio() < .5: return True
+            return False
         def merge(old, x):                                                                            # the new reading, but the old word where this print has that one far more often
             a, b = tokens(old), tokens(x); out = x
             for op, i1, i2, j1, j2 in reversed(difflib.SequenceMatcher(None, [w.lower() for w, _, _ in a], [w.lower() for w, _, _ in b], autojunk=False).get_opcodes()):
@@ -123,7 +137,10 @@ def skaric(root, slug, reads, lines, back, W, LONG, write):
             u = place.get(n)
             if u is not None:
                 num, x, _, _, cut = U[u]; old = lines[ln].split("] ", 1)[1]
-                if num == v and not cut and not odd(x) and not [w for w in WORD.findall(x) if len(w) > 1 and not known(w)] and [w for w in WORD.findall(old) if len(w) > 1 and not (W.known(w) or count[w.lower()] > 2)] and .85 < len(x) / len(old) < 1.2: swap[ln] = merge(old, x); why["cleaner"] += 1
+                if num == v and not cut and not odd(x) and not [w for w in WORD.findall(x) if len(w) > 1 and not known(w)] and [w for w in WORD.findall(old) if len(w) > 1 and not (W.known(w) or count[w.lower()] > 2)] and .85 < len(x) / len(old) < 1.2: 
+                    y = merge(old, x)
+                    if odd(y) or lost(old, y): why["other words"] += 1
+                    else: swap[ln] = y; why["cleaner"] += 1
             p = n - 1 if n and V[n - 1][1:3] == (bk, c) else None; before = V[p][3] if p is not None else 0
             if v - before < 2: continue
             hi = u; lo = place.get(p) if p is not None else None
