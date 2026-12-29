@@ -30,7 +30,7 @@ def stream(t):
     t = re.sub(r"\n¶\n(?=[a-zčćžšđ])", " ", t); t = re.sub(r"\s*\n\s*", " ", t); t = re.sub(r"(^|[—¶.!?:;,] ?)[\]\[|1lJ!]{1,2} (?=[a-zčćžšđ])", r"\1 I ", t); return re.sub(r" +", " ", t)
 def numbered(t):
     """Škarić: two narrow columns of numbered verses, under them notes in long lines; every verse becomes "¶ @number words" """
-    out = []
+    out = []; last = 0
     for p in t.replace("\u00ad", "-").replace("¬", "-").split("\f"):
         ps = [[l.strip() for l in q.split("\n") if l.strip()] for q in re.split(r"\n\s*\n", p)]; k = 0
         for ls in ps:
@@ -38,8 +38,11 @@ def numbered(t):
             k += 1; size = sorted(len(l) for l in ls[:-1] or ls)[len(ls[:-1] or ls) // 2]; q = "\n".join(ls)
             if re.search(r"Poglavje|Knjig[ae]|Poslanica", q) and len(ls) < 3 and k < 4: continue
             if "|" in q or size > 52 or re.fullmatch(r"\W*\d{0,3}\W*|Slog .*", q): out.append("%"); continue                       # notes, columns read across: never crossed
-            for l in re.split(r"\n(?=\d{1,3}[.,] ?[A-ZČĆŽŠĐ„»(])", q):
-                m = re.match(r"(\d{1,3})[.,] ?(?=\S)", l); out.append(f"¶ @{m.group(1)} " + l[m.end():] if m else l)
+            for l in re.split(r"\n(?=[\dIlSOAZBGT&]{1,3}[.,] ?[A-ZČĆŽŠĐ„»(])", q):
+                m = re.match(r"([\dIlSOAZBGT&]{1,3})[.,] ?(?=[A-ZČĆŽŠĐ„»(])|(\d{1,3})[.,] ?(?=\S)", l); v = m and (m.group(1) or m.group(2))
+                if v and not v.isdigit(): v = v.translate(str.maketrans("IlSOAZBGT&", "1150428674")); v = str(last + 1) if last and (v == str(last + 1) or len(v) == len(str(last + 1)) and sum(x != y for x, y in zip(v, str(last + 1))) < 2) else "0"      # "A." is "4."
+                if m: last = int(v)
+                out.append(f"¶ @{v} " + l[m.end():] if m else l)
     t = "\n".join(out); t = re.sub(r"%(?:\n%)+", "%", t); t = re.sub(r"%\n(?=¶)", "", t)
     t = re.sub(rf"([{L}])- ?\n(?:%\n)?(?=(\w+))", lambda m: m.group(1) + ("-" if re.fullmatch(CLITIC, m.group(2)) else ""), t); t = re.sub(r"\s*\n\s*", " ", t)
     t = t.replace("čč", "če").replace("—", "-"); t = re.sub(rf"(?<=[{L}])-\.? (?=(?:{CLITIC})\b)|(?<=[{L}]) -(?=(?:{CLITIC})\b)", "-", t); return re.sub(r" +", " ", t)
@@ -99,7 +102,7 @@ def skaric(root, slug, reads, lines, back, W, LONG, write):
                 z = {x[:i] + b + x[i + len(a):] for i in range(1, len(x)) if x.startswith(a, i)}; z = [y for y in z if count[y] > 5 and (count[y] > 25 or a in ("d", "č", "0", "ii"))]
                 if len(z) == 1 and not W.known(x): return z[0].capitalize() if w[0].isupper() else z[0]
         return w
-    def tidy(t): t = re.sub(r" ?\b(?:[Il1]{1,3}\. )?(?:Knjiga|Poslanica|Evanjelje) [A-ZČĆŽŠĐ]\w+(?=[ .]|$)(?! \d)", "", t) if not t.startswith("Knjiga") else t; t = re.sub(r"^T (?=[a-zčćžšđ])", "I ", t); t = re.sub(rf"[{L}é0]+", slips, t); t = re.sub(r" ?Poglavje [IVXLC1l]+\.(?: ?\d{1,3}(?!\d))?", "", t); t = re.sub(r",(?=[a-zčćžšđ])", ", ", t); return re.sub(rf"[{L}]+(?:-[{L}]+)*", print_, t).strip()
+    def tidy(t): t = re.sub(r" ?\b(?:[Il1]{1,3}\. )?(?:Knjiga|Poslanica|Evanjelje) [A-ZČĆŽŠĐ]\w+(?=[ .]|$)(?! \d)", "", t) if not t.startswith("Knjiga") else t; t = re.sub(r"^T (?=[a-zčćžšđ])", "I ", t); t = re.sub(r"(?<=[a-zčćžšđ])-[.,] (?=[a-zčćžšđ])", "", t); t = re.sub(r" (?=[?!:;](?: |$))", "", t); t = re.sub(r"\b(o|O)teu\b", r"\1tcu", t); t = re.sub(rf"[{L}é0]+", slips, t); t = re.sub(r" ?Poglavje [IVXLC1l]+\.(?: ?\d{1,3}(?!\d))?", "", t); t = re.sub(r",(?=[a-zčćžšđ])", ", ", t); return re.sub(rf"[{L}]+(?:-[{L}]+)*", print_, t).strip()
     for rd in reads:
         B = numbered(open(f"{root}/hr/txt/{rd}.txt", encoding="utf8", errors="replace").read()); U = []; lb = []
         for m in re.finditer(r"¶ @(\d+) ([^¶]*)", B):                                                    # every numbered paragraph
