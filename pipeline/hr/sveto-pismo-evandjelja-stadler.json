@@ -103,7 +103,30 @@
   "Kršćani u Antiohiji.",
   "Isusa meću u grob.",
   "Pavao gragjanin",
-  "Iscjeljenje u subotu."
+  "Iscjeljenje u subotu.",
+  "Izgubljena ovca.",
+  "Mesija, sin Davidov.",
+  "Isus se javlja svojim učenicima.",
+  "Isus propovijeda u Nazaretu.",
+  "Kršćanska poniznost i podnošenje.",
+  "Isus u grobu.",
+  "Isus navješćuje Duha Svetoga.",
+  "Svjetska mržnja.",
+  "Prvi kršćani.",
+  "Simon čarovnik.",
+  "Pavao u Efesu.",
+  "Prva četiri apostola.",
+  "ren Prva četiri apostola.",
+  "Isus proklinje smokvu.",
+  "Isus svečano proglašuje svoje božansko poslanje.",
+  "Nova buna.",
+  "Poslanje prvih učenika.",
+  "Vrhovna pastirska vlast Petrova.",
+  "Riječ o sablazni.",
+  "Marija i Marta.",
+  "Nevjerni Toma.",
+  "Isus na praznik posvećenja hramskoga.",
+  "Isus tjera trgovce iz hrama."
  ],
  "fix": {
   "Matthew 1:5": [
@@ -1098,12 +1121,6 @@
    [
     "iscjejujte",
     "iscjeljujte"
-   ]
-  ],
-  "Luke 10:17": [
-   [
-    "tvoje. |:: I reče im: Ja vidjeh sotonu gdje spao s neba kao munja.",
-    "tvoje."
    ]
   ],
   "Luke 10:30": [
@@ -2529,102 +2546,1053 @@
     "njegovih? € A",
     "njegovih? A"
    ]
+  ],
+  "Matthew 11:27": [
+   [
+    "kozna",
+    "ko zna"
+   ]
+  ],
+  "Mark 2:26": [
+   [
+    "gla vara",
+    "glavara"
+   ]
+  ],
+  "Luke 11:50": [
+   [
+    "postai nja",
+    "postanja"
+   ]
+  ],
+  "Matthew 6:33": [
+   [
+    "a sve ovo u će vam se",
+    "a sve ovo će vam se"
+   ]
+  ],
+  "Matthew 13:40": [
+   [
+    "tako će a biti",
+    "tako će biti"
+   ]
+  ],
+  "Matthew 15:5": [
+   [
+    "kojije od mene",
+    "koji je od mene"
+   ]
+  ],
+  "Matthew 15:10": [
+   [
+    "Sluu šajte",
+    "Slušajte"
+   ]
+  ],
+  "Matthew 18:8": [
+   [
+    "lego li s dvije",
+    "nego li s dvije"
+   ]
+  ],
+  "Matthew 18:10": [
+   [
+    "koji jena",
+    "koji je na"
+   ]
+  ],
+  "Matthew 18:7": [
+   [
+    "Porebno",
+    "Potrebno"
+   ],
+   [
+    "sablazan. s >",
+    "sablazan."
+   ]
+  ],
+  "Matthew 18:6": [
+   [
+    "morzsku",
+    "morsku"
+   ]
+  ],
+  "Matthew 26:30": [
+   [
+    "Maa slinsku",
+    "Maslinsku"
+   ]
+  ],
+  "Matthew 27:9": [
+   [
+    "su nova Israelovih",
+    "sinova Israelovih"
+   ]
+  ],
+  "Mark 1:10": [
+   [
+    "gdje u silazi",
+    "gdje silazi"
+   ]
+  ],
+  "Mark 3:4": [
+   [
+    "A.oni",
+    "A oni"
+   ]
+  ],
+  "Mark 7:19": [
+   [
+    "izazna",
+    "izlazi na"
+   ]
+  ],
+  "Mark 12:30": [
+   [
+    "Qvo je prva zao povijest",
+    "Ovo je prva zapovijest"
+   ]
+  ],
+  "Luke 1:49": [
+   [
+    "je siso lan",
+    "je silan"
+   ]
+  ],
+  "Luke 8:23": [
+   [
+    "topljahu se, a i bijahu",
+    "topljahu se, i bijahu"
+   ]
+  ],
+  "Luke 14:33": [
+   [
+    "učesi nik",
+    "učenik"
+   ]
+  ],
+  "Luke 19:35": [
+   [
+    "Isuga",
+    "Isusa"
+   ]
+  ],
+  "Luke 22:17": [
+   [
+    "Uzi mite",
+    "Uzmite"
+   ]
+  ],
+  "Luke 22:57": [
+   [
+    "gase odreče",
+    "ga se odreče"
+   ]
+  ],
+  "Luke 23:56": [
+   [
+    "na: miru",
+    "na miru"
+   ]
+  ],
+  "John 1:37": [
+   [
+    "govoraše, si otidoše",
+    "govoraše, i otidoše"
+   ]
+  ],
+  "John 3:10": [
+   [
+    "učiti telj u",
+    "učitelj u"
+   ]
+  ],
+  "John 4:30": [
+   [
+    "k: njemu",
+    "k njemu"
+   ]
+  ],
+  "John 7:37": [
+   [
+    "Au pošljednji",
+    "A u pošljednji"
+   ]
+  ],
+  "John 10:10": [
+   [
+    "da imaju u život",
+    "da imaju život"
+   ]
+  ],
+  "John 15:18": [
+   [
+    "jena mene",
+    "je na mene"
+   ]
+  ],
+  "Acts 1:7": [
+   [
+    "svos joj",
+    "svojoj"
+   ]
+  ],
+  "Acts 1:9": [
+   [
+    "to sreče",
+    "to reče"
+   ]
+  ],
+  "Acts 5:15": [
+   [
+    "izio bavili",
+    "izbavili"
+   ]
+  ],
+  "Acts 8:9": [
+   [
+    "neto što",
+    "nešto"
+   ],
+   [
+    "gradu. Simon čarovnik. A bješe",
+    "gradu. A bješe"
+   ]
+  ],
+  "Acts 21:10": [
+   [
+    "imenu u Agab",
+    "imenu Agab"
+   ]
+  ],
+  "Acts 23:14": [
+   [
+    "ne ubijemo i Pavla",
+    "ne ubijemo Pavla"
+   ]
+  ],
+  "Acts 25:20": [
+   [
+    "Jerusalem, ii ondje",
+    "Jerusalem, i ondje"
+   ]
+  ],
+  "Matthew 13:57": [
+   [
+    "A lsusim reče",
+    "A Isus im reče"
+   ],
+   [
+    "A Isusim reče",
+    "A Isus im reče"
+   ]
+  ],
+  "Luke 14:4": [
+   [
+    "Aoni",
+    "A oni"
+   ]
+  ],
+  "Luke 8:48": [
+   [
+    "Aon joj",
+    "A on joj"
+   ]
+  ],
+  "Luke 7:47": [
+   [
+    "grijesimnogi,jerjeljubilamnogo",
+    "grijesi mnogi, jer je ljubila mnogo"
+   ],
+   [
+    "grijesimnogi, jerjeljubilamnogo",
+    "grijesi mnogi, jer je ljubila mnogo"
+   ]
+  ],
+  "Matthew 15:11": [
+   [
+    "laziizusta, to poganičovjeka",
+    "izlazi iz usta, to pogani čovjeka"
+   ],
+   [
+    "laziizusta",
+    "izlazi iz usta"
+   ]
+  ],
+  "Matthew 9:5": [
+   [
+    "ustaniihodi",
+    "ustani i hodi"
+   ]
+  ],
+  "Matthew 15:6": [
+   [
+    "svoje;iukidoste",
+    "svoje; i ukidoste"
+   ],
+   [
+    "iukidoste",
+    "i ukidoste"
+   ]
+  ],
+  "Matthew 24:7": [
+   [
+    "jibitćepomoriiglasdiipotresipomjestima",
+    "i bit će pomori i gladi i potresi po mjestima"
+   ]
+  ],
+  "Mark 5:20": [
+   [
+    "1 svi",
+    "i svi"
+   ]
+  ],
+  "Mark 7:35": [
+   [
+    "irazdriješi",
+    "i razdriješi"
+   ]
+  ],
+  "Mark 7:4": [
+   [
+    "dok se mne umiju",
+    "dok se ne umiju"
+   ]
+  ],
+  "John 15:13": [
+   [
+    "lijubavi",
+    "ljubavi"
+   ],
+   [
+    "za prijatelje u svoje",
+    "za prijatelje svoje"
+   ]
+  ],
+  "John 18:13": [
+   [
+    "gou dine",
+    "godine"
+   ]
+  ],
+  "Acts 3:17": [
+   [
+    "vai ši",
+    "vaši"
+   ]
+  ],
+  "Acts 4:15": [
+   [
+    "vijeća, is pa pitahu",
+    "vijeća, pa pitahu"
+   ]
+  ],
+  "Acts 7:33": [
+   [
+    "mjeu sto",
+    "mjesto"
+   ]
+  ],
+  "Acts 21:15": [
+   [
+    "pois gjosmo",
+    "pogjosmo"
+   ]
+  ],
+  "Acts 26:10": [
+   [
+    "svećeu ničkih;, i",
+    "svećeničkih; i"
+   ],
+   [
+    "ubijahiu",
+    "ubijahu"
+   ]
+  ],
+  "Acts 27:13": [
+   [
+    "što su. željeli",
+    "što su željeli"
+   ],
+   [
+    "duž u Krete",
+    "duž Krete"
+   ]
+  ],
+  "Acts 16:26": [
+   [
+    "svima I spadoše",
+    "svima spadoše"
+   ]
+  ],
+  "John 21:7": [
+   [
+    "bješe g6",
+    "bješe go"
+   ]
+  ],
+  "John 5:25": [
+   [
+    "Zaista, zaista. vam",
+    "Zaista, zaista vam"
+   ],
+   [
+    "čas i već i je nastao",
+    "čas i već je nastao"
+   ],
+   [
+    "Božjega; — i koji",
+    "Božjega; i koji"
+   ]
+  ],
+  "John 3:11": [
+   [
+    "sv jedočimo",
+    "svjedočimo"
+   ]
+  ],
+  "John 11:33": [
+   [
+    "niom",
+    "njom"
+   ]
+  ],
+  "John 12:35": [
+   [
+    "i ko. hodi",
+    "i ko hodi"
+   ]
+  ],
+  "John 19:36": [
+   [
+    "na sz njemu",
+    "na njemu"
+   ]
+  ],
+  "John 4:29": [
+   [
+    "Krist? ' S",
+    "Krist?"
+   ],
+   [
+    "Krist? S",
+    "Krist?"
+   ]
+  ],
+  "John 4:15": [
+   [
+    "te “vode",
+    "te vode"
+   ],
+   [
+    "ovanovaniju riječ Božia i milost nebeska. mo da",
+    "ovamo da"
+   ]
+  ],
+  "John 4:9": [
+   [
+    "jer.se",
+    "jer se"
+   ]
+  ],
+  "John 14:21": [
+   [
+    " R. az Svijet, to će reći ljudi svietskoga duha, koji se ne brinu za drugo nego za korist svoju materijalnu.",
+    ""
+   ],
+   [
+    " R. Svijet, to će reći ljudi svietskoga duha, koji se ne brinu za drugo nego za korist svoju materijalnu.",
+    ""
+   ]
+  ],
+  "Luke 22:35": [
+   [
+    "I reče im: — Kad",
+    "I reče im: Kad"
+   ]
+  ],
+  "Matthew 26:65": [
+   [
+    "hajine",
+    "haljine"
+   ]
+  ],
+  "Matthew 22:12": [
+   [
+    "A & on",
+    "A on"
+   ]
+  ],
+  "Luke 9:41": [
+   [
+    "O rode ne- vjerni",
+    "O rode nevjerni"
+   ],
+   [
+    "dokle ću. biti",
+    "dokle ću biti"
+   ],
+   [
+    "ne- - vjerni",
+    "nevjerni"
+   ]
+  ],
+  "Luke 9:40": [
+   [
+    "mogoše. ' a",
+    "mogoše."
+   ],
+   [
+    "ne mogoše. a",
+    "ne mogoše."
+   ]
+  ],
+  "Luke 24:12": [
+   [
+    "gdje: leži, i'ode",
+    "gdje leži, i ode"
+   ],
+   [
+    "gdje: leži, iode",
+    "gdje leži, i ode"
+   ]
+  ],
+  "Acts 25:10": [
+   [
+    "ovdje treba. da",
+    "ovdje treba da"
+   ],
+   [
+    "suđi: Židovima",
+    "sudi; Židovima"
+   ]
+  ],
+  "Acts 25:19": [
+   [
+    "vjeri:i io nekakom",
+    "vjeri i o nekakom"
+   ],
+   [
+    "vjeri: i io nekakom",
+    "vjeri i o nekakom"
+   ]
+  ],
+  "Matthew 4:17": [
+   [
+    "nebesko. ren",
+    "nebesko."
+   ]
+  ],
+  "Matthew 9:6": [
+   [
+    "grijehe; — tada",
+    "grijehe; tada"
+   ]
+  ],
+  "Matthew 26:50": [
+   [
+    "došao?: Tada",
+    "došao? Tada"
+   ]
+  ],
+  "Mark 7:33": [
+   [
+    "nje- gova",
+    "njegova"
+   ]
+  ],
+  "Luke 9:44": [
+   [
+    "Božjoj. A A dok",
+    "Božjoj. A dok"
+   ],
+   [
+    "reba",
+    "treba"
+   ],
+   [
+    "ćinjaše",
+    "činjaše"
+   ]
+  ],
+  "John 1:50": [
+   [
+    "ovoga.; sI",
+    "ovoga."
+   ]
+  ],
+  "John 2:7": [
+   [
+    "vode! I-napuniše",
+    "vode! I napuniše"
+   ]
+  ],
+  "John 4:12": [
+   [
+    "mašega",
+    "našega"
+   ]
+  ],
+  "John 11:31": [
+   [
+    "ondje: Zk",
+    "ondje."
+   ]
+  ],
+  "John 21:12": [
+   [
+    "objedujte!. I",
+    "objedujte! I"
+   ],
+   [
+    "ko siti",
+    "ko si ti"
+   ]
+  ],
+  "John 21:14": [
+   [
+    "mrtvih. GO se kaže u Grčkom jeziku i onda,",
+    "mrtvih."
+   ]
+  ],
+  "Acts 11:5": [
+   [
+    "spušta se s s neba",
+    "spušta se s neba"
+   ]
+  ],
+  "Acts 17:31": [
+   [
+    "mrtvih. bas",
+    "mrtvih."
+   ]
+  ],
+  "Acts 22:21": [
+   [
+    "neznabošce. Nova buna. — Pavao gragjanin Rimski.",
+    "neznabošce."
+   ]
+  ],
+  "Acts 23:21": [
+   [
+    "ni “piti",
+    "ni piti"
+   ]
+  ],
+  "Acts 25:17": [
+   [
+    "sudijnsku",
+    "sudijsku"
+   ],
+   [
+    "zapoviledih",
+    "zapovjedih"
+   ]
+  ],
+  "Acts 28:12": [
+   [
+    "ad dogjosmo",
+    "Kad dogjosmo"
+   ]
+  ],
+  "Matthew 10:30": [
+   [
+    "je ai kosa",
+    "je i kosa"
+   ]
+  ],
+  "Matthew 17:4": [
+   [
+    "i ji jednu",
+    "i Iliji jednu"
+   ]
+  ],
+  "Matthew 24:5": [
+   [
+    "ći mnoge",
+    "i mnoge"
+   ]
+  ],
+  "Matthew 27:21": [
+   [
+    "t če im",
+    "reče im"
+   ],
+   [
+    "T če im",
+    "reče im"
+   ]
+  ],
+  "Mark 7:2": [
+   [
+    "l vidjevši",
+    "I vidjevši"
+   ],
+   [
+    "L vidjevši",
+    "I vidjevši"
+   ]
+  ],
+  "Mark 10:48": [
+   [
+    "A om",
+    "A on"
+   ]
+  ],
+  "Luke 1:43": [
+   [
+    "mo jega",
+    "mojega"
+   ]
+  ],
+  "Luke 8:15": [
+   [
+    "rod ie donose",
+    "rod donose"
+   ]
+  ],
+  "Luke 11:9": [
+   [
+    "kucajte ai otvorit",
+    "kucajte, i otvorit"
+   ]
+  ],
+  "Luke 14:7": [
+   [
+    "Ai zvanicima",
+    "A i zvanicima"
+   ]
+  ],
+  "Luke 18:9": [
+   [
+    "Ai nekima",
+    "A i nekima"
+   ]
+  ],
+  "Luke 14:21": [
+   [
+    "domaćin i: reče",
+    "domaćin i reče"
+   ]
+  ],
+  "Luke 22:7": [
+   [
+    "t A dogje",
+    "A dogje"
+   ],
+   [
+    "T A dogje",
+    "A dogje"
+   ]
+  ],
+  "Luke 24:39": [
+   [
+    "tijela i: kostiju",
+    "tijela i kostiju"
+   ]
+  ],
+  "John 1:38": [
+   [
+    "r A oni",
+    "A oni"
+   ]
+  ],
+  "John 1:39": [
+   [
+    "! x I",
+    "! I"
+   ]
+  ],
+  "John 8:37": [
+   [
+    "Abrahamov i;",
+    "Abrahamovi;"
+   ]
+  ],
+  "John 8:48": [
+   [
+    "oi da imaš",
+    "i da imaš"
+   ]
+  ],
+  "John 10:22": [
+   [
+    "u. Jerusalemu",
+    "u Jerusalemu"
+   ]
+  ],
+  "John 12:46": [
+   [
+    "u: mene",
+    "u mene"
+   ]
+  ],
+  "John 14:23": [
+   [
+    "ai u njega",
+    "i u njega"
+   ]
+  ],
+  "John 16:8": [
+   [
+    "oi za sud",
+    "i za sud"
+   ]
+  ],
+  "John 18:21": [
+   [
+    "go vorio",
+    "govorio"
+   ]
+  ],
+  "Acts 2:13": [
+   [
+    "se o govorahu",
+    "se govorahu"
+   ]
+  ],
+  "Acts 8:20": [
+   [
+    "novi ce",
+    "novce"
+   ]
+  ],
+  "Acts 9:18": [
+   [
+    "krsti ge",
+    "krsti se"
+   ]
+  ],
+  "Acts 22:10": [
+   [
+    "u: Damask",
+    "u Damask"
+   ]
+  ],
+  "Acts 25:9": [
+   [
+    "Pavlu ii reče",
+    "Pavlu i reče"
+   ]
+  ],
+  "Luke 24:47": [
+   [
+    "grijesveto evangielie po Luki gl. 24. ha",
+    "grijeha"
+   ]
+  ],
+  "Luke 22:58": [
+   [
+    "njih. R. Vidi Mat. 27, 62. Bilieška, str. 145. 1. Bilješka, str. 146. A Petar",
+    "njih. A Petar"
+   ]
+  ],
+  "John 5:36": [
+   [
+    "Ivat4 nova",
+    "Ivanova"
+   ]
+  ],
+  "John 4:17": [
+   [
+    "muža. kako se u običnom životu uzima. Reče",
+    "muža. Reče"
+   ]
+  ],
+  "Luke 20:17": [
+   [
+    "A on. pogledavši",
+    "A on pogledavši"
+   ],
+   [
+    "koji R12 Priča o kamenu, koia se više puta spominie u novom zavietu, uzeta ie iz ps. 117., te se divno primienjuie na Isusa, koga neprijatelji egovi kroz sva stolieća odbacuju, a on je ipak vazda temeli koliko vieri toliko i prosvjeti. I odbaciše",
+    "koji odbaciše"
+   ]
+  ],
+  "Luke 21:12": [
+   [
+    "će ma vas",
+    "će na vas"
+   ],
+   [
+    "zbornisveto evangjelje po Luki gl. 21. ce i u",
+    "zbornice i u"
+   ]
+  ],
+  "Acts 13:30": [
+   [
+    "iz omrtvih",
+    "iz mrtvih"
+   ]
+  ],
+  "Acts 20:11": [
+   [
+    "Da lomimo hljeb, to će reći da pribivamo nekrvnoj žrtvi i da se pričestimo. Onda",
+    "Onda"
+   ]
+  ],
+  "Luke 12:36": [
+   [
+    "ivi kao ljudi",
+    "i vi kao ljudi"
+   ]
+  ],
+  "Matthew 13:58": [
+   [
+    "Ine učini",
+    "I ne učini"
+   ]
+  ],
+  "Matthew 17:10": [
+   [
+    "zapitaše",
+    "I zapitaše"
+   ]
+  ],
+  "Mark 5:10": [
+   [
+    "moljaše",
+    "I moljaše"
+   ],
+   [
+    "goni liz one",
+    "goni iz one"
+   ]
+  ],
+  "Mark 11:12": [
+   [
+    "sjutradan",
+    "I sjutradan"
+   ]
+  ],
+  "Mark 11:11": [
+   [
+    "Beaniju",
+    "Betaniju"
+   ]
+  ],
+  "Mark 14:70": [
+   [
+    "on se opet",
+    "A on se opet"
+   ]
+  ],
+  "Luke 9:62": [
+   [
+    "Alsusmureče",
+    "A Isus mu reče"
+   ]
+  ],
+  "John 3:6": [
+   [
+    "što je rogjeno od tijela, tijelo ije:",
+    "Što je rogjeno od tijela, tijelo je;"
+   ]
+  ],
+  "John 11:35": [
+   [
+    "proplaka",
+    "I proplaka"
+   ]
+  ],
+  "Acts 14:17": [
+   [
+    "oTovo",
+    "I ovo"
+   ]
+  ],
+  "Acts 23:18": [
+   [
+    "uzei",
+    "uze i"
+   ]
+  ],
+  "John 8:9": [
+   [
+    "drugim :. počevši",
+    "drugim počevši"
+   ]
+  ],
+  "John 10:41": [
+   [
+    "čuda; — ali",
+    "čuda; ali"
+   ]
+  ],
+  "John 20:26": [
+   [
+    "Do. gje",
+    "Dogje"
+   ]
+  ],
+  "Mark 1:7": [
+   [
+    "govoreći: — Ide",
+    "govoreći: Ide"
+   ]
+  ],
+  "Luke 23:55": [
+   [
+    "njegovo. 23,",
+    "njegovo."
+   ]
+  ],
+  "Luke 24:23": [
+   [
+    "živ. Sveto evangielie po Luki gi.",
+    "živ."
+   ]
+  ],
+  "Acts 12:7": [
+   [
+    "Pristupi, i",
+    "pristupi, i"
+   ],
+   [
+    "mu. verige",
+    "mu verige"
+   ]
+  ],
+  "Acts 28:30": [
+   [
+    "dolažahu, — aiu",
+    "dolažahu,"
+   ]
   ]
  },
  "strict": true,
  "leave": [
-  "Matthew 2:16",
-  "Matthew 2:17",
-  "Matthew 2:18",
-  "Matthew 12:7",
-  "Matthew 15:12",
-  "Matthew 15:13",
-  "Matthew 20:15",
-  "Matthew 20:16",
   "Matthew 21:38",
   "Matthew 21:39",
-  "Matthew 22:24",
-  "Matthew 22:25",
-  "Matthew 22:26",
-  "Matthew 22:27",
-  "Matthew 22:28",
-  "Mark 5:20",
-  "Mark 5:21",
-  "Mark 5:22",
-  "Mark 5:23",
-  "Mark 5:24",
   "Mark 6:56",
-  "Mark 10:49",
-  "Mark 10:50",
-  "Mark 10:51",
-  "Mark 15:2",
-  "Mark 15:3",
-  "Luke 8:4",
-  "Luke 8:5",
-  "Luke 8:6",
   "Luke 8:7",
   "Luke 8:8",
-  "Luke 8:48",
-  "Luke 8:49",
-  "Luke 8:50",
-  "Luke 8:51",
-  "Luke 9:12",
-  "Luke 9:13",
-  "Luke 9:14",
   "Luke 9:30",
   "Luke 10:3",
-  "Luke 10:19",
   "Luke 12:49",
-  "Luke 19:35",
-  "Luke 20:21",
-  "Luke 20:22",
-  "Luke 20:23",
-  "Luke 20:24",
-  "John 3:6",
-  "John 3:7",
-  "John 3:12",
-  "John 3:13",
-  "John 4:28",
-  "John 4:29",
-  "John 4:30",
-  "John 4:31",
-  "John 4:32",
-  "John 4:33",
-  "John 6:7",
-  "John 6:8",
-  "John 7:20",
-  "John 11:28",
-  "John 11:29",
-  "John 11:30",
-  "John 11:31",
-  "John 14:21",
-  "Acts 4:8",
-  "Acts 8:7",
-  "Acts 8:8",
-  "Acts 9:7",
-  "Acts 9:21",
-  "Acts 9:22",
   "Acts 11:21",
-  "Acts 13:30",
   "Acts 13:31",
-  "Acts 21:38",
-  "Acts 21:39",
-  "Acts 25:9",
-  "Acts 25:10",
-  "Acts 25:11",
-  "Acts 25:12",
-  "Acts 25:13",
-  "Acts 25:14",
-  "Acts 25:15",
-  "Acts 25:16",
-  "Acts 25:17",
-  "Acts 25:18",
-  "Acts 25:19",
-  "Acts 25:20",
-  "Acts 25:21",
-  "Acts 25:22",
-  "Acts 26:16",
-  "Acts 26:17"
+  "Luke 5:29",
+  "Matthew 11:9",
+  "Matthew 20:26",
+  "Mark 5:16",
+  "Mark 5:18",
+  "Luke 9:27",
+  "Luke 9:28",
+  "Luke 10:41",
+  "John 8:40",
+  "Acts 15:20",
+  "Acts 14:8",
+  "Luke 21:12",
+  "Matthew 1:20",
+  "Luke 9:57",
+  "Luke 9:59",
+  "Luke 9:61",
+  "John 3:22",
+  "John 10:40",
+  "John 20:27",
+  "Acts 12:8",
+  "Luke 4:35"
  ],
  "names": [
   "črknje",
@@ -2727,9 +3695,29 @@
   "kradljivac",
   "natpisan",
   "ćušati",
+  "štagod",
+  "otvorati",
+  "učih",
+  "očišćanja",
+  "Rami",
+  "tačka",
   "Nahumova",
   "Obedova",
   "slijepcu",
+  "šljepote",
+  "razglašivahu",
+  "Simonovi",
+  "zapitavahu",
+  "Samarjanke",
+  "Samarjanima",
+  "Samarjanka",
+  "Jupitrom",
+  "Merkurijem",
+  "pomjestiše",
+  "nekakom",
+  "Sirakusu",
+  "mio",
+  "Ikonije",
   "stigjaše",
   "siromašicu",
   "noćivaše",
@@ -2756,7 +3744,9 @@
   "komađahu",
   "roglja",
   "navjećujem",
-  "nerotkinjama"
+  "nerotkinjama",
+  "stajete",
+  "sudijsku"
  ],
  "parted": {
   "gaibaci": "ga i baci",
@@ -2849,5 +3839,458 @@
   "Isakovi": "Isakov i",
   "duhnečisti": "duh nečisti",
   "uzetćemuseiono": "uzet će mu se i ono"
+ },
+ "starts": {
+  "Matthew 2:16": "Tada Herod, kad vidje",
+  "Matthew 2:17": "Tada se zbi, što je kazao Jeremija",
+  "Matthew 4:7": "Reče mu Isus: Ali je",
+  "Matthew 4:8": "Opet ga uze",
+  "Matthew 4:16": "narod, koji sjedi",
+  "Matthew 4:17": "Otada poče",
+  "Matthew 6:33": "Ištite dakle najprije",
+  "Matthew 9:2": "I gle, donesoše",
+  "Matthew 9:3": "I gle, neki",
+  "Matthew 9:4": "I videći Isus",
+  "Matthew 9:5": "Šta je lakše",
+  "Matthew 9:6": "Ali da znate",
+  "Matthew 9:7": "I ustade i otide",
+  "Matthew 12:7": "Kad biste pak",
+  "Matthew 12:10": "I gle, tu",
+  "Matthew 12:11": "A on im reče: Koji",
+  "Matthew 13:26": "A kad uzraste",
+  "Matthew 13:40": "Kao što se dakle",
+  "Matthew 13:57": "I sablažnjavahu",
+  "Matthew 15:5": "A vi kažete",
+  "Matthew 15:6": "i ne poštuje oca svojega",
+  "Matthew 15:10": "I dozvavši k",
+  "Matthew 15:11": "Ne pogani",
+  "Matthew 15:12": "Tada pristupivši",
+  "Matthew 15:13": "A on odgovarajući reče: Svaki",
+  "Matthew 16:14": "A oni rekoše: Jedni",
+  "Matthew 16:15": "Reče im Isus: A vi",
+  "Matthew 17:5": "Dok on još",
+  "Matthew 17:6": "I čuvši učenici",
+  "Matthew 17:7": "I pristupivši Isus",
+  "Matthew 17:8": "A oni podignuvši",
+  "Matthew 17:9": "I silazeći",
+  "Matthew 17:23": "A kad dogjoše u Kafarnaum",
+  "Matthew 18:6": "A koji sablazni",
+  "Matthew 18:7": "Teško svijetu",
+  "Matthew 18:8": "Ako li te ruka",
+  "Matthew 18:9": "I ako te oko",
+  "Matthew 18:10": "Gledajte, da ne prezrete",
+  "Matthew 18:11": "Sin čovječji dogje",
+  "Matthew 20:15": "Ili zar ja",
+  "Matthew 20:16": "Tako će biti",
+  "Matthew 21:3": "I ako vam ko",
+  "Matthew 21:4": "A sve ovo bi",
+  "Matthew 21:44": "I ko padne",
+  "Matthew 21:45": "I čuvši glavari",
+  "Matthew 22:11": "Ušavši pak kralj",
+  "Matthew 22:12": "I reče mu: Prijatelju",
+  "Matthew 22:13": "Tada reče kralj slugama",
+  "Matthew 22:14": "jer su mnogi zvani",
+  "Matthew 22:15": "Tada otidoše fariseji",
+  "Matthew 22:24": "govoreći: Učitelju! Mojsije",
+  "Matthew 22:25": "A u nas bješe",
+  "Matthew 22:26": "Tako drugi",
+  "Matthew 22:27": "A poslije svih",
+  "Matthew 22:28": "O uskrsnuću dakle",
+  "Matthew 24:7": "Tada će ustati narod",
+  "Matthew 24:8": "A to je sve početak",
+  "Matthew 24:15": "Kad dakle ugledate",
+  "Matthew 24:16": "tada koji budu",
+  "Matthew 25:1": "Tada će biti kraljevstvo",
+  "Matthew 25:2": "A pet od njih",
+  "Matthew 26:30": "I otpjevavši",
+  "Matthew 26:50": "A Isus mu reče: Prijatelju",
+  "Matthew 26:62": "I ustavši poglavar",
+  "Matthew 26:63": "A Isus mučaše",
+  "Matthew 26:64": "Reče mu Isus: Ti kaza",
+  "Matthew 26:65": "Tada poglavar svećenički razdrije",
+  "Matthew 26:66": "Šta mislite?",
+  "Matthew 26:67": "Tada mu pljuvahu",
+  "Matthew 26:68": "govoreći: Proreci nam",
+  "Matthew 26:69": "A Petar sjegjaše",
+  "Matthew 26:70": "A on se odreče pred",
+  "Matthew 26:71": "A kad izide k vratima",
+  "Matthew 26:72": "I opet se odreče",
+  "Matthew 26:73": "I malo po tom",
+  "Matthew 26:74": "Tada se poče kleti",
+  "Matthew 27:9": "Tada se izvrši",
+  "Matthew 27:21": "A upravitelj odgovarajući",
+  "Matthew 27:22": "Reče im Pilat: A šta",
+  "Matthew 27:23": "Reče im upravitelj: A kakvo",
+  "Matthew 27:34": "dadoše mu da pije",
+  "Matthew 27:35": "A kad ga razapeše",
+  "Matthew 27:36": "I sjedeći čuvahu",
+  "Matthew 27:37": "I metnuše mu više",
+  "Matthew 27:60": "i metnu ga u grob",
+  "Mark 1:10": "I odmah izlazeći",
+  "Mark 3:1": "ugje opet u zbornicu",
+  "Mark 3:2": "I motrahu",
+  "Mark 3:3": "I reče čovjeku s rukom",
+  "Mark 3:4": "I reče im: Valja li",
+  "Mark 3:5": "I pogledavši unaokolo",
+  "Mark 5:9": "I upita ga: Kako",
+  "Mark 5:20": "Iotide i poče",
+  "Mark 5:21": "I kad prijegje Isus",
+  "Mark 5:22": "I dogje jedan",
+  "Mark 5:23": "I moljaše ga mnogo",
+  "Mark 5:24": "I pogje s njim, i za",
+  "Mark 5:38": "I dogjoše u kuću",
+  "Mark 5:42": "I odmah usta djevojka",
+  "Mark 6:24": "A ona izišavši",
+  "Mark 6:25": "I odmah ušavši brzo",
+  "Mark 6:26": "I zabrinu se kralj",
+  "Mark 7:4": "i kad dogju s trga",
+  "Mark 7:18": "I reče im: Tako, zar",
+  "Mark 7:19": "jer mu ne ulazi",
+  "Mark 7:20": "A reče, da ono",
+  "Mark 7:33": "I uzevši ga iz naroda",
+  "Mark 7:34": "I pogledavši na nebo",
+  "Mark 7:35": "I odmah mu se otvoriše",
+  "Mark 7:36": "I zaprijeti im",
+  "Mark 10:49": "I stavši Isus",
+  "Mark 10:50": "A on zbacivši",
+  "Mark 10:51": "I odgovarajući Isus reče mu: Šta",
+  "Mark 11:7": "I dovedoše magare",
+  "Mark 11:11": "I ugje u Jerusalem",
+  "Mark 12:30": "I ljubi Gospoda",
+  "Mark 12:33": "i ljubiti ga svim",
+  "Mark 12:34": "A Isus vidjevši, kako",
+  "Mark 14:69": "I opet kad ga",
+  "Mark 14:71": "A on se poče kleti",
+  "Mark 15:2": "I upita ga Pilat: Jesi",
+  "Mark 15:3": "I tužahu ga glavari",
+  "Mark 15:15": "Pilat pak želeći",
+  "Mark 16:7": "Nego idite, kažite",
+  "Mark 16:8": "A one izišavši pobjegoše",
+  "Mark 16:9": "A Isus uskrsnuvši rano",
+  "Luke 1:49": "što mi učini velike",
+  "Luke 1:61": "I rekoše joj: Nikoga",
+  "Luke 1:62": "I namigivahu",
+  "Luke 1:63": "I zaiskavši daščicu",
+  "Luke 4:13": "I kad gjavao svrši",
+  "Luke 4:14": "I vrati se Isus",
+  "Luke 4:15": "I on učaše",
+  "Luke 4:16": "I dogje u Nazaret",
+  "Luke 5:10": "a tako i u Jakoba",
+  "Luke 5:11": "I izvukavši lagje",
+  "Luke 6:43": "Nema drveta dobra",
+  "Luke 7:34": "Dogje Sin čovječji",
+  "Luke 7:45": "Cjelova mi nijesi",
+  "Luke 7:46": "Uljem nijesi",
+  "Luke 7:47": "Zato ti kažem: Opraštaju",
+  "Luke 7:48": "A njoj reče",
+  "Luke 7:49": "I stadoše u sebi",
+  "Luke 7:50": "A ženi reče: Vjera",
+  "Luke 8:4": "A kad se naroda",
+  "Luke 8:5": "Izigje sijač",
+  "Luke 8:6": "A drugo pade na kamen",
+  "Luke 8:23": "A dok igjahu",
+  "Luke 8:24": "I pristupivši probudiše",
+  "Luke 8:48": "Aon joj reče: Kćeri",
+  "Luke 8:49": "Dok on još govoraše",
+  "Luke 8:50": "A Isus čuvši to",
+  "Luke 8:51": "A kad dogje u kuću, ne dade",
+  "Luke 9:11": "A razumjevši to narod",
+  "Luke 9:12": "A dan stade",
+  "Luke 9:13": "A on im reče: Podajte",
+  "Luke 9:14": "A bijaše ljudi oko",
+  "Luke 9:40": "I moljah učenike",
+  "Luke 9:41": "A odgovarajući Isus",
+  "Luke 9:42": "I kad igjaše",
+  "Luke 9:43": "A Isus zaprijeti",
+  "Luke 9:44": "I svi se divljahu",
+  "Luke 9:45": "A oni ne razumješe",
+  "Luke 9:46": "A ugje misao",
+  "Luke 9:47": "A Isus videći pomisli",
+  "Luke 9:48": "i reče im: Koji primi",
+  "Luke 9:56": "Sin čovječji nije došao",
+  "Luke 9:58": "Reče mu Isus: Lisice",
+  "Luke 9:60": "A Isus mu reče: Pusti",
+  "Luke 14:3": "I odgovarajući Isus reče zakonicima",
+  "Luke 14:4": "Aoni šutješe",
+  "Luke 14:33": "Tako dakle svaki",
+  "Luke 19:30": "govoreći: Idite u selo",
+  "Luke 19:35": "I bacivši",
+  "Luke 20:21": "I upitaše ga govoreći: Učitelju, znamo",
+  "Luke 20:22": "smijemo li cesaru",
+  "Luke 20:23": "A on vidjevši njihovo",
+  "Luke 20:24": "Pokažite mi dinar",
+  "Luke 20:40": "I već ne smijahu",
+  "Luke 20:41": "A on im reče: Kako govore",
+  "Luke 20:42": "A sam David",
+  "Luke 22:1": "Približavaše se pak",
+  "Luke 22:17": "I uzevši čašu",
+  "Luke 22:26": "A vi nemojte tako",
+  "Luke 22:27": "jer koji je veći",
+  "Luke 22:28": "A vi ste oni",
+  "Luke 22:29": "I ja odregjujem",
+  "Luke 22:30": "da jedete i pijete",
+  "Luke 22:31": "Reče pak Gospod: Simone",
+  "Luke 22:32": "a ja se molih",
+  "Luke 22:33": "A on mu reče: Gospode, s tobom",
+  "Luke 22:34": "A on reče: Kažem ti, Petre",
+  "Luke 22:35": "I reče im: — Kad",
+  "Luke 22:36": "A oni rekoše: Ništa",
+  "Luke 22:37": "jer vam kažem, još ovo",
+  "Luke 22:57": "A on gase odreče",
+  "Luke 22:58": "I malo zatim",
+  "Luke 22:70": "Svi pak rekoše",
+  "Luke 22:71": "A oni rekoše: Što još",
+  "Luke 23:43": "I reče mu Isus: Zaista",
+  "Luke 23:44": "A bijaše oko šeste",
+  "Luke 23:45": "I pomrča sunce",
+  "Luke 23:46": "I povikavši Isus",
+  "Luke 23:47": "A kad vidje satnik",
+  "Luke 23:48": "I sav narod, koji se",
+  "Luke 23:49": "A svi znanci",
+  "Luke 23:54": "I bješe dan od priprave",
+  "Luke 23:55": "A žene, koje bijahu",
+  "Luke 23:56": "I vrativši se pripraviše",
+  "Luke 24:12": "A Petar ustavši",
+  "Luke 24:13": "I gle, dvojica",
+  "Luke 24:14": "I oni govorahu",
+  "Luke 24:15": "I kad se oni razgovarahu",
+  "Luke 24:16": "A oči im se",
+  "Luke 24:17": "I reče im: Kakvi",
+  "Luke 24:18": "I jedan po imenu Kleofa",
+  "Luke 24:19": "I reče im: Šta?",
+  "Luke 24:20": "i kako ga predaše",
+  "Luke 24:21": "A mi se nadasmo",
+  "Luke 24:22": "A uplašiše nas",
+  "Luke 24:23": "i ne našavši tijela",
+  "Luke 24:36": "A dok oni ovo govorahu",
+  "Luke 24:37": "A oni ustrašeni",
+  "John 1:20": "I on prizna",
+  "John 1:21": "I zapitaše ga: Što dakle",
+  "John 1:30": "Ovo je onaj, za koga",
+  "John 1:37": "I čuše ga oba",
+  "John 1:50": "Odgovori Isus i reče mu: Što ti kazah",
+  "John 1:51": "I reče mu: Zaista, zaista vam kažem: Vidjet",
+  "John 2:7": "Reče im Isus: Napunite",
+  "John 2:8": "I reče im Isus: Zahvatite",
+  "John 3:5": "Odgovori Isus: Zaista, zaista ti kažem: Ako se ko",
+  "John 3:7": "Ne čudi se",
+  "John 3:10": "Odgovori Isus i reče mu: Ti si",
+  "John 3:11": "Zaista, zaista ti kažem: Što",
+  "John 3:12": "Kad vam kazah",
+  "John 3:13": "I niko ne uzlazi",
+  "John 3:21": "a ko čini istinu",
+  "John 4:3": "ostavi Judeju",
+  "John 4:7": "I dogje žena",
+  "John 4:8": "(jer učenici",
+  "John 4:9": "I reče mu žena",
+  "John 4:10": "Odgovori Isus i reče joj: Da ti",
+  "John 4:11": "Reče mu žena: Gospode! ni",
+  "John 4:12": "Eda li si ti veći",
+  "John 4:13": "Odgovori Isus i reče joj: Svaki",
+  "John 4:14": "Nego voda",
+  "John 4:15": "Reče mu žena: Gospode! daj",
+  "John 4:16": "Reče joj Isus: Idi",
+  "John 4:28": "A žena ostavi",
+  "John 4:29": "Hodite, da vidite",
+  "John 4:30": "Izigjoše dakle",
+  "John 4:31": "Megjutim ga",
+  "John 4:32": "Aonim reče",
+  "John 4:33": "Tada govorahu učenici",
+  "John 5:7": "Odgovori mu bolesni",
+  "John 5:8": "Reče mu Isus: Ustani",
+  "John 5:25": "Zaista, zaista. vam kažem: Ide",
+  "John 5:26": "jer kao što Otac ima",
+  "John 6:7": "Odgovori mu Filip",
+  "John 6:8": "Reče mu jedan",
+  "John 6:55": "Ko jede tijelo moje i pije krv moju, ima",
+  "John 6:56": "jer tijelo moje doista",
+  "John 7:20": "Odgovori narod i reče",
+  "John 7:36": "Šta znači ova riječ",
+  "John 7:37": "Au pošljednji",
+  "John 8:7": "A kad ga jednako",
+  "John 8:8": "I opet se sagnuvši",
+  "John 8:9": "A čuvši to",
+  "John 8:10": "A ispravivši se",
+  "John 9:15": "Tada ga opet pitahu",
+  "John 9:16": "Onda govorahu neki",
+  "John 10:10": "Kradljivac ne dolazi",
+  "John 10:36": "Kojega Otac posveti",
+  "John 10:37": "Ako ne tvorim",
+  "John 10:38": "Ako li tvorim",
+  "John 10:39": "Tada gledahu da",
+  "John 10:41": "I mnogi dogjoše",
+  "John 11:3": "Onda poslaše sestre",
+  "John 11:4": "A čuvši Isus",
+  "John 11:5": "Isus ljubljaše Martu",
+  "John 11:6": "Kad dakle ču",
+  "John 11:7": "A po tom reče učenicima",
+  "John 11:8": "Učenici mu rekoše",
+  "John 11:28": "I ovo rekavši otide",
+  "John 11:29": "A ona, kako ču",
+  "John 11:30": "jer Isus još ne",
+  "John 11:31": "A Židovi, koji bijahu",
+  "John 11:32": "A Marija, kako dogje",
+  "John 11:33": "Onda Isus kad",
+  "John 11:36": "Onda Židovi govorahu",
+  "John 11:37": "A neki od njih rekoše: Nije",
+  "John 12:34": "Odgovori mu narod",
+  "John 12:35": "Tada im reče Isus: Još",
+  "John 12:36": "Dok imate svjetlost, vjerujte",
+  "John 13:9": "Reče mu Simon Petar: Gospode! ne samo",
+  "John 13:10": "Reče mu Isus: Ko je opran",
+  "John 14:21": "Ko ima zapovijesti",
+  "John 15:13": "Od ove",
+  "John 15:17": "Ovo vam zapovijedam",
+  "John 15:18": "Ako svijet na vas",
+  "John 18:13": "I odvedoše ga najprije",
+  "John 19:30": "A kad primi Isus",
+  "John 19:31": "A budući da bješe priprava",
+  "John 19:36": "jer se ovo dogodi",
+  "John 19:37": "I opet drugo pismo",
+  "John 19:38": "A po tom Josip",
+  "John 20:25": "Rekoše mu dakle",
+  "John 20:26": "I poslije osam",
+  "John 21:5": "A Isus im reče: Djeco",
+  "John 21:6": "Reče im: Bacite",
+  "John 21:7": "Tada učenik onaj",
+  "John 21:8": "A drugi učenici",
+  "John 21:9": "A kad sigjoše",
+  "John 21:10": "Isus im reče: Donesite",
+  "John 21:11": "Simon Petar otide",
+  "John 21:12": "Isus im reče: Hodite",
+  "John 21:13": "I dogje Isus i uze",
+  "John 21:14": "Ovo se već treći",
+  "John 21:15": "A kad objedovaše",
+  "Acts 1:6": "A oni, koji se sabraše",
+  "Acts 1:7": "A on im reče: Nije vaše",
+  "Acts 1:8": "nego ćete primiti",
+  "Acts 1:9": "I kad to",
+  "Acts 1:10": "I kad gledahu",
+  "Acts 2:40": "I drugim mnogim",
+  "Acts 2:41": "A koji primiše",
+  "Acts 3:17": "I sad, braćo",
+  "Acts 4:4": "A od onih, koji",
+  "Acts 4:5": "A sjutradan skupiše",
+  "Acts 4:8": "Tada Petar napunivši",
+  "Acts 4:15": "Onda im zapovjediše",
+  "Acts 5:15": "tako da na ulice",
+  "Acts 7:1": "A poglavar svećenički reče",
+  "Acts 7:2": "A on reče: Ljudi",
+  "Acts 7:3": "i reče mu: Izigji",
+  "Acts 7:4": "Tada izigje iz zemlje",
+  "Acts 7:5": "I ne dade mu",
+  "Acts 7:6": "A Bog mu reče",
+  "Acts 7:7": "I narodu, kojemu",
+  "Acts 7:8": "I dade mu zavjet",
+  "Acts 7:33": "A Gospod mu reče: Izuj",
+  "Acts 8:7": "jer duhovi nečisti",
+  "Acts 8:10": "Na njega gledahu",
+  "Acts 8:11": "A gledahu na njega",
+  "Acts 9:7": "A ljudi oni, koji",
+  "Acts 9:20": "I odmah po zbornicama",
+  "Acts 9:21": "A svi, koji slušahu",
+  "Acts 9:22": "A Savao se većma",
+  "Acts 10:13": "I dogje glas k njemu",
+  "Acts 10:14": "A Petar reče: Nipošto",
+  "Acts 10:15": "I glas opet k njemu",
+  "Acts 11:5": "Ja bijah u gradu",
+  "Acts 12:7": "I gle, angjeo Gospodnji",
+  "Acts 13:5": "I došavši u Salaminu",
+  "Acts 13:30": "A Bog ga podiže",
+  "Acts 14:9": "reče glasom velikim",
+  "Acts 14:10": "A kad narod vidje",
+  "Acts 14:11": "I nazivahu Barnabu",
+  "Acts 14:16": "ali opet nije ostavio",
+  "Acts 15:39": "Tako postade raspra",
+  "Acts 16:25": "A u ponoći Pavao",
+  "Acts 16:26": "A u jedan put tako",
+  "Acts 16:27": "A kad se probudi",
+  "Acts 16:28": "A Pavao povika iza",
+  "Acts 16:29": "I zaiskavši svijeću",
+  "Acts 16:30": "I izvedavši ih",
+  "Acts 16:31": "A oni rekoše: Vjeruj",
+  "Acts 16:32": "I propovjediše riječ",
+  "Acts 16:33": "I uzevši ih u onaj",
+  "Acts 16:34": "I uvedavši ih u dom",
+  "Acts 16:35": "A kad bi dan",
+  "Acts 16:36": "A tamničar kaza",
+  "Acts 16:37": "A Pavao im reče: Izbivši",
+  "Acts 17:28": "jer u njemu živimo",
+  "Acts 17:29": "Kad smo dakle rod",
+  "Acts 17:30": "Ali ne gledajući",
+  "Acts 17:31": "jer je postavio dan",
+  "Acts 17:32": "A kad čuše uskrsnuće",
+  "Acts 18:17": "Onda uhvatiše",
+  "Acts 21:10": "I stojeći mi ondje",
+  "Acts 21:15": "A poslije tih dana",
+  "Acts 21:38": "Nijesi li ti Egipćanin",
+  "Acts 21:39": "A Pavao mu reče: Ja sam",
+  "Acts 22:21": "I reče mi: Idi",
+  "Acts 23:14": "Ovi pristupiše ka",
+  "Acts 23:15": "Sada dakle vi",
+  "Acts 23:16": "A sin sestre",
+  "Acts 23:17": "A Pavao dozvavši",
+  "Acts 23:20": "A on reče: Židovi",
+  "Acts 23:21": "Ali ti da im",
+  "Acts 23:22": "Onda zapovjednik",
+  "Acts 25:9": "A Fest hoteći",
+  "Acts 25:10": "Ali Pavao reče",
+  "Acts 25:11": "jer ako sam skrivio",
+  "Acts 25:12": "Tada Fest govorivši",
+  "Acts 25:13": "A pošto progje",
+  "Acts 25:14": "I budući da ondje",
+  "Acts 25:15": "za kojega, kad",
+  "Acts 25:16": "Ja im odgovorih",
+  "Acts 25:17": "A kad se oni ovdje",
+  "Acts 25:18": "A kad na nj ustaše",
+  "Acts 25:19": "nego imahu protiv",
+  "Acts 25:20": "A ja ne znajući",
+  "Acts 25:21": "Ali kad je Pavao",
+  "Acts 25:22": "A Agripa reče",
+  "Acts 26:10": "Što i činjah",
+  "Acts 26:16": "Nego ustani i stani",
+  "Acts 26:17": "izbavljajući te",
+  "Acts 27:13": "A kad dunu jug",
+  "Acts 27:37": "A bijaše nas u lagji",
+  "Acts 27:38": "I nasitivši se",
+  "Acts 28:12": "ad dogjosmo u Sirakusu",
+  "Acts 28:13": "Odande ploveći",
+  "Acts 8:8": "I mnogi uzeti",
+  "Acts 8:9": "I bi velika radost",
+  "Acts 28:29": "I kad ovo reče, otidoše",
+  "Acts 28:30": "A on ostade pune",
+  "Luke 10:18": "I reče im: Ja vidjeh",
+  "Luke 10:19": "Evo vam dadoh",
+  "Mark 1:7": "I propovijedaše govoreći",
+  "Mark 13:5": "I odgovarajući Isus poče",
+  "Matthew 22:44": "Reče Gospod Gospodu",
+  "John 4:17": "Odgovori žena i reče: Nemam",
+  "Matthew 2:18": "Glas u Rami",
+  "Matthew 13:58": "Ine učini",
+  "Matthew 17:10": "zapitaše ga učenici govoreći: Zašto dakle",
+  "Matthew 17:24": "Aonreče: Hoće",
+  "Mark 5:10": "moljaše ga mnogo, da ga ne",
+  "Mark 5:11": "A ondje po brijegu",
+  "Mark 11:12": "sjutradan, kad izigjoše",
+  "Mark 14:70": "on se opet odreče",
+  "Luke 9:57": "Idem za tobom, kud",
+  "Luke 9:59": "drugomu reče: Hajde",
+  "Luke 9:61": "drugi reče: Ja idem",
+  "Luke 9:62": "Alsusmureče",
+  "John 3:6": "što je rogjeno od tijela",
+  "John 3:22": "Potom dogje Isus",
+  "John 6:57": "Ko jede tijelo moje i pije krv moju, 0",
+  "John 10:40": "I otide opet preko",
+  "John 10:42": "I mnogi vjerovaše u njega",
+  "John 11:34": "i reče: Gdje ste",
+  "John 11:35": "proplaka",
+  "John 20:27": "Po tom reče Tomi",
+  "John 20:28": "Toma odgovori i",
+  "John 20:29": "Reče mu Isus: Pošto",
+  "John 20:30": "A i mnoga druga",
+  "Acts 12:8": "A angjeo mu reče",
+  "Acts 14:17": "oTovo govoreći",
+  "Acts 23:18": "Ion ga uzei",
+  "Acts 23:19": "A zapovjednik uzevši"
  }
 }

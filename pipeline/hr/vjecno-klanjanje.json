@@ -373,6 +373,22 @@
  ],
  "fix": [
   [
+   "Poru§io",
+   "Porušio"
+  ],
+  [
+   "^§ O[čt]e naš \\.\\.\\. ii Slava",
+   "Oče naš... Slava"
+  ],
+  [
+   " S 0(?=\\\\n)",
+   ""
+  ],
+  [
+   " !§£■§",
+   ""
+  ],
+  [
    "^Gospodine[.,]? otvori usne mo[\\s\\S]{0,60}?navij?[\\s\\S]*$",
    ""
   ],

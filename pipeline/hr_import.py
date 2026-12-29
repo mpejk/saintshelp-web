@@ -49,10 +49,16 @@ letters = lambda s: re.sub(r"[^\W\d_]", "", s) != s and re.sub(r"[\W\d_]", "", s
 key = lambda s: re.sub(r"[\W\d_]", "", s).lower()[:16]
 upper = lambda s: (lambda L: sum(c.isupper() for c in L) / max(1, len(L)))([c for c in s if c.isalpha()])
 
+def dash(out, a, n, W):                                   # is the sign at the end of the line a dash and not a hyphen? "svećeniku —": yes (unless only the joined word is a word: "krunis —"); "svećeniku -": only when the joined word is no word and both halves are
+    b = re.match(r"[^\W\d_]+", n); w = W.known(a + b.group()) if b else False; both = bool(b) and W.known(a) and W.known(b.group())
+    if out.endswith(" —"): return both or not w
+    return out.endswith(" -") and both and not w and a.lower() not in ("rimo", "duhovno", "vjersko")
+
 def join(ls, W):                                          # lines of one paragraph, with the words cut at line ends made whole
     out = ls[0]
     for n in ls[1:]:
         a = re.search(r"([^\W\d_]+) ?[-—=]$", out)
+        if a and dash(out, a.group(1), n, W): a = None
         if a and not a.group(1).isupper():                 # after a hyphen a capital is a misread small letter: "boga- Ijubno", "umje- Štine"
             n = re.sub(r"^[I1](?=j)", "l", n); m = re.match(r"[^\W\d_]+", n)
             if m and m.group()[0].isupper() and not m.group().isupper() and W.known(a.group(1) + m.group()): n = n[0].lower() + n[1:]

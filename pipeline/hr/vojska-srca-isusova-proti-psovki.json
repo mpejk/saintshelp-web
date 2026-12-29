@@ -1,0 +1,149 @@
+{
+ "title": "Vojska Srca Isusova proti psovki, kletvi i proklinjanju",
+ "author": "Glavni odbor Vojske Srca Isusova",
+ "dates": "",
+ "about": "Pisac pojedinačno nije naveden. Izostavljena su pravila i uredba družbe, popisi i pjesme s notama.",
+ "translator": "",
+ "edition": "Zagreb, Antun Scholz, 1904.",
+ "written": "1903.",
+ "shelf": "sermons",
+ "order": 66,
+ "ia": "vojska_srca_isusova_proti_psovki_kletvi_i_proklinjanju_1904",
+ "file": 0,
+ "evidence": "VOJSKA SRCA ISUSOVA PROTI PSOVKI, (KLETVI) I PROKLINJANJU. IZDAO GLAVNI ODBOR. ZAGREB. TISAK I NAKLADA ANTUNA SCHOLZA. Imprimatur. U ZAGREBU, dne 17. studenoga 1903. JURAJ, nadbiskup.",
+ "rights": "Tiskano 1904., anonimno izdanje odbora; bez imena pisca.",
+ "start": "^I\\. Psovka \\(kletva\\) rastavlja|^@@Psovka",
+ "stop": "^Dodatak\\.$",
+ "text": [
+  [
+   "^I\\. Psovka \\(kletva\\) rastavlja\\n+narod od Boga\\.$",
+   "@@Psovka (kletva) rastavlja narod od Boga"
+  ],
+  [
+   "^2\\. Proklinjanje razdvaja narod\\n+megju sobom\\.$",
+   "@@Proklinjanje razdvaja narod megju sobom"
+  ],
+  [
+   "^3\\. Nečistoća truje narod u sebi\\.$",
+   "@@Nečistoća truje narod u sebi"
+  ],
+  [
+   "^Složimo se!$",
+   "@@Složimo se!"
+  ],
+  [
+   "^2\\. Dvije — tri hrvatskim roditeljima\\.$",
+   "@@Dvije — tri hrvatskim roditeljima"
+  ],
+  [
+   "^3\\. Hrvatski štit Srca Isusova\\.$",
+   "@@SKIP"
+  ],
+  [
+   "^I\\. Što može dobra ispovijed\\.$",
+   "@@Što može dobra ispovijed"
+  ],
+  [
+   "^2\\. Kako se vojnik odučio od psovke\\.$",
+   "@@Kako se vojnik odučio od psovke"
+  ],
+  [
+   "^3\\. Kako je gostioničar prestao\\n+psovati\\.$",
+   "@@Kako je gostioničar prestao psovati"
+  ],
+  [
+   "^4\\. Lijek bez pare\\.$",
+   "@@Lijek bez pare"
+  ],
+  [
+   "^5\\. ,,Uzeo sam zavjet.*$",
+   "@@Uzeo sam zavjet"
+  ],
+  [
+   "^6\\. Munjo vod\\.$",
+   "@@Munjovod"
+  ],
+  [
+   "^7\\. Zadnja čaša\\.$",
+   "@@Zadnja čaša"
+  ]
+ ],
+ "cuts": [
+  [
+   "^Uredba i pravila",
+   "^@@Dvije"
+  ],
+  [
+   "^@@SKIP",
+   "^@@Što može"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Psovka (kletva) rastavlja narod od Boga": "Psovka (kletva) rastavlja narod od Boga",
+  "@@Proklinjanje razdvaja narod megju sobom": "Proklinjanje razdvaja narod megju sobom",
+  "@@Nečistoća truje narod u sebi": "Nečistoća truje narod u sebi",
+  "@@Složimo se!": "Složimo se!",
+  "@@Dvije — tri hrvatskim roditeljima": "Dvije — tri hrvatskim roditeljima",
+  "@@Što može dobra ispovijed": "Što može dobra ispovijed",
+  "@@Kako se vojnik odučio od psovke": "Kako se vojnik odučio od psovke",
+  "@@Kako je gostioničar prestao psovati": "Kako je gostioničar prestao psovati",
+  "@@Lijek bez pare": "Lijek bez pare",
+  "@@Uzeo sam zavjet": "Uzeo sam zavjet",
+  "@@Munjovod": "Munjovod",
+  "@@Zadnja čaša": "Zadnja čaša"
+ },
+ "titled": false,
+ "notes": "^\\W{0,2}\\*+\\)|^’\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ]
+ ],
+ "names": [
+  "fajde",
+  "mehlinski",
+  "ogrezo",
+  "organizovani",
+  "organizovanih",
+  "raskidoše",
+  "saonama",
+  "saone",
+  "sekser",
+  "velevažni",
+  "zabasalo",
+  "škrabljicu"
+ ]
+}

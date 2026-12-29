@@ -1,0 +1,1028 @@
+{
+ "title": "Tri knjige o težnji za savršenstvom, osobito u redovničkom stališu",
+ "author": "Josip Bayma",
+ "dates": "1816. – 1892.",
+ "about": "Isusovac",
+ "translator": "Milosrdne sestre",
+ "edition": "Zagreb, tisak Antuna Scholza, 1899.",
+ "written": "1851.",
+ "shelf": "classics",
+ "order": 15,
+ "ia": "tri_knjige_o_teznji_za_savrsenstvom_osobito_u_redovnickom_stalisu_1899-zagreb",
+ "file": 0,
+ "twin": "",
+ "evidence": "Tri knjige o težnji za savršenstvom osobito u redovničkom stališu. Na hrvatski prevele Milosrdne sestre. Dozvolio nadbiskupski ordinarijat Zagrebački. ZAGREB, TISAK ANTUNA SCHOLZA, 1899. Predgovor: „Godine 1851. štampana je u Rimu knjižica pod naslovom: De studio religiosae perfectionis excitando, augendo et conservando libri tres … da ju je sastavio Isusovac Josip Bayama. Rodjen g. 1816. … do svoje smrti na 7. veljače 1892. … Ublažena je i skraćena 7. glava III. knjige … nije držalo strogo i riječi.“",
+ "rights": "Josip Bayma † 1892. Prijevod je zajedničko djelo Milosrdnih sestara, objavljeno 1899. bez imena prevoditeljica. Dodatak s molitvama (stranice 49–52 nedostaju) nije uvršten.",
+ "start": "^•Predgovor",
+ "stop": "^DODATAR",
+ "text": [
+  [
+   "^KNJIGA\\ PRVA\\.\\n+Razlozi,\\ koji\\ moraju\\ poticati\\ re\\-\\n+dovnika,\\ da\\ teži\\ za\\ savršenstvom\\n+svoga\\ stališa\\.$",
+   "\n•Knjiga prva. Razlozi, koji moraju poticati redovnika, da teži za savršenstvom svoga stališa\n"
+  ],
+  [
+   "^Glava\\ prva\\.\\n+(?:\\W?\\n+)?O\\ redovničkom\\ zvanju\\.$",
+   "\n••Glava prva. O redovničkom zvanju\n"
+  ],
+  [
+   "^Glava\\ druga,\\n+(?:\\W?\\n+)?Revno\\ i\\ ustrajno\\ teži\\ za\\ krjepošću\\.$",
+   "\n••Glava druga. Revno i ustrajno teži za krjepošću\n"
+  ],
+  [
+   "^Glava\\ treća,\\n+(?:\\W?\\n+)?Množina\\ naših\\ pogrješaka\\ neka\\ nas\\ sili,\\n+(?:\\W?\\n+)?da\\ težimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava treća. Množina naših pogrješaka neka nas sili, da težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ četvrta\\.\\n+(?:\\W?\\n+)?Misao\\ na\\ čistilište\\ pomaže,\\ da\\ se\\ pobolj\\-\\n+(?:\\W?\\n+)?šamo\\.$",
+   "\n••Glava četvrta. Misao na čistilište pomaže, da se poboljšamo\n"
+  ],
+  [
+   "^Glava\\ peta\\.\\n+(?:\\W?\\n+)?Postojana\\ težnja\\ za\\ krjepošću\\ donosi\\ du\\-\\n+(?:\\W?\\n+)?boki\\ mir,$",
+   "\n••Glava peta. Postojana težnja za krjepošću donosi duboki mir\n"
+  ],
+  [
+   "^Glava\\ šesta\\.\\n+(?:\\W?\\n+)?Strah\\ pred\\ paklom\\ mora\\ pospiješiti\\ našu\\n+(?:\\W?\\n+)?težnju\\ za\\ krjepošću\\.$",
+   "\n••Glava šesta. Strah pred paklom mora pospiješiti našu težnju za krjepošću\n"
+  ],
+  [
+   "^Glava\\ sedma\\.\\n+(?:\\W?\\n+)?Pogibeljno\\ je\\ popustiti\\ u\\ težnji\\ za\\ savP\\-\\n+(?:\\W?\\n+)?šenstvom\\.\\ '$",
+   "\n••Glava sedma. Pogibeljno je popustiti u težnji za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ osma\\.\\n+(?:\\W?\\n+)?Valja\\ nam\\ skupljati\\ blago\\ za\\ nebo\\.$",
+   "\n••Glava osma. Valja nam skupljati blago za nebo\n"
+  ],
+  [
+   "^Glava\\ deveta,\\n+(?:\\W?\\n+)?Valja\\ da\\ smo\\ Gospodinu\\ zahvalni\\ za\\ Nje\\-\\n+(?:\\W?\\n+)?gova\\ dobročinstva\\.$",
+   "\n••Glava deveta. Valja da smo Gospodinu zahvalni za Njegova dobročinstva\n"
+  ],
+  [
+   "^Glava\\ deseta\\.\\n+(?:\\W?\\n+)?Progonstva\\ i\\ opadanja\\ moraju\\ nas\\ nukati,\\n+(?:\\W?\\n+)?da\\ revno\\ težimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava deseta. Progonstva i opadanja moraju nas nukati, da revno težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ jedanaesta\\.\\n+(?:\\W?\\n+)?Samo\\ težnjom\\ za\\ savršenstvom\\ možemo\\n+(?:\\W?\\n+)?ublažiti\\ muke\\ ovoga\\ života\\.$",
+   "\n••Glava jedanaesta. Samo težnjom za savršenstvom možemo ublažiti muke ovoga života\n"
+  ],
+  [
+   "^Glava\\ dvanaesta\\.\\n+(?:\\W?\\n+)?Težnjom\\ za\\ savršenstvom\\ valja\\ da\\ se\\ pri\\-\\n+(?:\\W?\\n+)?pravimo\\ na\\ dobru\\ smrt\\.$",
+   "\n••Glava dvanaesta. Težnjom za savršenstvom valja da se pripravimo na dobru smrt\n"
+  ],
+  [
+   "^Glava\\ trinaesta\\.\\n+(?:\\W?\\n+)?Valja\\ da\\ često\\ prispodobimo\\ vječnu\\ na\\-\\n+(?:\\W?\\n+)?\\*\\ gradu\\ sa\\ nevoljama\\ ovog\\ kratkog\\ života\\.$",
+   "\n••Glava trinaesta. Valja da često prispodobimo vječnu nagradu sa nevoljama ovog kratkog života\n"
+  ],
+  [
+   "^Glava\\ četrnaesta\\.\\n+(?:\\W?\\n+)?Ljubav\\ spram\\ Boga\\ ima\\ nas\\ poticati,\\ da\\n+(?:\\W?\\n+)?težimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava četrnaesta. Ljubav spram Boga ima nas poticati, da težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ petnaesta\\.\\n+(?:\\W?\\n+)?Tajna\\ preodabranja\\ ima\\ nas\\ poticati,\\ da\\n+(?:\\W?\\n+)?težimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava petnaesta. Tajna preodabranja ima nas poticati, da težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ šestnaesta\\.\\n+(?:\\W?\\n+)?Ljubav\\ bližnjega\\ ima\\ nas\\ poticati,\\ da\\ te\\-\\n+(?:\\W?\\n+)?žimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava šestnaesta. Ljubav bližnjega ima nas poticati, da težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ sedanuaesta\\.\\n+(?:\\W?\\n+)?Uspomena\\ na\\ naše\\ grijehe\\ ima\\ nas\\ poti\\-\\n+(?:\\W?\\n+)?cati,\\ da\\ težimo\\ za\\ savršenstvom\\.$",
+   "\n••Glava sedamnaesta. Uspomena na naše grijehe ima nas poticati, da težimo za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ osamnaesta\\.\\n+(?:\\W?\\n+)?Milost\\ Božja\\ olakoćuje\\ nastojanje\\ za\\ sa\\-\\n+(?:\\W?\\n+)?vršenstvom\\.$",
+   "\n••Glava osamnaesta. Milost Božja olakoćuje nastojanje za savršenstvom\n"
+  ],
+  [
+   "^KNJIGA\\ DRUGA\\.\\n+Sredstva,\\ kojima\\ treba\\ redovnik\\n+da\\ se\\ služi,\\ kako\\ će\\ laglje\\ doći\\ do\\n+savršenstva\\ svoga\\ stališa\\.$",
+   "\n•Knjiga druga. Sredstva, kojima treba redovnik da se služi, kako će laglje doći do savršenstva svoga stališa\n"
+  ],
+  [
+   "^Glava\\ prva\\.\\n+(?:\\W?\\n+)?Valja\\ u\\ Boga\\ usrdno\\ moliti\\ težnju\\ za\\ sa\\-\\n+(?:\\W?\\n+)?vršenstvom\\.$",
+   "\n••Glava prva. Valja u Boga usrdno moliti težnju za savršenstvom\n"
+  ],
+  [
+   "^Glava\\ druga\\.\\n+(?:\\W?\\n+)?Ne\\ valja\\ zanemarivati\\.na\\ oko\\ male\\ stvari,$",
+   "\n••Glava druga. Ne valja zanemarivati na oko male stvari\n"
+  ],
+  [
+   "^Glava\\ treća\\.\\n+(?:\\W?\\n+)?Napasti\\ u\\ velike\\ kopriste\\.$",
+   "\n••Glava treća. Napasti u velike koriste\n"
+  ],
+  [
+   "^Glava\\ četvrta\\.\\ \\|\\n+(?:\\W?\\n+)?U\\ časovima\\ tjeskobe\\ valja\\ ustrajati\\ u\\n+(?:\\W?\\n+)?dobrim\\ odlukama\\.$",
+   "\n••Glava četvrta. U časovima tjeskobe valja ustrajati u dobrim odlukama\n"
+  ],
+  [
+   "^Glava\\ peta\\.\\n+(?:\\W?\\n+)?Samostanski\\ zajednički\\ život\\ sredstvo\\ je\\n+(?:\\W?\\n+)?da\\ se\\ posvetiš\\.$",
+   "\n••Glava peta. Samostanski zajednički život sredstvo je da se posvetiš\n"
+  ],
+  [
+   "^Glava\\ šesta\\.\\n+(?:\\W?\\n+)?Valja\\ da\\ otkrijemo\\ svoje\\ duševno\\ stanje\\.$",
+   "\n••Glava šesta. Valja da otkrijemo svoje duševno stanje\n"
+  ],
+  [
+   "^Glava\\ sedma\\.\\n+(?:\\W?\\n+)?Putem\\ savršenstva\\ valja\\ stupati\\ po\\ osnovi\\n+(?:\\W?\\n+)?i\\ korak\\ po\\ korak\\.$",
+   "\n••Glava sedma. Putem savršenstva valja stupati po osnovi i korak po korak\n"
+  ],
+  [
+   "^Glava\\ osma\\.\\n+(?:\\W?\\n+)?O\\ potrebi\\ razmišljanja\\.$",
+   "\n••Glava osma. O potrebi razmišljanja\n"
+  ],
+  [
+   "^Glava\\ deveta\\.\\n+(?:\\W?\\n+)?O\\ čestom\\ ispitivanju\\ savjesti\\.$",
+   "\n••Glava deveta. O čestom ispitivanju savjesti\n"
+  ],
+  [
+   "^Glava\\ deseta,\\n+(?:\\W?\\n+)?Štovanje\\ svetaca\\ izvrsno\\ je\\ pomagalo\\ u\\n+(?:\\W?\\n+)?'\\ duhovnom\\ napretku\\.$",
+   "\n••Glava deseta. Štovanje svetaca izvrsno je pomagalo u duhovnom napretku\n"
+  ],
+  [
+   "^Glava\\ jedanaesta\\.\\n+(?:\\W?\\n+)?Često\\ duhovno\\ čitanje\\ je\\ korisno\\.$",
+   "\n••Glava jedanaesta. Često duhovno čitanje je korisno\n"
+  ],
+  [
+   "^Glava\\ dvanaesta\\.\\n+(?:\\W?\\n+)?Ljubav\\ k\\ šutpji\\.$",
+   "\n••Glava dvanaesta. Ljubav k šutnji\n"
+  ],
+  [
+   "^Glava\\ trinaesta\\.\\n+(?:\\W?\\n+)?Čednost\\ potrebita\\ je\\ redovniku\\.$",
+   "\n••Glava trinaesta. Čednost potrebita je redovniku\n"
+  ],
+  [
+   "^Glava\\ četrnaesta\\.\\n+(?:\\W?\\n+)?Nastoj\\ da\\ upoznaš\\ čim\\ više\\ Isusa\\ Krista\\.$",
+   "\n••Glava četrnaesta. Nastoj da upoznaš čim više Isusa Krista\n"
+  ],
+  [
+   "^Glava\\ petnaesta\\.\\n+(?:\\W?\\n+)?Primaj\\ rado\\ opomene\\.$",
+   "\n••Glava petnaesta. Primaj rado opomene\n"
+  ],
+  [
+   "^KNJIGA\\ TREĆA\\.\\n+Vježbaj\\ se\\ u\\ krjepostima,\\ u\\ kojima\\n+se\\ sastoji\\ savršenost\\ redovnika\\ i\\n+iskorjenjuj\\ protivne\\ pogrješke\\.$",
+   "\n•Knjiga treća. Vježbaj se u krjepostima, u kojima se sastoji savršenost redovnika i iskorjenjuj protivne pogrješke\n"
+  ],
+  [
+   "^Glava\\ prva,\\n+(?:\\W?\\n+)?Samostansko\\ siromaštvo\\.$",
+   "\n••Glava prva. Samostansko siromaštvo\n"
+  ],
+  [
+   "^Glava\\ druga\\.\\n+(?:\\W?\\n+)?Samostanska\\ poslušnost\\.$",
+   "\n••Glava druga. Samostanska poslušnost\n"
+  ],
+  [
+   "^Glava\\ treća\\.\\n+(?:\\W?\\n+)?Samostanska\\ čistoća\\.$",
+   "\n••Glava treća. Samostanska čistoća\n"
+  ],
+  [
+   "^Glava\\ četvrta\\.\\n+(?:\\W?\\n+)?Zatajivanje\\ vlastite\\ volje\\ i\\ suda\\.$",
+   "\n••Glava četvrta. Zatajivanje vlastite volje i suda\n"
+  ],
+  [
+   "^Glava\\ peta\\.\\n+(?:\\W?\\n+)?Korisni\\ poslovi\\.$",
+   "\n••Glava peta. Korisni poslovi\n"
+  ],
+  [
+   "^Glava\\ šesta\\.\\n+(?:\\W?\\n+)?Kako\\ se\\ imamo\\ ponijeti\\ u\\ duhovnoj\\ hlad\\-\\n+(?:\\W?\\n+)?noći\\ i\\ suhoći\\.$",
+   "\n••Glava šesta. Kako se imamo ponijeti u duhovnoj hladnoći i suhoći\n"
+  ],
+  [
+   "^\\.\\ Glava\\ sedma\\.\\n+(?:\\W?\\n+)?Neuredna\\ sklonost\\ na\\ rogjake:$",
+   "\n••Glava sedma. Neuredna sklonost na rogjake\n"
+  ],
+  [
+   "^\\.\\ Glava\\ osma\\.\\n+(?:\\W?\\n+)?Niski\\ poslovi\\.$",
+   "\n••Glava osma. Niski poslovi\n"
+  ],
+  [
+   "^Glava\\ deveta\\.\\n+(?:\\W?\\n+)?Trapi\\ oblizavost\\.$",
+   "\n••Glava deveta. Trapi oblizavost\n"
+  ],
+  [
+   "^Glava\\ deseta,\\n+(?:\\W?\\n+)?Nutarnja\\ utjeha\\.$",
+   "\n••Glava deseta. Nutarnja utjeha\n"
+  ],
+  [
+   "^Glava\\ jedanajsta\\.\\n+(?:\\W?\\n+)?Njeguj\\ bratinsku\\ ljubav\\.$",
+   "\n••Glava jedanaesta. Njeguj bratinsku ljubav\n"
+  ],
+  [
+   "^Glava\\ dvanaesta\\.\\n+(?:\\W?\\n+)?Izaberi\\ stalnu\\ krjepost\\ i\\ u\\ njoj\\ se\\n+(?:\\W?\\n+)?vježbaj\\.$",
+   "\n••Glava dvanaesta. Izaberi stalnu krjepost i u njoj se vježbaj\n"
+  ],
+  [
+   "^(?:M\\ ————\\.ovjanannni|———\\ S|—_157—|o\\ 1\\ di\\ nt\\ ————sjjččjjjjšškić|da\\ a\\ eEeEeeEE\\ ići|vi\\ ME\\ a\\ šou\\ sax|A_n\\ ji\\ i\\ o\\ ii|=;\\ d08\\ —|va\\ _:————_\\ ae|\\.\\ m|defi\\ o|aa\\ A0\\)\\\\\\ za|LEE\\ \\(E|ne\\ \\(go\\)\\ mona)$",
+   ""
+  ],
+  [
+   "VrS€n, <$",
+   "vršen.«"
+  ],
+  [
+   "^Predgovor\\.$",
+   "\n•Predgovor\n"
+  ],
+  [
+   "^\\W*(?:\\d{1,3}|[A-Za-z]{1,2}|[IVX]+|= MB|m m ma|ere|ale|mn si)?\\W*$",
+   ""
+  ],
+  [
+   "^\\W*(\\d{1,2})[.,] (?=[A-ZČĆŠŽĐ»„])",
+   "\\1. "
+  ],
+  [
+   "^[:' .]*[iIl]\\. (?=[A-ZČĆŠŽĐ»„])",
+   "1. "
+  ],
+  [
+   "(?<=[^.!?:…“«\\\"\\n])\\n\\n+(?=[a-zčćđšž])",
+   "\\n"
+  ],
+  [
+   "(?<=[a-zčćđšž])[,]?\\n\\n+(?=[a-zčćđšž])",
+   "\\n"
+  ],
+  [
+   "^[_—= -]{1,3} ?[\\dBMd%]{1,4} ?[—_-]+$",
+   ""
+  ],
+  [
+   "^\\W{0,3}\\d? ?\\) ?[A-ZČŠŽ][a-zčćšž]+\\.? ?(?:[A-Z][a-z]+\\. )?\\d+[\\d ,.;i]*(?:sl\\.?)?[\\d ,.;]*$",
+   ""
+  ],
+  [
+   "(?<=\\w) —\\n+(?=[^\\s•])",
+   " — "
+  ],
+  [
+   "(?<=[a-zčćđšž]) ?['`*|]$",
+   ""
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "titled": false,
+ "fix": [
+  [
+   "pertectionis",
+   "perfectionis"
+  ],
+  [
+   "excitando, ' augendo",
+   "excitando, augendo"
+  ],
+  [
+   "Vjetar_ duva",
+   "Vjetar duva"
+  ],
+  [
+   "IDuh Božji",
+   "Duh Božji"
+  ],
+  [
+   "“a teže",
+   "a teže"
+  ],
+  [
+   "rukuma",
+   "rukama"
+  ],
+  [
+   "sokoleni čvrstom",
+   "sokoljeni čvrstom"
+  ],
+  [
+   "samo ialentom",
+   "samo talentom"
+  ],
+  [
+   "razložno'samoljublje",
+   "razložno samoljublje"
+  ],
+  [
+   "pravo_i revno",
+   "pravo i revno"
+  ],
+  [
+   "kaplju gOorkosti",
+   "kaplju gorkosti"
+  ],
+  [
+   "znanenit",
+   "znamenit"
+  ],
+  [
+   "pogibeliniji",
+   "pogibeljniji"
+  ],
+  [
+   "zna licemjeraca \\|!\\)",
+   "zna licemjeraca!)"
+  ],
+  [
+   "svlađat ćeš",
+   "svladat ćeš"
+  ],
+  [
+   "svlađat će one",
+   "svladat će one"
+  ],
+  [
+   "uvidit' ćeš",
+   "uvidit ćeš"
+  ],
+  [
+   "ne poglćdamo",
+   "ne pogledamo"
+  ],
+  [
+   "u zlui u ropstvu",
+   "u zlu i u ropstvu"
+  ],
+  [
+   "odstrunjuju",
+   "odstranjuju"
+  ],
+  [
+   "uyvrjeda",
+   "uvrjeda"
+  ],
+  [
+   "uzdati,«<",
+   "uzdati.«"
+  ],
+  [
+   "Kod _preporoda",
+   "Kod preporoda"
+  ],
+  [
+   "pot« puna",
+   "potpuna"
+  ],
+  [
+   "je \\.a obilati",
+   "je obilati"
+  ],
+  [
+   "zašto se'ne",
+   "zašto se ne"
+  ],
+  [
+   "pokor\\.: ničkog",
+   "pokorničkog"
+  ],
+  [
+   "po: kajao",
+   "pokajao"
+  ],
+  [
+   "kratkoirajnošću",
+   "kratkotrajnošću"
+  ],
+  [
+   "savršenstom",
+   "savršenstvom"
+  ],
+  [
+   "svagda \\|«",
+   "svagda!«"
+  ],
+  [
+   "usv\\. pismu",
+   "u sv. pismu"
+  ],
+  [
+   "nasi- \\| ćeni",
+   "nasićeni"
+  ],
+  [
+   "slat- \\* kost",
+   "slatkost"
+  ],
+  [
+   "gdjekojih! O _ da",
+   "gdjekojih! O da"
+  ],
+  [
+   "usret i",
+   "susret i"
+  ],
+  [
+   "jedmostavni",
+   "jednostavni"
+  ],
+  [
+   "kano da _namjerice",
+   "kano da namjerice"
+  ],
+  [
+   "božana: na stvene",
+   "božanstvene"
+  ],
+  [
+   "nad njul«",
+   "nad nju!«"
+  ],
+  [
+   "grijeha _ne",
+   "grijeha ne"
+  ],
+  [
+   "zato molel«",
+   "zato mole!«"
+  ],
+  [
+   "ne prestatil«",
+   "ne prestati!«"
+  ],
+  [
+   "u ne- ' znatim",
+   "u neznatim"
+  ],
+  [
+   "velikoml“",
+   "velikom!“"
+  ],
+  [
+   "ljubiš \\+",
+   "ljubiš"
+  ],
+  [
+   "juješ li 'svoj",
+   "juješ li svoj"
+  ],
+  [
+   "obuzdaješ li\\. se",
+   "obuzdaješ li se"
+  ],
+  [
+   "Hoćeš “li",
+   "Hoćeš li"
+  ],
+  [
+   "u vršeriju",
+   "u vršenju"
+  ],
+  [
+   "«u pobibelj do: vela",
+   "u pogibelj dovela"
+  ],
+  [
+   "zidhvvali Gospodinu",
+   "zahvali Gospodinu"
+  ],
+  [
+   "\\(svojom: oćutnom",
+   "(svojom oćutnom"
+  ],
+  [
+   "Jer kako'je",
+   "Jer kako je"
+  ],
+  [
+   "i vogjal! s:",
+   "i vogja!"
+  ],
+  [
+   "svo- \\* jim",
+   "svojim"
+  ],
+  [
+   "nermarnost",
+   "nemarnost"
+  ],
+  [
+   "oružava ih »ajizvrsnijim",
+   "oružava ih najizvrsnijim"
+  ],
+  [
+   "po njem ravnašl",
+   "po njem ravnaš!"
+  ],
+  [
+   "jer smo mutako",
+   "jer smo mu tako"
+  ],
+  [
+   "A _mi se",
+   "A mi se"
+  ],
+  [
+   "ogobito štujemo",
+   "osobito štujemo"
+  ],
+  [
+   "negojedan put",
+   "nego jedan put"
+  ],
+  [
+   "vlastitim tradom",
+   "vlastitim trudom"
+  ],
+  [
+   "bi koritilo",
+   "bi koristilo"
+  ],
+  [
+   "ravnodušnjm",
+   "ravnodušnim"
+  ],
+  [
+   "ti se pristojil Nisu",
+   "ti se pristoji! Nisu"
+  ],
+  [
+   "k srcu\\.«<",
+   "k srcu.«"
+  ],
+  [
+   "mogućnostit\\)",
+   "mogućnosti!)"
+  ],
+  [
+   "pomnjom_ na",
+   "pomnjom na"
+  ],
+  [
+   "pona\\. šanje",
+   "ponašanje"
+  ],
+  [
+   "i'hod",
+   "i hod"
+  ],
+  [
+   "Krista\\. «<",
+   "Krista.«"
+  ],
+  [
+   "On sam: reče",
+   "On sam reče"
+  ],
+  [
+   "lasno ti'je",
+   "lasno ti je"
+  ],
+  [
+   "bu\\. demo",
+   "budemo"
+  ],
+  [
+   "udesuješ",
+   "udešuješ"
+  ],
+  [
+   "neprijatelja\\. «<",
+   "neprijatelja.«"
+  ],
+  [
+   "izblijedjela \\|«",
+   "izblijedjela!«"
+  ],
+  [
+   "napast, «<",
+   "napast.«"
+  ],
+  [
+   "\\(posluhu,: ne_ gledeći",
+   "(posluhu), ne gledeći"
+  ],
+  [
+   "napre- \\| duje",
+   "napreduje"
+  ],
+  [
+   "ustraj u tom \\|«",
+   "ustraj u tom!«"
+  ],
+  [
+   "ko će ga sudiri",
+   "ko će ga suditi"
+  ],
+  [
+   "“rijetki slačaji,“",
+   "rijetki slučaji,"
+  ],
+  [
+   "na\\. siromštvo",
+   "na siromaštvo"
+  ],
+  [
+   "oholima\\|",
+   "oholima!"
+  ],
+  [
+   "daro- \\| vima",
+   "darovima"
+  ],
+  [
+   "bez\\. koristi\\. >:",
+   "bez koristi."
+  ],
+  [
+   "nesposebnim;-da",
+   "nesposobnim, da"
+  ],
+  [
+   "svet\\.skim: utjehama, >",
+   "svetskim utjehama,"
+  ],
+  [
+   "putenimai",
+   "putenima i"
+  ],
+  [
+   "neumrtvenima,\\.",
+   "neumrtvenima."
+  ],
+  [
+   "“iz lijenosti",
+   "iz lijenosti"
+  ],
+  [
+   "u, ne\\. o-jelu\\.-—> o",
+   "u, ne o jelu — o"
+  ],
+  [
+   "daroro?rovima i kad: Bo",
+   "darovima i kad Bo"
+  ],
+  [
+   "daro-? ?rovima",
+   "darovima"
+  ],
+  [
+   "osti ob- — 1B — zirom",
+   "osti obzirom"
+  ],
+  [
+   "naš Šivot",
+   "naš život"
+  ],
+  [
+   "svetosti doćil",
+   "svetosti doći!"
+  ],
+  [
+   "ukućanimai",
+   "ukućanima i"
+  ],
+  [
+   "nisi strpljvo",
+   "nisi strpljivo"
+  ],
+  [
+   "to'smo",
+   "to smo"
+  ],
+  [
+   "njegovim ' znjedničkim",
+   "njegovim zajedničkim"
+  ],
+  [
+   "Sad je dostal Naša",
+   "Sad je dosta! Naša"
+  ],
+  [
+   "prestat\\. il«",
+   "prestati!«"
+  ],
+  [
+   "(?<!\\w)Isuso\\.\\ vaca",
+   "Isusovaca"
+  ],
+  [
+   "(?<!\\w)darež\\.\\ ljivosti",
+   "darežljivosti"
+  ],
+  [
+   "(?<!\\w)ža\\.\\ loste",
+   "žaloste"
+  ],
+  [
+   "(?<!\\w)izbje\\.\\ gavaš",
+   "izbjegavaš"
+  ],
+  [
+   "(?<!\\w)vrije\\.\\ gjan",
+   "vrijegjan"
+  ],
+  [
+   "(?<!\\w)olak\\.\\ šava",
+   "olakšava"
+  ],
+  [
+   "(?<!\\w)samoza\\.\\ taju",
+   "samozataju"
+  ],
+  [
+   "(?<!\\w)znat\\.\\ nijima",
+   "znatnijima"
+  ],
+  [
+   "(?<!\\w)stran\\.\\ putice",
+   "stranputice"
+  ],
+  [
+   "(?<!\\w)ta\\.\\ kovom",
+   "takovom"
+  ],
+  [
+   "(?<!\\w)du\\-\\.\\ ševnu",
+   "duševnu"
+  ],
+  [
+   "(?<!\\w)ža\\.\\ losni",
+   "žalosni"
+  ],
+  [
+   "(?<!\\w)odvaž\\.\\ nosti",
+   "odvažnosti"
+  ],
+  [
+   "(?<!\\w)samo\\.\\ stanske",
+   "samostanske"
+  ],
+  [
+   "(?<!\\w)doži\\.\\ votne",
+   "doživotne"
+  ],
+  [
+   "(?<!\\w)najbjed\\.\\ niji",
+   "najbjedniji"
+  ],
+  [
+   "(?<!\\w)lice\\.\\ mjerstva",
+   "licemjerstva"
+  ],
+  [
+   "(?<!\\w)sa\\.\\ mostan",
+   "samostan"
+  ],
+  [
+   "(?<!\\w)nedopu\\-;\\ štena",
+   "nedopuštena"
+  ],
+  [
+   "(?<!\\w)do:\\ zvolio",
+   "dozvolio"
+  ],
+  [
+   "(?<!\\w)nu\\-\\.\\ tarnjim",
+   "nutarnjim"
+  ],
+  [
+   "(?<!\\w)ko:\\ ristan",
+   "koristan"
+  ],
+  [
+   "(?:^|(?<=\\s))[_—\\-=]{1,3} ?_?\\d{1,3} [_—\\-]+ ?",
+   ""
+  ],
+  [
+   ">(?=[A-ZČĆŠŽĐ])",
+   "»"
+  ],
+  [
+   "^[*=>|+] (?=\\S)",
+   ""
+  ],
+  [
+   "[,.]?«<\\.?",
+   "«"
+  ],
+  [
+   " [|<>=*]+$",
+   ""
+  ],
+  [
+   "(?<=\\w)- (?:\\*|\\||') (?=[a-zčćđšž])",
+   ""
+  ],
+  [
+   " [_=|] (?=\\w)",
+   " "
+  ],
+  [
+   " _(?=\\w)",
+   " "
+  ],
+  [
+   "(?<=\\w)_ ",
+   " "
+  ],
+  [
+   "preziruć, uvidit će",
+   "prezirući, uvidit će"
+  ],
+  [
+   "biće\\|l$",
+   "biće!"
+  ],
+  [
+   "tako laka svliđuo",
+   "tako lako svladao"
+  ],
+  [
+   "uvigjavni\\|",
+   "uvigjavni!"
+  ],
+  [
+   ": » Trgujt",
+   ": »Trgujt"
+  ],
+  [
+   "sAdgu",
+   "snagu"
+  ],
+  [
+   "nad njul«",
+   "nad nju!«"
+  ],
+  [
+   "savršenstvu \\|:$",
+   "savršenstvu!"
+  ],
+  [
+   "mimcigjemo",
+   "mimoigjemo"
+  ],
+  [
+   "; < ili:",
+   "; ili:"
+  ],
+  [
+   "^\\*“ ",
+   ""
+  ],
+  [
+   " ': (?=\\d\\.)",
+   " "
+  ],
+  [
+   "od- ?godio; pa",
+   "odgodio; pa"
+  ],
+  [
+   "slatkosti u ghrkosinig",
+   "slatkosti u gorkosti"
+  ],
+  [
+   "(?<=[a-z])kama\\. nose",
+   "kama nose"
+  ],
+  [
+   "nevolji\\. biti",
+   "nevolji biti"
+  ],
+  [
+   "klonuti će\\. e$",
+   "klonuti će."
+  ],
+  [
+   "donaša '$",
+   "donaša!"
+  ],
+  [
+   "nemarnim|ne\\. marnim",
+   "nemarnim"
+  ],
+  [
+   "protiv\\. štine",
+   "protivštine"
+  ],
+  [
+   "dijel\\. nici",
+   "dijelnici"
+  ],
+  [
+   "ma\\. se drže,\\.",
+   "ma se drže,"
+  ],
+  [
+   "i' pazimo",
+   "i pazimo"
+  ],
+  [
+   "tko mi je\\s+većma",
+   "tko mi je većma"
+  ]
+ ],
+ "names": [
+  "ovozemne",
+  "pritušiti",
+  "neumrtven",
+  "neumrtvene",
+  "neumrtveno",
+  "neumrtvenim",
+  "neumrtvenima",
+  "smutljiv",
+  "započmeš",
+  "čišćerije",
+  "pedepšu",
+  "pedepšem",
+  "samoljubi",
+  "nepresahnjivi",
+  "predusretno",
+  "preodabranja",
+  "preodabranju",
+  "upodobi",
+  "upodobiti",
+  "usmjeljuje",
+  "usmjeliš",
+  "usmjeluju",
+  "posižemo",
+  "nazrijevaš",
+  "prišaptivanjima",
+  "prišapćivanje",
+  "najlagljim",
+  "bojazlivo",
+  "bojazljivom",
+  "oćutnom",
+  "hlepnje",
+  "cmurne",
+  "spljetke",
+  "spljetaka",
+  "razblažujuće",
+  "oživljaj",
+  "prigledavati",
+  "najshodnijih",
+  "najkrepčijih",
+  "vrločašćeni",
+  "zasvjedočujemo",
+  "promislit",
+  "pripovječice",
+  "ćelici",
+  "kretaju",
+  "prostođušni",
+  "čuske",
+  "ćutljivosti",
+  "legjama",
+  "krhkoće",
+  "suredovnicima",
+  "posluhneš",
+  "izvojštuje",
+  "nesnosljivije",
+  "pedepsati",
+  "oblizavost",
+  "zanovetaš",
+  "sprovodiča",
+  "dušeku",
+  "sebeljubo",
+  "podgrizuje",
+  "uzlovoljuje",
+  "požrtovno",
+  "ukrjepljuje",
+  "pokrjepljuje",
+  "nekorisno",
+  "rastresivao",
+  "osvjedočujuća",
+  "naobraženijih",
+  "neuskolebivo",
+  "veledušja",
+  "koncemplacije",
+  "poletnu",
+  "površan",
+  "zavrijediti",
+  "vigjevaju",
+  "zvjesna",
+  "ethike",
+  "contempatio",
+  "mekoputan",
+  "zastrančiti",
+  "licemjercima",
+  "poduzimlje",
+  "pretnje",
+  "posižem",
+  "poniživanje",
+  "poučaješ",
+  "vladati",
+  "pakosnik",
+  "sjegurnim",
+  "sjeguran",
+  "privagja",
+  "zamiću",
+  "pravilce",
+  "uporavljamo",
+  "uljiku",
+  "nutrinjom",
+  "odavaju",
+  "susriću",
+  "upotrebljujemo",
+  "manne",
+  "zauzdaje",
+  "doživili",
+  "odzgo",
+  "uvidit",
+  "pohodi",
+  "pretresivanjem",
+  "podlogi"
+ ],
+ "notes": "^(['’*]+ ?\\)|[1-9] ?\\) )"
+}

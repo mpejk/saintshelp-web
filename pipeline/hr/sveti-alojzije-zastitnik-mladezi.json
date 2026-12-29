@@ -1,0 +1,348 @@
+{
+ "title": "Sv. Alojzio, zaštitnik i uzornik kršćanske mladeži",
+ "author": "Nepoznat pisac",
+ "dates": "",
+ "about": "Knjižica za školsku mladež, sastavljena po nalogu Duhovnoga stola zagrebačkoga: život svetoga Alojzija, način štovanja i molitve. Pisac se u knjizi ne potpisuje. Izostavljeni su predgovor, pravila Družbe sv. Alojzija, popis oprosta, litanije, pjesma, spomendani i, jer su slabo čitljivi, promatranja s odlukama i vježbe za svaki dan",
+ "translator": "",
+ "edition": "Zagreb, Brzotiskom Dragutina Albrehta (predgovor potpisan 1863.)",
+ "written": "1860. – 1863.",
+ "shelf": "lives",
+ "order": 56,
+ "ia": "sv_alojzio_zastitnik_i_uzornik_krscanske_mladezi",
+ "file": 0,
+ "twin": "",
+ "evidence": "SV. ALOJZIO ZAŠTITNIK I UZORNIK KRŠĆANSKE MLADEŽI. S povlasticom duh. stola zagrebačkoga. U ZAGREBU. Brzotiskom Dragutina Albrehta. (Predgovor je potpisan: „U popa po 1863.“)",
+ "rights": "Tiskano u Zagrebu oko 1863. (godina iz predgovora); pisac nije naveden.",
+ "text": [
+  [
+   "^Život\\ sv\\.\\ Alojzia\\.$(?=\\n+S\\.\\ Alojzio\\ bijaše\\ visoka\\ i\\ plemenita\\ roda\\.\\ Otac$)",
+   "\n••• Život sv. Alojzia\n\n•••• Djetinstvo Alojzievo\n"
+  ],
+  [
+   "^Alojzio\\ odabire\\ stalež\\.$",
+   "\n•••• Alojzio odabire stalež i borbe, koje u tom ima svladati\n"
+  ],
+  [
+   "^Alojzio\\ kao\\ novak\\.$",
+   "\n•••• Alojzio kao novak\n"
+  ],
+  [
+   "^Alojzio\\ u\\ Napulju\\ i\\ opet\\ u\\ Rimu\\.$",
+   "\n•••• Alojzio u Napulju i opet u Rimu\n"
+  ],
+  [
+   "^Alojzio\\ čini\\ redovni\\ zavjet\\ i\\ prima\\ manje\\ redove\\.$",
+   "\n•••• Alojzio čini redovni zavjet i prima manje redove\n"
+  ],
+  [
+   "^Alojzio\\ miri\\ svojtu\\.$",
+   "\n•••• Alojzio miri svojtu\n"
+  ],
+  [
+   "^Alojzio\\ opet\\ u\\ Rimu\\.$",
+   "\n•••• Alojzio opet u Rimu\n"
+  ],
+  [
+   "^Alojzio\\ dvori\\ bolestnik\\#\\.$",
+   "\n•••• Alojzio dvori bolestnike\n"
+  ],
+  [
+   "^Alojszieva\\ smrt,\\ pogreb\\ i\\ čudesa,$",
+   "\n•••• Alojzieva smrt, pogreb i čudesa\n"
+  ],
+  [
+   "^s\\ Alojzia\\ proglašuju\\ za\\ svetica\\.\\ :$",
+   "\n•••• Alojzia proglašuju svetcem\n"
+  ],
+  [
+   "^Dva\\ pisma\\ Alojzieva\\ na\\ mater,\\ i\\ priprava\\ na\\ smrt,$",
+   "\n•••• Dva pisma Alojzieva na mater, i priprava na smrt\n"
+  ],
+  [
+   "^Družba\\ sv\\.\\ Alojzia\\ Gonzage\\.$(?=\\n+Odobriše\\ ju\\ \\#\\ nadariše\\ oprostom\\ Benedikt$)",
+   "\n••• Družba sv. Alojzia Gonzage\n"
+  ],
+  [
+   "^Sest\\ tjedanah$",
+   "\n••• Šest tjedanah na čast sv. Alojziu\n"
+  ],
+  [
+   "^Pouka\\.$",
+   "\n•••• Pouka\n"
+  ],
+  [
+   "^Način\\ štovanja\\.$",
+   "\n•••• Način štovanja\n"
+  ],
+  [
+   "^Posvetba\\ pobožnosti\\ za\\ svaki\\ tjedan\\.$",
+   "\n•••• Posvetba pobožnosti za svaki tjedan\n"
+  ],
+  [
+   "^I\\ Tjedan\\.\\n+Promatranje\\ o\\ poniznosti\\.$",
+   "\n•••• Prvi tjedan. Promatranje o poniznosti\n"
+  ],
+  [
+   "^II\\.\\ Tjedan\\.\\n+Promatranje\\ o\\ čistoći\\ ili\\ nevinosti\\.$",
+   "\n•••• Drugi tjedan. Promatranje o čistoći ili nevinosti\n"
+  ],
+  [
+   "^TIL\\ Tjedan\\.\\n+Promatranje\\ o\\ pokori\\.$",
+   "\n•••• Treći tjedan. Promatranje o pokori\n"
+  ],
+  [
+   "^IV\\.\\ Tjedan\\.\\ \\|\\ m\\n+Promatranje\\ o\\ presv\\.\\ oltarskom\\ otaj\\n+'\\ stvu,\\ \\|$",
+   "\n•••• Četvrti tjedan. Promatranje o presv. oltarskom otajstvu\n"
+  ],
+  [
+   "^V\\.\\ Tjedan\\n+Promatranje\\ o\\ štovanju\\ bl\\.\\ djevice\\n+Marije\\.$",
+   "\n•••• Peti tjedan. Promatranje o štovanju bl. djevice Marije\n"
+  ],
+  [
+   "^VL\\ Tjedan\\.\\n+Promatranje\\ o\\ ljubavi\\ Boga\\ i\\ iskrnjega\\.$",
+   "\n•••• Šesti tjedan. Promatranje o ljubavi Boga i iskrnjega\n"
+  ],
+  [
+   "^Odluka\\.$(?=\\n+Ohološću\\ svlada\\ zlotvor\\ čovjeka,\\ nje\\ ću$)",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^Odluka\\.$(?=\\n+Tko\\ srne\\ u\\ pogebelj,\\ u\\ njoj\\ će\\ i\\ saglaniti\\.$)",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^Odluka\\.\\ :$",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^Odluka\\.$(?=\\n+U\\ jutro\\ €\\ u\\ večer\\ kleknuti\\ ću\\ naprama$)",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^Odluka\\.$(?=\\n+\\|\\ Moliti\\ ću\\ svaka\\ dan\\ ovoga\\ tjedna\\ sabrano$)",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^\\|\\ Odluka\\.$",
+   "\n••••• Odluka\n"
+  ],
+  [
+   "^Molitva\\.$(?=\\n+Dveti\\ Alojzio,\\ preliepi\\ uzore\\ ponizno\\-$)",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^A\\ Molitva\\.$",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Molitva\\.$(?=\\n+Sv\\.\\ Alojzio,\\ nedužni\\ pokorniče!\\ koj\\ si$)",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Molitva\\.\\ \\|$",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Molitva\\.$(?=\\n+Sv\\.\\ Alojzio,\\ veliki\\ ugodniče\\ i\\ milovane$)",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Molitva\\.$(?=\\n+Sv\\.\\ Alojzio!\\ evo\\ ja\\ sam\\ kršćanin,\\ pa$)",
+   "\n••••• Molitva\n"
+  ],
+  [
+   "^Litanije$",
+   "\n•••• Litanije\n"
+  ],
+  [
+   "^Molitva\\ sv:\\ Fidela\\ Sigmarinžana\\.$",
+   "\n••• Molitva sv. Fidela Sigmarinžana\n"
+  ],
+  [
+   "^Vješbe\\ za\\ svaki\\ dan\\ preko\\ tjedna\\.$",
+   "\n••• Vježbe za svaki dan preko tjedna\n"
+  ],
+  [
+   "^Nedjelja\\.$",
+   "\n•••• Nedjelja\n"
+  ],
+  [
+   "^Ponedjeljak\\.$",
+   "\n•••• Ponedjeljak\n"
+  ],
+  [
+   "^Utorak\\.$",
+   "\n•••• Utorak\n"
+  ],
+  [
+   "^Srieda\\.$",
+   "\n•••• Srieda\n"
+  ],
+  [
+   "^Četvrtak\\.$",
+   "\n•••• Četvrtak\n"
+  ],
+  [
+   "^Petak\\.$",
+   "\n•••• Petak\n"
+  ],
+  [
+   "^Subota\\.$",
+   "\n•••• Subota\n"
+  ],
+  [
+   "^Strieloviti\\ uzdasi\\.$",
+   "\n•••• Strieloviti uzdasi\n"
+  ],
+  [
+   "^Spomenđani\\ sv\\.\\ Alojzia$",
+   "\n••• Spomendani\n"
+  ],
+  [
+   "^Jutarnja\\ molitva\\n+za\\ šest\\ Alojzijevih\\ tjedanah\\ kao$",
+   "\n••• Molitve\n\n•••• Jutarnja molitva za šest Alojzijevih tjedanah kao dobra nakana\n"
+  ],
+  [
+   "^Večernja\\ molitva\\.$",
+   "\n•••• Večernja molitva\n"
+  ],
+  [
+   "^Molitva\\ sv\\.\\ Alojziu\\n+za\\ sretan\\ izbor\\ staleža\\.$",
+   "\n•••• Molitva sv. Alojziu za sretan izbor staleža\n"
+  ],
+  [
+   "^Molitva\\ sv\\.\\ Alojziu\\n+za\\ zaštitu\\ u\\ nauku\\.$",
+   "\n•••• Molitva sv. Alojziu za zaštitu u nauku\n"
+  ],
+  [
+   "^Svakdanja\\ oprostna\\ molitva\\.$",
+   "\n•••• Svakdanja molitva\n"
+  ],
+  [
+   "^:\\ Molitva\\n+za\\ postojanost\\ u\\ dobru\\.$",
+   "\n•••• Molitva za postojanost u dobru\n"
+  ],
+  [
+   "^Molitva\\n+za\\ zdravje\\ očih\\.$",
+   "\n•••• Molitva za zdravje očih\n"
+  ],
+  [
+   "^Molitva\\ bl\\.\\ djevici\\ Mariji\\ za\\ čistoću\\.$",
+   "\n•••• Molitva bl. djevici Mariji za čistoću\n"
+  ],
+  [
+   "^Misne\\ molitve\\.$",
+   "\n••• Misne molitve\n"
+  ],
+  [
+   "^Molitva\\ poslie\\ sv\\.\\ mise\\.\\n+\\(Klemens\\ VIII,\\ podieli\\ za\\ ovu\\ molitvu\\ mnogo\\ oprosta\\.\\)$",
+   "\n••• Molitva poslie sv. mise\n"
+  ],
+  [
+   "^Izpovjedne\\ molitve\\.$",
+   "\n••• Izpovjedne molitve\n"
+  ],
+  [
+   "^Pričestne\\ molitve\\.$",
+   "\n••• Pričestne molitve\n"
+  ],
+  [
+   "^Ufanje\\.$",
+   "\n•••• Ufanje\n"
+  ],
+  [
+   "^Molitva\\ sv\\.\\ Tome\\ Akvina\\.$",
+   "\n•••• Molitva sv. Tome Akvina\n"
+  ],
+  [
+   "^Molitva\\ sv\\.\\ Alojziu\\ prije\\ svete\\n+pričesti\\.$",
+   "\n•••• Molitva sv. Alojziu prije svete pričesti\n"
+  ],
+  [
+   "^Hvala\\.$",
+   "\n•••• Hvala\n"
+  ],
+  [
+   "^Ljubav\\.$",
+   "\n•••• Ljubav\n"
+  ],
+  [
+   "(?<=\\w) [—–](\\n+)(?=\\S)",
+   "\\1— "
+  ]
+ ],
+ "start": "^••• Život sv",
+ "stop": "^Kazalo\\.$",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "skip": "Družba sv|Litanije|Spomendani|Promatranje o [^>]*$|> Odluka|Vježbe za",
+ "alike": false,
+ "notes": "^\\*+\\)",
+ "run": "Digitized by|^\\W*Google\\W*$",
+ "sub": [
+  [
+   "(?<=[a-zčćšžđ,;!.] )[t€#+](?= [a-zčćšžđ„])",
+   "i"
+  ],
+  [
+   "(?<=[a-zčćšžđ,;] )[12](?= [a-zčćšžđ])",
+   "i"
+  ],
+  [
+   "^[€#+](?= [a-zčćšžđ])",
+   "i"
+  ],
+  [
+   "[„«»]?\\(\\((?=\\w)",
+   "«"
+  ],
+  [
+   "(?<=[\\w.,!?])\\)\\)",
+   "»"
+  ],
+  [
+   "_+(?=\\w)|(?<=\\w)_+",
+   ""
+  ],
+  [
+   "(?:^|(?<= ))(?!•••)[|_<>=*#\\\\/€©®^~{}§•■]+(?= |$)",
+   ""
+  ],
+  [
+   "[|\\\\]+",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ]
+ ],
+ "fix": [],
+ "words": {},
+ "names": [
+  "generao",
+  "godišće",
+  "markez",
+  "markeza",
+  "markezica",
+  "markezu",
+  "molitvenica",
+  "udostoja",
+  "umiljnim",
+  "valjalim",
+  "žalne"
+ ]
+}

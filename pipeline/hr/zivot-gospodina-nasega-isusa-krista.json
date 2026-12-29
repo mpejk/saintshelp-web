@@ -1,8 +1,8 @@
 {
  "title": "Život Gospodina našega Isusa Krista kako ga četiri evangjelista opisuju",
  "author": "Georgije Heser",
- "dates": "1609. – 1686.",
- "about": "Isusovac",
+ "dates": "1609. – poslije 1676.",
+ "about": "Isusovac. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
  "translator": "dr. Josip Stadler, koji je knjigu dijelom popravio i popunio",
  "edition": "Zagreb, Društvo sv. Jeronima, 1895. – 1897.",
  "written": "",
@@ -12,7 +12,7 @@
  "file": 0,
  "twin": "",
  "evidence": "ŽIVOT GOSPODINA NAŠEGA ISUSA KRISTA KAKO GA ČETIRI EVANGJELISTA OPISUJU OD GEORGIJA HESERA ISUSOVCA. Preveo iz latinskoga jezika, a dijelom popravio i popunio Dr. JOSIP STADLER METROPOLITA I NADBISKUP VRHBOSANSKI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. Knjiga I. ZAGREB. TISAK DIONIČKE TISKARE. 1895. (Knjiga II. 1896., Knjiga III. 1897.)",
- "rights": "Georgije Heser (Georg Heser D. I.) † 1686., Josip Stadler † 1918.; tiskano 1895. – 1897.",
+ "rights": "Georgije Heser (Georg Heser D. I.), rođen 1609., umro poslije 1676.; Josip Stadler † 1918.; tiskano 1895. – 1897.",
  "start": "^•• Dijel prvi",
  "stop": "^Svršetak",
  "cuts": [
@@ -1520,7 +1520,7 @@
    "\n\n•• Dijel četvrti. O nauku Kristovu\n\n"
   ],
   [
-   "^DIJEL PETI\\.\\n+—ho—\\n+LO nauku Kristovu rečenu jasnimi\\n+riječmi\\n+i\\. Nauka\\.$",
+   "^DIJEL PETI\\.\\n+—ho—\\n+LO nauku Kristovu rečenu jasnimi\\n+riječmi$",
    "\n\n•• Dijel peti. O nauku Kristovu rečenu jasnimi riječmi\n\n"
   ],
   [
@@ -3401,6 +3401,38 @@
   [
    "\\bZrigoda\\b",
    "prigoda"
+  ],
+  [
+   "I sad dakako po evangjelju Krist govori:.*?zemaljskimi \\(Aug\\.\\)\\.",
+   "[…]"
+  ],
+  [
+   "Priljubila se uz Židove do danas.*?dobili \\(Beda\\)\\.*",
+   "[…]"
+  ],
+  [
+   "Baraba, koji je bunio svijet, pušten je.*?imati mira \\(Hier\\.\\)\\.",
+   "[…]"
+  ],
+  [
+   "Do današnjega dana to prokletstvo leži.*?od njih \\(Hier\\.\\)\\.",
+   "[…]"
+  ],
+  [
+   "A timi tminami ističe se.*?smetnja izražavaju\\.",
+   "[…]"
+  ],
+  [
+   "(Dvor njihov da bude pust \\(ps\\. 68\\)), navlaš se kazuje.*?kupljenoj\\.",
+   "\\1. […]"
+  ],
+  [
+   "(Neka čude stan njihov pust \\(ps\\. 68\\)) rečeno je upravo o Židovih.*?kupljenoj\\.",
+   "\\1 […]"
+  ],
+  [
+   "\\(Rom\\. 10\\)\\. A kad se odbaci narod židovski,.*?poganski \\(Rem\\.\\)\\.",
+   "(Rom. 10). […]"
   ]
  ],
  "names": [

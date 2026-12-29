@@ -32,7 +32,7 @@ checks the texts, the search and the built site.
 | `library/hr/` | The same for the Croatian books. |
 | `library/catalog.json` | Title, author, translator, edition, year and origin of each book. The readable version is [CATALOGUE.md](CATALOGUE.md). |
 | `data/`, `data/hr/` | What the search needs in each language: one small vector per passage, and a small language model that turns a question into a vector. |
-| `site/` | The generator (`build.mjs`), the browser code (`src/`), the two editions (`editions.mjs`), the chosen passages for each subject (`themes.json`, `themes.hr.json`), everyday situations that steer the search (`situations*.txt`), the feasts of the Roman calendar of 1954 (`calendar.txt`). |
+| `site/` | The generator (`build.mjs`), the browser code (`src/`), the two editions (`editions.mjs`), the chosen passages for each subject (`themes.json`, `themes.hr.json`), everyday situations that steer the search (`situations*.txt`) and the passages chosen for them (`answers.json`, `answers.hr.json`), the feasts of the Roman calendar of 1954 (`calendar.txt`). |
 | `pipeline/`, `pipeline/hr/` | Python scripts that import books and compute `data/`. Needed only when books change. |
 | `test/` | The automated checks. |
 
@@ -40,7 +40,7 @@ checks the texts, the search and the built site.
 
 1. The question is matched by wording (an ordinary word index, instant).
 2. A small model, running in the visitor's browser, compares its meaning with every passage.
-3. The same model finds the everyday situation the question is about ("should I exercise" is about care of health and recreation, not "spiritual exercises"), and the search also looks for the way old books speak of that matter. The situations are only used to find passages; they are never shown.
+3. The same model finds the everyday situation the question is about ("should I exercise" is about care of health and recreation, not "spiritual exercises"), and the search also looks for the way old books speak of that matter. If passages were chosen by hand for that situation, they come first. The situations themselves are never shown.
 4. All of this is combined, at most two passages per author are shown first, and weak matches are left out. If nothing is close enough, the site says so.
 
 The model can compare texts. It cannot write any. Questions never leave the device. Questions typed in the other language are matched to search words of the books' language (`site/src/vocabulary.js`, `site/src/question-hr.js`); quotations are not translated.
@@ -59,7 +59,7 @@ For a Croatian book: write `pipeline/hr/<slug>.json` (title, author, translator,
 
 `node site/try.mjs "your question"` (with `EDITION=hr` for the Croatian books) prints what the site would answer.
 
-Passage numbers can shift when a book's text changes. `site/themes.json` refers to passages by number, and `pipeline/refresh.sh` moves those references along with the text.
+Passage numbers can shift when a book's text changes. `site/themes*.json` and `site/answers*.json` refer to passages by number; the refresh scripts move those references along with the text.
 
 ## Publish
 
@@ -75,4 +75,4 @@ The first SaintsHelp (Next.js, Supabase, Voyage AI, accounts) is kept on the bra
 
 ## Rights
 
-The books are in the public domain in the United States. The fonts (Libre Bodoni, Gentium Book Plus, Alegreya Sans) are under the SIL Open Font License; the licences are in `site/static/fonts/`.
+The books are in the public domain in the United States. The fonts (Old Standard, Gentium Book Plus) are under the SIL Open Font License; the licences are in `site/static/fonts/`.

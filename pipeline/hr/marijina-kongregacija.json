@@ -1,0 +1,1054 @@
+{
+ "title": "Marijina kongregacija. Poučna i molitvena knjižica",
+ "author": "Dva svećenika (Sarajevo)",
+ "dates": "19. stoljeće",
+ "about": "Imena dvojice svećenika nijesu navedena u knjizi",
+ "translator": "",
+ "edition": "Drugo, iz „Vrhbosne“ preštampano i umnoženo izdanje, Sarajevo, naklada Preč. kaptola vrhbosanskoga, 1898. Izostavljeni su oprosti, obredi, pravila, povijesni popisi, litanije, latinski dijelovi i pjesme.",
+ "written": "1898.",
+ "shelf": "mary",
+ "order": 60,
+ "ia": "marijina_kongregacija_poucna_i_molitvena_knjizica_1898",
+ "file": 0,
+ "evidence": "Naslovna strana: „Marijina kongregacija. Poučna i molitvena knjižica. Priredila dva svećenika. Drugo iz „Vrhbosne“ preštampano i umnoženo izdanje. Odobrio prečasni ordinarijat vrhbosanski. Sarajevo. Naklada preč. kaptola vrhbosanskoga. 1898.“ Napomena je datirana „U Sarajevu, na Blagovijest 1898.“ Priređivači nijesu imenovani.",
+ "rights": "Priređivači nepoznati; tiskano 1898.",
+ "start": "^§1 Posveta Bl",
+ "stop": "^PJESME",
+ "heads": [
+  [
+   1,
+   "^§1 "
+  ],
+  [
+   2,
+   "^§2 "
+  ]
+ ],
+ "titled": false,
+ "cuts": [
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ]
+ ],
+ "text": [
+  [
+   "^\\(ŠPosveta \\$1\\. \\&/\\. Marili\\.\\n+\\(Običajna u kongregaciji\\.\\)(?=\\n+Presveta Djevice i Majko Božja Marijo!)",
+   "\n§1 Posveta Bl. Dj. Mariji\n"
+  ],
+  [
+   "^Tisak „Bosanske Pošte\\* u Sarajevu\\.(?=\\n+Napomena\\.)",
+   "\n§X\n"
+  ],
+  [
+   "^I\\. Osnutak i razvitak\\.(?=\\n+God\\. 1563\\. živio je u Rimu mlad redovnik)",
+   "\n§1 Pouka o kongregaciji. I. Osnutak i razvitak\n"
+  ],
+  [
+   "^III\\. Svrha\\.(?=\\n+Svakoj se stvari može označiti dvostruka)",
+   "\n§1 Pouka o kongregaciji. III. Svrha\n"
+  ],
+  [
+   "^IV\\. Štovanje Majke Božje\\.(?=\\n+Ići za kršćanskom savršenošđu i za apostolskom)",
+   "\n§1 Pouka o kongregaciji. IV. Štovanje Majke Božje\n"
+  ],
+  [
+   "^V\\. Sredstva\\.(?=\\n+Kad je tako uzvišena svrha kongregaciji)",
+   "\n§1 Pouka o kongregaciji. V. Sredstva\n"
+  ],
+  [
+   "^VI\\. Plodovi\\.(?=\\n+Cujmo o tome jednoga od najvjerodostojnijih)",
+   "\n§1 Pouka o kongregaciji. VI. Plodovi\n"
+  ],
+  [
+   "^VIII\\. Dužnosti\\.(?=\\n+Svako društvo, kako podaj e razne pogodnosti)",
+   "\n§1 Pouka o kongregaciji. VIII. Dužnosti\n"
+  ],
+  [
+   "^II\\. U r e d b a\\.(?=\\n+Sto je kongregacija \\? Je li ona možda jedna)",
+   "\n§1 Pouka o kongregaciji. II. Uredba\n"
+  ],
+  [
+   "^VII\\. Oprosti i povlastice\\.(?=\\n+U plodove Zbora Marijina moramo ubrojiti)",
+   "\n§X\n"
+  ],
+  [
+   "^IX\\. Uveden je kongregacije\\.(?=\\n+Za veleč\\. gg\\. svećenike, koji su radi uvesti)",
+   "\n§X\n"
+  ],
+  [
+   "^U čistoći duše i tijela\\.(?=\\n+BI\\. Dj\\. Marija, majka i kraljica zbornikova,)",
+   "\n§2 U čistoći duše i tijela\n"
+  ],
+  [
+   "^U bogoljubnosti\\.(?=\\n+Prava bogoljubnost ne sastoji se u tome, da)",
+   "\n§2 U bogoljubnosti\n"
+  ],
+  [
+   "^I\\. Jutarnje molitve\\.(?=\\n+U ime Oca f i Sina f i Duha Svetoga f)",
+   "\n§1 Jutarnje molitve\n"
+  ],
+  [
+   "^Molitva za umiruće\\.(?=\\n+0 preblagi Isuse, ljubitelju duša, molim te za)",
+   "\n§2 Molitva za umiruće\n"
+  ],
+  [
+   "^II\\. Večernja molitva\\.(?=\\n+Prostirem se pred tobom i klanjam se tebi,)",
+   "\n§1 Večernja molitva\n"
+  ],
+  [
+   "^III\\. Misne molitve\\.\\n+Pripravna molitva\\.(?=\\n+Pred tobom padam u duhu poniznosti i u)",
+   "\n§1 Misne molitve\n\n§2 Pripravna molitva\n"
+  ],
+  [
+   "^\\(Ili moli ovu kraću prikaznu molitvu\\)\\.(?=\\n+Vječni Oče, dopusti, da ti presveto Srce Isusa)",
+   "\n§2 Kraća prikazna molitva\n"
+  ],
+  [
+   "^Pristupna molitva\\.(?=\\n+U poniznosti padam pred tobom, o Gospodine,,)",
+   "\n§2 Pristupna molitva\n"
+  ],
+  [
+   "^Slava\\.(?=\\n+Slava Bogu na visini, a mir ljudima na zemlji)",
+   "\n§2 Slava\n"
+  ],
+  [
+   "^Molitva\\.(?=\\n+Čuvaj nas i brani, Gospodine, na molbu bla\\-)",
+   "\n§2 Molitva\n"
+  ],
+  [
+   "^Vjerovanje\\.(?=\\n+Vjerujem u Boga, Oca svemogućega, stvoritelja)",
+   "\n§2 Vjerovanje\n"
+  ],
+  [
+   "^Predslavlje\\.(?=\\n+U istinu je vrijedno i pravo, a naša dužnost)",
+   "\n§2 Predslavlje\n"
+  ],
+  [
+   "^Skrovna misa\\.(?=\\n+Molimo te dakle ponizno, preblagi Oče, po)",
+   "\n§2 Skrovna misa\n"
+  ],
+  [
+   "^Poslije pretvorbe\\.(?=\\n+Po opomeni ljubeznoga Sina tvoga, Otkupi\\-)",
+   "\n§2 Poslije pretvorbe\n"
+  ],
+  [
+   "^Pričest\\.(?=\\n+Jaganjče Božji, koji odnimaš grijehe svijeta:)",
+   "\n§2 Pričest\n"
+  ],
+  [
+   "^Posljednji blagoslov\\.(?=\\n+Primi, o presveto 'Trojstvo, milostivo žrtvu)",
+   "\n§2 Posljednji blagoslov\n"
+  ],
+  [
+   "^Posljednje evangjelje\\.(?=\\n+Isuse, vječna Riječi Očeva, ti si postao čovjek)",
+   "\n§2 Posljednje evangjelje\n"
+  ],
+  [
+   "^Poslij e svete mise\\.(?=\\n+Predobri Bože! Hvala ti, što si mi dao milost,)",
+   "\n§2 Poslije svete mise\n"
+  ],
+  [
+   "^IV\\. Pohod presvetoga oltarskog sakramenta\\.\\n+\\(Od sv\\. Alfonza Liguorija\\)(?=\\n+Gospodine moj Isuse Kriste, koji od ljubavi)",
+   "\n§1 Pohod presvetoga oltarskog sakramenta (od sv. Alfonza Liguorija)\n"
+  ],
+  [
+   "^Duhovna sv\\. pričest\\.(?=\\n+Isuse moj! Ja vjerujem, da si prisutan u)",
+   "\n§2 Duhovna sv. pričest\n"
+  ],
+  [
+   "^Preporuka BI\\. Djevici Mariji\\.\\n+\\(Od sv\\. Alfonza Liguorija\\.\\)(?=\\n+Blažena Djevice, bez grijeha začeta, i majko)",
+   "\n§2 Preporuka Bl. Djevici Mariji (od sv. Alfonza Liguorija)\n"
+  ],
+  [
+   "^V\\. Pobožnost k Presv\\. Srcu Isusovu\\.\\n+Litanije o Presv\\. Srcu Isusovu\\.(?=\\n+Gospodine, smiluj se!)",
+   "\n§X\n"
+  ],
+  [
+   "^Posveta Presv\\. Srcu Isusovu\\.(?=\\n+Preslatki Isuse, izvore ljubavi, Oče smilovanja,)",
+   "\n§1 Posveta Presv. Srcu Isusovu\n"
+  ],
+  [
+   "^Otprošnja k Presvetomu Srcu Isusa Krista\\.\\n+Ova se otprošnja može moliti svaki prvi petak \\(ili\\n+svaku prvu nedjelju\\) pred presvetim sakramentom\\.(?=\\n+Predragi Isuse, vrijedan svakoga klanjanja,)",
+   "\n§1 Otprošnja k Presvetomu Srcu Isusa Krista\n"
+  ],
+  [
+   "^VI\\. Ispovjedne molitve\\.\\n+Prije ispovijedi\\.(?=\\n+Predragi moj Bože i Oče, kolike si mi već)",
+   "\n§1 Ispovjedne molitve\n\n§2 Prije ispovijedi\n"
+  ],
+  [
+   "^P o s lij e ispovijedi\\.(?=\\n+Hvala ti, predobri Bože, iz svega srca, što si)",
+   "\n§2 Poslije ispovijedi\n"
+  ],
+  [
+   "^VII\\. Pričesne molitve\\.\\n+Djelo čugjenja\\.(?=\\n+0 čudesa ljubavi tvoje, premilostivi Gospodine)",
+   "\n§1 Pričesne molitve\n\n§2 Djelo čugjenja\n"
+  ],
+  [
+   "^Djelo poniženja\\.(?=\\n+Veliki, svemogući i strahoviti Bože, veličanstvo)",
+   "\n§2 Djelo poniženja\n"
+  ],
+  [
+   "^Djelo vjere\\.(?=\\n+0 tko će mi dati, preslatki Isuse, da pod)",
+   "\n§2 Djelo vjere\n"
+  ],
+  [
+   "^Djelo ufanja,(?=\\n+Preslatki Isuse, premogući i premilostivi po\\-)",
+   "\n§2 Djelo ufanja\n"
+  ],
+  [
+   "^Uz disanj e\\.(?=\\n+0 sveta gozbo, na kojoj se Krist prima, čini)",
+   "\n§2 Uzdisanje\n"
+  ],
+  [
+   "^Djelo za li vale\\. \\((?=\\n+Gospodine, Gospodine naš, šta je čovjek, da)",
+   "\n§2 Djelo zahvale\n"
+  ],
+  [
+   "^Djelo prinošenja\\.(?=\\n+Gospodine moj, Bože svemogući, Oče sina)",
+   "\n§2 Djelo prinošenja\n"
+  ],
+  [
+   "^Djelo prošnje\\.(?=\\n+Predobrostivi Gospodine Isukrste, stuđenče)",
+   "\n§2 Djelo prošnje\n"
+  ],
+  [
+   "^VIII\\. Molitva pobožna mladića\\.(?=\\n+Isuse, Spasitelju moj, koji ljubiš čiste duše,)",
+   "\n§1 Molitva pobožna mladića\n"
+  ],
+  [
+   "^IX\\. Trodnevnica ili Devetnica\\.(?=\\n+Kanoti priprava većim svetkovinama, ili, da)",
+   "\n§X\n"
+  ],
+  [
+   "^Razmišljanja o krjepostima sv\\. Alojzija\\.\\n+Prva nedjelja\\.\\n+Čuvanje nevinosti\\.(?=\\n+Prvo\\. Tko će izaći na goru Go\\-)",
+   "\n§1 Razmišljanja o krjepostima sv. Alojzija\n\n§2 Prva nedjelja. Čuvanje nevinosti\n"
+  ],
+  [
+   "^Druga nedjelja\\.\\n+Pobožnost spram presv\\. olt\\. sakramenta\\.(?=\\n+Prvo\\. Uspomenu na čudesa svoja)",
+   "\n§2 Druga nedjelja. Pobožnost spram presvetoga oltarskog sakramenta\n"
+  ],
+  [
+   "^Treća nedjelja\\.\\n+Štovanje blažene Djevice Marije\\.(?=\\n+Prvo\\. „Tko me nadje naći će život)",
+   "\n§2 Treća nedjelja. Štovanje blažene Djevice Marije\n"
+  ],
+  [
+   "^Četvrta nedjelja\\.\\n+Čednost\\.(?=\\n+Prvo\\. Čednost vaša bila poznata)",
+   "\n§2 Četvrta nedjelja. Čednost\n"
+  ],
+  [
+   "^Peta nedjelja\\.\\n+Ljubav bližnjega\\.(?=\\n+Prvo\\. ,,To je moja zapovijed, da se)",
+   "\n§2 Peta nedjelja. Ljubav bližnjega\n"
+  ],
+  [
+   "^Šesta nedjelja\\.\\n+Ljubav Boga\\.(?=\\n+Prvo\\. „Ljubi Gospodina Boga svoga)",
+   "\n§2 Šesta nedjelja. Ljubav Boga\n"
+  ],
+  [
+   "^Molitve na pojedine od ovih šest nedjelja\\.\\n+Ove molitve dovoljne su i bez posebnog\\n+razmišljanja, da uz ispovijed i pričest zađobijemo\\n+potpuni oprost\\.\\n+Prva nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, koji si u nevinosti)",
+   "\n§1 Molitve sv. Alojziju za šest nedjelja\n\n§2 Prva nedjelja\n"
+  ],
+  [
+   "^Druga nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti uzore u skrušenom)",
+   "\n§2 Druga nedjelja\n"
+  ],
+  [
+   "^Treća nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti savršeni nasljedova\\-)",
+   "\n§2 Treća nedjelja\n"
+  ],
+  [
+   "^Četvrta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti ljubavlju spram)",
+   "\n§2 Četvrta nedjelja\n"
+  ],
+  [
+   "^Peta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, premili moj zaštitniče,)",
+   "\n§2 Peta nedjelja\n"
+  ],
+  [
+   "^Šesta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti odabrani prijatelju)",
+   "\n§2 Šesta nedjelja\n"
+  ],
+  [
+   "^Molitvica sv\\. Alojziju za sv\\. čistoću\\.(?=\\n+Sveti, angjeoskom čistoćom urešeni Alojziju!)",
+   "\n§1 Molitvica sv. Alojziju za sv. čistoću\n"
+  ],
+  [
+   "^Molitva sv\\. Alojziju\\n+za sreoan izbor staleža\\.(?=\\n+Angjeoski mladiću, nevini sv\\. Alojziju! Ti si)",
+   "\n§1 Molitva sv. Alojziju za sretan izbor staleža\n"
+  ],
+  [
+   "^Litanije o sv\\. Alojziju\\.(?=\\n+Gospodine, smiluj se!)",
+   "\n§X\n"
+  ],
+  [
+   "^Djelo želje onoga, koji pristupa k\\n+nebeskomu stolu\\.(?=\\n+0 moj Isuse, moj preslatki Isuse, ljudskih)",
+   "\n§2 Djelo želje onoga, koji pristupa k nebeskomu stolu\n"
+  ]
+ ],
+ "sub": [
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "Đ",
+   "D"
+  ],
+  [
+   "(?i)^.{0,12}(Digiti\\S+ .{0,3}by|\\.?Goog?[lt]\\S{0,2}$|Googk).{0,14}$",
+   ""
+  ],
+  [
+   "^\\W{0,4}\\d{1,3} ?[-—–]?\\W{0,3}$",
+   ""
+  ],
+  [
+   "^\\d{0,2} ?\\*\\W*$",
+   ""
+  ],
+  [
+   "^[^\\w§]{0,3}[A-Za-z1]{0,2}\\W{0,3}$",
+   ""
+  ],
+  [
+   "\\bBI\\.",
+   "Bl."
+  ],
+  [
+   "(?<![\\w.,])0 (?=[a-zčćžšđA-ZČĆŽŠĐ])",
+   "O "
+  ],
+  [
+   "^\\(?(Svaki put )?(Oprost|\\d+ dana opro)[^)]*\\)?\\.?$",
+   ""
+  ],
+  [
+   "^Šest puta .*$",
+   ""
+  ],
+  [
+   "(?<=\\w)[*■•]+(?=\\W|$)",
+   ""
+  ],
+  [
+   "11 ?(?=[.,(]|$)",
+   "“"
+  ]
+ ],
+ "fix": [
+  [
+   "•—-",
+   "—"
+  ],
+  [
+   "(?<=[a-zčćžšđ]) ?•(?= )",
+   ""
+  ],
+  [
+   "(?<=\\S)[\\^~■•♦►*\\\\}{|_®]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(^| )[\\^~■•♦►*\\\\}{|_®<>#£]+(?= |$)",
+   ""
+  ],
+  [
+   "(^|(?<= ))[\\^~■•♦►*\\\\}{|_®£]+(?=\\w)",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ],
+  [
+   "\\bBl\\.? ?Dj\\.? ?M\\b",
+   "Bl. Dj. M"
+  ],
+  [
+   "(\\w)' ?(?=\\w{3})(?<=izbj')",
+   "\\1e"
+  ],
+  [
+   "izbj'gavati",
+   "izbjegavati"
+  ],
+  [
+   "za'titu",
+   "zaštitu"
+  ],
+  [
+   "po‘bivstvu",
+   "po bivstvu"
+  ],
+  [
+   "pošav put",
+   "pošav put"
+  ],
+  [
+   "tješk>",
+   "tješio"
+  ],
+  [
+   "megjusobn o",
+   "megjusobno"
+  ],
+  [
+   "toli v ?atre no",
+   "toli vatreno"
+  ],
+  [
+   "\\bnado- ?Tbiti\\b",
+   "nadobiti"
+  ],
+  [
+   "(?<=\\w)i j ednoj|posij ednoj",
+   "posljednjoj"
+  ],
+  [
+   "vanred\\.io",
+   "vanredno"
+  ],
+  [
+   "Mladi neki pitomae",
+   "Mladi neki pitomac"
+  ],
+  [
+   "„pramati “",
+   "„pramati“"
+  ],
+  [
+   "mladićem 1 \\*\\.",
+   "mladićem“."
+  ],
+  [
+   "\\bsVo",
+   "svo"
+  ],
+  [
+   "(?<=\\w) 1 \\)",
+   ""
+  ],
+  [
+   " \\.— ",
+   "; — "
+  ],
+  [
+   "„ (?=\\w)",
+   "„"
+  ],
+  [
+   "\\bu, a pod naslovom",
+   "“, a pod naslovom"
+  ],
+  [
+   "(?<![\\w])učenikš(?!\\w)",
+   "učenika"
+  ],
+  [
+   "(?<![\\w])gjaei(?!\\w)",
+   "gjaci"
+  ],
+  [
+   "(?<![\\w])giješnika(?!\\w)",
+   "grješnika"
+  ],
+  [
+   "(?<![\\w])pobožnusti(?!\\w)",
+   "pobožnosti"
+  ],
+  [
+   "(?<![\\w])dobrotir(?!\\w)",
+   "dobrotu"
+  ],
+  [
+   "(?<![\\w])dobročinsta(?!\\w)",
+   "dobročinstva"
+  ],
+  [
+   "(?<![\\w])čvista(?!\\w)",
+   "čvrsta"
+  ],
+  [
+   "(?<![\\w])vjeii(?!\\w)",
+   "vjeri"
+  ],
+  [
+   "(?<![\\w])gtješnika(?!\\w)",
+   "grješnika"
+  ],
+  [
+   "(?<![\\w])spiam(?!\\w)",
+   "spram"
+  ],
+  [
+   "(?<![\\w])satvorila(?!\\w)",
+   "stvorila"
+  ],
+  [
+   "(?<![\\w])večernieu(?!\\w)",
+   "večernicu"
+  ],
+  [
+   "(?<![\\w])generationesA(?!\\w)",
+   "generationes“"
+  ],
+  [
+   "(?<![\\w])maticekongregacije(?!\\w)",
+   "matice kongregacije"
+  ],
+  [
+   "(?<![\\w])bogoljuljnih(?!\\w)",
+   "bogoljubnih"
+  ],
+  [
+   "(?<![\\w])uščnva(?!\\w)",
+   "uščuva"
+  ],
+  [
+   "(?<![\\w])ovčas(?!\\w)",
+   "ovčas"
+  ],
+  [
+   "(?<![\\w])vogjćni(?!\\w)",
+   "vogjeni"
+  ],
+  [
+   "(?<![\\w])savršenošdu(?!\\w)",
+   "savršenošću"
+  ],
+  [
+   "(?<![\\w])sveudiljuo(?!\\w)",
+   "sveudiljno"
+  ],
+  [
+   "(?<![\\w])prvijenei(?!\\w)",
+   "prvijenci"
+  ],
+  [
+   "(?<![\\w])sugragjanit(?!\\w)",
+   "sugragjana"
+  ],
+  [
+   "(?<![\\w])nadnaravnobožanski(?!\\w)",
+   "nadnaravno-božanski"
+  ],
+  [
+   "(?<![\\w])hi et Uli(?!\\w)",
+   "hi et illi"
+  ],
+  [
+   "(?<![\\w])trećasila(?!\\w)",
+   "treća sila"
+  ],
+  [
+   "(?<![\\w])životuauktoritet(?!\\w)",
+   "životu — auktoritet"
+  ],
+  [
+   "(?<![\\w])zažto(?!\\w)",
+   "zašto"
+  ],
+  [
+   "(?<![\\w])žaea(?!\\w)",
+   "žaca"
+  ],
+  [
+   "(?<![\\w])rukelaglje(?!\\w)",
+   "ruke laglje"
+  ],
+  [
+   "(?<![\\w])jmuzdanju(?!\\w)",
+   "pouzdanju"
+  ],
+  [
+   "(?<![\\w])jestmajčino(?!\\w)",
+   "jest majčino"
+  ],
+  [
+   "(?<![\\w])njegoviu stupiše(?!\\w)",
+   "njegovih stupiše"
+  ],
+  [
+   "(?<![\\w])projrustio(?!\\w)",
+   "propustio"
+  ],
+  [
+   "(?<![\\w])žalnom riječju(?!\\w)",
+   "žalnom riječju"
+  ],
+  [
+   "(?<![\\w])pojmimladi(?!\\w)",
+   "pojmi mladi"
+  ],
+  [
+   "(?<![\\w])grijehosvetiti(?!\\w)",
+   "grijeh osvetiti"
+  ],
+  [
+   "(?<![\\w])kongrecija(?!\\w)",
+   "kongregacija"
+  ],
+  [
+   "(?<![\\w])praznikd(?!\\w)",
+   "praznika"
+  ],
+  [
+   "(?<![\\w])gjacikongreganiste(?!\\w)",
+   "gjaci kongreganiste"
+  ],
+  [
+   "(?<![\\w])pravosngje(?!\\w)",
+   "pravosugje"
+  ],
+  [
+   "(?<![\\w])paraguavskim(?!\\w)",
+   "paraguayskim"
+  ],
+  [
+   "(?<![\\w])povjestipapa(?!\\w)",
+   "povjesti papa"
+  ],
+  [
+   "(?<![\\w])grancice(?!\\w)",
+   "grančice"
+  ],
+  [
+   "(?<![\\w])grijehabarem(?!\\w)",
+   "grijeha barem"
+  ],
+  [
+   "(?<![\\w])umlazi(?!\\w)",
+   "ulazi"
+  ],
+  [
+   "(?<![\\w])šasvijem(?!\\w)",
+   "sasvijem"
+  ],
+  [
+   "(?<![\\w])zamislitikršćanin(?!\\w)",
+   "zamisliti kršćanin"
+  ],
+  [
+   "(?<![\\w])zborničkib(?!\\w)",
+   "zborničke"
+  ],
+  [
+   "(?<![\\w])potmušiea(?!\\w)",
+   "potmušica"
+  ],
+  [
+   "(?<![\\w])opiostiti(?!\\w)",
+   "oprostiti"
+  ],
+  [
+   "(?<![\\w])članovaApoštolstva(?!\\w)",
+   "članova Apoštolstva"
+  ],
+  [
+   "(?<![\\w])janijesam(?!\\w)",
+   "ja nijesam"
+  ],
+  [
+   "(?<![\\w])vijelte vijekova(?!\\w)",
+   "vijeke vijekova"
+  ],
+  [
+   "(?<![\\w])oprostionam(?!\\w)",
+   "oprostio nam"
+  ],
+  [
+   "(?<![\\w])sjedišob(?!\\w)",
+   "sjediš ob"
+  ],
+  [
+   "(?<![\\w])ognem ljubiti(?!\\w)",
+   "ognjem ljubiti"
+  ],
+  [
+   "(?<![\\w])tromu preljubeznome(?!\\w)",
+   "tvomu preljubeznome"
+  ],
+  [
+   "(?<![\\w])prežarlce(?!\\w)",
+   "prežarke"
+  ],
+  [
+   "(?<![\\w])nijesaui(?!\\w)",
+   "nijesam"
+  ],
+  [
+   "(?<![\\w])hezhožnosti(?!\\w)",
+   "bezbožnosti"
+  ],
+  [
+   "(?<![\\w])poliagjati(?!\\w)",
+   "pohagjati"
+  ],
+  [
+   "(?<![\\w])uzhlagiijem(?!\\w)",
+   "uzblagujem"
+  ],
+  [
+   "(?<![\\w])nzblaguje(?!\\w)",
+   "uzblaguje"
+  ],
+  [
+   "(?<![\\w])prildonitim(?!\\w)",
+   "priklonitim"
+  ],
+  [
+   "(?<![\\w])užganjern(?!\\w)",
+   "užganjem"
+  ],
+  [
+   "(?<![\\w])tjiela(?!\\w)",
+   "tijela"
+  ],
+  [
+   "(?<![\\w])ervku(?!\\w)",
+   "crvku"
+  ],
+  [
+   "(?<![\\w])tvojihza(?!\\w)",
+   "tvojih za"
+  ],
+  [
+   "(?<![\\w])sreej(?!\\w)",
+   "srce"
+  ],
+  [
+   "(?<![\\w])krv vioju(?!\\w)",
+   "krv moju"
+  ],
+  [
+   "(?<![\\w])prenzvišen(?!\\w)",
+   "preuzvišen"
+  ],
+  [
+   "(?<![\\w])poljnbljenoga(?!\\w)",
+   "poljubljenoga"
+  ],
+  [
+   "(?<![\\w])čirvara(?!\\w)",
+   "čuvara"
+  ],
+  [
+   "(?<![\\w])svetoshraništu(?!\\w)",
+   "svetohraništu"
+  ],
+  [
+   "(?<![\\w])pobodit ću crkvu(?!\\w)",
+   "pohodit ću crkvu"
+  ],
+  [
+   "(?<![\\w])spasiteljnik(?!\\w)",
+   "spasiteljnih"
+  ],
+  [
+   "(?<![\\w])polorom(?!\\w)",
+   "pokorom"
+  ],
+  [
+   "(?<![\\w])Kolegija Rimskogpod(?!\\w)",
+   "Kolegija Rimskog — pod"
+  ],
+  [
+   "(?<![\\w])Duli(?!\\w)",
+   "Duh"
+  ],
+  [
+   "(?<![\\w])prikazem,kao(?!\\w)",
+   "prikažem, kao"
+  ],
+  [
+   "(?<![\\w])Kristn(?!\\w)",
+   "Kristu"
+  ],
+  [
+   "(?<![\\w])O dobri(?!\\w)",
+   "O dobri"
+  ],
+  [
+   "(?<![\\w])brid drugim(?!\\w)",
+   "ili drugim"
+  ],
+  [
+   "(?<![\\w])tromu(?!\\w)",
+   "tvomu"
+  ],
+  [
+   "(?<![\\w])većina(?!\\w)",
+   "većma"
+  ],
+  [
+   "\\blie može",
+   "ne može"
+  ],
+  [
+   "\\b(lijepo|je|i) evala\\b",
+   "\\1 cvala"
+  ],
+  [
+   "mali Moj sije",
+   "mali Mojsije"
+  ],
+  [
+   "štovanje? 11 |(?<=[a-z]) 11 (?=[a-zA-Z„])",
+   "“ "
+  ],
+  [
+   "^’\\) Još",
+   "Još"
+  ],
+  [
+   "Marijina 1 ', ",
+   "Marijina“, "
+  ],
+  [
+   "\\bt\\. -j\\.",
+   "t. j."
+  ],
+  [
+   "\\bi\\. blagotvorno",
+   "i blagotvorno"
+  ],
+  [
+   "malo\\. ne",
+   "malo ne"
+  ],
+  [
+   "\\. “\\(",
+   ".“ ("
+  ],
+  [
+   "Marije “,",
+   "Marije“,"
+  ],
+  [
+   "(?<=\\w!) “",
+   "“"
+  ]
+ ],
+ "names": [
+  "kongreganista",
+  "kongreganiste",
+  "kongreganisti",
+  "kongreganist",
+  "docnije",
+  "bullama",
+  "bullom",
+  "pokrštenika",
+  "užljube",
+  "bdijemo",
+  "vrutki",
+  "pietate",
+  "literisque",
+  "progressus",
+  "tiare",
+  "praeses",
+  "sačinja",
+  "eksekutivnu",
+  "svjetovanja",
+  "dioništvo",
+  "ovčas",
+  "privedenje",
+  "povedavši",
+  "nepredobitnim",
+  "pramati",
+  "željkuje",
+  "ustolidba",
+  "sugragjana",
+  "tajinstvenoj",
+  "tridentsko",
+  "prisizanje",
+  "mejdanu",
+  "bistvuje",
+  "predusreta",
+  "žaca",
+  "angelificata",
+  "samaritskoga",
+  "ključanom",
+  "uzajemni",
+  "pošav",
+  "žalnom",
+  "zlostavljenom",
+  "odnemarile",
+  "dispenze",
+  "ingolstadtski",
+  "penzionata",
+  "pitomac",
+  "najbogoljubnijim",
+  "djetićka",
+  "atlanskog",
+  "škapularsku",
+  "škapularska",
+  "paraguayskim",
+  "paraguayska",
+  "admiranda",
+  "magnitudine",
+  "glavničare",
+  "naučnjake",
+  "naučnjaci",
+  "naučnjaka",
+  "naučnjacima",
+  "naučnjaku",
+  "opificum",
+  "vrelce",
+  "filialke",
+  "filialkama",
+  "kryptama",
+  "oposljedno",
+  "oposljeduje",
+  "oposljedovanja",
+  "neustrpljivim",
+  "glednuti",
+  "zbornikova",
+  "zbornikovu",
+  "mudroznancu",
+  "potmušica",
+  "sjetnik",
+  "ispunjanju",
+  "propušćanjem",
+  "proslavljivano",
+  "najtrnovitiji",
+  "najcrnija",
+  "snizujem",
+  "zasramljuje",
+  "otprošnju",
+  "razmišjao",
+  "obramba",
+  "iščuditi",
+  "ondještvu",
+  "snizujući",
+  "ništoće",
+  "drhtu",
+  "drhtom",
+  "očišćavanje",
+  "obodvojice",
+  "cariničkomu",
+  "hotijući",
+  "jezbinom",
+  "sažezi",
+  "užganjem",
+  "rascvijeljena",
+  "hudobnoga",
+  "crvku",
+  "obuimam",
+  "raščinja",
+  "dotaknućem",
+  "brašnjenica",
+  "svesrdnije",
+  "rveni",
+  "najlagljega",
+  "lagljega",
+  "uzamance",
+  "praštajućom",
+  "razvagjao",
+  "zadušljive",
+  "neljubeznim",
+  "opsipavati",
+  "privadjaš",
+  "ožuj",
+  "uščuva",
+  "sveudiljno",
+  "dispositione",
+  "tartarosinica",
+  "staležnu",
+  "vježaba",
+  "tavnu",
+  "preljubežljiva",
+  "primae",
+  "primariae",
+  "doprinesoše",
+  "potuerunt"
+ ],
+ "rename": {
+  "§1 Posveta Bl. Dj. Mariji": "Posveta Bl. Dj. Mariji",
+  "§1 Pouka o kongregaciji. I. Osnutak i razvitak": "Pouka o kongregaciji. I. Osnutak i razvitak",
+  "§1 Pouka o kongregaciji. II. Uredba": "Pouka o kongregaciji. II. Uredba",
+  "§1 Pouka o kongregaciji. III. Svrha": "Pouka o kongregaciji. III. Svrha",
+  "§1 Pouka o kongregaciji. IV. Štovanje Majke Božje": "Pouka o kongregaciji. IV. Štovanje Majke Božje",
+  "§1 Pouka o kongregaciji. V. Sredstva": "Pouka o kongregaciji. V. Sredstva",
+  "§1 Pouka o kongregaciji. VI. Plodovi": "Pouka o kongregaciji. VI. Plodovi",
+  "§1 Pouka o kongregaciji. VIII. Dužnosti": "Pouka o kongregaciji. VIII. Dužnosti",
+  "§2 U čistoći duše i tijela": "U čistoći duše i tijela",
+  "§2 U bogoljubnosti": "U bogoljubnosti",
+  "§1 Jutarnje molitve": "Jutarnje molitve",
+  "§2 Molitva za umiruće": "Molitva za umiruće",
+  "§1 Večernja molitva": "Večernja molitva",
+  "§1 Misne molitve": "Misne molitve",
+  "§2 Pripravna molitva": "Pripravna molitva",
+  "§2 Kraća prikazna molitva": "Kraća prikazna molitva",
+  "§2 Pristupna molitva": "Pristupna molitva",
+  "§2 Slava": "Slava",
+  "§2 Molitva": "Molitva",
+  "§2 Vjerovanje": "Vjerovanje",
+  "§2 Predslavlje": "Predslavlje",
+  "§2 Skrovna misa": "Skrovna misa",
+  "§2 Poslije pretvorbe": "Poslije pretvorbe",
+  "§2 Pričest": "Pričest",
+  "§2 Posljednji blagoslov": "Posljednji blagoslov",
+  "§2 Posljednje evangjelje": "Posljednje evangjelje",
+  "§2 Poslije svete mise": "Poslije svete mise",
+  "§1 Pohod presvetoga oltarskog sakramenta (od sv. Alfonza Liguorija)": "Pohod presvetoga oltarskog sakramenta (od sv. Alfonza Liguorija)",
+  "§2 Duhovna sv. pričest": "Duhovna sv. pričest",
+  "§2 Preporuka Bl. Djevici Mariji (od sv. Alfonza Liguorija)": "Preporuka Bl. Djevici Mariji (od sv. Alfonza Liguorija)",
+  "§1 Posveta Presv. Srcu Isusovu": "Posveta Presv. Srcu Isusovu",
+  "§1 Otprošnja k Presvetomu Srcu Isusa Krista": "Otprošnja k Presvetomu Srcu Isusa Krista",
+  "§1 Ispovjedne molitve": "Ispovjedne molitve",
+  "§2 Prije ispovijedi": "Prije ispovijedi",
+  "§2 Poslije ispovijedi": "Poslije ispovijedi",
+  "§1 Pričesne molitve": "Pričesne molitve",
+  "§2 Djelo čugjenja": "Djelo čugjenja",
+  "§2 Djelo poniženja": "Djelo poniženja",
+  "§2 Djelo vjere": "Djelo vjere",
+  "§2 Djelo ufanja": "Djelo ufanja",
+  "§2 Djelo želje onoga, koji pristupa k nebeskomu stolu": "Djelo želje onoga, koji pristupa k nebeskomu stolu",
+  "§2 Uzdisanje": "Uzdisanje",
+  "§2 Djelo zahvale": "Djelo zahvale",
+  "§2 Djelo prinošenja": "Djelo prinošenja",
+  "§2 Djelo prošnje": "Djelo prošnje",
+  "§1 Molitva pobožna mladića": "Molitva pobožna mladića",
+  "§1 Razmišljanja o krjepostima sv. Alojzija": "Razmišljanja o krjepostima sv. Alojzija",
+  "§2 Prva nedjelja. Čuvanje nevinosti": "Prva nedjelja. Čuvanje nevinosti",
+  "§2 Druga nedjelja. Pobožnost spram presvetoga oltarskog sakramenta": "Druga nedjelja. Pobožnost spram presvetoga oltarskog sakramenta",
+  "§2 Treća nedjelja. Štovanje blažene Djevice Marije": "Treća nedjelja. Štovanje blažene Djevice Marije",
+  "§2 Četvrta nedjelja. Čednost": "Četvrta nedjelja. Čednost",
+  "§2 Peta nedjelja. Ljubav bližnjega": "Peta nedjelja. Ljubav bližnjega",
+  "§2 Šesta nedjelja. Ljubav Boga": "Šesta nedjelja. Ljubav Boga",
+  "§1 Molitve sv. Alojziju za šest nedjelja": "Molitve sv. Alojziju za šest nedjelja",
+  "§2 Prva nedjelja": "Prva nedjelja",
+  "§2 Druga nedjelja": "Druga nedjelja",
+  "§2 Treća nedjelja": "Treća nedjelja",
+  "§2 Četvrta nedjelja": "Četvrta nedjelja",
+  "§2 Peta nedjelja": "Peta nedjelja",
+  "§2 Šesta nedjelja": "Šesta nedjelja",
+  "§1 Molitvica sv. Alojziju za sv. čistoću": "Molitvica sv. Alojziju za sv. čistoću",
+  "§1 Molitva sv. Alojziju za sretan izbor staleža": "Molitva sv. Alojziju za sretan izbor staleža"
+ },
+ "notes": "^\\*+ ?\\)"
+}

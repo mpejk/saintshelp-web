@@ -4,7 +4,7 @@
  "dates": "oko 347. – 420.",
  "about": "Crkveni otac i naučitelj, prevoditelj Svetoga pisma",
  "translator": "O. Ivan Marković",
- "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke i sažetci pred poslanicama nisu preneseni.",
+ "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke i sažetci pred poslanicama nisu preneseni. Oštećeno mjesto na početku VII. poslanice izostavljeno je i označeno s […].",
  "written": "oko 370. – 420.",
  "shelf": "fathers",
  "order": 50,
@@ -635,7 +635,7 @@
    "\n"
   ],
   [
-   "\\n+12 To jest, eerasus od pontskog grada IKegaoošs \\(Plinius, 2\\. N\\.(?:\\n.*){36}\\n",
+   "\\n+u Lucius Licinius Lueullus Ponticus \\(F\\# oko 48 g\\. pr\\. Is\\.\\)(?:\\n.*){38}\\n",
    "\n\n•Poslanica XXIII. Marceli. O Blezilinoj bolesti\n\n"
   ],
   [
@@ -1217,6 +1217,10 @@
   [
    "\\n+SRS\\n\\n\\n7% Značenje je ovog teksta drugojačije, nego ga Jeronim ovdje(?:\\n.*){8}\\n",
    "\n\n"
+  ],
+  [
+   "ona \\.\\n+\\.nerado",
+   "ona nerado"
   ],
   [
    "(\\([^()\\n]{0,60})\\n\\n+(?=[^()\\n]{0,60}\\))",
@@ -2522,6 +2526,366 @@
    "razpet"
   ],
   [
+   "(?<=roklestvom,\\ Bog)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=S\\ toga)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=ovo)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=velike)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=tri\\ prava)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=ne\\ proglasujem)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=poljari)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=Antiokiji)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=smislu)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=Cirilu)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=rodjakovih)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=skuplje)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=Judita)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=kožice)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=ostaviti)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=vjere)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=zaklon)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=ugasiti)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=rodbina)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=grješnika)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=manastir)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=žena)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=našima)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=Babilona)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=neurednije)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=u\\ miru)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=čistoće)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=pišem)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=osmice)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=svojstvom)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=knjige)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=istini)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=ličnost)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=grješnica)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=raztokom)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=lončar)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=pustinji)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=vihar)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=prijatelj)[!?](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "golubova,4u\\? tu",
+   "golubova, tu"
+  ],
+  [
+   "pokrivena!2!",
+   "pokrivena"
+  ],
+  [
+   "obući\\? oprala\\.",
+   "obući? oprala"
+  ],
+  [
+   "obeseliše",
+   "obeseliše"
+  ],
+  [
+   "(?<=brat,)5!",
+   ""
+  ],
+  [
+   "maras,š!",
+   "maras,"
+  ],
+  [
+   "(?<=[a-zčćžšđ])- \\W{0,3}(?:2(?=ati:))?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "kaati: pŠto",
+   "kazati: „Što"
+  ],
+  [
+   "pokoju\\?, tko",
+   "pokoju, tko"
+  ],
+  [
+   "\\);\\.",
+   ");"
+  ],
+  [
+   " di$",
+   ""
+  ],
+  [
+   "(?<=[.,;:])[!?]\\d{1,3}(?= )",
+   ""
+  ],
+  [
+   "\\bstanevoriti\\b",
+   "stane govoriti"
+  ],
+  [
+   "2 Zeg\\.",
+   "2 Reg."
+  ],
+  [
+   "gostbe \\(Esth",
+   "gostbe (Esth"
+  ],
+  [
+   "(?<=[(;] )Zs[.,]|(?<=\\()Zs[.,]",
+   "Is."
+  ],
+  [
+   "\\bApoe\\.",
+   "Apoc."
+  ],
+  [
+   "\\(Fs\\.",
+   "(Ps."
+  ],
+  [
+   "\\((?:Pe|P3)\\. (?=\\d{2})",
+   "(Ps. "
+  ],
+  [
+   "\\(s\\. (?=\\d)",
+   "(Is. "
+  ],
+  [
+   "\\((?:Ae|Ad)\\.",
+   "(Act."
+  ],
+  [
+   "\\(Hz\\.",
+   "(Ezech."
+  ],
+  [
+   "\\(Ger\\.",
+   "(Jer."
+  ],
+  [
+   "\\(Watt\\.|\\(Imati\\.",
+   "(Matt."
+  ],
+  [
+   "\\(0s\\.",
+   "(Os."
+  ],
+  [
+   "\\(Dent\\.",
+   "(Deut."
+  ],
+  [
+   "\\(He\\. 5\\)",
+   "(Ex. 5)"
+  ],
+  [
+   "\\((?:Zx|Hx)\\.",
+   "(Ex."
+  ],
+  [
+   "\\((?:Ee|Eee)\\. (?=3, 5)",
+   "(Ezech. "
+  ],
+  [
+   "bez sandalast",
+   "bez sandala"
+  ],
+  [
+   "\\b(ako|što|da|i|u|na|ne|koji|koja|koje|od|jer|kad|se|s|za|po|su|bi|e): (?=[a-zčćžšđ])",
+   "\\1 "
+  ],
+  [
+   "\\b([a-zčćžšđ]{3}|na|po|za|s|e|o|k|a|mu|ga|te)\\. (?=(?!ss|sqq|str|god|bilj)[a-zčćžšđ]{2})",
+   "\\1 "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{2})\\. (?=(?:Krstov|Isukrstov|Gospodnj|Božj)[a-zčćžšđ]+ [a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[.,]\\d\\?$",
+   "."
+  ],
+  [
+   "!\\*s ",
+   ". "
+  ],
+  [
+   "-?\\.\\*“|,'“",
+   ",“"
+  ],
+  [
+   " / (?=[a-z])",
+   " "
+  ],
+  [
+   "/ukus",
+   "ukus"
+  ],
+  [
+   "\\[van",
+   "Ivan"
+  ],
+  [
+   "I\\] me",
+   "I ime"
+  ],
+  [
+   ",\\\"t izv",
+   ", izv"
+  ],
+  [
+   "\\(JI/ati",
+   "(Matt"
+  ],
+  [
+   "^oo Liečnici",
+   "Liečnici"
+  ],
+  [
+   "_",
+   " "
+  ],
+  [
+   "(?<=Borište|kalište)!",
+   ""
+  ],
+  [
+   "3 Zeg",
+   "3 Reg"
+  ],
+  [
+   "sajedini",
+   "sjedini"
+  ],
+  [
+   "Medjer uzalud",
+   "Medjer uzalud"
+  ],
+  [
+   "\\bsrde\\b",
+   "srdce"
+  ],
+  [
+   "nesrećnim",
+   "nesrećnim"
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
    "kaati: pŠto",
    "kazati: „Što"
   ],
@@ -2745,6 +3109,7 @@
   "Masageta",
   "Matt",
   "Matuzaelom",
+  "Medjer",
   "Melanija",
   "Melanije",
   "Melanijom",
@@ -2946,6 +3311,7 @@
   "idjemo",
   "ijarke",
   "ilijnskog",
+  "inadeći",
   "iskaoca",
   "izgibija",
   "izgiboše",
@@ -3062,6 +3428,7 @@
   "nenavidjeti",
   "nerazdionom",
   "nerazdionu",
+  "nesrećnim",
   "nesrećnu",
   "netjak",
   "netrpljivosti",
@@ -3111,6 +3478,7 @@
   "ovčijom",
   "ožuljavila",
   "padnuti",
+  "parbite",
   "parotine",
   "pastorak",
   "pedepsan",
@@ -3210,7 +3578,6 @@
   "salaziš",
   "salaženju",
   "samosam",
-  "sandalast",
   "sauzi",
   "sažaljavaš",
   "selašce",
@@ -3345,6 +3712,7 @@
   "zamješta",
   "zamještati",
   "zanesavši",
+  "zateščasmo",
   "zatilak",
   "zauzbijaju",
   "zavečljaj",

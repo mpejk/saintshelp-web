@@ -1,0 +1,141 @@
+{
+ "title": "Razgovor o Bogu",
+ "author": "Kvirin Broz",
+ "dates": "",
+ "about": "Razgovor kapelana Frane Draginića i Nike Malkovića o Božjem opstojanju; iz zbornika „Poučni razgovori“",
+ "translator": "",
+ "edition": "Zagreb, Društvo sv. Jeronima, „Poučni razgovori“ IV, 1909.",
+ "written": "",
+ "shelf": "sermons",
+ "order": 72,
+ "ia": "poucni_razgovori_iv_1909-drustvo_sv.jeronima",
+ "file": 0,
+ "evidence": "POUČNI RAZGOVORI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. U ZAGREBU. 1909. Razgovor o Bogu. Potpis na kraju: Kvirin Broz.",
+ "rights": "Tiskano 1909.; pisac Kvirin Broz, godina smrti nije nađena.",
+ "start": "^@@Prvi|^Razgovor o Bogu\\.$",
+ "stop": "^Kvirin Broz\\.$",
+ "text": [
+  [
+   "^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi) [dđ]io razgovora\\.$",
+   "@@\\1 dio razgovora"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@|^Razgovor o Bogu\\.$"
+  ]
+ ],
+ "rename": {
+  "@@Prvi dio razgovora": "Prvi dio razgovora",
+  "@@Drugi dio razgovora": "Drugi dio razgovora",
+  "@@Treći dio razgovora": "Treći dio razgovora",
+  "@@Četvrti dio razgovora": "Četvrti dio razgovora",
+  "@@Peti dio razgovora": "Peti dio razgovora",
+  "@@Šesti dio razgovora": "Šesti dio razgovora",
+  "@@Sedmi dio razgovora": "Sedmi dio razgovora"
+ },
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ]
+ ],
+ "names": [
+  "biljevno",
+  "bivuje",
+  "blagote",
+  "bradavičavim",
+  "casovita",
+  "građjen",
+  "grčicama",
+  "imho",
+  "isprašuje",
+  "izumljuju",
+  "jelte",
+  "kokosinjak",
+  "kokošinjak",
+  "kornjašima",
+  "kostne",
+  "krtinjaci",
+  "krtinjak",
+  "najnutarnjije",
+  "napises",
+  "naučnjaka",
+  "nebice",
+  "nepromjenjljivi",
+  "nepromjenjljivoj",
+  "nerazapzivoj",
+  "nerazdruzivo",
+  "neskolovane",
+  "odjužilo",
+  "omaštena",
+  "onaku",
+  "onel",
+  "opstojalost",
+  "općento",
+  "otaricu",
+  "pišiva",
+  "plosne",
+  "pojedinačka",
+  "pojedinačke",
+  "porezovnika",
+  "postavitu",
+  "poznavaci",
+  "prasvijet",
+  "pribilježlo",
+  "protuvjeraca",
+  "razjašnjivanja",
+  "sačinitelja",
+  "sačinja",
+  "sačinjaju",
+  "sačinjati",
+  "slogovlina",
+  "spoljašnoj",
+  "svebošci",
+  "svebošcima",
+  "svršnost",
+  "svršnosti",
+  "tudjinštine",
+  "uredieno",
+  "usčuvao",
+  "utamanjuju",
+  "uzrasao",
+  "zamjenicnom",
+  "zanimivijega",
+  "zivotinjskoga",
+  "čudnovatoda",
+  "šljati",
+  "štetina",
+  "štetočince",
+  "želučić"
+ ]
+}

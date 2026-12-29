@@ -1,0 +1,1075 @@
+{
+ "title": "U samoći. Trodnevne duhovne vježbe za bogoljubne duše",
+ "author": "Pisac nije naveden",
+ "dates": "",
+ "about": "Preštampano iz „Glasnika sv. Franje“",
+ "translator": "",
+ "edition": "Zagreb, Tiskara i litografija C. Albrecht, 1915.",
+ "written": "1915.",
+ "shelf": "classics",
+ "order": 9,
+ "ia": "u_samoci_trodnevne_duhovne_vjezbe_za_bogoljubne_duse_1915",
+ "file": 0,
+ "twin": "",
+ "evidence": "U SAMOĆI. TRODNEVNE DUHOVNE VJEŽBE ZA BOGOLJUBNE DUŠE. PREŠTAMPANO IZ „GLASNIKA SV. FRANJE“. ZAGREB 1915. TISKARA I LITOGRAFIJA C. ALBRECHT.",
+ "rights": "Tiskano 1915. bez imena pisca (preštampano iz „Glasnika sv. Franje“); rok za bezimeno djelo teče od objave.",
+ "start": "^•Ne idi dalje",
+ "stop": "^SADRŽAJ",
+ "text": [
+  [
+   "^Ne idi dalje, dok\\n+nijesi ovo pročitao!$",
+   "\n•Ne idi dalje, dok nijesi ovo pročitao!\n"
+  ],
+  [
+   "^PRVI DAN\\.$",
+   "\n•Prvi dan\n"
+  ],
+  [
+   "^I\\. O svrsi čovjeka\\.$",
+   "\n••I. O svrsi čovjeka\n"
+  ],
+  [
+   "^II\\. Smrtni grijeh\\.$",
+   "\n••II. Smrtni grijeh\n"
+  ],
+  [
+   "^II\\. O posebnom sudu\\.$",
+   "\n••III. O posebnom sudu\n"
+  ],
+  [
+   "^DRUGI DAN,\\n+I\\. Izgubljeni sin — grješnik\\.$",
+   "\n•Drugi dan\n\n••I. Izgubljeni sin — grješnik\n"
+  ],
+  [
+   "^HN\\. Strah Božji\\.$",
+   "\n••II. Strah Božji\n"
+  ],
+  [
+   "^ll\\. O ljubavi i jedinstvu\\.$",
+   "\n••III. O ljubavi i jedinstvu\n"
+  ],
+  [
+   "^TREĆI DAN\\.\\n+I\\. O upotrebljavanju vremena\\.$",
+   "\n•Treći dan\n\n••I. O upotrebljavanju vremena\n"
+  ],
+  [
+   "^li\\. O sv\\. ispovijedi\\.$",
+   "\n••II. O sv. ispovijedi\n"
+  ],
+  [
+   "^II\\. O nasljedovanju Gospoda\\n+našeg Isusa Krista\\.$",
+   "\n••III. O nasljedovanju Gospoda našeg Isusa Krista\n"
+  ],
+  [
+   "^ZAKLJUČNO RAZMATRANJE\\.\\n+Vječno blaženstvo,$",
+   "\n•Zaključno razmatranje. Vječno blaženstvo\n"
+  ],
+  [
+   "^š 3\\. Bifela o je baštinu\\. Pri-$",
+   "3. […] baštinu. Pri-"
+  ],
+  [
+   "^(\\. )(?=(?:grješni i posve|ljevstva zem|kama a zab))",
+   ""
+  ],
+  [
+   "^\\.(?=vladaju samo|kone izab)",
+   ""
+  ],
+  [
+   "^\\W*(?:\\d{1,2}|l1|Po|EJ|X)?\\W*$",
+   ""
+  ],
+  [
+   "(?<=[^.!?:…“\\\"\\n])\\n\\n+(?=[a-zčćđšž])",
+   "\\n"
+  ],
+  [
+   "(?<=\\w)-\\n\\n+(?=[a-zčćđšž])",
+   "-\\n"
+  ],
+  [
+   " —\\n+(?=[a-zčćđšžA-ZČŠŽ„»,])",
+   " — "
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "titled": false,
+ "poems": 0,
+ "fix": [
+  [
+   "zemljainaše srce",
+   "zemlja i naše srce"
+  ],
+  [
+   ", dane bude",
+   ", da ne bude"
+  ],
+  [
+   "^omoću Božjom",
+   "Pomoću Božjom"
+  ],
+  [
+   "Nemojmo di[rv]i svojim nemarom i nehajnošću! (?:i-)? ?(?:slimo|islimo) srcem",
+   "Nemojmo […] svojim nemarom i nehajnošću! Mislimo srcem"
+  ],
+  [
+   "Želja jenaša,a duh",
+   "Želja je naša, a duh"
+  ],
+  [
+   "da svitrećoreci",
+   "da svi trećoreci"
+  ],
+  [
+   "goneralno",
+   "generalno"
+  ],
+  [
+   "o čemu Šala da",
+   "o čemu […] da"
+  ],
+  [
+   "Pravedvosti",
+   "Pravednosti"
+  ],
+  [
+   "Dačin očitovao",
+   "način očitovao"
+  ],
+  [
+   "Na koncu rode dobre duh, vježbe",
+   "Na koncu rode dobre duh. vježbe"
+  ],
+  [
+   "da _ moraš",
+   "da moraš"
+  ],
+  [
+   "olakšai snaga",
+   "olakša i snaga"
+  ],
+  [
+   "iznimke,ioni, koji",
+   "iznimke, i oni, koji"
+  ],
+  [
+   "sveti,jakose",
+   "sveti, ako se"
+  ],
+  [
+   "valja o dstraniti",
+   "valja odstraniti"
+  ],
+  [
+   "dan i noćrazmišlja",
+   "dan i noć razmišlja"
+  ],
+  [
+   "razmišlaj",
+   "razmišljaj"
+  ],
+  [
+   "Moram ihoću",
+   "Moram i hoću"
+  ],
+  [
+   "Lzet ćeš",
+   "Uzet ćeš"
+  ],
+  [
+   "samoćui čitaj",
+   "samoću i čitaj"
+  ],
+  [
+   "Zadubi seuneizmjernost",
+   "Zadubi se u neizmjernost"
+  ],
+  [
+   "da-je Knez",
+   "da je Knez"
+  ],
+  [
+   "nebo,Božemoj,tamosi",
+   "nebo, Bože moj, tamo si"
+  ],
+  [
+   "ako sađemu pakao nazočan sijako prođem",
+   "ako sađem u pakao nazočan si; ako prođem"
+  ],
+  [
+   "zapada\\.\\.\\. itu će",
+   "zapada... i tu će"
+  ],
+  [
+   "Bogjeovdje ajatoga",
+   "Bog je ovdje, a ja toga"
+  ],
+  [
+   "A. Četvrti je način, da silsusa",
+   "4. Četvrti je način, da si Isusa"
+  ],
+  [
+   "kao da ga ledam",
+   "kao da ga gledam"
+  ],
+  [
+   "Ne odbacime Bože",
+   "Ne odbaci me Bože"
+  ],
+  [
+   "Dajdazasjaji",
+   "Daj da zasjaji"
+  ],
+  [
+   "ipromatratću",
+   "i promatrat ću"
+  ],
+  [
+   "spoznanjaiizvršivat ćuzakon",
+   "spoznanja i izvršivat ću zakon"
+  ],
+  [
+   "^. 1. Zašto",
+   "1. Zašto"
+  ],
+  [
+   "i iedino to",
+   "i jedino to"
+  ],
+  [
+   "\"sposobnosti",
+   "sposobnosti"
+  ],
+  [
+   "^“uči poznavati",
+   "uči poznavati"
+  ],
+  [
+   "tezuspješan",
+   "bezuspješan"
+  ],
+  [
+   "Prelefi mišlju",
+   "Preleti mišlju"
+  ],
+  [
+   "jedna dužnostsvima",
+   "jedna dužnost svima"
+  ],
+  [
+   "— danajvažnija",
+   "— da najvažnija"
+  ],
+  [
+   "Spas'telj",
+   "Spasitelj"
+  ],
+  [
+   "ipromišljašegovoreći",
+   "i promišljaše govoreći"
+  ],
+  [
+   "sagraditiveće, itamo",
+   "sagraditi veće, i tamo"
+  ],
+  [
+   "čijeće biti",
+   "čije će biti"
+  ],
+  [
+   "Svih slasti",
+   "svih slasti"
+  ],
+  [
+   "utjelovljeninmr\\. bolom",
+   "utjelovljenim bolom"
+  ],
+  [
+   "tvojepredajem",
+   "tvoje predajem"
+  ],
+  [
+   "Zašto Un, sama",
+   "Zašto On, sama"
+  ],
+  [
+   "koja madvisuje",
+   "koja nadvisuje"
+  ],
+  [
+   "čitai, ta je",
+   "čitaj, ta je"
+  ],
+  [
+   "uči.i nauči",
+   "uči i nauči"
+  ],
+  [
+   "će te išto obratiti",
+   "će te išta obratiti"
+  ],
+  [
+   "ćeš tu trigu",
+   "ćeš tu brigu"
+  ],
+  [
+   "spastvoje duše",
+   "spas tvoje duše"
+  ],
+  [
+   "Poznajividi,kako jezloi gorko",
+   "Poznaj i vidi, kako je zlo i gorko"
+  ],
+  [
+   "da ti dade milost da ose veoma kaješ i zamrziš na _ smrtni(?: EJ)? grijeh, atada promatraj,š t o jesmrtni grijeh",
+   "da ti dade milost da se veoma kaješ i zamrziš na smrtni grijeh, a tada promatraj, što je smrtni grijeh"
+  ],
+  [
+   "drzoviti otpori pobuna",
+   "drzoviti otpor i pobuna"
+  ],
+  [
+   "^1 Kako je veliki",
+   "1. Kako je veliki"
+  ],
+  [
+   "Cuditesetomunebesaizgrozite",
+   "Čudite se tomu nebesa i zgrozite"
+  ],
+  [
+   "slaboćui ništetnostgrješnika",
+   "slaboću i ništetnost grješnika"
+  ],
+  [
+   "3.Predmetgrijeha",
+   "3. Predmet grijeha"
+  ],
+  [
+   "Božjaono,što",
+   "Božja ono, što"
+  ],
+  [
+   "Zapovijed jeto mila",
+   "Zapovijed je to mila"
+  ],
+  [
+   "pružaruku",
+   "pruža ruku"
+  ],
+  [
+   "^li\\. Pogledajnačovjeka,kojismrtno",
+   "II. Pogledaj na čovjeka, koji smrtno"
+  ],
+  [
+   "Na njegovim ie grudima",
+   "Na njegovim je grudima"
+  ],
+  [
+   "tužisv\\.",
+   "tuži sv."
+  ],
+  [
+   "usmrtnome",
+   "u smrtnome"
+  ],
+  [
+   "baštinicaneba\\. Evosve to",
+   "baštinica neba. Evo sve to"
+  ],
+  [
+   "uzdisatii plakati",
+   "uzdisati i plakati"
+  ],
+  [
+   "pokvarila izavrijedila, dase",
+   "pokvarila i zavrijedila, da se"
+  ],
+  [
+   "sestraanđela",
+   "sestra anđela"
+  ],
+  [
+   "pesvećujuće",
+   "posvećujuće"
+  ],
+  [
+   "iu posvećenju",
+   "i u posvećenju"
+  ],
+  [
+   "me jošna sud",
+   "me još na sud"
+  ],
+  [
+   "kalo da ne",
+   "kako da ne"
+  ],
+  [
+   "od biti posljednji",
+   "odbiti posljednji"
+  ],
+  [
+   "uščiniš",
+   "učiniš"
+  ],
+  [
+   "išao za neograničenom grješnom slobodom poput ipnoga sina\\.(?: a)?",
+   "išao za neograničenom grješnom slobodom poput rasipnoga sina."
+  ],
+  [
+   "^Ne: O alazak rasip\\.",
+   "2. Odlazak rasip."
+  ],
+  [
+   "To činim ija,",
+   "To činim i ja,"
+  ],
+  [
+   "granice ie činim",
+   "granice te činim"
+  ],
+  [
+   "sadanema",
+   "sada nema"
+  ],
+  [
+   "koie ponizuju",
+   "koje ponizuju"
+  ],
+  [
+   "^JI\\. Pokora",
+   "II. Pokora"
+  ],
+  [
+   "iuzdahnu",
+   "i uzdahnu"
+  ],
+  [
+   "k ocn svojemu",
+   "k ocu svojemu"
+  ],
+  [
+   "milost, daupoznaš",
+   "milost, da upoznaš"
+  ],
+  [
+   "Ustaneiode",
+   "Ustane i ode"
+  ],
+  [
+   "gdjeizvodi",
+   "gdje izvodi"
+  ],
+  [
+   "od 'Vebe",
+   "od Tebe"
+  ],
+  [
+   "Sirah je Božji",
+   "Strah je Božji"
+  ],
+  [
+   "^\\. 1 Po svojoj naravi",
+   "1. Po svojoj naravi"
+  ],
+  [
+   "neogračeno",
+   "neograničeno"
+  ],
+  [
+   "u sebe aaratie utječe",
+   "u sebe […] utječe"
+  ],
+  [
+   "milost\\. \\|$",
+   "milost."
+  ],
+  [
+   "strahujeBožjem",
+   "strahu je Božjem"
+  ],
+  [
+   "tožeru\\.;? i 2, Svojim",
+   "tožeru.\\n2. Svojim"
+  ],
+  [
+   "dan_smrti",
+   "dan smrti"
+  ],
+  [
+   "\\(Crkv\\. 1,, SS\\.\\) \\| x$",
+   "(Crkv. 1, ss.)"
+  ],
+  [
+   "ina samrti",
+   "i na samrti"
+  ],
+  [
+   "Boj se Bogaidržinjegove ER ku edi;",
+   "Boj se Boga i drži njegove […];"
+  ],
+  [
+   "^ll?\\. O ljubavi",
+   "III. O ljubavi"
+  ],
+  [
+   "imlakost Već",
+   "i mlakost već"
+  ],
+  [
+   "^\\.kone",
+   "kone"
+  ],
+  [
+   "za \\.?kone izabranika",
+   "zakone izabranika"
+  ],
+  [
+   "kouima, kliče",
+   "konima, kliče"
+  ],
+  [
+   "Zato jeto, jer",
+   "Zato je to, jer"
+  ],
+  [
+   "kojanas vode",
+   "koja nas vode"
+  ],
+  [
+   "nema- ljubavi",
+   "nema ljubavi"
+  ],
+  [
+   "Jer-ako",
+   "Jer ako"
+  ],
+  [
+   "^I\\. Pomisli kako je ljubav",
+   "I. Pomisli kako je ljubav"
+  ],
+  [
+   "\\.neprocjenljivom",
+   "neprocjenljivom"
+  ],
+  [
+   "najvru-\\. ?čija",
+   "najvruća"
+  ],
+  [
+   "jemioisladak",
+   "je mio i sladak"
+  ],
+  [
+   "Tojejedinstvo",
+   "To je jedinstvo"
+  ],
+  [
+   "duhai osjećaja",
+   "duha i osjećaja"
+  ],
+  [
+   "gdjeje razdor",
+   "gdje je razdor"
+  ],
+  [
+   "koji jespajao",
+   "koji je spajao"
+  ],
+  [
+   "ili oozlijedim",
+   "ili ozlijedim"
+  ],
+  [
+   "Kad_ si",
+   "Kad si"
+  ],
+  [
+   "mir_ nam",
+   "mir nam"
+  ],
+  [
+   "usebirascijepano",
+   "u sebi rascijepano"
+  ],
+  [
+   "Olsuse",
+   "O Isuse"
+  ],
+  [
+   "žalosnui vječnu",
+   "žalosnu i vječnu"
+  ],
+  [
+   "zlosretna: osuda",
+   "zlosretna osuda"
+  ],
+  [
+   "Žauvijek",
+   "Zauvijek"
+  ],
+  [
+   "godina Života",
+   "godina života"
+  ],
+  [
+   "^io ne ćeš",
+   "i ne ćeš"
+  ],
+  [
+   "neprijatelj, io ne",
+   "neprijatelj, i ne"
+  ],
+  [
+   "kore ivjernosti",
+   "kore i vjernosti"
+  ],
+  [
+   "izbjegavatiiboriti",
+   "izbjegavati i boriti"
+  ],
+  [
+   "pogrješakai moli",
+   "pogrješaka i moli"
+  ],
+  [
+   "Gospod: dodaje",
+   "Gospod dodaje"
+  ],
+  [
+   "dati oprosti, što",
+   "da ti oprosti, što"
+  ],
+  [
+   "jer tije dano",
+   "jer ti je dano"
+  ],
+  [
+   "samo\\. za spas",
+   "samo za spas"
+  ],
+  [
+   "dan za dušua ne",
+   "dan za dušu a ne"
+  ],
+  [
+   "da sina ovom",
+   "da si na ovom"
+  ],
+  [
+   "dobrobitduše",
+   "dobrobit duše"
+  ],
+  [
+   "zapuštenostii",
+   "zapuštenosti i"
+  ],
+  [
+   "životi da se",
+   "život i da se"
+  ],
+  [
+   "pripravljeni > osim",
+   "pripravljeni osim"
+  ],
+  [
+   "-se\\.često",
+   "se često"
+  ],
+  [
+   "crpaš\\. iz",
+   "crpaš iz"
+  ],
+  [
+   "Sto u sv\\. ispovijedi: nalazi",
+   "Što u sv. ispovijedi nalazi"
+  ],
+  [
+   ", t\\. i\\. nijesi",
+   ", t. j. nijesi"
+  ],
+  [
+   "sve \\.istresti",
+   "sve istresti"
+  ],
+  [
+   ":se paučina",
+   "se paučina"
+  ],
+  [
+   "htio\\. biti",
+   "htio biti"
+  ],
+  [
+   "upućivati\\.i koji",
+   "upućivati i koji"
+  ],
+  [
+   "da se u ovom životu; u",
+   "da se u ovom životu, u"
+  ],
+  [
+   "mogli nači",
+   "mogli naći"
+  ],
+  [
+   "ja bi radoili: kušat",
+   "ja bi rado ili: kušat"
+  ],
+  [
+   "nesavršeno poka- \\*“ janje",
+   "nesavršeno pokajanje"
+  ],
+  [
+   "^\\. 6\\. Bavi",
+   "6. Bavi"
+  ],
+  [
+   "ćeš poostati",
+   "ćeš postati"
+  ],
+  [
+   "odmah ksv\\. ispovijedi\\. '",
+   "odmah k sv. ispovijedi."
+  ],
+  [
+   "Nikada Živjeti",
+   "Nikada živjeti"
+  ],
+  [
+   "Otac maš je",
+   "Otac naš je"
+  ],
+  [
+   "može rlatiti",
+   "može platiti"
+  ],
+  [
+   "zapleo u grijeh\\. Kana$",
+   "zapleo u grijeh."
+  ],
+  [
+   "govori nam; Ovo",
+   "govori nam: Ovo"
+  ],
+  [
+   "ovo oboje činiti\\. A$",
+   "ovo oboje činiti."
+  ],
+  [
+   "primjerom\\. pokaže",
+   "primjerom pokaže"
+  ],
+  [
+   "nebesima\\. '",
+   "nebesima."
+  ],
+  [
+   "\\.ga voditi",
+   "ga voditi"
+  ],
+  [
+   "Bogu\\. \\(=,$",
+   "Bogu."
+  ],
+  [
+   "^“> Morao",
+   "Morao"
+  ],
+  [
+   "da\\. nam pokaže",
+   "da nam pokaže"
+  ],
+  [
+   "je istimto",
+   "je istinito"
+  ],
+  [
+   "Što je On\\. činio",
+   "Što je On činio"
+  ],
+  [
+   "ne _ može",
+   "ne može"
+  ],
+  [
+   "činjo Krist",
+   "činio Krist"
+  ],
+  [
+   "otkupitelj i krali, koji",
+   "otkupitelj i kralj, koji"
+  ],
+  [
+   "bilo pra-?“vedno",
+   "bilo pravedno"
+  ],
+  [
+   "^NI\\. Pomislimo",
+   "III. Pomislimo"
+  ],
+  [
+   "slika\\. i pralik",
+   "slika i pralik"
+  ],
+  [
+   "nevametan",
+   "nepametan"
+  ],
+  [
+   "onih: riječi",
+   "onih riječi"
+  ],
+  [
+   "zadovo'jstvo",
+   "zadovoljstvo"
+  ],
+  [
+   "podsuosljive",
+   "podnosljive"
+  ],
+  [
+   "^\\* Dosta sam",
+   "Dosta sam"
+  ],
+  [
+   "radi: o tom",
+   "radi o tom"
+  ],
+  [
+   "i mirui",
+   "i mirni"
+  ],
+  [
+   "Pravednici će, unići",
+   "Pravednici će unići"
+  ],
+  [
+   "sl\\)\\. ,1 njihovo",
+   "sl). „I njihovo"
+  ],
+  [
+   "A taj_ je",
+   "A taj je"
+  ],
+  [
+   "rastavijeni",
+   "rastavljeni"
+  ],
+  [
+   "svladati = jedinstvena",
+   "svladati jedinstvena"
+  ],
+  [
+   "^« i jedinstva",
+   "i jedinstva"
+  ],
+  [
+   "đavlima\\. Prije",
+   "đavlima. Prije"
+  ],
+  [
+   "^\\. ljevstva",
+   "ljevstva"
+  ],
+  [
+   "^\\. kama a zaboravljaju",
+   "kama a zaboravljaju"
+  ],
+  [
+   "vremena; da",
+   "vremena, da"
+  ],
+  [
+   "^1 mi smo",
+   "I mi smo"
+  ],
+  [
+   "^Lzet",
+   "Uzet"
+  ],
+  [
+   "augustin oStvorio",
+   "Augustin „Stvorio"
+  ],
+  [
+   "Augustin oStvorio",
+   "Augustin „Stvorio"
+  ],
+  [
+   "ti htio\\. upozoriti",
+   "ti htio upozoriti"
+  ],
+  [
+   "Gospod htio\\. upozoriti",
+   "Gospod htio upozoriti"
+  ],
+  [
+   "Ostavlja\\. društvo",
+   "Ostavlja društvo"
+  ],
+  [
+   "koja\\. je ostavila",
+   "koja je ostavila"
+  ],
+  [
+   "Vebe",
+   "Tebe"
+  ],
+  [
+   "pravu domovinu\\. Niti",
+   "pravu domovinu. Niti"
+  ],
+  [
+   "izgubljeno\\. sina",
+   "izgubljeno sina"
+  ],
+  [
+   "utjehom u\\. životu",
+   "utjehom u životu"
+  ],
+  [
+   "Kako\\. se ja",
+   "kako se ja"
+  ],
+  [
+   "kako\\. se ja i",
+   "kako se ja i"
+  ],
+  [
+   "Bog je: tako",
+   "Bog je tako"
+  ],
+  [
+   "svoju\\. dušu",
+   "svoju dušu"
+  ],
+  [
+   "postigneš\\. vječno",
+   "postigneš vječno"
+  ],
+  [
+   "dušo\\. moja",
+   "dušo moja"
+  ],
+  [
+   "iz njeg\" klije",
+   "iz njeg' klije"
+  ],
+  [
+   "Liudskom",
+   "Ljudskom"
+  ],
+  [
+   "(^|[ (])[,»](?=[A-ZČĆŠŽĐ])",
+   "\\1„"
+  ],
+  [
+   "(^|[^\\w])Cim(?= )",
+   "\\1Čim"
+  ],
+  [
+   "(^|[^\\w])Zivi(?=mo)",
+   "\\1Živi"
+  ],
+  [
+   "(^|[^\\w])Zivot(?= )",
+   "\\1Život"
+  ],
+  [
+   "(^|[^\\w])Covjek",
+   "\\1Čovjek"
+  ],
+  [
+   "(^|[^\\w])Cuj(?= )",
+   "\\1Čuj"
+  ],
+  [
+   "(^|[^\\w])Cudnovato",
+   "\\1Čudnovato"
+  ],
+  [
+   "(^|[^\\w])Sto(?= )",
+   "\\1Što"
+  ],
+  [
+   "na _? ?smrtni(?: EJ)? grijeh, atada promatraj,š t o jesmrtni grijeh",
+   "na smrtni grijeh, a tada promatraj, što je smrtni grijeh"
+  ],
+  [
+   "da ti dade milost da ose veoma",
+   "da ti dade milost da se veoma"
+  ],
+  [
+   "Ne: O alazak rasip\\. sina bijaše",
+   "2. Odlazak rasip. sina bijaše"
+  ],
+  [
+   "poput ipnoga sina\\.",
+   "poput rasipnoga sina."
+  ],
+  [
+   "sje- “ dinjena",
+   "sjedinjena"
+  ],
+  [
+   "sađem u pakao nazočan si;? ?ako",
+   "sađem u pakao nazočan si; ako"
+  ],
+  [
+   "(?:o|a) ?tada promatraj,š t o jesmrtni",
+   "a tada promatraj, što je smrtni"
+  ],
+  [
+   "prohtije\\. m: 3\\. \\[…\\]",
+   "prohtije.\\\\n3. […]"
+  ],
+  [
+   "\\),? ,i njihovo",
+   "). „I njihovo"
+  ],
+  [
+   "podniosljive",
+   "podnosljive"
+  ]
+ ],
+ "names": [
+  "vidioca",
+  "najzgodnija",
+  "saleškom",
+  "ispoređujemo",
+  "prijedjelu",
+  "najglavnijom",
+  "najcrnija",
+  "nedokučljivih",
+  "umrtvenom",
+  "rasipnoga",
+  "neprobušljivog",
+  "tožeru",
+  "pritišču",
+  "raspoznavaju",
+  "neprocjenljivom",
+  "neprocjenljivoga",
+  "tudijer",
+  "ovozemni",
+  "praliku",
+  "pralik",
+  "trećoreci",
+  "pogrješaka",
+  "sađem",
+  "izvršivat",
+  "krivovjerćem",
+  "podnosljive",
+  "najcrnija"
+ ]
+}

@@ -10,7 +10,7 @@ Settings: pipeline/hr/<slug>.json with "importer": "bible", the catalogue fields
   volumes    [[file number, [books]]]: which books stand in which file of the item, in the order of the print (English names of the Douay Bible)
   books      {"Douay name": "Croatian name"}: what the headings say; only these books are written
   vulgate    true: psalms are headed by their Vulgate number, though the edition also gives the Hebrew one
-  starts     {"Job 3:12": "opening words"} (or "rS'A. |Kad čuše": the misread number, a stroke, the words): a verse whose number the scan lost or misread, found by hand; the words must stand in the scan
+  starts     {"Job 3:12": "opening words"} (layout stadler: the first words are enough; or "rS'A. |Kad čuše": the misread number, a stroke, the words): a verse whose number the scan lost or misread, found by hand; the words must stand in the scan
   across     {file: {line: [end of the left column, start of the right one]}}: lines the scanner read across two columns, cut by hand; top: {file: [lines whose right part stands first]}
   heads      {file: {line: "Psalms 10" or "Psalms 114/116"}}: the line where the first verse of a chapter stands whose heading the scan lost (the number as printed)
   counts     {"Psalms 9": 21}: the edition divides this chapter otherwise than the Douay Bible, checked by hand
@@ -418,8 +418,24 @@ def pieces(stream, n, J, key, o, log, low=1):
         a = at[k]; e = at[z] if z < K else (len(text), 0)
         ls = [text[a[0]][0][a[1]:]] + [t[0] for t in text[a[0] + 1:e[0]]] + ([text[e[0]][0][:e[1]]] if e[1] else []) if e[0] > a[0] else [text[a[0]][0][a[1]:e[1]]]
         ls = [re.sub(r" ?—+ ?$", "", x).strip() for x in ls]; out[v] = J([x for x in ls if x] or [""]); DEBUG.setdefault("short", {})[key, v] = False
+    hand = {int(q.split(":")[1]): w for q, w in o.get("starts", {}).items() if q.startswith(key + ":")}; whole = "\n".join(t[0] for t in text); pos = {}
+    if hand:                                              # beginnings read by hand; a verse counts only when the next one's beginning is sure too
+        line = [0]
+        for t in text: line.append(line[-1] + len(t[0]) + 1)
+        for v, k in got.items(): pos[v] = line[at[k][0]] + at[k][1] if at[k][0] < len(text) else len(whole)
+        pos[n + 1] = len(whole); sure = set(out) | {v + 1 for v in out}
+        for v, w in hand.items():
+            m = list(re.finditer(r"\s+".join("(?:-\\s+)?".join(re.escape(c) for c in x) for x in w.split()), whole))
+            if len(m) > 1: m = [x for x in m if x.start() > max([pos[u] for u in hand if u < v and u in pos] or [0])][:1]
+            if not m: print("   start not found:", key, v, w); pos.pop(v, None); continue
+            pos[v] = m[0].start()
+        cut = {v - 1 for v in hand if v in pos and v - 1 in out and v - 1 not in hand and v - 1 in pos}          # the verse before ends there
+        for v in [*hand, *cut]:
+            if v in pos and v + 1 in pos and (v + 1 in hand or v + 1 in sure or v == n) and pos[v] < pos[v + 1]:
+                out[v] = J([x for x in (re.sub(r" ?—+ ?$", "", x).strip() for x in whole[pos[v]:pos[v + 1]].split("\n")) if x] or [""]); DEBUG.setdefault("short", {})[key, v] = False; log[:] = [x for x in log if x[:2] != (key, v)]
+            else: print("   end not sure:", key, v); out.pop(v, None); log.append((key, v, "next verse not found"))
     for v in range(1, n + 1):
-        if v not in got: log.append((key, v, "number not found"))
+        if v not in got and v not in out: log.append((key, v, "number not found"))
     if row[-1][1] > n: log.append((key, row[-1][1], "more verses than expected"))
     DEBUG.update(at={v: at[k] for v, k in got.items()}, text=[t[0] for t in text], full=text)
     return out
@@ -547,6 +563,9 @@ class Edition:
         c = [x for x in self.plain.get(l.translate(self.FOLD), []) if x != l and self.n[x] > (2 if self.n[l] < 3 else 10 * self.n[l])]
         if len(c) > 1: c.sort(key=lambda x: -self.n[x]); c = c[:1] if self.n[c[0]] > 10 * self.n[c[1]] else []
         return (c[0][0].upper() + c[0][1:] if w[0].isupper() else c[0]) if c else w
+    def pieces(self, a, b):
+        j = a + b; K = self.W.known
+        return len(j) > 4 and a not in ("ne", "ni", "po", "za", "od") and self.n[j] > 1 and K(j) and (not K(a) or not K(b) or a in ("pri", "raz", "uz", "pod") and self.n[j] > 2)
     def spoilt(self, w):                                  # no list knows it, no scan has it twice, and one letter away stands a word this print uses often
         if not w[0].islower(): return False
         if len(w) < 4: return self.n[w] < 4 and w not in self.W.dict
@@ -604,11 +623,15 @@ class Edition:
                 c = [x for x in c if x in self.W.dict or self.n[x] > 2]
                 if len(c) == 1: return c[0]
         return w
+TINY = {"če": "će", "ce": "će", "de": "će", "đe": "će", "ee": "će", "ćc": "će", "ču": "ću", "cu": "ću", "ćn": "ću", "eu": "ću", "češ": "ćeš", "ceš": "ćeš", "ćes": "ćeš", "čemo": "ćemo", "cemo": "ćemo", "čete": "ćete", "cete": "ćete", "sc": "se", "jc": "je", "ib": "ih", "sn": "su", "au": "su", "mn": "mu", "ii": "li", "ai": "si", "bl": "bi"}     # “ja-ču”, “biti-ce”: behind the stroke only these small words can stand
+RUBBISH = set("oa ua aa ou om ii va ri oj oo oe gd cu eu ie em mn ćn ov ce ee še đe at ča vo os ć sc sn jj".split())
+CLITIC = "se|mi|ti|mu|joj|jim|im|ga|ju|nas|vas|jih|ih|me|te|je|si|sam|smo|ste|su|ćeš|ću|će|ćemo|ćete|bi|bih|bismo|biste|li|bo|nam|vam|češ|ču|če|čemo|čete"
 def clean(s, W, o, hand=False, E=None):
     s = s[SURE.match(s).end():] if SURE.match(s) and not hand else s[MARK.match(s).start(2):] if MARK.match(s) else s[LOOSE.match(s).end():] if LOOSE.match(s) and not hand else s
     s = re.sub(r"\s+([,;:.!?])(?=\s|$|[\"”“»«)])", r"\1", s); s = re.sub(r"[’']+(?=[^\w]|$)|(?<=[a-z])[’'](?=[a-zčćžš])", "", s); s = re.sub(r"(?<=[" + L_ + r"]) ?[*†‡§°•^]+\)?", "", s); s = re.sub(r"\( ?[*•^] ?\)", "", s)
     s = re.sub(r" [|_~■•^*]+(?= |$)", "", s); s = re.sub(r"(?<![\w.])[l1](?= [a-zà-ÿčćđšž]{2})", lambda m: "I" if m.start() == 0 or s[:m.start()].rstrip()[-1:] in ".!?:»«\"" else "i", s)
     s = re.sub(r"(?<![\w.,])0(?= ?[" + L_ + "])", "O", s) if not re.match("0[a-zčćžš]", s) else "O" + s[1:]
+    if o.get("layout") in ("stadler", "skaric"): s = re.sub(r"(?<![\w.'’-])([bcdfghjlmnprtvzčćžšđ]) ([a-zčćžšđ]{2,})", lambda m: m.group(1) + m.group(2) if W.known(m.group(1) + m.group(2)) and not W.known(m.group(2)) else m.group(), s)      # “k m eni”: a letter that stands off from its word
     s = re.sub(r"[" + L_ + r"0-9]*[" + L_ + r"][" + L_ + r"0-9]*", lambda m: W.fix(m.group()), s)
     if o.get("layout") == "skaric": s = re.sub(r"(?<=[" + L_ + r"])—(?=[" + L_ + r"])", "-", s)
     if E:
@@ -623,6 +646,7 @@ def clean(s, W, o, hand=False, E=None):
         if o.get("layout") == "skaric": s = re.sub(r"[" + L_ + r"]+", lambda m: E.lone(E.hooks(m.group())), s)
         s = re.sub(r"(?<=[" + L_ + r"])[«»\"](?= [a-zčćžšđ])", ",", s); s = re.sub(r" [|■•^*~](?= )|\\", "", s); s = re.sub(r"\((?=srael)", "I", s)
     if o.get("layout") == "stadler":
+        s = re.sub(r"(?:Sveto evang\w+ po \w+|Djela apostolska) gl\b[ .,]*(?:\d{1,2}[ .,]+)*(?=.{8})", "| ", s)      # the head of the next page inside a verse: only by hand
         s = re.sub(r"(?:^|(?<= ))\S{0,5} ?(?:Sveto evang\w+ po \w+|Djela apostolska) gl\b.*$", "", s); s = re.sub(r"(?<=[.!?] )[a-z]{1,2} (?=[A-ZČĆŠŽĐ])", "", s)
         s = re.sub(r"(?<=[a-zčćžšđ,;]) (?:I|[bcdfghjlmnprtvxyzčćžšđ]|\d|[|\[\]!<>*•■^~]+)(?= [a-zčćžšđ])", "", s)      # the line in the margin and other scraps: no word can be meant
         s = re.sub(r"([" + L_ + r"]+)- (?=([a-zčćžšđ]+))", lambda m: m.group(1) if W.known(m.group(1) + m.group(2)) and len(m.group(1) + m.group(2)) > 4 and not (W.known(m.group(2)) and len(m.group(1)) == 1 and m.group(1) in "iau") else m.group(), s)
@@ -632,6 +656,14 @@ def clean(s, W, o, hand=False, E=None):
             s = re.sub(r"[" + L_ + r"]{4,}", lambda m: o.get("parted", {}).get(m.group(), m.group()), s)
         s = re.sub(r"(?<=[a-zčćžšđ])\.(?=[a-zčćžšđ])", " ", s); s = re.sub(r"(?<=[a-zčćžšđ][,;:])(?=[A-Za-zčćžšđČĆŽŠĐ])", " ", s)      # a speck between two words (“da.ti”); no space after a comma
         s = re.sub(r"(?<= )[.:'’;,](?=[" + L_ + r"])", "", s); s = re.sub(r"([.!?])[.:;,]+$|([;,])[.:]+$", lambda m: m.group(1) or m.group(2), s)
+    if o.get("layout") in ("stadler", "skaric") and E:    # “dvana est”, “pri vedoše”: one piece is no word, both together are a word this print uses
+        s = re.sub(r"(?<![\w'’-])([" + L_ + r"]{2,}) (?=([a-zčćžšđ]{2,})(?![\w'’-]))", lambda m: m.group(1) if E.pieces(m.group(1).lower(), m.group(2)) else m.group(), s)
+    if o.get("layout") == "skaric" and E:                 # specks round the words; the words themselves are not touched
+        s = re.sub(r"(?<=[" + L_ + r"])(?: -|- | - )(?=(?:" + CLITIC + r")(?![" + L_ + r"]))", "-", s); s = re.sub(r"(?<=[a-zčćžšđ])\.(?=[a-zčćžšđ])", " ", s)
+        s = re.sub(r"(?<=[" + L_ + r"][,;:])(?:-(?= )|(?=[" + L_ + r"]))|(?<= )[.,;:'‘](?=[" + L_ + r"])", lambda m: "" if m.group() or m.start() and s[m.start() - 1] == " " else " ", s)
+        s = re.sub(r"(?<=[" + L_ + r"]-)(" + "|".join(TINY) + r")(?![" + L_ + r"])", lambda m: TINY[m.group()], s); s = re.sub(r"(?<![" + L_ + r"])(če|đa|jc|ib|bl(?=-))(?![" + L_ + r"])", lambda m: {"če": "će", "đa": "da", "jc": "je", "ib": "ih", "bl": "bi"}[m.group()], s)
+        s = re.sub(r"([,;:])\.$|\.,$", ".", s); s = re.sub(r"([,;:])[.,;:](?= )", r"\1", s); s = re.sub(r"(?<=[" + L_ + r"]) -(?=[" + L_ + r"]{2})", " ", s)
+        s = re.sub(r"([" + L_ + r"]{2,})-[.,]? ([a-zčćžšđ]{2,})", lambda m: m.group(1) + m.group(2) if W.known(m.group(1) + m.group(2)) and not W.known(m.group(2)) else m.group(1) + " | " + m.group(2), s)
     if o.get("layout") == "zagoda":                       # the marks of the notes behind the words
         Q = r"\w\s,.;:!?()»«\0\-"; K = W.known; C = "a-zčćžšđ"
         s = re.sub(r"[" + L_ + r"]+[|>][" + L_ + r"|>]+", lambda m: next((x for x in (m.group().replace("|", "j").replace(">", ""), m.group().replace("|", "l"), m.group().replace("|", "i")) if K(x)), m.group()), s)
@@ -654,10 +686,12 @@ def clean(s, W, o, hand=False, E=None):
     s = re.sub(r"(?<=[.!?])((?: \S{1,4}){1,9})$", lambda m: "" if not any(len(x) > 2 and W.known(x) for x in WORD.findall(m.group(1))) or re.search(r"[^\w\s.,]", m.group(1)) else m.group(), s)      # scraps of the note that stood below
     s = re.sub(r"(?<=[;:,])((?: \S{1,4}){1,9})$", lambda m: "" if not any(W.known(x) for x in WORD.findall(m.group(1))) else m.group(), s)
     s = re.sub(r"(?<=[" + L_ + r"])[«#*%^•■]$", "", s)
+    for t in o.get("titles", []):
+        if s.endswith(" " + t): s = s[:-len(t)].rstrip()
     return re.sub(r"  +", " ", s).strip()
 SEE = re.compile(r"\b[Vv]idi (?:i )?(?:gori|doli|[rR]\.|r[ei]d|[IVXLUHD\d]+[. ]|kn|pogl?\.|[A-ZČŠŽ]\w*\.|Evanj|poslan|tumač)|Mat\. ?pis|\br\. ?\d|[Tt]ojest [IVXL]+\.")
 END = re.compile(r"[.!?:;,][\"”“»«)’']*$")
-ODD = re.compile(r"[\d|_~■•^*°§†‡$%#@{}\[\]<>=\\/+&£®©™»▼□¥♦]|\b[A-ZČĆŠŽ]{2,}\. |(?<![\w'’-])[b-hjl-np-rtvxyzčćžšđ](?![\w'’-])|\bDigit|\b[PH]og[lj]\w{3,4}\b(?! [a-z])\.? ?[IVXL]|\bVidi (?:[IVXL]+\.|gl|Mat|Mar|Luk)|\bR\. ?\w{1,3}\b|Bilješk|\bgl\.|—|\.\.")
+ODD = re.compile(r"Poglavj|P\.glav|\(Priat|[a-zčćžšđ]\?[a-zčćžšđ]|[\d|_~■•^*°§†‡$%#@{}\[\]<>=\\/+&£®©™»▼□¥♦]|\b[A-ZČĆŠŽ]{2,}\. |(?<![\w'’-])[b-hjl-np-rtvxyzčćžšđ](?![\w'’-])|\bDigit|\b[PH]og[lj]\w{3,4}\b(?! [a-z])\.? ?[IVXL]|\bVidi (?:[IVXL]+\.|gl|Mat|Mar|Luk)|\bR\. ?\w{1,3}\b|Bilješk|\bgl\.|—|\.\.")
 def near(b, c, v, got):                                   # the edition parts its verses otherwise: then the three together are as long as in the Douay Bible
     vs = [u for u in (v - 1, v, v + 1) if (b, c, u) in LONG]
     return len(vs) > 1 and len(got.get(v, "")) > 24 and all(u in got for u in vs) and any(all(u in got for u in x) and .84 < sum(len(got[u]) + 15 for u in x) / sum(LONG[b, c, u] + 15 for u in x) / .87 < 1.2 for x in ((v - 1, v), (v, v + 1), (v - 1, v, v + 1)) if all((b, c, u) in LONG for u in x))
@@ -692,11 +726,12 @@ def bible(root, o, W):
                     elif (m := ODD.search(re.sub(r"\bt\. ?j\.", "", re.sub(r"»([^»«]+)«", r"\1", s)) if o["layout"] == "stadler" else re.sub(r"[»«]|\bt\. ?j\.", "", s) if o["layout"] == "zagoda" else s)): log.append((key, v, "a strange sign inside: …" + s[max(0, m.start() - 25):m.end() + 25]))
                     elif o["layout"] != "skaric" and (b, c, v) in LONG and not .5 < (len(s) + 15) / (LONG[b, c, v] + 15) / .87 < 1.75 and not near(b, c, v, got): log.append((key, v, "far shorter or longer than in the Douay Bible: …" + s[:60]))
                     elif o["layout"] == "stadler" and (m := MIXED.search(s)): log.append((key, v, "a strange sign inside: …" + s[max(0, m.start() - 25):m.end() + 25]))
-                    elif o["layout"] == "stadler" and (g := [w for w in WORD.findall(s) if len(w) < 4 and w[0].islower() and w not in W.dict and E.n[w] < 6] + [w for w in re.findall(r"(?<=[" + L_ + r",] )[A-ZČĆŠŽĐ][" + L_ + "]+|^[" + L_ + "]+", s) if w[:3] in ("Ion", "Aon", "Iis") or not W.known(w) and E.n[w.lower()] < 2 and W.cf.get(w.lower(), 0) < 3]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
+                    elif o["layout"] == "stadler" and (g := [w for w in WORD.findall(s) if len(w) < 4 and w[0].islower() and w not in W.dict and w not in W.extra and E.n[w] < 6] + [w for w in re.findall(r"(?<=[" + L_ + r",] )[A-ZČĆŠŽĐ][" + L_ + "]+|^[" + L_ + "]+", s) if w[:3] in ("Ion", "Aon", "Iis") or not W.known(w) and E.n[w.lower()] < 2 and W.cf.get(w.lower(), 0) < 3]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
                     elif o["layout"] == "stadler" and sum(W.known(w.replace("i", "j", 1)) or W.known(re.sub("i(?=[aeou])", "j", w)) for w in WORD.findall(s) if "i" in w and w not in W.dict and not W.known(w)) > 1: log.append((key, v, "a piece of a note inside: …" + s[:60]))
                     elif o.get("strict") and (g := [w for w in WORD.findall(s) if w[0].islower() and len(w) > 2 and not W.known(w) and W.cf.get(w, 0) < 3]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
-                    elif o["layout"] == "skaric" and (g := [w for w in re.findall(r"[" + L_ + r"]+", s) if E.spoilt(w)]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
+                    elif o["layout"] == "skaric" and (g := [w for w in re.findall(r"[" + L_ + r"]+", s) if E.spoilt(w)] + [w for w in re.findall(r"(?<![\w-])[" + L_ + r"]+(?!\w)", s) if w in RUBBISH]): log.append((key, v, "a word the scan spoilt: …" + " ".join(g)))
                     elif v > want: log.append((key, v, "more verses than expected"))
+                    elif o["layout"] == "stadler" and f"{key}:{v}" in o.get("starts", {}) and f"{key}:{v + 1}" in o["starts"] and (m := re.search(r"([" + L_ + r"]{3,})$", s)) and W.known(m.group(1)): keep[v] = s      # both beginnings are read by hand: only a stop is missing
                     elif o["layout"] == "zagoda" and (m := re.search(r"([" + L_ + r"]+)$", s)) and W.known(m.group(1)) and m.group(1).lower() not in LINK and len(s) > 9: keep[v] = s        # the next number stands right behind it: only a stop is missing
                     elif len(s) < 6 or not END.search(s) and not (DEBUG["short"].get((key, v)) and re.search(r"[" + L_ + r")]$", s)): log.append((key, v, "does not end: …" + s[-40:]))
                     else: keep[v] = s

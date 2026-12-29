@@ -1,0 +1,183 @@
+{
+ "title": "Najnovija čudesa u Lurdu",
+ "author": "Bl. Ivan Merz",
+ "dates": "1896. – 1928.",
+ "about": "Hrvatski katolički laik i odgojitelj mladeži. Zapisi s hodočašća u Lurd u kolovozu 1924.: bolesnici, molitve i ozdravljenja, kako ih je sam vidio i čuo. Izostavljene su bilješke pod tekstom i jedna rečenica o starokatoličkom biskupu (označeno s […])",
+ "translator": "",
+ "edition": "Zagreb, 1924.",
+ "written": "1924.",
+ "shelf": "mary",
+ "order": 57,
+ "ia": "najnovija_cudesa_u_lurdu_1924-ivan_merz",
+ "file": 0,
+ "twin": "",
+ "evidence": "Dr. Ivan Merz. NAJNOVIJA ČUDESA U LURDU. (Zaključak: „U Zagrebu, 21. listopada 1924. Dr phil. Ivan Merz.“)",
+ "rights": "Tiskano 1924.; pisac umro 10. svibnja 1928.",
+ "text": [
+  [
+   "^U\\ DJEVIČINOM\\ GRADU\\.\\n+Tuluza,\\ 21\\.\\ VIII\\.\\ 1924\\.$",
+   "\n••• U Djevičinom gradu\n\n•••• Tuluza, 21. VIII. 1924.\n"
+  ],
+  [
+   "^Lurd,\\ 21\\.\\ VIII\\.\\ 1924\\.\\ 10\\ sati\\ prije\\ podne\\.$",
+   "\n•••• Lurd, 21. VIII. 1924. 10 sati prije podne\n"
+  ],
+  [
+   "^Lurd,\\ 21\\.\\ VIII\\.\\ 1924\\.\\ 7\\ sati\\ uveče\\.$",
+   "\n•••• Lurd, 21. VIII. 1924. 7 sati uveče\n"
+  ],
+  [
+   "^Lurd,\\ 22\\.\\ VIII\\.\\ 1924\\.\\ 3\\ sata\\.$",
+   "\n•••• Lurd, 22. VIII. 1924. 3 sata\n"
+  ],
+  [
+   "^URED\\ \\.ZA\\ LIJEČNIČKE\\ PREGLEDBE\\.\\n+Lurd,\\ 22\\.\\ VIII\\.\\ 1924\\.\\ 10%\\ uveče\\.$",
+   "\n••• Ured za liječničke pregledbe\n\n•••• Lurd, 22. VIII. 1924. uveče\n"
+  ],
+  [
+   "^ČUDESA\\ O\\ KOJIMA\\ SAM\\ SE\\ U\\n+'\\ VJERIO\\ NA\\n+VLASTITE\\ OČI\\.\\n+Lurd,\\ 23\\.\\ VIII\\.\\ 1924\\.\\ 3\\ sata\\ po\\ podne\\.$",
+   "\n••• Čudesa o kojima sam se uvjerio na vlastite oči\n\n•••• Lurd, 23. VIII. 1924. 3 sata po podne\n"
+  ],
+  [
+   "^Lurd,\\ 23\\.\\ VIII\\.\\ 1924\\.\\ 10\\.15\\ sati\\ uveče\\.$",
+   "\n•••• Lurd, 23. VIII. 1924. 10.15 sati uveče\n"
+  ],
+  [
+   "^Lurd,\\ 24\\.\\ VIII\\.\\ 1924\\.\\ 1\\ sat\\ popodne\\.$",
+   "\n•••• Lurd, 24. VIII. 1924. 1 sat popodne\n"
+  ],
+  [
+   "^ŠTO\\ PRIPOVIJEDA\\ OZDRAVLJENICA\\.$",
+   "\n•••• Što pripovijeda ozdravljenica\n"
+  ],
+  [
+   "^Lurd,\\ 24\\.\\ VIII\\.\\ 1924\\.\\ ,$",
+   "\n•••• Lurd, 24. VIII. 1924.\n"
+  ],
+  [
+   "^Lurd,\\ 25\\.\\ VIII\\.\\ 1924\\.\\ 3\\ sata\\.$",
+   "\n•••• Lurd, 25. VIII. 1924. 3 sata\n"
+  ],
+  [
+   "^Iz\\ Lurda\\ sam\\ poslao\\ starokatoličkom\\ bi\\-\\n+skupu\\ N\\.\\ Kalođeri\\ sliku\\ ozdravljenice\\ Parizot,\\n+kako\\ sjedi\\ u\\ Liiečničkom\\ Uredu\\ okružena\\n+mnogim\\ liječnicima\\ \\(slika\\ na\\ str\\.\\ 14\\.\\)\\.\\ Ne\\ bi\\ li\\n+mu\\ ona\\ pokazala,\\ da\\ je\\ Crkva\\ rimokatolička,\\n+jedina\\ prava\\ Crkva\\ Božja\\.$",
+   "[…]"
+  ],
+  [
+   "^ODLAZAK\\ IZ\\ LURDA\\.$",
+   "\n••• Odlazak iz Lurda\n"
+  ],
+  [
+   "^Libourne,\\ 25\\.\\ VIII\\.\\ 1924\\.\\ 9\\ sati\\ uveče\\.\\ Vlak\\.$",
+   "\n•••• Libourne, 25. VIII. 1924. 9 sati uveče. Vlak\n"
+  ],
+  [
+   "^Pariz,\\ 26\\.\\ VIII\\.\\ 1924\\.$",
+   "\n•••• Pariz, 26. VIII. 1924.\n"
+  ],
+  [
+   "^ZAKLJUČAK\\.\\n+U\\ Zagrebu,\\ dne\\ 30\\.\\ rujna\\ 1924\\.$",
+   "\n••• Zaključak\n\n•••• U Zagrebu, dne 30. rujna 1924.\n"
+  ],
+  [
+   "(?<=\\w) [—–](\\n+)(?=\\S)",
+   "\\1— "
+  ]
+ ],
+ "start": "^••• U Djev",
+ "stop": "^U Zagrebu, 21\\. listopada",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "alike": false,
+ "notes": "^(\\*+|\\.\\*|< Čitaj|\\d Vidi )",
+ "run": "",
+ "sub": [
+  [
+   "\\bie\\b",
+   "je"
+  ],
+  [
+   "\\bIe\\b",
+   "Je"
+  ],
+  [
+   "\\bnien",
+   "njen"
+  ],
+  [
+   "[„«»]?\\(\\((?=\\w)",
+   "«"
+  ],
+  [
+   "(?<=[\\w.,!?])\\)\\)",
+   "»"
+  ],
+  [
+   "_+(?=\\w)|(?<=\\w)_+",
+   ""
+  ],
+  [
+   "(?:^|(?<= ))(?!•••)[|_<>=*#\\\\/€©®^~{}§•■]+(?= |$)",
+   ""
+  ],
+  [
+   "[|\\\\]+",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ]
+ ],
+ "fix": [
+  [
+   "\\bDva (?=Mars?ch)",
+   "Dra "
+  ],
+  [
+   "na poznatvj",
+   "na poznatoj"
+  ]
+ ],
+ "words": {
+  "baike": "bajke",
+  "iurišaju": "jurišaju",
+  "doimove": "dojmove",
+  "kupelii": "kupelji",
+  "beskrainoga": "beskrajnoga",
+  "zađavalo": "zadavalo",
+  "nioj": "njoj",
+  "ioj": "joj"
+ },
+ "names": [
+  "adhćrences",
+  "gospojica",
+  "lombaire",
+  "nosilikama",
+  "ogriješuju",
+  "organizuju",
+  "ozdravljenica",
+  "ozdravljenice",
+  "ozdravljenicu",
+  "pepita",
+  "piscinama",
+  "piscini",
+  "pregledbe",
+  "pćritonite",
+  "srasline",
+  "sušićave",
+  "tuberculeuse"
+ ]
+}

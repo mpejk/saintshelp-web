@@ -1,0 +1,124 @@
+{
+ "title": "Kućanstvo za školu i dom",
+ "author": "Klotilda Cvetišić",
+ "dates": "",
+ "about": "Ravnateljica Kraljevske zemaljske ženske stručne škole u Zagrebu. Iz knjige su uzeta poglavlja o svojstvima dobre kućanice, o služinčadi i o duševnom uzgoju djece; izostavljena su poglavlja o živežu, tkaninama, stanu, pranju i liječenju.",
+ "translator": "",
+ "edition": "Zagreb, L. Hartman (Stj. Kugli), treće izdanje, propisano 1893.; izbor poglavlja.",
+ "written": "",
+ "shelf": "classics",
+ "order": 67,
+ "ia": "Kucanstvo_za_skolu_i_dom1893-klotilda_cvetisic",
+ "file": 0,
+ "evidence": "KUĆANSTVO ZA ŠKOLU I DOM. SASTAVILA KLOTILDA CVETIŠIĆEVA, RAVNATELJICA KR. ZEMALJSKE ŽENSKE STRUČNE ŠKOLE U ZAGREBU. NAREDBOM VIS. KR. ZEMALJSKE VLADE, ODJELA ZA BOGOŠTOVLJE I NASTAVU OD 26. SVIBNJA 1893. PROPISANO KAO UČEVNA KNJIGA. TREĆE IZDANJE. Tisak i naklada knjižare L. Hartmana (Stj. Kugli), Zagreb, Ilica br. 30.",
+ "rights": "Tiskano oko 1893. (naredba o uvođenju od 26. svibnja 1893.), treće izdanje; godina smrti Klotilde Cvetišić nije nađena.",
+ "start": "^@@Nabožnost",
+ "stop": "^S A P RH",
+ "text": [
+  [
+   "^I\\. Nabožnost\\.$",
+   "@@Nabožnost"
+  ],
+  [
+   "^II\\. Radi j ivo st\\.$",
+   "@@Radljivost"
+  ],
+  [
+   "^III\\. Red i čistoća\\.$",
+   "@@Red i čistoća"
+  ],
+  [
+   "^IV\\. Štedljivost\\.$",
+   "@@Štedljivost"
+  ],
+  [
+   "^(Kako valja postupati sa služinčadi|Dužnosti služinčadi|Obrazovanje (?:govora|mašte|estetičkih čuvstava)|Dijete valja priučiti, da govori istinu|Poslušnost)\\.$",
+   "@@\\1"
+  ],
+  [
+   "^Njega bolesnika\\.$",
+   "@@KRAJ"
+  ]
+ ],
+ "cuts": [
+  [
+   "zraku\\.\\W*$",
+   "^@@Kako valja"
+  ],
+  [
+   "^@@KRAJ",
+   "^@@Obrazovanje govora"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Nabožnost": "Nabožnost",
+  "@@Radljivost": "Radljivost",
+  "@@Red i čistoća": "Red i čistoća",
+  "@@Štedljivost": "Štedljivost",
+  "@@Kako valja postupati sa služinčadi": "Kako valja postupati sa služinčadi",
+  "@@Dužnosti služinčadi": "Dužnosti služinčadi",
+  "@@Obrazovanje govora": "Obrazovanje govora",
+  "@@Obrazovanje mašte": "Obrazovanje mašte",
+  "@@Obrazovanje estetičkih čuvstava": "Obrazovanje estetičkih čuvstava",
+  "@@Dijete valja priučiti, da govori istinu": "Dijete valja priučiti, da govori istinu",
+  "@@Poslušnost": "Poslušnost"
+ },
+ "titled": false,
+ "run": "^Cvetišić.{0,3} Kućanstvo",
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])vremenonf(?![^\\W\\d_])",
+   "vremenom"
+  ]
+ ],
+ "names": [
+  "afektovanje",
+  "hranljiva",
+  "korun",
+  "ktomu",
+  "licemjerca",
+  "lijenosću",
+  "opskrbjeti",
+  "otegoćuje",
+  "predočaba",
+  "radljiva",
+  "rubenine"
+ ]
+}

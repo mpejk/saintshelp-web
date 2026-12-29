@@ -37,7 +37,7 @@
  "run": "^.{0,6}(Knjiga|Glava) [a-zčćžđš^ ]+[.,;]?\\W*(\\d+\\W*)?[A-Z^]?$|^lOfi$",
  "nth": 0,
  "stop": "^Molitve jutarnje",
- "rights": "Prijevod je tiskan 1903.; Toma Kempenac † 1471., dr. Stjepan Bosanac † XXXX.",
+ "rights": "Prijevod je tiskan 1903.; Toma Kempenac † 1471.; godina smrti prevoditelja dr. Stjepana Bosanca nije utvrđena.",
  "text": [
   [
    "^.{0,6}(Knjiga|Glava) [a-zčćžđš^ ]+[.,;]?\\W*(\\d+\\W*)?[A-Z^]?$|^lOfi$",

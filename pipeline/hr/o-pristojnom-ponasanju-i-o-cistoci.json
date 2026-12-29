@@ -1,0 +1,306 @@
+{
+ "title": "O pristojnom ponašanju i o čistoći",
+ "author": "Josip Kotarski",
+ "dates": "",
+ "about": "Župnik u Loboru. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+ "translator": "",
+ "edition": "Zagreb, Društvo sv. Jeronima, 1890.",
+ "written": "1890.",
+ "shelf": "sermons",
+ "order": 65,
+ "ia": "o_pristojnom_ponasanju_i_o_cistoci_1890-josip_kotarski",
+ "file": 0,
+ "evidence": "O PRISTOJNOM PONAŠANJU I O ČISTOĆI. NAPISAO JOSIP KOTARSKI, ŽUPNIK LOBORSKI. NA SVIET IZDALO DRUŠTVO SV. JERONIMA. Predgovor: „U Loboru, mjeseca siečnja 1890.“",
+ "rights": "Tiskano 1890.; pisac Josip Kotarski, župnik u Loboru, godina smrti nije nađena.",
+ "start": "^Predgovor\\.$",
+ "stop": "^(KAZALO|Kazalo|SADRŽAJ|Sadržaj)",
+ "text": [
+  [
+   "\\s+kao\\s+malu\\s+ci-?\\s*gančad\\s+izpod\\s+šatora",
+   " […]"
+  ],
+  [
+   "^\\W{0,6}(?:HI|ll|Ill|[IVX]{1,5})\\. ((?:Ovako|O pristojnu|Odielo|Stan i|Kako se|Gospodari|Kada se|Vjenčanje i|Porod i|O pisanju|Moli i radi)[^\\n]*?)[ /]*\\n+((?:starješinom|spolu|\\(?stionici|od kuće i kući|krajeva|svojoj obitelji)[^\\n]*)$",
+   "@@\\1 \\2"
+  ],
+  [
+   "^\\W{0,6}(?:HI|ll|Ill|i / X|[IVX]{1,5})\\. ((?:Ovako|O pristojnu|Odielo|Stan i|Kako se|Gospodari|Kada se|Vjenčanje i|Porod i|O pisanju|Moli i radi)[^\\n]*)$",
+   "@@\\1"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@|^Predgovor\\.$"
+  ]
+ ],
+ "rename": {
+  "@@Kako se treba ponašati u krčmi (90 stionici)": "Kako se treba ponašati u krčmi (gostionici)",
+  "@@Kada se ssastaneš s ljudima iz raznih krajeva, ovako se ponašaj": "Kada se sastaneš s ljudima iz raznih krajeva, ovako se ponašaj",
+  "@@O pristojnu vladanju u obće": "O pristojnu vladanju u obće",
+  "@@Ovako drži tielo i udove njegove": "Ovako drži tielo i udove njegove",
+  "@@Odielo": "Odielo",
+  "@@Stan i pokučtvo": "Stan i pokučtvo",
+  "@@Ovako se ponašaj pred poglavarom i starješinom": "Ovako se ponašaj pred poglavarom i starješinom",
+  "@@Kako se vani pozdravlja i ponaša?": "Kako se vani pozdravlja i ponaša?",
+  "@@Ovako se ponašaj u društvu": "Ovako se ponašaj u društvu",
+  "@@Ovako se ponašaj kod jela": "Ovako se ponašaj kod jela",
+  "@@Ovako se ponašaj medju svojimi (u svojoj obitelji.)": "Ovako se ponašaj medju svojimi (u svojoj obitelji.)",
+  "@@Ovako se ponašaj medju prijatelji": "Ovako se ponašaj medju prijatelji",
+  "@@Ovako se ponašaj prema ženskomu spolu": "Ovako se ponašaj prema ženskomu spolu",
+  "@@Gospodari i služinčad": "Gospodari i služinčad",
+  "@@Kako se treba ponašati iduć u društvu od kuće i kući": "Kako se treba ponašati iduć u društvu od kuće i kući",
+  "@@Ovako se treba ponašati u crkvi": "Ovako se treba ponašati u crkvi",
+  "@@Vjenčanje i pirovanje": "Vjenčanje i pirovanje",
+  "@@Porod i krstitke": "Porod i krstitke",
+  "@@O pisanju listova": "O pisanju listova",
+  "@@Moli i radi": "Moli i radi"
+ },
+ "titled": false,
+ "run": "^O.{0,3}pristojnom ponašanju i o čistoći",
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])bieđu(?![^\\W\\d_])",
+   "biedu"
+  ],
+  [
+   "(?<![^\\W\\d_])hinbeno(?![^\\W\\d_])",
+   "himbeno"
+  ],
+  [
+   "(?<![^\\W\\d_])ižčekuj(?![^\\W\\d_])",
+   "izčekuj"
+  ],
+  [
+   "(?<![^\\W\\d_])međvjedom(?![^\\W\\d_])",
+   "medvjedom"
+  ],
+  [
+   "(?<![^\\W\\d_])nevaljaljštine(?![^\\W\\d_])",
+   "nevaljanštine"
+  ],
+  [
+   "(?<![^\\W\\d_])oičevo(?![^\\W\\d_])",
+   "otčevo"
+  ],
+  [
+   "(?<![^\\W\\d_])otreanih(?![^\\W\\d_])",
+   "otrcanih"
+  ],
+  [
+   "(?<![^\\W\\d_])paleem(?![^\\W\\d_])",
+   "palcem"
+  ],
+  [
+   "(?<![^\\W\\d_])rađin(?![^\\W\\d_])",
+   "radin"
+  ],
+  [
+   "(?<![^\\W\\d_])rođilja(?![^\\W\\d_])",
+   "rodilja"
+  ],
+  [
+   "(?<![^\\W\\d_])rođilji(?![^\\W\\d_])",
+   "rodilji"
+  ],
+  [
+   "(?<![^\\W\\d_])rođu(?![^\\W\\d_])",
+   "rodu"
+  ],
+  [
+   "(?<![^\\W\\d_])uyidjavan(?![^\\W\\d_])",
+   "uvidjavan"
+  ],
+  [
+   "(?<![^\\W\\d_])uzgoropađiti(?![^\\W\\d_])",
+   "uzgoropaditi"
+  ],
+  [
+   "(?<![^\\W\\d_])zardčnik(?![^\\W\\d_])",
+   "zaručnik"
+  ]
+ ],
+ "names": [
+  "bezznačajnik",
+  "bisaga",
+  "bisage",
+  "blagosljivlje",
+  "blažče",
+  "bogumizkil",
+  "boravećih",
+  "canjku",
+  "ciepac",
+  "cifrarije",
+  "dađe",
+  "divljaki",
+  "dolikujućima",
+  "dotičnici",
+  "dronjcih",
+  "družinčadi",
+  "družinče",
+  "družinčetu",
+  "dubsti",
+  "dugočasi",
+  "dugočasiti",
+  "gođer",
+  "grizkati",
+  "hlaćama",
+  "hlaće",
+  "hrustati",
+  "imbrik",
+  "inabacivati",
+  "izprekrižane",
+  "izrazujuć",
+  "izčekuju",
+  "jezičljive",
+  "kamiž",
+  "kaodanije",
+  "klinčanicu",
+  "korbe",
+  "koristoljubja",
+  "krepostmi",
+  "krepostnim",
+  "kriliš",
+  "kriljenje",
+  "križicih",
+  "križnici",
+  "krugljice",
+  "kumice",
+  "kutevih",
+  "lienjak",
+  "ljubećih",
+  "lumparijom",
+  "lunjci",
+  "mjestnomu",
+  "momcih",
+  "mrštine",
+  "muzikaši",
+  "nadriprijateljstvo",
+  "nalazeće",
+  "nalazeću",
+  "namigavati",
+  "narivava",
+  "narivavanja",
+  "nasmješkivanje",
+  "nasmješkuje",
+  "nedopušćeni",
+  "nemarnjak",
+  "neuztrpljivosti",
+  "nudja",
+  "obiestna",
+  "obiestno",
+  "odgojivanjem",
+  "odgrizuješ",
+  "odličnijom",
+  "oduravaj",
+  "oduravati",
+  "omalovažuješ",
+  "otačbenike",
+  "otraške",
+  "ozlovoljeti",
+  "pantliku",
+  "pljuvaču",
+  "podkapavaju",
+  "podsmijahavanje",
+  "pokritoj",
+  "pokućtvu",
+  "prilizavih",
+  "priučati",
+  "prišivavati",
+  "prokšen",
+  "pronašati",
+  "proždirajuća",
+  "pušćati",
+  "radeće",
+  "razkopčuje",
+  "raznovrstnog",
+  "rubca",
+  "rubja",
+  "rubje",
+  "rubju",
+  "sazidavanje",
+  "serviet",
+  "skakutaju",
+  "sluzavica",
+  "smješicami",
+  "smješice",
+  "snosljiva",
+  "srkaš",
+  "svatba",
+  "svatbena",
+  "svatski",
+  "svetačno",
+  "svetojeronimsko",
+  "svietao",
+  "tanjira",
+  "tanjiru",
+  "tišije",
+  "toboljiti",
+  "umjestnu",
+  "upotrebljuj",
+  "upotrebljuješ",
+  "upozorivati",
+  "urivavaju",
+  "ustnica",
+  "ustnicama",
+  "uzvinuv",
+  "uzvišuješ",
+  "vanjkuš",
+  "vanjkušac",
+  "vjenčanika",
+  "vlapaju",
+  "vlastniku",
+  "vojničtva",
+  "vriedjajuće",
+  "zadušljiv",
+  "zametavati",
+  "zamiziti",
+  "zdrmaš",
+  "zgodomi",
+  "zloradice",
+  "častnikom",
+  "čijojgoder",
+  "čižama",
+  "čižme",
+  "čorava",
+  "čotl",
+  "šnofanje",
+  "šnofač",
+  "štetonosno",
+  "žep",
+  "žepa",
+  "žepni",
+  "žepu"
+ ]
+}

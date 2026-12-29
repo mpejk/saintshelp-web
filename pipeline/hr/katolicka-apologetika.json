@@ -1,0 +1,1627 @@
+{
+ "title": "Katolička apologetika",
+ "author": "Feliks Suk",
+ "dates": "1845.–1915.",
+ "about": "Svećenik, profesor bogoslovlja u Zagrebu. Iz školske knjige uzeta su poglavlja o vjeri, o istinitosti evanđelja, o Isusu Kristu i o Crkvi; izostavljena su poglavlja o knjigama i o povijesti Staroga zavjeta.",
+ "translator": "",
+ "edition": "Zagreb, Hrvatski štamparski zavod, 5. nepromijenjeno izdanje, 1923.; izbor poglavlja.",
+ "written": "",
+ "shelf": "classics",
+ "order": 76,
+ "ia": "katolicka_apologetika_za_vise_razrede_srednjih_ucilista_1923-feliks_suk",
+ "file": 0,
+ "evidence": "KATOLIČKA APOLOGETIKA ZA VIŠE RAZREDE SREDNJIH UČILIŠTA. NAPISAO Dr. FELIKS SUK. ODOBRILA NADBISKUPSKA DUHOVNA OBLAST U ZAGREBU. PETO NEPROMIJENJENO IZDANJE. KOMISION. NAKLADA HRV. ŠTAMPARSKOG ZAVODA D.D. U ZAGREBU. Godina 1923. po kataloškom zapisu arhiva.",
+ "rights": "Tiskano 1923. (peto nepromijenjeno izdanje); pisac Feliks Suk umro 1915. u Zagrebu.",
+ "start": "^@@Što je vjera$",
+ "stop": "^Gdje je što",
+ "cuts": [
+  [
+   "^PRVI DIO\\.",
+   "^@@Pravost knjiga novozavjetnih$"
+  ],
+  [
+   "^Poglavlje prvo\\.\\s*\\n+STARI JE|^STARI JE ZAVJET",
+   "^@@Nauk i život"
+  ]
+ ],
+ "text": [
+  [
+   "^što\\ je\\ vjera\\.\\s*$",
+   "@@Što je vjera"
+  ],
+  [
+   "^Vjera\\ ie\\ pcirebna\\.\\s*$",
+   "@@Vjera je potrebna"
+  ],
+  [
+   "^Šlo\\ je\\ vjera\\ objavljena\\.\\s*$",
+   "@@Što je vjera objavljena"
+  ],
+  [
+   "^Objavljena\\ \\-je\\ vjera\\ čovjeku\\ potrebna\\.\\s*$",
+   "@@Objavljena je vjera čovjeku potrebna"
+  ],
+  [
+   "^Što\\ je\\ katolička\\ nauka\\ vjere\\ i\\ kako\\ se\\ dijeli\\.\\s*$",
+   "@@Što je katolička nauka vjere i kako se dijeli"
+  ],
+  [
+   "^Pravost\\ knjiga\\ novozavjetnih\\.\\s*$",
+   "@@Pravost knjiga novozavjetnih"
+  ],
+  [
+   "^Cjelovitost\\ knjiga\\ novozavjetnih\\.\\s*$",
+   "@@Cjelovitost knjiga novozavjetnih"
+  ],
+  [
+   "^Vjerodostojnost\\ knjiga\\ novozavjelnih\\.\\s*$",
+   "@@Vjerodostojnost knjiga novozavjetnih"
+  ],
+  [
+   "^Nauk\\ i\\ život\\ Kristov\\ dokazuju\\ božansko\\ poslanje\\ njegovo\\.\\s*$",
+   "@@Nauk i život Kristov dokazuju božansko poslanje njegovo"
+  ],
+  [
+   "^Prorošiva\\ dokazuju\\ božansko\\ poslanje\\ Kristovo\\.\\s*$",
+   "@@Proroštva dokazuju božansko poslanje Kristovo"
+  ],
+  [
+   "^ČUDESA\\ POTVRĐUJU\\ BOŽANSKO\\ POSLANJE\\ KRISTOVO\\.\\s*$",
+   "@@Čudesa dokazuju božansko poslanje Kristovo"
+  ],
+  [
+   "^Uskrsnuće\\ Kristovo\\ dokaz\\ njegova\\ Božjega\\ poslanja\\.\\s*$",
+   "@@Uskrsnuće Kristovo dokaz njegova Božjega poslanja"
+  ],
+  [
+   "^Čudnovalo\\ raširivanje\\ nauke\\ Krislove\\.\\s*$",
+   "@@Čudnovato raširivanje nauke Kristove"
+  ],
+  [
+   "^Opstajanje\\ nauke\\ i\\ crkve\\ Kristove\\.\\s*$",
+   "@@Opstajanje nauke i crkve Kristove"
+  ],
+  [
+   "^Kršćanski\\ mučenici\\.\\s*$",
+   "@@Kršćanski mučenici"
+  ],
+  [
+   "^Djelovanje\\ religije\\ kršćanske\\.\\s*$",
+   "@@Djelovanje religije kršćanske"
+  ],
+  [
+   "^Isus\\ Krist\\ osnovatelj\\ crkve\\.\\s*$",
+   "@@Isus Krist osnovatelj crkve"
+  ],
+  [
+   "^Poglavari\\ u\\ crkvi\\ Kristovoj\\.\\s*$",
+   "@@Poglavari u crkvi Kristovoj"
+  ],
+  [
+   "^Primat\\ \\(prvenstvo\\)\\ sv\\.\\ Petra\\.\\s*$",
+   "@@Primat (prvenstvo) sv. Petra"
+  ],
+  [
+   "^Biskup\\ Rimski\\ zakoniti\\ nasljednik\\ sv\\.\\ Petra\\ u\\ primatu\\.\\s*$",
+   "@@Biskup Rimski zakoniti nasljednik sv. Petra u primatu"
+  ],
+  [
+   "^Papa,\\ biskupi\\ i\\ svećenici\\.\\s*$",
+   "@@Papa, biskupi i svećenici"
+  ],
+  [
+   "^Biljege\\ prave:\\ crkve\\ Krislove\\.\\s*$",
+   "@@Biljege prave crkve Kristove"
+  ],
+  [
+   "^Rimska\\ katolička\\ crkva\\ ima\\ jedina\\ sve\\ biljege\\ crkve\\s*$",
+   "@@Rimska katolička crkva ima jedina sve biljege crkve Kristove"
+  ],
+  [
+   "^Crkveno\\ je\\ učiteljstvo\\ nepogrješno\\.\\s*$",
+   "@@Crkveno je učiteljstvo nepogrješno"
+  ],
+  [
+   "^U\\ čem\\ je\\ učiteljstvo\\ nepogrješno\\ i\\ kako\\ to\\ učiteljstvo\\ naučava\\s*$",
+   "@@U čem je učiteljstvo nepogrješno i kako to učiteljstvo naučava crkvu"
+  ],
+  [
+   "^ZAVRŠETAK\\.\\s*$",
+   "@@Završetak"
+  ],
+  [
+   "^\\W{0,3}Kristove\\.\\s*$|^crkvu\\.\\s*$|^\\(Crkvena hijerarhija\\)\\.\\s*$",
+   ""
+  ],
+  [
+   "^\\W{0,3}[a-z]?\\W{0,3}[S8&5§$]\\W{0,3}\\d{0,2}\\W*$|^\\d{1,3}\\W*$",
+   ""
+  ],
+  [
+   "^Poglavlje [^\\n]{4,10}\\n+[^\\n]*\\n(?:[A-ZČĆŽŠĐ ]+\\.\\s*\\n)?",
+   ""
+  ],
+  [
+   "^(?:TREĆI|DRUGI) DIO\\W*$",
+   ""
+  ],
+  [
+   "\\bKrisi\\b(?:(?:(?<=\\b2 Krisi)|(?<=\\b2\\nKrisi)|(?<=\\b2 \\nKrisi)|(?<=\\b2, Krisi))(?=\\W+osim\\b)|(?:(?<=\\bonda Krisi)|(?<=\\bonda\\nKrisi)|(?<=\\bonda \\nKrisi)|(?<=\\bonda, Krisi))(?=\\W+ne\\b)|(?:(?<=\\briječima Krisi)|(?<=\\briječima\\nKrisi)|(?<=\\briječima \\nKrisi)|(?<=\\briječima, Krisi))(?=\\W+obrekao\\b)|(?:(?<=\\bsam Krisi)|(?<=\\bsam\\nKrisi)|(?<=\\bsam \\nKrisi)|(?<=\\bsam, Krisi))(?=\\W+reče\\b)|(?:(?<=\\bvlast Krisi)|(?<=\\bvlast\\nKrisi)|(?<=\\bvlast \\nKrisi)|(?<=\\bvlast, Krisi))(?=\\W+predao\\b))",
+   "Krist"
+  ],
+  [
+   "\\bMai\\b(?:(?:(?<=\\b18 Mai)|(?<=\\b18\\nMai)|(?<=\\b18 \\nMai)|(?<=\\b18, Mai))(?=\\W+25\\b)|(?:(?<=\\bIp Mai)|(?<=\\bIp\\nMai)|(?<=\\bIp \\nMai)|(?<=\\bIp, Mai))(?=\\W+4\\b)|(?:(?<=\\bcarinik Mai)|(?<=\\bcarinik\\nMai)|(?<=\\bcarinik \\nMai)|(?<=\\bcarinik, Mai))(?=\\W+18\\b)|(?:(?<=\\bnadvladati Mai)|(?<=\\bnadvladati\\nMai)|(?<=\\bnadvladati \\nMai)|(?<=\\bnadvladati, Mai))(?=\\W+16\\b)|(?:(?<=\\bnebu Mai)|(?<=\\bnebu\\nMai)|(?<=\\bnebu \\nMai)|(?<=\\bnebu, Mai))(?=\\W+18\\b)|(?:(?<=\\bpublikan Mai)|(?<=\\bpublikan\\nMai)|(?<=\\bpublikan \\nMai)|(?<=\\bpublikan, Mai))(?=\\W+18\\b)|(?:(?<=\\bsluh Mai)|(?<=\\bsluh\\nMai)|(?<=\\bsluh \\nMai)|(?<=\\bsluh, Mai))(?=\\W+9\\b))",
+   "Mat"
+  ],
+  [
+   "\\bMal\\b(?:(?:(?<=\\b11 Mal)|(?<=\\b11\\nMal)|(?<=\\b11 \\nMal)|(?<=\\b11, Mal))(?=\\W+28\\b)|(?:(?<=\\b32 Mal)|(?<=\\b32\\nMal)|(?<=\\b32 \\nMal)|(?<=\\b32, Mal))(?=\\W+7\\b)|(?:(?<=\\bas Mal)|(?<=\\bas\\nMal)|(?<=\\bas \\nMal)|(?<=\\bas, Mal))(?=\\W+10\\b)|(?:(?<=\\bcrkvi Mal)|(?<=\\bcrkvi\\nMal)|(?<=\\bcrkvi \\nMal)|(?<=\\bcrkvi, Mal))(?=\\W+u\\b)|(?:(?<=\\bevanđelje Mal)|(?<=\\bevanđelje\\nMal)|(?<=\\bevanđelje \\nMal)|(?<=\\bevanđelje, Mal))(?=\\W+11\\b)|(?:(?<=\\bizdali Mal)|(?<=\\bizdali\\nMal)|(?<=\\bizdali \\nMal)|(?<=\\bizdali, Mal))(?=\\W+26\\b)|(?:(?<=\\bnebu Mal)|(?<=\\bnebu\\nMal)|(?<=\\bnebu \\nMal)|(?<=\\bnebu, Mal))(?=\\W+18\\b)|(?:(?<=\\bnoći Mal)|(?<=\\bnoći\\nMal)|(?<=\\bnoći \\nMal)|(?<=\\bnoći, Mal))(?=\\W+12\\b)|(?:(?<=\\bsv Mal)|(?<=\\bsv\\nMal)|(?<=\\bsv \\nMal)|(?<=\\bsv, Mal))(?=\\W+28\\b))",
+   "Mat"
+  ],
+  [
+   "\\bOlac\\b(?:(?:(?<=\\bje Olac)|(?<=\\bje\\nOlac)|(?<=\\bje \\nOlac)|(?<=\\bje, Olac))(?=\\W+u\\b))",
+   "Otac"
+  ],
+  [
+   "\\bOžalosli\\b(?:(?:(?<=\\bme Ožalosli)|(?<=\\bme\\nOžalosli)|(?<=\\bme \\nOžalosli)|(?<=\\bme, Ožalosli))(?=\\W+se\\b))",
+   "Ožalosti"
+  ],
+  [
+   "\\bPropovijedali\\b(?:(?:(?<=\\bstrane Propovijedali)|(?<=\\bstrane\\nPropovijedali)|(?<=\\bstrane \\nPropovijedali)|(?<=\\bstrane, Propovijedali))(?=\\W+su\\b))",
+   "Propovijedati"
+  ],
+  [
+   "\\bSvelo\\b(?:(?:(?<=\\bspasenju Svelo)|(?<=\\bspasenju\\nSvelo)|(?<=\\bspasenju \\nSvelo)|(?<=\\bspasenju, Svelo))(?=\\W+je\\b))",
+   "Sveto"
+  ],
+  [
+   "\\bVlasi\\b(?:(?:(?<=\\bA Vlasi)|(?<=\\bA\\nVlasi)|(?<=\\bA \\nVlasi)|(?<=\\bA, Vlasi))(?=\\W+crkvena\\b))",
+   "Vlast"
+  ],
+  [
+   "\\bZalim\\b(?:(?:(?<=\\bb Zalim)|(?<=\\bb\\nZalim)|(?<=\\bb \\nZalim)|(?<=\\bb, Zalim))(?=\\W+proreče\\b))",
+   "Zatim"
+  ],
+  [
+   "\\bZalo\\b(?:(?:(?<=\\bbiskupi Zalo)|(?<=\\bbiskupi\\nZalo)|(?<=\\bbiskupi \\nZalo)|(?<=\\bbiskupi, Zalo))(?=\\W+se\\b)|(?:(?<=\\bgovorio Zalo)|(?<=\\bgovorio\\nZalo)|(?<=\\bgovorio \\nZalo)|(?<=\\bgovorio, Zalo))(?=\\W+su\\b)|(?:(?<=\\bkršćanska Zalo)|(?<=\\bkršćanska\\nZalo)|(?<=\\bkršćanska \\nZalo)|(?<=\\bkršćanska, Zalo))(?=\\W+ih\\b)|(?:(?<=\\braspadanja Zalo)|(?<=\\braspadanja\\nZalo)|(?<=\\braspadanja \\nZalo)|(?<=\\braspadanja, Zalo))(?=\\W+onaj\\b)|(?:(?<=\\bspasti Zalo)|(?<=\\bspasti\\nZalo)|(?<=\\bspasti \\nZalo)|(?<=\\bspasti, Zalo))(?=\\W+i\\b)|(?:(?<=\\bzapovijed Zalo)|(?<=\\bzapovijed\\nZalo)|(?<=\\bzapovijed \\nZalo)|(?<=\\bzapovijed, Zalo))(?=\\W+se\\b))",
+   "Zato"
+  ],
+  [
+   "\\bZašlo\\b(?:(?:(?<=\\bKorinćanima Zašlo)|(?<=\\bKorinćanima\\nZašlo)|(?<=\\bKorinćanima \\nZašlo)|(?<=\\bKorinćanima, Zašlo))(?=\\W+ne\\b))",
+   "Zašto"
+  ],
+  [
+   "\\bbdjeli\\b(?:(?:(?<=\\bi bdjeli)|(?<=\\bi\\nbdjeli)|(?<=\\bi \\nbdjeli)|(?<=\\bi, bdjeli))(?=\\W+nad\\b))",
+   "bdjeti"
+  ],
+  [
+   "\\bbili\\b(?:(?:(?<=\\bMesija bili)|(?<=\\bMesija\\nbili)|(?<=\\bMesija \\nbili)|(?<=\\bMesija, bili))(?=\\W+ponižen\\b)|(?:(?<=\\bMesija bili)|(?<=\\bMesija\\nbili)|(?<=\\bMesija \\nbili)|(?<=\\bMesija, bili))(?=\\W+veliki\\b)|(?:(?<=\\bPetar bili)|(?<=\\bPetar\\nbili)|(?<=\\bPetar \\nbili)|(?<=\\bPetar, bili))(?=\\W+vrhovna\\b)|(?:(?<=\\ba bili)|(?<=\\ba\\nbili)|(?<=\\ba \\nbili)|(?<=\\ba, bili))(?=\\W+pastir\\b)|(?:(?<=\\bapostoli bili)|(?<=\\bapostoli\\nbili)|(?<=\\bapostoli \\nbili)|(?<=\\bapostoli, bili))(?=\\W+učitelji\\b)|(?:(?<=\\bdrugo bili)|(?<=\\bdrugo\\nbili)|(?<=\\bdrugo \\nbili)|(?<=\\bdrugo, bili))(?=\\W+nego\\b)|(?:(?<=\\bi bili)|(?<=\\bi\\nbili)|(?<=\\bi \\nbili)|(?<=\\bi, bili))(?=\\W+mudar\\b)|(?:(?<=\\bmože bili)|(?<=\\bmože\\nbili)|(?<=\\bmože \\nbili)|(?<=\\bmože, bili))(?=\\W+djelo\\b)|(?:(?<=\\bnjegov bili)|(?<=\\bnjegov\\nbili)|(?<=\\bnjegov \\nbili)|(?<=\\bnjegov, bili))(?=\\W+pustoš\\b)|(?:(?<=\\bnjihovi bili)|(?<=\\bnjihovi\\nbili)|(?<=\\bnjihovi \\nbili)|(?<=\\bnjihovi, bili))(?=\\W+učenici\\b)|(?:(?<=\\bnjima bili)|(?<=\\bnjima\\nbili)|(?<=\\bnjima \\nbili)|(?<=\\bnjima, bili))(?=\\W+do\\b)|(?:(?<=\\bnjima bili)|(?<=\\bnjima\\nbili)|(?<=\\bnjima \\nbili)|(?<=\\bnjima, bili))(?=\\W+su\\b)|(?:(?<=\\bsigurni bili)|(?<=\\bsigurni\\nbili)|(?<=\\bsigurni \\nbili)|(?<=\\bsigurni, bili))(?=\\W+da\\b)|(?:(?<=\\bvazda bili)|(?<=\\bvazda\\nbili)|(?<=\\bvazda \\nbili)|(?<=\\bvazda, bili))(?=\\W+io\\b)|(?:(?<=\\bće bili)|(?<=\\bće\\nbili)|(?<=\\bće \\nbili)|(?<=\\bće, bili))(?=\\W+dok\\b)|(?:(?<=\\bće bili)|(?<=\\bće\\nbili)|(?<=\\bće \\nbili)|(?<=\\bće, bili))(?=\\W+sin\\b)|(?:(?<=\\bće bili)|(?<=\\bće\\nbili)|(?<=\\bće \\nbili)|(?<=\\bće, bili))(?=\\W+velika\\b)|(?:(?<=\\bčesto bili)|(?<=\\bčesto\\nbili)|(?<=\\bčesto \\nbili)|(?<=\\bčesto, bili))(?=\\W+okrutni\\b)|(?:(?<=\\bčovjeka bili)|(?<=\\bčovjeka\\nbili)|(?<=\\bčovjeka \\nbili)|(?<=\\bčovjeka, bili))(?=\\W+uz\\b))",
+   "biti"
+  ],
+  [
+   "\\bdali\\b(?:(?:(?<=\\bsrcu dali)|(?<=\\bsrcu\\ndali)|(?<=\\bsrcu \\ndali)|(?<=\\bsrcu, dali))(?=\\W+samo\\b))",
+   "dati"
+  ],
+  [
+   "\\bdobili\\b(?:(?:(?<=\\bmože dobili)|(?<=\\bmože\\ndobili)|(?<=\\bmože \\ndobili)|(?<=\\bmože, dobili))(?=\\W+oproštenje\\b))",
+   "dobiti"
+  ],
+  [
+   "\\bdogodili\\b(?:(?:(?<=\\bmoglo dogodili)|(?<=\\bmoglo\\ndogodili)|(?<=\\bmoglo \\ndogodili)|(?<=\\bmoglo, dogodili))(?=\\W+Sv\\b)|(?:(?<=\\bmoglo dogodili)|(?<=\\bmoglo\\ndogodili)|(?<=\\bmoglo \\ndogodili)|(?<=\\bmoglo, dogodili))(?=\\W+samo\\b)|(?:(?<=\\bmoglo dogodili)|(?<=\\bmoglo\\ndogodili)|(?<=\\bmoglo \\ndogodili)|(?<=\\bmoglo, dogodili))(?=\\W+to\\b))",
+   "dogoditi"
+  ],
+  [
+   "\\bdopustili\\b(?:(?:(?<=\\bnjegov dopustili)|(?<=\\bnjegov\\ndopustili)|(?<=\\bnjegov \\ndopustili)|(?<=\\bnjegov, dopustili))(?=\\W+ne\\b))",
+   "dopustiti"
+  ],
+  [
+   "\\bdovršili\\b(?:(?:(?<=\\bje dovršili)|(?<=\\bje\\ndovršili)|(?<=\\bje \\ndovršili)|(?<=\\bje, dovršili))(?=\\W+Zato\\b))",
+   "dovršiti"
+  ],
+  [
+   "\\bdržali\\b(?:(?:(?<=\\bi držali)|(?<=\\bi\\ndržali)|(?<=\\bi \\ndržali)|(?<=\\bi, držali))(?=\\W+za\\b)|(?:(?<=\\bstvorove držali)|(?<=\\bstvorove\\ndržali)|(?<=\\bstvorove \\ndržali)|(?<=\\bstvorove, držali))(?=\\W+stvorenja\\b)|(?:(?<=\\buivare držali)|(?<=\\buivare\\ndržali)|(?<=\\buivare \\ndržali)|(?<=\\buivare, držali))(?=\\W+za\\b))",
+   "držati"
+  ],
+  [
+   "\\bfi\\b(?:(?:(?<=\\bneznabožci fi)|(?<=\\bneznabožci\\nfi)|(?<=\\bneznabožci \\nfi)|(?<=\\bneznabožci, fi))(?=\\W+j\\b))",
+   "ft"
+  ],
+  [
+   "\\bgovorili\\b(?:(?:(?<=\\busta govorili)|(?<=\\busta\\ngovorili)|(?<=\\busta \\ngovorili)|(?<=\\busta, govorili))(?=\\W+da\\b))",
+   "govoriti"
+  ],
+  [
+   "\\bgriješili\\b(?:(?:(?<=\\bželja griješili)|(?<=\\bželja\\ngriješili)|(?<=\\bželja \\ngriješili)|(?<=\\bželja, griješili))(?=\\W+manja\\b))",
+   "griješiti"
+  ],
+  [
+   "\\bi\\b(?:(?:(?<=\\bcrkve i)|(?<=\\bcrkve\\ni)|(?<=\\bcrkve \\ni)|(?<=\\bcrkve, i))(?=\\W+zv\\b)|(?:(?<=\\bi i)|(?<=\\bi\\ni)|(?<=\\bi \\ni)|(?<=\\bi, i))(?=\\W+d\\b)|(?:(?<=\\bnasljednicima i)|(?<=\\bnasljednicima\\ni)|(?<=\\bnasljednicima \\ni)|(?<=\\bnasljednicima, i))(?=\\W+j\\b)|(?:(?<=\\bzakona i)|(?<=\\bzakona\\ni)|(?<=\\bzakona \\ni)|(?<=\\bzakona, i))(?=\\W+j\\b))",
+   "t"
+  ],
+  [
+   "\\bia\\b(?:(?:(?<=\\bse ia)|(?<=\\bse\\nia)|(?<=\\bse \\nia)|(?<=\\bse, ia))(?=\\W+vlast\\b))",
+   "ta"
+  ],
+  [
+   "\\biako\\b(?:(?:(?<=\\bmoralni iako)|(?<=\\bmoralni\\niako)|(?<=\\bmoralni \\niako)|(?<=\\bmoralni, iako))(?=\\W+čist\\b))",
+   "tako"
+  ],
+  [
+   "\\bic\\b(?:(?:(?<=\\bsu ic)|(?<=\\bsu\\nic)|(?<=\\bsu \\nic)|(?<=\\bsu, ic))(?=\\W+spisi\\b))",
+   "tc"
+  ],
+  [
+   "\\bie\\b(?:(?:(?<=\\bnarod ie)|(?<=\\bnarod\\nie)|(?<=\\bnarod \\nie)|(?<=\\bnarod, ie))(?=\\W+knjige\\b))",
+   "te"
+  ],
+  [
+   "\\biebe\\b(?:(?:(?<=\\biz iebe)|(?<=\\biz\\niebe)|(?<=\\biz \\niebe)|(?<=\\biz, iebe))(?=\\W+će\\b))",
+   "tebe"
+  ],
+  [
+   "\\biko\\b(?:(?:(?<=\\b16 iko)|(?<=\\b16\\niko)|(?<=\\b16 \\niko)|(?<=\\b16, iko))(?=\\W+ne\\b)|(?:(?<=\\b22 iko)|(?<=\\b22\\niko)|(?<=\\b22 \\niko)|(?<=\\b22, iko))(?=\\W+vas\\b)|(?:(?<=\\bA iko)|(?<=\\bA\\niko)|(?<=\\bA \\niko)|(?<=\\bA, iko))(?=\\W+ne\\b)|(?:(?<=\\bA iko)|(?<=\\bA\\niko)|(?<=\\bA \\niko)|(?<=\\bA, iko))(?=\\W+će\\b)|(?:(?<=\\bAko iko)|(?<=\\bAko\\niko)|(?<=\\bAko \\niko)|(?<=\\bAko, iko))(?=\\W+ustvrdi\\b)|(?:(?<=\\bKristova iko)|(?<=\\bKristova\\niko)|(?<=\\bKristova \\niko)|(?<=\\bKristova, iko))(?=\\W+ne\\b)|(?:(?<=\\ba iko)|(?<=\\ba\\niko)|(?<=\\ba \\niko)|(?<=\\ba, iko))(?=\\W+bi\\b)|(?:(?<=\\ba iko)|(?<=\\ba\\niko)|(?<=\\ba \\niko)|(?<=\\ba, iko))(?=\\W+mrzi\\b)|(?:(?<=\\ba iko)|(?<=\\ba\\niko)|(?<=\\ba \\niko)|(?<=\\ba, iko))(?=\\W+nije\\b)|(?:(?<=\\ba iko)|(?<=\\ba\\niko)|(?<=\\ba \\niko)|(?<=\\ba, iko))(?=\\W+ubije\\b)|(?:(?<=\\ba iko)|(?<=\\ba\\niko)|(?<=\\ba \\niko)|(?<=\\ba, iko))(?=\\W+vas\\b)|(?:(?<=\\bbi iko)|(?<=\\bbi\\niko)|(?<=\\bbi \\niko)|(?<=\\bbi, iko))(?=\\W+te\\b)|(?:(?<=\\bdakle iko)|(?<=\\bdakle\\niko)|(?<=\\bdakle \\niko)|(?<=\\bdakle, iko))(?=\\W+prava\\b)|(?:(?<=\\bdrugi iko)|(?<=\\bdrugi\\niko)|(?<=\\bdrugi \\niko)|(?<=\\bdrugi, iko))(?=\\W+a\\b)|(?:(?<=\\bi iko)|(?<=\\bi\\niko)|(?<=\\bi \\niko)|(?<=\\bi, iko))(?=\\W+vas\\b)|(?:(?<=\\bispitivali iko)|(?<=\\bispitivali\\niko)|(?<=\\bispitivali \\niko)|(?<=\\bispitivali, iko))(?=\\W+ih\\b)|(?:(?<=\\bj iko)|(?<=\\bj\\niko)|(?<=\\bj \\niko)|(?<=\\bj, iko))(?=\\W+e\\b)|(?:(?<=\\bostane iko)|(?<=\\bostane\\niko)|(?<=\\bostane \\niko)|(?<=\\bostane, iko))(?=\\W+sve\\b)|(?:(?<=\\bupoznati iko)|(?<=\\bupoznati\\niko)|(?<=\\bupoznati \\niko)|(?<=\\bupoznati, iko))(?=\\W+je\\b)|(?:(?<=\\bvelite iko)|(?<=\\bvelite\\niko)|(?<=\\bvelite \\niko)|(?<=\\bvelite, iko))(?=\\W+sam\\b)|(?:(?<=\\bznade iko)|(?<=\\bznade\\niko)|(?<=\\bznade \\niko)|(?<=\\bznade, iko))(?=\\W+ju\\b))",
+   "tko"
+  ],
+  [
+   "\\bilili\\b(?:(?:(?<=\\bkazuju ilili)|(?<=\\bkazuju\\nilili)|(?<=\\bkazuju \\nilili)|(?<=\\bkazuju, ilili))(?=\\W+proriču\\b)|(?:(?<=\\bzavjet ilili)|(?<=\\bzavjet\\nilili)|(?<=\\bzavjet \\nilili)|(?<=\\bzavjet, ilili))(?=\\W+ono\\b))",
+   "iliti"
+  ],
+  [
+   "\\bimali\\b(?:(?:(?<=\\bMesija imali)|(?<=\\bMesija\\nimali)|(?<=\\bMesija \\nimali)|(?<=\\bMesija, imali))(?=\\W+preteču\\b)|(?:(?<=\\bbiskupa imali)|(?<=\\bbiskupa\\nimali)|(?<=\\bbiskupa \\nimali)|(?<=\\bbiskupa, imali))(?=\\W+su\\b)|(?:(?<=\\bcrkvi imali)|(?<=\\bcrkvi\\nimali)|(?<=\\bcrkvi \\nimali)|(?<=\\bcrkvi, imali))(?=\\W+pravu\\b))",
+   "imati"
+  ],
+  [
+   "\\bio\\b(?:(?:(?<=\\bbi io)|(?<=\\bbi\\nio)|(?<=\\bbi \\nio)|(?<=\\bbi, io))(?=\\W+učinili\\b)|(?:(?<=\\bbili io)|(?<=\\bbili\\nio)|(?<=\\bbili \\nio)|(?<=\\bbili, io))(?=\\W+je\\b)|(?:(?<=\\bi io)|(?<=\\bi\\nio)|(?<=\\bi \\nio)|(?<=\\bi, io))(?=\\W+prosti\\b)|(?:(?<=\\bi io)|(?<=\\bi\\nio)|(?<=\\bi \\nio)|(?<=\\bi, io))(?=\\W+samo\\b)|(?:(?<=\\bi io)|(?<=\\bi\\nio)|(?<=\\bi \\nio)|(?<=\\bi, io))(?=\\W+zapovijeda\\b)|(?:(?<=\\bkako io)|(?<=\\bkako\\nio)|(?<=\\bkako \\nio)|(?<=\\bkako, io))(?=\\W+učiteljetvo\\b)|(?:(?<=\\bkršćana io)|(?<=\\bkršćana\\nio)|(?<=\\bkršćana \\nio)|(?<=\\bkršćana, io))(?=\\W+većma\\b)|(?:(?<=\\bmudrosti io)|(?<=\\bmudrosti\\nio)|(?<=\\bmudrosti \\nio)|(?<=\\bmudrosti, io))(?=\\W+će\\b)|(?:(?<=\\bneka io)|(?<=\\bneka\\nio)|(?<=\\bneka \\nio)|(?<=\\bneka, io))(?=\\W+predadu\\b)|(?:(?<=\\bsamo io)|(?<=\\bsamo\\nio)|(?<=\\bsamo \\nio)|(?<=\\bsamo, io))(?=\\W+dokazuje\\b)|(?:(?<=\\bza io)|(?<=\\bza\\nio)|(?<=\\bza \\nio)|(?<=\\bza, io))(?=\\W+i\\b))",
+   "to"
+  ],
+  [
+   "\\bioga\\b(?:(?:(?<=\\bdo ioga)|(?<=\\bdo\\nioga)|(?<=\\bdo \\nioga)|(?<=\\bdo, ioga))(?=\\W+da\\b))",
+   "toga"
+  ],
+  [
+   "\\bioj\\b(?:(?:(?<=\\bPrema ioj)|(?<=\\bPrema\\nioj)|(?<=\\bPrema \\nioj)|(?<=\\bPrema, ioj))(?=\\W+svrsi\\b))",
+   "toj"
+  ],
+  [
+   "\\biom\\b(?:(?:(?<=\\bPo iom)|(?<=\\bPo\\niom)|(?<=\\bPo \\niom)|(?<=\\bPo, iom))(?=\\W+pripada\\b)|(?:(?<=\\bpo iom)|(?<=\\bpo\\niom)|(?<=\\bpo \\niom)|(?<=\\bpo, iom))(?=\\W+samo\\b))",
+   "tom"
+  ],
+  [
+   "\\biomu\\b(?:(?:(?<=\\bEvo iomu)|(?<=\\bEvo\\niomu)|(?<=\\bEvo \\niomu)|(?<=\\bEvo, iomu))(?=\\W+dokaza\\b))",
+   "tomu"
+  ],
+  [
+   "\\biri\\b(?:(?:(?<=\\bprvašnja iri)|(?<=\\bprvašnja\\niri)|(?<=\\bprvašnja \\niri)|(?<=\\bprvašnja, iri))(?=\\W+evanđelja\\b)|(?:(?<=\\bza iri)|(?<=\\bza\\niri)|(?<=\\bza \\niri)|(?<=\\bza, iri))(?=\\W+dana\\b)|(?:(?<=\\bzemlje iri)|(?<=\\bzemlje\\niri)|(?<=\\bzemlje \\niri)|(?<=\\bzemlje, iri))(?=\\W+dana\\b))",
+   "tri"
+  ],
+  [
+   "\\birud\\b(?:(?:(?<=\\bim irud)|(?<=\\bim\\nirud)|(?<=\\bim \\nirud)|(?<=\\bim, irud))(?=\\W+bijaše\\b))",
+   "trud"
+  ],
+  [
+   "\\birudom\\b(?:(?:(?<=\\bsvojim irudom)|(?<=\\bsvojim\\nirudom)|(?<=\\bsvojim \\nirudom)|(?<=\\bsvojim, irudom))(?=\\W+i\\b))",
+   "trudom"
+  ],
+  [
+   "\\biskvarenosli\\b(?:(?:(?<=\\bmoralne iskvarenosli)|(?<=\\bmoralne\\niskvarenosli)|(?<=\\bmoralne \\niskvarenosli)|(?<=\\bmoralne, iskvarenosli))(?=\\W+i\\b))",
+   "iskvarenosti"
+  ],
+  [
+   "\\biskvarili\\b(?:(?:(?<=\\bmogle iskvarili)|(?<=\\bmogle\\niskvarili)|(?<=\\bmogle \\niskvarili)|(?<=\\bmogle, iskvarili))(?=\\W+jer\\b)|(?:(?<=\\btekst iskvarili)|(?<=\\btekst\\niskvarili)|(?<=\\btekst \\niskvarili)|(?<=\\btekst, iskvarili))(?=\\W+jer\\b))",
+   "iskvariti"
+  ],
+  [
+   "\\bisli\\b(?:(?:(?<=\\bi isli)|(?<=\\bi\\nisli)|(?<=\\bi \\nisli)|(?<=\\bi, isli))(?=\\W+neprijatelji\\b)|(?:(?<=\\bna isli)|(?<=\\bna\\nisli)|(?<=\\bna \\nisli)|(?<=\\bna, isli))(?=\\W+način\\b)|(?:(?<=\\bpiše isli)|(?<=\\bpiše\\nisli)|(?<=\\bpiše \\nisli)|(?<=\\bpiše, isli))(?=\\W+Rousseau\\b))",
+   "isti"
+  ],
+  [
+   "\\bislo\\b(?:(?:(?<=\\bTo islo)|(?<=\\bTo\\nislo)|(?<=\\bTo \\nislo)|(?<=\\bTo, islo))(?=\\W+razabira\\b))",
+   "isto"
+  ],
+  [
+   "\\bislrijebili\\b(?:(?:(?<=\\bkršćansivo islrijebili)|(?<=\\bkršćansivo\\nislrijebili)|(?<=\\bkršćansivo \\nislrijebili)|(?<=\\bkršćansivo, islrijebili))(?=\\W+progonili\\b))",
+   "istrijebiti"
+  ],
+  [
+   "\\bispravili\\b(?:(?:(?<=\\bprijepisima ispravili)|(?<=\\bprijepisima\\nispravili)|(?<=\\bprijepisima \\nispravili)|(?<=\\bprijepisima, ispravili))(?=\\W+tim\\b))",
+   "ispraviti"
+  ],
+  [
+   "\\bistrijebili\\b(?:(?:(?<=\\bno istrijebili)|(?<=\\bno\\nistrijebili)|(?<=\\bno \\nistrijebili)|(?<=\\bno, istrijebili))(?=\\W+je\\b))",
+   "istrijebiti"
+  ],
+  [
+   "\\biu\\b(?:(?:(?<=\\bcrkvi iu)|(?<=\\bcrkvi\\niu)|(?<=\\bcrkvi \\niu)|(?<=\\bcrkvi, iu))(?=\\W+irojaku\\b)|(?:(?<=\\bje iu)|(?<=\\bje\\niu)|(?<=\\bje \\niu)|(?<=\\bje, iu))(?=\\W+vlast\\b)|(?:(?<=\\bsu iu)|(?<=\\bsu\\niu)|(?<=\\bsu \\niu)|(?<=\\bsu, iu))(?=\\W+vlast\\b))",
+   "tu"
+  ],
+  [
+   "\\bivoj\\b(?:(?:(?<=\\bBog ivoj)|(?<=\\bBog\\nivoj)|(?<=\\bBog \\nivoj)|(?<=\\bBog, ivoj))(?=\\W+ne\\b))",
+   "tvoj"
+  ],
+  [
+   "\\bizdali\\b(?:(?:(?<=\\bJuda izdali)|(?<=\\bJuda\\nizdali)|(?<=\\bJuda \\nizdali)|(?<=\\bJuda, izdali))(?=\\W+Mal\\b))",
+   "izdati"
+  ],
+  [
+   "\\bizdavali\\b(?:(?:(?<=\\bpravo izdavali)|(?<=\\bpravo\\nizdavali)|(?<=\\bpravo \\nizdavali)|(?<=\\bpravo, izdavali))(?=\\W+naredbe\\b)|(?:(?<=\\bsakramente izdavali)|(?<=\\bsakramente\\nizdavali)|(?<=\\bsakramente \\nizdavali)|(?<=\\bsakramente, izdavali))(?=\\W+zapovijesli\\b))",
+   "izdavati"
+  ],
+  [
+   "\\bizvršili\\b(?:(?:(?<=\\bsu izvršili)|(?<=\\bsu\\nizvršili)|(?<=\\bsu \\nizvršili)|(?<=\\bsu, izvršili))(?=\\W+nalog\\b))",
+   "izvršiti"
+  ],
+  [
+   "\\bkazali\\b(?:(?:(?<=\\bse kazali)|(?<=\\bse\\nkazali)|(?<=\\bse \\nkazali)|(?<=\\bse, kazali))(?=\\W+da\\b)|(?:(?<=\\bćete kazali)|(?<=\\bćete\\nkazali)|(?<=\\bćete \\nkazali)|(?<=\\bćete, kazali))(?=\\W+jer\\b))",
+   "kazati"
+  ],
+  [
+   "\\bkrojili\\b(?:(?:(?<=\\bIsraelu krojili)|(?<=\\bIsraelu\\nkrojili)|(?<=\\bIsraelu \\nkrojili)|(?<=\\bIsraelu, krojili))(?=\\W+pravda\\b))",
+   "krojiti"
+  ],
+  [
+   "\\blaj\\b(?:(?:(?<=\\bda laj)|(?<=\\bda\\nlaj)|(?<=\\bda \\nlaj)|(?<=\\bda, laj))(?=\\W+primi\\b)|(?:(?<=\\bmlađe laj)|(?<=\\bmlađe\\nlaj)|(?<=\\bmlađe \\nlaj)|(?<=\\bmlađe, laj))(?=\\W+je\\b)|(?:(?<=\\bsavjest laj)|(?<=\\bsavjest\\nlaj)|(?<=\\bsavjest \\nlaj)|(?<=\\bsavjest, laj))(?=\\W+zakon\\b))",
+   "taj"
+  ],
+  [
+   "\\blako\\b(?:(?:(?<=\\bPa lako)|(?<=\\bPa\\nlako)|(?<=\\bPa \\nlako)|(?<=\\bPa, lako))(?=\\W+vjera\\b)|(?:(?<=\\bnije lako)|(?<=\\bnije\\nlako)|(?<=\\bnije \\nlako)|(?<=\\bnije, lako))(?=\\W+dostojno\\b))",
+   "tako"
+  ],
+  [
+   "\\ble\\b(?:(?:(?<=\\bbijede le)|(?<=\\bbijede\\nle)|(?<=\\bbijede \\nle)|(?<=\\bbijede, le))(?=\\W+dovede\\b)|(?:(?<=\\bdakle le)|(?<=\\bdakle\\nle)|(?<=\\bdakle \\nle)|(?<=\\bdakle, le))(?=\\W+općine\\b)|(?:(?<=\\bse le)|(?<=\\bse\\nle)|(?<=\\bse \\nle)|(?<=\\bse, le))(?=\\W+63\\b))",
+   "te"
+  ],
+  [
+   "\\blek\\b(?:(?:(?<=\\bduha lek)|(?<=\\bduha\\nlek)|(?<=\\bduha \\nlek)|(?<=\\bduha, lek))(?=\\W+pošto\\b))",
+   "tek"
+  ],
+  [
+   "\\bleži\\b(?:(?:(?<=\\bživi leži)|(?<=\\bživi\\nleži)|(?<=\\bživi \\nleži)|(?<=\\bživi, leži))(?=\\W+hoće\\b))",
+   "teži"
+  ],
+  [
+   "\\bli\\b(?:(?:(?<=\\bI li)|(?<=\\bI\\nli)|(?<=\\bI \\nli)|(?<=\\bI, li))(?=\\W+narodi\\b)|(?:(?<=\\bpače li)|(?<=\\bpače\\nli)|(?<=\\bpače \\nli)|(?<=\\bpače, li))(?=\\W+su\\b))",
+   "ti"
+  ],
+  [
+   "\\blih\\b(?:(?:(?<=\\bTekst lih)|(?<=\\bTekst\\nlih)|(?<=\\bTekst \\nlih)|(?<=\\bTekst, lih))(?=\\W+knjiga\\b)|(?:(?<=\\biz lih)|(?<=\\biz\\nlih)|(?<=\\biz \\nlih)|(?<=\\biz, lih))(?=\\W+knjiga\\b))",
+   "tih"
+  ],
+  [
+   "\\blim\\b(?:(?:(?<=\\bjer lim)|(?<=\\bjer\\nlim)|(?<=\\bjer \\nlim)|(?<=\\bjer, lim))(?=\\W+pokazuje\\b)|(?:(?<=\\bpojavljivale lim)|(?<=\\bpojavljivale\\nlim)|(?<=\\bpojavljivale \\nlim)|(?<=\\bpojavljivale, lim))(?=\\W+su\\b)|(?:(?<=\\bse lim)|(?<=\\bse\\nlim)|(?<=\\bse \\nlim)|(?<=\\bse, lim))(?=\\W+putem\\b)|(?:(?<=\\bu lim)|(?<=\\bu\\nlim)|(?<=\\bu \\nlim)|(?<=\\bu, lim))(?=\\W+biskupima\\b)|(?:(?<=\\bu lim)|(?<=\\bu\\nlim)|(?<=\\bu \\nlim)|(?<=\\bu, lim))(?=\\W+knjigama\\b))",
+   "tim"
+  ],
+  [
+   "\\blip\\b(?:(?:(?<=\\bNoin lip)|(?<=\\bNoin\\nlip)|(?<=\\bNoin \\nlip)|(?<=\\bNoin, lip))(?=\\W+obećanoga\\b))",
+   "tip"
+  ],
+  [
+   "\\bliče\\b(?:(?:(?<=\\bkraja liče)|(?<=\\bkraja\\nliče)|(?<=\\bkraja \\nliče)|(?<=\\bkraja, liče))(?=\\W+po\\b)|(?:(?<=\\bse liče)|(?<=\\bse\\nliče)|(?<=\\bse \\nliče)|(?<=\\bse, liče))(?=\\W+vjere\\b)|(?:(?<=\\bse liče)|(?<=\\bse\\nliče)|(?<=\\bse \\nliče)|(?<=\\bse, liče))(?=\\W+vremena\\b))",
+   "tiče"
+  ],
+  [
+   "\\bliču\\b(?:(?:(?<=\\ba liču)|(?<=\\ba\\nliču)|(?<=\\ba \\nliču)|(?<=\\ba, liču))(?=\\W+nauka\\b)|(?:(?<=\\bse liču)|(?<=\\bse\\nliču)|(?<=\\bse \\nliču)|(?<=\\bse, liču))(?=\\W+života\\b))",
+   "tiču"
+  ],
+  [
+   "\\blo\\b(?:(?:(?<=\\bBožja lo)|(?<=\\bBožja\\nlo)|(?<=\\bBožja \\nlo)|(?<=\\bBožja, lo))(?=\\W+će\\b)|(?:(?<=\\bMimo lo)|(?<=\\bMimo\\nlo)|(?<=\\bMimo \\nlo)|(?<=\\bMimo, lo))(?=\\W+čuvao\\b)|(?:(?<=\\bZa lo)|(?<=\\bZa\\nlo)|(?<=\\bZa \\nlo)|(?<=\\bZa, lo))(?=\\W+su\\b)|(?:(?<=\\ba lo)|(?<=\\ba\\nlo)|(?<=\\ba \\nlo)|(?<=\\ba, lo))(?=\\W+dokazuje\\b)|(?:(?<=\\bi lo)|(?<=\\bi\\nlo)|(?<=\\bi \\nlo)|(?<=\\bi, lo))(?=\\W+ovako\\b)|(?:(?<=\\bsamo lo)|(?<=\\bsamo\\nlo)|(?<=\\bsamo \\nlo)|(?<=\\bsamo, lo))(?=\\W+raširivanje\\b)|(?:(?<=\\butvaranja lo)|(?<=\\butvaranja\\nlo)|(?<=\\butvaranja \\nlo)|(?<=\\butvaranja, lo))(?=\\W+je\\b)|(?:(?<=\\bzapiši lo)|(?<=\\bzapiši\\nlo)|(?<=\\bzapiši \\nlo)|(?<=\\bzapiši, lo))(?=\\W+za\\b))",
+   "to"
+  ],
+  [
+   "\\bloga\\b(?:(?:(?<=\\bse loga)|(?<=\\bse\\nloga)|(?<=\\bse \\nloga)|(?<=\\bse, loga))(?=\\W+pravila\\b))",
+   "toga"
+  ],
+  [
+   "\\bloj\\b(?:(?:(?<=\\bje loj)|(?<=\\bje\\nloj)|(?<=\\bje \\nloj)|(?<=\\bje, loj))(?=\\W+nauci\\b)|(?:(?<=\\bu loj)|(?<=\\bu\\nloj)|(?<=\\bu \\nloj)|(?<=\\bu, loj))(?=\\W+borbi\\b))",
+   "toj"
+  ],
+  [
+   "\\blom\\b(?:(?:(?<=\\bPo lom)|(?<=\\bPo\\nlom)|(?<=\\bPo \\nlom)|(?<=\\bPo, lom))(?=\\W+reče\\b))",
+   "tom"
+  ],
+  [
+   "\\bmolili\\b(?:(?:(?<=\\bpokojne molili)|(?<=\\bpokojne\\nmolili)|(?<=\\bpokojne \\nmolili)|(?<=\\bpokojne, molili))(?=\\W+se\\b))",
+   "moliti"
+  ],
+  [
+   "\\bnadahnuli\\b(?:(?:(?<=\\bnaučeni nadahnuli)|(?<=\\bnaučeni\\nnadahnuli)|(?<=\\bnaučeni \\nnadahnuli)|(?<=\\bnaučeni, nadahnuli))(?=\\W+od\\b)|(?:(?<=\\bčovjeka nadahnuli)|(?<=\\bčovjeka\\nnadahnuli)|(?<=\\bčovjeka \\nnadahnuli)|(?<=\\bčovjeka, nadahnuli))(?=\\W+i\\b))",
+   "nadahnuti"
+  ],
+  [
+   "\\bnapisali\\b(?:(?:(?<=\\bsu napisali)|(?<=\\bsu\\nnapisali)|(?<=\\bsu \\nnapisali)|(?<=\\bsu, napisali))(?=\\W+baš\\b))",
+   "napisati"
+  ],
+  [
+   "\\bnili\\b(?:(?:(?<=\\bbrane nili)|(?<=\\bbrane\\nnili)|(?<=\\bbrane \\nnili)|(?<=\\bbrane, nili))(?=\\W+kore\\b)|(?:(?<=\\bcrkva nili)|(?<=\\bcrkva\\nnili)|(?<=\\bcrkva \\nnili)|(?<=\\bcrkva, nili))(?=\\W+su\\b)|(?:(?<=\\bcrkvi nili)|(?<=\\bcrkvi\\nnili)|(?<=\\bcrkvi \\nnili)|(?<=\\bcrkvi, nili))(?=\\W+svim\\b)|(?:(?<=\\bgovore nili)|(?<=\\bgovore\\nnili)|(?<=\\bgovore \\nnili)|(?<=\\bgovore, nili))(?=\\W+uče\\b)|(?:(?<=\\bnauka nili)|(?<=\\bnauka\\nnili)|(?<=\\bnauka \\nnili)|(?<=\\bnauka, nili))(?=\\W+se\\b)|(?:(?<=\\bnaučavali nili)|(?<=\\bnaučavali\\nnili)|(?<=\\bnaučavali \\nnili)|(?<=\\bnaučavali, nili))(?=\\W+za\\b)|(?:(?<=\\bupokojiti nili)|(?<=\\bupokojiti\\nnili)|(?<=\\bupokojiti \\nnili)|(?<=\\bupokojiti, nili))(?=\\W+opću\\b)|(?:(?<=\\bvrijeme nili)|(?<=\\bvrijeme\\nnili)|(?<=\\bvrijeme \\nnili)|(?<=\\bvrijeme, nili))(?=\\W+na\\b))",
+   "niti"
+  ],
+  [
+   "\\bobjavili\\b(?:(?:(?<=\\bće objavili)|(?<=\\bće\\nobjavili)|(?<=\\bće \\nobjavili)|(?<=\\bće, objavili))(?=\\W+na\\b))",
+   "objaviti"
+  ],
+  [
+   "\\bokorislili\\b(?:(?:(?<=\\bnjima okorislili)|(?<=\\bnjima\\nokorislili)|(?<=\\bnjima \\nokorislili)|(?<=\\bnjima, okorislili))(?=\\W+No\\b))",
+   "okoristiti"
+  ],
+  [
+   "\\bolac\\b(?:(?:(?<=\\bkršćana olac)|(?<=\\bkršćana\\nolac)|(?<=\\bkršćana \\nolac)|(?<=\\bkršćana, olac))(?=\\W+i\\b)|(?:(?<=\\bsv olac)|(?<=\\bsv\\nolac)|(?<=\\bsv \\nolac)|(?<=\\bsv, olac))(?=\\W+papa\\b))",
+   "otac"
+  ],
+  [
+   "\\bopel\\b(?:(?:(?<=\\bjednoć opel)|(?<=\\bjednoć\\nopel)|(?<=\\bjednoć \\nopel)|(?<=\\bjednoć, opel))(?=\\W+oživjeti\\b)|(?:(?<=\\bmu opel)|(?<=\\bmu\\nopel)|(?<=\\bmu \\nopel)|(?<=\\bmu, opel))(?=\\W+Simone\\b)|(?:(?<=\\boni opel)|(?<=\\boni\\nopel)|(?<=\\boni \\nopel)|(?<=\\boni, opel))(?=\\W+druge\\b)|(?:(?<=\\bprimi opel)|(?<=\\bprimi\\nopel)|(?<=\\bprimi \\nopel)|(?<=\\bprimi, opel))(?=\\W+u\\b))",
+   "opet"
+  ],
+  [
+   "\\bopkolili\\b(?:(?:(?<=\\bJerusalem opkolili)|(?<=\\bJerusalem\\nopkolili)|(?<=\\bJerusalem \\nopkolili)|(?<=\\bJerusalem, opkolili))(?=\\W+opkopom\\b))",
+   "opkoliti"
+  ],
+  [
+   "\\bopravdali\\b(?:(?:(?<=\\bi opravdali)|(?<=\\bi\\nopravdali)|(?<=\\bi \\nopravdali)|(?<=\\bi, opravdali))(?=\\W+vjeru\\b))",
+   "opravdati"
+  ],
+  [
+   "\\bostali\\b(?:(?:(?<=\\bkamenu ostali)|(?<=\\bkamenu\\nostali)|(?<=\\bkamenu \\nostali)|(?<=\\bkamenu, ostali))(?=\\W+Mat\\b))",
+   "ostati"
+  ],
+  [
+   "\\bosuđivali\\b(?:(?:(?<=\\bpraštali osuđivali)|(?<=\\bpraštali\\nosuđivali)|(?<=\\bpraštali \\nosuđivali)|(?<=\\bpraštali, osuđivali))(?=\\W+kaznili\\b))",
+   "osuđivati"
+  ],
+  [
+   "\\boznačili\\b(?:(?:(?<=\\btočnije označili)|(?<=\\btočnije\\noznačili)|(?<=\\btočnije \\noznačili)|(?<=\\btočnije, označili))(?=\\W+ovako\\b))",
+   "označiti"
+  ],
+  [
+   "\\bpel\\b(?:(?:(?<=\\btih pel)|(?<=\\btih\\npel)|(?<=\\btih \\npel)|(?<=\\btih, pel))(?=\\W+knjiga\\b))",
+   "pet"
+  ],
+  [
+   "\\bpisali\\b(?:(?:(?<=\\bumjeli pisali)|(?<=\\bumjeli\\npisali)|(?<=\\bumjeli \\npisali)|(?<=\\bumjeli, pisali))(?=\\W+Feničani\\b))",
+   "pisati"
+  ],
+  [
+   "\\bpitali\\b(?:(?:(?<=\\birebalo pitali)|(?<=\\birebalo\\npitali)|(?<=\\birebalo \\npitali)|(?<=\\birebalo, pitali))(?=\\W+najstarije\\b))",
+   "pitati"
+  ],
+  [
+   "\\bpogriješili\\b(?:(?:(?<=\\bmože pogriješili)|(?<=\\bmože\\npogriješili)|(?<=\\bmože \\npogriješili)|(?<=\\bmože, pogriješili))(?=\\W+kad\\b)|(?:(?<=\\bmože pogriješili)|(?<=\\bmože\\npogriješili)|(?<=\\bmože \\npogriješili)|(?<=\\bmože, pogriješili))(?=\\W+već\\b))",
+   "pogriješiti"
+  ],
+  [
+   "\\bpojavili\\b(?:(?:(?<=\\bvrijeme pojavili)|(?<=\\bvrijeme\\npojavili)|(?<=\\bvrijeme \\npojavili)|(?<=\\bvrijeme, pojavili))(?=\\W+lažni\\b))",
+   "pojaviti"
+  ],
+  [
+   "\\bpolom\\b(?:(?:(?<=\\bbiskup polom)|(?<=\\bbiskup\\npolom)|(?<=\\bbiskup \\npolom)|(?<=\\bbiskup, polom))(?=\\W+vidljiva\\b))",
+   "potom"
+  ],
+  [
+   "\\bpoložili\\b(?:(?:(?<=\\bbližnjega položili)|(?<=\\bbližnjega\\npoložili)|(?<=\\bbližnjega \\npoložili)|(?<=\\bbližnjega, položili))(?=\\W+i\\b))",
+   "položiti"
+  ],
+  [
+   "\\bpopravili\\b(?:(?:(?<=\\busudi popravili)|(?<=\\busudi\\npopravili)|(?<=\\busudi \\npopravili)|(?<=\\busudi, popravili))(?=\\W+ih\\b))",
+   "popraviti"
+  ],
+  [
+   "\\bposlala\\b(?:(?:(?<=\\bsvaka poslala)|(?<=\\bsvaka\\nposlala)|(?<=\\bsvaka \\nposlala)|(?<=\\bsvaka, poslala))(?=\\W+poslije\\b))",
+   "postala"
+  ],
+  [
+   "\\bposlale\\b(?:(?:(?<=\\bsu poslale)|(?<=\\bsu\\nposlale)|(?<=\\bsu \\nposlale)|(?<=\\bsu, poslale))(?=\\W+i\\b))",
+   "postale"
+  ],
+  [
+   "\\bpovijesli\\b(?:(?:(?<=\\bcijeloj povijesli)|(?<=\\bcijeloj\\npovijesli)|(?<=\\bcijeloj \\npovijesli)|(?<=\\bcijeloj, povijesli))(?=\\W+naroda\\b))",
+   "povijesti"
+  ],
+  [
+   "\\bpozivali\\b(?:(?:(?<=\\bsud pozivali)|(?<=\\bsud\\npozivali)|(?<=\\bsud \\npozivali)|(?<=\\bsud, pozivali))(?=\\W+biskupe\\b))",
+   "pozivati"
+  ],
+  [
+   "\\bpoznale\\b(?:(?:(?<=\\bdobro poznale)|(?<=\\bdobro\\npoznale)|(?<=\\bdobro \\npoznale)|(?<=\\bdobro, poznale))(?=\\W+Nema\\b))",
+   "poznate"
+  ],
+  [
+   "\\bpoželjeli\\b(?:(?:(?<=\\bga poželjeli)|(?<=\\bga\\npoželjeli)|(?<=\\bga \\npoželjeli)|(?<=\\bga, poželjeli))(?=\\W+kako\\b))",
+   "poželjeti"
+  ],
+  [
+   "\\bpraštali\\b(?:(?:(?<=\\bsudili praštali)|(?<=\\bsudili\\npraštali)|(?<=\\bsudili \\npraštali)|(?<=\\bsudili, praštali))(?=\\W+osuđivali\\b))",
+   "praštati"
+  ],
+  [
+   "\\bpreinačili\\b(?:(?:(?<=\\bSpis preinačili)|(?<=\\bSpis\\npreinačili)|(?<=\\bSpis \\npreinačili)|(?<=\\bSpis, preinačili))(?=\\W+a\\b))",
+   "preinačiti"
+  ],
+  [
+   "\\bpreporodili\\b(?:(?:(?<=\\bkao preporodili)|(?<=\\bkao\\npreporodili)|(?<=\\bkao \\npreporodili)|(?<=\\bkao, preporodili))(?=\\W+i\\b))",
+   "preporoditi"
+  ],
+  [
+   "\\bprevalili\\b(?:(?:(?<=\\bse prevalili)|(?<=\\bse\\nprevalili)|(?<=\\bse \\nprevalili)|(?<=\\bse, prevalili))(?=\\W+26\\b))",
+   "prevaliti"
+  ],
+  [
+   "\\bprezirali\\b(?:(?:(?<=\\bvjeru prezirali)|(?<=\\bvjeru\\nprezirali)|(?<=\\bvjeru \\nprezirali)|(?<=\\bvjeru, prezirali))(?=\\W+i\\b))",
+   "prezirati"
+  ],
+  [
+   "\\bprihvatili\\b(?:(?:(?<=\\brpimice prihvatili)|(?<=\\brpimice\\nprihvatili)|(?<=\\brpimice \\nprihvatili)|(?<=\\brpimice, prihvatili))(?=\\W+vjeru\\b))",
+   "prihvatiti"
+  ],
+  [
+   "\\bprijeli\\b(?:(?:(?<=\\bim prijeli)|(?<=\\bim\\nprijeli)|(?<=\\bim \\nprijeli)|(?<=\\bim, prijeli))(?=\\W+i\\b))",
+   "prijeti"
+  ],
+  [
+   "\\bprimali\\b(?:(?:(?<=\\bpoštovanjem primali)|(?<=\\bpoštovanjem\\nprimali)|(?<=\\bpoštovanjem \\nprimali)|(?<=\\bpoštovanjem, primali))(?=\\W+i\\b))",
+   "primati"
+  ],
+  [
+   "\\bprimili\\b(?:(?:(?<=\\bapostola primili)|(?<=\\bapostola\\nprimili)|(?<=\\bapostola \\nprimili)|(?<=\\bapostola, primili))(?=\\W+a\\b)|(?:(?<=\\briječ primili)|(?<=\\briječ\\nprimili)|(?<=\\briječ \\nprimili)|(?<=\\briječ, primili))(?=\\W+i\\b))",
+   "primiti"
+  ],
+  [
+   "\\bpriznali\\b(?:(?:(?<=\\bprinuđeni priznali)|(?<=\\bprinuđeni\\npriznali)|(?<=\\bprinuđeni \\npriznali)|(?<=\\bprinuđeni, priznali))(?=\\W+da\\b)|(?:(?<=\\bupotrebljava priznali)|(?<=\\bupotrebljava\\npriznali)|(?<=\\bupotrebljava \\npriznali)|(?<=\\bupotrebljava, priznali))(?=\\W+nam\\b))",
+   "priznati"
+  ],
+  [
+   "\\bprizvali\\b(?:(?:(?<=\\bbiskupa prizvali)|(?<=\\bbiskupa\\nprizvali)|(?<=\\bbiskupa \\nprizvali)|(?<=\\bbiskupa, prizvali))(?=\\W+pape\\b))",
+   "prizvati"
+  ],
+  [
+   "\\bproglasili\\b(?:(?:(?<=\\bkršćanstva proglasili)|(?<=\\bkršćanstva\\nproglasili)|(?<=\\bkršćanstva \\nproglasili)|(?<=\\bkršćanstva, proglasili))(?=\\W+za\\b)|(?:(?<=\\bsvečano proglasili)|(?<=\\bsvečano\\nproglasili)|(?<=\\bsvečano \\nproglasili)|(?<=\\bsvečano, proglasili))(?=\\W+Tako\\b))",
+   "proglasiti"
+  ],
+  [
+   "\\bprolijevali\\b(?:(?:(?<=\\bsvoju prolijevali)|(?<=\\bsvoju\\nprolijevali)|(?<=\\bsvoju \\nprolijevali)|(?<=\\bsvoju, prolijevali))(?=\\W+Nikako\\b))",
+   "prolijevati"
+  ],
+  [
+   "\\bproliv\\b(?:(?:(?<=\\bknjige proliv)|(?<=\\bknjige\\nproliv)|(?<=\\bknjige \\nproliv)|(?<=\\bknjige, proliv))(?=\\W+vjere\\b))",
+   "protiv"
+  ],
+  [
+   "\\bpropasli\\b(?:(?:(?<=\\bsin propasli)|(?<=\\bsin\\npropasli)|(?<=\\bsin \\npropasli)|(?<=\\bsin, propasli))(?=\\W+antikrist\\b))",
+   "propasti"
+  ],
+  [
+   "\\bpropovijedali\\b(?:(?:(?<=\\bapostoli propovijedali)|(?<=\\bapostoli\\npropovijedali)|(?<=\\bapostoli \\npropovijedali)|(?<=\\bapostoli, propovijedali))(?=\\W+evanđelje\\b))",
+   "propovijedati"
+  ],
+  [
+   "\\bpuia\\b(?:(?:(?<=\\bmnogo puia)|(?<=\\bmnogo\\npuia)|(?<=\\bmnogo \\npuia)|(?<=\\bmnogo, puia))(?=\\W+općio\\b))",
+   "puta"
+  ],
+  [
+   "\\bpuiu\\b(?:(?:(?<=\\bpo puiu)|(?<=\\bpo\\npuiu)|(?<=\\bpo \\npuiu)|(?<=\\bpo, puiu))(?=\\W+kuda\\b))",
+   "putu"
+  ],
+  [
+   "\\braspadali\\b(?:(?:(?<=\\bznanost raspadali)|(?<=\\bznanost\\nraspadali)|(?<=\\bznanost \\nraspadali)|(?<=\\bznanost, raspadali))(?=\\W+su\\b))",
+   "raspadati"
+  ],
+  [
+   "\\brazorili\\b(?:(?:(?<=\\bJerusalem razorili)|(?<=\\bJerusalem\\nrazorili)|(?<=\\bJerusalem \\nrazorili)|(?<=\\bJerusalem, razorili))(?=\\W+i\\b))",
+   "razoriti"
+  ],
+  [
+   "\\brazumjeli\\b(?:(?:(?<=\\bdrugom razumjeli)|(?<=\\bdrugom\\nrazumjeli)|(?<=\\bdrugom \\nrazumjeli)|(?<=\\bdrugom, razumjeli))(?=\\W+nego\\b)|(?:(?<=\\bteške razumjeli)|(?<=\\bteške\\nrazumjeli)|(?<=\\bteške \\nrazumjeli)|(?<=\\bteške, razumjeli))(?=\\W+koje\\b))",
+   "razumjeti"
+  ],
+  [
+   "\\brodili\\b(?:(?:(?<=\\bMesija rodili)|(?<=\\bMesija\\nrodili)|(?<=\\bMesija \\nrodili)|(?<=\\bMesija, rodili))(?=\\W+od\\b)|(?:(?<=\\bse rodili)|(?<=\\bse\\nrodili)|(?<=\\bse \\nrodili)|(?<=\\bse, rodili))(?=\\W+Mesija\\b))",
+   "roditi"
+  ],
+  [
+   "\\bsačuvali\\b(?:(?:(?<=\\bIsraelski sačuvali)|(?<=\\bIsraelski\\nsačuvali)|(?<=\\bIsraelski \\nsačuvali)|(?<=\\bIsraelski, sačuvali))(?=\\W+vjeru\\b))",
+   "sačuvati"
+  ],
+  [
+   "\\bsilne\\b(?:(?:(?<=\\bi silne)|(?<=\\bi\\nsilne)|(?<=\\bi \\nsilne)|(?<=\\bi, silne))(?=\\W+stoke\\b))",
+   "sitne"
+  ],
+  [
+   "\\bsir\\b(?:(?:(?<=\\bIII sir)|(?<=\\bIII\\nsir)|(?<=\\bIII \\nsir)|(?<=\\bIII, sir))(?=\\W+171\\b))",
+   "str"
+  ],
+  [
+   "\\bsklonili\\b(?:(?:(?<=\\bGrka sklonili)|(?<=\\bGrka\\nsklonili)|(?<=\\bGrka \\nsklonili)|(?<=\\bGrka, sklonili))(?=\\W+da\\b))",
+   "skloniti"
+  ],
+  [
+   "\\bslabosli\\b(?:(?:(?<=\\bu slabosli)|(?<=\\bu\\nslabosli)|(?<=\\bu \\nslabosli)|(?<=\\bu, slabosli))(?=\\W+pokazuje\\b))",
+   "slabosti"
+  ],
+  [
+   "\\bslali\\b(?:(?:(?<=\\bmukama slali)|(?<=\\bmukama\\nslali)|(?<=\\bmukama \\nslali)|(?<=\\bmukama, slali))(?=\\W+bi\\b))",
+   "stali"
+  ],
+  [
+   "\\bslave\\b(?:(?:(?<=\\bruglo slave)|(?<=\\bruglo\\nslave)|(?<=\\bruglo \\nslave)|(?<=\\bruglo, slave))(?=\\W+ne\\b))",
+   "stave"
+  ],
+  [
+   "\\bsloj\\b(?:(?:(?<=\\bTi sloj)|(?<=\\bTi\\nsloj)|(?<=\\bTi \\nsloj)|(?<=\\bTi, sloj))(?=\\W+u\\b))",
+   "stoj"
+  ],
+  [
+   "\\bsmri\\b(?:(?:(?<=\\bi smri)|(?<=\\bi\\nsmri)|(?<=\\bi \\nsmri)|(?<=\\bi, smri))(?=\\W+kao\\b)|(?:(?<=\\bsama smri)|(?<=\\bsama\\nsmri)|(?<=\\bsama \\nsmri)|(?<=\\bsama, smri))(?=\\W+dolaze\\b))",
+   "smrt"
+  ],
+  [
+   "\\bsmrl\\b(?:(?:(?<=\\bzaslužio smrl)|(?<=\\bzaslužio\\nsmrl)|(?<=\\bzaslužio \\nsmrl)|(?<=\\bzaslužio, smrl))(?=\\W+žrivovaše\\b))",
+   "smrt"
+  ],
+  [
+   "\\bsmrli\\b(?:(?:(?<=\\bdo smrli)|(?<=\\bdo\\nsmrli)|(?<=\\bdo \\nsmrli)|(?<=\\bdo, smrli))(?=\\W+Simona\\b)|(?:(?<=\\bnjihove smrli)|(?<=\\bnjihove\\nsmrli)|(?<=\\bnjihove \\nsmrli)|(?<=\\bnjihove, smrli))(?=\\W+Za\\b)|(?:(?<=\\bo smrli)|(?<=\\bo\\nsmrli)|(?<=\\bo \\nsmrli)|(?<=\\bo, smrli))(?=\\W+i\\b)|(?:(?<=\\bposlije smrli)|(?<=\\bposlije\\nsmrli)|(?<=\\bposlije \\nsmrli)|(?<=\\bposlije, smrli))(?=\\W+Kfistove\\b)|(?:(?<=\\bposlije smrli)|(?<=\\bposlije\\nsmrli)|(?<=\\bposlije \\nsmrli)|(?<=\\bposlije, smrli))(?=\\W+Kristove\\b)|(?:(?<=\\bposlije smrli)|(?<=\\bposlije\\nsmrli)|(?<=\\bposlije \\nsmrli)|(?<=\\bposlije, smrli))(?=\\W+na\\b)|(?:(?<=\\bposlije smrli)|(?<=\\bposlije\\nsmrli)|(?<=\\bposlije \\nsmrli)|(?<=\\bposlije, smrli))(?=\\W+čeka\\b)|(?:(?<=\\bprije smrli)|(?<=\\bprije\\nsmrli)|(?<=\\bprije \\nsmrli)|(?<=\\bprije, smrli))(?=\\W+svoje\\b))",
+   "smrti"
+  ],
+  [
+   "\\bspoznali\\b(?:(?:(?<=\\bmožemo spoznali)|(?<=\\bmožemo\\nspoznali)|(?<=\\bmožemo \\nspoznali)|(?<=\\bmožemo, spoznali))(?=\\W+naravnom\\b))",
+   "spoznati"
+  ],
+  [
+   "\\bsudili\\b(?:(?:(?<=\\bznače sudili)|(?<=\\bznače\\nsudili)|(?<=\\bznače \\nsudili)|(?<=\\bznače, sudili))(?=\\W+praštali\\b))",
+   "suditi"
+  ],
+  [
+   "\\bsvela\\b(?:(?:(?<=\\bženidba svela)|(?<=\\bženidba\\nsvela)|(?<=\\bženidba \\nsvela)|(?<=\\bženidba, svela))(?=\\W+i\\b))",
+   "sveta"
+  ],
+  [
+   "\\bsveli\\b(?:(?:(?<=\\bbudu sveli)|(?<=\\bbudu\\nsveli)|(?<=\\bbudu \\nsveli)|(?<=\\bbudu, sveli))(?=\\W+i\\b)|(?:(?<=\\bzove sveli)|(?<=\\bzove\\nsveli)|(?<=\\bzove \\nsveli)|(?<=\\bzove, sveli))(?=\\W+otac\\b))",
+   "sveti"
+  ],
+  [
+   "\\bsveloga\\b(?:(?:(?<=\\bnasljednik sveloga)|(?<=\\bnasljednik\\nsveloga)|(?<=\\bnasljednik \\nsveloga)|(?<=\\bnasljednik, sveloga))(?=\\W+Petra\\b))",
+   "svetoga"
+  ],
+  [
+   "\\bsvezali\\b(?:(?:(?<=\\bRiječi svezali)|(?<=\\bRiječi\\nsvezali)|(?<=\\bRiječi \\nsvezali)|(?<=\\bRiječi, svezali))(?=\\W+i\\b))",
+   "svezati"
+  ],
+  [
+   "\\btvorili\\b(?:(?:(?<=\\bmogao tvorili)|(?<=\\bmogao\\ntvorili)|(?<=\\bmogao \\ntvorili)|(?<=\\bmogao, tvorili))(?=\\W+u\\b))",
+   "tvoriti"
+  ],
+  [
+   "\\budarali\\b(?:(?:(?<=\\bneprestano udarali)|(?<=\\bneprestano\\nudarali)|(?<=\\bneprestano \\nudarali)|(?<=\\bneprestano, udarali))(?=\\W+na\\b))",
+   "udarati"
+  ],
+  [
+   "\\bumirili\\b(?:(?:(?<=\\bposve umirili)|(?<=\\bposve\\numirili)|(?<=\\bposve \\numirili)|(?<=\\bposve, umirili))(?=\\W+naravno\\b))",
+   "umiriti"
+  ],
+  [
+   "\\bumjetnosli\\b(?:(?:(?<=\\bi umjetnosli)|(?<=\\bi\\numjetnosli)|(?<=\\bi \\numjetnosli)|(?<=\\bi, umjetnosli))(?=\\W+ali\\b))",
+   "umjetnosti"
+  ],
+  [
+   "\\bumolili\\b(?:(?:(?<=\\bću umolili)|(?<=\\bću\\numolili)|(?<=\\bću \\numolili)|(?<=\\bću, umolili))(?=\\W+Oca\\b))",
+   "umoliti"
+  ],
+  [
+   "\\bumrijeli\\b(?:(?:(?<=\\btrpjeti umrijeli)|(?<=\\btrpjeti\\numrijeli)|(?<=\\btrpjeti \\numrijeli)|(?<=\\btrpjeti, umrijeli))(?=\\W+uskrsnuti\\b))",
+   "umrijeti"
+  ],
+  [
+   "\\bupolrijebili\\b(?:(?:(?<=\\bpriliku upolrijebili)|(?<=\\bpriliku\\nupolrijebili)|(?<=\\bpriliku \\nupolrijebili)|(?<=\\bpriliku, upolrijebili))(?=\\W+da\\b))",
+   "upotrijebiti"
+  ],
+  [
+   "\\bupravljali\\b(?:(?:(?<=\\bće upravljali)|(?<=\\bće\\nupravljali)|(?<=\\bće \\nupravljali)|(?<=\\bće, upravljali))(?=\\W+crkvom\\b))",
+   "upravljati"
+  ],
+  [
+   "\\busla\\b(?:(?:(?<=\\bdo usla)|(?<=\\bdo\\nusla)|(?<=\\bdo \\nusla)|(?<=\\bdo, usla))(?=\\W+Tako\\b))",
+   "usta"
+  ],
+  [
+   "\\butvrdili\\b(?:(?:(?<=\\bzaista utvrdili)|(?<=\\bzaista\\nutvrdili)|(?<=\\bzaista \\nutvrdili)|(?<=\\bzaista, utvrdili))(?=\\W+da\\b))",
+   "utvrditi"
+  ],
+  [
+   "\\buvjerili\\b(?:(?:(?<=\\boči uvjerili)|(?<=\\boči\\nuvjerili)|(?<=\\boči \\nuvjerili)|(?<=\\boči, uvjerili))(?=\\W+2\\b))",
+   "uvjeriti"
+  ],
+  [
+   "\\bučili\\b(?:(?:(?<=\\bbarbara učili)|(?<=\\bbarbara\\nučili)|(?<=\\bbarbara \\nučili)|(?<=\\bbarbara, učili))(?=\\W+poznavati\\b)|(?:(?<=\\bi učili)|(?<=\\bi\\nučili)|(?<=\\bi \\nučili)|(?<=\\bi, učili))(?=\\W+a\\b)|(?:(?<=\\bstade učili)|(?<=\\bstade\\nučili)|(?<=\\bstade \\nučili)|(?<=\\bstade, učili))(?=\\W+narod\\b))",
+   "učiti"
+  ],
+  [
+   "\\bvjerovali\\b(?:(?:(?<=\\bmože vjerovali)|(?<=\\bmože\\nvjerovali)|(?<=\\bmože \\nvjerovali)|(?<=\\bmože, vjerovali))(?=\\W+2\\b))",
+   "vjerovati"
+  ],
+  [
+   "\\bvladali\\b(?:(?:(?<=\\bi vladali)|(?<=\\bi\\nvladali)|(?<=\\bi \\nvladali)|(?<=\\bi, vladali))(?=\\W+njime\\b))",
+   "vladati"
+  ],
+  [
+   "\\bvlasi\\b(?:(?:(?<=\\bduhovnu vlasi)|(?<=\\bduhovnu\\nvlasi)|(?<=\\bduhovnu \\nvlasi)|(?<=\\bduhovnu, vlasi))(?=\\W+kakova\\b)|(?:(?<=\\bi vlasi)|(?<=\\bi\\nvlasi)|(?<=\\bi \\nvlasi)|(?<=\\bi, vlasi))(?=\\W+svoju\\b)|(?:(?<=\\bje vlasi)|(?<=\\bje\\nvlasi)|(?<=\\bje \\nvlasi)|(?<=\\bje, vlasi))(?=\\W+ključeva\\b)|(?:(?<=\\bvrhovnu vlasi)|(?<=\\bvrhovnu\\nvlasi)|(?<=\\bvrhovnu \\nvlasi)|(?<=\\bvrhovnu, vlasi))(?=\\W+u\\b))",
+   "vlast"
+  ],
+  [
+   "\\bvlasli\\b(?:(?:(?<=\\bje vlasli)|(?<=\\bje\\nvlasli)|(?<=\\bje \\nvlasli)|(?<=\\bje, vlasli))(?=\\W+papa\\b))",
+   "vlasti"
+  ],
+  [
+   "\\bzadobili\\b(?:(?:(?<=\\bčovjek zadobili)|(?<=\\bčovjek\\nzadobili)|(?<=\\bčovjek \\nzadobili)|(?<=\\bčovjek, zadobili))(?=\\W+oproštenje\\b))",
+   "zadobiti"
+  ],
+  [
+   "\\bzahvalili\\b(?:(?:(?<=\\bse zahvalili)|(?<=\\bse\\nzahvalili)|(?<=\\bse \\nzahvalili)|(?<=\\bse, zahvalili))(?=\\W+kršćanskoj\\b))",
+   "zahvaliti"
+  ],
+  [
+   "\\bzalim\\b(?:(?:(?<=\\b16 zalim)|(?<=\\b16\\nzalim)|(?<=\\b16 \\nzalim)|(?<=\\b16, zalim))(?=\\W+kad\\b)|(?:(?<=\\b34 zalim)|(?<=\\b34\\nzalim)|(?<=\\b34 \\nzalim)|(?<=\\b34, zalim))(?=\\W+da\\b)|(?:(?<=\\bnjegovu zalim)|(?<=\\bnjegovu\\nzalim)|(?<=\\bnjegovu \\nzalim)|(?<=\\bnjegovu, zalim))(?=\\W+se\\b))",
+   "zatim"
+  ],
+  [
+   "\\bzalo\\b(?:(?:(?<=\\bkoje zalo)|(?<=\\bkoje\\nzalo)|(?<=\\bkoje \\nzalo)|(?<=\\bkoje, zalo))(?=\\W+crkva\\b)|(?:(?<=\\bpa zalo)|(?<=\\bpa\\nzalo)|(?<=\\bpa \\nzalo)|(?<=\\bpa, zalo))(?=\\W+i\\b)|(?:(?<=\\bpa zalo)|(?<=\\bpa\\nzalo)|(?<=\\bpa \\nzalo)|(?<=\\bpa, zalo))(?=\\W+izgubi\\b)|(?:(?<=\\bpa zalo)|(?<=\\bpa\\nzalo)|(?<=\\bpa \\nzalo)|(?<=\\bpa, zalo))(?=\\W+on\\b))",
+   "zato"
+  ],
+  [
+   "\\bzapitali\\b(?:(?:(?<=\\bbili zapitali)|(?<=\\bbili\\nzapitali)|(?<=\\bbili \\nzapitali)|(?<=\\bbili, zapitali))(?=\\W+naročito\\b))",
+   "zapitati"
+  ],
+  [
+   "\\bzapovijesli\\b(?:(?:(?<=\\bizdavali zapovijesli)|(?<=\\bizdavali\\nzapovijesli)|(?<=\\bizdavali \\nzapovijesli)|(?<=\\bizdavali, zapovijesli))(?=\\W+i\\b))",
+   "zapovijesti"
+  ],
+  [
+   "\\bzaslužili\\b(?:(?:(?<=\\bi zaslužili)|(?<=\\bi\\nzaslužili)|(?<=\\bi \\nzaslužili)|(?<=\\bi, zaslužili))(?=\\W+ono\\b))",
+   "zaslužiti"
+  ],
+  [
+   "\\bzavjeli\\b(?:(?:(?<=\\bčišćenja zavjeli)|(?<=\\bčišćenja\\nzavjeli)|(?<=\\bčišćenja \\nzavjeli)|(?<=\\bčišćenja, zavjeli))(?=\\W+razlikovanje\\b))",
+   "zavjeti"
+  ],
+  [
+   "\\bznanosli\\b(?:(?:(?<=\\bšlilila znanosli)|(?<=\\bšlilila\\nznanosli)|(?<=\\bšlilila \\nznanosli)|(?<=\\bšlilila, znanosli))(?=\\W+i\\b))",
+   "znanosti"
+  ],
+  [
+   "\\bzvali\\b(?:(?:(?<=\\boci zvali)|(?<=\\boci\\nzvali)|(?<=\\boci \\nzvali)|(?<=\\boci, zvali))(?=\\W+sveto\\b))",
+   "zvati"
+  ],
+  [
+   "\\bćele\\b(?:(?:(?<=\\bšta ćele)|(?<=\\bšta\\nćele)|(?<=\\bšta \\nćele)|(?<=\\bšta, ćele))(?=\\W+govoriti\\b))",
+   "ćete"
+  ],
+  [
+   "\\bčasi\\b(?:(?:(?<=\\bbožansku časi)|(?<=\\bbožansku\\nčasi)|(?<=\\bbožansku \\nčasi)|(?<=\\bbožansku, časi))(?=\\W+i\\b))",
+   "čast"
+  ],
+  [
+   "\\bčasli\\b(?:(?:(?<=\\bnesamo časli)|(?<=\\bnesamo\\nčasli)|(?<=\\bnesamo \\nčasli)|(?<=\\bnesamo, časli))(?=\\W+nego\\b))",
+   "časti"
+  ],
+  [
+   "\\bčelrdeseli\\b(?:(?:(?<=\\ba čelrdeseli)|(?<=\\ba\\nčelrdeseli)|(?<=\\ba \\nčelrdeseli)|(?<=\\ba, čelrdeseli))(?=\\W+dan\\b))",
+   "četrdeseti"
+  ],
+  [
+   "\\bčelvrli\\b(?:(?:(?<=\\bustaje čelvrli)|(?<=\\bustaje\\nčelvrli)|(?<=\\bustaje \\nčelvrli)|(?<=\\bustaje, čelvrli))(?=\\W+prijatelj\\b))",
+   "četvrti"
+  ],
+  [
+   "\\bčinili\\b(?:(?:(?<=\\bi činili)|(?<=\\bi\\nčinili)|(?<=\\bi \\nčinili)|(?<=\\bi, činili))(?=\\W+sud\\b)|(?:(?<=\\bpravo činili)|(?<=\\bpravo\\nčinili)|(?<=\\bpravo \\nčinili)|(?<=\\bpravo, činili))(?=\\W+i\\b))",
+   "činiti"
+  ],
+  [
+   "\\bčitali\\b(?:(?:(?<=\\bmože čitali)|(?<=\\bmože\\nčitali)|(?<=\\bmože \\nčitali)|(?<=\\bmože, čitali))(?=\\W+staro\\b))",
+   "čitati"
+  ],
+  [
+   "\\bŠlo\\b(?:(?:(?<=\\bapostolu Šlo)|(?<=\\bapostolu\\nŠlo)|(?<=\\bapostolu \\nŠlo)|(?<=\\bapostolu, Šlo))(?=\\W+se\\b))",
+   "Što"
+  ],
+  [
+   "\\bšio\\b(?:(?:(?<=\\bProroštva šio)|(?<=\\bProroštva\\nšio)|(?<=\\bProroštva \\nšio)|(?<=\\bProroštva, šio))(?=\\W+ih\\b)|(?:(?<=\\bdužnostima šio)|(?<=\\bdužnostima\\nšio)|(?<=\\bdužnostima \\nšio)|(?<=\\bdužnostima, šio))(?=\\W+ih\\b)|(?:(?<=\\bevanđelje šio)|(?<=\\bevanđelje\\nšio)|(?<=\\bevanđelje \\nšio)|(?<=\\bevanđelje, šio))(?=\\W+propovijedaše\\b)|(?:(?<=\\bje šio)|(?<=\\bje\\nšio)|(?<=\\bje \\nšio)|(?<=\\bje, šio))(?=\\W+nevolje\\b)|(?:(?<=\\bkao šio)|(?<=\\bkao\\nšio)|(?<=\\bkao \\nšio)|(?<=\\bkao, šio))(?=\\W+za\\b)|(?:(?<=\\bništa šio)|(?<=\\bništa\\nšio)|(?<=\\bništa \\nšio)|(?<=\\bništa, šio))(?=\\W+bi\\b)|(?:(?<=\\bsve šio)|(?<=\\bsve\\nšio)|(?<=\\bsve \\nšio)|(?<=\\bsve, šio))(?=\\W+sam\\b)|(?:(?<=\\bvrednije šio)|(?<=\\bvrednije\\nšio)|(?<=\\bvrednije \\nšio)|(?<=\\bvrednije, šio))(?=\\W+među\\b))",
+   "što"
+  ],
+  [
+   "\\bšlo\\b(?:(?:(?<=\\bPetar šlo)|(?<=\\bPetar\\nšlo)|(?<=\\bPetar \\nšlo)|(?<=\\bPetar, šlo))(?=\\W+ga\\b)|(?:(?<=\\bdobro šlo)|(?<=\\bdobro\\nšlo)|(?<=\\bdobro \\nšlo)|(?<=\\bdobro, šlo))(?=\\W+se\\b)|(?:(?<=\\bi šlo)|(?<=\\bi\\nšlo)|(?<=\\bi \\nšlo)|(?<=\\bi, šlo))(?=\\W+živi\\b)|(?:(?<=\\bkao šlo)|(?<=\\bkao\\nšlo)|(?<=\\bkao \\nšlo)|(?<=\\bkao, šlo))(?=\\W+baš\\b)|(?:(?<=\\bkao šlo)|(?<=\\bkao\\nšlo)|(?<=\\bkao \\nšlo)|(?<=\\bkao, šlo))(?=\\W+je\\b)|(?:(?<=\\bkao šlo)|(?<=\\bkao\\nšlo)|(?<=\\bkao \\nšlo)|(?<=\\bkao, šlo))(?=\\W+su\\b)|(?:(?<=\\bono šlo)|(?<=\\bono\\nšlo)|(?<=\\bono \\nšlo)|(?<=\\bono, šlo))(?=\\W+je\\b)|(?:(?<=\\bono šlo)|(?<=\\bono\\nšlo)|(?<=\\bono \\nšlo)|(?<=\\bono, šlo))(?=\\W+pripovijedaju\\b)|(?:(?<=\\bonoga šlo)|(?<=\\bonoga\\nšlo)|(?<=\\bonoga \\nšlo)|(?<=\\bonoga, šlo))(?=\\W+je\\b)|(?:(?<=\\bopćenita šlo)|(?<=\\bopćenita\\nšlo)|(?<=\\bopćenita \\nšlo)|(?<=\\bopćenita, šlo))(?=\\W+se\\b)|(?:(?<=\\bpopravi šlo)|(?<=\\bpopravi\\nšlo)|(?<=\\bpopravi \\nšlo)|(?<=\\bpopravi, šlo))(?=\\W+je\\b)|(?:(?<=\\bsve šlo)|(?<=\\bsve\\nšlo)|(?<=\\bsve \\nšlo)|(?<=\\bsve, šlo))(?=\\W+bješe\\b)|(?:(?<=\\bsve šlo)|(?<=\\bsve\\nšlo)|(?<=\\bsve \\nšlo)|(?<=\\bsve, šlo))(?=\\W+sam\\b))",
+   "što"
+  ],
+  [
+   "\\bštovali\\b(?:(?:(?<=\\bBoga štovali)|(?<=\\bBoga\\nštovali)|(?<=\\bBoga \\nštovali)|(?<=\\bBoga, štovali))(?=\\W+da\\b)|(?:(?<=\\bsu štovali)|(?<=\\bsu\\nštovali)|(?<=\\bsu \\nštovali)|(?<=\\bsu, štovali))(?=\\W+stvorove\\b))",
+   "štovati"
+  ],
+  [
+   "\\bvlasi\\b",
+   "vlast"
+  ],
+  [
+   "\\b(valja|može|mogu)(\\s+)(uvaži|uzbija|tvori|razvija|bi|upravlja|umudri)li\\b",
+   "\\1\\2\\3ti"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Što je vjera": "Što je vjera",
+  "@@Vjera je potrebna": "Vjera je potrebna",
+  "@@Što je vjera objavljena": "Što je vjera objavljena",
+  "@@Objavljena je vjera čovjeku potrebna": "Objavljena je vjera čovjeku potrebna",
+  "@@Što je katolička nauka vjere i kako se dijeli": "Što je katolička nauka vjere i kako se dijeli",
+  "@@Pravost knjiga novozavjetnih": "Pravost knjiga novozavjetnih",
+  "@@Cjelovitost knjiga novozavjetnih": "Cjelovitost knjiga novozavjetnih",
+  "@@Vjerodostojnost knjiga novozavjetnih": "Vjerodostojnost knjiga novozavjetnih",
+  "@@Nauk i život Kristov dokazuju božansko poslanje njegovo": "Nauk i život Kristov dokazuju božansko poslanje njegovo",
+  "@@Proroštva dokazuju božansko poslanje Kristovo": "Proroštva dokazuju božansko poslanje Kristovo",
+  "@@Čudesa dokazuju božansko poslanje Kristovo": "Čudesa dokazuju božansko poslanje Kristovo",
+  "@@Uskrsnuće Kristovo dokaz njegova Božjega poslanja": "Uskrsnuće Kristovo dokaz njegova Božjega poslanja",
+  "@@Čudnovato raširivanje nauke Kristove": "Čudnovato raširivanje nauke Kristove",
+  "@@Opstajanje nauke i crkve Kristove": "Opstajanje nauke i crkve Kristove",
+  "@@Kršćanski mučenici": "Kršćanski mučenici",
+  "@@Djelovanje religije kršćanske": "Djelovanje religije kršćanske",
+  "@@Isus Krist osnovatelj crkve": "Isus Krist osnovatelj crkve",
+  "@@Poglavari u crkvi Kristovoj": "Poglavari u crkvi Kristovoj",
+  "@@Primat (prvenstvo) sv. Petra": "Primat (prvenstvo) sv. Petra",
+  "@@Biskup Rimski zakoniti nasljednik sv. Petra u primatu": "Biskup Rimski zakoniti nasljednik sv. Petra u primatu",
+  "@@Papa, biskupi i svećenici": "Papa, biskupi i svećenici",
+  "@@Biljege prave crkve Kristove": "Biljege prave crkve Kristove",
+  "@@Rimska katolička crkva ima jedina sve biljege crkve Kristove": "Rimska katolička crkva ima jedina sve biljege crkve Kristove",
+  "@@Crkveno je učiteljstvo nepogrješno": "Crkveno je učiteljstvo nepogrješno",
+  "@@U čem je učiteljstvo nepogrješno i kako to učiteljstvo naučava crkvu": "U čem je učiteljstvo nepogrješno i kako to učiteljstvo naučava crkvu",
+  "@@Završetak": "Završetak"
+ },
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])adrčai(?![^\\W\\d_])",
+   "bezuvj= apošlolske= anipošto=a nipošto"
+  ],
+  [
+   "(?<![^\\W\\d_])iakova(?![^\\W\\d_])",
+   "takova"
+  ],
+  [
+   "(?<![^\\W\\d_])iegoino(?![^\\W\\d_])",
+   "tegotno"
+  ],
+  [
+   "(?<![^\\W\\d_])iistinila(?![^\\W\\d_])",
+   "i istinita"
+  ],
+  [
+   "(?<![^\\W\\d_])iradicija(?![^\\W\\d_])",
+   "tradicija"
+  ],
+  [
+   "(?<![^\\W\\d_])iradiciji(?![^\\W\\d_])",
+   "tradiciji"
+  ],
+  [
+   "(?<![^\\W\\d_])irgovcima(?![^\\W\\d_])",
+   "trgovcima"
+  ],
+  [
+   "(?<![^\\W\\d_])irojaka(?![^\\W\\d_])",
+   "trojaka"
+  ],
+  [
+   "(?<![^\\W\\d_])irojaku(?![^\\W\\d_])",
+   "trojaku"
+  ],
+  [
+   "(?<![^\\W\\d_])irpljahu(?![^\\W\\d_])",
+   "trpljahu"
+  ],
+  [
+   "(?<![^\\W\\d_])irudbom(?![^\\W\\d_])",
+   "trudbom"
+  ],
+  [
+   "(?<![^\\W\\d_])isvagdje(?![^\\W\\d_])",
+   "i svagdje"
+  ],
+  [
+   "(?<![^\\W\\d_])itonesamo(?![^\\W\\d_])",
+   "i to ne samo"
+  ],
+  [
+   "(?<![^\\W\\d_])književnicimaifilozofima(?![^\\W\\d_])",
+   "književnicima i filozofima"
+  ],
+  [
+   "(?<![^\\W\\d_])kojimgod(?![^\\W\\d_])",
+   "kojim god"
+  ],
+  [
+   "(?<![^\\W\\d_])kraikoća(?![^\\W\\d_])",
+   "kratkoća"
+  ],
+  [
+   "(?<![^\\W\\d_])krvološivo(?![^\\W\\d_])",
+   "krvološtvo"
+  ],
+  [
+   "(?<![^\\W\\d_])novozavjeine(?![^\\W\\d_])",
+   "novozavjetne"
+  ],
+  [
+   "(?<![^\\W\\d_])oikrivenjem(?![^\\W\\d_])",
+   "otkrivenjem"
+  ],
+  [
+   "(?<![^\\W\\d_])oikriveno(?![^\\W\\d_])",
+   "otkriveno"
+  ],
+  [
+   "(?<![^\\W\\d_])oikupljen(?![^\\W\\d_])",
+   "otkupljen"
+  ],
+  [
+   "(?<![^\\W\\d_])oivornim(?![^\\W\\d_])",
+   "otvornim"
+  ],
+  [
+   "(?<![^\\W\\d_])pakBogai(?![^\\W\\d_])",
+   "pak Boga i"
+  ],
+  [
+   "(?<![^\\W\\d_])poglavarsivu(?![^\\W\\d_])",
+   "poglavarstvu"
+  ],
+  [
+   "(?<![^\\W\\d_])poikapaju(?![^\\W\\d_])",
+   "potkapaju"
+  ],
+  [
+   "(?<![^\\W\\d_])poikrepljuje(?![^\\W\\d_])",
+   "potkrepljuje"
+  ],
+  [
+   "(?<![^\\W\\d_])poipomagao(?![^\\W\\d_])",
+   "potpomagao"
+  ],
+  [
+   "(?<![^\\W\\d_])poipomoći(?![^\\W\\d_])",
+   "potpomoći"
+  ],
+  [
+   "(?<![^\\W\\d_])poipunja(?![^\\W\\d_])",
+   "potpunja"
+  ],
+  [
+   "(?<![^\\W\\d_])polpunjava(?![^\\W\\d_])",
+   "potpunjava"
+  ],
+  [
+   "(?<![^\\W\\d_])posvemsvijeiu(?![^\\W\\d_])",
+   "po svem svijetu"
+  ],
+  [
+   "(?<![^\\W\\d_])primaium(?![^\\W\\d_])",
+   "primatum"
+  ],
+  [
+   "(?<![^\\W\\d_])siraslima(?![^\\W\\d_])",
+   "strastima"
+  ],
+  [
+   "(?<![^\\W\\d_])slarozavjelne(?![^\\W\\d_])",
+   "starozavjetne"
+  ],
+  [
+   "(?<![^\\W\\d_])starješinsivo(?![^\\W\\d_])",
+   "starješinstvo"
+  ],
+  [
+   "(?<![^\\W\\d_])starozavjeina(?![^\\W\\d_])",
+   "starozavjetna"
+  ],
+  [
+   "(?<![^\\W\\d_])sveikovanju(?![^\\W\\d_])",
+   "svetkovanju"
+  ],
+  [
+   "(?<![^\\W\\d_])tegoino(?![^\\W\\d_])",
+   "tegotno"
+  ],
+  [
+   "(?<![^\\W\\d_])tvrdoglavsivo(?![^\\W\\d_])",
+   "tvrdoglavstvo"
+  ],
+  [
+   "(?<![^\\W\\d_])uivaralo(?![^\\W\\d_])",
+   "utvaralo"
+  ],
+  [
+   "(?<![^\\W\\d_])uivrđuje(?![^\\W\\d_])",
+   "utvrđuje"
+  ],
+  [
+   "(?<![^\\W\\d_])usebijedna(?![^\\W\\d_])",
+   "u sebi jedna"
+  ],
+  [
+   "(?<![^\\W\\d_])znansivenih(?![^\\W\\d_])",
+   "znanstvenih"
+  ],
+  [
+   "(?<![^\\W\\d_])čitaieljima(?![^\\W\\d_])",
+   "čitateljima"
+  ],
+  [
+   "(?<![^\\W\\d_])žrilvama(?![^\\W\\d_])",
+   "žrtvama"
+  ]
+ ],
+ "words": {
+  "naravnimnačinom": "naravnim načinom",
+  "iskvarenosi": "iskvarenost",
+  "pravunaravnu": "pravu naravnu",
+  "njihoviistiniti": "njihovi istiniti",
+  "najsavršenijiideal": "najsavršeniji ideal",
+  "daklepravi": "dakle pravi",
+  "uzorčovjek": "uzor čovjek",
+  "objavabožja": "objava božja",
+  "polkopati": "potkopati",
+  "djelobožje": "djelo božje",
+  "mučenicizaista": "mučenici zaista",
+  "nepokolebanouzdanjeuboga": "nepokolebano uzdanje uboga",
+  "izbrajaju": "i zbrajaju",
+  "svakizakoniti": "svaki zakoniti",
+  "budeodlučen": "bude odlučen",
+  "imjestima": "i mjestima",
+  "obilujesvecima": "obiluje svecima",
+  "irazlikovali": "i razlikovali",
+  "vjerskeodluke": "vjerske odluke",
+  "počelku": "početku",
+  "blažensivo": "blaženstvo",
+  "živol": "život",
+  "doslojanstva": "dostojanstva",
+  "Ispilujući": "Ispitujući",
+  "iegoino": "tegotno",
+  "drušivo": "društvo",
+  "drušiva": "društva",
+  "nilko": "nitko",
+  "slvorova": "stvorova",
+  "savršensiva": "savršenstva",
+  "poirebna": "potrebna",
+  "nepoipuna": "nepotpuna",
+  "poipunim": "potpunim",
+  "lakova": "takova",
+  "ireba": "treba",
+  "žrivovaše": "žrtvovaše",
+  "Rijelki": "Rijetki",
+  "vrsle": "vrste",
+  "svijela": "svijeta",
+  "slarozavjelne": "starozavjetne",
+  "zavjela": "zavjeta",
+  "čeliri": "četiri",
+  "Oikrivenje": "Otkrivenje",
+  "puiovanje": "putovanje",
+  "Jefle": "Jefte",
+  "olkrivaju": "otkrivaju",
+  "budućnosi": "budućnost",
+  "savjelovati": "savjetovati",
+  "razgovjelnije": "razgovjetnije",
+  "poikrijepe": "potkrijepe",
+  "rijeiko": "rijetko",
+  "znamenila": "znamenita",
+  "povralak": "povratak",
+  "naijeraše": "natjeraše",
+  "slići": "stići",
+  "svelim": "svetim",
+  "svjelskim": "svjetskim",
+  "srelnija": "sretnija",
+  "osvelu": "osvetu",
+  "ljepola": "ljepota",
+  "čuvsiva": "čuvstva",
+  "živola": "života",
+  "kraike": "kratke",
+  "iskusivo": "iskustvo",
+  "pjesnišiva": "pjesništva",
+  "ulješe": "utješe",
+  "Sapieniiae": "Sapientiae",
+  "besmrinost": "besmrtnost",
+  "meinula": "metnula",
+  "slvari": "stvari",
+  "Pravosi": "Pravost",
+  "česlo": "često",
+  "književnosi": "književnost",
+  "iemelj": "temelj",
+  "sramolna": "sramotna",
+  "starozavjelnih": "starozavjetnih",
+  "niiko": "nitko",
+  "starozavjelne": "starozavjetne",
+  "svele": "svete",
+  "šiovali": "štovali",
+  "golovo": "gotovo",
+  "mjeslu": "mjestu",
+  "Samarilanci": "Samaritanci",
+  "vjernosi": "vjernost",
+  "holio": "hotio",
+  "oikako": "otkako",
+  "ireće": "treće",
+  "iolikom": "tolikom",
+  "počelka": "početka",
+  "bežensivu": "beženstvu",
+  "sveikovanju": "svetkovanju",
+  "polucajući": "potucajući",
+  "napuike": "naputke",
+  "slaraju": "staraju",
+  "unuirašnji": "unutrašnji",
+  "carsiva": "carstva",
+  "kraikoća": "kratkoća",
+  "čitaieljima": "čitateljima",
+  "ivrdimo": "tvrdimo",
+  "pralioci": "pratioci",
+  "posljeiku": "posljetku",
+  "olaca": "otaca",
+  "rijelko": "rijetko",
+  "herelici": "heretici",
+  "Odalle": "Odatle",
+  "aposlolskih": "apostolskih",
+  "sveloj": "svetoj",
+  "umjelno": "umjetno",
+  "sivari": "stvari",
+  "Krislova": "Kristova",
+  "Nilko": "Nitko",
+  "štelu": "štetu",
+  "hljeli": "htjeli",
+  "iakova": "takova",
+  "zaisla": "zaista",
+  "slvori": "stvori",
+  "besmrinu": "besmrtnu",
+  "žrivu": "žrtvu",
+  "žriva": "žrtva",
+  "polomsivom": "potomstvom",
+  "polomak": "potomak",
+  "osobilo": "osobito",
+  "žrive": "žrtve",
+  "pogansivo": "poganstvo",
+  "svijelu": "svijetu",
+  "ivrdi": "tvrdi",
+  "uivare": "utvare",
+  "uivarama": "utvarama",
+  "razviiku": "razvitku",
+  "uirobu": "utrobu",
+  "živolu": "životu",
+  "zaštilnika": "zaštitnika",
+  "obuhvala": "obuhvata",
+  "poipuni": "potpuni",
+  "polvrde": "potvrde",
+  "zavjelnom": "zavjetnom",
+  "najlajnije": "najtajnije",
+  "žrivom": "žrtvom",
+  "žrivovanju": "žrtvovanju",
+  "unuirašnje": "unutrašnje",
+  "besmrina": "besmrtna",
+  "hijede": "htjede",
+  "poslušnosi": "poslušnost",
+  "zahvalnosi": "zahvalnost",
+  "dvorišie": "dvorište",
+  "zlaina": "zlatna",
+  "sivarima": "stvarima",
+  "Žrive": "Žrtve",
+  "žriveniku": "žrtveniku",
+  "žrivujući": "žrtvujući",
+  "žrivama": "žrtvama",
+  "sveikovala": "svetkovala",
+  "zavjel": "zavjet",
+  "svaiko": "svatko",
+  "doslojna": "dostojna",
+  "slaroga": "staroga",
+  "isline": "istine",
+  "najsvelijemu": "najsvetijemu",
+  "savršensivima": "savršenstvima",
+  "najprosvjelljeniji": "najprosvjetljeniji",
+  "slanje": "stanje",
+  "zagoneikom": "zagonetkom",
+  "prorošiva": "proroštva",
+  "počeika": "početka",
+  "osveliti": "osvetiti",
+  "oivorene": "otvorene",
+  "sužanjsiva": "sužanjstva",
+  "zasirto": "zastrto",
+  "Žrivovan": "Žrtvovan",
+  "meinuti": "metnuti",
+  "čudnovalim": "čudnovatim",
+  "oikrića": "otkrića",
+  "ivrde": "tvrde",
+  "sveiošću": "svetošću",
+  "počeiku": "početku",
+  "zaisia": "zaista",
+  "irudili": "trudili",
+  "besmrinosti": "besmrtnosti",
+  "iražili": "tražili",
+  "proslima": "prostima",
+  "sirogo": "strogo",
+  "Sirauss": "Strauss",
+  "znansivenih": "znanstvenih",
+  "doisla": "doista",
+  "sloji": "stoji",
+  "oikriveno": "otkriveno",
+  "uislinu": "uistinu",
+  "oslati": "ostati",
+  "sivori": "stvori",
+  "ivoriti": "tvoriti",
+  "ivorio": "tvorio",
+  "čislio": "čistio",
+  "svjelovahu": "svjetovahu",
+  "ieško": "teško",
+  "lajnim": "tajnim",
+  "loliki": "toliki",
+  "napreika": "napretka",
+  "upilaju": "upitaju",
+  "svjedočansivo": "svjedočanstvo",
+  "poivrdio": "potvrdio",
+  "hijeli": "htjeli",
+  "lijelo": "tijelo",
+  "rasljera": "rastjera",
+  "Krislovo": "Kristovo",
+  "plalnom": "platnom",
+  "hljeti": "htjeti",
+  "Pelar": "Petar",
+  "Niiko": "Nitko",
+  "iamnice": "tamnice",
+  "najočiliji": "najočitiji",
+  "mrivih": "mrtvih",
+  "irbuhu": "trbuhu",
+  "lemeljnih": "temeljnih",
+  "Čudnovalo": "Čudnovato",
+  "Krislove": "Kristove",
+  "lvrdio": "tvrdio",
+  "svelosti": "svetosti",
+  "polpomagati": "potpomagati",
+  "Peiar": "Petar",
+  "oloke": "otoke",
+  "slaleža": "staleža",
+  "kršćansivo": "kršćanstvo",
+  "uijelovljenju": "utjelovljenju",
+  "ludosi": "ludost",
+  "Krisla": "Krista",
+  "poniznosi": "poniznost",
+  "časlima": "častima",
+  "Pogansivo": "Poganstvo",
+  "irgovcima": "trgovcima",
+  "obrinicima": "obrtnicima",
+  "irajala": "trajala",
+  "prosla": "prosta",
+  "svjelina": "svjetina",
+  "šlitila": "štitila",
+  "imulka": "imutka",
+  "svijelom": "svijetom",
+  "raspeloga": "raspetoga",
+  "polpomoći": "potpomoći",
+  "lrajati": "trajati",
+  "živoina": "životna",
+  "naprelka": "napretka",
+  "hislorija": "historija",
+  "poipomoći": "potpomoći",
+  "kaikada": "katkada",
+  "slijene": "stijene",
+  "Krislovu": "Kristovu",
+  "mučilelji": "mučitelji",
+  "iraje": "traje",
+  "iraga": "traga",
+  "poslojanost": "postojanost",
+  "fanalici": "fanatici",
+  "popui": "poput",
+  "istinila": "istinita",
+  "svjedočansivu": "svjedočanstvu",
+  "oikupljen": "otkupljen",
+  "umjeinosti": "umjetnosti",
+  "svjeilost": "svjetlost",
+  "savršensivo": "savršenstvo",
+  "ivorca": "tvorca",
+  "irudbom": "trudbom",
+  "poikrepljuje": "potkrepljuje",
+  "aposioli": "apostoli",
+  "razdriješile": "razdriješite",
+  "svršeika": "svršetka",
+  "sakramenie": "sakramente",
+  "odalle": "odatle",
+  "starješinsivo": "starješinstvo",
+  "Krislu": "Kristu",
+  "mairem": "matrem",
+  "polvrđivali": "potvrđivali",
+  "irojaka": "trojaka",
+  "irojaku": "trojaku",
+  "poirebno": "potrebno",
+  "svršelka": "svršetka",
+  "irebalo": "trebalo",
+  "lajna": "tajna",
+  "poslavi": "postavi",
+  "jedinsivena": "jedinstvena",
+  "pelra": "petra",
+  "peiram": "petram",
+  "Peiru": "Petru",
+  "iemelju": "temelju",
+  "Krislovim": "Kristovim",
+  "lemelj": "temelj",
+  "kraljevsiva": "kraljevstva",
+  "irećom": "trećom",
+  "pilao": "pitao",
+  "Pelru": "Petru",
+  "Slado": "Stado",
+  "slado": "stado",
+  "Peirom": "Petrom",
+  "skupšlinom": "skupštinom",
+  "aposlola": "apostola",
+  "savjelnik": "savjetnik",
+  "oslaje": "ostaje",
+  "Pelrom": "Petrom",
+  "primalu": "primatu",
+  "iradicija": "tradicija",
+  "paslirska": "pastirska",
+  "mjeslo": "mjesto",
+  "Pelra": "Petra",
+  "pairum": "patrum",
+  "čeivrtom": "četvrtom",
+  "Peira": "Petra",
+  "opusljet": "opustjet",
+  "ollarskom": "oltarskom",
+  "jedinsivo": "jedinstvo",
+  "kreposi": "krepost",
+  "naučavajle": "naučavajte",
+  "svjelovni": "svjetovni",
+  "irudi": "trudi",
+  "protestaniske": "protestantske",
+  "poslavili": "postavili",
+  "nešlo": "nešto",
+  "presianka": "prestanka",
+  "ulješitelj": "utješitelj",
+  "aposlolima": "apostolima",
+  "slijeni": "stijeni",
+  "kraljevsivo": "kraljevstvo",
+  "nadahnul": "nadahnut",
+  "slupio": "stupio",
+  "uivrđuje": "utvrđuje",
+  "iradiciji": "tradiciji",
+  "nadahnulo": "nadahnuto",
+  "novozavjelnih": "novozavjetnih",
+  "začelnik": "začetnik",
+  "mrivo": "mrtvo",
+  "polpuna": "potpuna",
+  "koješla": "koješta",
+  "pilanjima": "pitanjima",
+  "siraslima": "strastima",
+  "aposlolskim": "apostolskim",
+  "Krisiova": "Kristova",
+  "islina": "istina",
+  "poivrđuju": "potvrđuju",
+  "iumači": "tumači",
+  "kuliure": "kulture",
+  "čovječansiva": "čovječanstva",
+  "šlilila": "štitila",
+  "naprelku": "napretku",
+  "amanel": "amanet",
+  "apologeli": "apologeti",
+  "apologeliku": "apologetiku",
+  "aposlolicae": "apostolicae",
+  "aulografi": "autografi",
+  "dlili": "dliti",
+  "islrijebili": "istrijebili",
+  "ljednici": "tjednici",
+  "locula": "locuta",
+  "najprosvjelljenijih": "najprosvjetljenijih",
+  "namelnulo": "nametnulo",
+  "nauslice": "naustice",
+  "nepogrješnosli": "nepogrješnosti",
+  "novozavjelna": "novozavjetna",
+  "novozavjelne": "novozavjetne",
+  "novozavjelnu": "novozavjetnu",
+  "olpadanje": "otpadanje",
+  "pokrslivši": "pokrstivši",
+  "polkapa": "potkapa",
+  "polkrala": "potkrala",
+  "polvora": "potvora",
+  "razmolrismo": "razmotrismo",
+  "smelale": "smetale",
+  "umjelnostima": "umjetnostima",
+  "upolrijebilo": "upotrijebilo",
+  "zavjelne": "zavjetne"
+ },
+ "names": [
+  "adscitos",
+  "advenas",
+  "aedificabo",
+  "agros",
+  "amentia",
+  "apellentur",
+  "appello",
+  "astronomijskim",
+  "auctor",
+  "auctoritas",
+  "bezakoničkih",
+  "bezbožce",
+  "bibliotheka",
+  "bijedili",
+  "blaženitopotpuno",
+  "canones",
+  "carentium",
+  "census",
+  "centurio",
+  "charismata",
+  "codices",
+  "conditione",
+  "constitutiones",
+  "contagio",
+  "creditum",
+  "creditur",
+  "cultum",
+  "dajelsusKristpravi",
+  "dementia",
+  "denarius",
+  "docens",
+  "doctores",
+  "dominicae",
+  "dvanaestgodišnji",
+  "edinstvo",
+  "generanti",
+  "gignimur",
+  "grčkoistočne",
+  "habessit",
+  "hebreizma",
+  "heresi",
+  "honoris",
+  "illicita",
+  "inačine",
+  "inedovoljno",
+  "infideles",
+  "inhaesionis",
+  "inquietum",
+  "inspirata",
+  "inspiratio",
+  "intermissa",
+  "interpretatus",
+  "iznemažu",
+  "iznovično",
+  "izobraženiji",
+  "juris",
+  "katehisam",
+  "katehismi",
+  "kaštiguju",
+  "kephas",
+  "konfesii",
+  "kršćanskakonfesijane",
+  "kumirstva",
+  "lectiones",
+  "leonem",
+  "librorum",
+  "literae",
+  "maleficae",
+  "moenia",
+  "monarhični",
+  "mutežu",
+  "mysteria",
+  "mysticum",
+  "nadvlađivanje",
+  "nadvlađuje",
+  "najizobraženiji",
+  "najtegotnijim",
+  "naknađava",
+  "nedohitnu",
+  "nedokučljivih",
+  "nedokučljivost",
+  "nehajanja",
+  "nehajanje",
+  "neistinika",
+  "neoplatoničku",
+  "nepobjedna",
+  "nepobjednom",
+  "nerazdrešljiva",
+  "nesam",
+  "nevaljanštine",
+  "noverimus",
+  "novos",
+  "oSvrhunaravna",
+  "odavaju",
+  "oprosnoj",
+  "osnovatelje",
+  "osnovatelji",
+  "osnovači",
+  "ovčinjakom",
+  "periclitantium",
+  "pertinent",
+  "plaustris",
+  "podnošahu",
+  "polvr",
+  "postojanstvo",
+  "postojanstvom",
+  "postupanjebi",
+  "praebeamus",
+  "pravosti",
+  "primatum",
+  "pristalaca",
+  "proglašivanjem",
+  "proglašivati",
+  "proprieque",
+  "prvoprestoljnik",
+  "prvostolstvo",
+  "rasklimavati",
+  "raskolništva",
+  "relegendo",
+  "relegere",
+  "religare",
+  "religio",
+  "religiosi",
+  "requiescat",
+  "revelata",
+  "rukopolaganjem",
+  "sažaljavanja",
+  "schismata",
+  "schismatici",
+  "scriptura",
+  "sedamdesetorice",
+  "seguamur",
+  "simbolska",
+  "simbolsko",
+  "sinodima",
+  "skupšinama",
+  "slovničkim",
+  "smirnanski",
+  "solemnia",
+  "srećnija",
+  "stotinika",
+  "subjectum",
+  "successor",
+  "superstitionis",
+  "supremum",
+  "suvrsnika",
+  "svezanoinanebesima",
+  "svršelika",
+  "teneamus",
+  "testamentum",
+  "theopneustia",
+  "trudbom",
+  "umudriti",
+  "universae",
+  "utilitatis",
+  "utješava",
+  "valjanostineoboriv",
+  "vicos",
+  "vidjevala",
+  "vlastelje",
+  "vocantur",
+  "vselenija",
+  "zagrezli",
+  "zaludnje",
+  "zasnovači",
+  "čarobijama",
+  "šiljem",
+  "živovati"
+ ]
+}

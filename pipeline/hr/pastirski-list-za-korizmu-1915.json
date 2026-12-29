@@ -1,0 +1,103 @@
+{
+ "title": "Pastirski list za korizmu 1915.",
+ "author": "Vinko Pulišić",
+ "dates": "1853.–1936.",
+ "about": "Nadbiskup zadarski",
+ "translator": "",
+ "edition": "Zadar, tiskara J. Ferrari, 1915.",
+ "written": "1915",
+ "shelf": "sermons",
+ "order": 58,
+ "ia": "PastirskiListZaKorizmu1915VinkoPulisic",
+ "file": 0,
+ "twin": "",
+ "evidence": "PASTIRSKI LIST ZADARSKOGA NADBISKUPA VJERNICIM SVOJE NADBISKUPIJE ZA KORIZMU GODINE 1915. Zadar, tiskara J. Ferrari, 1915. — Vinko Dr. Pulišić, po milosti Božjoj i svete Apostolske Stolice nadbiskup zadarski, prvostolnik Dalmacije, ljubljenim vjernicima svoje nadbiskupije pozdrav i mir od Gospodina.",
+ "rights": "Tiskano 1915.; pisac je umro 6. veljače 1936.",
+ "start": "^VINKO D\\.r PULI",
+ "stop": "^Iza čitanja lanjskog",
+ "heads": [
+  [
+   1,
+   "^VINKO D\\.r PULI.*$"
+  ]
+ ],
+ "rename": {
+  "VINKO D.r PULIŠIĆ": "Pastirski list vjernicima zadarske nadbiskupije za korizmu godine 1915.",
+  "Vinko d.r pulišić": "Pastirski list vjernicima zadarske nadbiskupije za korizmu godine 1915."
+ },
+ "titled": false,
+ "notes": "^\\W?\\*\\)",
+ "sub": [
+  [
+   "^PO MILOSTI BOŽJOJ.*$|^NADBISKUP ZADARSKI$|^PRVOSTOLNIK DALMACIJE$",
+   ""
+  ],
+  [
+   "^LJUBLJENIM VJERNICIMA.*$",
+   ""
+  ],
+  [
+   "^POZDRAV I MIR OD GOSPODINA\\.$",
+   ""
+  ],
+  [
+   "^\\W*\\d{1,2}\\W*$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "\\bpivu Pričest",
+   "prvu Pričest"
+  ],
+  [
+   "\\bIjub",
+   "ljub"
+  ],
+  [
+   "neumjesn ošto",
+   "neumjesno što"
+  ],
+  [
+   "\\bukrsnuća",
+   "uskrsnuća"
+  ],
+  [
+   "\\bpnč?cestiti",
+   "pričestiti"
+  ],
+  [
+   "pohađjanje",
+   "pohadjanje"
+  ],
+  [
+   "^\\^|(?<=[ -])\\^(?=[a-z])",
+   ""
+  ]
+ ],
+ "names": [
+  "bezmisleni",
+  "euharistične",
+  "glavnijim",
+  "gorispomenuta",
+  "krepkoće",
+  "nesporazumljenje",
+  "obezčastilo",
+  "oporavljenja",
+  "otsutnima",
+  "ovlašćenja",
+  "potpomožena",
+  "predvidila",
+  "preporučava",
+  "privlačivala",
+  "pričešćujuć",
+  "prvopričesnike",
+  "svetogodnu",
+  "ušćuvamo",
+  "čovječiji",
+  "štetonosnomu",
+  "luteranina",
+  "neprogrješiva"
+ ],
+ "skip": ""
+}

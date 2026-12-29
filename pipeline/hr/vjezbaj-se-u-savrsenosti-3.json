@@ -563,7 +563,7 @@
  ],
  "fix": [
   [
-   "<+[\\^']*(?=\\w)",
+   "«\\s?<+",
    "«"
   ],
   [
@@ -609,6 +609,14 @@
   [
    "(?<![\\w-])re\\-\\ natrag(?![\\w-])",
    "re natrag"
+  ],
+  [
+   "(?<![\\w-])za\\-\\ sadi(?![\\w-])",
+   "zasadi"
+  ],
+  [
+   "(?<![\\w-])Ana\\-\\ niju(?![\\w-])",
+   "Ananiju"
   ],
   [
    "(?<![\\w-])raspo\\-\\ lagati(?![\\w-])",
@@ -727,6 +735,22 @@
    "svjedočanstva"
   ],
   [
+   "(?<=[\\w.,!?'’])<+(?=[\\s.,!;?:«]|$)",
+   "«"
+  ],
+  [
+   ">+ ?(?=»)|(?<=»)>+",
+   ""
+  ],
+  [
+   "(?<=[^\\W\\d_])_+(?=[\\s.,;:]|$)|(?<=\\s)_+(?=\\w)",
+   ""
+  ],
+  [
+   "<+[\\^']*(?=\\w)",
+   "«"
+  ],
+  [
    "(?<=[\\w.,!?])[>*]+(?=[\\s.,;:]|$)",
    "»"
   ],
@@ -768,6 +792,10 @@
   ],
   [
    " ?(?:\\b(?:[DĐSB]\\.|I\\)[.,]) )?(?:\\d[.,]? )?\\b(?:D|Đ|S|Đj|I\\)|B|P|M|V|Vid|Ibid|Ibi|Ihid|Joan|Jo|Io|lo|Joann|Matth|Matt|Math|Matih|Marc|Luc|Lvc|Psal|Psa|Psalm|Prov|Pro|Eccl|EccU|Eccli|Eocli|Sap|Isai|Isa|Is|Jer|Jerem|lerem|Ier|Ezech|Dan|Os|Ose|Joel|Amos|Mich|Hab|Zach|Malach|Mal|Tob|Judith|Esth|Job|lob|Gen|Exod|Ex|Lev|Num|Deut|Jos|Judic|Reg|Beg|Paral|Parat|Machab|Mach|Act|Rom|Cor|Gal|Ephes|Eph|Phil|Philip|Coloss|Col|Thess|Tim|Tit|Hebr|Heb|Jac|lac|Petr|Pet|Jud|Apoc|Apo|Cant|Thren|Baruch|Const|Consu|Supra|supra|cap|serm|ser|lib|tract|hom|homil|epist|ep|ef|dial|collat|coll|q|art|dist|part|num|reg|hist|Orat|orat|Vita|vita|August|Aug|Hier|Bern|Bernard|Greg|Gregor|Chrys|Chrysost|Basil|Ambros|Ambr|Bonav|Thom|Hieron|Cassian|Climac|Dionys|Ignat|Laert|Sen|Seneca|Cass|Clim|Amb|Tract|Const|Epist|Ps)\\b[.,]?(?: (?:[A-Z]?[a-zđ]{1,8}\\.|in|ad|de|et|sup|[\\dlIO]{1,3}[.,;)]*|i\\)t|\\b(?:D|Đ|S|Đj|I\\)|B|P|M|V|Vid|Ibid|Ibi|Ihid|Joan|Jo|Io|lo|Joann|Matth|Matt|Math|Matih|Marc|Luc|Lvc|Psal|Psa|Psalm|Prov|Pro|Eccl|EccU|Eccli|Eocli|Sap|Isai|Isa|Is|Jer|Jerem|lerem|Ier|Ezech|Dan|Os|Ose|Joel|Amos|Mich|Hab|Zach|Malach|Mal|Tob|Judith|Esth|Job|lob|Gen|Exod|Ex|Lev|Num|Deut|Jos|Judic|Reg|Beg|Paral|Parat|Machab|Mach|Act|Rom|Cor|Gal|Ephes|Eph|Phil|Philip|Coloss|Col|Thess|Tim|Tit|Hebr|Heb|Jac|lac|Petr|Pet|Jud|Apoc|Apo|Cant|Thren|Baruch|Const|Consu|Supra|supra|cap|serm|ser|lib|tract|hom|homil|epist|ep|ef|dial|collat|coll|q|art|dist|part|num|reg|hist|Orat|orat|Vita|vita|August|Aug|Hier|Bern|Bernard|Greg|Gregor|Chrys|Chrysost|Basil|Ambros|Ambr|Bonav|Thom|Hieron|Cassian|Climac|Dionys|Ignat|Laert|Sen|Seneca|Cass|Clim|Amb|Tract|Const|Epist|Ps)\\b[.,]?)){0,8} \\d{1,3}[.,;]*(?: \\d{1,3}[.,;]+)*(?= [a-zčćžšđ(«A-ZČŠŽ]|$)",
+   ""
+  ],
+  [
+   " ?(?<![\\w.])(?:in |de |sup\\. )?[DĐ]\\. ?(?:Hier|Aug|Bern|Bas|Greg|Chr|Amb|Thom|Bon|Ioan|Joan|Dor|Ber|Cypr|Clim|Isid|Dion|Ephr|Antonin|Laur|Cass|Ans|Paul)[a-zšđ]*[.,]? ?(?:(?:in|ubi|de|ep|ser|serm|hom|ho|lib|sup)[.,]? ?)?(?= |$)",
    ""
   ],
   [
@@ -823,22 +851,6 @@
    "Grdobe"
   ],
   [
-   "(?<![\\w-])tijevaju(?![\\w-])",
-   "lijevaju"
-  ],
-  [
-   "(?<![\\w-])Tijevaju(?![\\w-])",
-   "Lijevaju"
-  ],
-  [
-   "(?<![\\w-])navijestao(?![\\w-])",
-   "naviještao"
-  ],
-  [
-   "(?<![\\w-])Navijestao(?![\\w-])",
-   "Naviještao"
-  ],
-  [
    "(?<![\\w-])superbta(?![\\w-])",
    "superbia"
   ],
@@ -855,36 +867,12 @@
    "Usavršimo"
   ],
   [
-   "(?<![\\w-])šutila(?![\\w-])",
-   "štitila"
-  ],
-  [
-   "(?<![\\w-])Šutila(?![\\w-])",
-   "Štitila"
-  ],
-  [
-   "(?<![\\w-])hijela(?![\\w-])",
-   "htjela"
-  ],
-  [
-   "(?<![\\w-])Hijela(?![\\w-])",
-   "Htjela"
-  ],
-  [
    "(?<![\\w-])gaudinm(?![\\w-])",
    "gaudium"
   ],
   [
    "(?<![\\w-])Gaudinm(?![\\w-])",
    "Gaudium"
-  ],
-  [
-   "(?<![\\w-])bojazljive(?![\\w-])",
-   "bojažljive"
-  ],
-  [
-   "(?<![\\w-])Bojazljive(?![\\w-])",
-   "Bojažljive"
   ],
   [
    "(?<![\\w-])illovum(?![\\w-])",
@@ -967,14 +955,6 @@
    "Obožavaj"
   ],
   [
-   "(?<![\\w-])zemajlske(?![\\w-])",
-   "zemaljske"
-  ],
-  [
-   "(?<![\\w-])Zemajlske(?![\\w-])",
-   "Zemaljske"
-  ],
-  [
    "(?<![\\w-])coelovum(?![\\w-])",
    "coelorum"
   ],
@@ -1039,14 +1019,6 @@
    "Obuzdavaš"
   ],
   [
-   "(?<![\\w-])štvati(?![\\w-])",
-   "šivati"
-  ],
-  [
-   "(?<![\\w-])Štvati(?![\\w-])",
-   "Šivati"
-  ],
-  [
    "(?<![\\w-])bcsposlenosti(?![\\w-])",
    "besposlenosti"
   ],
@@ -1095,14 +1067,6 @@
    "Slijedeći"
   ],
   [
-   "(?<![\\w-])inslit(?![\\w-])",
-   "instit"
-  ],
-  [
-   "(?<![\\w-])Inslit(?![\\w-])",
-   "Instit"
-  ],
-  [
    "(?<![\\w-])privldnih(?![\\w-])",
    "prividnih"
   ],
@@ -1135,36 +1099,12 @@
    "Podložniku"
   ],
   [
-   "(?<![\\w-])okuženc(?![\\w-])",
-   "okužene"
-  ],
-  [
-   "(?<![\\w-])Okuženc(?![\\w-])",
-   "Okužene"
-  ],
-  [
    "(?<![\\w-])tnvicem(?![\\w-])",
    "invicem"
   ],
   [
    "(?<![\\w-])Tnvicem(?![\\w-])",
    "Invicem"
-  ],
-  [
-   "(?<![\\w-])slatkošču(?![\\w-])",
-   "slatkošću"
-  ],
-  [
-   "(?<![\\w-])Slatkošču(?![\\w-])",
-   "Slatkošću"
-  ],
-  [
-   "(?<![\\w-])nemarnošču(?![\\w-])",
-   "nemarnošću"
-  ],
-  [
-   "(?<![\\w-])Nemarnošču(?![\\w-])",
-   "Nemarnošću"
   ],
   [
    "(?<![\\w-])udevolje(?![\\w-])",
@@ -1175,36 +1115,12 @@
    "Udovolje"
   ],
   [
-   "(?<![\\w-])tezima(?![\\w-])",
-   "težima"
-  ],
-  [
-   "(?<![\\w-])Tezima(?![\\w-])",
-   "Težima"
-  ],
-  [
    "(?<![\\w-])fvatribus(?![\\w-])",
    "fratribus"
   ],
   [
    "(?<![\\w-])Fvatribus(?![\\w-])",
    "Fratribus"
-  ],
-  [
-   "(?<![\\w-])jičenja(?![\\w-])",
-   "ličenja"
-  ],
-  [
-   "(?<![\\w-])Jičenja(?![\\w-])",
-   "Ličenja"
-  ],
-  [
-   "(?<![\\w-])veselib(?![\\w-])",
-   "veselih"
-  ],
-  [
-   "(?<![\\w-])Veselib(?![\\w-])",
-   "Veselih"
   ],
   [
    "(?<![\\w-])ustegiie(?![\\w-])",
@@ -1287,28 +1203,12 @@
    "Gnjiloća"
   ],
   [
-   "(?<![\\w-])kazivauju(?![\\w-])",
-   "kazivanju"
-  ],
-  [
-   "(?<![\\w-])Kazivauju(?![\\w-])",
-   "Kazivanju"
-  ],
-  [
    "(?<![\\w-])šakriješ(?![\\w-])",
    "sakriješ"
   ],
   [
    "(?<![\\w-])Šakriješ(?![\\w-])",
    "Sakriješ"
-  ],
-  [
-   "(?<![\\w-])peminju(?![\\w-])",
-   "pominju"
-  ],
-  [
-   "(?<![\\w-])Peminju(?![\\w-])",
-   "Pominju"
   ],
   [
    "(?<![\\w-])gnojii(?![\\w-])",
@@ -1333,14 +1233,6 @@
   [
    "(?<![\\w-])Krivovjer\\ cima(?![\\w-])",
    "Krivovjercima"
-  ],
-  [
-   "(?<![\\w-])sapoviedi(?![\\w-])",
-   "zapovjedi"
-  ],
-  [
-   "(?<![\\w-])Sapoviedi(?![\\w-])",
-   "Zapovjedi"
   ],
   [
    "(?<![\\w-])drši\\ za(?![\\w-])",
@@ -1485,14 +1377,6 @@
   [
    "(?<![\\w-])Bossidemus(?![\\w-])",
    "Possidemus"
-  ],
-  [
-   "(?<![\\w-])rastrenosti(?![\\w-])",
-   "rastresenosti"
-  ],
-  [
-   "(?<![\\w-])Rastrenosti(?![\\w-])",
-   "Rastresenosti"
   ],
   [
    "»žoji(?![\\w-])",
@@ -1647,10 +1531,6 @@
    "Minister"
   ],
   [
-   "(?<![\\w-])višć(?![\\w-])",
-   "viši"
-  ],
-  [
    "(?<![\\w-])prir\\ sutnosti(?![\\w-])",
    "prisutnosti"
   ],
@@ -1731,14 +1611,6 @@
    "Govori"
   ],
   [
-   "(?<![\\w-])zadovijedati(?![\\w-])",
-   "zapovijedati"
-  ],
-  [
-   "(?<![\\w-])Zadovijedati(?![\\w-])",
-   "Zapovijedati"
-  ],
-  [
    "(?<![\\w-])cstati(?![\\w-])",
    "ostati"
   ],
@@ -1787,14 +1659,6 @@
    "Pošto"
   ],
   [
-   "(?<![\\w-])austodiat(?![\\w-])",
-   "custodiat"
-  ],
-  [
-   "(?<![\\w-])Austodiat(?![\\w-])",
-   "Custodiat"
-  ],
-  [
    "(?<![\\w-])onemogaY(?![\\w-])",
    "onemogao"
   ],
@@ -1811,28 +1675,12 @@
    "Sazigjuje i"
   ],
   [
-   "(?<![\\w-])hvalevrijedam(?![\\w-])",
-   "hvalevrijedan"
-  ],
-  [
-   "(?<![\\w-])Hvalevrijedam(?![\\w-])",
-   "Hvalevrijedan"
-  ],
-  [
    "(?<![\\w-])slažbu(?![\\w-])",
    "službu"
   ],
   [
    "(?<![\\w-])Slažbu(?![\\w-])",
    "Službu"
-  ],
-  [
-   "(?<![\\w-])sposobn\\ stima(?![\\w-])",
-   "sposobnostima"
-  ],
-  [
-   "(?<![\\w-])Sposobn\\ stima(?![\\w-])",
-   "Sposobnostima"
   ],
   [
    "(?<![\\w-])svojvj(?![\\w-])",
@@ -1903,14 +1751,6 @@
    "Veseliti"
   ],
   [
-   "(?<![\\w-])račana(?![\\w-])",
-   "računa"
-  ],
-  [
-   "(?<![\\w-])Račana(?![\\w-])",
-   "Računa"
-  ],
-  [
    "(?<![\\w-])gišta(?![\\w-])",
    "ništa"
   ],
@@ -1941,14 +1781,6 @@
   [
    "(?<![\\w-])Opomunu(?![\\w-])",
    "Opomenu"
-  ],
-  [
-   "(?<![\\w-])pogješke(?![\\w-])",
-   "pogrješke"
-  ],
-  [
-   "(?<![\\w-])Pogješke(?![\\w-])",
-   "Pogrješke"
   ],
   [
    "(?<![\\w-])katkada_(?![\\w-])",
@@ -2031,14 +1863,6 @@
    "To onda"
   ],
   [
-   "(?<![\\w-])lij\\ čnici(?![\\w-])",
-   "liječnici"
-  ],
-  [
-   "(?<![\\w-])Lij\\ čnici(?![\\w-])",
-   "Liječnici"
-  ],
-  [
    "(?<![\\w-])pesavjetuju(?![\\w-])",
    "posavjetuju"
   ],
@@ -2061,6 +1885,678 @@
   [
    "(?<![\\w-])Stvaf\\ promotrili(?![\\w-])",
    "Stvari promotrili"
+  ],
+  [
+   "(?<![\\w-])polašem(?![\\w-])",
+   "polažem"
+  ],
+  [
+   "(?<![\\w-])Polašem(?![\\w-])",
+   "Polažem"
+  ],
+  [
+   "(?<![\\w-])brincipio(?![\\w-])",
+   "principio"
+  ],
+  [
+   "(?<![\\w-])Brincipio(?![\\w-])",
+   "Principio"
+  ],
+  [
+   "(?<![\\w-])ugvisio(?![\\w-])",
+   "uzvisio"
+  ],
+  [
+   "(?<![\\w-])Ugvisio(?![\\w-])",
+   "Uzvisio"
+  ],
+  [
+   "(?<![\\w-])collegtis(?![\\w-])",
+   "collegiis"
+  ],
+  [
+   "(?<![\\w-])Collegtis(?![\\w-])",
+   "Collegiis"
+  ],
+  [
+   "(?<![\\w-])umminuant(?![\\w-])",
+   "imminuant"
+  ],
+  [
+   "(?<![\\w-])Umminuant(?![\\w-])",
+   "Imminuant"
+  ],
+  [
+   "(?<![\\w-])goramai(?![\\w-])",
+   "gorama i"
+  ],
+  [
+   "(?<![\\w-])Goramai(?![\\w-])",
+   "Gorama i"
+  ],
+  [
+   "(?<![\\w-])ducitad(?![\\w-])",
+   "ducit ad"
+  ],
+  [
+   "(?<![\\w-])Ducitad(?![\\w-])",
+   "Ducit ad"
+  ],
+  [
+   "£g0(?![\\w-])",
+   "Ego"
+  ],
+  [
+   "(?<![\\w-])zamija(?![\\w-])",
+   "zmija"
+  ],
+  [
+   "(?<![\\w-])Zamija(?![\\w-])",
+   "Zmija"
+  ],
+  [
+   "(?<![\\w-])fedovnik(?![\\w-])",
+   "redovnik"
+  ],
+  [
+   "(?<![\\w-])Fedovnik(?![\\w-])",
+   "Redovnik"
+  ],
+  [
+   "(?<![\\w-])beneđicite(?![\\w-])",
+   "benedicite"
+  ],
+  [
+   "(?<![\\w-])Beneđicite(?![\\w-])",
+   "Benedicite"
+  ],
+  [
+   "(?<![\\w-])žantum(?![\\w-])",
+   "tantum"
+  ],
+  [
+   "(?<![\\w-])Žantum(?![\\w-])",
+   "Tantum"
+  ],
+  [
+   "(?<![\\w-])sin\\ romaštvu(?![\\w-])",
+   "siromaštvu"
+  ],
+  [
+   "(?<![\\w-])Sin\\ romaštvu(?![\\w-])",
+   "Siromaštvu"
+  ],
+  [
+   "(?<![\\w-])po:\\ sljedice(?![\\w-])",
+   "posljedice"
+  ],
+  [
+   "(?<![\\w-])Po:\\ sljedice(?![\\w-])",
+   "Posljedice"
+  ],
+  [
+   "(?<![\\w-])gadovoljni(?![\\w-])",
+   "zadovoljni"
+  ],
+  [
+   "(?<![\\w-])Gadovoljni(?![\\w-])",
+   "Zadovoljni"
+  ],
+  [
+   "(?<![\\w-])pcgleda(?![\\w-])",
+   "pogleda"
+  ],
+  [
+   "(?<![\\w-])Pcgleda(?![\\w-])",
+   "Pogleda"
+  ],
+  [
+   "(?<![\\w-])cvoga(?![\\w-])",
+   "ovoga"
+  ],
+  [
+   "(?<![\\w-])Cvoga(?![\\w-])",
+   "Ovoga"
+  ],
+  [
+   "(?<![\\w-])cstanem(?![\\w-])",
+   "ostanem"
+  ],
+  [
+   "(?<![\\w-])Cstanem(?![\\w-])",
+   "Ostanem"
+  ],
+  [
+   "(?<![\\w-])cstaneš(?![\\w-])",
+   "ostaneš"
+  ],
+  [
+   "(?<![\\w-])Cstaneš(?![\\w-])",
+   "Ostaneš"
+  ],
+  [
+   "(?<![\\w-])Quz\\ tacet(?![\\w-])",
+   "Qui tacet"
+  ],
+  [
+   "(?<![\\w-])Jer\\ čutajući(?![\\w-])",
+   "Jer ćutajući"
+  ],
+  [
+   "(?<![\\w-])Ocutus\\ meus(?![\\w-])",
+   "Oculus meus"
+  ],
+  [
+   "(?<![\\w-])enzim\\ sola(?![\\w-])",
+   "enim sola"
+  ],
+  [
+   "(?<![\\w-])Enzim\\ sola(?![\\w-])",
+   "Enim sola"
+  ],
+  [
+   "(?<![\\w-])familaritatis(?![\\w-])",
+   "familiaritatis"
+  ],
+  [
+   "(?<![\\w-])Familaritatis(?![\\w-])",
+   "Familiaritatis"
+  ],
+  [
+   "(?<![\\w-])cxstinguendae(?![\\w-])",
+   "exstinguendae"
+  ],
+  [
+   "(?<![\\w-])Cxstinguendae(?![\\w-])",
+   "Exstinguendae"
+  ],
+  [
+   "(?<![\\w-])officax(?![\\w-])",
+   "efficax"
+  ],
+  [
+   "(?<![\\w-])Officax(?![\\w-])",
+   "Efficax"
+  ],
+  [
+   "(?<![\\w-])zbunje\\-\\-\\ nosti(?![\\w-])",
+   "zbunjenosti"
+  ],
+  [
+   "(?<![\\w-])Zbunje\\-\\-\\ nosti(?![\\w-])",
+   "Zbunjenosti"
+  ],
+  [
+   "(?<![\\w-])krep«stima(?![\\w-])",
+   "krepostima"
+  ],
+  [
+   "(?<![\\w-])Krep«stima(?![\\w-])",
+   "Krepostima"
+  ],
+  [
+   "(?<![\\w-])pusluha(?![\\w-])",
+   "posluha"
+  ],
+  [
+   "(?<![\\w-])Pusluha(?![\\w-])",
+   "Posluha"
+  ],
+  [
+   "(?<![\\w-])provizlaziti(?![\\w-])",
+   "proizlaziti"
+  ],
+  [
+   "(?<![\\w-])Provizlaziti(?![\\w-])",
+   "Proizlaziti"
+  ],
+  [
+   "(?<![\\w-])ignorvat(?![\\w-])",
+   "ignorat"
+  ],
+  [
+   "(?<![\\w-])Ignorvat(?![\\w-])",
+   "Ignorat"
+  ],
+  [
+   "(?<![\\w-])snak\\ velikoga(?![\\w-])",
+   "znak velikoga"
+  ],
+  [
+   "(?<![\\w-])Snak\\ velikoga(?![\\w-])",
+   "Znak velikoga"
+  ],
+  [
+   "(?<![\\w-])činii(?![\\w-])",
+   "čini"
+  ],
+  [
+   "(?<![\\w-])Činii(?![\\w-])",
+   "Čini"
+  ],
+  [
+   "(?<![\\w-])i'u\\ ostalim(?![\\w-])",
+   "i u ostalim"
+  ],
+  [
+   "(?<![\\w-])I'u\\ ostalim(?![\\w-])",
+   "I u ostalim"
+  ],
+  [
+   "(?<![\\w-])lugredere(?![\\w-])",
+   "Ingredere"
+  ],
+  [
+   "(?<![\\w-])Lugredere(?![\\w-])",
+   "Ingredere"
+  ],
+  [
+   "(?<![\\w-])hcd,\\ htio(?![\\w-])",
+   "hod, htio"
+  ],
+  [
+   "(?<![\\w-])Hcd,\\ htio(?![\\w-])",
+   "Hod, htio"
+  ],
+  [
+   "(?<![\\w-])pomcć(?![\\w-])",
+   "pomoć"
+  ],
+  [
+   "(?<![\\w-])Pomcć(?![\\w-])",
+   "Pomoć"
+  ],
+  [
+   "(?<![\\w-])za\\.\\ natnika(?![\\w-])",
+   "zanatnika"
+  ],
+  [
+   "(?<![\\w-])Za\\.\\ natnika(?![\\w-])",
+   "Zanatnika"
+  ],
+  [
+   "(?<![\\w-])izgl\\.dalo(?![\\w-])",
+   "izgledalo"
+  ],
+  [
+   "(?<![\\w-])Izgl\\.dalo(?![\\w-])",
+   "Izgledalo"
+  ],
+  [
+   "(?<![\\w-])svuju(?![\\w-])",
+   "svoju"
+  ],
+  [
+   "(?<![\\w-])Svuju(?![\\w-])",
+   "Svoju"
+  ],
+  [
+   "(?<![\\w-])osubito(?![\\w-])",
+   "osobito"
+  ],
+  [
+   "(?<![\\w-])Osubito(?![\\w-])",
+   "Osobito"
+  ],
+  [
+   "(?<![\\w-])hominit(?![\\w-])",
+   "homini"
+  ],
+  [
+   "(?<![\\w-])Hominit(?![\\w-])",
+   "Homini"
+  ],
+  [
+   "(?<![\\w-])nostćr(?![\\w-])",
+   "noster"
+  ],
+  [
+   "(?<![\\w-])Nostćr(?![\\w-])",
+   "Noster"
+  ],
+  [
+   "(?<![\\w-])ulis«",
+   "illis«"
+  ],
+  [
+   "(?<![\\w-])Ulis«",
+   "Illis«"
+  ],
+  [
+   "(?<![\\w-])mc,\\ Thoma(?![\\w-])",
+   "me, Thoma"
+  ],
+  [
+   "(?<![\\w-])Mc,\\ Thoma(?![\\w-])",
+   "Me, Thoma"
+  ],
+  [
+   "(?<![\\w-])gcspodstvo(?![\\w-])",
+   "gospodstvo"
+  ],
+  [
+   "(?<![\\w-])Gcspodstvo(?![\\w-])",
+   "Gospodstvo"
+  ],
+  [
+   "(?<![\\w-])cgorčimo(?![\\w-])",
+   "ogorčimo"
+  ],
+  [
+   "(?<![\\w-])Cgorčimo(?![\\w-])",
+   "Ogorčimo"
+  ],
+  [
+   "(?<![\\w-])posebncst(?![\\w-])",
+   "posebnost"
+  ],
+  [
+   "(?<![\\w-])Posebncst(?![\\w-])",
+   "Posebnost"
+  ],
+  [
+   "(?<![\\w-])nitlko(?![\\w-])",
+   "nitko"
+  ],
+  [
+   "(?<![\\w-])Nitlko(?![\\w-])",
+   "Nitko"
+  ],
+  [
+   "(?<![\\w-])pcpravio(?![\\w-])",
+   "popravio"
+  ],
+  [
+   "(?<![\\w-])Pcpravio(?![\\w-])",
+   "Popravio"
+  ],
+  [
+   "(?<![\\w-])samcstanskim(?![\\w-])",
+   "samostanskim"
+  ],
+  [
+   "(?<![\\w-])Samcstanskim(?![\\w-])",
+   "Samostanskim"
+  ],
+  [
+   "(?<![\\w-])žrtvujč(?![\\w-])",
+   "žrtvuje"
+  ],
+  [
+   "(?<![\\w-])Žrtvujč(?![\\w-])",
+   "Žrtvuje"
+  ],
+  [
+   "(?<![\\w-])non\\ ests(?![\\w-])",
+   "non est"
+  ],
+  [
+   "(?<![\\w-])Non\\ ests(?![\\w-])",
+   "Non est"
+  ],
+  [
+   "(?<![\\w-])obdršžavamo(?![\\w-])",
+   "obdržavamo"
+  ],
+  [
+   "(?<![\\w-])Obdršžavamo(?![\\w-])",
+   "Obdržavamo"
+  ],
+  [
+   "(?<![\\w-])mnajneznatnije(?![\\w-])",
+   "najneznatnije"
+  ],
+  [
+   "(?<![\\w-])Mnajneznatnije(?![\\w-])",
+   "Najneznatnije"
+  ],
+  [
+   "(?<![\\w-])cdlučno(?![\\w-])",
+   "odlučno"
+  ],
+  [
+   "(?<![\\w-])Cdlučno(?![\\w-])",
+   "Odlučno"
+  ],
+  [
+   "(?<![\\w-])hjim\\ Družbe(?![\\w-])",
+   "njim Družbe"
+  ],
+  [
+   "(?<![\\w-])Hjim\\ Družbe(?![\\w-])",
+   "Njim Družbe"
+  ],
+  [
+   "(?<![\\w-])prispodrbu(?![\\w-])",
+   "prispodobu"
+  ],
+  [
+   "(?<![\\w-])Prispodrbu(?![\\w-])",
+   "Prispodobu"
+  ],
+  [
+   "(?<![\\w-])damu\\ razokrijemo(?![\\w-])",
+   "da mu razokrijemo"
+  ],
+  [
+   "(?<![\\w-])Damu\\ razokrijemo(?![\\w-])",
+   "Da mu razokrijemo"
+  ],
+  [
+   "(?<![\\w-])dapač\\ e(?![\\w-])",
+   "dapače"
+  ],
+  [
+   "(?<![\\w-])Dapač\\ e(?![\\w-])",
+   "Dapače"
+  ],
+  [
+   "(?<![\\w-])zahva\\ ljivati(?![\\w-])",
+   "zahvaljivati"
+  ],
+  [
+   "(?<![\\w-])Zahva\\ ljivati(?![\\w-])",
+   "Zahvaljivati"
+  ],
+  [
+   "(?<![\\w-])ustanov4(?![\\w-])",
+   "ustanova"
+  ],
+  [
+   "(?<![\\w-])Ustanov4(?![\\w-])",
+   "Ustanova"
+  ],
+  [
+   "(?<![\\w-])potpunračun(?![\\w-])",
+   "potpun račun"
+  ],
+  [
+   "(?<![\\w-])Potpunračun(?![\\w-])",
+   "Potpun račun"
+  ],
+  [
+   "(?<![\\w-])hego\\ i(?![\\w-])",
+   "nego i"
+  ],
+  [
+   "(?<![\\w-])Hego\\ i(?![\\w-])",
+   "Nego i"
+  ],
+  [
+   "(?<![\\w-])intevroganda(?![\\w-])",
+   "interroganda"
+  ],
+  [
+   "(?<![\\w-])Intevroganda(?![\\w-])",
+   "Interroganda"
+  ],
+  [
+   "(?<![\\w-])tj:lesne(?![\\w-])",
+   "tjelesne"
+  ],
+  [
+   "(?<![\\w-])Tj:lesne(?![\\w-])",
+   "Tjelesne"
+  ],
+  [
+   "«pćiti(?![\\w-])",
+   "općiti"
+  ],
+  [
+   "(?<![\\w-])upozorivati,\\ Pa:",
+   "upozorivati. Pa"
+  ],
+  [
+   "(?<![\\w-])Upozorivati,\\ Pa:",
+   "Upozorivati. Pa"
+  ],
+  [
+   "(?<![\\w-])nemarnisti(?![\\w-])",
+   "nemarnosti"
+  ],
+  [
+   "(?<![\\w-])Nemarnisti(?![\\w-])",
+   "Nemarnosti"
+  ],
+  [
+   "(?<![\\w-])drugcm(?![\\w-])",
+   "drugom"
+  ],
+  [
+   "(?<![\\w-])Drugcm(?![\\w-])",
+   "Drugom"
+  ],
+  [
+   "(?<![\\w-])dvbro(?![\\w-])",
+   "dobro"
+  ],
+  [
+   "(?<![\\w-])Dvbro(?![\\w-])",
+   "Dobro"
+  ],
+  [
+   "(?<![\\w-])prijavcm(?![\\w-])",
+   "prijavom"
+  ],
+  [
+   "(?<![\\w-])Prijavcm(?![\\w-])",
+   "Prijavom"
+  ],
+  [
+   "(?<![\\w-])okvlišanja(?![\\w-])",
+   "okolišanja"
+  ],
+  [
+   "(?<![\\w-])Okvlišanja(?![\\w-])",
+   "Okolišanja"
+  ],
+  [
+   "(?<![\\w-])mrrao(?![\\w-])",
+   "morao"
+  ],
+  [
+   "(?<![\\w-])Mrrao(?![\\w-])",
+   "Morao"
+  ],
+  [
+   "(?<![\\w-])žimeo(?![\\w-])",
+   "timeo"
+  ],
+  [
+   "(?<![\\w-])Žimeo(?![\\w-])",
+   "Timeo"
+  ],
+  [
+   "(?<![\\w-])razu\\-\\ >\\ mjeti(?![\\w-])",
+   "razumjeti"
+  ],
+  [
+   "(?<![\\w-])Razu\\-\\ >\\ mjeti(?![\\w-])",
+   "Razumjeti"
+  ],
+  [
+   "(?<![\\w-])visni(?![\\w-])",
+   "visui"
+  ],
+  [
+   "(?<![\\w-])Visni(?![\\w-])",
+   "Visui"
+  ],
+  [
+   "(?<![\\w-])praclato(?![\\w-])",
+   "praelato"
+  ],
+  [
+   "(?<![\\w-])Praclato(?![\\w-])",
+   "Praelato"
+  ],
+  [
+   "(?<![\\w-])praepositovum(?![\\w-])",
+   "praepositorum"
+  ],
+  [
+   "(?<![\\w-])Praepositovum(?![\\w-])",
+   "Praepositorum"
+  ],
+  [
+   "(?<![\\w-])Owisquis(?![\\w-])",
+   "Quisquis"
+  ],
+  [
+   "(?<![\\w-])stratunm(?![\\w-])",
+   "stratum"
+  ],
+  [
+   "(?<![\\w-])Stratunm(?![\\w-])",
+   "Stratum"
+  ],
+  [
+   "(?<![\\w-])zivtutum(?![\\w-])",
+   "virtutum"
+  ],
+  [
+   "(?<![\\w-])Zivtutum(?![\\w-])",
+   "Virtutum"
+  ],
+  [
+   "(?<![\\w-])humerun(?![\\w-])",
+   "humerum"
+  ],
+  [
+   "(?<![\\w-])Humerun(?![\\w-])",
+   "Humerum"
+  ],
+  [
+   "(?<![\\w-])štropt(?![\\w-])",
+   "štropot"
+  ],
+  [
+   "(?<![\\w-])Štropt(?![\\w-])",
+   "Štropot"
+  ],
+  [
+   "(?<![\\w-])poerješka(?![\\w-])",
+   "pogrješka"
+  ],
+  [
+   "(?<![\\w-])Poerješka(?![\\w-])",
+   "Pogrješka"
+  ],
+  [
+   "(?<![\\w-])višć\\ nego(?![\\w-])",
+   "više nego"
+  ],
+  [
+   "(?<![\\w-])Višć\\ nego(?![\\w-])",
+   "Više nego"
+  ],
+  [
+   "(?<![\\w-])on\\ sapoviedi(?![\\w-])",
+   "on zapoviedi"
+  ],
+  [
+   "(?<![\\w-])On\\ sapoviedi(?![\\w-])",
+   "On zapoviedi"
   ],
   [
    "(?<!\\w)Jieri(?!\\w)",
@@ -2149,6 +2645,10 @@
   [
    "(?<!\\w)silentinm(?!\\w)",
    "silentium"
+  ],
+  [
+   "(?<!\\w)Terusalom(?!\\w)",
+   "Jerusalem"
   ],
   [
    "(?<!\\w)cabite(?!\\w)",
@@ -3188,6 +3688,7 @@
   "adipem",
   "adjicimus",
   "adjunxit",
+  "adjuro",
   "adjutores",
   "adjuvando",
   "admonendi",
@@ -3323,6 +3824,7 @@
   "benedicetur",
   "benedicit",
   "beneplacitum",
+  "bestrastvenim",
   "bezazleni",
   "bibendo",
   "bibet",
@@ -3430,6 +3932,7 @@
   "coinquinati",
   "colaphizati",
   "collatam",
+  "collegiis",
   "collegio",
   "colligat",
   "colligentes",
@@ -3737,10 +4240,15 @@
   "dubitasti",
   "dubitet",
   "ducemini",
+  "ducit",
   "dulcia",
   "duodecim",
   "durare",
   "durissimo",
+  "dušobrižništva",
+  "dušobrižništvo",
+  "dušobrižništvom",
+  "dušobrižništvu",
   "džilitanju",
   "eamus",
   "eatis",
@@ -3821,6 +4329,7 @@
   "exquisita",
   "exspectabo",
   "exspectat",
+  "exstinguendae",
   "exstruebamus",
   "exterat",
   "exterminatore",
@@ -3843,6 +4352,7 @@
   "facturus",
   "facultates",
   "facultatum",
+  "familiaritatis",
   "faucibus",
   "fecerat",
   "fecerimus",
@@ -3874,6 +4384,7 @@
   "fluviis",
   "fluvium",
   "folii",
+  "fontanelu",
   "fordane",
   "formarum",
   "formentur",
@@ -3926,6 +4437,7 @@
   "granum",
   "gratulantur",
   "gravor",
+  "grenoblijski",
   "gressu",
   "groziše",
   "habeatur",
@@ -3943,11 +4455,11 @@
   "hauriens",
   "herbas",
   "heu",
-  "hieron",
   "holocausto",
   "homilia",
   "hominum",
   "honestiori",
+  "humerum",
   "humili",
   "humiliat",
   "humiliatus",
@@ -3969,11 +4481,15 @@
   "ignorat",
   "ignoremus",
   "ignoscat",
+  "ikakih",
+  "ikakog",
+  "ikakoga",
   "illa",
   "illius",
   "illuminati",
   "imaginis",
   "imbrem",
+  "imminuant",
   "immobiliter",
   "immolabimus",
   "immunditiam",
@@ -4058,6 +4574,7 @@
   "interiora",
   "internis",
   "interponeret",
+  "interroganda",
   "interrogantem",
   "intrabit",
   "intrabunt",
@@ -4100,6 +4617,8 @@
   "jejunia",
   "jejunii",
   "jejuniorum",
+  "jeronimskom",
+  "jerusalem",
   "jesu",
   "jesus",
   "joab",
@@ -4113,11 +4632,13 @@
   "juniores",
   "jussa",
   "justificationes",
+  "kastilskog",
   "labiorum",
   "laborantes",
   "laborat",
   "laborem",
   "labruscas",
+  "lacedemonskom",
   "lacrimae",
   "lacrimarum",
   "lact",
@@ -4125,6 +4646,8 @@
   "laetabimur",
   "laetificet",
   "laeva",
+  "lahkog",
+  "lahkoj",
   "laniet",
   "lapidando",
   "lapidibus",
@@ -4176,6 +4699,7 @@
   "lucretur",
   "lucrifaciam",
   "lugebat",
+  "lukastva",
   "lusitque",
   "luteas",
   "maai",
@@ -4278,6 +4802,8 @@
   "mortificatis",
   "motum",
   "moyse",
+  "mrtvenjem",
+  "mrtvenjima",
   "mulieribus",
   "multam",
   "multarum",
@@ -4294,9 +4820,13 @@
   "mutua",
   "myrrham",
   "mysteriorum",
+  "najshodnija",
+  "nakvase",
   "nakvasuje",
+  "narječja",
   "narra",
   "nationes",
+  "nazareji",
   "necdum",
   "necessario",
   "necessarivm",
@@ -4312,14 +4842,23 @@
   "nequiter",
   "nescisti",
   "nesciunt",
+  "neumrtven",
   "neumrtvene",
+  "neumrtvenešću",
+  "neumrtveni",
   "neumrtvenih",
   "neumrtveno",
   "neumrtvenost",
   "neumrtvenosti",
   "nevimus",
+  "nečesa",
   "nidos",
   "nidum",
+  "nikakog",
+  "nikakoga",
+  "niskoće",
+  "niskoći",
+  "niskoću",
   "nocentes",
   "nocet",
   "nolumus",
@@ -4344,6 +4883,8 @@
   "nuntiandum",
   "nusput",
   "nutrimus",
+  "obdržajemo",
+  "obdržavajući",
   "obedia",
   "obediat",
   "obediatur",
@@ -4371,6 +4912,7 @@
   "odientis",
   "odmekne",
   "oduravao",
+  "oduravati",
   "offendimus",
   "offeramus",
   "officiare",
@@ -4401,6 +4943,7 @@
   "opposuistis",
   "opprimet",
   "opprobria",
+  "opslužiteljem",
   "optabam",
   "orandi",
   "oratione",
@@ -4436,6 +4979,7 @@
   "parvo",
   "parvum",
   "pascua",
+  "pastirce",
   "pastores",
   "pastoris",
   "patefaciunt",
@@ -4530,6 +5074,8 @@
   "podnešamo",
   "poeniteat",
   "poenitebat",
+  "pogl",
+  "pomnožanje",
   "pomum",
   "ponamus",
   "ponat",
@@ -4564,6 +5110,7 @@
   "potestas",
   "potestati",
   "potreboćama",
+  "pozvanicima",
   "praecedit",
   "praecepit",
   "praecepta",
@@ -4581,9 +5128,11 @@
   "praedicamus",
   "praedicans",
   "praedicatio",
+  "praelato",
   "praelatus",
   "praelium",
   "praepara",
+  "praepositorum",
   "praeposterum",
   "praeripit",
   "praerogativis",
@@ -4593,6 +5142,8 @@
   "praetermittas",
   "praevaricatione",
   "pravitatem",
+  "prekršuju",
+  "preodabranja",
   "pretia",
   "pretio",
   "pretiosas",
@@ -4600,8 +5151,10 @@
   "primitus",
   "principibus",
   "priores",
+  "pripoznavaju",
   "privatum",
   "privilegiis",
+  "prišapćivanja",
   "probandum",
   "probant",
   "procaciter",
@@ -4680,6 +5233,10 @@
   "racemos",
   "rapinam",
   "rarius",
+  "raspr",
+  "razokrijemo",
+  "razokrio",
+  "reala",
   "rebat",
   "recedat",
   "recedere",
@@ -4748,6 +5305,7 @@
   "retributio",
   "revelaret",
   "revivisco",
+  "reće",
   "rigore",
   "roboramini",
   "sacerdotibus",
@@ -4780,8 +5338,13 @@
   "saturitas",
   "saulus",
   "saxo",
+  "sazigjivati",
   "sazigjuje",
   "sazigjujemo",
+  "sazigjuju",
+  "sažaljujemo",
+  "sažaljujmo",
+  "sažalnim",
   "scandalizatur",
   "scat",
   "scelus",
@@ -4849,12 +5412,17 @@
   "sion",
   "siquidem",
   "sitientes",
+  "sjenarama",
+  "skolastične",
   "skrupulogan",
   "skrupulozan",
+  "slabićak",
+  "sladokusniji",
   "slavohleplja",
   "slavohleplje",
   "slavohlepljem",
   "slavohleplju",
+  "sloboštine",
   "soboles",
   "socialis",
   "sociam",
@@ -4879,6 +5447,9 @@
   "spiritu",
   "spirituales",
   "spiritualia",
+  "srestva",
+  "srestvima",
+  "srestvo",
   "stabiles",
   "stadium",
   "stagno",
@@ -4891,6 +5462,7 @@
   "stetisset",
   "stimulare",
   "stomachum",
+  "stratum",
   "strenue",
   "structuri",
   "studentium",
@@ -4908,6 +5480,7 @@
   "subditi",
   "subditis",
   "subditorum",
+  "subditus",
   "suber",
   "subjacete",
   "subjice",
@@ -4953,6 +5526,7 @@
   "tantumdem",
   "tantummodo",
   "tarditatem",
+  "tačniji",
   "tectum",
   "tegamur",
   "tegit",
@@ -5006,6 +5580,7 @@
   "transfigurat",
   "transibis",
   "transilit",
+  "transubstancijacijom",
   "tremore",
   "tribulant",
   "tribulatio",
@@ -5035,6 +5610,7 @@
   "umrtveni",
   "umrtvenih",
   "umrtveno",
+  "umrtvenost",
   "umrtvenu",
   "umrtvivši",
   "umus",
@@ -5043,7 +5619,9 @@
   "unigenitus",
   "universam",
   "upotrebljeno",
+  "upozorujući",
   "urbium",
+  "uregjuje",
   "uror",
   "urve",
   "uterque",
@@ -5105,6 +5683,7 @@
   "vineae",
   "virorum",
   "visne",
+  "visui",
   "vitandus",
   "vitari",
   "vitiorum",
@@ -5114,6 +5693,7 @@
   "vocatione",
   "vocaverit",
   "voci",
+  "vojskovogji",
   "volant",
   "volantis",
   "volenti",
@@ -5129,13 +5709,16 @@
   "vulnus",
   "vulpes",
   "zeris",
+  "zgražali",
   "znaličnim",
+  "znamenujemo",
   "ćutljivom",
   "čarkanju",
   "čudovitoga",
   "čudovitoj",
   "šalidžije",
   "šezdeseterostrukim",
-  "škrcem"
+  "škrcem",
+  "šumarija"
  ]
 }

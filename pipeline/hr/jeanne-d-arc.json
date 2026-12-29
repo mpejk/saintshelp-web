@@ -1,0 +1,151 @@
+{
+ "title": "Jeanne d’Arc, djevica orleanska",
+ "author": "Mirko Marchetti",
+ "dates": "",
+ "about": "Hrvatski sveučilišni profesor u Zagrebu. Predavanje održano u Hrvatskom katoličkom kasinu 28. ožujka 1909., uoči proglašenja svete Ivane Arške blaženom. Izostavljen je završni dio o tadašnjim političkim strankama",
+ "translator": "",
+ "edition": "Zagreb, Tiskara Hrvatskog katoličkog tiskovnog društva, 1909.",
+ "written": "1909.",
+ "shelf": "lives",
+ "order": 58,
+ "ia": "Jeanne_darc_djevica_orleanska_1909-mirko_marchetti",
+ "file": 0,
+ "twin": "",
+ "evidence": "JEANNE D’ARC, DJEVICA ORLEANSKA. UOČI NJENE BEATIFIKACIJE PREDAVAO U HRVAT. KATOLIČKOM KASINU 28. OŽUJKA 1909. DR MIRKO MARCHETTI, HR. SVEUČ. PROFESOR. ZAGREB. TISKARA HRVATSKOG KATOLIČKOG TISKOVNOG DRUŠTVA. 1909.",
+ "rights": "Tiskano u Zagrebu 1909.; godina smrti pisca nije nađena.",
+ "text": [
+  [
+   "^Svim\\ nam\\ je\\ Hrvatima\\ svježe\\ jošte\\ spominjanje,$",
+   "\n••• Predavanje\n\nSvim nam je Hrvatima svježe jošte spominjanje,"
+  ],
+  [
+   "^Političke\\ prilike\\ u\\ Francuskoj\\.$",
+   "\n••• Političke prilike u Francuskoj\n"
+  ],
+  [
+   "^Božji\\ poziv\\.$",
+   "\n••• Božji poziv\n"
+  ],
+  [
+   "^Kraljeva\\ tajna\\.$",
+   "\n••• Kraljeva tajna\n"
+  ],
+  [
+   "^U\\ boj!$",
+   "\n••• U boj!\n"
+  ],
+  [
+   "^Kraljevo\\ krunisanje\\.$",
+   "\n••• Kraljevo krunisanje\n"
+  ],
+  [
+   "^Djevica\\ orleanska\\ u\\ ropstvu\\.$",
+   "\n••• Djevica orleanska u ropstvu\n"
+  ],
+  [
+   "^Na\\ optuženičkoj\\ klupi\\.$",
+   "\n••• Na optuženičkoj klupi\n"
+  ],
+  [
+   "^Djevica\\ na\\ smrt\\ osudjena\\.$",
+   "\n••• Djevica na smrt osudjena\n"
+  ],
+  [
+   "^Smrt\\ djevice\\ orleanske\\.$",
+   "\n••• Smrt djevice orleanske\n"
+  ],
+  [
+   "^Zaglavak\\.$",
+   "\n••• Zaglavak\n"
+  ],
+  [
+   "(?<=\\w) [—–](\\n+)(?=\\S)",
+   "\\1— "
+  ]
+ ],
+ "start": "^••• Predavanje",
+ "stop": "^Ponavljam: kao kat",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "alike": false,
+ "run": "",
+ "sub": [
+  [
+   "[„«»]?\\(\\((?=\\w)",
+   "«"
+  ],
+  [
+   "(?<=[\\w.,!?])\\)\\)",
+   "»"
+  ],
+  [
+   "_+(?=\\w)|(?<=\\w)_+",
+   ""
+  ],
+  [
+   "(?:^|(?<= ))(?!•••)[|_<>=*#\\\\/€©®^~{}§•■]+(?= |$)",
+   ""
+  ],
+  [
+   "[|\\\\]+",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ]
+ ],
+ "fix": [
+  [
+   "podrugiputapomoćii ",
+   "po drugi puta pomoći i "
+  ],
+  [
+   "Orleansje bio",
+   "Orleans je bio"
+  ],
+  [
+   "\\b19 Kodina",
+   "19 godina"
+  ],
+  [
+   "onoKa",
+   "onoga"
+  ],
+  [
+   "plemenitoKa",
+   "plemenitoga"
+  ],
+  [
+   "žarkoKa",
+   "žarkoga"
+  ],
+  [
+   "\\blvku",
+   "Ivku"
+  ]
+ ],
+ "words": {},
+ "names": [
+  "djevičinu",
+  "orleanska",
+  "orleanske",
+  "orleansku",
+  "raskolništva",
+  "tamnovanje",
+  "zvonjela"
+ ]
+}

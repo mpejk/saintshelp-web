@@ -32,6 +32,30 @@
  "run": "^\\W*[A-Za-z]{0,3}\\W*\\d{0,3}\\W*$",
  "text": [
   [
+   "^Pristup\\.\\n+Određenje čovjeka\\.$",
+   "\n\n• Pristup. Određenje čovjeka\n\n"
+  ],
+  [
+   "^1\\. Zašto smo na svijetu\\? \\|$",
+   "\n\n1. Zašto smo na svijetu?\n\n"
+  ],
+  [
+   "^2, Što treba činiti, ako hoćemo da Boga spo\\-\\n+znamo, ljubimo, služimo i u nebo dođemo\\?$",
+   "\n\n2. Što treba činiti, ako hoćemo da Boga spoznamo, ljubimo, služimo i u nebo dođemo?\n\n"
+  ],
+  [
+   "^3\\. Iz koje ćemo knjige to naučiti\\?$",
+   "\n\n3. Iz koje ćemo knjige to naučiti?\n\n"
+  ],
+  [
+   "^4\\. O čem dakle govori katekizam \\?$",
+   "\n\n4. O čem dakle govori katekizam?\n\n"
+  ],
+  [
+   "^Glava prva\\.\\n+O vjeri,$",
+   "\n\n• Glava prva. O vjeri\n\n"
+  ],
+  [
    "^\\$ 1 Pojam i predmet vjere\\.$",
    "\n\n••• § 1. Pojam i predmet vjere\n\n"
   ],
@@ -3232,8 +3256,252 @@
    "\\n\\n\\1. "
   ]
  ],
- "sub": [],
- "fix": [],
- "words": {},
- "names": []
+ "sub": [
+  [
+   "\\bmeme premudar",
+   "premudar"
+  ],
+  [
+   "= ?križem",
+   "križem"
+  ],
+  [
+   "&mrtnu",
+   "smrtnu"
+  ],
+  [
+   "\\b2aslužna",
+   "zaslužna"
+  ],
+  [
+   "\\b0sobitv",
+   "osobito"
+  ],
+  [
+   "v'jek",
+   "v'jek"
+  ],
+  [
+   "ajku svoju",
+   "ajku svoju"
+  ],
+  [
+   "(?<=[.!?“:]) [A-Za-z'|_/\\\\]$",
+   ""
+  ],
+  [
+   "_",
+   ""
+  ],
+  [
+   "(?<=[;.]) ?[:.'|]$",
+   ""
+  ],
+  [
+   "(?<=\\d)[,] (?=Š|B|O)",
+   ". "
+  ],
+  [
+   " [—=.\\-:,e)z(]{6,} ?",
+   " "
+  ],
+  [
+   "»(?= \\w+“)",
+   "„"
+  ],
+  [
+   "^\\W?[»pP](?=[A-ZČŠŽ][^“]*$)",
+   "„"
+  ],
+  [
+   "(?<=[.!?:;,]) ?[.:/' ]+$",
+   ""
+  ],
+  [
+   "^\\W{0,3}\\*\\s",
+   "* "
+  ],
+  [
+   "(?<=[a-zčš]) [#|=>] (?=[a-zčšK])",
+   " "
+  ],
+  [
+   "\\bsAm\\b",
+   "sam"
+  ],
+  [
+   "(?<=[a-z,]) \\.(?=[a-zčš])",
+   " "
+  ],
+  [
+   "(?<=[a-zčš])\\?(?=ili)",
+   "? "
+  ],
+  [
+   "\\bćeih",
+   "će ih"
+  ],
+  [
+   "\\bsa: U",
+   "sa: U"
+  ]
+ ],
+ "fix": [
+  [
+   "^[.,=«:;' ]+(?=[A-ZČŠŽ„\\d])",
+   ""
+  ],
+  [
+   "<a koji",
+   "a koji"
+  ],
+  [
+   "općen'toga",
+   "općenitoga"
+  ]
+ ],
+ "words": {
+  "uapisanih": "napisanih",
+  "nijemoguće": "nije moguće",
+  "žvot": "život",
+  "rječeu": "reče",
+  "rinuihupakao": "rinu ih u pakao",
+  "jeikosa": "je i kosa",
+  "jenanebesima": "je na nebesima",
+  "stvorioje": "stvorio je",
+  "isejeljivao": "iscjeljivao",
+  "tspunjaju": "ispunjaju",
+  "pokaž": "pokaže",
+  "dsus": "Isus",
+  "nebui": "nebu i",
+  "nazemlji": "na zemlji",
+  "jievo": "i evo",
+  "sams": "sam s",
+  "danedo": "dane do",
+  "tkovasprezire": "tko vas prezire",
+  "erhkvi": "crkvi",
+  "svijetipogrijehu": "svijet i po grijehu",
+  "itakosmrt": "i tako smrt",
+  "dljude": "ljude",
+  "činilinauskrsnućeživota": "činili na uskrsnuće života",
+  "vidšej": "vidjelo",
+  "liili": "li ili",
+  "golotinjaili": "golotinja ili",
+  "strahili": "strah ili",
+  "nismrt": "ni smrt",
+  "nižirot": "ni život",
+  "navasmrze": "na vas mrze",
+  "newredno": "neuredno",
+  "dvanaestgođišnji": "dvanaestgodišnji",
+  "jersve": "jer sve",
+  "oskvrnuosvete": "oskvrnuo svete",
+  "bolestiizli": "bolesti i zli",
+  "duhovri": "duhovni",
+  "vlastimavišim": "vlastima višim",
+  "jernema": "jer nema",
+  "svojedjece": "svoje djece",
+  "pokazujudobruvjeru": "pokazuju dobru vjeru",
+  "pravoipristojno": "pravo i pristojno",
+  "kojiubijaju": "koji ubijaju",
+  "možei": "može i",
+  "pristojisvetima": "pristoji svetima",
+  "uljudipriznat": "u ljudi priznat",
+  "lihyom": "lihvom",
+  "jezikazlanemoj": "jezika zla nemoj",
+  "žnjega": "bližnjega",
+  "većjeučiniopreljubu": "već je učinio preljubu",
+  "ispričavaljan": "ispriča valjan",
+  "riječbožjuslušajuidrže": "riječ Božju slušaju i drže",
+  "aimai": "a ima i",
+  "gjijesima": "grijesima",
+  "srcaispituje": "srca ispituje",
+  "milostposvećujuću": "milost posvećujuću",
+  "napojijednoga": "napoji jednoga",
+  "odovih": "od ovih",
+  "neprisstojnosti": "nepristojnosti",
+  "prikazajemo": "prikazujemo",
+  "milostii": "milosti i",
+  "tijelaikrvi": "tijela i krvi",
+  "rijihovim": "njihovim",
+  "nadoženu": "naloženu",
+  "kojisuoženjeni": "koji su oženjeni",
+  "razdvajajako": "razdvaja ako",
+  "višene": "više ne",
+  "itamogdje": "i tamo gdje",
+  "iništa": "i ništa",
+  "ženidbanedopuštena": "ženidba nedopuštena",
+  "jejedna": "je jedna",
+  "nekatoličkokršćanska": "nekatoličko-kršćanska",
+  "prijitelju": "prijatelju",
+  "ogobito": "osobito",
+  "melostt": "milosti",
+  "orkvi": "crkvi",
+  "orkve": "crkve",
+  "wu": "u",
+  "itakos": "i tako s",
+  "nekoćsmijali": "nekoć smijali",
+  "pticamag": "pticama g",
+  "zadoovoljstvom": "zadovoljstvom",
+  "kojimasmo": "kojima smo",
+  "opomeneši": "opomeneš i",
+  "mrtnu": "smrtnu",
+  "sobitv": "sobito"
+ },
+ "names": [
+  "svadbuj",
+  "neizbrišljivim",
+  "bogumilo",
+  "temere",
+  "vjekuje",
+  "svrhunaravskoj",
+  "daproždere",
+  "nedokučljivim",
+  "jerusalimskoga",
+  "jerusalimskom",
+  "mudarcima",
+  "svesrdice",
+  "obladao",
+  "navjesnica",
+  "šiljem",
+  "bogodljubno",
+  "dvoumnoga",
+  "bajač",
+  "proklinjač",
+  "proklinjača",
+  "proklinjačem",
+  "sajmovanje",
+  "dugovjetan",
+  "ukrašuju",
+  "sablaznik",
+  "licemjeriti",
+  "kvatri",
+  "četirigodišnje",
+  "svadbovati",
+  "poređuju",
+  "vičuća",
+  "preuizetno",
+  "privoljivati",
+  "zakraćivati",
+  "ustražiš",
+  "opravdavajuća",
+  "grješnja",
+  "navadnih",
+  "vijedamo",
+  "dvovrstan",
+  "krugljica",
+  "svaštvu",
+  "blagoslovinama",
+  "zahvalivanja",
+  "djetinom",
+  "tamnjana",
+  "priznavamo",
+  "hodočasnom",
+  "krjepostmi",
+  "donesosmo",
+  "uzornik",
+  "liljane",
+  "šljavati",
+  "ispitao",
+  "otkinali"
+ ]
 }

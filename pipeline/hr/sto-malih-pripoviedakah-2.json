@@ -1,0 +1,410 @@
+{
+ "title": "Sto malih pripoviedakah za mladež, II. dio",
+ "author": "Christoph von Schmid",
+ "dates": "1768.–1854.",
+ "about": "Njemački katolički svećenik, augsburški kanonik, pisac pripoviedakah za mladež. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+ "translator": "Ivan Filipović",
+ "edition": "Zagreb, naklada L. Hartmana, 1867.",
+ "written": "",
+ "shelf": "classics",
+ "order": 69,
+ "ia": "sto_malih_pripoviedakah_za_mladez_2_dio_1867-kristof_smid",
+ "file": 1,
+ "evidence": "Krištofa Šmida sto malih pripoviedakah za mladež. Preveo IVAN FILIPOVIĆ. II. dio. S jednom bojadisanom slikom. Naklada L. Hartmana u Zagrebu. 1867.",
+ "rights": "Tiskano 1867.; pisac Christoph von Schmid umro 1854.; prevoditelj Ivan Filipović umro 1895.",
+ "start": "^@@Vierne sestrice$",
+ "stop": "^Sadržaj",
+ "text": [
+  [
+   "kao\\s+Ciganin(?=\\s+psovao)",
+   "[…]"
+  ],
+  [
+   "^80, Pastir",
+   "80. Pastir"
+  ],
+  [
+   "^85, Mlieko",
+   "85. Mlieko"
+  ],
+  [
+   "^Pokojna baka\\.$",
+   "95. Pokojna baka."
+  ],
+  [
+   "^\\d{1,3}\\. ([A-ZČĆŽŠ][^\\n]{2,45}?)[.,]?(?: •)?$",
+   "@@\\1"
+  ],
+  [
+   "^Digitized by.*$|^,?Google$",
+   ""
+  ],
+  [
+   "(?<=[\\w,.])\\W?\\.? ?tt$",
+   "“"
+  ],
+  [
+   "^ujed$",
+   ""
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Vierne sestrice": "Vierne sestrice",
+  "@@Juha": "Juha",
+  "@@Najdragocjenije mirodije": "Najdragocjenije mirodije",
+  "@@Lonac s medom": "Lonac s medom",
+  "@@Biser": "Biser",
+  "@@Drago kamenje": "Drago kamenje",
+  "@@Šljunak": "Šljunak",
+  "@@Vreća puna zemlje": "Vreća puna zemlje",
+  "@@Škuda": "Škuda",
+  "@@Dobro upotriebljen novac": "Dobro upotriebljen novac",
+  "@@Kesa": "Kesa",
+  "@@Prsten": "Prsten",
+  "@@Zlatna burmutica": "Zlatna burmutica",
+  "@@Ura": "Ura",
+  "@@Vezanka za uru": "Vezanka za uru",
+  "@@Zrcalo": "Zrcalo",
+  "@@Kabanica": "Kabanica",
+  "@@Koze": "Koze",
+  "@@Čavli za cipele": "Čavli za cipele",
+  "@@Podkova": "Podkova",
+  "@@Konjski klinac": "Konjski klinac",
+  "@@Sedam štapovah": "Sedam štapovah",
+  "@@Iver": "Iver",
+  "@@Suhar i slama": "Suhar i slama",
+  "@@Sajam": "Sajam",
+  "@@Dvor i koljeba": "Dvor i koljeba",
+  "@@Moleće diete": "Moleće diete",
+  "@@Dvorjanik": "Dvorjanik",
+  "@@Pastir": "Pastir",
+  "@@Pastirska svirala": "Pastirska svirala",
+  "@@Dobar sin": "Dobar sin",
+  "@@Pobožna sestra": "Pobožna sestra",
+  "@@Vierna braća": "Vierna braća",
+  "@@Mlieko": "Mlieko",
+  "@@Mali košaričar": "Mali košaričar",
+  "@@Ribar i tat": "Ribar i tat",
+  "@@Vrtar i njegov osao (magarac)": "Vrtar i njegov osao (magarac)",
+  "@@Lovac i pas mu": "Lovac i pas mu",
+  "@@Mlinar i sin mu": "Mlinar i sin mu",
+  "@@Ljudožder": "Ljudožder",
+  "@@Utvara": "Utvara",
+  "@@Čista krčmarica": "Čista krčmarica",
+  "@@Dobrotvorna siromašica": "Dobrotvorna siromašica",
+  "@@Pokojna baka": "Pokojna baka",
+  "@@Pobožna mati i njezini sinovi": "Pobožna mati i njezini sinovi",
+  "@@Umirući otac": "Umirući otac",
+  "@@Posmrtno veselje": "Posmrtno veselje",
+  "@@Bolja zemlja": "Bolja zemlja",
+  "@@Tri najbolje knjige": "Tri najbolje knjige"
+ },
+ "titled": false,
+ "run": "^.{0,2}mid[.,] ?prip",
+ "notes": "^\\*+\\)",
+ "poems": 36,
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])adjela(?![^\\W\\d_])",
+   "odjela"
+  ],
+  [
+   "(?<![^\\W\\d_])bližujeg(?![^\\W\\d_])",
+   "bližnjeg"
+  ],
+  [
+   "(?<![^\\W\\d_])cielft(?![^\\W\\d_])",
+   "ciela"
+  ],
+  [
+   "(?<![^\\W\\d_])dostaput(?![^\\W\\d_])",
+   "dosta put"
+  ],
+  [
+   "(?<![^\\W\\d_])emrti(?![^\\W\\d_])",
+   "smrti"
+  ],
+  [
+   "(?<![^\\W\\d_])godjnah(?![^\\W\\d_])",
+   "godinah"
+  ],
+  [
+   "(?<![^\\W\\d_])gospođjice(?![^\\W\\d_])",
+   "gospodjice"
+  ],
+  [
+   "(?<![^\\W\\d_])iyega(?![^\\W\\d_])",
+   "njega"
+  ],
+  [
+   "(?<![^\\W\\d_])iyeki(?![^\\W\\d_])",
+   "njeki"
+  ],
+  [
+   "(?<![^\\W\\d_])izkuštvu(?![^\\W\\d_])",
+   "izkustvu"
+  ],
+  [
+   "(?<![^\\W\\d_])jddno(?![^\\W\\d_])",
+   "jedno"
+  ],
+  [
+   "(?<![^\\W\\d_])jedOa(?![^\\W\\d_])",
+   "jedna"
+  ],
+  [
+   "(?<![^\\W\\d_])neuagradjen(?![^\\W\\d_])",
+   "nenagradjen"
+  ],
+  [
+   "(?<![^\\W\\d_])nesviestpala(?![^\\W\\d_])",
+   "nesviest pala"
+  ],
+  [
+   "(?<![^\\W\\d_])nevidimnikakovih(?![^\\W\\d_])",
+   "nevidim nikakovih"
+  ],
+  [
+   "(?<![^\\W\\d_])npazi(?![^\\W\\d_])",
+   "opazi"
+  ],
+  [
+   "(?<![^\\W\\d_])obkoijena(?![^\\W\\d_])",
+   "obkoljena"
+  ],
+  [
+   "(?<![^\\W\\d_])oipele(?![^\\W\\d_])",
+   "cipele"
+  ],
+  [
+   "(?<![^\\W\\d_])očel(?![^\\W\\d_])",
+   "oče!"
+  ],
+  [
+   "(?<![^\\W\\d_])pokiunjen(?![^\\W\\d_])",
+   "pokunjen"
+  ],
+  [
+   "(?<![^\\W\\d_])pođkove(?![^\\W\\d_])",
+   "podkove"
+  ],
+  [
+   "(?<![^\\W\\d_])prišteđjeni(?![^\\W\\d_])",
+   "prištedjeni"
+  ],
+  [
+   "(?<![^\\W\\d_])prosjačitil(?![^\\W\\d_])",
+   "prosjačiti!"
+  ],
+  [
+   "(?<![^\\W\\d_])radošal(?![^\\W\\d_])",
+   "radosna!"
+  ],
+  [
+   "(?<![^\\W\\d_])rađoš(?![^\\W\\d_])",
+   "radoš"
+  ],
+  [
+   "(?<![^\\W\\d_])sgodanbio(?![^\\W\\d_])",
+   "sgodan bio"
+  ],
+  [
+   "(?<![^\\W\\d_])suđčeviea(?![^\\W\\d_])",
+   "sudčevica"
+  ],
+  [
+   "(?<![^\\W\\d_])svar(?![^\\W\\d_])",
+   "stvar"
+  ],
+  [
+   "(?<![^\\W\\d_])svežćićah(?![^\\W\\d_])",
+   "svežčićah"
+  ],
+  [
+   "(?<![^\\W\\d_])tafcodjier(?![^\\W\\d_])",
+   "takodjer"
+  ],
+  [
+   "(?<![^\\W\\d_])trgovaoreče(?![^\\W\\d_])",
+   "trgovac reče"
+  ],
+  [
+   "(?<![^\\W\\d_])uslišaotvoju(?![^\\W\\d_])",
+   "uslišao tvoju"
+  ],
+  [
+   "(?<![^\\W\\d_])vasdva(?![^\\W\\d_])",
+   "vas dva"
+  ],
+  [
+   "(?<![^\\W\\d_])đvorjanikah(?![^\\W\\d_])",
+   "dvorjanikah"
+  ],
+  [
+   "(?<![^\\W\\d_])šestgodinah(?![^\\W\\d_])",
+   "šest godinah"
+  ]
+ ],
+ "names": [
+  "ajdete",
+  "cipelarah",
+  "cipelarom",
+  "djelaonici",
+  "duvar",
+  "duvara",
+  "dvojstruki",
+  "dvojstrukim",
+  "dvorjanik",
+  "gackati",
+  "gajtanah",
+  "ganjeni",
+  "gimi",
+  "hljebac",
+  "izdajan",
+  "jahaš",
+  "jatosti",
+  "jutrenu",
+  "kamenčak",
+  "kamečki",
+  "koljebi",
+  "koljebici",
+  "koljebu",
+  "koračimo",
+  "košaričarstvo",
+  "kćeram",
+  "lemun",
+  "ljeskovnik",
+  "ljubopitno",
+  "ljudera",
+  "majkice",
+  "marha",
+  "močvar",
+  "nadoknađjujem",
+  "nadtjecali",
+  "natutka",
+  "naukovine",
+  "nedavajuć",
+  "nedopane",
+  "nehtjedoste",
+  "nehtjedč",
+  "nehtješe",
+  "nenavidne",
+  "neočajajmo",
+  "neprinavljaju",
+  "neškodnom",
+  "njekakov",
+  "njekakova",
+  "njekamo",
+  "njekojiko",
+  "nutrenosti",
+  "oblaznuti",
+  "oblizivost",
+  "oblizivosti",
+  "obskrbljavati",
+  "osiroćenu",
+  "pantlikah",
+  "pekjo",
+  "piesti",
+  "podjuri",
+  "pogledjite",
+  "pokradjene",
+  "poneo",
+  "poslužavati",
+  "pot",
+  "povrnuti",
+  "povrtalja",
+  "praštilo",
+  "preterašiti",
+  "prevoz",
+  "priložak",
+  "prišaptnuše",
+  "promlatao",
+  "protraćkali",
+  "proštimavao",
+  "rakitovih",
+  "rakitovine",
+  "razgovetno",
+  "ribati",
+  "rugarića",
+  "sgotavljali",
+  "sjenatoga",
+  "smjehući",
+  "sposobnostih",
+  "stakalje",
+  "stotinjakah",
+  "stotinjačah",
+  "stotinjaču",
+  "suhar",
+  "suhara",
+  "tavno",
+  "trojvrstne",
+  "upitomio",
+  "upropašćen",
+  "uvidila",
+  "uzhićeno",
+  "vezanku",
+  "vješalama",
+  "vrbak",
+  "vrtar",
+  "zaišće",
+  "zaišću",
+  "zaslužavao",
+  "zasopnjena",
+  "zasvjedočujem",
+  "zažarivaše",
+  "častnici",
+  "častnike",
+  "častnikom",
+  "četrnajest",
+  "češćeput",
+  "čovjekoljubja",
+  "škatuljicu",
+  "škukah",
+  "šljiovica",
+  "šljiovice",
+  "šljiovicu",
+  "štipetak",
+  "žep",
+  "žepnu",
+  "žepovah",
+  "žepove",
+  "žepovih",
+  "žepu"
+ ]
+}

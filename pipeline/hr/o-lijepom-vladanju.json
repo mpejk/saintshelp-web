@@ -1,0 +1,523 @@
+{
+ "title": "O lijepom vladanju",
+ "author": "J. Bern. Krier",
+ "dates": "",
+ "about": "Pouke o pristojnosti i kršćanskoj uljudnosti za mlade, izvorno njemačke",
+ "translator": "Stjepan Butura (priredio po njemačkom izdanju)",
+ "edition": "Zagreb, 1914.",
+ "written": "",
+ "shelf": "sermons",
+ "order": 64,
+ "ia": "o_lijepom_vladanju_1914-j.bern-krier",
+ "file": 0,
+ "evidence": "J. BERN. KRIER. O LIJEPOM VLADANJU. Po šestom njemačkom izdanju priredio STJEPAN BUTURA, svećenik u bolnici milosrdnih sestara. U ZAGREBU, 1914. TISKOM „HRV. KAT. TISKOVNOG DRUŠTVA“. Nihil obstat. Dr. Jos. Lončarić, censor. Imprimatur. U Zagrebu, 11. ožujka 1914, Dr. Gustav Baron, generalni vikar.",
+ "rights": "Tiskano 1914.; pisac J. Bern. Krier i priređivač Stjepan Butura, svećenik: godine smrti nisu nađene.",
+ "start": "^@@Što je uljudnost, udvornost",
+ "stop": "^Sadržaj:$",
+ "text": [
+  [
+   "^Glava ([a-zšđčćž]+)\\.\\n+([^\\n]+?)\\.?$",
+   "@@\\2"
+  ],
+  [
+   "^I\\. Što je uljudnost udvornost\\?$",
+   "@@Što je uljudnost, udvornost?"
+  ],
+  [
+   "^11\\. (Što nas potiče, da budemo uljudni\\?)$",
+   "@@\\1"
+  ],
+  [
+   "^Ili\\. Koja sredstva moramo upotre-\\nbljavati, da budemo udvorni\\?$",
+   "@@Koja sredstva moramo upotrebljavati, da budemo udvorni?"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Što je uljudnost, udvornost?": "Što je uljudnost, udvornost?",
+  "@@Što nas potiče, da budemo uljudni?": "Što nas potiče, da budemo uljudni?",
+  "@@Koja sredstva moramo upotrebljavati, da budemo udvorni?": "Koja sredstva moramo upotrebljavati, da budemo udvorni?",
+  "@@Čistoća": "Čistoća",
+  "@@Odijelo": "Odijelo",
+  "@@Držanje": "Držanje",
+  "@@Kako se pozdravlja": "Kako se pozdravlja",
+  "@@Posjeti": "Posjeti",
+  "@@Zabava": "Zabava",
+  "@@Kod stola": "Kod stola",
+  "@@Vladanje u crkvi": "Vladanje u crkvi",
+  "@@Vladanje u obitelji": "Vladanje u obitelji",
+  "@@Vladanje u školi": "Vladanje u školi",
+  "@@Vladanje u zajednici": "Vladanje u zajednici",
+  "@@Vladanje u igri": "Vladanje u igri",
+  "@@Vladanje na putovanju": "Vladanje na putovanju",
+  "@@Vladanje u gostima": "Vladanje u gostima",
+  "@@Pisma": "Pisma"
+ },
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])biaći(?![^\\W\\d_])",
+   "braći"
+  ],
+  [
+   "(?<![^\\W\\d_])bojađisane(?![^\\W\\d_])",
+   "bojadisane"
+  ],
+  [
+   "(?<![^\\W\\d_])dosagjiv(?![^\\W\\d_])",
+   "dosadjiv"
+  ],
+  [
+   "(?<![^\\W\\d_])jirijateljska(?![^\\W\\d_])",
+   "prijateljska"
+  ],
+  [
+   "(?<![^\\W\\d_])jookriti(?![^\\W\\d_])",
+   "pokriti"
+  ],
+  [
+   "(?<![^\\W\\d_])klekmmo(?![^\\W\\d_])",
+   "kleknimo"
+  ],
+  [
+   "(?<![^\\W\\d_])konđolenciju(?![^\\W\\d_])",
+   "kondolenciju"
+  ],
+  [
+   "(?<![^\\W\\d_])lakoumog(?![^\\W\\d_])",
+   "lakoumnog"
+  ],
+  [
+   "(?<![^\\W\\d_])lazumjeti(?![^\\W\\d_])",
+   "razumjeti"
+  ],
+  [
+   "(?<![^\\W\\d_])listovm(?![^\\W\\d_])",
+   "listovnim"
+  ],
+  [
+   "(?<![^\\W\\d_])lstovjercima(?![^\\W\\d_])",
+   "istovjercima"
+  ],
+  [
+   "(?<![^\\W\\d_])moze(?![^\\W\\d_])",
+   "može"
+  ],
+  [
+   "(?<![^\\W\\d_])najodličnijiin(?![^\\W\\d_])",
+   "najodličnijim"
+  ],
+  [
+   "(?<![^\\W\\d_])neuljuđnošću(?![^\\W\\d_])",
+   "neuljudnošću"
+  ],
+  [
+   "(?<![^\\W\\d_])neustrplivost(?![^\\W\\d_])",
+   "neustrpljivost"
+  ],
+  [
+   "(?<![^\\W\\d_])obifne(?![^\\W\\d_])",
+   "obične"
+  ],
+  [
+   "(?<![^\\W\\d_])ostalala(?![^\\W\\d_])",
+   "ostala"
+  ],
+  [
+   "(?<![^\\W\\d_])otvoraj(?![^\\W\\d_])",
+   "otvaraj"
+  ],
+  [
+   "(?<![^\\W\\d_])otvoraš(?![^\\W\\d_])",
+   "otvaraš"
+  ],
+  [
+   "(?<![^\\W\\d_])pcgrješaka(?![^\\W\\d_])",
+   "pogrješaka"
+  ],
+  [
+   "(?<![^\\W\\d_])pieko(?![^\\W\\d_])",
+   "preko"
+  ],
+  [
+   "(?<![^\\W\\d_])pietince(?![^\\W\\d_])",
+   "pretince"
+  ],
+  [
+   "(?<![^\\W\\d_])pngiblju(?![^\\W\\d_])",
+   "pogiblju"
+  ],
+  [
+   "(?<![^\\W\\d_])pogiješki(?![^\\W\\d_])",
+   "pogrješki"
+  ],
+  [
+   "(?<![^\\W\\d_])porudgljivo(?![^\\W\\d_])",
+   "porugljivo"
+  ],
+  [
+   "(?<![^\\W\\d_])poslusali(?![^\\W\\d_])",
+   "poslušali"
+  ],
+  [
+   "(?<![^\\W\\d_])prolond(?![^\\W\\d_])",
+   "profond"
+  ],
+  [
+   "(?<![^\\W\\d_])rebalo(?![^\\W\\d_])",
+   "trebalo"
+  ],
+  [
+   "(?<![^\\W\\d_])rnaloin(?![^\\W\\d_])",
+   "malom"
+  ],
+  [
+   "(?<![^\\W\\d_])roditejima(?![^\\W\\d_])",
+   "roditeljima"
+  ],
+  [
+   "(?<![^\\W\\d_])svjedožbu(?![^\\W\\d_])",
+   "svjedodžbu"
+  ],
+  [
+   "(?<![^\\W\\d_])tkole(?![^\\W\\d_])",
+   "škole"
+  ],
+  [
+   "(?<![^\\W\\d_])ucemci(?![^\\W\\d_])",
+   "učenici"
+  ],
+  [
+   "(?<![^\\W\\d_])utaknirno(?![^\\W\\d_])",
+   "utaknimo"
+  ],
+  [
+   "(?<![^\\W\\d_])vajja(?![^\\W\\d_])",
+   "valja"
+  ],
+  [
+   "(?<![^\\W\\d_])viata(?![^\\W\\d_])",
+   "vrata"
+  ],
+  [
+   "(?<![^\\W\\d_])zadodoljniji(?![^\\W\\d_])",
+   "zadovoljniji"
+  ],
+  [
+   "(?<![^\\W\\d_])zamazanirn(?![^\\W\\d_])",
+   "zamazanim"
+  ],
+  [
+   "(?<![^\\W\\d_])zaštičen(?![^\\W\\d_])",
+   "zaštićen"
+  ],
+  [
+   "(?<![^\\W\\d_])čekakaonicu(?![^\\W\\d_])",
+   "čekaonicu"
+  ],
+  [
+   "(?<![^\\W\\d_])đttžan(?![^\\W\\d_])",
+   "dužan"
+  ]
+ ],
+ "names": [
+  "abbea",
+  "aboravio",
+  "abundat",
+  "accepter",
+  "adiutorium",
+  "affectueux",
+  "affrir",
+  "agoslov",
+  "agreer",
+  "allianzi",
+  "amitie",
+  "anekdote",
+  "apparence",
+  "assez",
+  "assurance",
+  "attachement",
+  "baldakin",
+  "baronstvo",
+  "benedicere",
+  "bogoslužan",
+  "bojadisanoj",
+  "bonte",
+  "ceci",
+  "ceremonijela",
+  "charite",
+  "choc",
+  "cifrarije",
+  "civilite",
+  "cjelivanja",
+  "cmokati",
+  "coepi",
+  "condoleance",
+  "conge",
+  "consideration",
+  "cordial",
+  "coupe",
+  "couverti",
+  "decor",
+  "definuje",
+  "deklamuj",
+  "dispenze",
+  "dlani",
+  "drjemovna",
+  "drjemovno",
+  "efekat",
+  "emblem",
+  "enormement",
+  "entier",
+  "evropejske",
+  "excessivement",
+  "excusez",
+  "expression",
+  "fabuleux",
+  "faites",
+  "faitesmoi",
+  "felicitation",
+  "feriez",
+  "fille",
+  "fleur",
+  "folio",
+  "gestikulovati",
+  "glegjimo",
+  "godovnu",
+  "gogori",
+  "gogoriti",
+  "grijanicu",
+  "grofofstvo",
+  "gundranje",
+  "haute",
+  "hommage",
+  "honestatis",
+  "honneur",
+  "hrakanja",
+  "hračući",
+  "humanite",
+  "humilite",
+  "hymna",
+  "inalterable",
+  "inovjersku",
+  "ispunjajmo",
+  "istavljaju",
+  "izabranija",
+  "izbirući",
+  "izbrušuje",
+  "jaillit",
+  "jedalima",
+  "jedalo",
+  "jedalu",
+  "kaligrafički",
+  "kasljući",
+  "kazneći",
+  "kašljaj",
+  "kažipisom",
+  "klempanje",
+  "kniks",
+  "kondolencija",
+  "kondolirati",
+  "konsekventno",
+  "kotelette",
+  "kouvertama",
+  "kouverte",
+  "kovnim",
+  "krajnom",
+  "lakonički",
+  "lakrdisanje",
+  "lauretanskih",
+  "litografirane",
+  "ljupina",
+  "lumiere",
+  "madame",
+  "mademoiselle",
+  "magnifique",
+  "manent",
+  "marmorisan",
+  "matin",
+  "mačovanja",
+  "mekanički",
+  "mljeskati",
+  "modestic",
+  "monsieur",
+  "morbleu",
+  "mortais",
+  "mrzovoljasti",
+  "mrzošću",
+  "naglašivati",
+  "najivna",
+  "najnaravnije",
+  "najnutarnjije",
+  "najunutarnjije",
+  "nakazena",
+  "nakaženu",
+  "nakažuje",
+  "nalijati",
+  "naravskiji",
+  "negligeu",
+  "nepočitanje",
+  "neprisiljenije",
+  "neupotrebljen",
+  "nocet",
+  "noverit",
+  "oblatku",
+  "oblizavati",
+  "obrazbe",
+  "obuć",
+  "odličnijeg",
+  "odličnijemu",
+  "odličnijoj",
+  "offre",
+  "oktav",
+  "olakocuju",
+  "omalovažamo",
+  "opinions",
+  "oprosnih",
+  "otmen",
+  "otmeni",
+  "otmeno",
+  "otmenom",
+  "ozvanjati",
+  "parbleu",
+  "parfait",
+  "parfaite",
+  "parfum",
+  "parfume",
+  "parfumirao",
+  "patetički",
+  "penzijonatima",
+  "perijodama",
+  "pisaonika",
+  "pisaonike",
+  "pismovniku",
+  "pisom",
+  "plaisir",
+  "podsukati",
+  "pofaliti",
+  "politesse",
+  "posjetnikova",
+  "potcrtavati",
+  "potčinjenoga",
+  "počitujemo",
+  "prenapunjavanjem",
+  "prendre",
+  "preporučno",
+  "presente",
+  "prigib",
+  "prijegledno",
+  "priznavajmo",
+  "prkošljivo",
+  "proživljeli",
+  "raspoznavaju",
+  "ravissant",
+  "razito",
+  "recevez",
+  "religijoznu",
+  "residira",
+  "respect",
+  "respectueuse",
+  "respectueux",
+  "revoir",
+  "sadrugovi",
+  "sadrugovima",
+  "saputnicima",
+  "saputnike",
+  "saučenicima",
+  "saćut",
+  "saćutna",
+  "saćutnih",
+  "sačuvstvuje",
+  "servabit",
+  "servietta",
+  "servietti",
+  "serviettom",
+  "serviettu",
+  "sincere",
+  "sjenata",
+  "slovnički",
+  "snizujte",
+  "soyez",
+  "splendide",
+  "subregens",
+  "susretamo",
+  "suzrdžljivi",
+  "svjećonoše",
+  "svojevolja",
+  "tamnjana",
+  "tase",
+  "tasu",
+  "tačniji",
+  "tendresse",
+  "titulatura",
+  "titulaturu",
+  "toptajući",
+  "touriste",
+  "tracte",
+  "traged",
+  "tun",
+  "udovoljuje",
+  "ukrašuje",
+  "umještvo",
+  "umusan",
+  "umusana",
+  "umusati",
+  "upozorivati",
+  "utens",
+  "uvrućio",
+  "uzovnik",
+  "velečasnosti",
+  "vetitam",
+  "vicerektor",
+  "vinctus",
+  "visokocijenjeni",
+  "vous",
+  "zajašiti",
+  "zamjenitom",
+  "zatajali",
+  "zbližuju",
+  "zgoljna",
+  "zlorado",
+  "zvačući",
+  "čačkalom",
+  "čuvstom",
+  "šesnaestini",
+  "šljenika"
+ ]
+}

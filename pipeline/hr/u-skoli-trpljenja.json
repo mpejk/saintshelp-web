@@ -1,0 +1,239 @@
+{
+ "title": "U školi trpljenja",
+ "author": "Paul Wilhelm von Keppler",
+ "dates": "1852.–1926.",
+ "about": "Njemački katolički biskup u Rottenburgu; misli o trpljenju, bolesti, žalosti i smrti. Izostavljeni su predgovor prevoditelja i poglavlje o ratu; odlomci koji su u snimci nečitljivi zamijenjeni su s […]",
+ "translator": "Ferdo Rožić",
+ "edition": "Zagreb, Društvo sv. Jeronima, 1917.",
+ "written": "",
+ "shelf": "classics",
+ "order": 78,
+ "ia": "u_skoli_trpljenja_1917-pavao_keppler",
+ "file": 0,
+ "evidence": "U ŠKOLI TRPLJENJA. NAPISAO Dr. PAVAO KEPPLER. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. PREVEO FERDO ROŽIĆ. ZAGREB. NAKLADA DRUŠTVA SVETOJERONIMSKOGA. 1917.",
+ "rights": "Tiskano 1917.; pisac Paul Wilhelm von Keppler umro 1926.; prevoditelj Ferdo Rožić (1877.–1949.) umro 1949., prema hrvatskoj Wikipediji.",
+ "start": "^@@Velika bol$",
+ "stop": "^@@KRAJ",
+ "text": [
+  [
+   "^Velika bol\\.\\W*$",
+   "\\n\\n@@Velika bol\\n\\n"
+  ],
+  [
+   "^Bol je tere[it] čovječan\\w+\\.\\W*$",
+   "\\n\\n@@Bol je teret čovječanstva\\n\\n"
+  ],
+  [
+   "^Neznatno trpljenje i slabići u trpljenju\\.\\W*$",
+   "\\n\\n@@Neznatno trpljenje i slabići u trpljenju\\n\\n"
+  ],
+  [
+   "^Valja imati mirnu krv i čvrstu odvažnost\\.\\W*$",
+   "\\n\\n@@Valja imati mirnu krv i čvrstu odvažnost\\n\\n"
+  ],
+  [
+   "^Dobar prijatelj\\.\\W*$",
+   "\\n\\n@@Dobar prijatelj\\n\\n"
+  ],
+  [
+   "^Trpljenje kao učitelj\\.\\W*$",
+   "\\n\\n@@Trpljenje kao učitelj\\n\\n"
+  ],
+  [
+   "^Trpljenje znade dobro odgajati\\.\\W*$",
+   "\\n\\n@@Trpljenje znade dobro odgajati\\n\\n"
+  ],
+  [
+   "^Plemsivo trpljenja\\.\\W*$",
+   "\\n\\n@@Plemstvo trpljenja\\n\\n"
+  ],
+  [
+   "^Ljekovita moć prirode\\.\\W*$",
+   "\\n\\n@@Ljekovita moć prirode\\n\\n"
+  ],
+  [
+   "^Svijet i bol\\.\\W*$",
+   "\\n\\n@@Svijet i bol\\n\\n"
+  ],
+  [
+   "^Trpljenje u kršćanstvu\\.\\W*$",
+   "\\n\\n@@Trpljenje u kršćanstvu\\n\\n"
+  ],
+  [
+   "^Krist i trpljenje\\.\\W*$",
+   "\\n\\n@@Krist i trpljenje\\n\\n"
+  ],
+  [
+   "^Majka boli\\.\\W*$",
+   "\\n\\n@@Majka boli\\n\\n"
+  ],
+  [
+   "^Utjeha Svetoga Pisma\\.\\W*$",
+   "\\n\\n@@Utjeha Svetoga Pisma\\n\\n"
+  ],
+  [
+   "^[^\\n]{0,6}Moj grijeh\\.\\W*$",
+   "\\n\\n@@Moj grijeh\\n\\n"
+  ],
+  [
+   "^U bolesti\\.\\W*$",
+   "\\n\\n@@U bolesti\\n\\n"
+  ],
+  [
+   "^Duševne patnje\\.\\W*$",
+   "\\n\\n@@Duševne patnje\\n\\n"
+  ],
+  [
+   "^Raine nevolje i ratne pouke\\.\\W*$",
+   "\\n\\n@@Ratne nevolje i ratne pouke\\n\\n"
+  ],
+  [
+   "^Trpi mudro\\.\\W*$",
+   "\\n\\n@@Trpi mudro\\n\\n"
+  ],
+  [
+   "^Naši patnički drugovi s onu stranu groba,\\W*$",
+   "\\n\\n@@Naši patnički drugovi s onu stranu groba\\n\\n"
+  ],
+  [
+   "^Smrina muka\\.\\W*$",
+   "\\n\\n@@Smrtna muka\\n\\n"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Velika bol": "Velika bol",
+  "@@Bol je teret čovječanstva": "Bol je teret čovječanstva",
+  "@@Neznatno trpljenje i slabići u trpljenju": "Neznatno trpljenje i slabići u trpljenju",
+  "@@Valja imati mirnu krv i čvrstu odvažnost": "Valja imati mirnu krv i čvrstu odvažnost",
+  "@@Dobar prijatelj": "Dobar prijatelj",
+  "@@Trpljenje kao učitelj": "Trpljenje kao učitelj",
+  "@@Trpljenje znade dobro odgajati": "Trpljenje znade dobro odgajati",
+  "@@Plemstvo trpljenja": "Plemstvo trpljenja",
+  "@@Ljekovita moć prirode": "Ljekovita moć prirode",
+  "@@Svijet i bol": "Svijet i bol",
+  "@@Trpljenje u kršćanstvu": "Trpljenje u kršćanstvu",
+  "@@Krist i trpljenje": "Krist i trpljenje",
+  "@@Majka boli": "Majka boli",
+  "@@Utjeha Svetoga Pisma": "Utjeha Svetoga Pisma",
+  "@@Moj grijeh": "Moj grijeh",
+  "@@U bolesti": "U bolesti",
+  "@@Duševne patnje": "Duševne patnje",
+  "@@Trpi mudro": "Trpi mudro",
+  "@@Naši patnički drugovi s onu stranu groba": "Naši patnički drugovi s onu stranu groba",
+  "@@Smrtna muka": "Smrtna muka"
+ },
+ "skip": "^(@@)?Ratne nevolje",
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "^(?:JI iznenada|njega branili; tre|Zi iječit|194\\. Kako je o|197\\. Najnesnosniji|Čatiti usta|Ako mjesto samovolje zavlada ji|Sebičnost izazivlje nebroji j|57\\. Suze zamute|to pjesm enne|4 ostat će naoružana|Ć tištaše|299\\. Sv\\. Vinko Fererski)[\\s\\S]*$",
+   "[…]"
+  ],
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ]
+ ],
+ "words": {
+  "smalaksal": "smalaksat",
+  "stroval": "strovat"
+ },
+ "names": [
+  "bogođuhi",
+  "bolnicima",
+  "bolnika",
+  "bolniku",
+  "djakonisi",
+  "djetinjarna",
+  "dovršivati",
+  "drožđe",
+  "drožđu",
+  "gatnja",
+  "huncu",
+  "imeći",
+  "ispovijeci",
+  "kolesima",
+  "križonoše",
+  "kupeli",
+  "lakosrdnosti",
+  "ližiti",
+  "ludak",
+  "mekoputnijim",
+  "mlatilici",
+  "moriendi",
+  "nerazrešivo",
+  "nesrećniku",
+  "obaljuju",
+  "oblačuje",
+  "odmjeruje",
+  "okrjepni",
+  "osposobljuju",
+  "osvajalačkom",
+  "pedepsom",
+  "pergamski",
+  "podsjedaju",
+  "prosvježimo",
+  "prosvježiti",
+  "raspačava",
+  "samoponiženje",
+  "samoubijstvo",
+  "samoubijstvu",
+  "spoljašna",
+  "spoljašne",
+  "sudjelam",
+  "supatnjom",
+  "sutomu",
+  "svetootajstva",
+  "talasima",
+  "tješilac",
+  "tješilaca",
+  "tješiocima",
+  "tridesetosamgodišnjeg",
+  "tvorničarstvu",
+  "udostojavaš",
+  "umrću",
+  "utješava",
+  "vazdušje",
+  "vlatom",
+  "zapregoše",
+  "zimnja",
+  "zimnje",
+  "zlorado",
+  "zvečne",
+  "zvečnih",
+  "časimice"
+ ]
+}

@@ -221,6 +221,18 @@
  ],
  "fix": [
   [
+   "^£\\$©va razprava",
+   "Ova razprava"
+  ],
+  [
+   " Ktij\\. mudrosti 1\\. t5\\.",
+   " Knj. mudrosti 1, 15."
+  ],
+  [
+   "\\(juti, pa misli",
+   "ljuti, pa misli"
+  ],
+  [
    " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
    " "
   ],

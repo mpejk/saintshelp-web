@@ -1,0 +1,140 @@
+{
+ "title": "Razgovor o duši",
+ "author": "Ferdo Rožić",
+ "dates": "1877.–1949.",
+ "about": "Tajnik Društva sv. Jeronima; razgovor o ljudskoj duši, iz zbornika „Poučni razgovori“. Nekoliko rečenica o drugim narodima izostavljeno je; mjesta su označena s […].",
+ "translator": "",
+ "edition": "Zagreb, Društvo sv. Jeronima, „Poučni razgovori“ V, 1910.",
+ "written": "",
+ "shelf": "sermons",
+ "order": 73,
+ "ia": "PoucniRazgovoriV1910DrustvoSv.Jeronima",
+ "file": 0,
+ "evidence": "POUČNI RAZGOVORI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. 1910. Razgovor o duši. Potpis na kraju: Ferdo Rožić.",
+ "rights": "Tiskano 1910.; pisac Ferdo Rožić (1877.–1949.) umro 1949., prema hrvatskoj Wikipediji.",
+ "start": "^@@Razgovor",
+ "stop": "^Ferdo Rožić\\.$",
+ "text": [
+  [
+   "\\s*\\W{0,3}A što je s crncima\\?[\\s\\S]{500,4500}?rado čujem!\\W+reče Niko\\.",
+   " […]\\n\\n"
+  ],
+  [
+   "[—\\- ]*Tako je to napose kod divljih[\\s\\S]{50,400}?tjelesno\\s+zaostali\\.",
+   " […]"
+  ],
+  [
+   "^Razgovor o duši\\.$",
+   "@@Razgovor o duši"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@|^Razgovor o Bogu\\.$"
+  ]
+ ],
+ "rename": {
+  "@@Razgovor o duši": "Razgovor o duši"
+ },
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])kđko(?![^\\W\\d_])",
+   "kako"
+  ],
+  [
+   "(?<![^\\W\\d_])strnšni(?![^\\W\\d_])",
+   "strašni"
+  ],
+  [
+   "(?<![^\\W\\d_])upoznatii(?![^\\W\\d_])",
+   "upoznati i"
+  ]
+ ],
+ "names": [
+  "anastomoze",
+  "anorganička",
+  "anorganičkim",
+  "anorganičko",
+  "anorganičku",
+  "bilinsko",
+  "blagotu",
+  "djeliva",
+  "elektrokemičke",
+  "fizičnih",
+  "gnijenjem",
+  "intelektivna",
+  "kalorij",
+  "kemička",
+  "kemičke",
+  "kemički",
+  "kemičkim",
+  "kemičkoga",
+  "klične",
+  "kličnih",
+  "kunićji",
+  "mekanizma",
+  "mekaničke",
+  "mekaničkim",
+  "mekaničko",
+  "mišičje",
+  "mnogostručnost",
+  "možgjanih",
+  "najbožanstvenije",
+  "najprotivnije",
+  "nedjeliva",
+  "nerazorljivu",
+  "objekat",
+  "opetuješ",
+  "ozleda",
+  "ozledom",
+  "poistovjetovati",
+  "pojedinačko",
+  "predočba",
+  "prevlagjuje",
+  "razvitosti",
+  "sačinjati",
+  "smutitelja",
+  "tvaraši",
+  "vorticela",
+  "vorticele",
+  "vrijenjem",
+  "zavijač",
+  "zemske",
+  "zemskom",
+  "zgotavljao",
+  "čujenje"
+ ]
+}

@@ -1,0 +1,1334 @@
+{
+ "title": "Homilije za sve nedjelje",
+ "author": "Martin Štiglić",
+ "dates": "",
+ "about": "Profesor pastoralnoga bogoslovlja u Zagrebu",
+ "translator": "",
+ "edition": "Prvi svezak. Zagreb, F. Suppan (R. F. Auer), 1891.",
+ "written": "1891",
+ "shelf": "sermons",
+ "order": 54,
+ "ia": "homilije_za_sve_nedjelje_1891-martin_stiglic",
+ "file": 0,
+ "twin": "",
+ "evidence": "HOMILIJE ZA SVE NEDJELJE NAPISAO DR. MARTIN ŠTIGLIĆ, KR. SVEUČILIŠTNI PROFESOR PASTIRSKOGA BOGOSLOVJA, počastni kanonik sv. Jeronima ilirskoga u Rimu i prisjednik biskupskoga stola senjskoga i modruškoga. Odobrila preč. duhovna oblast u Zagrebu. U ZAGREBU 1891. Nakladom kr. sveuč. knjižare Franje Suppana (R. F. Auer). — Aprobacija br. 1333, 10. travnja 1891. — Predgovor pisca: rabio je djela Monteisina, Meschlera, Goffinea, Slomšeka, „a ponajviše »Katholische Homilien« od Martina Königsdorfera“.",
+ "rights": "Tiskano 1891.; pisac je bio profesor već prije 1887.; godina smrti nije nađena.",
+ "start": "^Na prvu nedjelju adventa\\.$",
+ "stop": "^KAZALO",
+ "heads": [
+  [
+   1,
+   "^Na .{0,45}(nedjelj|Bogojavljenj).{0,30}\\.$"
+  ]
+ ],
+ "titled": false,
+ "text": [
+  [
+   "(?s)(sveto držati\\.) Na nju treba\\s+se\\s+pripravljati pokorom i.{100,2600}?a na koncu daje nam vječno blaženstvo\\.",
+   "\\1 […]"
+  ],
+  [
+   "^Ha cvjetnu nedjelju\\.$",
+   "Na cvjetnu nedjelju."
+  ],
+  [
+   "^Na nedjelju medju mladom godinom i Bogo-\\n+\\s*javljenjem\\.?$",
+   "Na nedjelju medju mladom godinom i Bogojavljenjem."
+  ],
+  [
+   "^[^\\na-zA-Z]{0,6}(\\d+ )?(Homilija )?(na|ua|nn|n&) .{0,22}(nedjelj\\w*).{0,25}(adventa|Božića|B\\w{4,}javl?jenj?\\w*|Bobjavljenju|Bogojav\\.?|korizmi|uskrsu|uskrsn|[DP]uhovih)\\W{0,3}[\\dA-Za-z]{0,4}\\W{0,3}$",
+   ""
+  ],
+  [
+   "^[^\\na-zA-Z]{0,6}(\\d+ )?(Homilija )?na (nedjelju \\w{4,6}esetnicu|(gluhu|cvjetnu|bielu) nedjelju)\\W{0,3}[\\dA-Za-z]{0,4}\\W{0,3}$",
+   ""
+  ],
+  [
+   "^\\W{0,3}[\\dA-Za-z]{0,4}\\W{0,3}(H|I-I|U|TI|II)omilija\\W{0,3}[\\d]{0,4}\\W{0,3}$",
+   ""
+  ],
+  [
+   "^\\W{0,3}([\\dIl]{1,4}|[a-z]|jg5|10T)\\W{0,3}$",
+   ""
+  ],
+  [
+   "đ",
+   "d"
+  ],
+  [
+   "Đr\\.",
+   "Dr."
+  ],
+  [
+   "^.{0,14}Štiglić, ?Homilij.{0,12}$",
+   ""
+  ],
+  [
+   "^.{0,4}Homilij ?a$",
+   ""
+  ],
+  [
+   "^.{0,4}a dvadeset i drugu nedjelju po Duhovih.{0,3}£.{0,3}$",
+   ""
+  ],
+  [
+   "^na trinaestu nedjelju po Duhoviti.{0,8}$",
+   ""
+  ],
+  [
+   "[■•\\\\]",
+   ""
+  ],
+  [
+   "[‘’^~](?=\\w)",
+   ""
+  ],
+  [
+   "(?<=\\w)[\\^~]",
+   ""
+  ],
+  [
+   "» ?/(?= ?[A-Za-zčšžć])",
+   "»I"
+  ],
+  [
+   "„/(?= ?[a-zčšžć])",
+   "„I"
+  ],
+  [
+   "(?<=\\w) ?/ ?«",
+   "!«"
+  ],
+  [
+   "»I(?=[a-zčšž])",
+   "»I "
+  ],
+  [
+   "„I(?=[a-zčšž]{3})",
+   "„I "
+  ],
+  [
+   "o p r e di el ii a je",
+   "opredielila je"
+  ],
+  [
+   "pomr-\\s*\\n+\\s*č aj u",
+   "pomrčaju"
+  ],
+  [
+   "A ne d °g ad Ja li se",
+   "A ne dogadja li se"
+  ],
+  [
+   "2 > 9 -\\) i nu on J e čudom",
+   "2, 9.) i nu on je čudom"
+  ],
+  [
+   "n J£go\\\\?a upliva",
+   "njegova upliva"
+  ],
+  [
+   "U/ djetinjstvu",
+   "u djetinjstvu"
+  ],
+  [
+   "na oci & e\\s",
+   "na oči "
+  ],
+  [
+   "na Bo & a\\s",
+   "na Boga "
+  ],
+  [
+   "učit će va&-\\s",
+   "učit će vas svu "
+  ],
+  [
+   "u smago & >-\\s",
+   "u smagogi, "
+  ],
+  [
+   "»7/ 7 ječne",
+   "»u vječne"
+  ],
+  [
+   "b'o je zakon",
+   "bio je zakon"
+  ],
+  [
+   "Bogojavljenj u\\.$",
+   "Bogojavljenju."
+  ],
+  [
+   "po ogojavljenj",
+   "po Bogojavljenj"
+  ],
+  [
+   "po uskrsn\\b",
+   "po uskrsu"
+  ],
+  [
+   "Dah istine",
+   "Duh istine"
+  ],
+  [
+   "P ra & j e °d postanka",
+   "Vrag je od postanka"
+  ],
+  [
+   "diz>iše se",
+   "diviše se"
+  ],
+  [
+   "‘ l Sto dinara",
+   "“ Sto dinara"
+  ],
+  [
+   "slab \\*",
+   "slaba"
+  ],
+  [
+   "čini fako[ćc]‘?",
+   "čini tako!«"
+  ],
+  [
+   "carinik\\.€",
+   "carinik.«"
+  ],
+  [
+   "svjetlaš ?‘",
+   "svjetlosti!«"
+  ],
+  [
+   "se°sami",
+   "se sami"
+  ],
+  [
+   "(?<=\\w)['’](?=(nitko|ponovno|tebi|reče|Isus|carinik|si|su)\\b)",
+   " "
+  ],
+  [
+   "(?<![\\w])[_*>](?=\\w)",
+   ""
+  ],
+  [
+   "(?<= )[<£^»](?= [a-zčšž])",
+   ""
+  ],
+  [
+   "m J en j a či",
+   "mjenjači"
+  ],
+  [
+   " u j\\s*\\n+\\s*sku pomoć",
+   " u ljudsku pomoć"
+  ],
+  [
+   "^\\W{0,3}11 a \\w+ nedjelju po Duhovih ?\\w{0,3}$",
+   ""
+  ],
+  [
+   "^\\d+ Homilij ?a\\s+na četvrtu nedjelju po Bogojavijenju \\d+ *$",
+   ""
+  ],
+  [
+   "(?<= )[;:.\\-](?=[a-zčšž]{3})",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "(?<!\\w)semisli(?!\\w)",
+   "se misli"
+  ],
+  [
+   "(?<!\\w)dugoih(?!\\w)",
+   "dugo ih"
+  ],
+  [
+   "(?<!\\w)jezapovjedio(?!\\w)",
+   "je zapovjedio"
+  ],
+  [
+   "(?<!\\w)nijetražio(?!\\w)",
+   "nije tražio"
+  ],
+  [
+   "(?<!\\w)svećenikei(?!\\w)",
+   "svećenike i"
+  ],
+  [
+   "(?<!\\w)iskrenoih(?!\\w)",
+   "iskreno ih"
+  ],
+  [
+   "(?<!\\w)setako(?!\\w)",
+   "se tako"
+  ],
+  [
+   "(?<!\\w)nebeskokao(?!\\w)",
+   "nebesko kao"
+  ],
+  [
+   "(?<!\\w)takogovorim(?!\\w)",
+   "tako govorim"
+  ],
+  [
+   "(?<!\\w)jedanaesteure(?!\\w)",
+   "jedanaeste ure"
+  ],
+  [
+   "(?<!\\w)služeu(?!\\w)",
+   "služe u"
+  ],
+  [
+   "(?<!\\w)kaotrnje(?!\\w)",
+   "kao trnje"
+  ],
+  [
+   "(?<!\\w)tomilost(?!\\w)",
+   "to milost"
+  ],
+  [
+   "(?<!\\w)lakšedade(?!\\w)",
+   "lakše dade"
+  ],
+  [
+   "(?<!\\w)poštoga(?!\\w)",
+   "pošto ga"
+  ],
+  [
+   "(?<!\\w)seovih(?!\\w)",
+   "se ovih"
+  ],
+  [
+   "(?<!\\w)nijebilo(?!\\w)",
+   "nije bilo"
+  ],
+  [
+   "(?<!\\w)sepoglavito(?!\\w)",
+   "se poglavito"
+  ],
+  [
+   "(?<!\\w)ćemokupiti(?!\\w)",
+   "ćemo kupiti"
+  ],
+  [
+   "(?<!\\w)takomalo(?!\\w)",
+   "tako malo"
+  ],
+  [
+   "(?<!\\w)prekoonih(?!\\w)",
+   "preko onih"
+  ],
+  [
+   "(?<!\\w)svakamodoprieti(?!\\w)",
+   "svakamo doprieti"
+  ],
+  [
+   "(?<!\\w)takodugo(?!\\w)",
+   "tako dugo"
+  ],
+  [
+   "(?<!\\w)seujedno(?!\\w)",
+   "se ujedno"
+  ],
+  [
+   "(?<!\\w)jeznao(?!\\w)",
+   "je znao"
+  ],
+  [
+   "(?<!\\w)vječnoblaženstvo(?!\\w)",
+   "vječno blaženstvo"
+  ],
+  [
+   "(?<!\\w)dobrosvojih(?!\\w)",
+   "dobro svojih"
+  ],
+  [
+   "(?<!\\w)držimonjegove(?!\\w)",
+   "držimo njegove"
+  ],
+  [
+   "(?<!\\w)akozapoviesti(?!\\w)",
+   "ako zapoviesti"
+  ],
+  [
+   "(?<!\\w)čujemonjegov(?!\\w)",
+   "čujemo njegov"
+  ],
+  [
+   "(?<!\\w)osobitoveliki(?!\\w)",
+   "osobito veliki"
+  ],
+  [
+   "(?<!\\w)semolimo(?!\\w)",
+   "se molimo"
+  ],
+  [
+   "(?<!\\w)dodjesviet(?!\\w)",
+   "dodje sviet"
+  ],
+  [
+   "(?<!\\w)jemnogim(?!\\w)",
+   "je mnogim"
+  ],
+  [
+   "(?<!\\w)samorieč(?!\\w)",
+   "samo rieč"
+  ],
+  [
+   "(?<!\\w)smosinovi(?!\\w)",
+   "smo sinovi"
+  ],
+  [
+   "(?<!\\w)kamenuzato(?!\\w)",
+   "kamenu zato"
+  ],
+  [
+   "(?<!\\w)onimženam(?!\\w)",
+   "onim ženam"
+  ],
+  [
+   "(?<!\\w)menigrešniku(?!\\w)",
+   "meni grešniku"
+  ],
+  [
+   "(?<!\\w)budetrebalo(?!\\w)",
+   "bude trebalo"
+  ],
+  [
+   "(?<!\\w)dodjezahvaliti(?!\\w)",
+   "dodje zahvaliti"
+  ],
+  [
+   "(?<!\\w)životpretežniji(?!\\w)",
+   "život pretežniji"
+  ],
+  [
+   "(?<!\\w)evangjeljedogodi(?!\\w)",
+   "evangjelje dogodi"
+  ],
+  [
+   "(?<!\\w)bijahujamačno(?!\\w)",
+   "bijahu jamačno"
+  ],
+  [
+   "(?<!\\w)sebrinuo(?!\\w)",
+   "se brinuo"
+  ],
+  [
+   "(?<!\\w)zaoprimjer(?!\\w)",
+   "zao primjer"
+  ],
+  [
+   "(?<!\\w)inajveće(?!\\w)",
+   "i najveće"
+  ],
+  [
+   "(?<!\\w)svojemusve(?!\\w)",
+   "svojemu sve"
+  ],
+  [
+   "(?<!\\w)negosunce(?!\\w)",
+   "nego sunce"
+  ],
+  [
+   "(?<!\\w)vjerujetesvakomu(?!\\w)",
+   "vjerujete svakomu"
+  ],
+  [
+   "(?<!\\w)pakaona(?!\\w)",
+   "pakao na"
+  ],
+  [
+   "(?<!\\w)mogloprebrojiti(?!\\w)",
+   "moglo prebrojiti"
+  ],
+  [
+   "(?<!\\w)nekamobitnim(?!\\w)",
+   "nekamo bitnim"
+  ],
+  [
+   "(?<!\\w)domognetevječnih(?!\\w)",
+   "domognete vječnih"
+  ],
+  [
+   "(?<!\\w)vražjojmoći(?!\\w)",
+   "vražjoj moći"
+  ],
+  [
+   "(?<!\\w)budeposrednikom(?!\\w)",
+   "bude posrednikom"
+  ],
+  [
+   "(?<!\\w)osvetise(?!\\w)",
+   "osveti se"
+  ],
+  [
+   "(?<!\\w)dadodjuna(?!\\w)",
+   "da dodju na"
+  ],
+  [
+   "(?<!\\w)načiniševieće(?!\\w)",
+   "načiniše vieće"
+  ],
+  [
+   "(?<!\\w)tolikohvastahu(?!\\w)",
+   "toliko hvastahu"
+  ],
+  [
+   "(?<!\\w)sepribližuje(?!\\w)",
+   "se približuje"
+  ],
+  [
+   "(?<!\\w)seuzporedi(?!\\w)",
+   "se uzporedi"
+  ],
+  [
+   "(?<!\\w)priličnovisoko(?!\\w)",
+   "prilično visoko"
+  ],
+  [
+   "(?<!\\w)milosrdjujavlja(?!\\w)",
+   "milosrdju javlja"
+  ],
+  [
+   "(?<!\\w)sepokloniš(?!\\w)",
+   "se pokloniš"
+  ],
+  [
+   "(?<!\\w)odmetniketajen(?!\\w)",
+   "odmetnike tajen"
+  ],
+  [
+   "(?<!\\w)rrhko(?!\\w)",
+   "mehko"
+  ],
+  [
+   "(?<!\\w)mučemctvo(?!\\w)",
+   "mučeničtvo"
+  ],
+  [
+   "(?<!\\w)vičnćegci(?!\\w)",
+   "vičućega"
+  ],
+  [
+   "(?<!\\w)Jerusasalemskom(?!\\w)",
+   "Jerusalemskom"
+  ],
+  [
+   "(?<!\\w)Jerusasalemu(?!\\w)",
+   "Jerusalemu"
+  ],
+  [
+   "(?<!\\w)cmgjel(?!\\w)",
+   "angjel"
+  ],
+  [
+   "(?<!\\w)kiajeve(?!\\w)",
+   "krajeve"
+  ],
+  [
+   "(?<!\\w)rnučiše(?!\\w)",
+   "mučiše"
+  ],
+  [
+   "(?<!\\w)rnučit(?!\\w)",
+   "mučit"
+  ],
+  [
+   "(?<!\\w)pnestol(?!\\w)",
+   "priestol"
+  ],
+  [
+   "(?<!\\w)pngrlise(?!\\w)",
+   "prigrliše"
+  ],
+  [
+   "(?<!\\w)pnnesi(?!\\w)",
+   "prinesi"
+  ],
+  [
+   "(?<!\\w)pnpravnošću(?!\\w)",
+   "pripravnošću"
+  ],
+  [
+   "(?<!\\w)strpllivo(?!\\w)",
+   "strpljivo"
+  ],
+  [
+   "(?<!\\w)gubciv(?!\\w)",
+   "gubav"
+  ],
+  [
+   "(?<!\\w)tiaži(?!\\w)",
+   "traži"
+  ],
+  [
+   "(?<!\\w)silazeci(?!\\w)",
+   "silazeći"
+  ],
+  [
+   "(?<!\\w)uvidjese(?!\\w)",
+   "uvidješe"
+  ],
+  [
+   "(?<!\\w)dvib(?!\\w)",
+   "dvih"
+  ],
+  [
+   "(?<!\\w)dvojern(?!\\w)",
+   "dvojem"
+  ],
+  [
+   "(?<!\\w)bljižnjega(?!\\w)",
+   "bližnjega"
+  ],
+  [
+   "(?<!\\w)ncikupiše(?!\\w)",
+   "nakupiše"
+  ],
+  [
+   "(?<!\\w)rcidjct(?!\\w)",
+   "radjat"
+  ],
+  [
+   "(?<!\\w)prijateljimai(?!\\w)",
+   "prijateljima i"
+  ],
+  [
+   "(?<!\\w)njemr(?!\\w)",
+   "njemu"
+  ],
+  [
+   "(?<!\\w)njimil(?!\\w)",
+   "njimi"
+  ],
+  [
+   "(?<!\\w)stićiL(?!\\w)",
+   "stići"
+  ],
+  [
+   "(?<!\\w)predt(?!\\w)",
+   "pred"
+  ],
+  [
+   "(?<!\\w)napash(?!\\w)",
+   "napasti"
+  ],
+  [
+   "(?<!\\w)gluhoniernoga(?!\\w)",
+   "gluhoniemoga"
+  ],
+  [
+   "(?<!\\w)sreioše(?!\\w)",
+   "sretoše"
+  ],
+  [
+   "(?<!\\w)posluhnušei(?!\\w)",
+   "posluhnuše i"
+  ],
+  [
+   "(?<!\\w)žek(?!\\w)",
+   "žeki"
+  ],
+  [
+   "(?<!\\w)znaraenuje(?!\\w)",
+   "znamenuje"
+  ],
+  [
+   "(?<!\\w)ahvalni(?!\\w)",
+   "zahvalni"
+  ],
+  [
+   "(?<!\\w)dieleci(?!\\w)",
+   "dieleći"
+  ],
+  [
+   "(?<!\\w)liekau(?!\\w)",
+   "liekar"
+  ],
+  [
+   "(?<!\\w)jednonvšljenikom(?!\\w)",
+   "jednomišljenikom"
+  ],
+  [
+   "(?<!\\w)mojemtc(?!\\w)",
+   "mojemu"
+  ],
+  [
+   "(?<!\\w)mitvaca(?!\\w)",
+   "mrtvaca"
+  ],
+  [
+   "(?<!\\w)moljciše(?!\\w)",
+   "moljaše"
+  ],
+  [
+   "(?<!\\w)posrSmljeni(?!\\w)",
+   "posramljeni"
+  ],
+  [
+   "(?<!\\w)nerpirno(?!\\w)",
+   "nemirno"
+  ],
+  [
+   "(?<!\\w)drkćući(?!\\w)",
+   "dršćući"
+  ],
+  [
+   "(?<!\\w)krscankom(?!\\w)",
+   "kršćankom"
+  ],
+  [
+   "(?<!\\w)bdjka(?!\\w)",
+   "bajka"
+  ],
+  [
+   "(?<!\\w)krscanom(?!\\w)",
+   "kršćanom"
+  ],
+  [
+   "(?<!\\w)đobročinstvi(?!\\w)",
+   "dobročinstvi"
+  ],
+  [
+   "(?<!\\w)povjestmčar(?!\\w)",
+   "povjestničar"
+  ],
+  [
+   "(?<!\\w)iigledat(?!\\w)",
+   "ugledat"
+  ],
+  [
+   "(?<!\\w)huliteljerrL(?!\\w)",
+   "huliteljem"
+  ],
+  [
+   "(?<!\\w)učinišfe(?!\\w)",
+   "učiniste"
+  ],
+  [
+   "(?<!\\w)prostneše(?!\\w)",
+   "prostrieše"
+  ],
+  [
+   "(?<!\\w)poriizuje(?!\\w)",
+   "ponizuje"
+  ],
+  [
+   "(?<!\\w)orieha(?!\\w)",
+   "grieha"
+  ],
+  [
+   "(?<!\\w)ozđravljenoga(?!\\w)",
+   "ozdravljenoga"
+  ],
+  [
+   "(?<!\\w)izcjeljulje(?!\\w)",
+   "izcjeljuje"
+  ],
+  [
+   "(?<!\\w)ražurnievati(?!\\w)",
+   "razumievati"
+  ],
+  [
+   "(?<!\\w)naiavi(?!\\w)",
+   "najavi"
+  ],
+  [
+   "(?<!\\w)ranou(?!\\w)",
+   "ranom"
+  ],
+  [
+   "(?<!\\w)stlgnut(?!\\w)",
+   "stignut"
+  ],
+  [
+   "(?<!\\w)slieclili(?!\\w)",
+   "sliedili"
+  ],
+  [
+   "(?<!\\w)opiostih(?!\\w)",
+   "oprostih"
+  ],
+  [
+   "(?<!\\w)pogazij(?!\\w)",
+   "pogazi"
+  ],
+  [
+   "(?<!\\w)sedamđesetnicu(?!\\w)",
+   "sedamdesetnicu"
+  ],
+  [
+   "(?<!\\w)seđamđesetnicu(?!\\w)",
+   "sedamdesetnicu"
+  ],
+  [
+   "(?<!\\w)šestđesetnicu(?!\\w)",
+   "šestdesetnicu"
+  ],
+  [
+   "(?<!\\w)prejubočince(?!\\w)",
+   "preljubočince"
+  ],
+  [
+   "(?<!\\w)obrdržavahu(?!\\w)",
+   "obdržavahu"
+  ],
+  [
+   "(?<!\\w)otvorenai(?!\\w)",
+   "otvorena i"
+  ],
+  [
+   "(?<!\\w)rekošer(?!\\w)",
+   "rekoše"
+  ],
+  [
+   "(?<!\\w)istiim(?!\\w)",
+   "istim"
+  ],
+  [
+   "(?<!\\w)vidjevšii(?!\\w)",
+   "vidjevši i"
+  ],
+  [
+   "(?<!\\w)takoiz(?!\\w)",
+   "tako iz"
+  ],
+  [
+   "(?<!\\w)oprostnoga(?!\\w)",
+   "oprosnoga"
+  ],
+  [
+   "(?<!\\w)propoviedase(?!\\w)",
+   "propoviedaše"
+  ],
+  [
+   "(?<!\\w)najrađje(?!\\w)",
+   "najradje"
+  ],
+  [
+   "(?<!\\w)propoviedajuči(?!\\w)",
+   "propoviedajući"
+  ],
+  [
+   "(?<!\\w)propovieđaše(?!\\w)",
+   "propoviedaše"
+  ],
+  [
+   "(?<!\\w)odšudiše(?!\\w)",
+   "odsudiše"
+  ],
+  [
+   "(?<!\\w)napređka(?!\\w)",
+   "napredka"
+  ],
+  [
+   "(?<!\\w)saštadoše(?!\\w)",
+   "sastadoše"
+  ],
+  [
+   "(?<!\\w)znadijaliu(?!\\w)",
+   "znadijahu"
+  ],
+  [
+   "(?<!\\w)noč(?!\\w)",
+   "noć"
+  ],
+  [
+   "(?<!\\w)rađiše(?!\\w)",
+   "radiše"
+  ],
+  [
+   "(?<!\\w)đjavo(?!\\w)",
+   "djavo"
+  ],
+  [
+   "(?<!\\w)usrieđ(?!\\w)",
+   "usried"
+  ],
+  [
+   "(?<!\\w)hije(?!\\w)",
+   "bije"
+  ],
+  [
+   "(?<!\\w)slieđili(?!\\w)",
+   "sliedili"
+  ],
+  [
+   "(?<!\\w)drvetd(?!\\w)",
+   "drveta"
+  ],
+  [
+   "(?<!\\w)znađijahu(?!\\w)",
+   "znadijahu"
+  ],
+  [
+   "(?<!\\w)slieđimo(?!\\w)",
+   "sliedimo"
+  ],
+  [
+   "(?<!\\w)ođlazka(?!\\w)",
+   "odlazka"
+  ],
+  [
+   "(?<!\\w)đodjoh(?!\\w)",
+   "dodjoh"
+  ],
+  [
+   "(?<!\\w)osuđjivati(?!\\w)",
+   "osudjivati"
+  ],
+  [
+   "(?<!\\w)nadjoli(?!\\w)",
+   "nadjoh"
+  ],
+  [
+   "(?<!\\w)premd(?!\\w)",
+   "prema"
+  ],
+  [
+   "(?<!\\w)krađje(?!\\w)",
+   "kradje"
+  ],
+  [
+   "(?<!\\w)uđjoše(?!\\w)",
+   "udjoše"
+  ],
+  [
+   "(?<!\\w)đrzovitost(?!\\w)",
+   "drzovitost"
+  ],
+  [
+   "(?<!\\w)pijunuvši(?!\\w)",
+   "pljunuvši"
+  ],
+  [
+   "(?<!\\w)đjavola(?!\\w)",
+   "djavola"
+  ],
+  [
+   "(?<!\\w)šteđiti(?!\\w)",
+   "štediti"
+  ],
+  [
+   "(?<!\\w)imađijaše(?!\\w)",
+   "imadijaše"
+  ],
+  [
+   "(?<!\\w)đolazkom(?!\\w)",
+   "dolazkom"
+  ],
+  [
+   "(?<!\\w)pođpune(?!\\w)",
+   "podpune"
+  ],
+  [
+   "(?<!\\w)rieei(?!\\w)",
+   "rieči"
+  ],
+  [
+   "(^|(?<=[\\s„»]))i\\. (?=[A-ZČŠŽ][a-zčšž]+ (veli|zapita|dade|se|je|bi|kaza))",
+   "1. "
+  ],
+  [
+   "mučit će sć na vieke",
+   "mučit će se na vieke"
+  ],
+  [
+   "(?<!\\w)mn'ogi(?!\\w)",
+   "mnogi"
+  ],
+  [
+   "(?<!\\w)kasn'je(?!\\w)",
+   "kasnije"
+  ],
+  [
+   "(?<!\\w)posredn'k(?!\\w)",
+   "posrednik"
+  ],
+  [
+   "(?<!\\w)bolestn'ici(?!\\w)",
+   "bolestnici"
+  ],
+  [
+   "(?<!\\w)knj'ževnici(?!\\w)",
+   "književnici"
+  ],
+  [
+   "(?<!\\w)oč'tuje(?!\\w)",
+   "očituje"
+  ],
+  [
+   "(?<!\\w)posluž't(?!\\w)",
+   "poslužit"
+  ],
+  [
+   "(?<!\\w)m'adić(?!\\w)",
+   "mladić"
+  ],
+  [
+   "(?<!\\w)takoT(?!\\w)",
+   "tako"
+  ],
+  [
+   "(?<!\\w)kršcavam(?!\\w)",
+   "kršćavam"
+  ],
+  [
+   "(?<!\\w)razmamatranja(?!\\w)",
+   "razmatranja"
+  ],
+  [
+   "(?<!\\w)prolazljma(?!\\w)",
+   "prolazima"
+  ],
+  [
+   "(?<!\\w)poslubnuti(?!\\w)",
+   "posluhnuti"
+  ],
+  [
+   "(?<!\\w)jenesigurno(?!\\w)",
+   "je nesigurno"
+  ],
+  [
+   "(?<!\\w)učimljude(?!\\w)",
+   "učim ljude"
+  ],
+  [
+   "(?<!\\w)kaoda(?!\\w)",
+   "kao da"
+  ],
+  [
+   "(?<!\\w)usj(?!\\w)",
+   "usta"
+  ],
+  [
+   "(?<!\\w)posjedovaojoš(?!\\w)",
+   "posjedovao još"
+  ],
+  [
+   "(?<!\\w)čujUj(?!\\w)",
+   "čuju"
+  ],
+  [
+   "(?<!\\w)vblaženi(?!\\w)",
+   "blaženi"
+  ],
+  [
+   "(?<!\\w)suzbo(?!\\w)",
+   "suzbio"
+  ],
+  [
+   ",,(?= |$)",
+   ","
+  ]
+ ],
+ "names": [
+  "bezbožtvu",
+  "biljezih",
+  "bičovat",
+  "bježte",
+  "bludovanju",
+  "bogatsvu",
+  "bogohulac",
+  "bogohulca",
+  "bogohulce",
+  "bogohulci",
+  "bogohulče",
+  "bolestnicih",
+  "bolestnikovi",
+  "bolestnikovo",
+  "bolestnog",
+  "brežuljcih",
+  "cjenost",
+  "dignuv",
+  "djavolskih",
+  "djevojačtva",
+  "djevojačtvo",
+  "dojećim",
+  "dojilicam",
+  "drugovanja",
+  "drugčijim",
+  "dvanaestgodišnja",
+  "dvanaestgodišnje",
+  "dvanaestgodišnjeg",
+  "dvanaestgodišnjega",
+  "dvanaestgodišnji",
+  "dvanaestgodišnju",
+  "dvoranstvo",
+  "farisejevom",
+  "farisejskim",
+  "farisejskog",
+  "farisejskomu",
+  "farisejsku",
+  "gizdosti",
+  "gorušičin",
+  "gospodaricami",
+  "gutom",
+  "hljebaca",
+  "hoćahu",
+  "hromac",
+  "idjet",
+  "izabiraju",
+  "izcjeljivanjem",
+  "izcjeljivao",
+  "izcjeljivati",
+  "izcjeljujući",
+  "izružiše",
+  "izsmjehivaju",
+  "izvjedljivosti",
+  "izvrstnijih",
+  "jadljivi",
+  "jagnjetova",
+  "jačit",
+  "katoličtva",
+  "krepostni",
+  "krepostniji",
+  "krepostnijih",
+  "krepostnika",
+  "krepostnim",
+  "krepostnog",
+  "krmilari",
+  "krmilom",
+  "kršćavam",
+  "kršćavanjem",
+  "kršćavaš",
+  "lavnom",
+  "licemerje",
+  "licemjerce",
+  "liljane",
+  "lukavosću",
+  "magnetisma",
+  "mamona",
+  "mesijstvo",
+  "mesijstvu",
+  "milijon",
+  "mnogocjen",
+  "moradijahu",
+  "mrmljete",
+  "mrženi",
+  "naduvao",
+  "nahranjuju",
+  "najglavnijim",
+  "najima",
+  "najradostnijega",
+  "najradostnijem",
+  "najtajinstveniji",
+  "namjestnicih",
+  "navieštena",
+  "nazovi",
+  "nazovimudraci",
+  "našnje",
+  "nehajnicih",
+  "neodvlačno",
+  "nepogrešljiv",
+  "nepravednici",
+  "nepravednikom",
+  "neuprošen",
+  "nećutljive",
+  "nećutljivih",
+  "nećutljivimi",
+  "nuzgredne",
+  "obezčašćenjem",
+  "obezčašćivati",
+  "obhadjaju",
+  "obiteljih",
+  "obkoljivao",
+  "oblačivanju",
+  "obsjednut",
+  "odazivlju",
+  "odkrivajući",
+  "odlažase",
+  "odmetničtva",
+  "odrešuju",
+  "oduravate",
+  "ogorčaje",
+  "ogrešiti",
+  "ogrešivali",
+  "ogrešuje",
+  "opneti",
+  "oprosnoga",
+  "osvetljivče",
+  "otcevom",
+  "otvrdjuje",
+  "ovakomu",
+  "pakostni",
+  "pakostnih",
+  "pakostnim",
+  "petdesetnica",
+  "petdesetnicu",
+  "platnika",
+  "podsmieva",
+  "podsmievahu",
+  "podsmievali",
+  "podsmievati",
+  "pogazi",
+  "pogrdjenu",
+  "pogrdjujući",
+  "pogreši",
+  "pohadjanje",
+  "pojimlju",
+  "pomnoža",
+  "pomnožan",
+  "pomnožanih",
+  "pomnožanjem",
+  "pomnožanju",
+  "pomrčat",
+  "ponirčati",
+  "poravnimo",
+  "posudjivanju",
+  "posvemašna",
+  "povedavši",
+  "poviest",
+  "povjestničar",
+  "povjestničari",
+  "počimali",
+  "počituju",
+  "preljubežljivom",
+  "preljubočinac",
+  "preljubočince",
+  "preziraku",
+  "priključna",
+  "pripisavahu",
+  "prisluhnete",
+  "pričešćala",
+  "pričešćamo",
+  "probodka",
+  "prodavajte",
+  "prodavate",
+  "propoviedmi",
+  "prosipavali",
+  "prosipavao",
+  "prosna",
+  "prosudjivati",
+  "protivnje",
+  "proždri",
+  "razbješnjeti",
+  "razbojničtva",
+  "razcviljene",
+  "razcviljenu",
+  "razdriešeno",
+  "razglašivahu",
+  "razkalašenici",
+  "razkolničtva",
+  "razkošam",
+  "razmatranja",
+  "razorujete",
+  "razsipavaju",
+  "razsipavate",
+  "raztreseniji",
+  "rešenje",
+  "rešili",
+  "sagori",
+  "sakrito",
+  "samosvojom",
+  "saobćivaše",
+  "sastrag",
+  "sedamdesetnica",
+  "sedamdesetnicu",
+  "sinagozi",
+  "sjevernica",
+  "slastmi",
+  "slaša",
+  "smago",
+  "smeno",
+  "spiritisma",
+  "spočituju",
+  "spočitujući",
+  "sprovedavši",
+  "stjecalište",
+  "stotruko",
+  "strah",
+  "svakidanjom",
+  "svesrdnije",
+  "sveznanstvo",
+  "sveznanstvu",
+  "trenuće",
+  "turkali",
+  "uapsiti",
+  "ugrižljiva",
+  "uljezavši",
+  "uporavljam",
+  "uprav",
+  "upraviteljstvu",
+  "uskrnuo",
+  "uslišene",
+  "uslišenja",
+  "utaložuje",
+  "uvehnulo",
+  "uvidjao",
+  "uzašav",
+  "uzdišućim",
+  "uzhitio",
+  "uzhićena",
+  "uzovnici",
+  "uzovnicih",
+  "uzovnikom",
+  "uzporedjivati",
+  "užio",
+  "vadbi",
+  "valovja",
+  "valovje",
+  "viestnike",
+  "vjeroviestnike",
+  "vlastničtvo",
+  "vrabci",
+  "vrstnim",
+  "vrstnoća",
+  "zakonoznanac",
+  "zakonoznanca",
+  "zakonoznancem",
+  "zakonoznancu",
+  "zapečaćuju",
+  "zapoviestih",
+  "zapoviestmi",
+  "zarašćena",
+  "zarašćeno",
+  "zavriedila",
+  "zdvoj",
+  "zdvojenje",
+  "zlosjeme",
+  "častnijega",
+  "čijije",
+  "šestdesetnica",
+  "šestdesetnicu",
+  "žalostnice",
+  "žalostnimi",
+  "župljanom",
+  "pomrčaju",
+  "mehko",
+  "šilja",
+  "šiljem",
+  "šćaše",
+  "vratam",
+  "čudesam",
+  "rdjavije",
+  "veslari",
+  "ostrove",
+  "stradajućem",
+  "tužiše",
+  "oprostni",
+  "šiljući",
+  "razžalošćene",
+  "izgrada",
+  "gneha",
+  "vršiše",
+  "prezirajte",
+  "objedjuju",
+  "razmamatranja",
+  "kolko",
+  "podvrženu",
+  "prosni",
+  "nasladjivala",
+  "tužiše",
+  "ovcam",
+  "trudba",
+  "obradivanje",
+  "sadaj",
+  "paradizu",
+  "preopunu"
+ ]
+}

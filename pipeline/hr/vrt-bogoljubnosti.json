@@ -1,0 +1,1937 @@
+{
+ "title": "Vrt bogoljubnosti. Molitvenik za svakoga",
+ "author": "Stijepo Skurla i Vice Palunko",
+ "dates": "",
+ "about": "Kanonici dubrovački; molitvenik je započeo Stijepo Skurla (umro prije 1890.), a dovršio ga Vice Palunko (1842–1921), poslije biskup",
+ "translator": "",
+ "edition": "Dubrovnik, naklada knjižare Drag. Pretnera, 1890. Bez dvostupačnih latinskih tekstova, litanija, pjesama i crkvenih obreda; ispušteno je označeno s […]. Izvornik ima dubrovački govor (prišo, dostojo, svijeh)",
+ "written": 1890,
+ "shelf": "classics",
+ "order": 54,
+ "ia": "vrt_bogoljubnosti_molitvenik_1890-stijepo_skurla",
+ "file": 0,
+ "twin": "",
+ "evidence": "VRT BOGOLJUBNOSTI. Molitvenik za svakoga, priredili kanonici STIJEPO SKURLA i VICE PALUNKO. U Dubrovniku, Naklada knjižare Drag. Pretnera, 1890. Predgovor potpisan: P. V. Palunko.",
+ "rights": "Tiskano 1890. Skurla je po predgovoru (1890.) već pokojan; Vice Palunko umro je 1. travnja 1921. (catholic-hierarchy.org).",
+ "start": "^•",
+ "stop": "^§STOP§$",
+ "cuts": [
+  [
+   "^§A0§$",
+   "^•"
+  ],
+  [
+   "^§A1§$",
+   "^•"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•{1} "
+  ],
+  [
+   2,
+   "^•{2} "
+  ]
+ ],
+ "titled": false,
+ "text": [
+  [
+   "^(509)$",
+   "\n§STOP§\n\n\\1"
+  ],
+  [
+   "^Molitva nad umirućim\\.$",
+   "\n•• Molitva nad umirućim\n\n"
+  ],
+  [
+   "^\\(Za tim se klečeći mole litanije:\\)$",
+   "\n•• Litanije za umirućega\n\n"
+  ],
+  [
+   "^Glava VII\nPreporučivanje duše\\.$",
+   "\n• Preporučivanje duše\n\n"
+  ],
+  [
+   "^8\\. Uzdasi za pokrijepljenje nemoć\\-\nnika\\.$",
+   "\n•• Uzdasi za pokrjepljenje nemoćnika\n\n"
+  ],
+  [
+   "^7, Uzd:si Odvjetnicima\\.$",
+   "\n•• Uzdasi odvjetnicima\n\n"
+  ],
+  [
+   "^6\\. Uzdasi Djevici Mariji\\.$",
+   "\n•• Uzdasi Djevici Mariji\n\n"
+  ],
+  [
+   "^5\\. Uzdasi propetome Spasitelju\\.$",
+   "\n•• Uzdasi propetome Spasitelju\n\n"
+  ],
+  [
+   "^4\\. Djelo ugagjanja volji Božijoj\\.$",
+   "\n•• Djelo ugagjanja volji Božijoj\n\n"
+  ],
+  [
+   "^3\\. Djelo ljubavi\\.$",
+   "\n•• Djelo ljubavi\n\n"
+  ],
+  [
+   "^2\\. Djelo ufanja\\.$",
+   "\n•• Djelo ufanja\n\n"
+  ],
+  [
+   "^Glava VI\\.\nPokrijepljenja bolesnika\\.\ni\\. Djelo vjere\\.$",
+   "\n• Pokrijepljenje bolesnika. Djelo vjere\n\n"
+  ],
+  [
+   "^DODATAK$",
+   "\n• Dodatak o sakramentima\n\n"
+  ],
+  [
+   "^Molitva za dobru smrt\\.$",
+   "\n•• Molitva za dobru smrt\n\n"
+  ],
+  [
+   "^Razmišljanja sedam bolesti i radosti\n\n\nSv\\. Jozefa\\.$",
+   "\n•• Razmišljanja sedam bolesti i radosti sv. Jozefa\n\n"
+  ],
+  [
+   "^Stabat Mater\\.$",
+   "\n•• Stabat Mater\n\n"
+  ],
+  [
+   "^Litanije\nMajke bolesne\\.$",
+   "\n•• Litanije Majke bolesne\n\n"
+  ],
+  [
+   "^Zabava na čast sedam bolesti\nprečiste Djevice Marije\\.$",
+   "\n•• Zabava na čast sedam bolesti prečiste Djevice Marije\n\n"
+  ],
+  [
+   "^Pozdrav prečistoj Djevici na uspome\\-\n\n\n1\\.\n\n\nLo\\)\n\n\nnu nje sedam radosti\\.$",
+   "\n•• Pozdrav prečistoj Djevici na uspomenu nje sedam radosti\n\n"
+  ],
+  [
+   "^Pjesni bl\\. Djevici Mariji\\.$",
+   "\n•• Pjesni bl. Djevici Mariji\n\n"
+  ],
+  [
+   "^Molitva sv\\. Bernarda\\.$",
+   "\n•• Molitva sv. Bernarda\n\n"
+  ],
+  [
+   "^Prošnja blagosova\\.$",
+   "\n•• Prošnja blagosova\n\n"
+  ],
+  [
+   "^Preporuka samoga sebe prečistoj\nDjevici Mariji\\.$",
+   "\n•• Preporuka samoga sebe prečistoj Djevici Mariji\n\n"
+  ],
+  [
+   "^Djelo pokajanja$",
+   "\n•• Pjesan pokajanja i uzdasi Jezusu\n\n"
+  ],
+  [
+   "^Molitva ranama Isukrstovijem\\.$",
+   "\n•• Molitva ranama Isukrstovijem\n\n"
+  ],
+  [
+   "^Molitve sv\\. Grgura o muci\nGospodinovoj\\.$",
+   "\n•• Molitve sv. Grgura o muci Gospodinovoj\n\n"
+  ],
+  [
+   "^Sedam strijela Božanstvene Ljubavi\\.$",
+   "\n•• Sedam strijela Božanstvene Ljubavi\n\n"
+  ],
+  [
+   "^Molitva Jezusu\\.$",
+   "\n•• Molitva Jezusu\n\n"
+  ],
+  [
+   "^Litanije presv\\. Trojstva\\.$",
+   "\n•• Litanije presv. Trojstva\n\n"
+  ],
+  [
+   "^Prošenje blagosova na se\\.$",
+   "\n•• Prošenje blagosova na se\n\n"
+  ],
+  [
+   "^Izrazi sv\\. Frančeska Saverija\\.$",
+   "\n•• Izrazi sv. Frančeska Saverija\n\n"
+  ],
+  [
+   "^Izrazi sv\\. Augustina\\.$",
+   "\n•• Izrazi sv. Augustina\n\n"
+  ],
+  [
+   "^Molitva Gospodinu našemu Isukrstu\\.$",
+   "\n•• Molitva Gospodinu našemu Isukrstu\n\n"
+  ],
+  [
+   "^Molitva sv\\. Injacija\\.$",
+   "\n•• Molitva sv. Injacija\n\n"
+  ],
+  [
+   "^Molitva za mir u kući\\.$",
+   "\n•• Molitva za mir u kući\n\n"
+  ],
+  [
+   "^Molitva za ustrpijenstvo u suproti\\-\nvama\\.$",
+   "\n•• Molitva za ustrpljenstvo u suprotivama\n\n"
+  ],
+  [
+   "^Korunica pet rana Isukrstovijeh\\.$",
+   "\n•• Korunica pet rana Isukrstovijeh\n\n"
+  ],
+  [
+   "^Razne molitve\\.$",
+   "\n• Razne molitve\n\n"
+  ],
+  [
+   "^Pjesma\\.$",
+   "\n•• Pjesma božićna\n\n"
+  ],
+  [
+   "^PRIPRAVA BOZIĆU\\.$",
+   "\n• Priprava Božiću\n\n"
+  ],
+  [
+   "^Na veliki petak\\.$",
+   "\n• Na veliki petak\n\n"
+  ],
+  [
+   "^VELIKA NEDJELJA\\.$",
+   "\n• Velika nedjelja\n\n"
+  ],
+  [
+   "^Molimo:$",
+   "\n•• Molitva na svršetku puta križa\n\n"
+  ],
+  [
+   "^POSTANJE XIV, 341\nNim\\. € \\-\n\n\nnulSNfa s\nUP\nDOĆI\n\n\nila hi\\) u\n\n\n1\\] g\n\n\nJezus položen u grob\\.$",
+   "\n•• Četrnaesto postanje. Jezus položen u grob\n\n"
+  ],
+  [
+   "^POSTANJE XIII\\.\n\n\nJezus je skinut s Križa\\.$",
+   "\n•• Trinaesto postanje. Jezus je skinut s križa\n\n"
+  ],
+  [
+   "^POSTANJE XII\\. \"885\n\n\nJezus na Križu umire\\.$",
+   "\n•• Dvanaesto postanje. Jezus na križu umire\n\n"
+  ],
+  [
+   "^332 POSTANJE XI\\.\n\n\nJezus je pribijen Križu\\.$",
+   "\n•• Jedanaesto postanje. Jezus je pribijen križu\n\n"
+  ],
+  [
+   "^328 POSTANJE X\\. 829\nPjev\\. Čin' da gori srcu u momu\nPlam ljubavi prama tvomu\nSlatkom rodu, nek mu omilim\\.\nPuk\\. Sveta majko \\#td\\.\n\n\nJezus na Kalvariju\\.$",
+   "\n•• Deseto postanje. Jezus na Kalvariju\n\n"
+  ],
+  [
+   "^326 POSTANJE 1X\\.\n\n\nJezus treći put pada na zemlju\\.$",
+   "\n•• Deveto postanje. Jezus treći put pada na zemlju\n\n"
+  ],
+  [
+   "^322 \\| POSTANJE VIil\\. 323\n\n\nPjev\\. Sina svoga priljubljena\nVidje u smrti zapuštena,\nKad: blaženi duh ispusti\\. \\|\nPuk\\. Sveta majko itd\\.\n\n\n—\\(D>aD =\n\n\nJezus tješi plačne žene\\.$",
+   "\n•• Osmo postanje. Jezus tješi plačne žene\n\n"
+  ],
+  [
+   "^320 POSTANJE VII\\.\n\n\nJezus pada drugi put pod Križem\\.$",
+   "\n•• Sedmo postanje. Jezus pada drugi put pod križem\n\n"
+  ],
+  [
+   "^POSTANJE Vi\\. BIT\n\n\nVeronika otire Jezusovo lice\\.$",
+   "\n•• Šesto postanje. Veronika otire Jezusovo lice\n\n"
+  ],
+  [
+   "^314 POSTANJE V\\.\nsk\n\n\nŠimun Ćirenejac pomaga Jezusu\nKriž nositi\\.$",
+   "\n•• Peto postanje. Šimun Cirenejac pomaga Jezusu križ nositi\n\n"
+  ],
+  [
+   "^POSTANJE 1V\\. Sui\n\n\nJezus sreta svoju žalosnu majku\\.$",
+   "\n•• Četvrto postanje. Jezus sreta svoju žalosnu majku\n\n"
+  ],
+  [
+   "^808 POSTANJE II\\.\n\n\nJezus pada prvi put pod Križem\\.$",
+   "\n•• Treće postanje. Jezus pada prvi put pod križem\n\n"
+  ],
+  [
+   "^POSTANJE II\\. 805\n\n\nJezus stavlja na rame Križ\\.$",
+   "\n•• Drugo postanje. Jezus stavlja na rame križ\n\n"
+  ],
+  [
+   "^\\(Ide se na prvo postanje i pjeva se\\.\\)$",
+   "\n•• Prvo postanje. Jezus osugjen na smrt\n\n"
+  ],
+  [
+   "^Djelo pokajanja\\.$",
+   "\n•• Djelo pokajanja na putu križa\n\n"
+  ],
+  [
+   "^PUT KRIŽA\\.$",
+   "\n• Put križa\n\n"
+  ],
+  [
+   "^Pjesma i molitve zahvale\\.$",
+   "\n• Pjesma i molitve zahvale\n\n"
+  ],
+  [
+   "^Molitve u vrijeme rata\\.$",
+   "\n•• Molitve u vrijeme rata\n\n"
+  ],
+  [
+   "^Molitve u vrijeme kuge\\.$",
+   "\n•• Molitve u vrijeme kuge\n\n"
+  ],
+  [
+   "^Molitve u vrijeme glada\\.$",
+   "\n•• Molitve u vrijeme glada\n\n"
+  ],
+  [
+   "^Molitva proti zloj godini\\.$",
+   "\n•• Molitva proti zloj godini\n\n"
+  ],
+  [
+   "^Molimo\\.$(?=\n\nBože, koji se grijehom vrijegjaš, a$)",
+   "\n• Molitve u raznim potrebama\n\n"
+  ],
+  [
+   "^Psalam 66\\.$",
+   "\n•• Psalam 66.\n\n"
+  ],
+  [
+   "^Zazivanje Duha Svetoga\\.$",
+   "\n• Zazivanje Duha Svetoga\n\n"
+  ],
+  [
+   "^Pričest duhovna\\.$",
+   "\n•• Pričest duhovna\n\n"
+  ],
+  [
+   "^Pohod Svetotajstva od Otara\\.$",
+   "\n• Pohod Svetotajstva od otara\n\n"
+  ],
+  [
+   "^Pjesan Pange lingua\\.$",
+   "\n• Pjesan Pange lingua\n\n"
+  ],
+  [
+   "^O podjelivanju sv\\. Pričesti\\.$",
+   "\n•• O podjelivanju sv. Pričesti (obred)\n\n"
+  ],
+  [
+   "^(\\(Ko ispovigjen i pričešćen reče bo\\-)$",
+   "\n§A1§\n\n\\1"
+  ],
+  [
+   "^Molitva\\.$(?=\n\nEvo me, moj ljubljeni i dobri Je\\-$)",
+   "\n•• Molitva pred propetjem\n\n"
+  ],
+  [
+   "^Zaglava\\.$",
+   "\n•• Zaglava\n\n"
+  ],
+  [
+   "^Pjesan sv\\. Ruse reda sv\\. Dominika\\.$",
+   "\n•• Pjesan sv. Ruse poslije pričešćenja\n\n"
+  ],
+  [
+   "^Djelo prošnje\\.$",
+   "\n•• Djelo prošnje\n\n"
+  ],
+  [
+   "^Djelo zahvale\\.$(?=\n\n\nKako ću Ti, dobri moj Jezuse, za\\-$)",
+   "\n•• Djelo zahvale poslije pričešćenja\n\n"
+  ],
+  [
+   "^Djelo poniznosti i poklona\\.$",
+   "\n•• Djelo poniznosti i poklona\n\n"
+  ],
+  [
+   "^Poslije sv\\. Pričešćenja\\.\nPobožni uzdasi\\.$",
+   "\n•• Poslije sv. pričešćenja. Pobožni uzdasi\n\n"
+  ],
+  [
+   "^Malo prije pričešćenja\\.$",
+   "\n•• Malo prije pričešćenja\n\n"
+  ],
+  [
+   "^Molitva sv\\. Ruse reda sv\\. Dominika\\.$",
+   "\n•• Pjesan sv. Ruse prije pričešćenja\n\n"
+  ],
+  [
+   "^Treće razmišljanje\\.$",
+   "\n•• Treće razmišljanje\n\n"
+  ],
+  [
+   "^\\| Drugo razmišljanje\\.$",
+   "\n•• Drugo razmišljanje\n\n"
+  ],
+  [
+   "^Molitve prije pričešćenja\\.\nPrvo razmišljanje\\.$",
+   "\n•• Molitve prije pričešćenja. Prvo razmišljanje\n\n"
+  ],
+  [
+   "^SIRTO PRIČEŠĆENJE$",
+   "\n• Sveto pričešćenje\n\n"
+  ],
+  [
+   "^PROŠTENJE\\.$",
+   "\n• Proštenje\n\n"
+  ],
+  [
+   "^Molitve poslije ispovjesti\\.\nIz pjesme 102\\.$",
+   "\n•• Molitve poslije ispovijesti. Iz psalma 102\n\n"
+  ],
+  [
+   "^(Kad dogješ pred ispovjednika klekni, pre\\-)$",
+   "\n•• Pred ispovjednikom\n\n\\1"
+  ],
+  [
+   "^Molitva malo prije ispovjesti\\.$",
+   "\n•• Molitva malo prije ispovijesti\n\n"
+  ],
+  [
+   "^Pokorna pjesma kralja Davida\\.\nPs\\. 50\\.$",
+   "\n•• Psalam 50.\n\n"
+  ],
+  [
+   "^Jaoh vrjemenu, u kojemu te nijesam$",
+   "\n•• Pjesan pokajnička\n\n"
+  ],
+  [
+   "^Odluka i prikazanje\\.$",
+   "\n•• Odluka i prikazanje\n\n"
+  ],
+  [
+   "^Pokajanje\\.$",
+   "\n•• Pokajanje\n\n"
+  ],
+  [
+   "^Iskušanje duševnosti\\.$",
+   "\n•• Iskušanje duševnosti\n\n"
+  ],
+  [
+   "^Molitva za prosvijetljenje pameti\\.$",
+   "\n•• Molitva za prosvijetljenje pameti\n\n"
+  ],
+  [
+   "^Djelo zahvale\\.$",
+   "\n•• Djelo zahvale\n\n"
+  ],
+  [
+   "^Molitve prije ispovjesti\\.$",
+   "\n•• Molitve prije ispovijesti. Djelo vjere, ufanja i ljubavi\n\n"
+  ],
+  [
+   "^SVETOTAJSTVO POKORE\\.$",
+   "\n• Svetotajstvo pokore\n\n"
+  ],
+  [
+   "^Molitve\nza pokojne prije ukopa\\.$",
+   "\n• Molitve za pokojne prije ukopa\n\n"
+  ],
+  [
+   "^Na zadnjemu evangjelju\\.$",
+   "\n•• Na zadnjemu evangjelju\n\n"
+  ],
+  [
+   "^Molitva poslije pričešćenja\\.$",
+   "\n•• Molitva poslije pričešćenja\n\n"
+  ],
+  [
+   "^Poslije posvećenja\\.$",
+   "\n•• Poslije posvećenja\n\n"
+  ],
+  [
+   "^Na posvećenje\\.$",
+   "\n•• Na posvećenje\n\n"
+  ],
+  [
+   "^Na svet\\.$",
+   "\n•• Na svet\n\n"
+  ],
+  [
+   "^Na predpjev\\.$(?=\n\nO\\. kako nam je uznešena duša i sr\\-$)",
+   "\n•• Na predpjev\n\n"
+  ],
+  [
+   "^Na prikazanje\\.$",
+   "\n•• Na prikazanje\n\n"
+  ],
+  [
+   "^Na Evangelje\\.$",
+   "\n•• Na evangjelje\n\n"
+  ],
+  [
+   "^Pjesan Crkvena \\(Dies ira\\)\\.$",
+   "\n•• Pjesan crkvena (Dies irae)\n\n"
+  ],
+  [
+   "^Na poslanici\\.$(?=\n$)",
+   "\n•• Na poslanici\n\n"
+  ],
+  [
+   "^Molitva sv\\. Grgura pape\\.$",
+   "\n•• Molitva sv. Grgura pape\n\n"
+  ],
+  [
+   "^Na početak mise\\.$",
+   "\n•• Na početak mise\n\n"
+  ],
+  [
+   "^Misa za mrtve\\.$",
+   "\n• Misa za mrtve\n\n"
+  ],
+  [
+   "^Molitva po misi\\.$",
+   "\n•• Molitva po misi\n\n"
+  ],
+  [
+   "^Na biagoslovu\\.$",
+   "\n•• Na blagoslovu\n\n"
+  ],
+  [
+   "^Na posljednim molitvama\\.$",
+   "\n•• Na posljednim molitvama\n\n"
+  ],
+  [
+   "^Kad misnik pokriva kalež\\.$",
+   "\n•• Kad misnik pokriva kalež\n\n"
+  ],
+  [
+   "^Misnik se pričešća\\.$",
+   "\n•• Misnik se pričešća\n\n"
+  ],
+  [
+   "^Isukrst umire na križu i s njegovom smrti\noslobodi nas od grijeha i od pakla\\.$",
+   "\n•• Isukrst umire na križu i s njegovom smrti oslobodi nas od grijeha i od pakla\n\n"
+  ],
+  [
+   "^Misnik razdijeljiva Ostiju\\.$",
+   "\n•• Misnik razdijeljiva Ostiju\n\n"
+  ],
+  [
+   "^Isukrst moli za one koji su ga propeli\\.$",
+   "\n•• Isukrst moli za one koji su ga propeli\n\n"
+  ],
+  [
+   "^Na ,Nobis quoque peceatoribus\\.“$",
+   "\n•• Na „Nobis quoque peccatoribus“\n\n"
+  ],
+  [
+   "^Na uzvišenje\\.$(?=\n$)",
+   "\n•• Na uzvišenje\n\n"
+  ],
+  [
+   "^Misnik pruža ruke po više kaleža\\.$",
+   "\n•• Misnik pruža ruke povrh kaleža\n\n"
+  ],
+  [
+   "^Na predpjev\\.$",
+   "\n•• Na predpjev\n\n"
+  ],
+  [
+   "^Misnik umiva ruke\\.$",
+   "\n•• Misnik umiva ruke\n\n"
+  ],
+  [
+   "^Na molitvama\\.$",
+   "\n•• Na molitvama\n\n"
+  ],
+  [
+   "^Isukrst pogleda Petra i obrati ga\\.$",
+   "\n•• Isukrst pogleda Petra i obrati ga\n\n"
+  ],
+  [
+   "^Na ispovjest\\.$",
+   "\n•• Na ispovijest\n\n"
+  ],
+  [
+   "^Misnik iđe k Otaru\\.$",
+   "\n•• Misnik ide k otaru\n\n"
+  ],
+  [
+   "^MISNE MOLITVE\ns promišljavanjem muke i smrti\nIsukrstove\\.$",
+   "\n• Misne molitve s promišljavanjem muke i smrti Isukrstove\n\n"
+  ],
+  [
+   "^Molitva poslije Mise\\.$",
+   "\n•• Molitva poslije mise\n\n"
+  ],
+  [
+   "^Na početak Mise\\.$",
+   "\n•• Red mise\n\n"
+  ],
+  [
+   "^Priprava\\.$",
+   "\n•• Priprava\n\n"
+  ],
+  [
+   "^SVETA MISA\\.$",
+   "\n• Sveta misa\n\n"
+  ],
+  [
+   "^Molitva za đuše pokojnih na groblju$",
+   "\n•• Molitva za duše pokojnih na groblju\n\n"
+  ],
+  [
+   "^Molitva za koju pokojnu\\.$",
+   "\n•• Molitva za koju pokojnu\n\n"
+  ],
+  [
+   "^Molitva za kojega pokojnika\\.$",
+   "\n•• Molitva za kojega pokojnika\n\n"
+  ],
+  [
+   "^Molitva na dan preminuća ili ukopa\nkojega pokojnika\\.$",
+   "\n•• Molitva na dan preminuća ili ukopa kojega pokojnika\n\n"
+  ],
+  [
+   "^Molitva za pokojnu braću, rodbinu,\ni dobročince\\.$",
+   "\n•• Molitva za pokojnu braću, rodbinu, i dobročince\n\n"
+  ],
+  [
+   "^Molitva za pokojnoga oca ili mater\\.$",
+   "\n•• Molitva za pokojnoga oca ili mater\n\n"
+  ],
+  [
+   "^Psal\\. 129\\.$",
+   "\n•• Psalam 129.\n\n"
+  ],
+  [
+   "^MOLINE ZA$",
+   "\n• Molitve za sve mrtve\n\n"
+  ],
+  [
+   "^Molitva$(?=\n$)",
+   "\n•• Molitva poslije litanija\n\n"
+  ],
+  [
+   "^Otajstva radosna\\.$",
+   "\n•• Otajstva\n\n"
+  ],
+  [
+   "^Dobra namjena prije sv\\. rozarija\\.$",
+   "\n•• Dobra namjena prije sv. rozarija\n\n"
+  ],
+  [
+   "^GOSPINA KRUNICA ILI ROZANIJE\\.$",
+   "\n• Gospina krunica ili rozarije\n\n"
+  ],
+  [
+   "^Preporuka prije nego otigješ spa\\-\n$",
+   "\n•• Preporuka prije nego otigješ spavati\n\n"
+  ],
+  [
+   "^Molitva za žive i mrtve\\.$",
+   "\n•• Molitva za žive i mrtve\n\n"
+  ],
+  [
+   "^Molitva\\.$(?=\n\n\nU ime Oca, i Sina, i Duha svetoga\\.$)",
+   "\n•• Molitva večernja\n\n"
+  ],
+  [
+   "^VEČERNJE MOLITVE\\.$",
+   "\n• Večernje molitve\n\n"
+  ],
+  [
+   "^Strjelovite molitve u nemoći\\.$",
+   "\n•• Strjelovite molitve u nemoći\n\n"
+  ],
+  [
+   "^Strijelovite molitve sv\\. Filipa Neri\\.$",
+   "\n•• Strijelovite molitve sv. Filipa Neri\n\n"
+  ],
+  [
+   "^Poslije ješe\\.$",
+   "\n•• Poslije ješe\n\n"
+  ],
+  [
+   "^Molitva prije ješe\\.$",
+   "\n•• Molitva prije ješe\n\n"
+  ],
+  [
+   "^Kad zvone ure\\.$",
+   "\n•• Kad zvone ure\n\n"
+  ],
+  [
+   "^Kad se gdjegod uputiš\\.$",
+   "\n•• Kad se gdjegod uputiš\n\n"
+  ],
+  [
+   "^Molitva Duhu sv\\. prije kakva\ndobra djela\\.$",
+   "\n•• Molitva Duhu sv. prije kakva dobra djela\n\n"
+  ],
+  [
+   "^U tugama i nevoljama\\.$",
+   "\n•• U tugama i nevoljama\n\n"
+  ],
+  [
+   "^U napastovanju sred truda\\.$",
+   "\n•• U napastovanju sred truda\n\n"
+  ],
+  [
+   "^Kad poćneš truditi\\.$",
+   "\n•• Kad počneš truditi\n\n"
+  ],
+  [
+   "^Kada čovjek nezna što bi počeo\\.$",
+   "\n•• Kada čovjek ne zna što bi počeo\n\n"
+  ],
+  [
+   "^Molitva prije djelovanja\\.$",
+   "\n•• Molitva prije djelovanja\n\n"
+  ],
+  [
+   "^DNEVNA MOLITNE\\.$",
+   "\n• Dnevna molitve\n\n"
+  ],
+  [
+   "^Svakdani poklon sebe istoga\nbl\\. Djevici Mariji\\.$",
+   "\n•• Svakdani poklon sebe istoga blaž. Djevici Mariji\n\n"
+  ],
+  [
+   "^Andioski$",
+   "\n•• Andioski pozdrav\n\n"
+  ],
+  [
+   "^Djela '\nBogoslovnijeh kreposti, vjere, ufa\\-\nnja, \\# ljubavi, s djelom pokajanja\\.$",
+   "\n•• Djela bogoslovnijeh kreposti, vjere, ufanja i ljubavi, s djelom pokajanja\n\n"
+  ],
+  [
+   "^(Oče\\.naš, koji je\\-)$",
+   "\n§A0§\n\n\\1"
+  ],
+  [
+   "^Molitva\\.$(?=\n\n\nU ime Oca, Sina, i Duha svetoga:$)",
+   "\n•• Molitva jutrnja\n\n"
+  ],
+  [
+   "^SVAKDANE\nBOGOLJUBNE MOLITVE,\n\n\nJUTRNJE HOLITVE\\.$",
+   "\n• Svakdane bogoljubne molitve. Jutrnje molitve\n\n"
+  ],
+  [
+   "^PREDGOVOA\\.$",
+   "\n• Predgovor\n\n"
+  ],
+  [
+   "^Pjev(?:ači)?[.:,].*\\n(?:.+\\n){0,3}",
+   ""
+  ],
+  [
+   "^Puk[.:,].*\\n(?:.+\\n){0,2}",
+   ""
+  ],
+  [
+   "^.{0,3}Pjevači.*$",
+   ""
+  ],
+  [
+   "^\\d{1,3} ?\\W*$",
+   ""
+  ],
+  [
+   "^O[čc]e naš\\. Zdrava M.{0,20}$",
+   ""
+  ],
+  [
+   "^[^\\W\\d_]{0,3}[\\W\\d_]*[^\\W\\d_]{0,2}$",
+   ""
+  ],
+  [
+   "^Sveta majko .{0,8}$",
+   ""
+  ],
+  [
+   "^[OP0][).] ?I? ?[vs] ?(?:duhom|apaj).*$",
+   ""
+  ],
+  [
+   "^[.'`’•*;:>«\\-—,|_~=^“”\\\"] ?(?=[a-zčćžšđ]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ,;.]) ?[|~_^*'‘`’]+$",
+   ""
+  ],
+  [
+   "^\\W+$",
+   ""
+  ],
+  [
+   "_+",
+   " "
+  ],
+  [
+   "(?<=\\w)[-—]+(?:\\W{1,2})?$",
+   "-"
+  ],
+  [
+   "(?<=[\\w,;.]) [-.:|'*]$",
+   ""
+  ],
+  [
+   "(?<= )[—–]$",
+   "— "
+  ]
+ ],
+ "fix": [
+  [
+   "(?<!\\w)srecu(?!\\w)",
+   "sreću"
+  ],
+  [
+   "(?<!\\w)milosreje(?!\\w)",
+   "milosrgje"
+  ],
+  [
+   "(?<!\\w)mojizvrsniji(?!\\w)",
+   "najizvrsniji"
+  ],
+  [
+   "(?<!\\w)gvjeta(?!\\w)",
+   "svjeta"
+  ],
+  [
+   "(?<!\\w)neismijerno(?!\\w)",
+   "neizmijerno"
+  ],
+  [
+   "(?<!\\w)smwti(?!\\w)",
+   "smrti"
+  ],
+  [
+   "(?<!\\w)pot(?!\\w)",
+   "pet"
+  ],
+  [
+   "(?<!\\w)četrdcsetnica(?!\\w)",
+   "četrdesetnica"
+  ],
+  [
+   "(?<!\\w)krsčanstvo(?!\\w)",
+   "kršćanstvo"
+  ],
+  [
+   "(?<!\\w)oćistilištu(?!\\w)",
+   "očistilištu"
+  ],
+  [
+   "(?<!\\w)inastoji(?!\\w)",
+   "i nastoji"
+  ],
+  [
+   "(?<!\\w)nadar(?!\\w)",
+   "na dar"
+  ],
+  [
+   "(?<!\\w)najisvrsniji(?!\\w)",
+   "najizvrsniji"
+  ],
+  [
+   "(?<!\\w)gložnijem(?!\\w)",
+   "složnijem"
+  ],
+  [
+   "(?<!\\w)gagriješiti(?!\\w)",
+   "sagriješiti"
+  ],
+  [
+   "(?<!\\w)gamomu(?!\\w)",
+   "samomu"
+  ],
+  [
+   "(?<!\\w)prićešćenja(?!\\w)",
+   "pričešćenja"
+  ],
+  [
+   "(?<!\\w)prićešćenje(?!\\w)",
+   "pričešćenje"
+  ],
+  [
+   "(?<!\\w)onoTijelo(?!\\w)",
+   "ono Tijelo"
+  ],
+  [
+   "(?<!\\w)glome(?!\\w)",
+   "zlome"
+  ],
+  [
+   "(?<!\\w)obilmost(?!\\w)",
+   "obilnost"
+  ],
+  [
+   "(?<!\\w)božanstvemi(?!\\w)",
+   "božanstveni"
+  ],
+  [
+   "(?<!\\w)uosadit(?!\\w)",
+   "usadit"
+  ],
+  [
+   "(?<!\\w)sinučio(?!\\w)",
+   "smučio"
+  ],
+  [
+   "(?<!\\w)podvormikom(?!\\w)",
+   "podvornikom"
+  ],
+  [
+   "(?<!\\w)ođriješenje(?!\\w)",
+   "odriješenje"
+  ],
+  [
+   "(?<!\\w)dsje(?!\\w)",
+   "daje"
+  ],
+  [
+   "(?<!\\w)gvetotajstvom(?!\\w)",
+   "svetotajstvom"
+  ],
+  [
+   "(?<!\\w)gvetotajstvo(?!\\w)",
+   "svetotajstvo"
+  ],
+  [
+   "(?<!\\w)pedo(?!\\w)",
+   "podo"
+  ],
+  [
+   "(?<!\\w)preljubijenoga(?!\\w)",
+   "preljubljenoga"
+  ],
+  [
+   "(?<!\\w)spoznadn(?!\\w)",
+   "spoznadu"
+  ],
+  [
+   "(?<!\\w)rekd(?!\\w)",
+   "reko"
+  ],
+  [
+   "(?<!\\w)niu(?!\\w)",
+   "ni u"
+  ],
+  [
+   "(?<!\\w)utočišt'e(?!\\w)",
+   "utočište"
+  ],
+  [
+   "(?<!\\w)mržeći(?!\\w)",
+   "mrzeći"
+  ],
+  [
+   "(?<!\\w)odrekd(?!\\w)",
+   "odreko"
+  ],
+  [
+   "(?<!\\w)priueviljena(?!\\w)",
+   "priucviljena"
+  ],
+  [
+   "(?<!\\w)wmjesto(?!\\w)",
+   "mjesto"
+  ],
+  [
+   "(?<!\\w)imabudem(?!\\w)",
+   "ima budem"
+  ],
+  [
+   "(?<!\\w)svućen(?!\\w)",
+   "svučen"
+  ],
+  [
+   "(?<!\\w)zlogovore(?!\\w)",
+   "zlo govore"
+  ],
+  [
+   "(?<!\\w)mrgim(?!\\w)",
+   "mrzim"
+  ],
+  [
+   "(?<!\\w)putovapja(?!\\w)",
+   "putovanja"
+  ],
+  [
+   "(?<!\\w)lruda(?!\\w)",
+   "Iruda"
+  ],
+  [
+   "(?<!\\w)sukrstom(?!\\w)",
+   "Isukrstom"
+  ],
+  [
+   "(?<!\\w)senfam(?!\\w)",
+   "se ufam"
+  ],
+  [
+   "(?<!\\w)ljubića(?!\\w)",
+   "ljubiću"
+  ],
+  [
+   "(?<!\\w)gvijen(?!\\w)",
+   "svijem"
+  ],
+  [
+   "(?<!\\w)kopljen(?!\\w)",
+   "kopljem"
+  ],
+  [
+   "(?<!\\w)probedi(?!\\w)",
+   "probodi"
+  ],
+  [
+   "(?<!\\w)ogorćeno(?!\\w)",
+   "ogorčeno"
+  ],
+  [
+   "(?<!\\w)igprosi(?!\\w)",
+   "isprosi"
+  ],
+  [
+   "(?<!\\w)smilaj(?!\\w)",
+   "smiluj"
+  ],
+  [
+   "(?<!\\w)sviki(?!\\w)",
+   "svaki"
+  ],
+  [
+   "(?<!\\w)mujko(?!\\w)",
+   "majko"
+  ],
+  [
+   "(?<!\\w)smrtnoime(?!\\w)",
+   "smrtnome"
+  ],
+  [
+   "(?<!\\w)isprošis(?!\\w)",
+   "isprosiš"
+  ],
+  [
+   "(?<!\\w)podwio(?!\\w)",
+   "podnio"
+  ],
+  [
+   "(?<!\\w)pobitite(?!\\w)",
+   "pohitite"
+  ],
+  [
+   "(?<!\\w)daraj(?!\\w)",
+   "daruj"
+  ],
+  [
+   "(?<!\\w)išpovjest(?!\\w)",
+   "ispovjest"
+  ],
+  [
+   "(?<!\\w)iak(?!\\w)",
+   "jak"
+  ],
+  [
+   "(?<!\\w)koljenae(?!\\w)",
+   "koljenac"
+  ],
+  [
+   "(?<!\\w)došć(?!\\w)",
+   "došo"
+  ],
+  [
+   "(?<!\\w)pribivć(?!\\w)",
+   "pribivo"
+  ],
+  [
+   "(?<!\\w)boggljubnoj(?!\\w)",
+   "bogoljubnoj"
+  ],
+  [
+   "(?<!\\w)ugzdasi(?!\\w)",
+   "uzdasi"
+  ],
+  [
+   "(?<!\\w)ljubzv(?!\\w)",
+   "ljubav"
+  ],
+  [
+   "(?<!\\w)itugjemu(?!\\w)",
+   "i tugjemu"
+  ],
+  [
+   "(?<!\\w)neizerpivije(?!\\w)",
+   "neizcrpivije"
+  ],
+  [
+   "(?<!\\w)utočištje(?!\\w)",
+   "utočište"
+  ],
+  [
+   "(?<!\\w)nježnostii(?!\\w)",
+   "nježnosti i"
+  ],
+  [
+   "(?<!\\w)gađržite(?!\\w)",
+   "zadržite"
+  ],
+  [
+   "(?<!\\w)najpoglarvitija(?!\\w)",
+   "najpoglavitija"
+  ],
+  [
+   "(?<!\\w)poboljišanje(?!\\w)",
+   "poboljšanje"
+  ],
+  [
+   "(?<!\\w)vručijeh(?!\\w)",
+   "vrućijeh"
+  ],
+  [
+   "(?<!\\w)neisbrojnomu(?!\\w)",
+   "neizbrojnomu"
+  ],
+  [
+   "(?<!\\w)hblepti(?!\\w)",
+   "hlepti"
+  ],
+  [
+   "(?<!\\w)neizmimijerno(?!\\w)",
+   "neizmijerno"
+  ],
+  [
+   "(?<!\\w)darovć(?!\\w)",
+   "darovo"
+  ],
+  [
+   "(?<!\\w)milovć(?!\\w)",
+   "milovo"
+  ],
+  [
+   "(?<!\\w)dostojd(?!\\w)",
+   "dostojo"
+  ],
+  [
+   "(?<!\\w)imć(?!\\w)",
+   "imo"
+  ],
+  [
+   "(?<!\\w)brzv(?!\\w)",
+   "brzo"
+  ],
+  [
+   "(?<!\\w)istinitostu(?!\\w)",
+   "istinitost u"
+  ],
+  [
+   "(?<!\\w)napredovć(?!\\w)",
+   "napredovo"
+  ],
+  [
+   "(?<!\\w)priueviljeni(?!\\w)",
+   "priucviljeni"
+  ],
+  [
+   "(?<!\\w)priueviljenu(?!\\w)",
+   "priucviljenu"
+  ],
+  [
+   "(?<!\\w)preueviljena(?!\\w)",
+   "preucviljena"
+  ],
+  [
+   "(?<!\\w)sišb(?!\\w)",
+   "sišo"
+  ],
+  [
+   "(?<!\\w)sišć(?!\\w)",
+   "sišo"
+  ],
+  [
+   "(?<!\\w)pogledć(?!\\w)",
+   "pogledo"
+  ],
+  [
+   "(?<!\\w)uzdigout(?!\\w)",
+   "uzdignut"
+  ],
+  [
+   "(?<!\\w)ukazć(?!\\w)",
+   "ukazo"
+  ],
+  [
+   "(?<!\\w)obećć(?!\\w)",
+   "obećo"
+  ],
+  [
+   "(?<!\\w)ccijepim(?!\\w)",
+   "ocijepim"
+  ],
+  [
+   "(?<!\\w)mesnašle(?!\\w)",
+   "me snašle"
+  ],
+  [
+   "(?<!\\w)ošruni(?!\\w)",
+   "okruni"
+  ],
+  [
+   "(?<!\\w)stvorezje(?!\\w)",
+   "stvorenje"
+  ],
+  [
+   "(?<!\\w)sječna(?!\\w)",
+   "vječna"
+  ],
+  [
+   "(?<!\\w)preporučivć(?!\\w)",
+   "preporučivo"
+  ],
+  [
+   "(?<!\\w)našć(?!\\w)",
+   "našo"
+  ],
+  [
+   "(?<!\\w)iščezd(?!\\w)",
+   "iščezo"
+  ],
+  [
+   "(?<!\\w)hooćeš(?!\\w)",
+   "hoćeš"
+  ],
+  [
+   "(?<!\\w)izvrnosti(?!\\w)",
+   "izvrsnosti"
+  ],
+  [
+   "(?<!\\w)silovd(?!\\w)",
+   "silovo"
+  ],
+  [
+   "(?<!\\w)podć(?!\\w)",
+   "podo"
+  ],
+  [
+   "(?<!\\w)koome(?!\\w)",
+   "kome"
+  ],
+  [
+   "(?<!\\w)vjerovć(?!\\w)",
+   "vjerovo"
+  ],
+  [
+   "(?<!\\w)klanjć(?!\\w)",
+   "klanjo"
+  ],
+  [
+   "(?<!\\w)vrjemex(?!\\w)",
+   "vrjeme"
+  ],
+  [
+   "(?<!\\w)odrekć(?!\\w)",
+   "odreko"
+  ],
+  [
+   "(?<!\\w)svladđavaš(?!\\w)",
+   "svladavaš"
+  ],
+  [
+   "(?<!\\w)pomazax(?!\\w)",
+   "pomazan"
+  ],
+  [
+   "(?<!\\w)smrw(?!\\w)",
+   "smrt"
+  ],
+  [
+   "(?<!\\w)tskrent(?!\\w)",
+   "iskreni"
+  ],
+  [
+   "(?<!\\w)lelesnijeh(?!\\w)",
+   "telesnijeh"
+  ],
+  [
+   "(?<!\\w)izb'jena(?!\\w)",
+   "izbjena"
+  ],
+  [
+   "(?<!\\w)razd'jeli(?!\\w)",
+   "razdjeli"
+  ],
+  [
+   "\\s*[#<+:;4£.]*\\b(?:iid|td|sfd|stid|ttd|std|sd|id|zid|fd|4fd|tfd|did|eid)\\b\\.?",
+   " itd."
+  ],
+  [
+   "(?<=[a-z])ć (?=k tebi)",
+   "o "
+  ],
+  [
+   "prišć",
+   "prišo"
+  ],
+  [
+   "dostojć",
+   "dostojo"
+  ],
+  [
+   "smilovć",
+   "smilovo"
+  ],
+  [
+   "\\b(P|O|V|R)\\. .{0,40} itd\\.$",
+   ""
+  ],
+  [
+   "<\\.<",
+   "pro"
+  ],
+  [
+   "\\bsene uzdam",
+   "se ne uzdam"
+  ],
+  [
+   "krif&ža",
+   "križa"
+  ],
+  [
+   "\\bg(?=sve\\b)",
+   ""
+  ],
+  [
+   "\\bge\\b",
+   "se"
+  ],
+  [
+   "\\bgi\\b",
+   "si"
+  ],
+  [
+   "\\bsree\\b",
+   "srce"
+  ],
+  [
+   "0- ?(?=[a-zčš])",
+   "o"
+  ],
+  [
+   "\\bO- ?(?=[a-zčš])",
+   "o"
+  ],
+  [
+   "[#]",
+   ""
+  ],
+  [
+   "\\bpočo si njima",
+   "podo si njima"
+  ],
+  [
+   "(?<=[a-zčćšž])6\\b",
+   "o"
+  ],
+  [
+   "(?<=[a-zčćšž])4\\b",
+   "a"
+  ],
+  [
+   "sišo?0\\b",
+   "sišo"
+  ],
+  [
+   "\\b0(?=[a-zčš])",
+   "o"
+  ],
+  [
+   "I1sukrstom",
+   "Isukrstom"
+  ],
+  [
+   "Jezu- 5e",
+   "Jezuse"
+  ],
+  [
+   "po- 2vO",
+   "pozvo"
+  ],
+  [
+   "Jezuge",
+   "Jezuse"
+  ],
+  [
+   "\\bJegi\\b",
+   "Jesi"
+  ],
+  [
+   "\\bGospodi1\\b",
+   "Gospodi"
+  ],
+  [
+   "\\bd\\.$",
+   "itd."
+  ],
+  [
+   "^\\d\\)? ?V\\. ",
+   ""
+  ],
+  [
+   "^0?%: Klanjamo.*$",
+   ""
+  ],
+  [
+   "^počivajućih\\.$",
+   ""
+  ],
+  [
+   "^——ćialij ?",
+   ""
+  ],
+  [
+   "^Da mana$",
+   ""
+  ],
+  [
+   "(?<=[\\s(])\\.(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<![\\w.])(ili|od|u|i|na|za|da|se|je|sa|ne|su|će|što|kad|iz|po|do|mu|ga|koji|koje|koja)\\. (?=[a-zčćžšđ])",
+   "\\1 "
+  ],
+  [
+   "(?<=[a-zčćžšđ,]) [#+&] (?=[a-zčćžšđA-ZŠČĆŽĐ])",
+   " i "
+  ],
+  [
+   "(?<=[a-zčćžšđ]) [=€|\\\\] (?=[a-zčćžšđA-ZŠČĆŽĐ])",
+   " "
+  ],
+  [
+   "([,;:])\\.(?= )",
+   "\\1"
+  ],
+  [
+   "(?<=[^.\\s])\\.\\.(?= [A-ZČĆŽŠĐ])",
+   "."
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})(?<!presv)(?<!vang)(?<!vangj)(?<!prev)(?<!psal)(?<!apost)(?<!nast)(?<!knjig)\\. (?=[a-zčćžšđ]{2,}(?![.\\w]))",
+   " "
+  ],
+  [
+   "(?<!\\w)ge(?!\\w)",
+   "se"
+  ],
+  [
+   "(?<!\\w)5v\\.",
+   "sv."
+  ],
+  [
+   "(?:(?<=^)|(?<=[\\s(—]))[,‚»](?=[^\\W\\d_])",
+   "„"
+  ],
+  [
+   "(?<=\\s)[„»] (?=[^\\W\\d_])",
+   "„"
+  ],
+  [
+   "(?<=[^\\W\\d_]) ?[|_~■^•§]+(?=[\\s,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[.!?“]) ?[a-zA-Z'’`*|,.;:-]$",
+   ""
+  ],
+  [
+   "(?<=\\w) '(?= |$)",
+   ""
+  ]
+ ],
+ "whole": true,
+ "skip": "(^|> )(Andioski pozdrav|Molitva poslije litanija|Psalam (129|50|66)\\.?|Red mise|Molitve za pokojne prije ukopa|Pje(san|sma|sni)\\b.*|Zazivanje Duha Svetoga|Molitve za sve mrtve|Molitve u raznim potrebama|Velika nedjelja|Na veliki petak|Litanije .*|Stabat Mater|Dodatak o sakramentima|Pred ispovjednikom|Otajstva|Proštenje|O podjelivanju.*)$",
+ "names": [
+  "aar",
+  "andioskijeh",
+  "bdeće",
+  "bećao",
+  "blagosivljam",
+  "blagosovljeni",
+  "blagou",
+  "blagovolenju",
+  "bogoljubnoj",
+  "bogorodico",
+  "bolježljivo",
+  "božanstveni",
+  "brzo",
+  "budem",
+  "cijeniću",
+  "cijeonjeni",
+  "consequantur",
+  "dahnuća",
+  "daje",
+  "dar",
+  "darovo",
+  "daruj",
+  "deprecatio",
+  "dinorogjenoga",
+  "djevico",
+  "dopuštava",
+  "dostojo",
+  "došo",
+  "dragocijenjenijem",
+  "dragocijenjenom",
+  "dračevnom",
+  "dregjena",
+  "druguju",
+  "dugotrpljiv",
+  "dujem",
+  "erbo",
+  "evjelio",
+  "gišd",
+  "gjavoljskoj",
+  "govore",
+  "grješnjik",
+  "grđio",
+  "hlepti",
+  "hotjene",
+  "hotjenje",
+  "hoćeti",
+  "hoćeš",
+  "hrabrenstvo",
+  "hudopskoga",
+  "ima",
+  "imo",
+  "inaesto",
+  "infe",
+  "intendentes",
+  "iriječima",
+  "iruda",
+  "iskreni",
+  "ispovidjeti",
+  "ispovidu",
+  "ispovigjen",
+  "ispovićijet",
+  "ispovjest",
+  "ispraznuješ",
+  "isprosi",
+  "isprosiš",
+  "istinitost",
+  "isukrstom",
+  "isukrstovijet",
+  "izbjena",
+  "izpovidjeti",
+  "izreću",
+  "izvrsnosti",
+  "ićd",
+  "ičine",
+  "iščezo",
+  "jaculatori",
+  "jaganca",
+  "jaganče",
+  "jak",
+  "joštera",
+  "kijem",
+  "klanjo",
+  "koljenac",
+  "kome",
+  "kopljem",
+  "krijeplje",
+  "krjepostju",
+  "krušenim",
+  "kršćanstvo",
+  "ljevine",
+  "ljubav",
+  "ljubežljivoga",
+  "ljubiću",
+  "ljubježivo",
+  "ljublježivo",
+  "ljublježljiva",
+  "ljubovniče",
+  "ljucke",
+  "ljucki",
+  "ljuckoga",
+  "ljupav",
+  "ljuvenom",
+  "ljučku",
+  "lte",
+  "majko",
+  "mastojah",
+  "miaterinske",
+  "milosr",
+  "milosrgje",
+  "milovo",
+  "mimogje",
+  "minućijem",
+  "mjesto",
+  "mladjenaca",
+  "mlakoću",
+  "mogbude",
+  "mogbudem",
+  "mogbudeš",
+  "mogbudu",
+  "moleo",
+  "molićemo",
+  "moliću",
+  "mrem",
+  "mremo",
+  "mrzeći",
+  "mrzim",
+  "mrzjeli",
+  "mrzjet",
+  "nadahnjivajući",
+  "nadariće",
+  "najizvrsniji",
+  "najljublježivoi",
+  "najpoglavitija",
+  "najposljednoga",
+  "najsvećim",
+  "najunutrnjijeh",
+  "napredovo",
+  "nasrtnike",
+  "nastojaću",
+  "nastoji",
+  "nathode",
+  "naviještivati",
+  "našo",
+  "nedohitnu",
+  "nedospjetne",
+  "nedospjetno",
+  "neizbrojnijem",
+  "neizbrojnomu",
+  "neizcrpivije",
+  "neizmijerno",
+  "nejakostan",
+  "neockvrnjena",
+  "neockvrnjeno",
+  "nepredobitnijem",
+  "neprestavnom",
+  "nesnosivo",
+  "nesvijesan",
+  "nevanje",
+  "nevljal",
+  "neštanu",
+  "ništar",
+  "nježnosti",
+  "nutirnjem",
+  "obeseliš",
+  "obećiva",
+  "obećivam",
+  "obećo",
+  "obilnost",
+  "obličem",
+  "obrnuv",
+  "ocijepim",
+  "ockvrnjeno",
+  "ockvrnuli",
+  "odabiram",
+  "odakeče",
+  "odihaju",
+  "odisaj",
+  "odlučivam",
+  "odreko",
+  "odriješenje",
+  "odriješivati",
+  "ogorčeno",
+  "okruni",
+  "ono",
+  "opriječivati",
+  "oprsotiš",
+  "optaverunt",
+  "oslušivati",
+  "ostavljenja",
+  "ostom",
+  "otarskom",
+  "otpuštavajući",
+  "otpuštavanja",
+  "otpušća",
+  "otrvnuto",
+  "otvrnuće",
+  "oćeram",
+  "oćutljivo",
+  "očistilištu",
+  "očiš",
+  "oživljeti",
+  "paden",
+  "padena",
+  "padnuća",
+  "pakljene",
+  "pakljenijeh",
+  "pakljenijem",
+  "pakljenome",
+  "pametljivo",
+  "parac",
+  "pastijer",
+  "pastijera",
+  "pastijeru",
+  "pedepsi",
+  "pedepsom",
+  "pedepši",
+  "pedesaba",
+  "pet",
+  "piis",
+  "plamima",
+  "pnijesi",
+  "poboljšanje",
+  "poboljžati",
+  "podjelivanju",
+  "podlagajući",
+  "podnio",
+  "podnižen",
+  "podniženstva",
+  "podniženstvo",
+  "podniženstvom",
+  "podniženštva",
+  "podnižim",
+  "podo",
+  "podvornikom",
+  "poglavištvo",
+  "pogledo",
+  "pogrejen",
+  "pogrgjena",
+  "pohitite",
+  "pohotjenstva",
+  "pohoćenstva",
+  "pokrijepljuje",
+  "pokujstvo",
+  "pomazan",
+  "pomoćnico",
+  "pomožem",
+  "poraženje",
+  "poslužan",
+  "pospiješno",
+  "pospješćiu",
+  "posvetiće",
+  "posvećivam",
+  "potrebnite",
+  "potrebnito",
+  "povećaješ",
+  "povjerijo",
+  "počivajućih",
+  "pratiće",
+  "praza",
+  "predavam",
+  "prekazo",
+  "prekodan",
+  "preljubežljivoga",
+  "preljubljenoga",
+  "preljublježiva",
+  "preljublježivoga",
+  "preminuću",
+  "preporučivo",
+  "prepravan",
+  "prestalište",
+  "preucviljena",
+  "prgi",
+  "pribivo",
+  "pridavam",
+  "prigješu",
+  "prigrdmjeh",
+  "prikazivam",
+  "prikeživam",
+  "priklopljena",
+  "prilikovana",
+  "priljublježivi",
+  "primljajući",
+  "primljanju",
+  "prinemaga",
+  "pritrpi",
+  "pritrpim",
+  "priucviljena",
+  "priucviljeni",
+  "priucviljenu",
+  "privestit",
+  "privriješiš",
+  "pričekivajući",
+  "pričešćenja",
+  "pričešćenje",
+  "prišo",
+  "probodi",
+  "probugjivamo",
+  "produljiće",
+  "promišljavanjem",
+  "providjenstva",
+  "prošastijeh",
+  "puhnuće",
+  "pustiću",
+  "putnjike",
+  "putovanja",
+  "racosnoj",
+  "radovaokad",
+  "radovo",
+  "raskidivajući",
+  "raspršali",
+  "rasrdžba",
+  "rasrdžbe",
+  "rastrkanom",
+  "rasuća",
+  "razdjeli",
+  "razdrtine",
+  "razgleđam",
+  "razgovoramo",
+  "ražego",
+  "ražeže",
+  "ražežeš",
+  "ražeži",
+  "recte",
+  "redimet",
+  "regnas",
+  "reko",
+  "rijećeš",
+  "rozarija",
+  "rozarijem",
+  "rvanje",
+  "rvanju",
+  "sadružen",
+  "sadruženi",
+  "sadruži",
+  "sadružiti",
+  "sagriješiti",
+  "sahranitelju",
+  "sahranjenja",
+  "samomu",
+  "samosionika",
+  "satanasovi",
+  "savezajima",
+  "savišnje",
+  "savišnju",
+  "seternam",
+  "sgecula",
+  "sgeculorum",
+  "silovo",
+  "siromašac",
+  "sišo",
+  "slavopijev",
+  "slazim",
+  "složnijem",
+  "službenico",
+  "smijonstva",
+  "smijonstvo",
+  "smilovo",
+  "smiluj",
+  "smrt",
+  "smrti",
+  "smrtnome",
+  "smutljivih",
+  "smučio",
+  "snašle",
+  "snižujući",
+  "sopstva",
+  "sopstvo",
+  "spovijedaju",
+  "spovijedati",
+  "spovjedam",
+  "spovjedaću",
+  "spoznadu",
+  "spuštajem",
+  "sreću",
+  "stićeniku",
+  "strijelovite",
+  "stupaje",
+  "stupaji",
+  "stvorenje",
+  "suplicationibus",
+  "suprotivama",
+  "susretajući",
+  "susretuje",
+  "sustinebit",
+  "sustinui",
+  "svakdane",
+  "svakdano",
+  "svaki",
+  "svetotajstvo",
+  "svetotajstvom",
+  "svijem",
+  "svjeta",
+  "svjeti",
+  "svladavaš",
+  "svojbine",
+  "svudar",
+  "svučen",
+  "tadžbinu",
+  "tegnuće",
+  "telesne",
+  "telesnijeh",
+  "telesnijem",
+  "ticajući",
+  "tijelo",
+  "tjeskoća",
+  "tjeskoćama",
+  "tridesti",
+  "trsti",
+  "tuee",
+  "tugjemu",
+  "tvrdnuća",
+  "ubjegnuti",
+  "ucvjelio",
+  "ufam",
+  "ugasuješ",
+  "uhvam",
+  "ukazo",
+  "ukragjena",
+  "umnoživa",
+  "umrijeću",
+  "umrća",
+  "usadit",
+  "ushodi",
+  "usiono",
+  "usklimati",
+  "uskrnuće",
+  "uspoznadu",
+  "ustrpjenstvo",
+  "ustrpljenstva",
+  "ustrpljenstvo",
+  "ustrpljenstvu",
+  "utočište",
+  "uzdasi",
+  "uzdignut",
+  "uzmnožiće",
+  "uzmogbudem",
+  "uzmojbudem",
+  "uzmožem",
+  "uzvisiću",
+  "vasdan",
+  "vazmenijem",
+  "velezaslužnoga",
+  "vezaja",
+  "većekrati",
+  "veživati",
+  "vigjite",
+  "visijaše",
+  "vjekuvječanstvo",
+  "vjekuvječne",
+  "vjekuvječno",
+  "vjerenico",
+  "vjerovo",
+  "vječna",
+  "vlaštju",
+  "vrjeme",
+  "vrućijeh",
+  "zadržite",
+  "zahvaleza",
+  "zahvaljivam",
+  "zapovigji",
+  "zlijeh",
+  "zlijem",
+  "zlo",
+  "zlome",
+  "ćesarico",
+  "ćućenstva",
+  "ćućenstvima",
+  "čajko",
+  "čajku",
+  "častitelja",
+  "čeljadine",
+  "četrdesetnica",
+  "čitovao",
+  "čovječiji",
+  "čudnovitoga",
+  "šožiću",
+  "štenja",
+  "šćeri",
+  "žalije",
+  "žestočina",
+  "životvorećemu"
+ ],
+ "keep": "^(Gospodine Isukrste, klanjam|Za tu tvoju žalost|Molitva)"
+}

@@ -1,0 +1,619 @@
+{
+ "title": "Različita predavanja za omladinska, djetićka, radnička i ina društva",
+ "author": "Stjepan Butura",
+ "dates": "† 24. listopada 1915.",
+ "about": "Svećenik u bolnici sestara milosrdnica u Zagrebu; predavanja je sastavio po dr. Klemensu Wagereru",
+ "translator": "",
+ "edition": "Zagreb, Nadbiskupska tiskara, 1916. (izbor: četrnaest od dvadeset i devet predavanja, bez kratkih sadržaja na početku)",
+ "written": "1915.",
+ "shelf": "sermons",
+ "order": 55,
+ "ia": "razlicita_predavanja_za_omladinska_i_ina_drustva_1916-stjepan_butura",
+ "file": 0,
+ "twin": "",
+ "evidence": "Različita predavanja za omladinska, djetićka, radnička i ina društva. Priredio: Stjepan Butura, svećenik u bolnici sestara milosrdnica. Zagreb 1916. Nadbiskupska tiskara. — Imprimatur 1. Martii 1916.",
+ "rights": "Tiskano 1916.; Stjepan Butura † 24. listopada 1915. (Pripomenak iste knjige); predavanja je „dovršio po dr. Klemensu Wagereru“ (tako u knjizi), godina njegove smrti nije nađena.",
+ "start": "^GLAVA 1\\. ",
+ "stop": "^.{0,4}Drugi dio|^19\\. Dužnosti zajednice",
+ "heads": [
+  [
+   1,
+   "^GLAVA \\d+\\. "
+  ]
+ ],
+ "titled": false,
+ "skip": "Duševno obrazovanje|zdravlje$|Budi zdrav|ženidbenom staležu",
+ "text": [
+  [
+   "(?s)\\A.*?^Prvi dio\\.$",
+   "Prvi dio."
+  ],
+  [
+   "^1\\. O unutrašnjoj samostalnosti\\. *$",
+   "\n\nGLAVA 1. O unutrašnjoj samostalnosti\n\n"
+  ],
+  [
+   "^2\\. Kako se može mladić sačuvati protiv pogibli, \\.\\n+što prijete vjeri i ćudoregju\\? *$",
+   "\n\nGLAVA 2. Kako se može mladić sačuvati protiv pogibli, što prijete vjeri i ćudoregju?\n\n"
+  ],
+  [
+   "^3\\. Duševno obrazovanje muške mladeži, koja je\\n+ostavila školu\\. *$",
+   "\n\nGLAVA 3. Duševno obrazovanje muške mladeži, koja je ostavila školu\n\n"
+  ],
+  [
+   "^4\\. Radljivost\\. *$",
+   "\n\nGLAVA 4. Radljivost\n\n"
+  ],
+  [
+   "^5\\. Mladež već treba da je Sosp.* *$",
+   "\n\nGLAVA 5. Mladež već treba da je gospodarstvena\n\n"
+  ],
+  [
+   "^6\\. Štednja ili vještina dobro gospodariti\\. *$",
+   "\n\nGLAVA 6. Štednja ili vještina dobro gospodariti\n\n"
+  ],
+  [
+   "^7\\. Uljudnost\\. *$",
+   "\n\nGLAVA 7. Uljudnost\n\n"
+  ],
+  [
+   "^8\\. Smisao za općenitost\\. *$",
+   "\n\nGLAVA 8. Smisao za općenitost\n\n"
+  ],
+  [
+   "^9\\. Požrtvovnost\\. *$",
+   "\n\nGLAVA 9. Požrtvovnost\n\n"
+  ],
+  [
+   "^10\\. Odmor\\. *$",
+   "\n\nGLAVA 10. Odmor\n\n"
+  ],
+  [
+   "^(?:11|li)\\. Druževnost\\. *$",
+   "\n\nGLAVA 11. Druževnost\n\n"
+  ],
+  [
+   "^12\\. Koje pogrješke mora izbjegavati mladić kod\\n+štiva\\? *$",
+   "\n\nGLAVA 12. Koje pogrješke mora izbjegavati mladić kod štiva?\n\n"
+  ],
+  [
+   "^13\\. Čitanje\\. *$",
+   "\n\nGLAVA 13. Čitanje\n\n"
+  ],
+  [
+   "^14\\. Mladež i njezino zdravlje\\. *$",
+   "\n\nGLAVA 14. Mladež i njezino zdravlje\n\n"
+  ],
+  [
+   "^15\\. Budi zdrav! *$",
+   "\n\nGLAVA 15. Budi zdrav!\n\n"
+  ],
+  [
+   "^16\\. Nešto o ženidbenom staležu\\. *$",
+   "\n\nGLAVA 16. Nešto o ženidbenom staležu\n\n"
+  ],
+  [
+   "^17\\. Vrijednost religije za zemaljsko blagostojanje\\.+ *$",
+   "\n\nGLAVA 17. Vrijednost religije za zemaljsko blagostojanje\n\n"
+  ],
+  [
+   "^18\\. Zapovijedi naše religije i zemaljsko blago-\\n+stojanje\\. *$",
+   "\n\nGLAVA 18. Zapovijedi naše religije i zemaljsko blagostojanje\n\n"
+  ],
+  [
+   "(?s)^\\W{0,3}Sadržaj:.*?^(?=\\W{0,2}(Uvod|Rasprava))",
+   "\n"
+  ],
+  [
+   "^\\W{0,3}(Uvod|Rasprava|Zaključak)\\W*$",
+   "\n"
+  ],
+  [
+   "raspo\\+\\s*\\n+",
+   "raspo-\n"
+  ],
+  [
+   "nje\\+\\s*\\n+\\W*gova",
+   "njegova"
+  ],
+  [
+   "razlik&vati",
+   "razlikovati"
+  ],
+  [
+   "€ oči",
+   "oči"
+  ],
+  [
+   " \\+ 0 2ea lolo neo j",
+   ""
+  ],
+  [
+   "«<odregjeno",
+   "odregjeno"
+  ],
+  [
+   "— >|—>",
+   "—"
+  ],
+  [
+   "^\\W{0,3}[\\dA-Za-z]{0,5}\\W{0,3}$",
+   ""
+  ],
+  [
+   "(?s)^ki: ne daje ništa ia\\. ik taka.{0,140}?\\(W\\. Humboldt\\.\\)",
+   "[…]"
+  ],
+  [
+   "^[«“\\-.:,_*]{1,2}(?=[a-zčšž])",
+   ""
+  ],
+  [
+   "(?<=[a-zčšžćđ])[.,]?:(?=[a-zčšž])",
+   " "
+  ],
+  [
+   "(?<= )[:._](?=[a-zčšž]{2})",
+   ""
+  ],
+  [
+   "(?<=[a-zčšžć])_(?= )",
+   ""
+  ],
+  [
+   "«-\\s*\\n+(?=ćivati)",
+   "-\n"
+  ],
+  [
+   "^li\\. Pravila",
+   "II. Pravila"
+  ],
+  [
+   "zemljiit\\.d\\.",
+   "zemlji i t. d."
+  ],
+  [
+   "^K 2\\. c\\.",
+   "K 2. c)"
+  ],
+  [
+   "maša mladež",
+   "naša mladež"
+  ],
+  [
+   "-- ?$",
+   "-"
+  ],
+  [
+   "stvo“\\s*\\n+\\s*rite",
+   "stvorite"
+  ],
+  [
+   "dohoike",
+   "dohotke"
+  ],
+  [
+   "Na zemlji smo dau? ?n?e?bo? ?dogjemo",
+   "Na zemlji smo da u nebo dogjemo"
+  ]
+ ],
+ "rename": {
+  "GLAVA 1. O unutrašnjoj samostalnosti": "1. O unutrašnjoj samostalnosti",
+  "GLAVA 2. Kako se može mladić sačuvati protiv pogibli, što prijete vjeri i ćudoregju?": "2. Kako se može mladić sačuvati protiv pogibli, što prijete vjeri i ćudoregju?",
+  "GLAVA 3. Duševno obrazovanje muške mladeži, koja je ostavila školu": "3. Duševno obrazovanje muške mladeži, koja je ostavila školu",
+  "GLAVA 4. Radljivost": "4. Radljivost",
+  "GLAVA 5. Mladež već treba da je gospodarstvena": "5. Mladež već treba da je gospodarstvena",
+  "GLAVA 6. Štednja ili vještina dobro gospodariti": "6. Štednja ili vještina dobro gospodariti",
+  "GLAVA 7. Uljudnost": "7. Uljudnost",
+  "GLAVA 8. Smisao za općenitost": "8. Smisao za općenitost",
+  "GLAVA 9. Požrtvovnost": "9. Požrtvovnost",
+  "GLAVA 10. Odmor": "10. Odmor",
+  "GLAVA 11. Druževnost": "11. Druževnost",
+  "GLAVA 12. Koje pogrješke mora izbjegavati mladić kod štiva?": "12. Koje pogrješke mora izbjegavati mladić kod štiva?",
+  "GLAVA 13. Čitanje": "13. Čitanje",
+  "GLAVA 14. Mladež i njezino zdravlje": "14. Mladež i njezino zdravlje",
+  "GLAVA 15. Budi zdrav!": "15. Budi zdrav!",
+  "GLAVA 16. Nešto o ženidbenom staležu": "16. Nešto o ženidbenom staležu",
+  "GLAVA 17. Vrijednost religije za zemaljsko blagostojanje": "17. Vrijednost religije za zemaljsko blagostojanje",
+  "GLAVA 18. Zapovijedi naše religije i zemaljsko blagostojanje": "18. Zapovijedi naše religije i zemaljsko blagostojanje"
+ },
+ "names": [
+  "alarmovanje",
+  "blagosovan",
+  "blagostojanja",
+  "blagostojanje",
+  "blagostojanju",
+  "bojazljivo",
+  "callidi",
+  "civilizovanim",
+  "columbae",
+  "daljnoga",
+  "darenje",
+  "diću",
+  "djetiće",
+  "djetićska",
+  "djetićskog",
+  "djetićskom",
+  "dječko",
+  "dosadanjoj",
+  "dosadanjom",
+  "druževnost",
+  "druževnosti",
+  "gjajima",
+  "gombalačka",
+  "gombalačkih",
+  "gospodarstvenost",
+  "gospodarstvenosti",
+  "gratifikacija",
+  "herojičkim",
+  "indirekte",
+  "indirektno",
+  "industrijalnog",
+  "interesovati",
+  "interesuje",
+  "inžinira",
+  "iskvaruje",
+  "istraživaoce",
+  "izdavaj",
+  "izmognete",
+  "jestvene",
+  "jevtin",
+  "jevtina",
+  "kolportaža",
+  "kolportažu",
+  "konflikat",
+  "konsumpcija",
+  "kratkovidi",
+  "lectorem",
+  "ljenjarenje",
+  "ljenča",
+  "nadnaravskim",
+  "nadnaravsku",
+  "nadvlagjivati",
+  "nadvlagjuj",
+  "nadvlagjuješ",
+  "nahvalice",
+  "naravoslovlja",
+  "naravskim",
+  "nemrsu",
+  "nenaobrazovan",
+  "opreznij",
+  "organizovani",
+  "osnovku",
+  "otmenije",
+  "pjani",
+  "pomenutog",
+  "poregjuju",
+  "pothvatnicima",
+  "pothvatnik",
+  "pothvatnika",
+  "prepozan",
+  "prevršujući",
+  "priukom",
+  "priuku",
+  "privilegovanih",
+  "prkošljiv",
+  "prosipavaju",
+  "proturad",
+  "proživljujemo",
+  "racijonalno",
+  "radljivost",
+  "radljivosti",
+  "razabirate",
+  "reklame",
+  "religijoznim",
+  "religijoznu",
+  "rezbom",
+  "risanje",
+  "sažaljavanja",
+  "sebrine",
+  "serpentes",
+  "snodan",
+  "spisova",
+  "sveskama",
+  "tiranizovati",
+  "trainiraju",
+  "trainirati",
+  "trottoira",
+  "udušeno",
+  "ugrezlo",
+  "usavrša",
+  "usavršavanjem",
+  "uzajmične",
+  "uzajmično",
+  "veleindustrija",
+  "vojništvo",
+  "vumijeće",
+  "zadušljivosti",
+  "zakršljave",
+  "zamjenitoj",
+  "zaodjeta",
+  "zbudne",
+  "zemskog",
+  "zemskom",
+  "širno",
+  "živčevlje"
+ ],
+ "fix": [
+  [
+   "(?<!\\w)sađa(?!\\w)",
+   "sada"
+  ],
+  [
+   "(?<!\\w)dau(?!\\w)",
+   "dan"
+  ],
+  [
+   "(?<!\\w)jedari(?!\\w)",
+   "jedan"
+  ],
+  [
+   "(?<!\\w)hasljeduje(?!\\w)",
+   "nasljeduje"
+  ],
+  [
+   "(?<!\\w)snagukako(?!\\w)",
+   "snagu kako"
+  ],
+  [
+   "(?<!\\w)jemalo(?!\\w)",
+   "je malo"
+  ],
+  [
+   "(?<!\\w)radnovrijeme(?!\\w)",
+   "radno vrijeme"
+  ],
+  [
+   "(?<!\\w)možemobožanskoga(?!\\w)",
+   "možemo božanskoga"
+  ],
+  [
+   "(?<!\\w)maučio(?!\\w)",
+   "naučio"
+  ],
+  [
+   "(?<!\\w)radionicisamo(?!\\w)",
+   "radionici samo"
+  ],
+  [
+   "(?<!\\w)iposao(?!\\w)",
+   "i posao"
+  ],
+  [
+   "(?<!\\w)zovemomi(?!\\w)",
+   "zovemo mi"
+  ],
+  [
+   "(?<!\\w)dobrosviju(?!\\w)",
+   "dobro sviju"
+  ],
+  [
+   "(?<!\\w)savjesnopaziti(?!\\w)",
+   "savjesno paziti"
+  ],
+  [
+   "(?<!\\w)trpeštetu(?!\\w)",
+   "trpe štetu"
+  ],
+  [
+   "(?<!\\w)budesmisla(?!\\w)",
+   "bude smisla"
+  ],
+  [
+   "(?<!\\w)jestvar(?!\\w)",
+   "je stvar"
+  ],
+  [
+   "(?<!\\w)vršesedme(?!\\w)",
+   "vrše sedme"
+  ],
+  [
+   "(?<!\\w)krjepostito(?!\\w)",
+   "krjeposti to"
+  ],
+  [
+   "(?<!\\w)mnaučnjaka(?!\\w)",
+   "naučnjaka"
+  ],
+  [
+   "(?<!\\w)pozžrtvovii(?!\\w)",
+   "požrtvovni"
+  ],
+  [
+   "(?<!\\w)čuw(?!\\w)",
+   "čuo"
+  ],
+  [
+   "(?<!\\w)samoonda(?!\\w)",
+   "samo onda"
+  ],
+  [
+   "(?<!\\w)daisam(?!\\w)",
+   "da i sam"
+  ],
+  [
+   "(?<!\\w)zajednodobre(?!\\w)",
+   "zajedno dobre"
+  ],
+  [
+   "(?<!\\w)mnogogsu(?!\\w)",
+   "mnogo su"
+  ],
+  [
+   "(?<!\\w)kamodrugamo(?!\\w)",
+   "kamo drugamo"
+  ],
+  [
+   "(?<!\\w)znademoi(?!\\w)",
+   "znademo i"
+  ],
+  [
+   "(?<!\\w)jednogeslo(?!\\w)",
+   "jedno geslo"
+  ],
+  [
+   "(?<!\\w)prijateljemegju(?!\\w)",
+   "prijatelje megju"
+  ],
+  [
+   "(?<!\\w)radosavjetovati(?!\\w)",
+   "rado savjetovati"
+  ],
+  [
+   "(?<!\\w)imorate(?!\\w)",
+   "i morate"
+  ],
+  [
+   "(?<!\\w)socijalđemokratskim(?!\\w)",
+   "socijaldemokratskim"
+  ],
+  [
+   "(?<!\\w)gjaći(?!\\w)",
+   "gjaci"
+  ],
+  [
+   "(?<!\\w)učvrstitega(?!\\w)",
+   "učvrstite ga"
+  ],
+  [
+   "(?<!\\w)pSvaki(?!\\w)",
+   "Svaki"
+  ],
+  [
+   "(?<!\\w)pSve(?!\\w)",
+   "Sve"
+  ],
+  [
+   "(?<!\\w)sedapače(?!\\w)",
+   "se dapače"
+  ],
+  [
+   "(?<!\\w)vrijćme(?!\\w)",
+   "vrijeme"
+  ],
+  [
+   "(?<!\\w)ražveseljava(?!\\w)",
+   "razveseljava"
+  ],
+  [
+   "(?<!\\w)dobropaziti(?!\\w)",
+   "dobro paziti"
+  ],
+  [
+   "(?<!\\w)smijetečitati(?!\\w)",
+   "smijete čitati"
+  ],
+  [
+   "(?<!\\w)odvišel(?!\\w)",
+   "odviše!"
+  ],
+  [
+   "(?<!\\w)tomiu(?!\\w)",
+   "tomu"
+  ],
+  [
+   "(?<!\\w)važanii(?!\\w)",
+   "važan i"
+  ],
+  [
+   "(?<!\\w)našemolitve(?!\\w)",
+   "naše molitve"
+  ],
+  [
+   "(?<!\\w)suncakoja(?!\\w)",
+   "sunca koja"
+  ],
+  [
+   "(?<!\\w)vrazvija(?!\\w)",
+   "razvija"
+  ],
+  [
+   "(?<!\\w)pogiblizašto(?!\\w)",
+   "pogibli zašto"
+  ],
+  [
+   "(?<!\\w)ušavrsavanjem(?!\\w)",
+   "usavršavanjem"
+  ],
+  [
+   "(?<!\\w)zaglćdati(?!\\w)",
+   "zagledati"
+  ],
+  [
+   "(?<!\\w)havesti(?!\\w)",
+   "navesti"
+  ],
+  [
+   "(?<!\\w)cpravdana(?!\\w)",
+   "opravdana"
+  ],
+  [
+   "(?<!\\w)ivornicu(?!\\w)",
+   "tvornicu"
+  ],
+  [
+   "(?<!\\w)ivornica(?!\\w)",
+   "tvornica"
+  ],
+  [
+   "(?<!\\w)orga\\ nizam(?!\\w)",
+   "organizam"
+  ],
+  [
+   "(?<!\\w)otpla\\ ćivati(?!\\w)",
+   "otplaćivati"
+  ],
+  [
+   "(?<!\\w)gimna\\ stičkim(?!\\w)",
+   "gimnastičkim"
+  ],
+  [
+   "(?<!\\w)religi\\ joznim(?!\\w)",
+   "religijoznim"
+  ],
+  [
+   "(?<!\\w)blago\\ stojanje(?!\\w)",
+   "blagostojanje"
+  ],
+  [
+   "(?<!\\w)ne\\ vjeta(?!\\w)",
+   "nevjeta"
+  ],
+  [
+   "(?<!\\w)glav\\ nom(?!\\w)",
+   "glavnom"
+  ],
+  [
+   "(?<!\\w)rasklimainost(?!\\w)",
+   "rasklimanost"
+  ],
+  [
+   "\\.\\.(?!\\.)(?= |$)",
+   "."
+  ],
+  [
+   " +([,;])",
+   "\\1"
+  ],
+  [
+   "(?<=[a-zčšžćđ]{4})\\. (?=[a-zčšž])",
+   " "
+  ],
+  [
+   "(?<=[a-zčšž]),[.,](?= )",
+   ","
+  ],
+  [
+   "(?<=[a-zčšž])[,:]\\.$",
+   ","
+  ],
+  [
+   "Na zemlji smo dan nebo dogjemo",
+   "Na zemlji smo da u nebo dogjemo"
+  ],
+  [
+   "^\\. (?=[A-ZČŠŽ])",
+   ""
+  ]
+ ]
+}

@@ -15,6 +15,7 @@
  "rights": "Izvorno hrvatsko djelo, tiskano 1927.; o. Matija Kulunčić D. I. rođen je 15. 2. 1855. u Subotici, umro 24. 6. 1945. u Zagrebu (Jesuit Online Necrology, Boston College: „Kulunčić, Matthias”). Više od 70 godina od smrti.",
  "start": "^PRVI TJEDAN PO DUHOVIMA",
  "stop": "^GDJE JE ŠTO",
+ "skip": "(253|267|281)\\. Nedjelja",
  "text": [
   [
    "^FONEDJELJAK",
@@ -75,6 +76,10 @@
   [
    "^SUBOTA: >»KOGA ZA NAS RODILA SIL«$",
    "SUBOTA: »KOGA ZA NAS RODILA SI!«"
+  ],
+  [
+   "^\\W*\\w{1,2}\\W{1,3}TOČKA: BOG NAS SILI",
+   "3. TOČKA: BOG NAS SILI"
   ],
   [
    "^NEDJELJA: ISUSU DONESOŠE pr$",
@@ -180,10 +185,146 @@
   ]
  ],
  "titled": false,
- "keep": "^\\W*[12]\\. PREDVJ\\.",
+ "keep": "[a-zčćžšđ]{3}",
  "whole": true,
  "sub": [],
  "fix": [
+  [
+   "je elidm 1\\\\.",
+   "je […] 1."
+  ],
+  [
+   "pobožnim ia strjelovitim",
+   "pobožnim i strjelovitim"
+  ],
+  [
+   "se snadlstsiima.*?bljava,",
+   "se sredstvima, što sv. Crkva […],"
+  ],
+  [
+   "jednoga kneza iar",
+   "jednoga kneza far"
+  ],
+  [
+   "\\\\bzl9činaca",
+   "zločinaca"
+  ],
+  [
+   "iscijelio Spantieli .0- ?vori",
+   "iscijelio Spasitelj, govori"
+  ],
+  [
+   "sjenic4",
+   "sjenica"
+  ],
+  [
+   "vi. svoje",
+   "vi, svoje"
+  ],
+  [
+   "\\\\b#susovu",
+   "Isusovu"
+  ],
+  [
+   "svepa sove",
+   "svega sebe"
+  ],
+  [
+   "snama zajedno",
+   "s nama zajedno"
+  ],
+  [
+   "se i vić",
+   "se i vi"
+  ],
+  [
+   "\\\\bsBog",
+   "s Bog"
+  ],
+  [
+   "svelikim",
+   "s velikim"
+  ],
+  [
+   "ćeš to poprimi\\\" pw.*$",
+   "ćeš to popra[…]"
+  ],
+  [
+   "^— dii\\.$",
+   ""
+  ],
+  [
+   "danas popra$",
+   "danas popraviti."
+  ],
+  [
+   "\\bseobi\\b",
+   "sebi"
+  ],
+  [
+   "u 83\\., korist",
+   "u 3. korist"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{3}) d (?=[a-zčćžšđ]{3})",
+   " i "
+  ],
+  [
+   "(?<= )['‘’“”\\\"^*_•■><|®©&§°=]+ (?=[A-ZČĆŽŠĐa-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=\\w),[*^_'](?=[a-zčćžšđ])",
+   ", "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{3})[“”\\\"](?=[ ,.;])(?<!„)",
+   ""
+  ],
+  [
+   "([.!?»«])[“”\\\"*^](?= |$)",
+   "\\1"
+  ],
+  [
+   "\\bsOčenašem",
+   "s Očenašem"
+  ],
+  [
+   "(?<=[.!?»«)]) [jJ|] (?=[A-ZČĆŽŠĐ])",
+   " "
+  ],
+  [
+   "(?<=[.!?,;«):]) ['‘’“”^*_/•■>|] ?(?=[A-ZČĆŽŠĐa-zčćžšđ»])",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ]{2})[*^_|](?=[ ,.;])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])[>/](?= )",
+   ""
+  ],
+  [
+   "(?<=\\w)[“](?= [a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ]{2})\\.(?=[a-zčćžšđ]{3})",
+   " "
+  ],
+  [
+   "(?<= )[*^_](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^[ilI|]U (?=[a-z])",
+   "U "
+  ],
+  [
+   "\\bI-z\\b",
+   "iz"
+  ],
   [
    "(?<![\\w'])[il]([A-ZČĆŽŠĐ])(?=[a-zčćžšđ]+)",
    "\\1"
@@ -219,6 +360,90 @@
   [
    "(?<=\\w)[-.,]?[«]■$",
    "«."
+  ],
+  [
+   "(?<=[a-zčćžšđ])- ?[-.,'>*|«“_\\\\]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "^\\W{0,2}[i1Il4]{1,2}[.,] ?PREDVJ",
+   "1. PREDVJ"
+  ],
+  [
+   "(?<=; u )8\\.(?= [a-zčćžšđ])",
+   "3."
+  ],
+  [
+   "(?<= )[-—.:»]*[=_][-—.:=_»d]{4,}[d:»\\d.a-]*",
+   ""
+  ],
+  [
+   "(?<= )[\\\\|>*<#](?= )",
+   ""
+  ],
+  [
+   "#(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "([.!?»)]|«\\.?)(?: ?['’_;:•\\-—,]+| X)[ .]*$",
+   "\\1"
+  ],
+  [
+   "(Zdravomarij(?:om|u)\\.) \\W?[\\dA-Za-z. ]{1,9}$",
+   "\\1"
+  ],
+  [
+   "\\s+['’]$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])(?: ?[-—;:]|,)$",
+   "."
+  ],
+  [
+   "\\bZdr(?:avoma|avo|a)-?\\.?$",
+   "Zdravomarijom."
+  ],
+  [
+   "(?<=[a-zčćžšđ])!?\\.\\.$",
+   "."
+  ],
+  [
+   "\\b(Dovrši (?:razmatranje )?s Očenašem i Zdravomarijom)\\.[^.]*$",
+   "\\1."
+  ],
+  [
+   "(?<=[.!?«)]) [iXšE]$",
+   ""
+  ],
+  [
+   "\\. poe$",
+   "."
+  ],
+  [
+   "kući, kE- i$",
+   "kući."
+  ],
+  [
+   "^= ",
+   ""
+  ],
+  [
+   "^S\\. M\\. V\\. S\\. 8B.*$",
+   ""
+  ],
+  [
+   "^i (?=[A-ZČĆŽŠĐ])|^o(?=»)|^ž (?=1\\. PRED)",
+   ""
+  ],
+  [
+   "\\bsBog",
+   "s Bog"
+  ],
+  [
+   "\\bProsvijetli",
+   "Prosvijetli"
   ],
   [
    "\\bni jesu\\b",
@@ -295,6 +520,318 @@
   [
    "(?<= )<+(?=[A-Za-z])",
    "»"
+  ],
+  [
+   "(?<!\\w)A’brahamove(?!\\w)",
+   "Abrahamove"
+  ],
+  [
+   "(?<!\\w)M,'ariju(?!\\w)",
+   "Mariju"
+  ],
+  [
+   "(?<!\\w)uništi't(?!\\w)",
+   "uništit"
+  ],
+  [
+   "(?<!\\w)Svemožn\\-i(?!\\w)",
+   "Svemožni"
+  ],
+  [
+   "(?<!\\w)m'agnet(?!\\w)",
+   "magnet"
+  ],
+  [
+   "(?<!\\w)d/uši(?!\\w)",
+   "duši"
+  ],
+  [
+   "(?<!\\w)Ota\\-c(?!\\w)",
+   "Otac"
+  ],
+  [
+   "(?<!\\w)djevičan\\-stva(?!\\w)",
+   "djevičanstva"
+  ],
+  [
+   "(?<!\\w)htjel'i(?!\\w)",
+   "htjeli"
+  ],
+  [
+   "(?<!\\w)n'aučao(?!\\w)",
+   "naučao"
+  ],
+  [
+   "(?<!\\w)Bonaven/tura(?!\\w)",
+   "Bonaventura"
+  ],
+  [
+   "(?<!\\w)Preds\\|tavi(?!\\w)",
+   "Predstavi"
+  ],
+  [
+   "(?<!\\w)Ma'tej(?!\\w)",
+   "Matej"
+  ],
+  [
+   "(?<!\\w)putev'i(?!\\w)",
+   "putevi"
+  ],
+  [
+   "(?<!\\w)čas\\.t(?!\\w)",
+   "čast"
+  ],
+  [
+   "(?<!\\w)u'tjehi(?!\\w)",
+   "utjehi"
+  ],
+  [
+   "(?<!\\w)D'jete(?!\\w)",
+   "Djete"
+  ],
+  [
+   "(?<!\\w)čas't(?!\\w)",
+   "čast"
+  ],
+  [
+   "(?<!\\w)svi'h(?!\\w)",
+   "svih"
+  ],
+  [
+   "(?<!\\w)prijaznos't(?!\\w)",
+   "prijaznost"
+  ],
+  [
+   "(?<!\\w)uistin'u(?!\\w)",
+   "uistinu"
+  ],
+  [
+   "(?<!\\w)m'učenika(?!\\w)",
+   "mučenika"
+  ],
+  [
+   "(?<!\\w)njem\\.e(?!\\w)",
+   "njeme"
+  ],
+  [
+   "(?<!\\w)Gregorij\\-e(?!\\w)",
+   "Gregorije"
+  ],
+  [
+   "(?<!\\w)N'ijesi(?!\\w)",
+   "Nijesi"
+  ],
+  [
+   "(?<!\\w)Bog'a(?!\\w)",
+   "Boga"
+  ],
+  [
+   "(?<!\\w)Ma'teja(?!\\w)",
+   "Mateja"
+  ],
+  [
+   "(?<!\\w)u/istinu(?!\\w)",
+   "uistinu"
+  ],
+  [
+   "(?<!\\w)natkrili/la(?!\\w)",
+   "natkrilila"
+  ],
+  [
+   "(?<!\\w)podnos'i(?!\\w)",
+   "podnosi"
+  ],
+  [
+   "(?<!\\w)Ka'ko(?!\\w)",
+   "Kako"
+  ],
+  [
+   "(?<!\\w)zaš\\|to(?!\\w)",
+   "zašto"
+  ],
+  [
+   "(?<!\\w)s'tepena(?!\\w)",
+   "stepena"
+  ],
+  [
+   "(?<!\\w)ud/jeli(?!\\w)",
+   "udjeli"
+  ],
+  [
+   "(?<=[a-zčćžšđ][aou])\\](?=[ ,.;])",
+   "j"
+  ],
+  [
+   "\\b([Nn])asljeđuj",
+   "\\1asljeduj"
+  ],
+  [
+   "\\bs[Vv]\\.(?=[A-ZČ])",
+   "sv. "
+  ],
+  [
+   "\\bsV\\b",
+   "sv"
+  ],
+  [
+   "(?<=[a-zčćžšđ])V(?=[a-zčćžšđ])",
+   "v"
+  ],
+  [
+   "\\bs\\\\+(?=o[jgm]|aki|e\\b)",
+   "sv"
+  ],
+  [
+   "\\bs\\\\+(?=[. ])",
+   "sv."
+  ],
+  [
+   "(?<= )[{|<](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžšđ])\\\\ (?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]voga(?!\\w)",
+   "svoga"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]vojega(?!\\w)",
+   "svojega"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]voj(?!\\w)",
+   "svoj"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]voje(?!\\w)",
+   "svoje"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]vojim(?!\\w)",
+   "svojim"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]vojem(?!\\w)",
+   "svojem"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]vom(?!\\w)",
+   "svom"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]ve(?!\\w)",
+   "sve"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]v(?!\\w)",
+   "sv"
+  ],
+  [
+   "(?<![\\w'])z[,:;|/*!'’]a(?!\\w)",
+   "za"
+  ],
+  [
+   "(?<![\\w'])d[,:;|/*!'’]a(?!\\w)",
+   "da"
+  ],
+  [
+   "(?<![\\w'])v[,:;|/*!'’]i(?!\\w)",
+   "vi"
+  ],
+  [
+   "(?<![\\w'])t[,:;|/*!'’]i(?!\\w)",
+   "ti"
+  ],
+  [
+   "(?<![\\w'])j[,:;|/*!'’]e(?!\\w)",
+   "je"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]u(?!\\w)",
+   "su"
+  ],
+  [
+   "(?<![\\w'])n[,:;|/*!'’]a(?!\\w)",
+   "na"
+  ],
+  [
+   "(?<![\\w'])n[,:;|/*!'’]am(?!\\w)",
+   "nam"
+  ],
+  [
+   "(?<![\\w'])n[,:;|/*!'’]as(?!\\w)",
+   "nas"
+  ],
+  [
+   "(?<![\\w'])t[,:;|/*!'’]o(?!\\w)",
+   "to"
+  ],
+  [
+   "(?<![\\w'])m[,:;|/*!'’]e(?!\\w)",
+   "me"
+  ],
+  [
+   "(?<![\\w'])m[,:;|/*!'’]i(?!\\w)",
+   "mi"
+  ],
+  [
+   "(?<![\\w'])t[,:;|/*!'’]e(?!\\w)",
+   "te"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]e(?!\\w)",
+   "se"
+  ],
+  [
+   "(?<![\\w'])o[,:;|/*!'’]d(?!\\w)",
+   "od"
+  ],
+  [
+   "(?<![\\w'])g[,:;|/*!'’]a(?!\\w)",
+   "ga"
+  ],
+  [
+   "(?<![\\w'])i[,:;|/*!'’]z(?!\\w)",
+   "iz"
+  ],
+  [
+   "(?<![\\w'])s[,:;|/*!'’]i(?!\\w)",
+   "si"
+  ],
+  [
+   "\\bđa\\b",
+   "da"
+  ],
+  [
+   "\\bce\\b",
+   "će"
+  ],
+  [
+   "^\\W*1\\W{1,3}(?:PRED A 7 J|FREDVJ|PREDVJ)\\W{1,4}(?=[A-ZČĆŽŠĐ])",
+   "1. PREDVJ.: "
+  ],
+  [
+   "^4 PREDVJ\\.: ",
+   "1. PREDVJ.: "
+  ],
+  [
+   "farisej4",
+   "fariseja"
+  ],
+  [
+   "dode ik meni",
+   "dođe k meni"
+  ],
+  [
+   "\\.najvećega »Pravednika",
+   "najvećega Pravednika"
+  ],
+  [
+   "svi Josip",
+   "sv. Josip"
   ]
  ],
  "words": {
@@ -555,15 +1092,26 @@
   "davlima": "đavlima",
   "davli": "đavli",
   "jludsko": "ljudsko",
-  "kučao": "kušao"
+  "kučao": "kušao",
+  "smilovac": "smilovao",
+  "njiovim": "njihovim",
+  "njegoru": "njegovu",
+  "ljubar": "ljubav"
  },
  "names": [
   "activa",
+  "adverbiis",
   "alabastrenu",
+  "angelus",
+  "annuale",
+  "anonika",
+  "asketičkih",
+  "balsam",
   "bestrpno",
   "bezakoničkih",
   "bezbožna",
   "bezdno",
+  "bigami",
   "bilinstva",
   "bilinstvu",
   "bivovanja",
@@ -587,14 +1135,23 @@
   "boguodano",
   "boguodanost",
   "borioce",
+  "bratovštini",
   "cajte",
+  "carinički",
+  "cariničkoga",
   "cemeterija",
   "charismata",
+  "christi",
   "cjelivahu",
   "cjelivom",
+  "compendio",
   "crpaj",
+  "cubicularii",
+  "custodient",
   "dadoše",
+  "dei",
   "diagnozu",
+  "dialozima",
   "dihanjem",
   "disaj",
   "disaja",
@@ -602,25 +1159,40 @@
   "dobroljubivi",
   "dobrotvorac",
   "dobrotvoreći",
+  "doctor",
+  "dogmatizacije",
   "dolnjih",
   "domašnjima",
+  "doprineo",
   "doprinesoše",
+  "doprinio",
   "dostojale",
   "dotik",
   "dovedoste",
   "dočnemo",
+  "dvanaestgodišnjeg",
   "dvanaestgodišnjega",
   "dvanaestgodišnji",
+  "dvorbi",
   "dvorescu",
+  "dvorio",
   "efeškom",
+  "egzegeti",
+  "egzegetima",
   "episkopat",
+  "exercituum",
   "fariseizam",
+  "folijaninom",
   "geheni",
+  "gnjevljivi",
   "gnjusobu",
   "godovanjem",
+  "goljen",
   "hajan",
   "heroičan",
+  "heroična",
   "heroičnu",
+  "herojičkim",
   "hierarkije",
   "himnus",
   "hitrošt",
@@ -634,9 +1206,11 @@
   "iscijeljenih",
   "iscijeljenima",
   "iscjelivanja",
+  "iscjelivao",
   "iscrpive",
   "iscrpivo",
   "iscrpljuje",
+  "iskazivahu",
   "iskušnog",
   "ismjehavati",
   "ispitivajuć",
@@ -655,13 +1229,19 @@
   "izvrćali",
   "izvršivajući",
   "izvrštinama",
+  "jačilo",
   "jubilarske",
   "junašivom",
   "junaštvom",
   "jutrašnjem",
+  "kapitulum",
+  "katekizovao",
   "kavgadžije",
   "kazneći",
+  "kerubima",
+  "kitnjast",
   "klanjalice",
+  "ključonoše",
   "korbe",
   "kormilarstvo",
   "kostrijelom",
@@ -669,16 +1249,23 @@
   "krepči",
   "krepčijega",
   "kritizovanje",
+  "krivovjerce",
   "krunisa",
   "krunisanju",
+  "kvaterni",
+  "labia",
+  "lajici",
   "lauretskih",
   "lebdijaše",
+  "legem",
   "licemjerca",
   "lisici",
   "lješinama",
+  "ljubezljivošću",
   "ljubeznija",
   "ljubeznijega",
   "ljubeznijemu",
+  "ljubezno",
   "ludaci",
   "luknjama",
   "magare",
@@ -686,6 +1273,11 @@
   "magaričinu",
   "malodušan",
   "malovjernost",
+  "medotokom",
+  "medvjedima",
+  "mellifluus",
+  "meremur",
+  "milopoj",
   "milostinjom",
   "mimonaravnu",
   "mimonaravske",
@@ -694,16 +1286,23 @@
   "mimonaravskim",
   "mimonaravsku",
   "mironosci",
+  "misijonare",
+  "misijonarima",
   "monstranca",
+  "moto",
   "možebiti",
   "mrtvi",
   "mrzlost",
+  "muhamedovce",
+  "nadbiskup",
   "nadvjesti",
   "najbezgrješnijom",
   "najblaženija",
   "najblažija",
   "najbožanstvenije",
+  "najbožanstveniji",
   "najdostojnija",
+  "najkrepče",
   "najljubeznije",
   "najljubeznijega",
   "najljubeznijoj",
@@ -727,6 +1326,7 @@
   "nasljednika",
   "naspinjali",
   "naticala",
+  "natkrilila",
   "naučitelji",
   "navješćala",
   "nazočnosti",
@@ -741,8 +1341,10 @@
   "nekakim",
   "neljubezan",
   "neljubezni",
+  "nemogav",
   "nenatkriljivi",
   "neozleđena",
+  "nepobjedljivi",
   "nepresahnjive",
   "nepresahnjivi",
   "nepresahnjivih",
@@ -755,26 +1357,35 @@
   "nesrećnog",
   "nesrećnu",
   "neumrtven",
+  "neumrtvena",
   "nezočnosti",
   "nećutljivo",
+  "niskoćom",
   "nopristupačno",
   "nosioc",
   "novavca",
   "novoobraćenim",
   "novozavjetnih",
   "obdržavajući",
+  "obeskrepljujmo",
   "obešćašćenje",
   "obilazih",
   "obljutavjelih",
   "obmamljuju",
+  "obrezava",
+  "ocrniše",
   "odnemarivati",
   "odriješujem",
   "oduravaj",
   "oduravaš",
+  "oficijuma",
   "oglasimo",
   "okorjela",
   "okrnuto",
   "okužavaju",
+  "okuženika",
+  "okuženike",
+  "omalovažuješ",
   "omlitavimo",
   "opaziv",
   "opetuj",
@@ -783,9 +1394,11 @@
   "oprosnoj",
   "oprovrgne",
   "opstojećim",
+  "organizuju",
   "oskvrnjenu",
   "osnovatelju",
   "osot",
+  "ostrogonski",
   "osupnuti",
   "osvetljive",
   "otcjepljuje",
@@ -803,7 +1416,9 @@
   "patvoraču",
   "patvoriti",
   "plamtijaše",
+  "pobožnošću",
   "podnašajuć",
+  "podnašanju",
   "podređene",
   "podrugivaju",
   "podrugivajući",
@@ -813,12 +1428,14 @@
   "pogrdivanjem",
   "pogrješuješ",
   "pogrđivanje",
+  "pogrđujemo",
   "pokaznica",
   "poklonstvena",
   "poklonstvene",
   "poklonstveni",
   "poklonstveno",
   "poklonstvenu",
+  "pokrepljuju",
   "pomagajuće",
   "pomirovnu",
   "pomrčava",
@@ -826,12 +1443,17 @@
   "ponukovan",
   "ponukovanja",
   "ponukovanje",
+  "ponukovanjem",
   "ponukovanju",
+  "postojanost",
+  "posumnjate",
   "posvedbe",
   "posvedbu",
   "posvemašna",
   "posvemašno",
   "posvemašnog",
+  "posvemašnoj",
+  "posvemašnu",
   "potkopavajt",
   "potvrđenici",
   "potvrđenik",
@@ -843,6 +1465,8 @@
   "prediđuće",
   "predređenja",
   "prefaciji",
+  "prefaciju",
+  "pregnem",
   "prekosjutra",
   "preljubezna",
   "preljubezni",
@@ -860,8 +1484,12 @@
   "pretpakla",
   "pretvoriv",
   "prezbiterat",
+  "prijetijaše",
   "primaoc",
   "primaoca",
+  "primitiae",
+  "primogeniti",
+  "prinuo",
   "prionio",
   "prispodabljaju",
   "priugotovio",
@@ -881,10 +1509,15 @@
   "prozbenu",
   "proštenjištima",
   "prvijonci",
+  "psihologični",
+  "putenost",
+  "ranju",
   "rascviljena",
   "raskolništva",
   "raspoznavaju",
+  "rastresujućega",
   "rastužismo",
+  "rasvjetljenja",
   "razapinjača",
   "razdražljivost",
   "razglašivahu",
@@ -893,12 +1526,15 @@
   "ražežen",
   "redenik",
   "redeniku",
+  "rekolekcija",
   "remekdjelo",
+  "requirent",
   "revnovala",
   "revnuj",
   "revnujući",
   "rezir",
   "ribarili",
+  "risima",
   "rudstva",
   "rudstvu",
   "rukopolaganjem",
@@ -906,6 +1542,7 @@
   "sablaznik",
   "sablaznika",
   "sablaznike",
+  "sacerdotis",
   "samilosno",
   "saopćila",
   "saopćivati",
@@ -914,17 +1551,27 @@
   "sastrag",
   "satvorio",
   "satvoriti",
+  "saučenicima",
+  "savremenost",
   "sazidavati",
   "saziđat",
   "sažali",
   "sažaljivali",
   "sažaljujete",
+  "scientiam",
+  "sedamgodišnjeg",
+  "sedamgodišnjim",
+  "serafima",
+  "serafskim",
+  "sesnajstoga",
   "shodniji",
   "sibraćom",
   "sikala",
   "sinedrium",
   "sinedriumom",
+  "sjačkim",
   "sjenice",
+  "slavenskom",
   "slavičnošću",
   "slegmu",
   "snabdje",
@@ -941,6 +1588,7 @@
   "stidjet",
   "stiđahu",
   "stiđaše",
+  "stoluješ",
   "strahopočitanjem",
   "stramputičama",
   "strijelovitom",
@@ -954,9 +1602,12 @@
   "subaštinicima",
   "subaštinika",
   "subaštinikom",
+  "successivi",
+  "sunovaka",
   "suotkupiteljica",
   "suprostavlja",
   "sveudiljne",
+  "sveudiljnim",
   "sveudiljnu",
   "sveznanstvo",
   "sveznanstvu",
@@ -967,13 +1618,17 @@
   "svudašnjošću",
   "synagogama",
   "tajinstvena",
+  "tajnosna",
   "takmenja",
   "takmenje",
   "tolikom",
   "tražbu",
+  "tridesetgodišnjim",
   "trientski",
+  "tristotu",
   "trovrsne",
   "trovrsnim",
+  "trpećemu",
   "trpnjom",
   "truhlosti",
   "turkali",
@@ -991,14 +1646,21 @@
   "ulagivaju",
   "umstvene",
   "upitomiti",
+  "uplivne",
   "upotrebljenim",
   "upropašćeni",
   "upropašćeno",
+  "uskrišeni",
   "uslišanju",
+  "usmenom",
   "uspire",
+  "uspirila",
   "uspirit",
   "uspiriti",
+  "uspirivala",
+  "uspirivali",
   "uspirivaše",
+  "uspiruju",
   "usprosimo",
   "ustrudiš",
   "utamanjivati",
@@ -1011,11 +1673,17 @@
   "uzabra",
   "uzabrati",
   "uzaslušaš",
+  "uzdržljivost",
+  "uzor-majka",
+  "uzormajka",
   "uzovnika",
+  "vanredan",
   "vegetativni",
   "veleđušje",
+  "verbis",
   "vidioc",
   "vihrovi",
+  "vjerovjesnikom",
   "vjerovjesničku",
   "vrhunaravski",
   "zahvalnica",
@@ -1023,6 +1691,7 @@
   "zajedničar",
   "zaklinjanja",
   "zakonodavca",
+  "zanosito",
   "zapovjediv",
   "zasluženj",
   "zaslužna",
@@ -1042,6 +1711,9 @@
   "črknje",
   "đakona",
   "đakonat",
+  "škapulara",
+  "škapularom",
+  "škapularskoj",
   "šćaše",
   "ženidbenika",
   "žrtvice"
@@ -1236,6 +1908,7 @@
   "0. PETAK: BOG ZAPOVIJEDA DA GA LJUBIMO.": "251. Petak: Bog zapovijeda da ga ljubimo",
   "1. TOČKA: BOG ZAPOVIJEDA DA GA LJUBIMO.": "1. točka: Bog zapovijeda da ga ljubimo",
   "2. TOČKA: BOG NAS POMAŽE, DA GA LJUBIMO.": "2. točka: Bog nas pomaže, da ga ljubimo",
+  "3. TOČKA: BOG NAS SILI DA GA LJUBIMO.": "3. točka: Bog nas sili da ga ljubimo",
   "252. SUBOTA: >DAJ, DA MOLBE PRIMI MOJE<.": "252. Subota: »Daj, da molbe primi moje«",
   "1. TOČKA: PRVI RAZLOG, SKOJEGA BOG PRIJE USLIšŠA NAŠE MOLITVE, AKO GA PO MARIJI MOLIMO.": "1. točka: Prvi razlog, s kojega Bog prije usliša naše molitve, ako ga po Mariji molimo",
   "2. TOČKA: DRUGI RAZLOG, ZAŠTO BOG PRIJE USLIŠI NAŠU MOLITVU, KAD MU SE PO MARIJI MOLIMO. |": "2. točka: Drugi razlog, zašto Bog prije usliši našu molitvu, kad mu se po Mariji molimo",

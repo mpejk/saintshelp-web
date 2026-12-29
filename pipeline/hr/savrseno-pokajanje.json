@@ -1,0 +1,212 @@
+{
+ "title": "Savršeno pokajanje, zlatan nebeski ključ",
+ "author": "I. von den Driesch",
+ "dates": "",
+ "about": "Njemački pisac knjižice „Die vollkommene Reue, ein goldener Himmelsschlüssel“ (Johann von den Driesch)",
+ "translator": "A. Buljan",
+ "edition": "Sarajevo, Tiskara Vogler i drugovi, 1907.",
+ "written": "",
+ "shelf": "classics",
+ "order": 8,
+ "ia": "savrseno_pokajanje_zlatan_nebeski_kljuc_1907-i_von_den_driesch",
+ "file": 0,
+ "twin": "",
+ "evidence": "I. von den Driesch. Savršeno pokajanje zlatan nebeski ključ. Preveo A. Buljan. S dozvolom crkvene oblasti. Ciena 10 helera. Sav dobitak u dobrotvorne svrhe. SARAJEVO 1907. Tiskara Vogler i drugovi.",
+ "rights": "Tiskano 1907.; godine smrti pisca I. von den Driescha i prevoditelja A. Buljana nijesu nađene.",
+ "start": "^•Predgovor",
+ "text": [
+  [
+   "^1\\n+Šta je savršeno pokajanje\\?$",
+   "\n•1. Šta je savršeno pokajanje?\n"
+  ],
+  [
+   "^2\\n+Kako se u srdcu uzbudi savršeno\\n+pokajanje\\?$",
+   "\n•2. Kako se u srdcu uzbudi savršeno pokajanje?\n"
+  ],
+  [
+   "^3\\n+Je li težko u srdcu uzbuditi savršeno\\n+pokajanje \\?$",
+   "\n•3. Je li težko u srdcu uzbuditi savršeno pokajanje?\n"
+  ],
+  [
+   "^4\\n+Što uradi savršeno pokajanje\\?$",
+   "\n•4. Što uradi savršeno pokajanje?\n"
+  ],
+  [
+   "^5\\n+Zašto je savršeno pokanje tako zna\\-\\n+menito, pače potrebito\\?$",
+   "\n•5. Zašto je savršeno pokanje tako znamenito, pače potrebito?\n"
+  ],
+  [
+   "^6\\n+Kada dakle treba probuditi savršeno\\n+pokajanje\\?$",
+   "\n•6. Kada dakle treba probuditi savršeno pokajanje?\n"
+  ],
+  [
+   "^Po ka janje i odluka\\.$",
+   "\n•Pokajanje i odluka\n"
+  ],
+  [
+   "^Pokajanje i odluka\\.$",
+   "\n•Pokajanje i odluka (drugi obrazac)\n"
+  ],
+  [
+   "^Savršena ljubav i pokajanje\\.\\n+\\(Od sv\\. Franje Ksaverskoga\\.\\)$",
+   "\n•Savršena ljubav i pokajanje (Od sv. Franje Ksaverskoga)\n"
+  ],
+  [
+   "^Predgovor\\.$",
+   "\n•Predgovor (prevoditeljev)\n"
+  ],
+  [
+   "^Prevoditelj\\.$",
+   "Prevoditelj.\n\n•Savršeno pokajanje, zlatan nebeski ključ"
+  ],
+  [
+   "^[-—– ]*\\d{1,2}[-—– ]*$",
+   ""
+  ],
+  [
+   "(?<=[^.!?:…“\\\"\\n])\\n\\n+(?=[a-zčćđšž])",
+   "\\n"
+  ],
+  [
+   "(?<=\\w)-\\n\\n+(?=[a-zčćđšž])",
+   "-\\n"
+  ],
+  [
+   " —\\n+(?=[a-zčćđšžA-ZČŠŽ„»,])",
+   " — "
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^•[^•]"
+  ],
+  [
+   2,
+   "^••[^•]"
+  ]
+ ],
+ "titled": false,
+ "poems": 45,
+ "fix": [
+  [
+   "Dragi čitatelja!",
+   "Dragi čitatelju!"
+  ],
+  [
+   "grielia; to",
+   "grieha; to"
+  ],
+  [
+   "od srdea",
+   "od srdca"
+  ],
+  [
+   "Poeni večeras",
+   "Počni večeras"
+  ],
+  [
+   "griehe\\. u S tim",
+   "griehe.“ S tim"
+  ],
+  [
+   "Tuđe dakle ima",
+   "Tude dakle ima"
+  ],
+  [
+   "već listani od",
+   "već ustani od"
+  ],
+  [
+   "oprosti mil Od",
+   "oprosti mi! Od"
+  ],
+  [
+   "griesima— |grie- ?sima",
+   "griesima"
+  ],
+  [
+   "da istom naciju",
+   "da istom nadju"
+  ],
+  [
+   "te je B k sebi",
+   "te je „k sebi"
+  ],
+  [
+   "pogodbu' koju",
+   "pogodbu, koju"
+  ],
+  [
+   "uviedio",
+   "uvriedio"
+  ],
+  [
+   "ako ga molio",
+   "ako ga moliš"
+  ],
+  [
+   "A1 ne",
+   "Al ne"
+  ],
+  [
+   "⏎ 1 rad grieha|\\\\n1 rad grieha",
+   "\\\\nI rad grieha"
+  ],
+  [
+   "\\\\n1 ja ću",
+   "\\\\nI ja ću"
+  ],
+  [
+   "ođkupio",
+   "odkupio"
+  ],
+  [
+   "pasti n naručaj",
+   "pasti u naručaj"
+  ],
+  [
+   "Ijubezljiva",
+   "ljubezljiva"
+  ],
+  [
+   "bogo-? ?Ijubno",
+   "bogoljubno"
+  ],
+  [
+   "smrtn oj",
+   "smrtnoj"
+  ],
+  [
+   "Kriste I pravi",
+   "Kriste! pravi"
+  ],
+  [
+   "ljubezan i što ni u je",
+   "ljubezan i što mu je"
+  ],
+  [
+   "osobito, jer sam te \\.\\.šta",
+   "osobito, jer sam te ...“ šta"
+  ],
+  [
+   "griesima— \\d+",
+   "griesima"
+  ]
+ ],
+ "names": [
+  "ključonoše",
+  "ljubezljiva",
+  "ustnicama",
+  "molitvenjaku",
+  "stepenova",
+  "najžarčiju",
+  "nepogrešljiva",
+  "žalostnomu",
+  "radinija",
+  "otčenaša",
+  "zapomagaj",
+  "najljubeznijeg",
+  "preljubljezni"
+ ]
+}

@@ -1,0 +1,1486 @@
+{
+ "title": "Priručnik Počasne straže Presvetoga Srca Isusova",
+ "author": "Svećenik samostanskoga Trećega reda sv. Franje (F. S. D.)",
+ "dates": "19. stoljeće",
+ "about": "Franjevac trećoredac, sastavljač priručnika Počasne straže Srca Isusova",
+ "translator": "",
+ "edition": "Zagreb, tisak i naklada Antuna Scholza, 1899. Ustrojstvo bratovštine, oprosti, staroslavenska misa i litanije izostavljeni su; mjesta kojima je u skenu odrezan rub stranice označena su s […].",
+ "written": "oko 1897.",
+ "shelf": "classics",
+ "order": 75,
+ "ia": "prirucnik_pocasne_straze_presvetoga_srca_isusova_1899-zagreb",
+ "file": 0,
+ "evidence": "Naslovna strana: „Živio Isus! Priručnik Počasne Straže Presvetoga Srca Isusova. S odobrenjem crkvene Oblasti. Priredio jedan Svećenik Samostanskog Trećeg Reda Sv. Franje. Zagreb. Tisak i naklada Antuna Scholza 1899.“ Dozvola Krčkoga biskupskog ordinarijata od 27. srpnja 1897.; redovničko dopuštenje, Zadar, 8. kolovoza 1897.: „sastavljen od našeg Redovnika F. S. D.“ Predgovor je potpisan „Fr. S. D.“; puno ime nije navedeno.",
+ "rights": "Sastavljač je poznat samo po slovima F. S. D.; knjiga je tiskana 1899.",
+ "start": "^§1 Dan Po",
+ "stop": "^KAZALO",
+ "heads": [
+  [
+   1,
+   "^§1 "
+  ],
+  [
+   2,
+   "^§2 "
+  ]
+ ],
+ "titled": false,
+ "poems": 40,
+ "cuts": [
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ]
+ ],
+ "text": [
+  [
+   "^2, Dan Počasne Straže\\.(?=\\n+Sa urom straže neima cieniti)",
+   "\n§1 Dan Počasne Straže\n"
+  ],
+  [
+   "^1 rieči toga dana,\\n+\\|\\n+\\|\\n+\\(\\n+45\\n+4, Iza kratke usmene molitve(?=\\n+vruće ti se preporuča njekoliko ča\\-)",
+   "i rieči toga dana,\n\n4. Iza kratke usmene molitve"
+  ],
+  [
+   "^“mm\\. sopene va nom \\-\\._ rr\\n+46 \\|\\n+nikom smireno prikaži Bogu, od \\|(?=\\n+Predslovja do Prosvećenja sa\\-)",
+   "nikom smireno prikaži Bogu, od"
+  ],
+  [
+   "^u čuvstvima_ Marije, Ivana i Mag\\- ;\\n+t\\n+daljene,\\n+6\\. Okriepa tiela, hrana budi(?=\\n+uvjek pod očima božjima i njego\\-)",
+   "u čuvstvima Marije, Ivana i Mag-\ndaljene.\n\n6. Okriepa tiela, hrana budi"
+  ],
+  [
+   "^LE\\n+47(?=\\n+mjerom kojom ju je mili Isus na)",
+   ""
+  ],
+  [
+   "^49(?=\\n+lazeću iz Srca Isusova, on bo tu)",
+   ""
+  ],
+  [
+   "^knadnu svetu Pričest\\.\\n+4\\n+11\\. U zahlagju svetohraništa(?=\\n+jest tvoje mjesto izabrano, revni)",
+   "knadnu svetu Pričest.\n\n11. U zahlagju svetohraništa"
+  ],
+  [
+   "^s\\n+j Razne molitre:“\\n+1\\. Zavjetna Molitva(?=\\n+kojom novi članovi stupaju u Počasnu <)",
+   "\n§X\n"
+  ],
+  [
+   "^6\\. Molitva naknadnica\\.(?=\\n+Isuse, Bože moj, ljubljeni moj,)",
+   "\n§1 Molitva naknadnica\n"
+  ],
+  [
+   "^o\\n+57(?=\\n+srca nek ti govori i opetuje ne\\-)",
+   ""
+  ],
+  [
+   "^prestance\\.(?=\\n+Ljubim \\.no)",
+   "prestance […]"
+  ],
+  [
+   "^Ljubim \\.no\\n+— Kada ću te ljubit\\n+: Bi šelju\\n+Pobožnosti za ri ot prvu Nedjelj(?=\\n+Petak je dan najdraži Srcu pa)",
+   "\n§X\n"
+  ],
+  [
+   "^Molitva Poč\\. Straže Mariji podno\\n+\\. križa\\. '(?=\\n+O Marijo! najnježnija i najtuž\\-\\.)",
+   "\n§1 Molitva Počasne Straže Mariji podno križa\n"
+  ],
+  [
+   "^okako pristupi “vojnik božanskomu\\n+pi\\n+64\\n+tielu tvoga sina te ga skrozimice(?=\\n+probode! udostoj se, molimo te,)",
+   "kako pristupi vojnik božanskomu\ntielu tvoga sina te ga skrozimice"
+  ],
+  [
+   "^\\|\\n+\\|\\n+£\\n+65(?=\\n+Presvetog Srca Gospojo mila \\-—)",
+   "\n§X\n"
+  ],
+  [
+   "^Molitva Naknadnica\\. 3(?=\\n+Božanski Spasitelju Isuse! udo\\-)",
+   "\n§1 Naknada Srcu Isusovu\n"
+  ],
+  [
+   "^5\\n+\\. Ta\\.\\n+66(?=\\n+ćemo ti sada učiniti, ganuti bo\\-)",
+   ""
+  ],
+  [
+   "^da te ljube!\\n+Da u buduće mi ti\\n+jemo :(?=\\n+Radi nemarnosti i nezahval\\-)",
+   "da te ljube! […]\n"
+  ],
+  [
+   "^Radi nečednosti i nepristoj\\-\\n+: <\\n+e\\.\\n+svi obeća\\-\\n+Mi ćemo te tješiti, Gospodine\\.\\n+rr\\n+nosti počinjenih u tvojem(?=\\n+svetom hramu:)",
+   "Radi nečednosti i nepristoj-\nnosti počinjenih u tvojem"
+  ],
+  [
+   "^—_\\._\\n+iti, Gospodine\\.\\n+\\* LL LL\\n+67\\n+š\\n+Mi ćemo te ije\\n+68(?=\\n+Radi dugog tvojeg čekanja:)",
+   ""
+  ],
+  [
+   "^me\\n+Mi ćemo te tješiti, Gospodine,\\n+Molitva\\. '(?=\\n+Božanski Spasitelju Isuse, koji)",
+   "Mi ćemo te tješiti, Gospodine,\n"
+  ],
+  [
+   "^t—\\n+Ka\\n+69\\n+jim\\. Mi te zato prosimo za Srce(?=\\n+tvoje, mili Isuse, koji si Bog)",
+   "jim. Mi te zato prosimo za Srce"
+  ],
+  [
+   "^s Oceni Duhom Svetim, te živiš(?=\\n+i kraljuješ u vieke viekova\\. Amen\\.)",
+   "s Ocem i Duhom Svetim, te živiš"
+  ],
+  [
+   "^Na blagoslovu Svetotajstvom\\n+pjesma: Počitajmo \\(ili Svetotajstvu\\n+dakle ovomu\\) itd\\. Za tim se po\\-(?=\\n+dieli blagoslov\\. ')",
+   "\n§X\n"
+  ],
+  [
+   "^Himna Počasne Straže\\.(?=\\n+Pritecite u radosti ')",
+   "\n§1 Himna Počasne Straže\n"
+  ],
+  [
+   "^T4\\n+Svečana Posveta\\n+Mjesta, društva ili Župe Presv\\. Srcu,(?=\\n+Srce Isusovo, klanjanja vriedno,\\.)",
+   "\n§1 Posveta Presvetomu Srcu\n"
+  ],
+  [
+   "^ljudi, kao braće moje\\.(?=\\n+po)",
+   "ljudi, kao braće moje. […]"
+  ],
+  [
+   "^po\\n+TG \\+(?=\\n+Čuvaj \\.nas, brani nas, sahrani > Oče nebeski Bože,)",
+   "\n§X\n"
+  ],
+  [
+   "^Naknadno klanjanje i naknadna\\n+Pričest\\.(?=\\n+Eu oltaru, k' oltaru sve duše)",
+   "\n§1 Naknadno klanjanje i naknadna Pričest\n"
+  ],
+  [
+   "^Eu oltaru, k' oltaru sve duše(?=\\n+koje ste shvatile neizmjernu ljubav)",
+   "K oltaru, k' oltaru sve duše"
+  ],
+  [
+   "^————— vir\\n+\\.83(?=\\n+barem srcem, višekrat ob dan nek)",
+   ""
+  ],
+  [
+   "^Za pohod Svetotajstva budi(?=\\n+preporučena divna knjižica: Tride\\-)",
+   "\n§X\n"
+  ],
+  [
+   "^Povjerljivi razgovor sa Isusom u\\n+Sakramentu\\.(?=\\n+ŽZaručnica:)",
+   "\n§1 Povjerljivi razgovor sa Isusom u Sakramentu\n"
+  ],
+  [
+   "^Nr\\n+87(?=\\n+sveti rekao: tko se s dobrima za\\-)",
+   ""
+  ],
+  [
+   "^88\\n+Nu ipak ako ćeš i pri\\n+i\\| eš da ti prišap\\-\\n+nem koji predmet raz jowara\\n+€VO ti ih nekoliko, koji će ti moć\\n+rabiti za pojedine dane u sedmici,\\n+1\\. Neimaš li osoba, koj i\\n+Preporučiš\\? Reci mi, i ko(?=\\n+tvoji roditelji, učiteljice, drugarice ;)",
+   "Nu ipak ako ćeš […]\n\n1. Neimaš li osoba […]"
+  ],
+  [
+   "^A Govori mi o svim onima, koji ti(?=\\n+čine dobra, o siromasima, kojim bi)",
+   "Govori mi o svim onima, koji ti"
+  ],
+  [
+   "^htjela pomoći, — o bolesni j\\n+jela E snim, k\\n+si vidjela trpjeti, — o grješiićima,\\n+koje bi željela obratiti; — ob onim\\n+koji te više ne ljube bi\\n+htjela privesti e, satni\\. iza da\\n+upravi mi kratku vruću molbu spo\\-\\n+meni mi da sam obećao uslišati\\n+svaku molbu, koja od srca dolazi\\.\\n+89(?=\\n+A nije li od srca molitva koju iz\\-)",
+   "htjela pomoći, — o bolesni[…]\nsi vidjela trpjeti, — o grješnicima,\nkoje bi željela obratiti; — ob onim\nkoji te više ne ljube […] Spo-\nmeni mi da sam obećao uslišati\nsvaku molbu, koja od srca dolazi."
+  ],
+  [
+   "^dati, a i dajem uviek kada to pod\\-\\n+90\\n+pomaže da se duše pobolišaj\\n+to ćeš dakle kćerko!\\n+3\\. Imaš li osnova koje ti(?=\\n+obuzimlju \\? Nuder_mi S ku)",
+   "dati, a i dajem uviek kada to pod-\npomaže da se duše pobolišaj […]\n\n3. Imaš li osnova koje te"
+  ],
+  [
+   "^obuzimlju \\? Nuder_mi S ku\\n+ropi is li zabrinuta sa\\n+svoje zvanje\\? Sto _ misliš, š\\n+želiš 2 Bi li rada Miek o\\n+učiteljicama \\. \\. \\. svojoj mejeli\\n+Što ćeš učiniti za njih \\. \\.\\. A za\\n+osno jedne dobre željice:\\n+o ne bi učinila štogod dobra\\n+Za Svoje drugarice\\? Reci mi što\\n+i Je u srcu, što kaniš polučiti\\?\\n+i\\.\" \\.ćeš se sredstvima poslužiti \\?\\n+ovori mi o neuspjehu svojih na\\-\\n+“aa ja ću ti svemu uzrok ot\\-\\n+ne ku, Koga zoveš učestnikom\\n+voga djelovanja\\? Ja sam kćerko:\\n+gospodar srdaca, te ih blago vodi >\\n+o mi drago\\. ,, umiri se x\\n+ću postaviti koje\\n+su ti sabitačna: \\| ELLA\\n+\\|\\n+\\|\\n+91(?=\\n+4\\. Tišti li te kakova nevolja\\?)",
+   "obuzimlju? […]\n"
+  ],
+  [
+   "^ge nemarno ili hladno od tebe odale\\-(?=\\n+čuju, a da se ne siećaš u čem si)",
+   "se nemarno ili hladno od tebe odale-"
+  ],
+  [
+   "^priopćiš\\? Zašto me ne bi učinila\\n+92\\n+rije tvojih radosti\\? Reci mi\\n+E o a je od jučer obveselilo\\n+dovalo i jedan ti smiešak iz\\.\\n+mamilo ! 7\\n+“ o neočekivani posjet, jedna\\n+i im a kojoj se nisi nadala, jedna\\n+leo koja se je u čas razišla\\n+: \\.\\. uspjeh kakve osnove; jedan\\n+> ljubavi, jedan list, jedna us\\-\\n+a koju si primila , , , Ja sam\\n+o moja, koji sam ti to pri\\n+čerko 1 ; i O priba\\-\\n+koja da mi se ne ookazek\\n+nom \\.\\.\\. te mi svim\\n+Inon Srcem\\n+Po hvala\\? Jere zahvalnost\\n+e \\. dobročinsvo, i do\\-\\n+I u je milo što se inj\\n+njegova blagodarnost\\. sake\\n+se, Želiš li postići koju krjepost\\?\\n+a rivi pomoći\\? Kaži mi\\n+lete, nevolje svoje: očituj\\n+Vino preda _ mnom Na ajajuć\\n+1 : om \\.\\., Nabrajajuć\\n+mi nevolje tvoje, otkri mi kako si\\n+98(?=\\n+putena, ponosna, osjetljiva, sebična,)",
+   "priopćiš? Zašto me ne bi učinila\n[…]\notkri mi kako si"
+  ],
+  [
+   "^94(?=\\n+zapoviedi\\. Ti već znadeš : ja čitam)",
+   ""
+  ],
+  [
+   "^———— 1\\n+95(?=\\n+Zaručnica:)",
+   ""
+  ],
+  [
+   "^stojat ću se vladati po rieči maa 3\\n+hvala ti \\. \\. \\. ja idem, ati me\\.\\n+goslovi\\.(?=\\n+Združenje sa Presv\\. Srcem\\.)",
+   "stojat ću se vladati po rieči […]\nhvala ti . . . ja idem […]"
+  ],
+  [
+   "^Združenje sa Presv\\. Srcem\\.(?=\\n+Duboko klanjanje Srca Isusova, ja)",
+   "\n§X\n"
+  ],
+  [
+   "^Četvrt sata s Isusom poslije\\n+svete Pričesti\\.(?=\\n+1\\. Oče naš koji jesi na nebe\\-)",
+   "\n§1 Četvrt sata s Isusom poslije svete Pričesti\n"
+  ],
+  [
+   "^7\\n+93(?=\\n+dam nebo da to blaženstvo oćutim\\.)",
+   ""
+  ],
+  [
+   "^Tastužiti\\. — Svetiti ime tvoje, moj\\n+Bože, znači izgovarati ga češće\\.\\n+9\\n+ću svaki sat imati\\. ga 'u\\n+istina kad u meni nastane sa:\\n+izmegju strasti i dužnosti\\. šapu i\\n+ću tiho ove rieči kao amanet sveta(?=\\n+života: Isuse blagi i ponizni srcem,\\.)",
+   "rastužiti. — Svetiti ime tvoje, moj\nBože, znači izgovarati ga češće. […]\n[…] ove rieči kao amanet sveta"
+  ],
+  [
+   "^ti si u srcu mojem, ti si ki\\n+kraljestvu, što si izabrao; ik lo,\\n+molim, uvjek i potpuno\\. — iv: je\\n+je kraljestvo, blagi\\. Isuse, i \\.\\.\\n+drugih ljudi\\. Oh da mogu da\\n+da zavladaš i srcima tolikih ja \\.:\\n+nevjernika, do kojih još nije dop f\\n+luč tvoga Evangjelja! Da mA\\n+učiniti da kraljuješ u gen\\n+nesretnika koji su vjeru izgu =: ;\\n+Jadnici, kako im je nesnosan io\\n+Sa vjerom izgubili a Še kao\\n+a, izgubili su ufanje 1 :(?=\\n+kojoj set kraja, izgubiše melem)",
+   "ti si u srcu mojem […]\nuvjek i potpuno. […]\nOh da mogu […]\nda zavladaš i srcima tolikih […]\nnevjernika, do kojih još nije […]\nluč tvoga Evangjelja! […]\nnesretnika koji su vjeru izgubili […]\nizgubili su ufanje […]"
+  ],
+  [
+   "^\\|\\n+“>\\n+\\|\\n+101(?=\\n+da mi zapovjedaju, a ja ću ih sliepo)",
+   ""
+  ],
+  [
+   "^li mi koja naredba nenadana i teši “\\n+Ti si, Bože moj, koga ću sluša i,\\n+komu ću se svegjer i slomi\\.\\n+pokoravati\\. — Hoćeš li mi pi(?=\\n+kakvo poniženje\\? Tjelesnih patnja:)",
+   "li mi koja naredba nenadana […]\nTi si, Bože moj, koga ću slušati,\nkomu ću se svegjer […]\npokoravati. — Hoćeš li mi […]"
+  ],
+  [
+   "^“uspije koji posao\\? Hoće li a\\n+krivo suditi, zamjeriti; hoću li bi(?=\\n+pogrgjen\\? \\. \\. \\. Sve što ti drago)",
+   "uspije koji posao? Hoće li […]\nkrivo suditi, zamjeriti; hoću li […]"
+  ],
+  [
+   "^ljen zaustavi mrmljanje na \\.\\.(?=\\n+mojima, ako izgubim ustrpljenje daj)",
+   "ljen zaustavi mrmljanje na […]"
+  ],
+  [
+   "^utjeha tvojih; ako klonem \\.\\.(?=\\n+podigni pokunjeno srce moje! Jest,)",
+   "utjeha tvojih; ako klonem […]"
+  ],
+  [
+   "^102(?=\\n+nek se vrši tvoja sveta, božanska)",
+   ""
+  ],
+  [
+   "^/\\n+'\\n+103(?=\\n+takovih rieči koje podižu srce i)",
+   ""
+  ],
+  [
+   "^104(?=\\n+Uvrjediše me riečima, djelom, mi\\-)",
+   ""
+  ],
+  [
+   "^da me oslobodiš, sve druge ne\\-\\n+“vanje; ja\\n+105\\n+volje nisu van kušnje i spokora\\-\\n+ih primam jer % ih ka\\n+ješ i moj Bože! — Ja sada\\n+šalješ dobri moj Bože“ \\|\\n+ide o Isuse, ja se dielim od tvog(?=\\n+oltara, ali želim da dogješ 1 ti sa)",
+   "da me oslobodiš […]\nJa sada\nidem, o Isuse, ja se dielim od tvog"
+  ],
+  [
+   "^Krunica na čast Presv\\. Srca\\n+Isusova\\.\\n+— Bože na pomoć moju nastoj!\\n+\\* — Gospodine na po meni\\n+ješi\\. — Slava ocu itd\\.(?=\\n+PK reljubeznivi moj Isuse, kad)",
+   "\n§1 Krunica na čast Presvetoga Srca Isusova\n"
+  ],
+  [
+   "^PK reljubeznivi moj Isuse, kad(?=\\n+promatram tvoje dobro srce, te ga)",
+   "I. Preljubeznivi moj Isuse, kad"
+  ],
+  [
+   "^prama grješnicima, srce se maje\\n+uzigrava i napunja povečanje K\\.\\n+ćeš me dobro primiti\\. Vajme ! :\\n+liko sam grieha počinio ! a sa š\\n+poput Petra i Mandaljene S o\\n+plačem ih i mrzim, jer su uvrje a\\n+106(?=\\n+tebi, neizmjerna dobroto\\. Daj, opro\\-)",
+   "prama grješnicima, srce se moje\nuzigrava i napunja […]\nplačem ih i mrzim, jer su uvrjeda"
+  ],
+  [
+   "^Sti mi, molim te za\\. tvoje \"bla o\\n+Srce, daj mi umrjeti prije nego kh(?=\\n+te ikada uvrjedim, a da Živem je\\-)",
+   "sti mi, molim te za tvoje blago\nSrce, daj mi umrjeti prije nego li"
+  ],
+  [
+   "^boo naš, pet Slava ocu, i\\n+Tvog, Isuse, Srca plam\\n+ek ražeže srca nam!(?=\\n+II\\. \\. Blagoslivljam, Isuse moj)",
+   ""
+  ],
+  [
+   "^II\\. \\. Blagoslivljam, Isuse moj\\n+Preponizno Srce tvoje, i zahvaliu\\.\\n+jem ti što dajuć mi ga za die\\n+ne samo me sino nutkaš da ga\\n+gom, nego jošter ne gledeć\\n+ale: a Svoja poniženja put mi\\n+: ! na njem me ravnaš\\. Luda\\n+1 mene i neharna! Oh koliko sam\\n+puta od njeg sašao! Oprosti mi\\n+Neću više oholosti, već krotkim\\n+srcem u poniženju sliedit ću te i\\n+o mir i spasenje\\. Okriepi me\\n+= Vieke ću blagosivati Srce\\n+Ana —\\n+Isuse \\.\\n+107\\n+Oče naš, 5 slava\\. ocu, Tvog,\\n+\\.\\. kg\\.(?=\\n+III\\. Divim se, Isuse moj pre\\-)",
+   "\n[…]\n"
+  ],
+  [
+   "^Oče naš, 5 slava ocu, Tvog,\\n+Isuse\\.\\.\\. k\\. £\\.(?=\\n+IV\\. Pred preblagim Srcem tvo\\-)",
+   ""
+  ],
+  [
+   "^108\\n+\\|(?=\\n+vesti, i udieli mi milost da u na\\-\\|)",
+   ""
+  ],
+  [
+   "^Oče naš, Slava ocu, Tvog,\\n+Isuse\\.\\.\\. k\\. g\\.(?=\\n+V\\. Nek se pjevaju hvalospjevi,)",
+   ""
+  ],
+  [
+   "^> Oče naš, 5 Slava ocu, Tvog,\\n+isuse \\.\\., kog\\.\\n+: Obratimo se k, Mariji, njoj se većma\\n+posvećujući i uzdajući se u njezino mate\\-\\n+minsko srce, molimo ju\\.\\n+\\|\\n+l\\n+10%(?=\\n+Po velikim dostojanstvima pre\\-)",
+   ""
+  ],
+  [
+   "^Po velikim dostojanstvima pre\\-\\n+slatkoga srca tvoga, isprost mi, 0:\\n+velika Majko božja i Majko ma\\n+Marijo, pravu i čvrstu ljubav k \\.\\*\\n+svetomu Srcu Isusa sina toga, a\\.\\n+u njem sabran sa svojim mislima\\n+i Čuvstvima, ispunim sve svoje\\n+dužnosti, i veselim srcem služim\\n+uviek, no osobito danas, Isusu, a4(?=\\n+_ Srce Isusovo goruće lju)",
+   "Po velikim dostojanstvima pre-\nslatkoga srca tvoga, isprosi mi, o\nvelika Majko božja i Majko moja\nMarijo, pravu i čvrstu ljubav k pre-\nsvetomu Srcu Isusa sina tvoga, da\nu njem sabran sa svojim mislima\ni čuvstvima, ispunim sve svoje\ndužnosti, i veselim srcem služim\nuviek, no osobito danas, Isusu. […]"
+  ],
+  [
+   "^(?=\\n+ju za nas\\. : :)",
+   "\n§X\n"
+  ],
+  [
+   "^Ura Sveta\\.\\n+Pobožnost u inj\\n+molitvu Isusovu ha ge ca\\n+OE Svoje smrti u noći od čekinje\\n+na Veliki Petak, Sastoji u to i\\n+što Se sprovede jedan sat u =\\n+ra i molitvi, po mogućnosti\\n+ada sa\\. u noći od četvrtka na\\n+i Svake sedmice; no može se\\n+uZeti svaki drugi sat od večerni\\n+četvrtka do zore u petak “E\\n+so ž Pobožnost pokrenuo sam\\n+J te Ju od svoje mile uč\\n+\\] e mile uče\\-\\n+nice Margarete ovim riečima\\n+tražio\\. o\\n+pona \\. od četvrtka na petak\\n+č e dionicom smrt\\n+aa j irtne tuge\\n+sam je htjeo pokusiti u ak\\n+Par ekom \\*\\.\\. A da se sa mno :\\n+z ri vev \\. \\. \\. : če\\n+S diska Onoj poniznoj molitvi\\n+Ju Ćeš tada prikazati Ocu mome\\.\\n+,\\n+r\\n+pi\\n+se\\n+N\\n+Hi\\n+ustati ćeš od jedanaest sati do\\n+ponoći, prostrieti ćeš se licem do\\n+zemlje, da time ublažiš božju sržbu,\\n+proseći milost za grješnike, te da\\n+osladiš donekle gorkost što ju oću\\-\\n+tih, jer me apoštoli moji zapustiše,\\n+te sam im morao predbaciti da nisu\\n+bili vriedni jedan sat probdjeti\\n+sa mnom\\. Iz ovih se rieči razumi\\n+da je ura sveta izmegju najdražih\\n+pobožnosti Srcu Isusovu\\. Njezina\\n+je svrha tješiti ga zbog ljudske\\n+neharnosti, naknaditi za uvrjede,\\n+isprositi najnužnije milosti umiru\\-\\n+ćima, nevoljnicima, te napokon po\\-\\n+buditi u srcima živo kajanje za\\n+griehe\\.\\n+Preporuča se probaviti svetu\\n+uru glavom ili to bar duhom pred\\n+Presv\\. Sakramentom, gdje Isus na\\-\\n+stavlja do konca viekova svoje\\n+žrtvovanje i hrvanje smrtno\\.\\n+112\\n+Svako bogoljubno razmatranje\\n+doći će dobro za ovaj sat, no još\\n+najbolje promatranje Isusovih boli\\n+i čustava na gori maslinskoj\\. Ovih\\n+ti se oris ovdje niže donaša\\.(?=\\n+Pripravna molitva\\.)",
+   "\n§1 Sveta ura\n"
+  ],
+  [
+   "^Pripravna molitva\\.(?=\\n+Preljubezni i prežrtvovani Isuse)",
+   "\n§2 Pripravna molitva\n"
+  ],
+  [
+   "^\\|\\n+113(?=\\n+presvete Majke, bl\\. Margarete M\\.)",
+   ""
+  ],
+  [
+   "^mi \\| preslatki i preucviljeni(?=\\n+Učitelju, potrpi me kod sebe\\.\\.\\.)",
+   "[…] preslatki i preucviljeni"
+  ],
+  [
+   "^usliši me\\.\\.\\. blagoslovi me\\.\\.\\. 1(?=\\n+utopi me u moru čemera, što će)",
+   "usliši me... blagoslovi me..."
+  ],
+  [
+   "^Prvi četvrt sata\\.(?=\\n+Duša moja žalosna je do smrti\\.)",
+   "\n§2 Prvi četvrt sata\n"
+  ],
+  [
+   "^terećen zloćama svega svieta\\. On\\n+j ostao grieh za nas, go\\-\\n+je p g :\\n+114(?=\\n+vori Sv\\. Pavao\\. On se je postavio)",
+   "terećen zloćama svega svieta. On\nje postao grieh za nas, go-"
+  ],
+  [
+   "^se kao gnjusnu gubu \\|(?=\\n+Pod ovim plaštem zločinca, on)",
+   "se kao gnjusnu gubu […]"
+  ],
+  [
+   "^\\|\\n+\\|\\n+\\|\\n+x\\n+115(?=\\n+prostrt licem na zemlji vapije:)",
+   ""
+  ],
+  [
+   "^\\. baviše opačine naše na Getsemanu,(?=\\n+daj da začmemo živo kajanje x\\.)",
+   "baviše opačine naše na Getsemanu,"
+  ],
+  [
+   "^odluku da te nećemo više uvriediti,\\n+Oprost nama Gospodine, oprost\\n+svim griešnicima, braći našoj,\\n+Djelo skrušenja\\.\\n+116\\n+Drugi četvrt sata\\.(?=\\n+\\. Oče moj, ako je moguće nek me)",
+   "odluku da te nećemo više uvriediti.\nOprost nama Gospodine, oprost\nsvim griešnicima, braći našoj.\n\n§2 Drugi četvrt sata\n"
+  ],
+  [
+   "^\\. Oče moj, ako je moguće nek me\\n+mmoigje ova čaša! '\\n+x Isus nije samo uzeo na se opa\\-\\n+a ama te ih pred božanskim\\n+eličanstvom ispoviedio, nego mora(?=\\n+jošter za njih kazan podnieti: u)",
+   "Oče moj, ako je moguće nek me\nmimoigje ova čaša!\nIsus nije samo uzeo na se opa-\n[…] te ih pred božanskim\nVeličanstvom ispoviedio, nego mora"
+  ],
+  [
+   "^117(?=\\n+korisne\\. muke svoje za bezbroj)",
+   ""
+  ],
+  [
+   "^118(?=\\n+kadar pojmiti silu muke što sam)",
+   ""
+  ],
+  [
+   "^Vajme! promislimo da se je i >(?=\\n+nam jednom predstaviti pred sve\\-)",
+   "Vajme! promislimo da se je i"
+  ],
+  [
+   "^demo\\. Pomiluj mene, Bože \\. U\\n+te, Gospodine, ufah \\.\\.\\. va(?=\\n+Treći četvrt sata\\.)",
+   "demo. Pomiluj mene, Bože. U\nte, Gospodine, ufah ... "
+  ],
+  [
+   "^Treći četvrt sata\\.(?=\\n+Kako to! niste mogli jeti)",
+   "\n§2 Treći četvrt sata\n"
+  ],
+  [
+   "^Kako to! niste mogli jeti\\n+; : 4\\. bdjet\\n+jedan sat sa mnom \\# , mir\\n+\\. ——————\\n+—\\n+119(?=\\n+Zrtva ona sveta, sva oblivena)",
+   "Kako to! niste mogli bdjeti\njedan sat sa mnom?\n"
+  ],
+  [
+   "^120(?=\\n+ročištu ljubavi, kamo si ih toli\\. mi\\-)",
+   ""
+  ],
+  [
+   "^11\\n+odlučni čas kad ćemo se e(?=\\n+tebi predstaviti i primiti osudu,)",
+   "odlučni čas kad ćemo se […]"
+  ],
+  [
+   "^Zadnji četvrt sata\\.(?=\\n+Gle! sin će čovječji biti predan)",
+   "\n§2 Zadnji četvrt sata\n"
+  ],
+  [
+   "^u ruke griešnika\\. Ustanite, vim(?=\\n+Isus bijaše trikrat zamolio : S,)",
+   "u ruke griešnika. Ustanite, […]"
+  ],
+  [
+   "^Isus bijaše trikrat zamolio : S,(?=\\n+ako je moguće, nek mimoide ova)",
+   "Isus bijaše trikrat zamolio: Oče,"
+  ],
+  [
+   "^čaša, dodajući namah: Ne >\\n+nego tvoja, Oče, volja neka \\| u \\.(?=\\n+No sveta volja očeva bijaše da)",
+   "čaša, dodajući namah: Ne […]\nnego tvoja, Oče, volja neka […]"
+  ],
+  [
+   "^božanski molitelj pogje na od\\n+jer je smrt ciena grieha\\. — s a\\n+nimo, reče apostolom, idimo, aj:\\n+to slatki moj Učitelju i iki \\|\\n+Judi na poljubac, k sudnici, ka\\n+stupu, na Kalvarije, na m\\n+stratište :\\. \\. \\[o hodeći Pe\\n+mnoštvu dušmana, koji dolažahu da(?=\\n+i22)",
+   "božanski molitelj pogje na […]\njer je smrt ciena grieha. — […] idimo\nto slatki moj Učitelju […]\nJudi na poljubac, k sudnici, k\nstupu, na Kalvarije, na […]\nstratište […]\nmnoštvu dušmana, koji dolažahu da"
+  ],
+  [
+   "^i22(?=\\n+ga uhvate, — Koga ištete\\? reče)",
+   ""
+  ],
+  [
+   "^123\\n+Njemu, š Njime i u Njemu volji\\n+božjoj\\. : 4\\n+Pridružimo naše slabašno a\\n+kazanje njegovu ian jon\\n+j ima\\. Uzvratimo na\\-\\n+zanju na oltarima\\.\\n+> o žrtvu za žrtvu, ljubav za\\n+uha probodenomu Srcu ne\\n+i pribjegni u družtvu\\n+i pribjegnimo i\\n+zatete, sv\\. lvana i svete md\\n+daljene u tu božansku i presla\\n+ranu, te nikada više ne izlazimo\\.\\n+\\)\\n+Zaključak\\.\\n+Oče sveti, koji si toliko map\\n+sviet, te si dao i mekeo doo\\n+Jedinca svoga, mi ti zahva ea\\n+za to neiskazano milosrgje\\. oi\\n+Tijemo ti Srcem slatke \\| svete naše\\n+juj i Srcem sla \\.naš\\n+died Učiniv se naše apie i\\.\\n+budi jošter na tom naša zahvala“(?=\\n+124)",
+   "Njemu, š Njime i u Njemu volji\nbožjoj. […] ljubav za\nljubav […]\n\n§2 Zaključak\n"
+  ],
+  [
+   "^124(?=\\n+A ti, Spasitelju, Jaganjče i žr\\-)",
+   ""
+  ],
+  [
+   "^Ovo je pokoj moj!\\n+Potpuni oprost za svaki put, pričestiš\\n+li se u četvrtak ili u petak\\.(?=\\n+ego)",
+   "\n§X\n"
+  ],
+  [
+   "^Živio \\$ Isus!\\n+\\&\\-\\n+Dodatak Priručniku\\n+Počasne Straže Srca Isusova\\.\\n+Trideset i tri Listića\\n+bodreća na ljubav i nasljedovanje\\n+Presv\\. Srca Isusova\\.\\n+1\\. Vrsta namienjena svjetovnim osobam\\.\\n+Et folia\\.,\\. ad sanitatem gentium\\n+\\(Apoc\\. XXII, 2\\)\\.\\n+ŽIVIO ZISUS!\\n+2\\n+E\\n+e\\n+pje\\n+Ses\"\\n+P\\n+o\\n+2 \\* >\\n+a č\\n+> j «\\n+c fag 3 “wu == = 299\\? : «\\n+CO “Uisoaseg 96 x g\\n+€, A sa\" af\\n+Cve,, STRAŽA PRE\\. =“\\n+U CRKVI \\?\\n+mnom m\\n+161\\n+Živio \\+ Isus\\.\\n+I\\n+Duša malena pred Presv, Srcem\\.(?=\\n+Ako ne postanete slični djeci, nećete)",
+   "\n§1 Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova\n\n§2 1. Duša malena pred Presv. Srcem\n"
+  ],
+  [
+   "^Hu\\n+Živio \\+ Isus\\.\\n+II\\.\\n+Duša oživljena od Presv\\. Srca\\.(?=\\n+Ju sam život! — Ovaj mjesec postavi)",
+   "\n§2 2. Duša oživljena od Presv. Srca\n"
+  ],
+  [
+   "^š\\n+li\\n+163\\n+Živio \\+ Isus\\.\\n+NI\\. '\\n+Duša pomilovana od Presv\\. Srca\\.(?=\\n+Milo ma je tebe!\\. \\. , Ti možda čamiš)",
+   "\n§2 3. Duša pomilovana od Presv. Srca\n"
+  ],
+  [
+   "^164\\n+Živio \\+ Isus\\.\\n+IV\\.\\n+Duša kuca na vrata Presv\\. Srca\\.(?=\\n+Kucajte \\+ otvorit će Vam se! Ti si već)",
+   "\n§2 4. Duša kuca na vrata Presv. Srca\n"
+  ],
+  [
+   "^a\\n+g\\n+165\\n+Živio \\+ Isus\\.\\n+V\\.\\n+Duša budna očekuje pohod Presv\\. Srca\\.(?=\\n+Pohoditi ću Jerusolim sa svjetiljkom)",
+   "\n§2 5. Duša budna očekuje pohod Presv. Srca\n"
+  ],
+  [
+   "^166\\n+Živio T Isus\\.\\n+VI\\.\\n+Duša poduprta od Presv\\. Srca(?=\\n+Neće un prelomiti trstiku prebijenu\\. —)",
+   "\n§2 6. Duša poduprta od Presv. Srca\n"
+  ],
+  [
+   "^hk\\n+167\\n+Živio \\+ Isus\\.\\n+VII\\.\\n+Duša koja hodi sa Presv\\. Srcem\\.(?=\\n+On se pridruži njima na putu\\.\\.\\. , od)",
+   "\n§2 7. Duša koja hodi sa Presv. Srcem\n"
+  ],
+  [
+   "^o\\n+168\\n+Živio \\+ Isus\\.\\n+VIII\\.\\n+Duša spašena od Presv\\. Srca\\.(?=\\n+Ja sam došao da spasim što bijaše po\\-)",
+   "\n§2 8. Duša spašena od Presv. Srca\n"
+  ],
+  [
+   "^==\\n+169\\n+Živio 7 Isus\\.\\n+IX\\.\\n+\\. Duša pouzdanica Srca Isusova\\.(?=\\n+Komu ćemo poći Gospodine \\? — Po\\-)",
+   "\n§2 9. Duša pouzdanica Srca Isusova\n"
+  ],
+  [
+   "^170\\n+Živio \\+ Isue\\.\\n+X\\.\\n+Duša sabrana posluša Srce Isusovo\\.(?=\\n+Slušati ću što reče srcu momu: — Ovaj)",
+   "\n§2 10. Duša sabrana posluša Srce Isusovo\n"
+  ],
+  [
+   "^\\+\\n+172\\n+Živio \\+ Isus\\.\\n+XI\\.\\n+Duša umirena od Presv\\. Srca\\.(?=\\n+Mir s vami! — Neprijatelj je što uz\\-)",
+   "\n§2 11. Duša umirena od Presv. Srca\n"
+  ],
+  [
+   "^172\\n+Živio \\+ Isus\\.\\n+XII\\.\\n+Duša obogaćena od Presv\\. Srca,(?=\\n+Ja sam ubog i u nuždi od mladosti)",
+   "\n§2 12. Duša obogaćena od Presv. Srca\n"
+  ],
+  [
+   "^1783\\n+Živio Y Isus\\.\\n+XIII\\.\\n+Duša pokorna Presv\\. Srcu\\.(?=\\n+Oče moj neka bude tvoja volja a ne)",
+   "\n§2 13. Duša pokorna Presv. Srcu\n"
+  ],
+  [
+   "^174\\n+Živio T Isus\\n+XIV\\.\\n+Duša gasi žegju Presv\\. Srca\\.(?=\\n+\\. Zegjam \\.\\.\\. — Ova je rieč izašla iz)",
+   "\n§2 14. Duša gasi žegju Presv. Srca\n"
+  ],
+  [
+   "^175\\n+Živio \\+ Isus\\.\\n+XV\\.\\n+Duša progonjena sa Rresv\\. Srcem\\.(?=\\n+Nije učenik povrh Učitelja\\. — Nije)",
+   "\n§2 15. Duša progonjena sa Presv. Srcem\n"
+  ],
+  [
+   "^176\\n+Živio \\+ Isus\\. \\.\\n+XVI\\.\\n+Duša utješana od Presv\\. Srca\\.(?=\\n+Dogjite k meni svi\\. — Ovaj je poziv)",
+   "\n§2 16. Duša utješana od Presv. Srca\n"
+  ],
+  [
+   "^a\\n+i:\\n+Živio Y Isus\\.\\n+XVII\\.\\n+Duša poslušna sa Presv\\. Srcem\\.(?=\\n+Bi poslušan sve do smrti\\. \\. \\. Isus nije)",
+   "\n§2 17. Duša poslušna sa Presv. Srcem\n"
+  ],
+  [
+   "^12\\n+Živio T Isus\\.\\n+XVIII\\.\\n+Duša okrjepljena od Presv\\. Srca\\.(?=\\n+Zar_niste mogli jedan sat probdjeti sa)",
+   "\n§2 18. Duša okrjepljena od Presv. Srca\n"
+  ],
+  [
+   "^179%\\n+Živio \\+ Isus\\.\\n+XIX\\.\\n+Duša mirno trpi sa Presv\\. Srcem\\.(?=\\n+A Isuse mučaše \\| — U sudnici, pri stupu\\.)",
+   "\n§2 19. Duša mirno trpi sa Presv. Srcem\n"
+  ],
+  [
+   "^180\\n+Živio \\+ Isus\\.\\n+XX\\.\\n+Duša slatka tješiteljica Presv\\. Srca\\.(?=\\n+Smilujte se meni barem vi koji jes)",
+   "\n§2 20. Duša slatka tješiteljica Presv. Srca\n"
+  ],
+  [
+   "^181\\n+Živio \\+ Isus\\.\\n+XXL\\n+Duša apoštolom Presv Srca\\.(?=\\n+Revnost za kuću tvoju me je skončala!)",
+   "\n§2 21. Duša apoštolom Presv. Srca\n"
+  ],
+  [
+   "^182\\n+Živio T Isus\\.\\n+XXII\\.\\n+Duše ozdravljena od Presv\\. Srca\\.(?=\\n+On ozdravljaše svih! \\.\\. \\. Kojom go\\-)",
+   "\n§2 22. Duša ozdravljena od Presv. Srca\n"
+  ],
+  [
+   "^1\\n+ne\\n+183\\n+Živio \\+ Isus\\.\\n+XXIII\\.\\n+Duša prokušana od Presv\\. Srca\\.(?=\\n+Što se bojiš dušo malovjerna\\? Ako te)",
+   "\n§2 23. Duša prokušana od Presv. Srca\n"
+  ],
+  [
+   "^184\\n+Živio \\+ Isus\\.\\n+Xx\\.\\n+Duša sestra i prijateljica Presv\\. Srca\\.(?=\\n+\\. Sestro: moja, prijateljice moji i gi)",
+   "\n§2 24. Duša sestra i prijateljica Presv. Srca\n"
+  ],
+  [
+   "^185\\n+Živio \\+ Isus\\n+XXV\\.\\n+Duša sažaluje Presv\\. Srce\\.(?=\\n+Probodoše ruke moje i noge moje!\\.\\.\\.)",
+   "\n§2 25. Duša sažaluje Presv. Srce\n"
+  ],
+  [
+   "^186\\n+Živio \\+ Isus\\.\\n+XXVI\\.\\n+Duša se predaje Pres, Srcu\\.(?=\\n+Oče moj, u ruke tvoje predajem dušu)",
+   "\n§2 26. Duša se predaje Presv. Srcu\n"
+  ],
+  [
+   "^187\\n+Živio \\+ Isus\\.\\n+XXVII\\.\\n+Duša osamljena sa Presv\\. Srcem\\.(?=\\n+Ja ću ju odvesti u samotu:\\.\\.\\. i tu)",
+   "\n§2 27. Duša osamljena sa Presv. Srcem\n"
+  ],
+  [
+   "^188\\n+Živio \\+ Isus\\.\\n+XXVIII,\\n+Duša propeta od Presv\\. Srca\\.(?=\\n+Oni ga propeše! —\\-\\. Srce Isusovo, puno)",
+   "\n§2 28. Duša propeta od Presv. Srca\n"
+  ],
+  [
+   "^i\\n+189\\n+Zivio Y Isus\\.\\n+XXIX\\.\\n+Duša zahvalna Presv\\. Srcu\\.(?=\\n+On me je ljubio\\.\\.\\. i predao se je)",
+   "\n§2 29. Duša zahvalna Presv. Srcu\n"
+  ],
+  [
+   "^190\\n+Živio T Isus\\.\\n+XXX\\.\\n+Duša prilika Srca Isusova(?=\\n+Učinimo čovjeka na nepriliku našu\\. —)",
+   "\n§2 30. Duša prilika Srca Isusova\n"
+  ],
+  [
+   "^191\\n+Zivio \\+ Isus\\.\\n+XXXI\\.\\n+Duša razveseljena od Presv\\. Srca\\.(?=\\n+Ja sam ljiljan doline 1 \\*\\. \\. Cvijeće je)",
+   "\n§2 31. Duša razveseljena od Presv. Srca\n"
+  ],
+  [
+   "^192\\n+Zivio Y Isus\\.\\n+XAXII\\.\\n+“Duša pouzdanica Presv\\. Srca\\.(?=\\n+Veoma sam želio združiti se s tobom! — :)",
+   "\n§2 32. Duša pouzdanica Presv. Srca\n"
+  ],
+  [
+   "^\\+\\n+193\\n+Zivio r Isus\\.\\n+XAXIII\\.\\n+Duša pretvorena od Presv\\. Srca\\.(?=\\n+Ovo je tielo moje! \\. \\.\\. Pod neznat\\-)",
+   "\n§2 33. Duša pretvorena od Presv. Srca\n"
+  ],
+  [
+   "^kušnja koja taj kalež sačinjava\\. digni je\\n+gled na Isusa\\.\\.\\. Združi se sa presve x\\.\\n+voljom Srca njegova, i\\. reci mu u svakoj(?=\\n+stisci: Oče, ne po mojoj volji nego po)",
+   "kušnja koja taj kalež sačinjava, digni je\npogled na Isusa... Združi se sa presvetom\nvoljom Srca njegova, i reci mu u svakoj"
+  ],
+  [
+   "^\\. Zegjam \\.\\.\\. — Ova je rieč izašla iz(?=\\n+Srca Isusova, A česa se može žednjeti)",
+   "Žegjam... — Ova je rieč izašla iz"
+  ],
+  [
+   "^od Srca Isusova\\. A komu\\? i\\n+osobito tebi draga dušo, koja gost :\\n+opterećena, prokušana!\\.,\\. On hoć la\\n+te ublaži, utješi! ,\\.\\. Ako ti i ovo slos\\n+E o: čašu čemera, ne kloni Por\\n+i: susu\\.\\.\\. Ne čuješ li da te opet\\n+» ve: dogji k meni\\? A tko bi bolje od\\n+ia izcijelio rane tvoje, ublažio tvoje\\n+of de \\. tko trpi, rado sa trpećim opći:\\n+ei sovo ranjeno od ljudske nezahval\\-\\n+i veoma će te dobro razumjeti,(?=\\n+Od tvoje mile desnice)",
+   "od Srca Isusova. […]\nosobito tebi draga dušo […]\nopterećena, prokušana! […] A tko bi bolje od\n[…] izcijelio rane tvoje […]\ntko trpi, rado sa trpećim opći […]"
+  ],
+  [
+   "^Što se bojiš dušo malovjerna\\? Ako te\\n+isus kuša, ako ruši sve tvoje nade, riečju\\n+ako te iskušuje, nemoj ipak dvojiti o nje\\-\\n+govoj provid nja o njegovoj ljubavi,\\n+u njegovom! \\.\\.\\. oh\\n+i sah: Si Ema kad će zapovjedati vje\\-\\n+trovima kušnje, vihrima napasti i povratiti(?=\\n+tišinu\\.\\.\\. Ne misli da je sve izgubljeno)",
+   "Isus kuša, ako ruši sve tvoje nade […]"
+  ],
+  [
+   "^kada pogibelj prijeti \\. \\. \\. \\. isus spas a,\\n+dali je s tobom u lagjici \\. \\. \\. Vjeruj; :\\n+čim rekneš : Gospodine spasi me, pogibok !(?=\\n+ne sumnjiči više o božjoj pomoći: a bi)",
+   "kada pogibelj prijeti... Isus spasava […]\nčim rekneš: Gospodine spasi me, pogiboh!"
+  ],
+  [
+   "^\\. Sestro: moja, prijateljice moji i gi\\n+ukrala srce moje\\. Ditrx dno kojoj niža\\n+učitelj dijeli ovako slatke naslove rastopi\\n+se od radosti, zahvalnosti i ljubavi ikiti\\-\\n+kri ed Brat, Prijatelj! što ima na\\n+etu boljega\\? \\. \\., , “A kad j\\n+ovaj Prijatelj jest sam Isus! , mr\\n+može više poželjeti\\? Za čim bi jošte hle\\-\\n+Ka\\. a ljubav takova Brata\\?\\n+i se mogla strašiti naslonj a\\. o\\n+desnu takova prijatelja\\? Oh miteša seko\\n+da ga dosta ne ljubiš\\.\\.\\. da se došte\\n+bad Pouzdaješ u presveto Srce njegovo!\\n+anka dakle nemirom, \\. samo\\. ljubavi i 0\\-\\n+uzdanja\\. Nikad nećeč prećerati u Etikčvima\\n+prama toli dobru Bratu , \\. toli bl\\n+Prijatelju\\. oi a(?=\\n+Božanski moj Prijatelju)",
+   "Sestro moja, prijateljice moja […] ukrala si srce moje. […] Brat, Prijatelj! […] ovaj Prijatelj jest sam Isus! […]\n"
+  ],
+  [
+   "^kuniš, baci(?=\\n+U tvoje Srce premilo)",
+   "kuniš, baci […]"
+  ],
+  [
+   "^znak čistoće, uvijek gramzi da\\n+otme, te da se što više podigne\\. Srce Isu\\-\\n+da bude tvoje\\n+ljeno od zemaljskih stvari , , \\. Čezni za(?=\\n+Ljiljane krasni dubrave)",
+   "znak čistoće […]"
+  ]
+ ],
+ "sub": [
+  [
+   "(?i)^.{0,12}(Digiti\\S+ .{0,3}by|\\.?Goog?[lt]\\S{0,2}$|Googk).{0,14}$",
+   ""
+  ],
+  [
+   "^([^\\w\\[§]{1,6}|\\d{1,3}|[a-zA-Z]{1,2}|1783|179%|Hu|SOBE.*|_ SOBE.*|li|ne)$",
+   ""
+  ],
+  [
+   "^[+*=~_]+ ",
+   ""
+  ],
+  [
+   "(\\w)_ ?(\\w)",
+   "\\1 \\2"
+  ],
+  [
+   "^[.'“\"*]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   " [|']$",
+   ""
+  ],
+  [
+   " ?(,|\\.) ?, ?(,|\\.)( ?[,.])?",
+   "..."
+  ],
+  [
+   "\\. ?\\. \\+ ",
+   "... "
+  ],
+  [
+   "(?<=\\. )1 (?=\\*)",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   "(?<=\\S)[\\^~■•♦►*\\\\}{|_®]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(^| )[\\^~■•♦►*\\\\}{|_®<>#£]+(?= |$)",
+   ""
+  ],
+  [
+   "(^|(?<= ))[\\^~■•♦►*\\\\}{|_®£]+(?=\\w)",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ],
+  [
+   "^Š Jutarnju",
+   "3. Jutarnju"
+  ],
+  [
+   "^\\. ?(?=[A-ZČŠŽ])",
+   ""
+  ],
+  [
+   "\\bPre\\. Svete",
+   "Presvete"
+  ],
+  [
+   "^ezni za",
+   "Čezni za"
+  ],
+  [
+   "(?<=: )[34]$",
+   ""
+  ],
+  [
+   "robovanja: gra$",
+   "robovanja:"
+  ],
+  [
+   "^nije svih majka",
+   "nija svih majka"
+  ],
+  [
+   "\\bmoje\\. toli različno",
+   "moje toli različno"
+  ],
+  [
+   "Srcu\\. j$",
+   "Srcu."
+  ],
+  [
+   "\\b1 \\*\\.\\. ",
+   "... "
+  ],
+  [
+   "\\b(p) otpunim",
+   "potpunim"
+  ],
+  [
+   "zatra- Žžio",
+   "zatražio"
+  ],
+  [
+   "razlu\\. žen",
+   "razlužen"
+  ],
+  [
+   "\\bte\\. lesnim",
+   "telesnim"
+  ],
+  [
+   "umire od: ljubavi",
+   "umire od ljubavi"
+  ],
+  [
+   "kajanje x\\. svih",
+   "kajanje svih"
+  ],
+  [
+   "i\\. tvrdu",
+   "i tvrdu"
+  ],
+  [
+   "najljepše\\. utješale",
+   "najljepše utješale"
+  ],
+  [
+   "još\\.pobugjuje",
+   "još pobugjuje"
+  ],
+  [
+   "\\bizlazimo[ .]*$",
+   "izlazimo."
+  ],
+  [
+   "malda -ne",
+   "malda ne"
+  ],
+  [
+   "\" tvojoj, da obolim",
+   "tvojoj, da obolim"
+  ],
+  [
+   "(?<=[a-zčćžšđ])\\. (?=(muke|sat|nas|raspališ|te|po|za|kršćanin)\\b)",
+   " "
+  ],
+  [
+   "\\bnjima\\. Isusa",
+   "njima. Isusa"
+  ],
+  [
+   "Spasite- telju",
+   "Spasitelju"
+  ],
+  [
+   "(?<=\\w) ,\\.\\.",
+   "..."
+  ],
+  [
+   "\\bmaslinovu ti Sveudilj",
+   "maslinovu ti sveudilj"
+  ],
+  [
+   "\\bikiti-? ?kri",
+   ""
+  ],
+  [
+   "^Srce Isusovo goruće lju$",
+   ""
+  ],
+  [
+   "(?<![\\w])Ju je Isus molio(?!\\w)",
+   "ju je Isus molio"
+  ],
+  [
+   "(?<![\\w])odisatimiomirisom(?!\\w)",
+   "odisati miomirisom"
+  ],
+  [
+   "(?<![\\w])nafučaj(?!\\w)",
+   "naručaj"
+  ],
+  [
+   "(?<![\\w])hoostijom(?!\\w)",
+   "hostijom"
+  ],
+  [
+   "(?<![\\w])svojeljubavi(?!\\w)",
+   "svoje ljubavi"
+  ],
+  [
+   "(?<![\\w])braština(?!\\w)",
+   "baština"
+  ],
+  [
+   "(?<![\\w])svktištim(?!\\w)",
+   "svetištim"
+  ],
+  [
+   "(?<![\\w])uvrjedei svetogrgja(?!\\w)",
+   "uvrjede i svetogrgja"
+  ],
+  [
+   "(?<![\\w])čašal(?!\\w)",
+   "čaša!"
+  ],
+  [
+   "(?<![\\w])ljubećć(?!\\w)",
+   "ljubeće"
+  ],
+  [
+   "(?<![\\w])pastvumjesto(?!\\w)",
+   "pastvu — mjesto"
+  ],
+  [
+   "(?<![\\w])crkvui(?!\\w)",
+   "crkvu i"
+  ],
+  [
+   "(?<![\\w])doneklesretniji(?!\\w)",
+   "donekle sretniji"
+  ],
+  [
+   "(?<![\\w])kraljuješš(?!\\w)",
+   "kraljuješ"
+  ],
+  [
+   "(?<![\\w])pričestitir(?!\\w)",
+   "pričestiti?"
+  ],
+  [
+   "(?<![\\w])kada ću se\\) moć(?!\\w)",
+   "kada ću se moć"
+  ],
+  [
+   "(?<![\\w])ireklo je(?!\\w)",
+   "i reklo je"
+  ],
+  [
+   "(?<![\\w])mjesseca(?!\\w)",
+   "mjeseca"
+  ],
+  [
+   "(?<![\\w])sižedan(?!\\w)",
+   "si žedan"
+  ],
+  [
+   "(?<![\\w])poriznošću(?!\\w)",
+   "poniznošću"
+  ],
+  [
+   "(?<![\\w])mučeća(?!\\w)",
+   "mučeća"
+  ],
+  [
+   "(?<![\\w])udbilo(?!\\w)",
+   "odbilo"
+  ],
+  [
+   "(?<![\\w])govorići srew(?!\\w)",
+   "govoriti srcu"
+  ],
+  [
+   "(?<![\\w])Komu ćeš dakle(?!\\w)",
+   "Komu ćeš dakle"
+  ],
+  [
+   "(?<![\\w])blustro(?!\\w)",
+   "blustro"
+  ],
+  [
+   "(?<![\\w])izgrgjen(?!\\w)",
+   "izgrgjen"
+  ],
+  [
+   "(?<![\\w])titeci(?!\\w)",
+   "uteci"
+  ],
+  [
+   "(?<![\\w])Srcu si noć(?!\\w)",
+   "Srcu si nać"
+  ],
+  [
+   "(?<![\\w])ravnici časti(?!\\w)",
+   "revnici časti"
+  ],
+  [
+   "(?<![\\w])SVOJ Sat(?!\\w)",
+   "svoj sat"
+  ],
+  [
+   "(?<![\\w])MOJU(?!\\w)",
+   "moju"
+  ],
+  [
+   "(?<![\\w])očinskoj brizi(?!\\w)",
+   "očinskoj brizi"
+  ],
+  [
+   "(?<![\\w])ob onim(?!\\w)",
+   "ob onim"
+  ],
+  [
+   "najtuž-\\.",
+   "najtuž-"
+  ],
+  [
+   "\\buz\\. mogneš",
+   "uzmogneš"
+  ],
+  [
+   "djelovanja: l\\. Ustanak",
+   "djelovanja: 1. Ustanak"
+  ],
+  [
+   "za- ČINCI",
+   "začinci"
+  ],
+  [
+   "često\\. i potpuno",
+   "često i potpuno"
+  ],
+  [
+   "kaži\\. mu",
+   "kaži mu"
+  ],
+  [
+   " 2 Iz daleka",
+   " Iz daleka"
+  ],
+  [
+   "^KR Kruh naš\\. svagdanji",
+   "5. Kruh naš svagdanji"
+  ],
+  [
+   "Sakramentu:\\.",
+   "Sakramentu:"
+  ],
+  [
+   "te\\.nek",
+   "te nek"
+  ],
+  [
+   "mo« liti\\.\\.",
+   "moliti..."
+  ],
+  [
+   "mi se! nE$",
+   "mi se!"
+  ],
+  [
+   "ja\\. primam",
+   "ja primam"
+  ],
+  [
+   "ja sam\\. vas",
+   "ja sam vas"
+  ],
+  [
+   "teškim da\\.",
+   "teškim da"
+  ],
+  [
+   "Evo ome, tvoje",
+   "Evo me, tvoje"
+  ],
+  [
+   "srcem,\\. smiluj",
+   "srcem, smiluj"
+  ],
+  [
+   "dužnosti,\\. ove",
+   "dužnosti, ove"
+  ],
+  [
+   "\\bte da\\. sprovedem",
+   "te da sprovedem"
+  ],
+  [
+   "ovaj\\. isti\\. ?sat|ovaj\\. isti sat",
+   "ovaj isti sat"
+  ],
+  [
+   "na- predak",
+   "napredak"
+  ],
+  [
+   "\\[…\\] \\[…\\]",
+   "[…]"
+  ],
+  [
+   "ljubaznog: Srca",
+   "ljubaznog Srca"
+  ],
+  [
+   "\\bsladosti,:",
+   "sladosti,"
+  ],
+  [
+   "vriedno,\\.$",
+   "vriedno,"
+  ],
+  [
+   "drugarice? \\.\\.i ja",
+   "i ja"
+  ],
+  [
+   "Šš njim",
+   "š njim"
+  ],
+  [
+   "na ime moje i uime",
+   "na ime moje i u ime"
+  ],
+  [
+   "\\biu duhu",
+   "i u duhu"
+  ],
+  [
+   "\\baja ću",
+   "a ja ću"
+  ],
+  [
+   "što tije",
+   "što ti je"
+  ],
+  [
+   "sei predo",
+   "se i predo"
+  ],
+  [
+   "(?<![\\w])jelsus(?!\\w)",
+   "Isus"
+  ],
+  [
+   "(?<![\\w])ukojem(?!\\w)",
+   "u kojem"
+  ],
+  [
+   "(?<![\\w])ma ustima(?!\\w)",
+   "na ustima"
+  ],
+  [
+   "(?<![\\w])Srješnike(?!\\w)",
+   "griešnike"
+  ],
+  [
+   "(?<![\\w])aodjetosi(?!\\w)",
+   "[…]"
+  ],
+  [
+   "(?<![\\w])slavitvojoj(?!\\w)",
+   "slavi tvojoj"
+  ],
+  [
+   "(?<![\\w])stobom, došla(?!\\w)",
+   "s tobom, došla"
+  ],
+  [
+   "(?<![\\w])duši\\- koja(?!\\w)",
+   "duši koja"
+  ],
+  [
+   "(?<![\\w])uime svih(?!\\w)",
+   "u ime svih"
+  ],
+  [
+   "(?<![\\w])da krvi voda(?!\\w)",
+   "da krv i voda"
+  ],
+  [
+   "(?<![\\w])kojoj set kraja(?!\\w)",
+   "kojoj […] kraja"
+  ],
+  [
+   "(?<![\\w])isusovim(?!\\w)",
+   "Isusovim"
+  ],
+  [
+   "(?<![\\w])zahvaljuijem(?!\\w)",
+   "zahvaljujem"
+  ],
+  [
+   "\\bneke nade\\b",
+   "naknade"
+  ],
+  [
+   "ljubavi zato!, \\.\\.",
+   "ljubavi za te!..."
+  ],
+  [
+   "ljubavi zato!",
+   "ljubavi za te!"
+  ],
+  [
+   "^Neće un ",
+   "Neće on "
+  ],
+  [
+   "Božel \\.\\.\\.",
+   "Bože!..."
+  ],
+  [
+   "^- Na moju",
+   "Na moju"
+  ],
+  [
+   "milo 4\\.\"",
+   "milo,"
+  ],
+  [
+   "bilo!;",
+   "bilo!"
+  ],
+  [
+   "mo- litvi",
+   "molitvi"
+  ],
+  [
+   "izlijevati\"miomiris",
+   "izlijevati miomiris"
+  ],
+  [
+   "iza« branja",
+   "izabranja"
+  ],
+  [
+   "riječi pa f njegovi",
+   "riječi pa i njegovi"
+  ],
+  [
+   "S:ce",
+   "Srce"
+  ],
+  [
+   "Pokornika\\. & ",
+   "Pokornika. "
+  ],
+  [
+   "vi&kom",
+   "viekom"
+  ],
+  [
+   "Srcem\\. Marijinim",
+   "Srcem Marijinim"
+  ],
+  [
+   "žrtvovanim,\\.",
+   "žrtvovanim,"
+  ],
+  [
+   "(?<=[a-z])\\.\\.$",
+   "."
+  ],
+  [
+   "; \\.to je",
+   "; to je"
+  ],
+  [
+   "; \\*danju i neću Ocu ib|; danju i neću Ocu ib",
+   "; danju i noću Ocu"
+  ],
+  [
+   "ispoviedaš, \\., O",
+   "ispoviedaš... O"
+  ],
+  [
+   "budne j srčane",
+   "budne i srčane"
+  ],
+  [
+   "\\biZbjegnemo",
+   "izbjegnemo"
+  ],
+  [
+   "srcima utješi",
+   "srcima, utješi"
+  ],
+  [
+   "toli\\. milosrdno",
+   "toli milosrdno"
+  ],
+  [
+   "\\bMilo ma je",
+   "Milo mi je"
+  ],
+  [
+   "mjesec\\.preko",
+   "mjesec preko"
+  ],
+  [
+   "bračućoj?",
+   ""
+  ],
+  [
+   "\\bbracu\\b",
+   "bratcu"
+  ],
+  [
+   "Sto bi ti",
+   "Što bi ti"
+  ],
+  [
+   "Sto zato",
+   "Što zato"
+  ],
+  [
+   "Ju sam život",
+   "Ja sam život"
+  ],
+  [
+   "^Kucajte \\+",
+   "Kucajte i"
+  ],
+  [
+   "\\btoje Srce",
+   "to je Srce"
+  ],
+  [
+   "Promatrajmo-",
+   "Promatrajmo"
+  ],
+  [
+   "pouzdanjem::",
+   "pouzdanjem:"
+  ],
+  [
+   "moju! 4\\. U",
+   "moju!... U"
+  ],
+  [
+   "je \\.Srce",
+   "je Srce"
+  ],
+  [
+   "hrvanje\\? \\.,",
+   "hrvanje?"
+  ],
+  [
+   "pripomoći\\.,",
+   "pripomoći."
+  ],
+  [
+   "sve do izčeznuti",
+   "izčeznuti"
+  ],
+  [
+   "\\bnajsite nijem\\b",
+   "najsitnijem"
+  ],
+  [
+   "Ti- ćeš",
+   "Ti ćeš"
+  ],
+  [
+   "—: *$",
+   "—"
+  ],
+  [
+   "koja\\. će",
+   "koja će"
+  ],
+  [
+   "koji jes prijatelji",
+   "koji ste prijatelji"
+  ],
+  [
+   "opa- \\[…\\]",
+   "opa[…]"
+  ],
+  [
+   "\\. (?=\\.\\. ?)",
+   "."
+  ],
+  [
+   ", \\.\\.,? ",
+   "... "
+  ],
+  [
+   "\\.\\., ",
+   "... "
+  ],
+  [
+   "grob om",
+   "grobom"
+  ]
+ ],
+ "names": [
+  "lepih",
+  "čustveno",
+  "prešnije",
+  "prikazivajući",
+  "prikazivaj",
+  "piksidi",
+  "zahlagju",
+  "nebajstvo",
+  "samotu",
+  "ljubovniče",
+  "neizrećivu",
+  "udahnujući",
+  "naknadnice",
+  "zapuštenja",
+  "pogrgjena",
+  "odvrgnuća",
+  "ljubeznica",
+  "dvorovom",
+  "svetištim",
+  "rascviljenim",
+  "predhodnica",
+  "pogrgjenja",
+  "obezčašćenja",
+  "priklonstvo",
+  "uzvisitog",
+  "sažalujte",
+  "redovskim",
+  "koloredna",
+  "čitulju",
+  "podligaš",
+  "pomagam",
+  "neumjestno",
+  "pomrmljen",
+  "žaludan",
+  "jelde",
+  "preustrpljivomu",
+  "nepredobitnoga",
+  "prežalostnim",
+  "utješale",
+  "neskvrnutog",
+  "stidnoću",
+  "natrunutim",
+  "začmemo",
+  "miljenca",
+  "najtjesniji",
+  "obnemarenje",
+  "opkružiti",
+  "preustrpljivi",
+  "teškobe",
+  "tugujućim",
+  "mimoide",
+  "uzveličuju",
+  "blistajuća",
+  "ogrijevajuće",
+  "uljezeš",
+  "malda",
+  "uteci",
+  "udostojat",
+  "susretajima",
+  "opetovat",
+  "pozlediti",
+  "pošo",
+  "sabranju",
+  "pojedaju",
+  "adskim",
+  "mučeća",
+  "prilagogjivajući",
+  "šutjaše",
+  "bljuvaju",
+  "rascviljeno",
+  "revnujem",
+  "sinovskoj",
+  "dragomast",
+  "polagam",
+  "vihrovi",
+  "zlostavljeni",
+  "ranjevu",
+  "očajaš",
+  "pokuniš",
+  "preodregjenika",
+  "djelatelja",
+  "razlužen",
+  "hostijom",
+  "izgrgjen",
+  "svegjer",
+  "mimoigje",
+  "osugjivati",
+  "raztužuje",
+  "ispovieda",
+  "ispoviedio",
+  "popustljiv",
+  "naknadna",
+  "naručaj",
+  "odisati",
+  "poklonim",
+  "uzdarje",
+  "mlohavost",
+  "nija",
+  "gumaju",
+  "nać",
+  "srestvom",
+  "revnici",
+  "blustro",
+  "coepit",
+  "pavere",
+  "taedere",
+  "moestus",
+  "pobolišaj",
+  "gled"
+ ],
+ "rename": {
+  "§1 Dan Počasne Straže": "Dan Počasne Straže",
+  "§1 Molitva naknadnica": "Molitva naknadnica",
+  "§1 Molitva Počasne Straže Mariji podno križa": "Molitva Počasne Straže Mariji podno križa",
+  "§1 Naknada Srcu Isusovu": "Naknada Srcu Isusovu",
+  "§1 Himna Počasne Straže": "Himna Počasne Straže",
+  "§1 Posveta Presvetomu Srcu": "Posveta Presvetomu Srcu",
+  "§1 Naknadno klanjanje i naknadna Pričest": "Naknadno klanjanje i naknadna Pričest",
+  "§1 Povjerljivi razgovor sa Isusom u Sakramentu": "Povjerljivi razgovor sa Isusom u Sakramentu",
+  "§1 Četvrt sata s Isusom poslije svete Pričesti": "Četvrt sata s Isusom poslije svete Pričesti",
+  "§1 Krunica na čast Presvetoga Srca Isusova": "Krunica na čast Presvetoga Srca Isusova",
+  "§1 Sveta ura": "Sveta ura",
+  "§2 Pripravna molitva": "Pripravna molitva",
+  "§2 Prvi četvrt sata": "Prvi četvrt sata",
+  "§2 Drugi četvrt sata": "Drugi četvrt sata",
+  "§2 Treći četvrt sata": "Treći četvrt sata",
+  "§2 Zadnji četvrt sata": "Zadnji četvrt sata",
+  "§2 Zaključak": "Zaključak",
+  "§1 Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova": "Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova",
+  "§2 1. Duša malena pred Presv. Srcem": "1. Duša malena pred Presv. Srcem",
+  "§2 2. Duša oživljena od Presv. Srca": "2. Duša oživljena od Presv. Srca",
+  "§2 3. Duša pomilovana od Presv. Srca": "3. Duša pomilovana od Presv. Srca",
+  "§2 4. Duša kuca na vrata Presv. Srca": "4. Duša kuca na vrata Presv. Srca",
+  "§2 5. Duša budna očekuje pohod Presv. Srca": "5. Duša budna očekuje pohod Presv. Srca",
+  "§2 6. Duša poduprta od Presv. Srca": "6. Duša poduprta od Presv. Srca",
+  "§2 7. Duša koja hodi sa Presv. Srcem": "7. Duša koja hodi sa Presv. Srcem",
+  "§2 8. Duša spašena od Presv. Srca": "8. Duša spašena od Presv. Srca",
+  "§2 9. Duša pouzdanica Srca Isusova": "9. Duša pouzdanica Srca Isusova",
+  "§2 10. Duša sabrana posluša Srce Isusovo": "10. Duša sabrana posluša Srce Isusovo",
+  "§2 11. Duša umirena od Presv. Srca": "11. Duša umirena od Presv. Srca",
+  "§2 12. Duša obogaćena od Presv. Srca": "12. Duša obogaćena od Presv. Srca",
+  "§2 13. Duša pokorna Presv. Srcu": "13. Duša pokorna Presv. Srcu",
+  "§2 14. Duša gasi žegju Presv. Srca": "14. Duša gasi žegju Presv. Srca",
+  "§2 15. Duša progonjena sa Presv. Srcem": "15. Duša progonjena sa Presv. Srcem",
+  "§2 16. Duša utješana od Presv. Srca": "16. Duša utješana od Presv. Srca",
+  "§2 17. Duša poslušna sa Presv. Srcem": "17. Duša poslušna sa Presv. Srcem",
+  "§2 18. Duša okrjepljena od Presv. Srca": "18. Duša okrjepljena od Presv. Srca",
+  "§2 19. Duša mirno trpi sa Presv. Srcem": "19. Duša mirno trpi sa Presv. Srcem",
+  "§2 20. Duša slatka tješiteljica Presv. Srca": "20. Duša slatka tješiteljica Presv. Srca",
+  "§2 21. Duša apoštolom Presv. Srca": "21. Duša apoštolom Presv. Srca",
+  "§2 22. Duša ozdravljena od Presv. Srca": "22. Duša ozdravljena od Presv. Srca",
+  "§2 23. Duša prokušana od Presv. Srca": "23. Duša prokušana od Presv. Srca",
+  "§2 24. Duša sestra i prijateljica Presv. Srca": "24. Duša sestra i prijateljica Presv. Srca",
+  "§2 25. Duša sažaluje Presv. Srce": "25. Duša sažaluje Presv. Srce",
+  "§2 26. Duša se predaje Presv. Srcu": "26. Duša se predaje Presv. Srcu",
+  "§2 27. Duša osamljena sa Presv. Srcem": "27. Duša osamljena sa Presv. Srcem",
+  "§2 28. Duša propeta od Presv. Srca": "28. Duša propeta od Presv. Srca",
+  "§2 29. Duša zahvalna Presv. Srcu": "29. Duša zahvalna Presv. Srcu",
+  "§2 30. Duša prilika Srca Isusova": "30. Duša prilika Srca Isusova",
+  "§2 31. Duša razveseljena od Presv. Srca": "31. Duša razveseljena od Presv. Srca",
+  "§2 32. Duša pouzdanica Presv. Srca": "32. Duša pouzdanica Presv. Srca",
+  "§2 33. Duša pretvorena od Presv. Srca": "33. Duša pretvorena od Presv. Srca"
+ },
+ "notes": "^\\*+\\)"
+}

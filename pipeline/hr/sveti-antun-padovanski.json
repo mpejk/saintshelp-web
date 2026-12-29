@@ -1,0 +1,1932 @@
+{
+ "title": "Sveti Antun Padovanski. Molitvenik za širenje štovanja sveca",
+ "author": "O. Stipan Soós",
+ "dates": "20. stoljeće",
+ "about": "Svećenik reda karmelitskoga u Ugarskoj",
+ "translator": "Jedan župnik kalačko-bačke nadbiskupije (ime nije navedeno)",
+ "edition": "Po osmom nadopunjenom izdanju, Subotica, 1902. U skenu nedostaju stranice 65–80 (početak pobožnosti devet utorakah); litanije, misna čitanja i oprosti izostavljeni su; oštećena mjesta označena su s […].",
+ "written": "1899. – 1902.",
+ "shelf": "saints",
+ "order": 62,
+ "ia": "sveti_antun_padovanski_molitvenik_1902-stipan_soos",
+ "file": 0,
+ "evidence": "Naslovna strana: „Sveti Antun Padovanski. Molitvenik za širenje štovanja sveca, velikoga čudotvorca. Sastavio O. Stipan Soós, svećenik reda karmelitskog. Po osmom nadopunjenom izdanju priveo jedan župnik kalačko-bačke nadbiškupije. Izdano troškom Krušca sv. Ante u subotičkoj … Odobreno od kalačkog crkvenog poglavarstva pod brojem 3816. god. 1902.“ Prevoditelj u predgovoru: „hvala neka je preč. g. piscu Stipanu Soós, koji je dozvolu za privod svesrdno ustupio“.",
+ "rights": "Godina smrti pisca nije nađena; knjiga tiskana 1902., prevoditelj nepoznat.",
+ "start": "^§1 Životopis",
+ "stop": "^SADRŽAJ",
+ "heads": [
+  [
+   1,
+   "^§1 "
+  ],
+  [
+   2,
+   "^§2 "
+  ]
+ ],
+ "titled": false,
+ "poems": 40,
+ "cuts": [
+  [
+   "^§X",
+   "^§[12] "
+  ],
+  [
+   "^§X",
+   "^§[12] "
+  ]
+ ],
+ "text": [
+  [
+   "stigoše u\\s+(\\S{1,4}\\s+)*?(?=Koimbru)",
+   "stigoše u "
+  ],
+  [
+   "pod naslovom\\s+(\\S{1,4}\\s+)*?(?=\\W{0,3}List sv)",
+   "pod naslovom "
+  ],
+  [
+   "mu se zvala[^\\w]*(\\d+)?[^\\w]*(?=Terezija)",
+   "mu se zvala "
+  ],
+  [
+   "jednoć u gradu[^\\w]*(\\d+)?[^\\w]*(?=Rimini)",
+   "jednoć u gradu "
+  ],
+  [
+   "virovisnika[^\\w]*(\\d+)?[^\\w]*(?=Okolo njeg)",
+   "virovisnika "
+  ],
+  [
+   "nosi sa[^\\w]*(\\d+)?[^\\w]*(?=BODOM)",
+   "nosi sa "
+  ],
+  [
+   "nagjoše\\. Sveti[^\\w]*(\\d+)?[^\\w]*(?=Bonaventura)",
+   "nagjoše. Sveti "
+  ],
+  [
+   "uvik slavu[^\\w]*(\\d+)?[^\\w]*(?=Božju nav)",
+   "uvik slavu "
+  ],
+  [
+   "kada pomisli[^\\w]*(\\d+)?[^\\w]*(?=na slabo)",
+   "kada pomisli "
+  ],
+  [
+   "obranjeno[^\\w]*(\\d+)?[^\\w]*(?=Drugom)",
+   "obranjeno. "
+  ],
+  [
+   "dok \\| se ja[^\\w]*(\\d+)?[^\\w]*(?=Kući ne)",
+   "dok  se ja "
+  ],
+  [
+   "zagjoše po[^\\w]*(\\d+)?[^\\w]*(?=sokacih)",
+   "zagjoše po "
+  ],
+  [
+   "1232\\.[^\\w]*(\\d+)?[^\\w]*(?=na Duhove)",
+   "1232. "
+  ],
+  [
+   "Brinuo se[^\\w]*(\\d+)?[^\\w]*(?=megjutim)",
+   "Brinuo se "
+  ],
+  [
+   "^slavi\\. Amen\\.\\n+(?=\\|)",
+   ""
+  ],
+  [
+   "^Raduj se srićna Paduo \\)(?=\\n+Blago kriješ u svom krilu\\.)",
+   "\n§1 Životopis svetog Antuna\n"
+  ],
+  [
+   "^Cisvim dostojno i pravedno mogao, je(?=\\n+dati urizati starodavni grad Padua s)",
+   "Sasvim dostojno i pravedno mogao je"
+  ],
+  [
+   "^Fra\\n+\\+t\\-(?=\\n+9)",
+   "\n"
+  ],
+  [
+   "^Sv\\. Antun pridiči ribicama\\.\\n+14(?=\\n+'bilo para, svakog je ganuo, ie kao što)",
+   ""
+  ],
+  [
+   "^Ostanak jezika sv\\. Antuna\\.\\n+20(?=\\n+komu je nevolja i: oskudica zaručnica bila,)",
+   ""
+  ],
+  [
+   "^Crkva sv\\. Antuna u Padovi\\.\\n+24(?=\\n+puka salije se u jedno saričju sv\\. oca :)",
+   ""
+  ],
+  [
+   "^ovemananekia <\\n+A PP\\n+Nutarnjost crkve sv, Antuna,\\n+26(?=\\n+nja jakost, blagosov tvoj, od koga do\\-)",
+   ""
+  ],
+  [
+   "^Čudesa sv\\. Antuna\\.\\n+Sveti Antun zaštitnik divicah\\.(?=\\n+ELIKU milost dobi po svetom Antunu\\.)",
+   "\n§1 Čudesa svetog Antuna\n\n§2 Sveti Antun zaštitnik divicah\n"
+  ],
+  [
+   "^ELIKU milost",
+   "Veliku milost"
+  ],
+  [
+   "^Sveti Antun odvitnik progonjenih\\.(?=\\n+Otac sv\\. Antuna živio jeu Lissabonu\\.)",
+   "\n§2 Sveti Antun odvitnik progonjenih\n"
+  ],
+  [
+   "^Sveti Antun kao ličnik\\. bolesnikah\\.(?=\\n+Kako se u sv\\. pismu spominje o slat\\-)",
+   "\n§2 Sveti Antun kao ličnik bolesnikah\n"
+  ],
+  [
+   "^Sveti Antun kao listonoša\\.(?=\\n+U Južnoj: Španjolskoj u gradu Oviedo:)",
+   "\n§2 Sveti Antun kao listonoša\n"
+  ],
+  [
+   "^Sveti Antun kao knjigotrgovac\\.(?=\\n+\\* Sveti Antun ne čini čudesa samo za)",
+   "\n§2 Sveti Antun kao knjigotrgovac\n"
+  ],
+  [
+   "^Krušac sv\\. Antuna\\.(?=\\n+U novije vrime jedan čudnovat način)",
+   "\n§1 Krušac svetog Antuna\n"
+  ],
+  [
+   "^trapio je tilo postom i samozatajom\\.(?=\\n+\\| 81)",
+   "\n§1 Pobožnost devet utorakah na čast svetog Antuna\n\n§2 Četvrti utorak. Čistoća svetog Antuna\n\n[…] trapio je tilo postom i samozatajom.\n"
+  ],
+  [
+   "^PETI UTORAK\\.\\n+\\(0\\) samozafaji sv\\. Anfuna\\.(?=\\n+»Ko učenik moj hoće biti, neka zataje)",
+   "\n§2 Peti utorak. O samozataji svetog Antuna\n"
+  ],
+  [
+   "^ŠESTI UTORAK\\.\\n+\\(9 revnosti sv\\. Aufuna u sfušbi Adošjoj\\.(?=\\n+n Pokle nit si hladan, nit si vruć, nego)",
+   "\n§2 Šesti utorak. O revnosti svetog Antuna u službi Božjoj\n"
+  ],
+  [
+   "^SEDMI UTORAK\\.\\n+\\(0\\) ljubavi sv\\. Anfuna prema Isusu(?=\\n+ME ohe: Je Isus svoje ljubio, koji u svitu)",
+   "\n§2 Sedmi utorak. O ljubavi svetog Antuna prema Isusu\n"
+  ],
+  [
+   "^OSMI UTORAK\\.\\n+Sveti Glufun Rao dite dJlašene ivice\\n+OKarije\\.(?=\\n+»Evo odsad će me blaženom nazivati svi)",
+   "\n§2 Osmi utorak. Sveti Antun kao dite Blažene Divice Marije\n"
+  ],
+  [
+   "^DEVETI UTORAK\\.\\n+9 smrti sv\\. Antuna\\.\\n+e : nA(?=\\n+» Blaženi mrtvi, kojvu Grogpodinu umiru, ;)",
+   "\n§2 Deveti utorak. O smrti svetog Antuna\n"
+  ],
+  [
+   "^ME ohe: Je Isus svoje ljubio, koji u svitu\\n+vjahu, ljubio ih do kraja\\.“ Jest ljubio\\n+ih ja pri\\n+omu kraja priko svake mire, neizmirno !\\n+za \\. \\.\\. :\\n+Zao je ovo svojim utilovljenjem,\\n+či \\. ve\\. \\. \\.\\. :\\n+itavim životom i svojim dilovanjem\\. Ni\\n+sad nas ne zaboravlja, kada sidi ob\\n+desnu Oca\\. Svaki dan i sat nov i nov\\n+zalog nam daje ljubavi svoje\\. Pa što\\n+2 poći to povratimo \\? Samo(?=\\n+S : želja, da ga ljubimo iz svega)",
+   "[…] ljubio ih do kraja.“ Jest ljubio\nih […] priko svake mire, neizmirno!\n[…] svojim utilovljenjem, […]\nčitavim životom i svojim dilovanjem. Ni\nsad nas ne zaboravlja, kada sidi ob\ndesnu Oca. Svaki dan i sat nov i nov\nzalog nam daje ljubavi svoje. […]"
+  ],
+  [
+   "^S : želja, da ga ljubimo iz svega\\n+kae arem, da smo prilični sv\\. Antunu(?=\\n+u ovoj uzajamnoj ljubavi prema Isusu)",
+   "želja, da ga ljubimo iz svega\nsrca […] da smo prilični sv. Antunu"
+  ],
+  [
+   "^Molitva\\.(?=\\n+O sveti Antune, koji si u samozataji)",
+   "\n"
+  ],
+  [
+   "^Molitva\\.(?=\\n+O sveti Antune, koji si od\\. male maloće)",
+   "\n"
+  ],
+  [
+   "^Molitva\\.(?=\\n+O sveti Antune, čije je srce ognjena)",
+   "\n"
+  ],
+  [
+   "^Molitva\\.(?=\\n+O slavni sveti Antune, koji si već u:)",
+   "\n"
+  ],
+  [
+   "^Molitva\\.(?=\\n+\"O sveti Antune, koji si smrću bla\\-\\-)",
+   "\n"
+  ],
+  [
+   "^vara\\. U prvom redu samo to kos\\n+\\\\\\n+86 : \\|\\n+\\| 87\\n+dil tebe: VŠ: MRA\\n+be: Učini me virnim slugom Božjim(?=\\n+Po i Š)",
+   "vara. U prvom redu samo to […] tebe: Učini me virnim slugom Božjim\n[…]"
+  ],
+  [
+   "^Po i Š(?=\\n+Gospodinu našemu Isusu Kristu,)",
+   ""
+  ],
+  [
+   "^Zsaključna mofitva na kraju pobošnosti\\.(?=\\n+O sveti Antune milostivi, utišitelju)",
+   "\n§2 Zaključna molitva na kraju pobožnosti\n"
+  ],
+  [
+   "^Laftvalnost na dosfignuću prošene milosti\\.(?=\\n+O dragi sveti Antune rado sam iz\\-)",
+   "\n§2 Zahvalnost na dostignuću prošene milosti\n"
+  ],
+  [
+   "^glutarnja molitva k' svefom GAnfunu\\.(?=\\n+O sveti Antune, slavni moj zaštitniče)",
+   "\n§1 Jutarnja molitva k svetom Antunu\n"
+  ],
+  [
+   "^Večernja mofifva k' sv, Antunu\\.(?=\\n+Na kraju ovoga dana opet se tebi)",
+   "\n§1 Večernja molitva k svetom Antunu\n"
+  ],
+  [
+   "^Misna pobožnost na čast svetomu\\n+Antunu\\.\\n+Ma počefku mise\\.(?=\\n+U ime Oca i Sina i Duha svetoga)",
+   "\n§1 Misna pobožnost na čast svetomu Antunu\n\n§2 Na početku mise\n"
+  ],
+  [
+   "^Ma početku\\.\\n+\\(Psalam :30\\.\\)(?=\\n+Usta pravednika mudrost govore i)",
+   "\n§2 Psalam 30\n"
+  ],
+  [
+   "^Ma gloriu\\.(?=\\n+O dobrostivi Isuse, ti nalik sjajne slave)",
+   "\n§2 Na gloriu\n"
+  ],
+  [
+   "^Wa opću prošnju\\.(?=\\n+Svemogući vični Bože, koji si tvoga)",
+   "\n§2 Na opću prošnju\n"
+  ],
+  [
+   "^\\&pistola,(?=\\n+\\(Knjiga crkovnjaka 31\\. 8—11\\.\\))",
+   "\n§X\n"
+  ],
+  [
+   "^Ma offertorium\\.(?=\\n+Primi milostivi sveti Oče, svemogući)",
+   "\n§2 Na offertorium\n"
+  ],
+  [
+   "^OXLa prefaciu\\.(?=\\n+Zaista je dostojno i pravedno, vrid\\-)",
+   "\n§2 Na prefaciu\n"
+  ],
+  [
+   "^rije prikazanja\\.(?=\\n+\\. Sveti Antune s čijim ričima i dilama)",
+   "\n§2 Prije prikazanja\n"
+  ],
+  [
+   "^Posle prikazanja\\.\\n+\\(Molitva sv, Bernarda \\)(?=\\n+Pogledaj dole iz tvoga prebivališta o)",
+   "\n§2 Posle prikazanja\n"
+  ],
+  [
+   "^rije pričesti\\.(?=\\n+Jaganjče Božji, koji odnimaš grihe:)",
+   "\n§2 Prije pričesti\n"
+  ],
+  [
+   "^a pričest\\.(?=\\n+\\. Gospodine nisam dostojan, da uni\\-)",
+   "\n§2 Na pričest\n"
+  ],
+  [
+   "^Zsaključna molitva\\.(?=\\n+Gospodine usliši\\.moljbu moju! I va\\-)",
+   "\n§2 Zaključna molitva\n"
+  ],
+  [
+   "^Ma zadnji Blagoslov i evangjelje\\.(?=\\n+Blagoslovio me svemogući Bog otac,)",
+   "\n§2 Na zadnji blagoslov\n"
+  ],
+  [
+   "^Pisma sv\\. Bonaventure na čast sv\\. Ančunu\\.(?=\\n+Godine 1263\\. 13\\. travnja nagjeni su)",
+   "\n§1 Pisma svetog Bonaventure na čast svetog Antuna\n"
+  ],
+  [
+   "^Trostruki poklon za molenje prisvetoga\\n+Trojstva i štovanje sv\\. Antuna\\.(?=\\n+I\\.)",
+   "\n§1 Trostruki poklon za molenje prisvetoga Trojstva i štovanje svetog Antuna\n"
+  ],
+  [
+   "^Sedam prošnja k' Oeu nebeskom i sv\\.\\n+Antunu\\.(?=\\n+1\\.)",
+   "\n§1 Sedam prošnja k Ocu nebeskom i svetom Antunu\n"
+  ],
+  [
+   "^Litanije na čast sv\\. Antunu\\.(?=\\n+\\(Samo za posebnu porabu\\.\\))",
+   "\n§X\n"
+  ],
+  [
+   "^Molitve za svaki dan priko neđilje\\.\\n+U nedilju\\.(?=\\n+Svemogući Bože, Bože milosrdnosti !)",
+   "\n§1 Molitve za svaki dan priko nedilje\n\n§2 U nedilju\n"
+  ],
+  [
+   "^U ponediljak\\.(?=\\n+O Bože ljubavi, koli si dobar prema)",
+   "\n§2 U ponediljak\n"
+  ],
+  [
+   "^U utorak\\.(?=\\n+Neizmirni Bože, koli si Ti velik i)",
+   "\n§2 U utorak\n"
+  ],
+  [
+   "^U sridu\\.(?=\\n+Sveti Antune, ti ponizni čoviče Božji,)",
+   "\n§2 U sridu\n"
+  ],
+  [
+   "^U četvrtak,(?=\\n+Gospodine Bože! Bože jakosti i vlasti,)",
+   "\n§2 U četvrtak\n"
+  ],
+  [
+   "^U petak\\.(?=\\n+Sveti Antune, koji si za veliku čistoću)",
+   "\n§2 U petak\n"
+  ],
+  [
+   "^U subotu\\.(?=\\n+\\. Sveti Antune, koji si prema Blaženoj)",
+   "\n§2 U subotu\n"
+  ],
+  [
+   "^Krunica sv\\. Antuna\\.(?=\\n+Ova krunica sastoji od trinajst zrnaca za tri\\-)",
+   "\n§1 Krunica svetog Antuna\n"
+  ],
+  [
+   "^1\\. Smet\\.(?=\\n+O slavni čudotvorče, sveti Antune!)",
+   "\n§2 1. Smrt\n"
+  ],
+  [
+   "^2\\. Zsabluda\\.(?=\\n+O slavni, čudotvorni sveti Antune!)",
+   "\n§2 2. Zabluda\n"
+  ],
+  [
+   "^3\\. Oevolja\\.(?=\\n+O slavni čudotvorče, sveti Antune!)",
+   "\n§2 3. Nevolja\n"
+  ],
+  [
+   "^4\\. Zeločesti duh\\.(?=\\n+O slavni čudotvorče, sveti Antune “)",
+   "\n§2 4. Zločesti duh\n"
+  ],
+  [
+   "^5 GjuBa\\.(?=\\n+O slavni čudotvorni sveti Antune !)",
+   "\n§2 5. Guba\n"
+  ],
+  [
+   "^6\\. ddolest\\.(?=\\n+€)",
+   "\n§2 6. Bolest\n"
+  ],
+  [
+   "^7\\. Nore\\.(?=\\n+O sveudiljno slavni, čudotvorni sveti)",
+   "\n§2 7. More\n"
+  ],
+  [
+   "^8\\. Okovi\\.(?=\\n+O slavni čudotvorni sveti Antune!)",
+   "\n§2 8. Okovi\n"
+  ],
+  [
+   "^9, Planovi\\. '(?=\\n+O slavni svegjer čudotvorni sveti\\.)",
+   "\n§2 9. Članovi\n"
+  ],
+  [
+   "^10\\. Jzgubljene stvari\\.(?=\\n+O slavni, stalno čudotvorni Sveti:)",
+   "\n§2 10. Izgubljene stvari\n"
+  ],
+  [
+   "^: IL\\. Aslišanje\\.(?=\\n+O slavni čudotvorče sveti Antune !)",
+   "\n§2 11. Uslišanje\n"
+  ],
+  [
+   "^12\\. Svaka pogibetj ne staje\\.(?=\\n+O slavni, stalno čudotvorni sveti)",
+   "\n§2 12. Svaka pogibelj nestaje\n"
+  ],
+  [
+   "^15\\.(?=\\n+S slavni, stalno čudotvorni sveti:)",
+   "\n§2 13\n"
+  ],
+  [
+   "^Zeaključna molitva\\.(?=\\n+K' tebi, o sveti Antune, dižem riči:)",
+   "\n§2 Zaključna molitva\n"
+  ],
+  [
+   "^Priporuka drugoga u obranu sv\\. Antuna\\.(?=\\n+Sveti Antune! virni branitelju sviju)",
+   "\n§2 Priporuka drugoga u obranu svetog Antuna\n"
+  ],
+  [
+   "^Uzdasi k' svetom Antunu\\.(?=\\n+sveti Antune ljubim te;)",
+   "\n§2 Uzdasi k svetom Antunu\n"
+  ],
+  [
+   "^Priporuka cile kuće i obitelji u zaštitu\\n+svetog Antuna\\.(?=\\n+Slavni sveti Antune, izabrani prijatelju)",
+   "\n§2 Priporuka cile kuće i obitelji u zaštitu svetog Antuna\n"
+  ],
+  [
+   "^Na svetkovinu sv\\. Antuna\\.\\n+\\(Opća molitva\\.\\)(?=\\n+Slavni Sveti _Antune, \\. ditinskim što\\-)",
+   "\n§2 Na svetkovinu svetog Antuna. Opća molitva\n"
+  ],
+  [
+   "^\\.Moliiva svetom Antunu, da se nagju\\n+izgubljene ili ukragjene stvari\\.(?=\\n+O slavni sveti Antune \\|! velika je milost)",
+   "\n§2 Molitva svetom Antunu, da se nagju izgubljene ili ukragjene stvari\n"
+  ],
+  [
+   "^Molitva za srićno priminuće\\.(?=\\n+Sveti Antune, ti umirućima slatki uti\\-)",
+   "\n§2 Molitva za srićno priminuće\n"
+  ],
+  [
+   "^Pisme na čast svetog Antuna\\.\\n+Misna pisma\\.\\n+Ma početak mise\\.(?=\\n+Vičnji Bože! prinosimo)",
+   "\n§1 Pisme na čast svetog Antuna\n\n§2 Misna pisma\n"
+  ],
+  [
+   "^O pismi angjeoskoj\\.(?=\\n+Slava tvoja Oče Bože)",
+   "\n"
+  ],
+  [
+   "^Ma evangjelje\\.(?=\\n+Spasonosni nauk crkve)",
+   "\n"
+  ],
+  [
+   "^Ola virovanje\\.(?=\\n+Virujemo Oče Bože,)",
+   "\n"
+  ],
+  [
+   "^Da prikazanje\\.(?=\\n+Na oltaru Žrtva križa)",
+   "\n"
+  ],
+  [
+   "^Ma svefsvof\\-svet,(?=\\n+\\.Svet Antune pivaj s nama:)",
+   "\n"
+  ],
+  [
+   "^Stara pisma za dan svetog Antuna\\. \\.\\n+\\(Napiv: Sad hvalite i slavite\\.\\)(?=\\n+Zdravo puka talijanskog sjajna zornice,)",
+   "\n§2 Stara pisma za dan svetog Antuna\n"
+  ],
+  [
+   "^Nila pisma svetog Antuna k' blaženoj\\n+i Divici,\\n+«\\(pri pivanju koje, svetac je život svoj dovršio\\.\\)(?=\\n+Majko naša najslavnija)",
+   "\n§2 Mila pisma svetog Antuna k blaženoj Divici\n"
+  ],
+  [
+   "^Sveti Antun kao popravitelj obiteljskog\\n+mira\\.(?=\\n+Sveti Antun već za života opetovno)",
+   "\n§2 Sveti Antun kao popravitelj obiteljskog mira\n"
+  ],
+  [
+   "^Sveti Antun kao admiral\\.\\*\\)(?=\\n+Veliko se čudo dogodi godine 1732\\.)",
+   "\n§2 Sveti Antun kao admiral\n"
+  ],
+  [
+   "^\\(\\* Na morskoj lagji veliki vojskovogja\\n+572\\n+<a\\n+si\\n+39(?=\\n+dakle u crkvu franjevacah, da ovaj va\\-)",
+   ""
+  ],
+  [
+   "^Različite molitve na čast svetom\\n+Antunu\\.\\n+Odabranje sv\\. Antuna za odvitnika\\.\\n+VETI Antune! virni odvitniče sviju(?=\\n+onih, koji te ljube i štuju, ti znaš,)",
+   "\n§1 Različite molitve na čast svetom Antunu\n\n§2 Odabranje svetog Antuna za odvitnika\n\nSveti Antune! virni odvitniče sviju"
+  ],
+  [
+   "(?<=[a-zčćžšđ]{4})[.:;]\\n+(?=[a-zčćžšđ])",
+   "\n"
+  ],
+  [
+   "(?<=\\bsv\\.)\\n+(?=\\S)",
+   "\n"
+  ],
+  [
+   "nebesni zaborave|naš svetac, ne zabo-\\n+Tavi",
+   "naš svetac, ne zabo-\nravi"
+  ],
+  [
+   "Oče naš, koji jesi na nebesih, za onu\\n+(\\S+ \\S+)",
+   "Oče naš, koji jesi na nebesih, za onu \\1"
+  ],
+  [
+   "^Oče naš\\. ?— ?Hvaljeno ?i ?blagosovljeno[ *]*\\n+budi itd\\.",
+   "Oče naš. — Hvaljeno i blagosovljeno budi itd."
+  ],
+  [
+   "Oče naš\\. ?— ?Hvaljeno ?i ?blagoso?vljeno ?itd\\.+",
+   "Oče naš. — Hvaljeno i blagosovljeno itd."
+  ],
+  [
+   "(?<=[a-zčćžš]-)\\.\\n+(?=[a-zčćžš])",
+   "\n"
+  ],
+  [
+   "da se\\n+Sirota žena",
+   "da se\nsirota žena"
+  ]
+ ],
+ "sub": [
+  [
+   "(?i)^.{0,12}(Digiti\\S+ .{0,3}by|\\.?Goog?[lt]\\S{0,2}$|Googk).{0,14}$",
+   ""
+  ],
+  [
+   "^Sveti Antun Padovanski[,.].{0,4}$",
+   ""
+  ],
+  [
+   "^\\W{0,4}\\S{0,3}\\d{1,3}\\S{0,2}\\W{0,3}$",
+   ""
+  ],
+  [
+   "^[^\\w§\\[]{0,3}[A-Za-z1]{0,2}[^\\w\\]]{0,3}$",
+   ""
+  ],
+  [
+   "^(\\W{1,2}Pije|il4|A PP|OOO\\d+|JLO|dh|Fra|D|NI|II?I?|OC|g9#|gs|.?rošnja[.,]?|Srošnja[.,]?|Irošnja[,.]?)$",
+   ""
+  ],
+  [
+   "^[.*“\"»'«:_\\-;(]{1,2} ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   " ?[‘'<>]$",
+   ""
+  ],
+  [
+   "\\bk' ",
+   "k' "
+  ],
+  [
+   "(?<=\\w)\\.\\.(?=\\s|$)",
+   "."
+  ],
+  [
+   " \\.\\.(?=\\w)",
+   " "
+  ],
+  [
+   " [.'“;«](?=[a-zčćžšđ])",
+   " "
+  ]
+ ],
+ "fix": [
+  [
+   "osigu[ \\u00ad\\u00a0\\u200b-]+rajmo",
+   "osigurajmo"
+  ],
+  [
+   "zah[ \\u00ad\\u00a0\\u200b-]+tivajmo",
+   "zahtivajmo"
+  ],
+  [
+   "redov[ \\u00ad\\u00a0\\u200b-]+nici",
+   "redovnici"
+  ],
+  [
+   "olakša-\\.$",
+   "olakšanje"
+  ],
+  [
+   "^nje bede nevolje",
+   "bede, nevolje"
+  ],
+  [
+   "osigu rajmo",
+   "osigurajmo"
+  ],
+  [
+   "zah ?tivajmo",
+   "zahtivajmo"
+  ],
+  [
+   "nadvla-\\. datelju",
+   "nadvladatelju"
+  ],
+  [
+   "i'zadobi",
+   "i zadobi"
+  ],
+  [
+   "kruhu'vinu",
+   "kruhu, vinu"
+  ],
+  [
+   "Te aa gooo ode NN == ?",
+   ""
+  ],
+  [
+   "olakša-\\. nje bede",
+   "olakšanje bede,"
+  ],
+  [
+   "ne-\\. čistoće",
+   "nečistoće"
+  ],
+  [
+   "predbacivanjem",
+   "predbacivanjem"
+  ],
+  [
+   "pogibeljju",
+   "pogibelju"
+  ],
+  [
+   "da se Sirota",
+   "da se sirota"
+  ],
+  [
+   "(?<![\\w])okrugloga(?!\\w)",
+   "okrugloga"
+  ],
+  [
+   "(?<![\\w])bilizini(?!\\w)",
+   "blizini"
+  ],
+  [
+   "(?<![\\w])ina glas(?!\\w)",
+   "i na glas"
+  ],
+  [
+   "(?<![\\w])jednodrugo(?!\\w)",
+   "jedno drugo"
+  ],
+  [
+   "(?<![\\w])Padne(?!\\w)",
+   "Padue"
+  ],
+  [
+   "(?<![\\w])oce r\\&da(?!\\w)",
+   "oce reda"
+  ],
+  [
+   "(?<![\\w])nužđama(?!\\w)",
+   "nuždama"
+  ],
+  [
+   "(?<![\\w])napopravljenjepogrišakah(?!\\w)",
+   "na popravljenje pogrišakah"
+  ],
+  [
+   "(?<![\\w])negoi(?!\\w)",
+   "nego i"
+  ],
+  [
+   "(?<![\\w])jeimao(?!\\w)",
+   "je imao"
+  ],
+  [
+   "(?<![\\w])Isušovog(?!\\w)",
+   "Isusovog"
+  ],
+  [
+   "(?<![\\w])ditešve(?!\\w)",
+   "ditešce"
+  ],
+  [
+   "(?<![\\w])svidočavstvo(?!\\w)",
+   "svidočanstvo"
+  ],
+  [
+   "(?<![\\w])uzm\\# ovo(?!\\w)",
+   "uzmi ovo"
+  ],
+  [
+   "(?<![\\w])uobitelji u Srca(?!\\w)",
+   "u obitelji u srca"
+  ],
+  [
+   "(?<![\\w])gospodarute(?!\\w)",
+   "gospodaru te"
+  ],
+  [
+   "(?<![\\w])živio jeu(?!\\w)",
+   "živio je u"
+  ],
+  [
+   "(?<![\\w])jašu životu(?!\\w)",
+   "još u životu"
+  ],
+  [
+   "(?<![\\w])prid kapijom(?!\\w)",
+   "prid kapijom"
+  ],
+  [
+   "(?<![\\w])ode priđi sud(?!\\w)",
+   "ode prid sud"
+  ],
+  [
+   "(?<![\\w])iriše pristane(?!\\w)",
+   "[…] pristane"
+  ],
+  [
+   "(?<![\\w])cucicu(?!\\w)",
+   "curicu"
+  ],
+  [
+   "(?<![\\w])PO Zagovoru(?!\\w)",
+   "po zagovoru"
+  ],
+  [
+   "(?<![\\w])jednonuz(?!\\w)",
+   "jednomu"
+  ],
+  [
+   "(?<![\\w])OSVOJI grad(?!\\w)",
+   "osvoji grad"
+  ],
+  [
+   "(?<![\\w])već Prije(?!\\w)",
+   "već prije"
+  ],
+  [
+   "(?<![\\w])špan jolskog(?!\\w)",
+   "španjolskog"
+  ],
+  [
+   "(?<![\\w])važari i težak(?!\\w)",
+   "važan i težak"
+  ],
+  [
+   "(?<![\\w])daih(?!\\w)",
+   "da ih"
+  ],
+  [
+   "(?<![\\w])ja san pak(?!\\w)",
+   "ja sam pak"
+  ],
+  [
+   "(?<![\\w])čudo'vorče(?!\\w)",
+   "čudotvorče"
+  ],
+  [
+   "(?<![\\w])nijemoglo(?!\\w)",
+   "nije moglo"
+  ],
+  [
+   "(?<![\\w])košćanska(?!\\w)",
+   "kršćanska"
+  ],
+  [
+   "(?<![\\w])pritići se građu prikom gogibeljju(?!\\w)",
+   "pritići se gradu prikom pogibeljju"
+  ],
+  [
+   "(?<![\\w])Kcd su(?!\\w)",
+   "Kad su"
+  ],
+  [
+   "(?<![\\w])vojrodska(?!\\w)",
+   "vojvodska"
+  ],
+  [
+   "(?<![\\w])Ovako je prišo(?!\\w)",
+   "Ovako je prišo"
+  ],
+  [
+   "(?<![\\w])admiralei Don(?!\\w)",
+   "admirala Don"
+  ],
+  [
+   "(?<![\\w])k'p sveca(?!\\w)",
+   "kip sveca"
+  ],
+  [
+   "(?<![\\w])Dali si(?!\\w)",
+   "Da li si"
+  ],
+  [
+   "(?<![\\w])sakrištian(?!\\w)",
+   "sakristian"
+  ],
+  [
+   "(?<![\\w])sakrištiana(?!\\w)",
+   "sakristiana"
+  ],
+  [
+   "(?<![\\w])sotoni(?!\\w)",
+   "sotom"
+  ],
+  [
+   "(?<![\\w])sotoni odlukom(?!\\w)",
+   "s otom odlukom"
+  ],
+  [
+   "(?<![\\w])Antum povireno(?!\\w)",
+   "Antun povireno"
+  ],
+  [
+   "(?<![\\w])na graju(?!\\w)",
+   "na graju"
+  ],
+  [
+   "(?<![\\w])redov nici(?!\\w)",
+   "redovnici"
+  ],
+  [
+   "(?<![\\w])ma doriese(?!\\w)",
+   "mi donese"
+  ],
+  [
+   "(?<![\\w])mojemwe(?!\\w)",
+   "mojemu"
+  ],
+  [
+   "(?<![\\w])nisana dao(?!\\w)",
+   "nisam dao"
+  ],
+  [
+   "(?<![\\w])pomišljo, da sš(?!\\w)",
+   "pomišljo, da si"
+  ],
+  [
+   "(?<![\\w])Kući ne povratim(?!\\w)",
+   "kući ne povratim"
+  ],
+  [
+   "(?<![\\w])častsvetom(?!\\w)",
+   "čast svetom"
+  ],
+  [
+   "(?<![\\w])2—3C0(?!\\w)",
+   "2—300"
+  ],
+  [
+   "(?<![\\w])krušća(?!\\w)",
+   "krušca"
+  ],
+  [
+   "(?<![\\w])krušde(?!\\w)",
+   "krušca"
+  ],
+  [
+   "(?<![\\w])iovo su(?!\\w)",
+   "i ovo su"
+  ],
+  [
+   "(?<![\\w])pomovini(?!\\w)",
+   "domovini"
+  ],
+  [
+   "(?<![\\w])dilč puku(?!\\w)",
+   "dili puku"
+  ],
+  [
+   "(?<![\\w])ododravamo(?!\\w)",
+   "odobravamo"
+  ],
+  [
+   "(?<![\\w])na io nuka(?!\\w)",
+   "na to nuka"
+  ],
+  [
+   "(?<![\\w])milos\\& že(?!\\w)",
+   "milost, te"
+  ],
+  [
+   "(?<![\\w])nota vrst položnosti(?!\\w)",
+   "nova vrst pobožnosti"
+  ],
+  [
+   "(?<![\\w])Ežau biže(?!\\w)",
+   "Ežava biže"
+  ],
+  [
+   "(?<![\\w])nikomu uvitu(?!\\w)",
+   "nikomu uvitu"
+  ],
+  [
+   "(?<![\\w])Antinu(?!\\w)",
+   "Antunu"
+  ],
+  [
+   "(?<![\\w])za i frt(?!\\w)",
+   "za 1 frt"
+  ],
+  [
+   "(?<![\\w])dušhom crke(?!\\w)",
+   "duhom crkve"
+  ],
+  [
+   "(?<![\\w])izvisnu(?!\\w)",
+   "izvisnu"
+  ],
+  [
+   "(?<![\\w])midodarah(?!\\w)",
+   "milodarah"
+  ],
+  [
+   "(?<![\\w])zah tivajmo(?!\\w)",
+   "zahtivajmo"
+  ],
+  [
+   "(?<![\\w])osigu rajmo(?!\\w)",
+   "osigurajmo"
+  ],
+  [
+   "(?<![\\w])smonaumili(?!\\w)",
+   "smo naumili"
+  ],
+  [
+   "(?<![\\w])iizvršivanja(?!\\w)",
+   "izvršivanja"
+  ],
+  [
+   "(?<![\\w])općinstvo lako(?!\\w)",
+   "općinstvo lako"
+  ],
+  [
+   "(?<![\\w])iili priliku(?!\\w)",
+   "ili priliku"
+  ],
+  [
+   "(?<![\\w])zataje sim sebe(?!\\w)",
+   "zataje sam sebe"
+  ],
+  [
+   "(?<![\\w])svojmirno(?!\\w)",
+   "svoj mirno"
+  ],
+  [
+   "(?<![\\w])iu tebi(?!\\w)",
+   "i u tebi"
+  ],
+  [
+   "(?<![\\w])iu druženju(?!\\w)",
+   "i u druženju"
+  ],
+  [
+   "(?<![\\w])i, kako virni(?!\\w)",
+   "i, kako virni"
+  ],
+  [
+   "(?<![\\w])sevnost(?!\\w)",
+   "revnost"
+  ],
+  [
+   "(?<![\\w])odnošaju su na(?!\\w)",
+   "odnošaju se na"
+  ],
+  [
+   "(?<![\\w])čospodin(?!\\w)",
+   "Gospodin"
+  ],
+  [
+   "(?<![\\w])dai jaradost(?!\\w)",
+   "da i ja radost"
+  ],
+  [
+   "(?<![\\w])dai mi(?!\\w)",
+   "da i mi"
+  ],
+  [
+   "(?<![\\w])majku ia svetom(?!\\w)",
+   "majku! Na svetom"
+  ],
+  [
+   "(?<![\\w])sSliditi(?!\\w)",
+   "sliditi"
+  ],
+  [
+   "(?<![\\w])slidimo Primer(?!\\w)",
+   "slidimo primer"
+  ],
+  [
+   "(?<![\\w])Čini toj odsad(?!\\w)",
+   "Čini to i odsad"
+  ],
+  [
+   "(?<![\\w])BL D\\.(?!\\w)",
+   "Bl. D."
+  ],
+  [
+   "(?<![\\w])BI\\. Divici(?!\\w)",
+   "Bl. Divici"
+  ],
+  [
+   "(?<![\\w])kojvu Grogpodinu(?!\\w)",
+   "koji u Gospodinu"
+  ],
+  [
+   "(?<![\\w])Želta sa meće(?!\\w)",
+   "želja da moće"
+  ],
+  [
+   "(?<![\\w])Želta sa moće(?!\\w)",
+   "želja da moće"
+  ],
+  [
+   "(?<![\\w])ka Antun zaista(?!\\w)",
+   "[…] Antun zaista"
+  ],
+  [
+   "(?<![\\w])bla ženih(?!\\w)",
+   "blaženih"
+  ],
+  [
+   "(?<![\\w])uzdahnioditinskim(?!\\w)",
+   "uzdahnio ditinskim"
+  ],
+  [
+   "(?<![\\w])date danas(?!\\w)",
+   "da te danas"
+  ],
+  [
+   "(?<![\\w])Jjubavju(?!\\w)",
+   "ljubavju"
+  ],
+  [
+   "(?<![\\w])pogriškei grihe(?!\\w)",
+   "pogriške i grihe"
+  ],
+  [
+   "(?<![\\w])tilo i dušo(?!\\w)",
+   "tilo i dušu"
+  ],
+  [
+   "(?<![\\w])zeraiji(?!\\w)",
+   "zemlji"
+  ],
+  [
+   "(?<![\\w])Žželeć(?!\\w)",
+   "želeć"
+  ],
+  [
+   "(?<![\\w])bude a veću(?!\\w)",
+   "bude na veću"
+  ],
+  [
+   "(?<![\\w])vogjen miigsić budem(?!\\w)",
+   "vogjen […] budem"
+  ],
+  [
+   "(?<![\\w])kojeg jeon(?!\\w)",
+   "kojeg je on"
+  ],
+  [
+   "(?<![\\w])nEšKo(?!\\w)",
+   "našo"
+  ],
+  [
+   "(?<![\\w])siodabranog(?!\\w)",
+   "si odabranog"
+  ],
+  [
+   "(?<![\\w])m po njegovom(?!\\w)",
+   "i po njegovom"
+  ],
+  [
+   "(?<![\\w])nebeskoj BANA(?!\\w)",
+   "nebeskoj […]"
+  ],
+  [
+   "(?<![\\w])učini nas ode slične(?!\\w)",
+   "učini nas slične"
+  ],
+  [
+   "(?<![\\w])živiši kraljuješuvike(?!\\w)",
+   "živiš i kraljuješ uvike"
+  ],
+  [
+   "(?<![\\w])dionici u stanu(?!\\w)",
+   "dionici postanu"
+  ],
+  [
+   "(?<![\\w])skr\\. veni Bože(?!\\w)",
+   "skriveni Bože"
+  ],
+  [
+   "(?<![\\w])za <\\. vapije(?!\\w)",
+   "za […] vapije"
+  ],
+  [
+   "(?<![\\w])ZČako(?!\\w)",
+   "Kako"
+  ],
+  [
+   "(?<![\\w])onima stvarima(?!\\w)",
+   "onima stvarima"
+  ],
+  [
+   "(?<![\\w])zagovorniče, lji sv(?!\\w)",
+   "zagovorniče, sv"
+  ],
+  [
+   "(?<![\\w])dlaženi(?!\\w)",
+   "blaženi"
+  ],
+  [
+   "(?<![\\w])nježrom(?!\\w)",
+   "nježnom"
+  ],
+  [
+   "(?<![\\w])čudotvorče f Pokaži(?!\\w)",
+   "čudotvorče! Pokaži"
+  ],
+  [
+   "(?<![\\w])onogo(?!\\w)",
+   "onoga"
+  ],
+  [
+   "(?<![\\w])Xo meni(?!\\w)",
+   "Ko meni"
+  ],
+  [
+   "(?<![\\w])ine popuštimo(?!\\w)",
+   "i ne popustimo"
+  ],
+  [
+   "(?<![\\w])oslobod od(?!\\w)",
+   "oslobodi od"
+  ],
+  [
+   "(?<![\\w])cslobodi(?!\\w)",
+   "oslobodi"
+  ],
+  [
+   "(?<![\\w])droga obećanja(?!\\w)",
+   "onoga obećanja"
+  ],
+  [
+   "(?<![\\w])zahvlani(?!\\w)",
+   "zahvalni"
+  ],
+  [
+   "(?<![\\w])slab t nemoćan(?!\\w)",
+   "slab i nemoćan"
+  ],
+  [
+   "(?<![\\w])svit i tlo(?!\\w)",
+   "svit i tilo"
+  ],
+  [
+   "(?<![\\w])narešena(?!\\w)",
+   "narešena"
+  ],
+  [
+   "(?<![\\w])Marija\\) Pije(?!\\w)",
+   "Marije!"
+  ],
+  [
+   "(?<![\\w])budil(?!\\w)",
+   "budi"
+  ],
+  [
+   "(?<![\\w])bojaoi(?!\\w)",
+   "bojao i"
+  ],
+  [
+   "(?<![\\w])brodolomjem(?!\\w)",
+   "brodolomjem"
+  ],
+  [
+   "(?<![\\w])skupocinoblago(?!\\w)",
+   "skupocino blago"
+  ],
+  [
+   "(?<![\\w])S slavni(?!\\w)",
+   "O slavni"
+  ],
+  [
+   "(?<![\\w])tvo\\.e grad(?!\\w)",
+   "tvoje grad"
+  ],
+  [
+   "(?<![\\w])zazi vam o tebe(?!\\w)",
+   "zazivam o tebe"
+  ],
+  [
+   "(?<![\\w])k iebi(?!\\w)",
+   "k tebi"
+  ],
+  [
+   "(?<![\\w])da tionde(?!\\w)",
+   "da ti onde"
+  ],
+  [
+   "(?<![\\w])MOg Života(?!\\w)",
+   "mog života"
+  ],
+  [
+   "(?<![\\w])zločesn og(?!\\w)",
+   "zločestog"
+  ],
+  [
+   "(?<![\\w])pripotučeni(?!\\w)",
+   "priporučeni"
+  ],
+  [
+   "(?<![\\w])nauditiuzmože(?!\\w)",
+   "nauditi uzmože"
+  ],
+  [
+   "(?<![\\w])odvitnika svoga(?!\\w)",
+   "odvitnika svoga"
+  ],
+  [
+   "(?<![\\w])svih potriba(?!\\w)",
+   "svih potriba"
+  ],
+  [
+   "(?<![\\w])sebei sve(?!\\w)",
+   "sebe i sve"
+  ],
+  [
+   "(?<![\\w])ođ svake(?!\\w)",
+   "od svake"
+  ],
+  [
+   "(?<![\\w])wživaš(?!\\w)",
+   "uživaš"
+  ],
+  [
+   "(?<![\\w])općaiposebna(?!\\w)",
+   "opća i posebna"
+  ],
+  [
+   "(?<![\\w])sađašnjoj(?!\\w)",
+   "sadašnjoj"
+  ],
+  [
+   "(?<![\\w])jumolim(?!\\w)",
+   "ju molim"
+  ],
+  [
+   "(?<![\\w])suoni tebe(?!\\w)",
+   "su oni tebe"
+  ],
+  [
+   "(?<![\\w])Zzvizdama(?!\\w)",
+   "zvizdama"
+  ],
+  [
+   "(?<![\\w])Cedom tvojim(?!\\w)",
+   "Čedom tvojim"
+  ],
+  [
+   "(?<![\\w])sunam(?!\\w)",
+   "su nam"
+  ],
+  [
+   "(?<![\\w])da te hvalim sv O\\.(?!\\w)",
+   "da te hvalim. O."
+  ],
+  [
+   "(?<![\\w])grihai napasti(?!\\w)",
+   "griha i napasti"
+  ],
+  [
+   "(?<![\\w])od grihainapasti(?!\\w)",
+   "od griha i napasti"
+  ],
+  [
+   "(?<![\\w])zastigjenja,osramoćenja,od(?!\\w)",
+   "zastigjenja, osramoćenja, od"
+  ],
+  [
+   "(?<![\\w])Sto nam(?!\\w)",
+   "Što nam"
+  ],
+  [
+   "(?<![\\w])vinu Plaća(?!\\w)",
+   "vinu Plaća"
+  ],
+  [
+   "(?<![\\w])dila_moja(?!\\w)",
+   "dila moja"
+  ],
+  [
+   "(?<![\\w])Feliksa_u(?!\\w)",
+   "Feliksa u"
+  ],
+  [
+   "(?<![\\w])hranitelju(?!\\w)",
+   "hranitelju"
+  ],
+  [
+   "(?<![\\w])dilovanjem(?!\\w)",
+   "dilovanjem"
+  ],
+  [
+   "(?<=\\w) ?\\*(?=\\W|$)",
+   ""
+  ],
+  [
+   "(?<=\\S)[\\^~■•♦►*\\\\}{|_®]+(?=[\\s,.;:!?-]|$)",
+   ""
+  ],
+  [
+   "(^| )[\\^~■•♦►*\\\\}{|_®<>#£]+(?= |$)",
+   ""
+  ],
+  [
+   "(^|(?<= ))[\\^~■•♦►*\\\\}{|_®£]+(?=\\w)",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   " $",
+   ""
+  ],
+  [
+   "\\b([a-zčćžšđA-ZŠŽČ]?[a-zčćžšđ]{4,})\\. (?=[a-zčćžšđ])",
+   "\\1 "
+  ],
+  [
+   "\\bPadne\\b",
+   "Padue"
+  ],
+  [
+   "(?<= )[.;'](?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[a-z])-- ",
+   " "
+  ],
+  [
+   "\\b([jnst]?[aeiu])\\.(?=[a-zčćžš])",
+   "\\1 "
+  ],
+  [
+   "\\bk' ",
+   "k "
+  ],
+  [
+   "\\bpo« glavara",
+   "poglavara"
+  ],
+  [
+   "\\bpu-: nim",
+   "punim"
+  ],
+  [
+   "(?<=[:,]) ?[,„»](?= ?[A-ZŽ])",
+   " „"
+  ],
+  [
+   "\\bnižeg; stališa",
+   "nižeg stališa"
+  ],
+  [
+   ",\\.(?=\\s|$)",
+   ","
+  ],
+  [
+   "\\.,\\.",
+   ".."
+  ],
+  [
+   ",,",
+   ","
+  ],
+  [
+   "\\.\\.$",
+   "."
+  ],
+  [
+   "o_——iAEahki i( k lis)?",
+   "[…]"
+  ],
+  [
+   "\\.&(rihe|ribe) ",
+   "grihe "
+  ],
+  [
+   "\\.?Srihe ",
+   "grihe "
+  ],
+  [
+   "n Pokle nit",
+   "„Pokle nit"
+  ],
+  [
+   "nsvetom zavitnom",
+   "„svetom zavitnom"
+  ],
+  [
+   "nkrušcu",
+   "„krušcu"
+  ],
+  [
+   "^»",
+   "„"
+  ],
+  [
+   "» ?(?=[A-ZŽa-zš])",
+   "„"
+  ],
+  [
+   " ,0 ",
+   " „O "
+  ],
+  [
+   " ,(?=[a-zA-ZŽ])",
+   " „"
+  ],
+  [
+   "ste< ?nuv|su<nuv",
+   "stisnuv"
+  ],
+  [
+   "Marijo, Josipe, dušu",
+   "Marijo, Josipe, dušu"
+  ],
+  [
+   " Te aa gooo ode NN ==",
+   ""
+  ],
+  [
+   "(?<= )€(?= )",
+   "i"
+  ],
+  [
+   "€ (?=vojnik)",
+   "i "
+  ],
+  [
+   "S'uga",
+   "sluga"
+  ],
+  [
+   "\\bja san\\b",
+   "ja sam"
+  ],
+  [
+   " (m m oma|m\\.|poe|dio|i)$",
+   ""
+  ],
+  [
+   "^(dio|m m oma|3)$",
+   ""
+  ],
+  [
+   " J U\\)$",
+   ""
+  ],
+  [
+   "(?<=[a-zčćžš])[:;] (?=(pred|životu|stanje|odsudu|smrtnu|kip|siromaštvu|žene|sotona|proti|joj|jedna|a ovaj) )",
+   " "
+  ],
+  [
+   "-+(?=Antune)",
+   ""
+  ],
+  [
+   "(?<=[A-Za-zčćžš]) - (?=sv |dade)",
+   " "
+  ],
+  [
+   "\\bsv,? (?=Antun)",
+   "sv. "
+  ],
+  [
+   "\\bni -(?=sotim)",
+   "ni "
+  ],
+  [
+   "Š$",
+   "Š"
+  ],
+  [
+   "doneo je:\\.$",
+   "doneo je"
+  ],
+  [
+   "^i odgovor na nj jega\\. Na graju",
+   "i odgovor na njega. Na graju"
+  ],
+  [
+   "Antune \\|!",
+   "Antune!"
+  ],
+  [
+   "mene posvećujuće",
+   "mene posvećujuće"
+  ],
+  [
+   "ljubi, svagda svetom haljinom svoje",
+   "ljubi, svagda svetom haljinom svoje"
+  ],
+  [
+   "^\\(?\\((IX\\. Pijo|Ko skrušenim).*$",
+   ""
+  ],
+  [
+   "^Kapela sv\\. Feliksa.*$",
+   ""
+  ],
+  [
+   "Slava Isusu",
+   "Slava Isusu"
+  ],
+  [
+   "samo to \\[…\\] tebe: Učini me virnim slugom Božjim ?(\\[…\\])? ?",
+   "samo to […] tebe: Učini me virnim slugom Božjim […] "
+  ],
+  [
+   "\\bk'\\. ",
+   "k "
+  ],
+  [
+   "veseliti u vičnoj$",
+   "veseliti u vičnoj slavi. Amen."
+  ],
+  [
+   "ne -?zabo-? ?Tavi",
+   "ne zaboravi"
+  ],
+  [
+   "(?<=svete Divice)[.,]+",
+   ","
+  ],
+  [
+   "Misna pisma",
+   "Misna pisma"
+  ],
+  [
+   "\\bBODOM, nosi",
+   "sobom, nosi"
+  ],
+  [
+   "zagjoše po\\.? sokacih",
+   "zagjoše po sokacih"
+  ],
+  [
+   " u zaštitu J U\\)$",
+   " u zaštitu"
+  ],
+  [
+   "\\(ovde 2 spomeni",
+   "(ovde spomeni"
+  ],
+  [
+   "priživiti :?\\. k",
+   "priživiti, k"
+  ],
+  [
+   " «Gospodine",
+   " Gospodine"
+  ],
+  [
+   "nadmašio je -30",
+   "nadmašio je 30"
+  ],
+  [
+   "(?<=\\w)\\. (?=(više, u našoj|znanje kralju|drugog, ništa|to, da bez))",
+   " "
+  ],
+  [
+   "jedan: na",
+   "jedan na"
+  ],
+  [
+   "na: \\[",
+   "na ["
+  ],
+  [
+   "Južnoj: Š",
+   "Južnoj Š"
+  ],
+  [
+   "\\. \\.Blizo",
+   ". Blizo"
+  ],
+  [
+   "sv\\. \\.Franjo",
+   "sv. Franjo"
+  ],
+  [
+   "postupanje prema\\.$",
+   "postupanje prema"
+  ],
+  [
+   "Kad, je spom",
+   "Kad je spom"
+  ],
+  [
+   "tihu i",
+   "tihu i"
+  ],
+  [
+   "(?<=\\\\n)\\.(?=[A-ZŽŠ])",
+   ""
+  ],
+  [
+   "zahvalnosti,$",
+   "zahvalnosti."
+  ],
+  [
+   "^Slika sv\\. Antuna u Padovi\\.$",
+   ""
+  ]
+ ],
+ "names": [
+  "nemož",
+  "nauvike",
+  "moljbu",
+  "moljbi",
+  "moljbom",
+  "primera",
+  "primer",
+  "primeri",
+  "primeru",
+  "primerom",
+  "leso",
+  "lesu",
+  "tribalo",
+  "valda",
+  "sotim",
+  "sotom",
+  "utočišću",
+  "utočišćem",
+  "ispovidnik",
+  "ispovidnika",
+  "izpovidnik",
+  "izpovidnika",
+  "trinajst",
+  "suredovnicima",
+  "virovisnik",
+  "virovisnika",
+  "virovisnikah",
+  "sporazumljenje",
+  "nesrićne",
+  "nesrićnu",
+  "sokacih",
+  "popraviteljem",
+  "suprugi",
+  "nepretelj",
+  "nepretelja",
+  "nepreteljima",
+  "nepreteljskom",
+  "nepreteljskog",
+  "nepretelju",
+  "trudbe",
+  "trudbom",
+  "ditinskim",
+  "urizati",
+  "nidrama",
+  "dečaka",
+  "savršenju",
+  "jedreću",
+  "zanesoše",
+  "oporavljenje",
+  "predhodnicu",
+  "jaznu",
+  "redodržavnik",
+  "pridikaonicu",
+  "zvaniju",
+  "zvanijama",
+  "znamje",
+  "opridičiti",
+  "okodice",
+  "zanašajućoj",
+  "maternji",
+  "pridikovati",
+  "okreniše",
+  "upirajuć",
+  "mašalama",
+  "rivajućom",
+  "halat",
+  "paorima",
+  "pričekivaju",
+  "šaptaju",
+  "oružanici",
+  "blagosovno",
+  "odneo",
+  "osvetljivcu",
+  "sužne",
+  "pothvatio",
+  "nitkog",
+  "ubrišio",
+  "proneti",
+  "umirajućega",
+  "povoreć",
+  "oplakivajuć",
+  "saričju",
+  "padovanci",
+  "sridstvo",
+  "spremicu",
+  "cidulju",
+  "podhvaćene",
+  "amaha",
+  "mrtavcu",
+  "mrtavac",
+  "dignuv",
+  "neprimetivo",
+  "sudijah",
+  "nenavidnim",
+  "svidočbe",
+  "počupo",
+  "izpripovidi",
+  "nukovalo",
+  "najadikovajuć",
+  "tudan",
+  "bojaznom",
+  "tvarajuć",
+  "izbigne",
+  "četirgodišnjicu",
+  "onemoćila",
+  "četveronoški",
+  "štapicu",
+  "doneti",
+  "doneo",
+  "snigje",
+  "zaškuljicah",
+  "sakristian",
+  "sakristiana",
+  "pomišljo",
+  "karmelitskoj",
+  "napridno",
+  "zidajućoj",
+  "razprodato",
+  "naručbama",
+  "najraznijeg",
+  "inovirnikah",
+  "dosadanjemu",
+  "knjigotrgovcih",
+  "zavitnika",
+  "blagodatan",
+  "izpripovidićemo",
+  "stoleću",
+  "stoleća",
+  "gospojica",
+  "prisilušanje",
+  "frta",
+  "frt",
+  "obaško",
+  "neplotkinja",
+  "cvatati",
+  "najshodniji",
+  "nadođajemo",
+  "bede",
+  "potvrgjivamo",
+  "obvršivati",
+  "izvisnu",
+  "milodarah",
+  "ubožištu",
+  "podarnicu",
+  "odjekujućoj",
+  "neprikršiva",
+  "pohvadimo",
+  "privlačiće",
+  "prinela",
+  "zašo",
+  "navišćivajuć",
+  "navišćivamo",
+  "razmišljavanje",
+  "mlašćo",
+  "katgod",
+  "posridovanjem",
+  "izvršivam",
+  "obdržajem",
+  "približala",
+  "izpuniće",
+  "ondud",
+  "završivam",
+  "izvržio",
+  "klečio",
+  "sućutan",
+  "sdrusk",
+  "žrtvujućim",
+  "vojujućom",
+  "grihote",
+  "pridmete",
+  "stigo",
+  "našo",
+  "izpovidanjem",
+  "opominjaju",
+  "njevo",
+  "uhvam",
+  "uhvanje",
+  "uhvanjem",
+  "vrilom",
+  "vriloj",
+  "ozdraviće",
+  "netrul",
+  "razkolništva",
+  "odpušćamo",
+  "ubožniji",
+  "poželjavam",
+  "dopadnuće",
+  "pobeditelju",
+  "nebrojenoput",
+  "obranbom",
+  "talaga",
+  "brodolomjem",
+  "podneo",
+  "blagosovnim",
+  "ljubeznivosti",
+  "živiši",
+  "možmo",
+  "takogjeri",
+  "vrimeni",
+  "zadobiljemo",
+  "prugi",
+  "virujmo",
+  "rasvitljuje",
+  "uzbugjuje",
+  "sjaš",
+  "izrasto",
+  "sine",
+  "obavisniče",
+  "divičanstva",
+  "virni",
+  "odvitnik",
+  "odvitniče",
+  "odvitnika",
+  "virom",
+  "viru",
+  "uvik",
+  "posle",
+  "posluša",
+  "vičnoj",
+  "vičnog",
+  "tilo",
+  "dilo",
+  "misto",
+  "svit",
+  "svita",
+  "Antune",
+  "krušac",
+  "krušca",
+  "Padua",
+  "Padue",
+  "Padovi",
+  "Lissabon",
+  "Lissabona",
+  "Lissabonu",
+  "Koimbru",
+  "Forliji",
+  "Mondemar",
+  "Mondemara",
+  "Mondemaru",
+  "Oran",
+  "Alicante",
+  "Oviedo",
+  "Oviedu",
+  "Toulonu",
+  "Bouffier",
+  "Bouillon",
+  "Bouillona",
+  "Dante",
+  "Uravic",
+  "Elkana",
+  "utišitelju",
+  "vasda",
+  "vasdašnjeg",
+  "priminuće",
+  "naslidovanjem",
+  "uteci",
+  "uticanju",
+  "svegjer",
+  "svegjer",
+  "čudotvorče",
+  "milosrdnosti",
+  "osićav",
+  "približavati"
+ ],
+ "rename": {
+  "§1 Životopis svetog Antuna": "Životopis svetog Antuna",
+  "§1 Čudesa svetog Antuna": "Čudesa svetog Antuna",
+  "§2 Sveti Antun zaštitnik divicah": "Sveti Antun zaštitnik divicah",
+  "§2 Sveti Antun odvitnik progonjenih": "Sveti Antun odvitnik progonjenih",
+  "§2 Sveti Antun kao popravitelj obiteljskog mira": "Sveti Antun kao popravitelj obiteljskog mira",
+  "§2 Sveti Antun kao ličnik bolesnikah": "Sveti Antun kao ličnik bolesnikah",
+  "§2 Sveti Antun kao admiral": "Sveti Antun kao admiral",
+  "§2 Sveti Antun kao listonoša": "Sveti Antun kao listonoša",
+  "§2 Sveti Antun kao knjigotrgovac": "Sveti Antun kao knjigotrgovac",
+  "§1 Krušac svetog Antuna": "Krušac svetog Antuna",
+  "§1 Pobožnost devet utorakah na čast svetog Antuna": "Pobožnost devet utorakah na čast svetog Antuna",
+  "§2 Četvrti utorak. Čistoća svetog Antuna": "Četvrti utorak. Čistoća svetog Antuna",
+  "§2 Peti utorak. O samozataji svetog Antuna": "Peti utorak. O samozataji svetog Antuna",
+  "§2 Šesti utorak. O revnosti svetog Antuna u službi Božjoj": "Šesti utorak. O revnosti svetog Antuna u službi Božjoj",
+  "§2 Sedmi utorak. O ljubavi svetog Antuna prema Isusu": "Sedmi utorak. O ljubavi svetog Antuna prema Isusu",
+  "§2 Osmi utorak. Sveti Antun kao dite Blažene Divice Marije": "Osmi utorak. Sveti Antun kao dite Blažene Divice Marije",
+  "§2 Deveti utorak. O smrti svetog Antuna": "Deveti utorak. O smrti svetog Antuna",
+  "§2 Zaključna molitva na kraju pobožnosti": "Zaključna molitva na kraju pobožnosti",
+  "§2 Zahvalnost na dostignuću prošene milosti": "Zahvalnost na dostignuću prošene milosti",
+  "§1 Jutarnja molitva k svetom Antunu": "Jutarnja molitva k svetom Antunu",
+  "§1 Večernja molitva k svetom Antunu": "Večernja molitva k svetom Antunu",
+  "§1 Misna pobožnost na čast svetomu Antunu": "Misna pobožnost na čast svetomu Antunu",
+  "§2 Na početku mise": "Na početku mise",
+  "§2 Psalam 30": "Psalam 30",
+  "§2 Na gloriu": "Na gloriu",
+  "§2 Na opću prošnju": "Na opću prošnju",
+  "§2 Na offertorium": "Na offertorium",
+  "§2 Na prefaciu": "Na prefaciu",
+  "§2 Prije prikazanja": "Prije prikazanja",
+  "§2 Posle prikazanja": "Posle prikazanja",
+  "§2 Prije pričesti": "Prije pričesti",
+  "§2 Na pričest": "Na pričest",
+  "§2 Zaključna molitva": "Zaključna molitva",
+  "§2 Na zadnji blagoslov": "Na zadnji blagoslov",
+  "§1 Pisma svetog Bonaventure na čast svetog Antuna": "Pisma svetog Bonaventure na čast svetog Antuna",
+  "§1 Trostruki poklon za molenje prisvetoga Trojstva i štovanje svetog Antuna": "Trostruki poklon za molenje prisvetoga Trojstva i štovanje svetog Antuna",
+  "§1 Sedam prošnja k Ocu nebeskom i svetom Antunu": "Sedam prošnja k Ocu nebeskom i svetom Antunu",
+  "§1 Molitve za svaki dan priko nedilje": "Molitve za svaki dan priko nedilje",
+  "§2 U nedilju": "U nedilju",
+  "§2 U ponediljak": "U ponediljak",
+  "§2 U utorak": "U utorak",
+  "§2 U sridu": "U sridu",
+  "§2 U četvrtak": "U četvrtak",
+  "§2 U petak": "U petak",
+  "§2 U subotu": "U subotu",
+  "§1 Krunica svetog Antuna": "Krunica svetog Antuna",
+  "§2 1. Smrt": "1. Smrt",
+  "§2 2. Zabluda": "2. Zabluda",
+  "§2 3. Nevolja": "3. Nevolja",
+  "§2 4. Zločesti duh": "4. Zločesti duh",
+  "§2 5. Guba": "5. Guba",
+  "§2 6. Bolest": "6. Bolest",
+  "§2 7. More": "7. More",
+  "§2 8. Okovi": "8. Okovi",
+  "§2 9. Članovi": "9. Članovi",
+  "§2 10. Izgubljene stvari": "10. Izgubljene stvari",
+  "§2 11. Uslišanje": "11. Uslišanje",
+  "§2 12. Svaka pogibelj nestaje": "12. Svaka pogibelj nestaje",
+  "§2 13": "13",
+  "§1 Različite molitve na čast svetom Antunu": "Različite molitve na čast svetom Antunu",
+  "§2 Odabranje svetog Antuna za odvitnika": "Odabranje svetog Antuna za odvitnika",
+  "§2 Priporuka drugoga u obranu svetog Antuna": "Priporuka drugoga u obranu svetog Antuna",
+  "§2 Uzdasi k svetom Antunu": "Uzdasi k svetom Antunu",
+  "§2 Priporuka cile kuće i obitelji u zaštitu svetog Antuna": "Priporuka cile kuće i obitelji u zaštitu svetog Antuna",
+  "§2 Na svetkovinu svetog Antuna. Opća molitva": "Na svetkovinu svetog Antuna. Opća molitva",
+  "§2 Molitva svetom Antunu, da se nagju izgubljene ili ukragjene stvari": "Molitva svetom Antunu, da se nagju izgubljene ili ukragjene stvari",
+  "§2 Molitva za srićno priminuće": "Molitva za srićno priminuće",
+  "§1 Pisme na čast svetog Antuna": "Pisme na čast svetog Antuna",
+  "§2 Misna pisma": "Misna pisma",
+  "§2 Stara pisma za dan svetog Antuna": "Stara pisma za dan svetog Antuna",
+  "§2 Mila pisma svetog Antuna k blaženoj Divici": "Mila pisma svetog Antuna k blaženoj Divici"
+ },
+ "notes": "^\\*+\\)"
+}

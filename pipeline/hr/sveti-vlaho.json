@@ -1,0 +1,115 @@
+{
+ "title": "Sveti Vlaho, biskup i mučenik od Sevasta",
+ "author": "Stijepo Skurla",
+ "dates": "",
+ "about": "Kanonik u Dubrovniku. Život i mučeništvo svetoga Vlaha, zaštitnika Dubrovnika i zagovornika u bolestima grla. Uzet je samo početak knjige (prva dva poglavlja prvoga razdjela); izostavljene su bilješke i ostala poglavlja, koja govore o moćima, o štovanju sveca i o dubrovačkoj povijesti",
+ "translator": "",
+ "edition": "Dubrovnik, Tiskom Dragutina Pretnera, 1871.",
+ "written": "1870.",
+ "shelf": "lives",
+ "order": 60,
+ "ia": "sveti_vlaho_biskup_i_mucenik_od_sevasta_1871-stijepo_skurla",
+ "file": 0,
+ "twin": "",
+ "evidence": "SVETI VLAHO BISKUP I MUČENIK OD SEVASTA DUBROVAČKI OBRANITELJ. PRIOPĆIO KANONIK STIJEPO SKURLA. (Sa slikom.) U DUBROVNIKU, TISKOM DRAGUTINA PRETNERA, 1871.",
+ "rights": "Tiskano u Dubrovniku 1871.; godina smrti pisca nije nađena.",
+ "text": [
+  [
+   "\\n\\W*[*♦•]+ ?\\).*\\n(?:.*\\n){0,14}?(?=Digitized by)",
+   "\n\n"
+  ],
+  [
+   "^Rodno\\ mjesto\\ sv\\.\\ Vlaha\\.\\ Njegov\\ izbor\\ za\\ Sevackoga\\ Biskupa,\\ i\\n+pastijerska\\ lijevoga\\ revnost\\ u\\ vrijeme\\ crkovnoga\\ progona\\.$",
+   "\n••• I. Rodno mjesto sv. Vlaha. Njegov izbor za Sevackoga Biskupa, i pastijerska njegova revnost u vrijeme crkovnoga progona\n"
+  ],
+  [
+   "^Utamničenje\\ sv\\.\\ Biskupa\\ čudesima\\ proslavljeno\\.\\ Teledušno\\ nje\\-\\n+govo\\ spovijedanje\\ pred\\ sucem\\.\\ Različita\\ mučenstva\\ koja\\ pod\\-\\n+nese\\ dokle\\ bude\\ na\\ smrt\\ osugjen\\.$",
+   "\n••• II. Utamničenje sv. Biskupa čudesima proslavljeno. Teledušno njegovo spovijedanje pred sucem. Različita mučenstva koja podnese dokle bude na smrt osugjen\n"
+  ],
+  [
+   "(?<=\\w) [—–](\\n+)(?=\\S)",
+   "\\1— "
+  ]
+ ],
+ "start": "^••• I\\. Rodno",
+ "stop": "^Kako bi štovana",
+ "heads": [
+  [
+   1,
+   "^••• "
+  ],
+  [
+   2,
+   "^•••• "
+  ],
+  [
+   3,
+   "^••••• "
+  ]
+ ],
+ "titled": false,
+ "alike": false,
+ "notes": "^\\W*[*♦•]+ ?\\)",
+ "run": "Digitized by|^\\W*Google\\W*$|v\\^\\.ooQle",
+ "sub": [
+  [
+   " ?[*♦]+ ?\\)",
+   ""
+  ],
+  [
+   " \\)(?=[ .,;]|$)",
+   ""
+  ],
+  [
+   "[„«»]?\\(\\((?=\\w)",
+   "«"
+  ],
+  [
+   "(?<=[\\w.,!?])\\)\\)",
+   "»"
+  ],
+  [
+   "_+(?=\\w)|(?<=\\w)_+",
+   ""
+  ],
+  [
+   "(?:^|(?<= ))(?!•••)[|_<>=*#\\\\/€©®^~{}§•■]+(?= |$)",
+   ""
+  ],
+  [
+   "[|\\\\]+",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ]
+ ],
+ "fix": [],
+ "words": {
+  "pođnije": "podnije",
+  "đoprije": "doprije",
+  "đostignete": "dostignete"
+ },
+ "names": [
+  "andio",
+  "bogoljubani",
+  "dokazivajući",
+  "hotjenje",
+  "mučenstva",
+  "mučenstvo",
+  "nazivljaše",
+  "nesrećnijem",
+  "olakšajući",
+  "opisivajući",
+  "ovijeh",
+  "pastijera",
+  "pjesnama",
+  "poganici",
+  "poganika",
+  "pozivljaše",
+  "zaklinjajući",
+  "zapovidje",
+  "zlamenujući"
+ ]
+}

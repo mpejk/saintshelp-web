@@ -1,0 +1,225 @@
+{
+ "title": "Excelsior! Nekoliko misli katoličkoga laika",
+ "author": "pisac nije naveden (katolički laik)",
+ "dates": "",
+ "about": "Knjiga za katoličku učeću se mladež, s predgovorom biskupa Antuna Mahnića. Izostavljen je predgovor i poglavlja o javnom radu i o ljubavi prema narodu.",
+ "translator": "",
+ "edition": "Zagreb, Hrvatsko katoličko akademičko društvo Domagoj, 1911.; izbor poglavlja.",
+ "written": "",
+ "shelf": "classics",
+ "order": 77,
+ "ia": "excelsior_1911-hrvatsko_katolicko_akademicko_drustvo_domagoj",
+ "file": 0,
+ "evidence": "EXCELSIOR! Nekoliko misli katoličkoga laika, posvećene hrvatskoj katoličkoj inteligenciji. S predgovorom presvijetloga biskupa Dra Antuna Mahnića. Nakladom »Hrv. kat. akademičkog društva Domagoj u Zagrebu«. Štampala Katol. Tiskara u Ljubljani. S dopuštenjem kn.-bisk. ordinarijata u Ljubljani (10. kolovoza 1911, br. 3297.)",
+ "rights": "Tiskano 1911., bez imena pisca.",
+ "start": "^@@Osnov je",
+ "stop": "^@@KRAJ",
+ "text": [
+  [
+   "^1\\. Osnov je našem radu[^\\n]*\\n+[^\\n]*podlozi\\.",
+   "@@Osnov je našem radu etička samonaobrazba na religioznoj podlozi"
+  ],
+  [
+   "^2\\. Glavna je smetnja u našem napretku polovi[^\\n]*\\n+[^\\n]*\\n(?:[^\\n]{3,40}\\.\\s*\\n)?",
+   "@@Glavna je smetnja u našem napretku polovično kršćanstvo i puko teoretsko kršćanstvo"
+  ],
+  [
+   "^3\\. Kršćanstvo traži čitavoga čovjeka\\.",
+   "@@Kršćanstvo traži čitavoga čovjeka"
+  ],
+  [
+   "^4\\. Znamenitost i praktično značenje sveze\\s*\\n+s Bogom\\.",
+   "@@Znamenitost i praktično značenje sveze s Bogom"
+  ],
+  [
+   "^5 ?\\. Odlučnost, zauzimanje za istinu i\\s*\\n+pravednost\\.",
+   "@@Odlučnost, zauzimanje za istinu i pravednost"
+  ],
+  [
+   "^6\\. Kršćanska mudrost i svladavanje samoga sebe\\.\\s*$",
+   "@@Kršćanska mudrost i svladavanje samoga sebe"
+  ],
+  [
+   "^7\\. Ključ je svim uspjesima poniznost\\.",
+   "@@Ključ je svim uspjesima poniznost"
+  ],
+  [
+   "^8\\. Bcati mundo corde, quoniam ipsi Deum\\s*\\n+[^\\n]*",
+   "@@Beati mundo corde, quoniam ipsi Deum videbunt"
+  ],
+  [
+   "^9\\. Ljubav prema narodu\\.",
+   "@@Ljubav prema narodu"
+  ],
+  [
+   "^10\\. »?Ako ne budete[^\\n]*",
+   "@@Ako ne budete takvi kao djeca"
+  ],
+  [
+   "^11\\. Molitva, Sveta Euharistija i život sa Crkvom\\.",
+   "@@Molitva, Sveta Euharistija i život sa Crkvom"
+  ]
+ ],
+ "heads": [
+  [
+   1,
+   "^@@"
+  ]
+ ],
+ "rename": {
+  "@@Osnov je našem radu etička samonaobrazba na religioznoj podlozi": "Osnov je našem radu etička samonaobrazba na religioznoj podlozi",
+  "@@Glavna je smetnja u našem napretku polovično kršćanstvo i puko teoretsko kršćanstvo": "Glavna je smetnja u našem napretku polovično kršćanstvo i puko teoretsko kršćanstvo",
+  "@@Kršćanstvo traži čitavoga čovjeka": "Kršćanstvo traži čitavoga čovjeka",
+  "@@Znamenitost i praktično značenje sveze s Bogom": "Znamenitost i praktično značenje sveze s Bogom",
+  "@@Kršćanska mudrost i svladavanje samoga sebe": "Kršćanska mudrost i svladavanje samoga sebe",
+  "@@Ključ je svim uspjesima poniznost": "Ključ je svim uspjesima poniznost",
+  "@@Beati mundo corde, quoniam ipsi Deum videbunt": "Beati mundo corde, quoniam ipsi Deum videbunt",
+  "@@Ako ne budete takvi kao djeca": "Ako ne budete takvi kao djeca",
+  "@@Molitva, Sveta Euharistija i život sa Crkvom": "Molitva, Sveta Euharistija i život sa Crkvom"
+ },
+ "titled": false,
+ "notes": "^\\*+\\)",
+ "sub": [
+  [
+   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   ""
+  ],
+  [
+   "(?<=[-¬]) ?[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=]+$",
+   ""
+  ]
+ ],
+ "fix": [
+  [
+   " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
+   " "
+  ],
+  [
+   "(?<=\\w)[ ]?[_|~\\\\^=*#•°]+(?=[ ,.;:!?]|$)",
+   ""
+  ],
+  [
+   "(?<=[ ])[_|~\\\\^=*#•°<>]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "^[_|~\\\\^=*#•°<>'`.,;:]+ ?(?=\\w)",
+   ""
+  ],
+  [
+   "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
+   ""
+  ],
+  [
+   "(?<![^\\W\\d_])mužcvnost(?![^\\W\\d_])",
+   "muževnost"
+  ],
+  [
+   "(?<![^\\W\\d_])napiotiv(?![^\\W\\d_])",
+   "naprotiv"
+  ],
+  [
+   "(?<![^\\W\\d_])oiganizacija(?![^\\W\\d_])",
+   "organizacija"
+  ],
+  [
+   "(?<![^\\W\\d_])ornalovaživati(?![^\\W\\d_])",
+   "omalovaživati"
+  ],
+  [
+   "(?<![^\\W\\d_])piave(?![^\\W\\d_])",
+   "prave"
+  ],
+  [
+   "(?<![^\\W\\d_])piijateljem(?![^\\W\\d_])",
+   "prijateljem"
+  ],
+  [
+   "(?<![^\\W\\d_])populns(?![^\\W\\d_])",
+   "populus"
+  ]
+ ],
+ "skip": "^@?@?(Ljubav prema narodu|Odlučnost, zauz)",
+ "names": [
+  "alijance",
+  "anglosaskog",
+  "blagosivljala",
+  "blagoslovenih",
+  "deizam",
+  "demostriranju",
+  "differentia",
+  "dinastičnoga",
+  "disputirao",
+  "djetinskog",
+  "državopravni",
+  "državopravnoga",
+  "eklata",
+  "fiziologi",
+  "fizičnom",
+  "higher",
+  "inkoherentnost",
+  "inteligenat",
+  "inteligent",
+  "inteligenta",
+  "inteligentima",
+  "inteligentu",
+  "konsoliduje",
+  "kvijetizmom",
+  "lakomišljeno",
+  "ljubeznivošću",
+  "ljubežljivom",
+  "majoritet",
+  "mistagog",
+  "nadvlađivanja",
+  "naglasivali",
+  "najskrovnija",
+  "naobrazbeno",
+  "nesrećnice",
+  "nesrećnim",
+  "nesrećnom",
+  "nestrancarsko",
+  "opskrbjeni",
+  "organizatorno",
+  "pofinjen",
+  "poništuju",
+  "potence",
+  "prebendu",
+  "protimaterijalistički",
+  "prudentes",
+  "psihično",
+  "rastrojenja",
+  "reformatorstva",
+  "revolucionarizma",
+  "revolucionarstva",
+  "romanticizma",
+  "rukodjelca",
+  "samoreformacija",
+  "samouzgoja",
+  "saradnika",
+  "sebesvladavanja",
+  "serpentes",
+  "serviam",
+  "slobodomišljenjački",
+  "specifica",
+  "srdnuti",
+  "srećnije",
+  "svadbovanje",
+  "svjetosti",
+  "tajputa",
+  "teosofije",
+  "tragike",
+  "traininga",
+  "trainiraju",
+  "trainiranja",
+  "triumfirajuće",
+  "turinskoj",
+  "uskrisavati",
+  "vanitatum",
+  "vezima",
+  "vodića",
+  "zapljuskavaju",
+  "zatornih",
+  "zlorada",
+  "školaju"
+ ]
+}
