@@ -45,6 +45,7 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 - Croatian search: `croatian.js` (spelling, ikavian forms and stems; `test/croatian.test.mjs`), `question-hr.js` (modern to old words, English to Croatian words). The library's own words restore missing accents (`letters.txt`).
 - `library/hr/days.txt`: the Croatian sayings for the days; a day without one keeps the one before.
 - `site/src/saved.js`: the notebook, with the questions asked and the passages saved.
+- `.edge` (`site/html.mjs`, `style.css`): a plain strip fixed to the top of every page. Without it iOS 26 and later blurs the logo behind the clock. Keep it a real element, full width, over 10 px high and of one solid colour.
 - `site/calendar.txt`: the fixed feasts of the Roman calendar of 1954, shown under the date on the home page.
 - `NOT_IN_ANSWERS` in `pipeline/pack_vectors.py`: chapters kept out of the results because the Church did not receive their teaching or because they mislead alone (St. Cyprian on heretics' baptism, Cassian's Conference 13 and others). `NOT_AN_ANSWER` in `pipeline/pack_vectors.py`: passages that could wound someone in trouble. They stay in their books but are never given as results.
 

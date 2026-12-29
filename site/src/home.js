@@ -6,7 +6,11 @@ import { helpNote } from "./help.js";
 import { isCroatian } from "./vocabulary.js";
 
 const form = $("#ask"), q = $("#q"), where = $("#in"), results = $("#results"), front = $("#front");
-const grow = () => { q.style.height = "auto"; q.style.height = q.scrollHeight + 2 + "px"; };
+const wipe = $("#wipe"), grow = () => {
+  wipe.hidden = !q.value; q.style.height = "auto";
+  form.classList.toggle("long", !!q.value && (form.classList.contains("long") || q.scrollHeight > 80));      // from the second line on, the question has the whole width
+  q.style.height = q.scrollHeight + 2 + "px";
+};
 const front_title = document.title, other = $("#lang"), OTHER = other.hreflang;
 let meta, worker, id = 0, shown = [], touched = false, progress = 0, pending = null;
 let open = false, last = null, at = location.search;         // a question without its final answer yet; the list on the screen; the address it belongs to
@@ -134,6 +138,7 @@ addEventListener("scroll", () => { if (scrollY > 260) touched = true; clearTimeo
 form.addEventListener("submit", (e) => { e.preventDefault(); search(q.value, where.value, true); scrollTo({ top: 0 }); });
 q.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : $("button", form).click(); } });
 q.addEventListener("input", grow);
+wipe.addEventListener("click", () => { q.value = ""; grow(); q.focus(); });
 where.addEventListener("change", () => { if (!results.hidden && q.value.trim()) search(q.value, where.value, true); });
 // Start preparing as soon as someone begins to type, unless they asked their browser to save data.
 q.addEventListener("focus", () => { ready().then(() => { if (!navigator.connection?.saveData) worker.postMessage({ type: "warm" }); }).catch(() => {}); }, { once: true });

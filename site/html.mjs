@@ -26,6 +26,7 @@ export function shell({ base, home, site, v, title, desc, body, page, cls = "", 
 <link rel="stylesheet" href="${base}style.css?${v.site}">${head}
 </head>
 <body${cls ? ` class="${cls}"` : ""}>
+<div class="edge" aria-hidden="true"></div>
 <a class="skip" href="#main">${T("Skip to content", "Preskoči na sadržaj")}</a>
 <header class="top"><a class="logo" href="${home}" aria-label="SaintsHelp"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="${base}emblem.svg#small"/></svg><span aria-hidden="true"><b>S</b>AINTS<b>H</b>ELP</span></a>
 <nav class="nav" ${attr("aria-label", "Main", "Glavni izbornik")}>${nav}</nav>

@@ -218,7 +218,7 @@ page("", {
   desc: T(`Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} books, free, no account.`, `Pitajte svojim riječima i pročitajte što su napisali Sveto pismo i sveci, od riječi do riječi, s izvorom. ${books.length} ${many(books.length)} na hrvatskom, besplatno, bez računa.`),
   body: `<div class="ask"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="${BASE}emblem.svg#full"/></svg><h1>${T("The counsel of the saints, in their own words", "Savjet svetaca, njihovim riječima")}</h1>
 <p class="epi"><span>${esc(etext)}</span> <cite>${esc(`${ename} ${ech}${T(":", ", ")}${ev}`)}</cite></p>
-<form id="ask" action="${HOME}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="go" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button>${T("Ask", "Pitaj")}</button>
+<form id="ask" action="${HOME}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="go" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button type="button" id="wipe" hidden ${attr("aria-label", "Clear the question", "Obriši upisano")}>${icons.close}</button><button>${T("Ask", "Pitaj")}</button>
 <div class="where"><span>${T("Look in", "Traži u")}</span>${scope}</div></form></div>
 <div id="results" hidden></div>
 <div id="front">
@@ -226,7 +226,7 @@ page("", {
 <p id="resume" hidden></p>
 <section class="begin"><h2>${T("Or choose a subject", "Ili odaberite temu")}</h2>${start}</section>
 <section class="today" id="today" hidden><h2></h2><p class="feast"></p><blockquote></blockquote><p class="src"></p>
-<p class="missal"><a href="https://mpejk.github.io/tlm-kalendar/"${T(' hreflang="hr"', "")}>${T("Today’s Mass", "Današnja misa")}</a><small>${T("Calendar of the Traditional Latin Mass, in Latin and Croatian", "Kalendar tradicionalne latinske mise")}</small></p></section></div>`,
+<p class="missal"><a href="https://mpejk.github.io/tlm-kalendar/" target="_blank" rel="noopener">${T("Calendar of the Traditional Latin Mass, in Latin and Croatian", "Kalendar tradicionalne latinske mise, na latinskom i hrvatskom")}</a></p></section></div>`,
 });
 page("saved/", {
   title: T("Notebook – SaintsHelp", "Bilježnica – SaintsHelp"), desc: T("Your questions and saved passages, on this device.", "Vaša pitanja i spremljeni odlomci, na ovom uređaju."), page: "saved", script: "saved", hidden: true,
@@ -244,7 +244,7 @@ page("about/", {
 if (!HR) fs.copyFileSync(path.join(OUT, "about/index.html"), path.join(OUT, "about.html"));
 if (!HR) write("404.html", shell({ base: BASE, home: BASE, site: SITE, v, path: "", title: "Page not found – SaintsHelp", desc: "", page: "", head: '<meta name="robots" content="noindex">', body: `<h1>This page does not exist.</h1><p class="lead">The address may have changed when the site was rebuilt.<br><span lang="hr">Ova stranica ne postoji. Adresa se možda promijenila.</span></p><p class="go"><a class="btn" href="${BASE}">Go to the search</a> <a class="btn quiet" lang="hr" href="${BASE}hr/">Na hrvatski</a></p>` }));
 }
-write("js/parts.js", `export const icons = ${JSON.stringify(ACTIONS)}[document.documentElement.lang];\n`);
+write("js/parts.js", `export const icons = ${JSON.stringify(ACTIONS)}[document.documentElement.lang], bin = ${JSON.stringify(icons.bin)};\n`);
 for (const old of ["login", "app", "app/ask", "app/books", "admin"]) write(old + "/index.html", `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${BASE}"><title>SaintsHelp</title><a href="${BASE}">SaintsHelp</a>`);
 for (const { E, books } of EDS) for (const b of books) b.pages.forEach((_, k) => paths.push(`${E.dir}read/${b.slug}/${k + 1}/`));
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.txt\n`);

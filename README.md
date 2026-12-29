@@ -47,7 +47,7 @@ The model can compare texts. It cannot write any. Questions never leave the devi
 
 ### The notebook
 
-The page "Notebook" keeps the visitor's questions with the first three passages they were given, and the passages they saved. It is stored in the browser only, can be exported or cleared, and never records a question about suicide or violence.
+The page "Notebook" keeps the visitor's questions with the first three passages they were given, and the passages they saved. It is stored in the browser only, can be exported or cleared (a bin beside each question and passage, with Undo), and never records a question about suicide or violence.
 
 ## Add a book
 

@@ -18,11 +18,14 @@ $("#theme")?.addEventListener("click", () => {
   const t = (root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark");
   try { localStorage.setItem("saintshelp.theme", t); } catch { /* private mode */ }
   $("meta[name=theme-color]").content = t === "dark" ? "#17120e" : "#fdfcf8";
+  const e = $(".edge"); e.replaceWith(e.cloneNode());        // the iPhone keeps the colour of the old one behind the clock
 });
 
-export function toast(msg) {
+// undo: what the button in the message does; such a message stays longer
+export function toast(msg, undo) {
   let t = $("#toast"); if (!t) { t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
-  t.textContent = msg; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 2200);
+  const off = () => t.classList.remove("on", "can"); t.textContent = msg; t.classList.toggle("can", !!undo); t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(off, undo ? 7000 : 2200);
+  if (undo) { const b = document.createElement("button"); b.type = "button"; b.textContent = T("Undo", "Vrati"); b.onclick = () => { off(); undo(); }; t.append(b); }
 }
 
 // A passage as data, read from the page: exact words, source line and link.
@@ -42,6 +45,7 @@ export const saved = {
   at: (l, { k, text }) => l.findIndex((q) => q.k === k && opening(q.text) === opening(text)),
   has: (q) => saved.at(saved.all(), q) >= 0,
   url: (q) => `${q.url.split("#")[0]}#p${q.k.split(":")[1]}=${encodeURIComponent(opening(q.text))}`,      // the reader checks the words
+  put: (l) => store.set("quotes", l),
   toggle(q) { const l = saved.all(), i = saved.at(l, q); if (i < 0) l.unshift({ ...q, at: Date.now() }); else l.splice(i, 1); return store.set("quotes", l) ? i < 0 : null; },
 };
 
@@ -55,8 +59,7 @@ export const asked = {
     const l = [x, ...asked.all().filter((y) => !asked.same(x, y))];
     for (let n = MOST; n; n >>= 1) if (store.set("asked", l.slice(0, n))) return;      // no room left: keep fewer
   },
-  drop: (at) => store.set("asked", asked.all().filter((x) => x.at !== at)),
-  clear: () => store.set("asked", []),
+  put: (l) => store.set("asked", l),
 };
 
 // A passage kept on this device, as the same card the results show.

@@ -1,9 +1,13 @@
 // The notebook: questions with the passages each was given, and the passages saved by hand.
-import { $, $$, saved, asked, home, esc, T, HR, LANG, plain, full, card, markSaved } from "./app.js";
-import { icons } from "./parts.js";
+import { $, $$, saved, asked, home, esc, T, HR, LANG, plain, full, card, markSaved, toast } from "./app.js";
+import { icons, bin } from "./parts.js";
 
 const kept = $("#saved"), list = $("#questions");
 const day = (t) => new Date(t).toLocaleDateString(HR ? "hr" : "en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).replace(/^./, (c) => c.toUpperCase());
+const near = (t) => {
+  const d = new Date(), y = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1), on = new Date(t).toDateString();
+  return on === d.toDateString() ? T("Today", "Danas") : on === y.toDateString() ? T("Yesterday", "Jučer") : day(t);
+};
 const again = (x) => `${home(x.lang)}?${new URLSearchParams({ q: x.q, ...(x.in && { in: x.in }) })}`;
 const writers = (x) => [x.lang !== LANG && T("in the Croatian books", "u engleskim knjigama"), ...new Set(x.a.map((p) => p.who))].filter(Boolean).join(" · ");
 
@@ -16,23 +20,39 @@ function counts() {
 function draw() {
   let last = "", h = "";
   for (const x of asked.all()) {
-    const d = day(x.at); if (d !== last) h += `<h2 class="day">${esc(d)}</h2>`; last = d;
-    h += `<details class="q" data-at="${x.at}"><summary><b lang="${x.lang}">${esc(x.q)}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details>`;
+    const d = near(x.at); if (d !== last) h += `<h2 class="day">${esc(d)}</h2>`; last = d;
+    h += `<div class="q"><details data-at="${x.at}"><summary><b lang="${x.lang}">${esc(x.q)}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${x.q}`)}">${bin}</button></div>`;
   }
   list.innerHTML = h; kept.innerHTML = saved.all().map((q) => card(q, icons)).join(""); markSaved(kept); counts();
+  for (const b of $$("[data-act=save]", kept)) {              // here a saved passage can only be taken out
+    const x = document.createElement("button"); x.type = "button"; x.className = "bin"; x.innerHTML = `${bin}<span>${T("Delete", "Obriši")}</span>`; b.replaceWith(x);
+  }
 }
 // The passages of a question are written out when it is opened.
 function fill(d) {
   const x = asked.all().find((y) => y.at === +d.dataset.at), a = $(".a", d); if (!x || a.childElementCount) return;
   a.innerHTML = `${x.where ? `<p class="also">${T("Looked in", "Traženo u")}: ${esc(x.where)}</p>` : ""}<div class="quotes">${x.a.map((q) => card(q, icons)).join("")}</div>
-<p class="go c"><a class="btn quiet" href="${esc(again(x))}">${T("Ask again", "Pitaj ponovno")}</a><button type="button" class="link" data-del="${x.at}">${T("Delete this question", "Obriši ovo pitanje")}</button></p>`;
+<p class="go c"><a class="btn quiet" href="${esc(again(x))}">${T("Ask again", "Pitaj ponovno")}</a></p>`;
   markSaved(a);
 }
 list.addEventListener("toggle", (e) => { if (e.target.open) fill(e.target); }, true);
 list.addEventListener("click", (e) => {
   const b = e.target.closest("[data-del]"); if (!b) return;
-  asked.drop(+b.dataset.del); draw(); $("#tab-asked").focus();
+  const l = asked.all(), at = +b.dataset.del, i = l.findIndex((x) => x.at === at); if (i < 0) return draw();
+  asked.put(l.filter((x) => x.at !== at)); redraw(); ($$(".q .bin", list)[Math.min(i, l.length - 2)] || $("#tab-asked")).focus({ preventScroll: true });
+  toast(T("Question deleted", "Pitanje obrisano"), () => { const now = asked.all(); if (now.some((x) => x.at === at)) return; asked.put([...now, l[i]].sort((x, y) => y.at - x.at)); redraw(); });
 });
+kept.addEventListener("click", (e) => {
+  const b = e.target.closest(".bin"); if (!b) return;
+  const l = saved.all(), i = $$(".quote", kept).indexOf(b.closest(".quote")), x = l[i]; if (!x) return draw();
+  saved.put(l.filter((_, n) => n !== i)); redraw(); ($$(".bin", kept)[Math.min(i, l.length - 2)] || $("#tab-kept")).focus({ preventScroll: true });
+  toast(T("Passage deleted", "Odlomak obrisan"), () => { const now = saved.all(); if (now.some((y) => y.k === x.k && y.text === x.text)) return; saved.put([...now.slice(0, i), x, ...now.slice(i)]); redraw(); });
+});
+// Questions that were open stay open when the list is drawn again.
+function redraw() {
+  const open = $$("details[open]", list).map((d) => d.dataset.at); draw();
+  for (const a of open) { const d = $(`details[data-at="${a}"]`, list); if (d) { d.open = true; fill(d); } }
+}
 
 const tabs = $$("[role=tab]");
 function tab(id, focus) {
@@ -47,17 +67,17 @@ tabs.forEach((t, i) => {
   t.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") tab(tabs[1 - i].id.slice(4), true); });
 });
 function route() {                                            // #asked, #kept, or #q… : one question, opened
-  const m = location.hash.match(/^#q(\d+)$/), d = m && $(`[data-at="${m[1]}"]`);
+  const m = location.hash.match(/^#q(\d+)$/), d = m && $(`details[data-at="${m[1]}"]`);
   tab(location.hash === "#kept" || (!location.hash && !asked.all().length && saved.all().length) ? "kept" : "asked");
   if (d) { d.open = true; fill(d); d.scrollIntoView({ block: "start" }); }
 }
 draw(); route(); addEventListener("hashchange", route);
-addEventListener("storage", draw);
-addEventListener("savedchange", counts);                     // the card stays, so a mistaken tap can be undone
+addEventListener("storage", redraw); addEventListener("savedchange", redraw);
 
 $("#clear").addEventListener("click", () => {
   if (!confirm(T("Delete all questions from this device?", "Obrisati sva pitanja s ovog uređaja?"))) return;
-  asked.clear(); draw(); $("#tab-asked").focus();
+  const l = asked.all(); asked.put([]); draw(); $("#tab-asked").focus();
+  toast(T("All questions deleted", "Sva su pitanja obrisana"), () => { const now = asked.all(); asked.put([...now, ...l.filter((x) => !now.some((y) => y.at === x.at))]); draw(); });
 });
 $("#export").addEventListener("click", () => {
   const p = (q) => plain(q) + "\n" + full(q.url), l = asked.all(), k = saved.all(), a = document.createElement("a");
