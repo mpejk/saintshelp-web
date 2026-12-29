@@ -15,13 +15,15 @@ OTHER = "isus-krist zivot-katolicke-crkve sveti-dominik sveti-ignacije-lojolski 
 NEVER = re.compile(r"samoub[oi]|samoumor|ubi(o|la|ti|je) (se|sam[aeu]? sebe)|\b(i[sz]?)?[šs]ib(a|u|e|om|ama|aj|ati|anje|an|ali?)\b|batin(a|e|u|om|ama|ati)|bičeva(ti|o) (djec|žen)|[žŽ]idov|[čČ]ifut|\bTur(ci|ak|čin|aka|ke|cima)\b|[mM]uslim|[mM]uhamed|krivovj?er|nev[ij]e?rni(k|ci)|razkolni|[pP]uče moj|protestan|[lL]uter|[kK]alvin|raskolni|šizmati|framazu|slobodn\w* zida|[mM]asoni|socijali|komunis|liberal|[cC]rnac|[cC]rnci|divljac|[cC]igan|spaljiva\w+ (mrtv|leš)|\brat(a|u|ni\w*)?\b.{0,60}\b(kazn|pravedn)")
 # Known by book and by words that occur in the passage.
 NOT_AN_ANSWER = {
+    "povijest-jedne-duse": ["Ja se često ispoređujem s malom zdjelicom", "Sad nemamo više što očekivati", "No ja razumijem, da sve duše mogu biti jednake"],      # damaged by the scan
+    "duhovni-boj": ["Makar dakle bila koja duša sami grijeh"],
     "duhovna-razmatranja": ["a ja snimati"],                                          # John 3:30, misread
     "bogoljubnost-za-petak-veliki": ["Od ure šeste, to jest", "Budući ondi jedan sud", "židovi vapijahu", "Nehtjeste se pokoriti"],
     "prirucnik-pocasne-straze": ["Čujmo ono što sam Gospodin"],
     "zivot-svetoga-josipa": ["Hoćemo li da prosudimo", "je svjedok rodjenja Hristova"],
     "sveti-antun-padovanski": ["Jedna pobožna žena jedino", "da im je život odveć", "divojka u gradu Napulju"],
-    "propoviedi-o-nauku-krscanskom-4": ["tudji grieh ne pokarati", "Sdvajati o milosrdju Božjem"],
-    "propoviedi-o-nauku-krscanskom-5": ["Zašto se Krist Nazarejin", "Poviest svih vremena", "A ito se je opazilo", "da je proklet", "Još bolie može se spoznati"],
+    "propoviedi-o-nauku-krscanskom-4": ["Simon — aru noć", "tudji grieh ne pokarati", "Sdvajati o milosrdju Božjem"],
+    "propoviedi-o-nauku-krscanskom-5": ["jo nau — ju", "Zašto se Krist Nazarejin", "Poviest svih vremena", "A ito se je opazilo", "da je proklet", "Još bolie može se spoznati"],
     "propoviedi-o-nauku-krscanskom-6": ["Stjepan neće prestati", "gospodovati nad tobom", "Bit će naime medju njimi"],
     "propoviedi-o-nauku-krscanskom-8": ["Bič drugi, kojim Bog"],
     "pastirski-list-za-korizmu-1915": ["naredila naravni post", "Bezbožni Voltaire", "Duhovnu Pričest u velike"],
@@ -97,7 +99,7 @@ NOT_IN_ANSWERS = {
 }
 
 def doubtful(t, W, names):
-    if re.search(r"[^\W\d_][0-9]|(?<![\d:])[0-9][^\W\d_]{2}|[|{}<>=^~\\_■•¢§£€©®™$+*]|\b[b-hjl-np-rt-tv-zč-žB-HJ-NP-RT-TV-ZČ-Ž]\b(?![.'’)])|[a-zčćšžđ][A-ZČĆŠŽĐ]|\[…\]|[a-z]\.[a-z]{3}|[,;:]{2}|(?<!\.)\.\.(?!\.)|[.,][a-zčćšžđ]{3}|\s[;:!?]\s?[;:!?,.]", t): return True
+    if re.search(r"[^\W\d_][0-9]|(?<![\d:])[0-9][^\W\d_]{2}|[|{}<>=^~\\_■•¢§£€©®™$+*]|\b[b-hjl-np-rt-tv-zč-žB-HJL-NP-RT-TV-ZČ-Ž]\b(?![.'’)])|[a-zčćšžđ][A-ZČĆŠŽĐ]|\[…\]|[a-z]\.[a-z]{3}|[,;:]{2}|(?<!\.)\.\.(?!\.)|[.,][a-zčćšžđ]{3}|\s[;:!?]\s?[;:!?,.]", t): return True
     return any(len(x) > 2 and x[0].islower() and x.lower() not in names and not W.known(x) for x in WORD.findall(t))
 
 def hidden(rows, root):                                # which passages are never shown; they need no vector either (hr_embed.py)
@@ -108,7 +110,7 @@ def hidden(rows, root):                                # which passages are neve
             if not any(x["b"] == k and w in x["t"] for x in rows): print("NOT FOUND, the text has changed:", k, w)
     for k, v in NOT_IN_ANSWERS.items():
         if not any(x["b"] == k and re.search(v, x["h"]) for x in rows): print("NOT FOUND, the text has changed:", k, v)
-    return never | np.array([doubtful(x["t"], W, names[x["b"]]) or bool(re.search(NOT_IN_ANSWERS.get(x["b"], r"(?!)"), x["h"])) or any(w in x["t"] for w in NOT_AN_ANSWER.get(x["b"], [])) for x in rows]), never
+    return never | np.array([doubtful(re.sub(r" (?:" + "|".join(S.get(x["b"], {}).get("words", ["(?!)"])) + r") (?=[^\W\d_])", " ", x["t"]), W, names[x["b"]]) or bool(re.search(NOT_IN_ANSWERS.get(x["b"], r"(?!)"), x["h"])) or any(w in x["t"] for w in NOT_AN_ANSWER.get(x["b"], [])) for x in rows]), never
 
 if __name__ == "__main__":
     root, vec, rows = sys.argv[1:4]; V = np.load(vec).astype(np.float32); rows = [json.loads(l) for l in open(rows, encoding="utf8")]; assert len(V) == len(rows)

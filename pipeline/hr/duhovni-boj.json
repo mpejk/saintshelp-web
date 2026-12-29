@@ -835,7 +835,603 @@
    ", "
   ],
   [
-   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})[.:] (?=[a-zčćžšđ])",
+   "(nego padu, pa se zato): (?=u se ne s)",
+   "\\1 "
+  ],
+  [
+   "(koji neprestano kuca): (?=na vratim)",
+   "\\1 "
+  ],
+  [
+   "(pomoć božju; on nada): (?=sve mrzi )",
+   "\\1 "
+  ],
+  [
+   "(i plemenitije): (?=pokoravat)",
+   "\\1 "
+  ],
+  [
+   "(a\\. ponizno poznavanje): (?=sebe, neg)",
+   "\\1 "
+  ],
+  [
+   "(varke lukave naravi): (?=slabo poz)",
+   "\\1 "
+  ],
+  [
+   "(puta obnoviš i do): (?=kraja bud)",
+   "\\1 "
+  ],
+  [
+   "(veće zloće, ne će): (?=da se sil)",
+   "\\1 "
+  ],
+  [
+   "(općenja, štono): (?=toliko st)",
+   "\\1 "
+  ],
+  [
+   "(dobra djela obavljaju): (?=nekako ml)",
+   "\\1 "
+  ],
+  [
+   "(i pokazuju se slabo): (?=zahvalnim)",
+   "\\1 "
+  ],
+  [
+   "(se nalaze i misle): (?=prevareni)",
+   "\\1 "
+  ],
+  [
+   "(zabluda, koja je): (?=to pogibe)",
+   "\\1 "
+  ],
+  [
+   "(činove protivne): (?=svakoj tv)",
+   "\\1 "
+  ],
+  [
+   "(Kk de u A Stoga hajd): (?=u drugi b)",
+   "\\1 "
+  ],
+  [
+   "(volju obdario tolikom): (?=slobodom )",
+   "\\1 "
+  ],
+  [
+   "(i jurišati svom silom): (?=ipak ona )",
+   "\\1 "
+  ],
+  [
+   "(koga protivna čina): (?=ne kloni )",
+   "\\1 "
+  ],
+  [
+   "(progonu ili drugoj): (?=kojoj muc)",
+   "\\1 "
+  ],
+  [
+   "(ili druge koje točke): (?=koju podn)",
+   "\\1 "
+  ],
+  [
+   "(kako je beskrajno): (?=veća dobr)",
+   "\\1 "
+  ],
+  [
+   "(njim ne uzmiče od): (?=straha il)",
+   "\\1 "
+  ],
+  [
+   "(U čas, kad počneš): (?=osjećati )",
+   "\\1 "
+  ],
+  [
+   "(ne dolazi zbog koje): (?=stvari, n)",
+   "\\1 "
+  ],
+  [
+   "(ti najmanje djelo): (?=dosagjuje)",
+   "\\1 "
+  ],
+  [
+   "(boriti na poseban): (?=način, dr)",
+   "\\1 "
+  ],
+  [
+   "(svojom toplinom po): (?=malo sve )",
+   "\\1 "
+  ],
+  [
+   "(volju tako silno, te): (?=ne će kor)",
+   "\\1 "
+  ],
+  [
+   "(ni prijateljstvo; ne): (?=će se ond)",
+   "\\1 "
+  ],
+  [
+   "(i budi oprezan): (?=i budan, )",
+   "\\1 "
+  ],
+  [
+   "(to pristaje tvome): (?=stanju\\. T)",
+   "\\1 "
+  ],
+  [
+   "(ovaj grijeh\\. Ako je): (?=možebit o)",
+   "\\1 "
+  ],
+  [
+   "(njega gnjeviti, nemoj): (?=mu se rug)",
+   "\\1 "
+  ],
+  [
+   "(Bogu i još se): (?=više ukla)",
+   "\\1 "
+  ],
+  [
+   "(oholost i ponizio): (?=se i prib)",
+   "\\1 "
+  ],
+  [
+   "(se i pribavio): (?=lijeka pr)",
+   "\\1 "
+  ],
+  [
+   "(više poniziti, nego): (?=u drugom,)",
+   "\\1 "
+  ],
+  [
+   "(i strašiti samo): (?=trud i te)",
+   "\\1 "
+  ],
+  [
+   "(priznaj, da dolazi od): (?=njega i z)",
+   "\\1 "
+  ],
+  [
+   "(začeto božansko): (?=djetešce;)",
+   "\\1 "
+  ],
+  [
+   "(od vremena do): (?=vremena b)",
+   "\\1 "
+  ],
+  [
+   "(sebi golemo pouzdanje): (?=u njegovu)",
+   "\\1 "
+  ],
+  [
+   "(takim načinom umirio): (?=dušu, pov)",
+   "\\1 "
+  ],
+  [
+   "(ne odluka; one naime): (?=često pre)",
+   "\\1 "
+  ],
+  [
+   "(tamo tratimo vrijeme): (?=dugijem r)",
+   "\\1 "
+  ],
+  [
+   "(čistilište\\. I jer): (?=niži dio )",
+   "\\1 "
+  ],
+  [
+   "(to mi jadnici sebi): (?=utvaramo,)",
+   "\\1 "
+  ],
+  [
+   "(\\.već slutiš, da će na): (?=te za koj)",
+   "\\1 "
+  ],
+  [
+   "(neprijatelj, da bi): (?=se ona ta)",
+   "\\1 "
+  ],
+  [
+   "(i onda gleda, kako bi): (?=joj u gla)",
+   "\\1 "
+  ],
+  [
+   "(koja nestrpljivo): (?=želi izve)",
+   "\\1 "
+  ],
+  [
+   "(dovede, onda joj): (?=istom vje)",
+   "\\1 "
+  ],
+  [
+   "(brani, da se ne): (?=podadeš\\. )",
+   "\\1 "
+  ],
+  [
+   "(žalost nije prava): (?=neustrplj)",
+   "\\1 "
+  ],
+  [
+   "(drugih radi drugih): (?=ili Bog z)",
+   "\\1 "
+  ],
+  [
+   "(pogibli, uvijek se): (?=bori na r)",
+   "\\1 "
+  ],
+  [
+   "(bit će ti borba): (?=žestoka i)",
+   "\\1 "
+  ],
+  [
+   "(Šesto): (?=napokon t)",
+   "\\1 "
+  ],
+  [
+   "(koliko se sigurno): (?=znade, da)",
+   "\\1 "
+  ],
+  [
+   "(i popustljive): (?=nego jake)",
+   "\\1 "
+  ],
+  [
+   "(sebi ovdje stavismo): (?=ako se sa)",
+   "\\1 "
+  ],
+  [
+   "(ne smijemo): (?=stajati, )",
+   "\\1 "
+  ],
+  [
+   "(nam donesu KS Pm jelo): (?=drugih sl)",
+   "\\1 "
+  ],
+  [
+   "(i manje, kao da si mu): (?=služio du)",
+   "\\1 "
+  ],
+  [
+   "(se s njome zajedno): (?=i ona pom)",
+   "\\1 "
+  ],
+  [
+   "(druge ponizujemo): (?=u svojim )",
+   "\\1 "
+  ],
+  [
+   "(opakošću grijeha): (?=otrovane )",
+   "\\1 "
+  ],
+  [
+   "(svyojijeh milosti): (?=što je ve)",
+   "\\1 "
+  ],
+  [
+   "(ga je dojila; muka): (?=i tjeskob)",
+   "\\1 "
+  ],
+  [
+   "(u duševnijem, nego): (?=i u vreme)",
+   "\\1 "
+  ],
+  [
+   "(kao predmet svome): (?=razmišlja)",
+   "\\1 "
+  ],
+  [
+   "(rane pod težinom): (?=tijela, k)",
+   "\\1 "
+  ],
+  [
+   "(još više raširivale): (?=i bile uz)",
+   "\\1 "
+  ],
+  [
+   "(tome): (?=ćeš naći )",
+   "\\1 "
+  ],
+  [
+   "(Trojstvo, blaž): (?=djevica M)",
+   "\\1 "
+  ],
+  [
+   "(naučiti, kako): (?=možeš doć)",
+   "\\1 "
+  ],
+  [
+   "(junački proti svojoj): (?=strasti i)",
+   "\\1 "
+  ],
+  [
+   "(ljubavlju ne): (?=će od teb)",
+   "\\1 "
+  ],
+  [
+   "(točku znaj, da:? Sin): (?=božji, ži)",
+   "\\1 "
+  ],
+  [
+   "(onda ne žrtvuješ): (?=svoga, ne)",
+   "\\1 "
+  ],
+  [
+   "(dobroti od njih): (?=otkine, t)",
+   "\\1 "
+  ],
+  [
+   "(tvojoj volji i svojoj): (?=vječnoj p)",
+   "\\1 "
+  ],
+  [
+   "(Bogu i ne ide do Boga): (?=ili da is)",
+   "\\1 "
+  ],
+  [
+   "(sebe odstraniš, što): (?=je Bogu m)",
+   "\\1 "
+  ],
+  [
+   "(neka tvoja čuvstvena): (?=pobožnost)",
+   "\\1 "
+  ],
+  [
+   "(pobožnost, štono\\. je): (?=spremna:? )",
+   "\\1 "
+  ],
+  [
+   "(štono\\. je:? spremna): (?=odanost b)",
+   "\\1 "
+  ],
+  [
+   "(obavljaj molitava ni): (?=drugijeh:?)",
+   "\\1 "
+  ],
+  [
+   "(molitava ni:? drugijeh): (?=vježba, d)",
+   "\\1 "
+  ],
+  [
+   "(ne bi dala moliti): (?=i razmišl)",
+   "\\1 "
+  ],
+  [
+   "(to razmišljaj, kako): (?=bolje\\. um)",
+   "\\1 "
+  ],
+  [
+   "(u Boga, jer ću): (?=ga još sl)",
+   "\\1 "
+  ],
+  [
+   "(on je spas\\. lica): (?=mojega i )",
+   "\\1 "
+  ],
+  [
+   "(\\.odalečio 2“ — „Nemoj): (?=me ostavi)",
+   "\\1 "
+  ],
+  [
+   "(Bog ulio\\. u vrijeme): (?=kušanja\\.d)",
+   "\\1 "
+  ],
+  [
+   "(kušanja\\.dobroj): (?=svojoj Sa)",
+   "\\1 "
+  ],
+  [
+   "(radi, kako sam ti): (?=rekao u o)",
+   "\\1 "
+  ],
+  [
+   "(ne umiru, nego svakim): (?=časom izn)",
+   "\\1 "
+  ],
+  [
+   "(\\(a to uvjerenje): (?=nek te os)",
+   "\\1 "
+  ],
+  [
+   "(i sebe sama predao): (?=na smrt; )",
+   "\\1 "
+  ],
+  [
+   "(nemoj joj odgovarati): (?=nego, vid)",
+   "\\1 "
+  ],
+  [
+   "(u sebi čin žive vjere): (?=ili joj o)",
+   "\\1 "
+  ],
+  [
+   "(ne bi li nas\\.obalio): (?=u ponor\\. )",
+   "\\1 "
+  ],
+  [
+   "(ovo jadno\\. svoje): (?=stvorenje)",
+   "\\1 "
+  ],
+  [
+   "(u svoje tmine, jer): (?=ja nijesa)",
+   "\\1 "
+  ],
+  [
+   "(troga ti treba): (?=velikoduš)",
+   "\\1 "
+  ],
+  [
+   "(ćeš svaki put, kad na): (?=te nasrnu)",
+   "\\1 "
+  ],
+  [
+   "(nebesko treba): (?=savladava)",
+   "\\1 "
+  ],
+  [
+   "(Pošto): (?=se naše s)",
+   "\\1 "
+  ],
+  [
+   "(požude i strasti, te): (?=se čini, )",
+   "\\1 "
+  ],
+  [
+   "(dobro i beskrajno): (?=more svak)",
+   "\\1 "
+  ],
+  [
+   "(živih i mrtvih): (?=boju\\. 1<9)",
+   "\\1 "
+  ],
+  [
+   "(nego grješnik): (?=primiti o)",
+   "\\1 "
+  ],
+  [
+   "(slasti, kad im ponude): (?=nedopušte)",
+   "\\1 "
+  ],
+  [
+   "(o čemu mu ima još): (?=dapače po)",
+   "\\1 "
+  ],
+  [
+   "(moje spasenje“\\. Ako): (?=bi dulje )",
+   "\\1 "
+  ],
+  [
+   "(običajima i kakov): (?=je \\(ako g)",
+   "\\1 "
+  ],
+  [
+   "(Onda, malo se kao): (?=zamislivš)",
+   "\\1 "
+  ],
+  [
+   "(iz utrobe svoje): (?=majke, do)",
+   "\\1 "
+  ],
+  [
+   "(štono su obično): (?=bolesti\\? )",
+   "\\1 "
+  ],
+  [
+   "(onaj, koji želi): (?=kakvu stv)",
+   "\\1 "
+  ],
+  [
+   "(„Jao meni, jer je): (?=moje nase)",
+   "\\1 "
+  ],
+  [
+   "(na vrhu kakove zgrade): (?=često se )",
+   "\\1 "
+  ],
+  [
+   "(onako držati, kako bi): (?=htjela na)",
+   "\\1 "
+  ],
+  [
+   "(se ovom ljubavlju do): (?=smrti pro)",
+   "\\1 "
+  ],
+  [
+   "(ili malo satova, što): (?=vam preos)",
+   "\\1 "
+  ],
+  [
+   "(\\(Nahum 3, 5\\.\\)\\. O tom): (?=je govori)",
+   "\\1 "
+  ],
+  [
+   "(A ipak su sve): (?=podnosili)",
+   "\\1 "
+  ],
+  [
+   "(boli, toliko dragih): (?=kamenova )",
+   "\\1 "
+  ],
+  [
+   "(svoje muke; ako se): (?=bolesnik )",
+   "\\1 "
+  ],
+  [
+   "(sili se, jer): (?=se tako o)",
+   "\\1 "
+  ],
+  [
+   "(nas udostojava koje): (?=muke, po )",
+   "\\1 "
+  ],
+  [
+   "(se vi njima poslužite): (?=i ako se )",
+   "\\1 "
+  ],
+  [
+   "(O, kolika sreća za): (?=onoga, ko)",
+   "\\1 "
+  ],
+  [
+   "(smrću spasio; da vidi): (?=ljepotu b)",
+   "\\1 "
+  ],
+  [
+   "(odredbe i što se čini): (?=da vam tr)",
+   "\\1 "
+  ],
+  [
+   "(Ovaj se liječnik): (?=zove zema)",
+   "\\1 "
+  ],
+  [
+   "(i plati mu se\\. Sad): (?=pako pomi)",
+   "\\1 "
+  ],
+  [
+   "(letimo k njegovoj): (?=dobroti\\. )",
+   "\\1 "
+  ],
+  [
+   "(nogu, proštenje): (?=za sve ze)",
+   "\\1 "
+  ],
+  [
+   "(Bog, kad se ko): (?=ponizno i)",
+   "\\1 "
+  ],
+  [
+   "(se god dan obrati od): (?=opakosti )",
+   "\\1 "
+  ],
+  [
+   "(osobito milosrdan, ne): (?=treba niš)",
+   "\\1 "
+  ],
+  [
+   "(i megju ostalim u ovo): (?=zadnje vr)",
+   "\\1 "
+  ],
+  [
+   "(spasi me u svoje): (?=ime\\.“ Čes)",
+   "\\1 "
+  ],
+  [
+   "(spominjući se): (?=pri tome )",
+   "\\1 "
+  ],
+  [
+   "(govori mrtvac, makar): (?=mu se gla)",
+   "\\1 "
+  ],
+  [
+   "(veli, »INoga ba rare): (?=i Ž A sud)",
+   "\\1 "
+  ],
+  [
+   "(koliko ih se izgubi): (?=jadni'i s)",
+   "\\1 "
+  ],
+  [
+   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})\\. (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -855,7 +1451,7 @@
    ""
   ],
   [
-   "(?<=[a-zčćžšđ]) [:'|.;#—»«<>]+ (?=[a-zčćžšđ])",
+   "(?<=[a-zčćžšđ])(?! \\.\\.\\. ) [:'|.;#»«<>]+ (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -1445,6 +2041,366 @@
   [
    "(?<!\\w)Ppriječi(?!\\w)",
    "priječi"
+  ],
+  [
+   "(?<!\\w)jošte sredstvima,: kojih(?!\\w)",
+   "jošte sredstvima, kojih"
+  ],
+  [
+   "(?<!\\w)s pouzdanjem E Boga(?!\\w)",
+   "s pouzdanjem u Boga"
+  ],
+  [
+   "(?<!\\w)golema imanja,\\.\\. makar(?!\\w)",
+   "golema imanja, makar"
+  ],
+  [
+   "(?<!\\w)tako da_\\-osjetiš(?!\\w)",
+   "tako da osjetiš"
+  ],
+  [
+   "(?<!\\w)sjetilnim poho“ tama,",
+   "sjetilnim pohotama,"
+  ],
+  [
+   "(?<!\\w)nalete drugi protiv\\- > nici(?!\\w)",
+   "nalete drugi protivnici"
+  ],
+  [
+   "(?<!\\w)obzir ili sram\\.\\.",
+   "obzir ili sram..."
+  ],
+  [
+   "(?<!\\w)se i utiskujeih u duši(?!\\w)",
+   "se i utiskuje ih u duši"
+  ],
+  [
+   "(?<!\\w)od grijeha_i da(?!\\w)",
+   "od grijeha i da"
+  ],
+  [
+   "(?<!\\w)u nebo boguta slavnijem(?!\\w)",
+   "u nebo bogata slavnijem"
+  ],
+  [
+   "(?<!\\w)regbi uijerati drugima(?!\\w)",
+   "regbi utjerati drugima"
+  ],
+  [
+   "(?<!\\w)uvijek glega tvoju(?!\\w)",
+   "uvijek gleda tvoju"
+  ],
+  [
+   "(?<!\\w)protivni ,tvojijem željama(?!\\w)",
+   "protivni tvojijem željama"
+  ],
+  [
+   "(?<!\\w)na nepouz: danju u se(?!\\w)",
+   "na nepouzdanju u se"
+  ],
+  [
+   "(?<!\\w)više raste nemir\\.\\. Ovijem(?!\\w)",
+   "više raste nemir... Ovijem"
+  ],
+  [
+   "(?<!\\w)ćeš lako,<u malo(?!\\w)",
+   "ćeš lako, u malo"
+  ],
+  [
+   "(?<!\\w)strpljivost postala man jkava(?!\\w)",
+   "strpljivost postala manjkava"
+  ],
+  [
+   "(?<!\\w)prikuči oJakoj vatri(?!\\w)",
+   "prikuči jakoj vatri"
+  ],
+  [
+   "(?<!\\w)samim sobom < Onda(?!\\w)",
+   "samim sobom. Onda"
+  ],
+  [
+   "(?<!\\w)prigoda; če\\-\\- dvrto, da(?!\\w)",
+   "prigoda; četvrto, da"
+  ],
+  [
+   "(?<!\\w)kazat će ti, ,nego ljubav(?!\\w)",
+   "kazat će ti, „nego ljubav"
+  ],
+  [
+   "(?<!\\w)duhovnih vježba,:nego ih\\-nastavi(?!\\w)",
+   "duhovnih vježba, nego ih nastavi"
+  ],
+  [
+   "(?<!\\w)lijepih učinaka;:a tvoje(?!\\w)",
+   "lijepih učinaka; a tvoje"
+  ],
+  [
+   "(?<!\\w)svojoj Sari,: ženi Tobijinoj, i ti:se njome(?!\\w)",
+   "svojoj Sari, ženi Tobijinoj, i ti se njome"
+  ],
+  [
+   "(?<!\\w)čuvstvenoj:; niti(?!\\w)",
+   "čuvstvenoj; niti"
+  ],
+  [
+   "(?<!\\w)Ali kad te'uzne\\- > miruje(?!\\w)",
+   "Ali kad te uznemiruje"
+  ],
+  [
+   "(?<!\\w)natrag\\. \\.,,i to(?!\\w)",
+   "natrag. „i to"
+  ],
+  [
+   "(?<!\\w)iskustva:, Taština“, kaže(?!\\w)",
+   "iskustva: „Taština“, kaže"
+  ],
+  [
+   "(?<!\\w)htio ,još više(?!\\w)",
+   "htio još više"
+  ],
+  [
+   "(?<!\\w)svome 63\\. djeleu:",
+   "svome 63. djelcu:"
+  ],
+  [
+   "(?<!\\w)pridodaje: »V6\\- lika(?!\\w)",
+   "pridodaje: »Velika"
+  ],
+  [
+   "(?<!\\w)i ugagja:; o Gospode(?!\\w)",
+   "i ugagja; o Gospode"
+  ],
+  [
+   "(?<!\\w)uši, g0\\- voreći(?!\\w)",
+   "uši, govoreći"
+  ],
+  [
+   "(?<!\\w)Boga\\. Ako\\.\\. potom(?!\\w)",
+   "Boga. Ako potom"
+  ],
+  [
+   "(?<!\\w)hvaleći Boga;: na taj(?!\\w)",
+   "hvaleći Boga; na taj"
+  ],
+  [
+   "(?<!\\w)u vijencu,: kojim(?!\\w)",
+   "u vijencu, kojim"
+  ],
+  [
+   "(?<!\\w)oćuti,, da(?!\\w)",
+   "oćuti, da"
+  ],
+  [
+   "(?<!\\w)muka Isusova, g0\\- vorit(?!\\w)",
+   "muka Isusova, govorit"
+  ],
+  [
+   "(?<!\\w)gdje je bio Gospodin\\.\\.Padanje(?!\\w)",
+   "gdje je bio Gospodin... Padanje"
+  ],
+  [
+   "(?<!\\w)Sutnja je dobra(?!\\w)",
+   "Šutnja je dobra"
+  ],
+  [
+   "(?<!\\w)Bogu\\. Očit ie to(?!\\w)",
+   "Bogu. Očit je to"
+  ],
+  [
+   "(?<!\\w)stoji u pot punom(?!\\w)",
+   "stoji u potpunom"
+  ],
+  [
+   "(?<!\\w)kao ovijet i(?!\\w)",
+   "kao cvijet i"
+  ],
+  [
+   "(?<!\\w)ćeš se liea svoga(?!\\w)",
+   "ćeš se lica svoga"
+  ],
+  [
+   "(?<!\\w)Kratak je ovaj životi ova(?!\\w)",
+   "Kratak je ovaj život i ova"
+  ],
+  [
+   "(?<!\\w)slavu i miloste(?!\\w)",
+   "slavu i milost"
+  ],
+  [
+   "„Ja sam erv, a(?!\\w)",
+   "„Ja sam crv, a"
+  ],
+  [
+   "»Moj Oikupitelju,",
+   "»Moj Otkupitelju,"
+  ],
+  [
+   "(?<!\\w)Oh, koliko še vječnih(?!\\w)",
+   "Oh, koliko se vječnih"
+  ],
+  [
+   "(?<!\\w)one proti iebi neprestano(?!\\w)",
+   "one proti tebi neprestano"
+  ],
+  [
+   "(?<!\\w)stazu k savršenosti, nego bite(?!\\w)",
+   "stazu k savršenosti, nego bi te"
+  ],
+  [
+   "(?<!\\w)u sebi znalice i hotimice(?!\\w)",
+   "u sebi znatice i hotimice"
+  ],
+  [
+   "(?<!\\w)pravedne i svote\\.:\\.",
+   "pravedne i svete."
+  ],
+  [
+   "(?<!\\w)nego kudi ponizan(?!\\w)",
+   "nego budi ponizan"
+  ],
+  [
+   "(?<!\\w)ne hijeti unići(?!\\w)",
+   "ne htjeti unići"
+  ],
+  [
+   "(?<!\\w)svaki gat(?!\\w)",
+   "svaki sat"
+  ],
+  [
+   "(?<!\\w)život i smit svega(?!\\w)",
+   "život i smrt svega"
+  ],
+  [
+   "(?<!\\w)makar ti še činile(?!\\w)",
+   "makar ti se činile"
+  ],
+  [
+   "(?<!\\w)i kako je ža te(?!\\w)",
+   "i kako je za te"
+  ],
+  [
+   "(?<!\\w)Radi od mćne, što(?!\\w)",
+   "Radi od mene, što"
+  ],
+  [
+   "(?<!\\w)Kristov vojniče, troga ti(?!\\w)",
+   "Kristov vojniče, stoga ti"
+  ],
+  [
+   "(?<!\\w)misao, kako ie pred(?!\\w)",
+   "misao, kako je pred"
+  ],
+  [
+   "(?<!\\w)to moraš hijeti i(?!\\w)",
+   "to moraš htjeti i"
+  ],
+  [
+   "(?<!\\w)Koe je Bog;",
+   "Ko je Bog;"
+  ],
+  [
+   "(?<!\\w)to se moše vidjeti(?!\\w)",
+   "to se može vidjeti"
+  ],
+  [
+   "(?<!\\w)nego sve vise i(?!\\w)",
+   "nego sve više i"
+  ],
+  [
+   "(?<!\\w)Ijer mu je svrha(?!\\w)",
+   "Jer mu je svrha"
+  ],
+  [
+   "(?<!\\w)posvećen Jaganjao Božji(?!\\w)",
+   "posvećen Jaganjac Božji"
+  ],
+  [
+   "(?<!\\w)neprijatelj dovede li\\-\\- jepo i(?!\\w)",
+   "neprijatelj dovede lijepo i"
+  ],
+  [
+   "(?<!\\w)vanredne da\\-\\- rove(?!\\w)",
+   "vanredne darove"
+  ],
+  [
+   "(?<!\\w)hotio podvrgnuli i(?!\\w)",
+   "hotio podvrgnuti i"
+  ],
+  [
+   "(?<!\\w)okrutnički postupali s(?!\\w)",
+   "okrutnički postupati s"
+  ],
+  [
+   "(?<!\\w)svaki čas primili duhovnim(?!\\w)",
+   "svaki čas primiti duhovnim"
+  ],
+  [
+   "»ne stidi kazali istinu(?!\\w)",
+   "»ne stidi kazati istinu"
+  ],
+  [
+   "(?<!\\w)ne ću se zasramili do(?!\\w)",
+   "ne ću se zasramiti do"
+  ],
+  [
+   "(?<!\\w)gori st od njega(?!\\w)",
+   "gori si od njega"
+  ],
+  [
+   "(?<=[a-zčćžšđ] )O(?= (?!i bavi)[a-zčćžšđ]{2})",
+   "o"
+  ],
+  [
+   "(?<!\\w)Plagoslovljen(?!\\w)",
+   "Blagoslovljen"
+  ],
+  [
+   "(?<!\\w)lju\\. bavi(?!\\w)",
+   "ljubavi"
+  ],
+  [
+   "(?<!\\w)Sto ne možeš(?!\\w)",
+   "Što ne možeš"
+  ],
+  [
+   "(?<!\\w)Sta čovjeka(?!\\w)",
+   "Šta čovjeka"
+  ],
+  [
+   "(?<!\\w)Sto ćemo istom(?!\\w)",
+   "Što ćemo istom"
+  ],
+  [
+   "(?<!\\w)Qujte(?!\\w)",
+   "Čujte"
+  ],
+  [
+   "(?<!\\w)Citat će se(?!\\w)",
+   "Čitat će se"
+  ],
+  [
+   "(?<!\\w)Uesto se treba(?!\\w)",
+   "Često se treba"
+  ],
+  [
+   "(?<!\\w)tuko ljubilo(?!\\w)",
+   "tako ljubilo"
+  ],
+  [
+   "(?<!\\w)joj ge češće(?!\\w)",
+   "joj se češće"
+  ],
+  [
+   "(?<!\\w)slutka ljubavi(?!\\w)",
+   "slatka ljubavi"
+  ],
+  [
+   "(?<!\\w)odalečio 2“",
+   "odalečio?“"
+  ],
+  [
+   "(?<!\\w)voljom i\\-riječju(?!\\w)",
+   "voljom i riječju"
   ]
  ],
  "names": [
@@ -1636,6 +2592,7 @@
   "ocoubojici",
   "samcati",
   "sramosu",
-  "prebl"
+  "prebl",
+  "ražalošćuješ"
  ]
 }

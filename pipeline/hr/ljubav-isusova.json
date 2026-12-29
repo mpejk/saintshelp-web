@@ -348,7 +348,7 @@
    ", "
   ],
   [
-   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})[.:] (?=[a-zčćžšđ])",
+   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})\\. (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -368,7 +368,7 @@
    ""
   ],
   [
-   "(?<=[a-zčćžšđ]) [:'|.;#—»«<>]+ (?=[a-zčćžšđ])",
+   "(?<=[a-zčćžšđ]) ['|.;#»«<>]+ (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -541,7 +541,7 @@
   ],
   [
    "(?<!\\w)molišodbit(?!\\w)",
-   "moliš dobit"
+   "moliš odbit"
   ],
   [
    "(?<!\\w)cijejoga(?!\\w)",
@@ -698,6 +698,10 @@
   [
    "(?<!\\w)prestašio(?!\\w)",
    "prestrašio"
+  ],
+  [
+   "prijatna ili ne: prijatna",
+   "prijatna ili ne prijatna"
   ]
  ],
  "names": [

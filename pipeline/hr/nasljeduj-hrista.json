@@ -700,6 +700,410 @@
   [
    " $",
    ""
+  ],
+  [
+   "(?<!\\w)nositi b r em e, jer(?!\\w)",
+   "nositi breme, jer"
+  ],
+  [
+   "(?<!\\w)ispunivši pot puno i(?!\\w)",
+   "ispunivši potpuno i"
+  ],
+  [
+   "(?<!\\w)ne bi j nikad(?!\\w)",
+   "ne bi nikad"
+  ],
+  [
+   "(?<!\\w)podnesena,svaka(?!\\w)",
+   "podnesena, svaka"
+  ],
+  [
+   "(?<!\\w)znati hoću h ustrajati(?!\\w)",
+   "znati hoću li ustrajati"
+  ],
+  [
+   "(?<!\\w)učinio\\? ‘Čini sada,, što(?!\\w)",
+   "učinio? Čini sada, što"
+  ],
+  [
+   "(?<!\\w)ti on sSm može(?!\\w)",
+   "ti on sam može"
+  ],
+  [
+   "(?<!\\w)povratiš\\. r Jer(?!\\w)",
+   "povratiš. Jer"
+  ],
+  [
+   "(?<!\\w)i poniznosti,, pa(?!\\w)",
+   "i poniznosti, pa"
+  ],
+  [
+   "(?<!\\w)gotova na \\.sve(?!\\w)",
+   "gotova na sve"
+  ],
+  [
+   "(?<!\\w)meni ne p vjeriš(?!\\w)",
+   "meni ne povjeriš"
+  ],
+  [
+   "(?<!\\w)i to ne porečeŠ(?!\\w)",
+   "i to ne porečeš"
+  ],
+  [
+   "(?<!\\w)padnete u napas t(?!\\w)",
+   "padnete u napast"
+  ],
+  [
+   "(?<!\\w)ljubavi j prema(?!\\w)",
+   "ljubavi prema"
+  ],
+  [
+   "(?<!\\w)radije j Bogu(?!\\w)",
+   "radije Bogu"
+  ],
+  [
+   "(?<!\\w)za pri\\- došliceistrance(?!\\w)",
+   "za pridošlice i strance"
+  ],
+  [
+   "(?<!\\w)ljubav kn j em u, i(?!\\w)",
+   "ljubav k njemu, i"
+  ],
+  [
+   "(?<!\\w)okrijepi t i“",
+   "okrijepiti“"
+  ],
+  [
+   "(?<!\\w)dugo t vremena(?!\\w)",
+   "dugo vremena"
+  ],
+  [
+   "(?<!\\w)prijatelj z aručnikov(?!\\w)",
+   "prijatelj zaručnikov"
+  ],
+  [
+   "(?<!\\w)će te r slaviti(?!\\w)",
+   "će te slaviti"
+  ],
+  [
+   "(?<!\\w)svoj pred r vjerom(?!\\w)",
+   "svoj pred vjerom"
+  ],
+  [
+   "(?<!\\w)Isuse Hriste,, budući(?!\\w)",
+   "Isuse Hriste, budući"
+  ],
+  [
+   "(?<!\\w)zakonu: „B udite(?!\\w)",
+   "zakonu: „Budite"
+  ],
+  [
+   "(?<!\\w)N e misli, da si(?!\\w)",
+   "Ne misli, da si"
+  ],
+  [
+   "(?<!\\w)gorljiv i\\- marljiv(?!\\w)",
+   "gorljiv i marljiv"
+  ],
+  [
+   "(?<!\\w)Ne koristi mi, đa se(?!\\w)",
+   "Ne koristi mi, da se"
+  ],
+  [
+   "(?<!\\w)budi mi u pom\\.oć na(?!\\w)",
+   "budi mi u pomoć na"
+  ],
+  [
+   "(?<!\\w)Kad ču se posve(?!\\w)",
+   "Kad ću se posve"
+  ],
+  [
+   "(?<!\\w)i dat ču beskonačnu(?!\\w)",
+   "i dat ću beskonačnu"
+  ],
+  [
+   "(?<!\\w)i vise ces steći(?!\\w)",
+   "i više ćeš steći"
+  ],
+  [
+   "(?<!\\w)nr poučiš(?!\\w)",
+   "ne poučiš"
+  ],
+  [
+   "(?<!\\w)govoreći: „Hodite kmeni svi(?!\\w)",
+   "govoreći: „Hodite k meni svi"
+  ],
+  [
+   "(?<!\\w)govoreći: »Dogjite kmeni svi(?!\\w)",
+   "govoreći: »Dogjite k meni svi"
+  ],
+  [
+   "(?<!\\w)bol ml srce(?!\\w)",
+   "bol mi srce"
+  ],
+  [
+   "(?<!\\w)i đa me nikoje(?!\\w)",
+   "i da me nikoje"
+  ],
+  [
+   "(?<!\\w)Neka dakle Ijelesni(?!\\w)",
+   "Neka dakle tjelesni"
+  ],
+  [
+   "(?<!\\w)Okako je veliko(?!\\w)",
+   "O kako je veliko"
+  ],
+  [
+   "(?<!\\w)Tada če više vrijediti(?!\\w)",
+   "Tada će više vrijediti"
+  ],
+  [
+   "(?<!\\w)Tada če više goditi(?!\\w)",
+   "Tada će više goditi"
+  ],
+  [
+   "(?<!\\w)Isus Hrist, Gospođin naš(?!\\w)",
+   "Isus Hrist, Gospodin naš"
+  ],
+  [
+   "(?<!\\w)da nose kiiž(?!\\w)",
+   "da nose križ"
+  ],
+  [
+   "(?<!\\w)za mnom, iieka se(?!\\w)",
+   "za mnom, neka se"
+  ],
+  [
+   "(?<!\\w)prorokom: Nahrani me\\. Gospode,",
+   "prorokom: Nahrani me, Gospode,"
+  ],
+  [
+   "„Tebe ću\\. Gospode,",
+   "„Tebe ću, Gospode,"
+  ],
+  [
+   "(?<!\\w)radije govori\\. Gospode Bože(?!\\w)",
+   "radije govori, Gospode Bože"
+  ],
+  [
+   "(?<!\\w)koga ti\\. Gospode, obučavaš(?!\\w)",
+   "koga ti, Gospode, obučavaš"
+  ],
+  [
+   "(?<!\\w)opet govoriti\\. Gospode, i ne(?!\\w)",
+   "opet govoriti, Gospode, i ne"
+  ],
+  [
+   "(?<!\\w)u tebe slasti\\. Gospode, što(?!\\w)",
+   "u tebe slasti, Gospode, što"
+  ],
+  [
+   "(?<!\\w)mnom sudovi tvoji\\. Gospode, od(?!\\w)",
+   "mnom sudovi tvoji, Gospode, od"
+  ],
+  [
+   "(?<!\\w)dakle svetosti\\. Gospode, ako(?!\\w)",
+   "dakle svetosti, Gospode, ako"
+  ],
+  [
+   "(?<!\\w)Tebe radi\\. Gospode, sve(?!\\w)",
+   "Tebe radi, Gospode, sve"
+  ],
+  [
+   "(?<!\\w)Jer si ti\\. Gospode(?!\\w)",
+   "Jer si ti, Gospode"
+  ],
+  [
+   "(?<!\\w)ću tebi\\. Gospode, svoju(?!\\w)",
+   "ću tebi, Gospode, svoju"
+  ],
+  [
+   "(?<!\\w)Pogledaj dakle\\. Gospode,",
+   "Pogledaj dakle, Gospode,"
+  ],
+  [
+   "(?<!\\w)si ugodan\\. Gospode Bože moj(?!\\w)",
+   "si ugodan, Gospode Bože moj"
+  ],
+  [
+   "(?<!\\w)dakle blagosloven\\. Gospode, koji(?!\\w)",
+   "dakle blagosloven, Gospode, koji"
+  ],
+  [
+   "(?<!\\w)Daj mi\\. Gospode, mudrost(?!\\w)",
+   "Daj mi, Gospode, mudrost"
+  ],
+  [
+   "(?<!\\w)u tebi\\. Gospode Bože moj(?!\\w)",
+   "u tebi, Gospode Bože moj"
+  ],
+  [
+   "(?<!\\w)A ti si\\. Gospode, svagda(?!\\w)",
+   "A ti si, Gospode, svagda"
+  ],
+  [
+   "(?<!\\w)nevolji pomoć\\. Gospode, jer(?!\\w)",
+   "nevolji pomoć, Gospode, jer"
+  ],
+  [
+   "(?<!\\w)si blagosloven\\. Gospode Bože moj, u(?!\\w)",
+   "si blagosloven, Gospode Bože moj, u"
+  ],
+  [
+   "(?<!\\w)se u tebe\\. Gospode, uzda(?!\\w)",
+   "se u tebe, Gospode, uzda"
+  ],
+  [
+   "„Dobro mi je\\. Gospode, što(?!\\w)",
+   "„Dobro mi je, Gospode, što"
+  ],
+  [
+   "(?<!\\w)ako ne ćeš ti\\. Gospode Bože(?!\\w)",
+   "ako ne ćeš ti, Gospode Bože"
+  ],
+  [
+   "(?<!\\w)Daj da znam\\. Gospode, što(?!\\w)",
+   "Daj da znam, Gospode, što"
+  ],
+  [
+   "(?<!\\w)Sagriješio sam\\. Gospode, sagriješio(?!\\w)",
+   "Sagriješio sam, Gospode, sagriješio"
+  ],
+  [
+   "(?<!\\w)najvećma potrebna\\. Gospode, tvoja(?!\\w)",
+   "najvećma potrebna, Gospode, tvoja"
+  ],
+  [
+   "(?<!\\w)Tvoja me dakle\\. Gospode, milost(?!\\w)",
+   "Tvoja me dakle, Gospode, milost"
+  ],
+  [
+   "(?<!\\w)Da ti to\\. Gospode, ne(?!\\w)",
+   "Da ti to, Gospode, ne"
+  ],
+  [
+   "(?<!\\w)veliko milosrgje tvoje\\. Gospode, pristupam(?!\\w)",
+   "veliko milosrgje tvoje, Gospode, pristupam"
+  ],
+  [
+   "(?<!\\w)što si ti\\. Gospode Bože moj(?!\\w)",
+   "što si ti, Gospode Bože moj"
+  ],
+  [
+   "(?<!\\w)dolazim k tebi\\. Gospode, da(?!\\w)",
+   "dolazim k tebi, Gospode, da"
+  ],
+  [
+   "(?<!\\w)spase osim tebe\\. Gospode Bože(?!\\w)",
+   "spase osim tebe, Gospode Bože"
+  ],
+  [
+   "(?<!\\w)Kad promatram\\. Gospode, dostojanstvo(?!\\w)",
+   "Kad promatram, Gospode, dostojanstvo"
+  ],
+  [
+   "(?<!\\w)Smiluj se\\. Gospode, smiluj(?!\\w)",
+   "Smiluj se, Gospode, smiluj"
+  ],
+  [
+   "(?<!\\w)kako je ugodan\\. Gospode, duh(?!\\w)",
+   "kako je ugodan, Gospode, duh"
+  ],
+  [
+   "(?<!\\w)obilje slasti tvoje\\. Gospode, što(?!\\w)",
+   "obilje slasti tvoje, Gospode, što"
+  ],
+  [
+   "(?<!\\w)Kad se sjetim\\. Gospode, nekih(?!\\w)",
+   "Kad se sjetim, Gospode, nekih"
+  ],
+  [
+   "(?<!\\w)Kad ću se opominjali samo tebe\\. Gospode\\?",
+   "Kad ću se opominjati samo tebe, Gospode?"
+  ],
+  [
+   "(?<!\\w)jer se više ne ću opominjali njegovih(?!\\w)",
+   "jer se više ne ću opominjati njegovih"
+  ],
+  [
+   "(?<!\\w)nauče ne uzlijetali svojim(?!\\w)",
+   "nauče ne uzlijetati svojim"
+  ],
+  [
+   "(?<!\\w)dragovoljno prikazali i(?!\\w)",
+   "dragovoljno prikazati i"
+  ],
+  [
+   "„Pomozi me\\. Gospode Bože,",
+   "„Pomozi me, Gospode Bože,"
+  ],
+  [
+   "(?<!\\w)govoreći: Izbavi me\\. Gospode od(?!\\w)",
+   "govoreći: Izbavi me, Gospode od"
+  ],
+  [
+   "(?<=[a-zčćžšđ] )O(?= [a-zčćžšđ])",
+   "o"
+  ],
+  [
+   "(?<!\\w)svladati, sto ti(?!\\w)",
+   "svladati, što ti"
+  ],
+  [
+   "(?<!\\w)Sto to\\?",
+   "Što to?"
+  ],
+  [
+   "(?<!\\w)imutka, pa ces(?!\\w)",
+   "imutka, pa ćeš"
+  ],
+  [
+   "(?<!\\w)čemu cu sebe(?!\\w)",
+   "čemu ću sebe"
+  ],
+  [
+   "(?<!\\w)Sto brze to(?!\\w)",
+   "Što brže to"
+  ],
+  [
+   "(?<!\\w)a sto bolje(?!\\w)",
+   "a što bolje"
+  ],
+  [
+   "(?<!\\w)Sto napreduješ(?!\\w)",
+   "Što napreduješ"
+  ],
+  [
+   "(?<!\\w)grješni k od(?!\\w)",
+   "grješnik od"
+  ],
+  [
+   "(?<!\\w)Sta više silno(?!\\w)",
+   "Šta više silno"
+  ],
+  [
+   "(?<!\\w)odreco s sebe(?!\\w)",
+   "odrečeš sebe"
+  ],
+  [
+   "(?<!\\w)opominjem o(?!\\w)",
+   "opominjemo"
+  ],
+  [
+   "(?<!\\w)onoga„koji(?!\\w)",
+   "onoga, koji"
+  ],
+  [
+   "’i po primjeru(?!\\w)",
+   "i po primjeru"
+  ],
+  [
+   "(?<!\\w)se‘tresem(?!\\w)",
+   "se tresem"
+  ],
+  [
+   "(?<!\\w)odstigjujem(?!\\w)",
+   "odsugjujem"
   ]
  ],
  "sub": [],
@@ -804,6 +1208,8 @@
   "grgje",
   "odreco",
   "uprepo",
-  "ražižu"
+  "ražižu",
+  "proždr’o",
+  "odsugjujem"
  ]
 }

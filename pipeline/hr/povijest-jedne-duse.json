@@ -1023,6 +1023,10 @@
   [
    "\\[…\\](?:\\s*\\n+\\s*\\[…\\])+",
    "[…]"
+  ],
+  [
+   "tvojemu božan- ?\\.\\s*\\n\\s*skomu milosrđu",
+   "tvojemu božanskomu milosrđu"
   ]
  ],
  "heads": [
@@ -1153,7 +1157,479 @@
    ", "
   ],
   [
-   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})[.:] (?=[a-zčćžšđ])",
+   "(č a bi u ek dns Keane): (?=čvrsto za)",
+   "\\1 "
+  ],
+  [
+   "(reče mi ona\\. »kak): (?=u se o io)",
+   "\\1 "
+  ],
+  [
+   "(kod te pobožne): (?=gozbe; no)",
+   "\\1 "
+  ],
+  [
+   "(mu, a mjesto toga): (?=možda sam)",
+   "\\1 "
+  ],
+  [
+   "(toga:? možda sam ga): (?=ponizila,)",
+   "\\1 "
+  ],
+  [
+   "(u sav glas\\. Kad sam): (?=vidjela, )",
+   "\\1 "
+  ],
+  [
+   "(Svaki sam put čula): (?=da:? kad n)",
+   "\\1 "
+  ],
+  [
+   "(sam put čula:? da): (?=kad ne bi)",
+   "\\1 "
+  ],
+  [
+   "(sobi\\. Čuvši da): (?=zovem tat)",
+   "\\1 "
+  ],
+  [
+   "(majko! Vi sad znate): (?=dA, dragi)",
+   "\\1 "
+  ],
+  [
+   "(ogorčavaše moje male): (?=uspjehe\\. )",
+   "\\1 "
+  ],
+  [
+   "(i osjetljiva, nisam): (?=se znala )",
+   "\\1 "
+  ],
+  [
+   "(a kao nagrada me): (?=zapao lij)",
+   "\\1 "
+  ],
+  [
+   "(h malom je cvie): (?=jetu bilo)",
+   "\\1 "
+  ],
+  [
+   "(no on mI nije bio kao): (?=praznici,)",
+   "\\1 "
+  ],
+  [
+   "(većinom provela na): (?=terasi s )",
+   "\\1 "
+  ],
+  [
+   "(što sam bolje): (?=mogla, da)",
+   "\\1 "
+  ],
+  [
+   "(isti redovnički): (?=život\\.\\?)",
+   "\\1 "
+  ],
+  [
+   "(te sam se duboko): (?=ganula i )",
+   "\\1 "
+  ],
+  [
+   "(Vrli): (?=z s m:? 2\\.)",
+   "\\1 "
+  ],
+  [
+   "(o tom; bojali): (?=su se, da)",
+   "\\1 "
+  ],
+  [
+   "(Č ko sam ozdravila): (?=je i one )",
+   "\\1 "
+  ],
+  [
+   "(me ova pranja ' ila): (?=je pratil)",
+   "\\1 "
+  ],
+  [
+   "(Ali je kuce aa duše): (?=inače bi )",
+   "\\1 "
+  ],
+  [
+   "(kao Peko ali:? Pao kje): (?=o prouzro)",
+   "\\1 "
+  ],
+  [
+   "(koja uvijek traje): (?=postignem)",
+   "\\1 "
+  ],
+  [
+   "(ki mae sasa): (?=ga mesa i)",
+   "\\1 "
+  ],
+  [
+   "(farizeju\\. Da, ja): (?=znam, »ko)",
+   "\\1 "
+  ],
+  [
+   "(svoje Riječi da): (?=spasi pra)",
+   "\\1 "
+  ],
+  [
+   "(stavio svoje teško): (?=kopito na)",
+   "\\1 "
+  ],
+  [
+   "(što nisu bile): (?=rečene me)",
+   "\\1 "
+  ],
+  [
+   "(svijeta tako lako): (?=zaći sitr)",
+   "\\1 "
+  ],
+  [
+   "(jedinu utjehu\\. Nije): (?=li Isus b)",
+   "\\1 "
+  ],
+  [
+   "(mene jakom i hrabrom): (?=naoruža m)",
+   "\\1 "
+  ],
+  [
+   "(prihvati Raspelo što): (?=mu ga je )",
+   "\\1 "
+  ],
+  [
+   "(moj se duh): (?=stao razv)",
+   "\\1 "
+  ],
+  [
+   "(je njegovo lice): (?=imalo sas)",
+   "\\1 "
+  ],
+  [
+   "(Mislila): (?=sam, da s)",
+   "\\1 "
+  ],
+  [
+   "(Pobjede): (?=blažena m)",
+   "\\1 "
+  ],
+  [
+   "(sjedila sučelice, on): (?=se već ne)",
+   "\\1 "
+  ],
+  [
+   "(neke): (?=bojažljiv)",
+   "\\1 "
+  ],
+  [
+   "(Naviještenja\\. Stavila): (?=sam svoju)",
+   "\\1 "
+  ],
+  [
+   "(još jednom zamolili): (?=a)",
+   "\\1 "
+  ],
+  [
+   "(u svoj raskošni): (?=holel\\. Ri)",
+   "\\1 "
+  ],
+  [
+   "(moja draga majko Pre): (?=dala sam )",
+   "\\1 "
+  ],
+  [
+   "(drage sestre i nova): (?=porodica,)",
+   "\\1 "
+  ],
+  [
+   "(Pa kako je ona): (?=prva izme)",
+   "\\1 "
+  ],
+  [
+   "(braniti\\. On je to): (?=činio bla)",
+   "\\1 "
+  ],
+  [
+   "(se u taj čas povratio): (?=razum\\.)",
+   "\\1 "
+  ],
+  [
+   "(nisam mogla, jer je): (?=večernja )",
+   "\\1 "
+  ],
+  [
+   "(Svijet hoće, da): (?=svagdje n)",
+   "\\1 "
+  ],
+  [
+   "(5 i ja stadoh istra): (?=životi, k)",
+   "\\1 "
+  ],
+  [
+   "(Isus\\. Ah, sad pogađam): (?=prava sve)",
+   "\\1 "
+  ],
+  [
+   "(nego ja, ti znaš): (?=dobro, da)",
+   "\\1 "
+  ],
+  [
+   "(u tom, da podnosimo): (?=posti, nj)",
+   "\\1 "
+  ],
+  [
+   "(to kanda znači): (?=odreći se)",
+   "\\1 "
+  ],
+  [
+   "(2 S še E e\\. s We h pa): (?=k 3 hoćeš)",
+   "\\1 "
+  ],
+  [
+   "(ne): (?=prezirem )",
+   "\\1 "
+  ],
+  [
+   "(i kod svega drugoga): (?=radila ja)",
+   "\\1 "
+  ],
+  [
+   "(sam dati život svoj): (?=za njih i)",
+   "\\1 "
+  ],
+  [
+   "(nastupiti, nikada): (?=ništa opo)",
+   "\\1 "
+  ],
+  [
+   "(laskanja; znam, da): (?=one tako )",
+   "\\1 "
+  ],
+  [
+   "(baš joj to daje bolji): (?=tek\\. Ovak)",
+   "\\1 "
+  ],
+  [
+   "(kruh, pa ie nisam): (?=ostavila )",
+   "\\1 "
+  ],
+  [
+   "(i to, što imam nešto): (?=manje mir)",
+   "\\1 "
+  ],
+  [
+   "(u nepotrebna): (?=razlaganj)",
+   "\\1 "
+  ],
+  [
+   "(u djetinjstvu, ona je): (?=sa“ mnom )",
+   "\\1 "
+  ],
+  [
+   "(učini! ću la): (?=to evo na)",
+   "\\1 "
+  ],
+  [
+   "(sa mnom\\? « popi): (?=diko taj )",
+   "\\1 "
+  ],
+  [
+   "(godina, već od ia): (?=svijeta d)",
+   "\\1 "
+  ],
+  [
+   "(ne će mi se tek jedne): (?=vrste muk)",
+   "\\1 "
+  ],
+  [
+   "(se još veselim toj): (?=patnji, k)",
+   "\\1 "
+  ],
+  [
+   "(istom cijenom, kojom): (?=je Spasit)",
+   "\\1 "
+  ],
+  [
+   "(otkupio duše): (?=trpljenje)",
+   "\\1 "
+  ],
+  [
+   "(borba proliv\\. same): (?=sebe, koj)",
+   "\\1 "
+  ],
+  [
+   "(je mojeg života): (?=radio tak)",
+   "\\1 "
+  ],
+  [
+   "(— doda dignuvši svoj): (?=lijepi mi)",
+   "\\1 "
+  ],
+  [
+   "(svoga Isusa, da se): (?=je sam u )",
+   "\\1 "
+  ],
+  [
+   "(za koji mjesec, ali): (?=će bili z)",
+   "\\1 "
+  ],
+  [
+   "(vrijeme teške bolest): (?=osjećala )",
+   "\\1 "
+  ],
+  [
+   "(nebeskom, ali ona): (?=joj upade)",
+   "\\1 "
+  ],
+  [
+   "(tek na čas obradovala): (?=od jednog)",
+   "\\1 "
+  ],
+  [
+   "(očekivanja udara srce): (?=to je lju)",
+   "\\1 "
+  ],
+  [
+   "(ona mala sredsva\\. sa): (?=su meni b)",
+   "\\1 "
+  ],
+  [
+   "(mie jedno ima radili): (?=darovati )",
+   "\\1 "
+  ],
+  [
+   "(malih Žžrivica, o\\. oo): (?=na Ovako )",
+   "\\1 "
+  ],
+  [
+   "(svoje nježne pažnje): (?=ili je od)",
+   "\\1 "
+  ],
+  [
+   "(radosti, kojih srce): (?=čovječje )",
+   "\\1 "
+  ],
+  [
+   "(dana reče glavarici): (?=innovima )",
+   "\\1 "
+  ],
+  [
+   "(zemlji sakriveni, ali): (?=je ovaj p)",
+   "\\1 "
+  ],
+  [
+   "(pokornicom, a ja bih): (?=postala a)",
+   "\\1 "
+  ],
+  [
+   "(Juditi:? »Muški): (?=si uradil)",
+   "\\1 "
+  ],
+  [
+   "(nesavršenom, dok): (?=vama priz)",
+   "\\1 "
+  ],
+  [
+   "(nikotina kantika« mn): (?=oca, sv\\. )",
+   "\\1 "
+  ],
+  [
+   "(ovaj lahorak): (?=ljubavi«\\.)",
+   "\\1 "
+  ],
+  [
+   "(kad počinimo kakvu): (?=još ili d)",
+   "\\1 "
+  ],
+  [
+   "(ne maslabi): (?=ai X im, )",
+   "\\1 "
+  ],
+  [
+   "(žalosna nego ani): (?=ge dj a\\. )",
+   "\\1 "
+  ],
+  [
+   "(da ne učinimo): (?=više ni j)",
+   "\\1 "
+  ],
+  [
+   "(nadala prilika\\. To je): (?=ona opazi)",
+   "\\1 "
+  ],
+  [
+   "(malim prilikama, koje): (?=se nadadu)",
+   "\\1 "
+  ],
+  [
+   "(probola svojom): (?=velikom i)",
+   "\\1 "
+  ],
+  [
+   "(i napokon mi odgovori): (?=mm)",
+   "\\1 "
+  ],
+  [
+   "(sa mnom, kad): (?=vidi sve )",
+   "\\1 "
+  ],
+  [
+   "(što biva u drugim): (?=našim sam)",
+   "\\1 "
+  ],
+  [
+   "(Njih mi je tako milo): (?=i pomolim)",
+   "\\1 "
+  ],
+  [
+   "(borba, koj zaslužnije): (?=sa o\\. = a)",
+   "\\1 "
+  ],
+  [
+   "(radi m nogih rasij): (?=s:? »I u m)",
+   "\\1 "
+  ],
+  [
+   "(si me godinu mnogo): (?=zabavljal)",
+   "\\1 "
+  ],
+  [
+   "(pitam, je li doista): (?=jahta da )",
+   "\\1 "
+  ],
+  [
+   "(stablo, koje nas diže): (?=iznad svi)",
+   "\\1 "
+  ],
+  [
+   "(sve je za me:? zemlja): (?=pripadame)",
+   "\\1 "
+  ],
+  [
+   "(izvodit će napjeve): (?=nebeske\\.\\.)",
+   "\\1 "
+  ],
+  [
+   "(se otrgnemo od zemlje): (?=one\\.)",
+   "\\1 "
+  ],
+  [
+   "(da se ne žaca): (?=od mene\\. )",
+   "\\1 "
+  ],
+  [
+   "(mi Zaručnik): (?=ništa ne )",
+   "\\1 "
+  ],
+  [
+   "(I na nas će doći): (?=red:? o ka)",
+   "\\1 "
+  ],
+  [
+   "(no koja će radost): (?=zato napu)",
+   "\\1 "
+  ],
+  [
+   "(?<!\\bsv)(?<!\\bbl)(?<!\\bst)(?<!\\btj)(?<!\\bgl)(?<!\\bbr)(?<!\\bbož)(?<!\\bgod)(?<!\\bitd)(?<!\\bstr)(?<!\\bnpr)(?<!\\bprebl)(?<!\\bpresv)(?<!\\bred)(?<=[a-zčćžšđ]{2})\\. (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -1173,7 +1649,7 @@
    ""
   ],
   [
-   "(?<=[a-zčćžšđ]) [:'|.;#—»«<>]+ (?=[a-zčćžšđ])",
+   "(?<=[a-zčćžšđ])(?! \\.\\.\\. ) [:'|.;#»«<>]+ (?=[a-zčćžšđ])",
    " "
   ],
   [
@@ -8119,6 +8595,2678 @@
   [
    "(?<![\\w-])namal(?![\\w-])",
    "nama!"
+  ],
+  [
+   "(?<!\\w)nego da se zapali\\?“",
+   "nego da se zapali?«"
+  ],
+  [
+   "(?<!\\w)Stoga hoću da počnem pjevali(?!\\w)",
+   "Stoga hoću da počnem pjevati"
+  ],
+  [
+   "(?<!\\w)moja majko, pjevali(?!\\w)",
+   "moja majko, pjevati"
+  ],
+  [
+   "(?<!\\w)kad ono ne zna nego tepali(?!\\w)",
+   "kad ono ne zna nego tepati"
+  ],
+  [
+   "(?<!\\w)imala sreću pripadali(?!\\w)",
+   "imala sreću pripadati"
+  ],
+  [
+   "(?<!\\w)opazih pokrali(?!\\w)",
+   "opazih pokraj"
+  ],
+  [
+   "(?<!\\w)volim ostali(?!\\w)",
+   "volim ostati"
+  ],
+  [
+   "(?<!\\w)pozivu našega Gospodina, učinili(?!\\w)",
+   "pozivu našega Gospodina, učiniti"
+  ],
+  [
+   "(?<!\\w)počeše iznova trčali(?!\\w)",
+   "počeše iznova trčati"
+  ],
+  [
+   "(?<!\\w)cvijetovi počinju nicali(?!\\w)",
+   "cvijetovi počinju nicati"
+  ],
+  [
+   "(?<!\\w)blagoslovljenom Karmelu, dobili(?!\\w)",
+   "blagoslovljenom Karmelu, dobiti"
+  ],
+  [
+   "(?<!\\w)Htjela sam ga utsešiti, olakšali mu(?!\\w)",
+   "Htjela sam ga utješiti, olakšati mu"
+  ],
+  [
+   "(?<!\\w)i ja htjedoh potrčali i dali ga(?!\\w)",
+   "i ja htjedoh potrčati i dati ga"
+  ],
+  [
+   "(?<!\\w)Ona se pričini kao da će počeli(?!\\w)",
+   "Ona se pričini kao da će početi"
+  ],
+  [
+   "(?<!\\w)U taj me čas zahvali(?!\\w)",
+   "U taj me čas zahvati"
+  ],
+  [
+   "(?<!\\w)moram vršiti Velikih djela, nego se Više(?!\\w)",
+   "moram vršiti velikih djela, nego se više"
+  ],
+  [
+   "(?<!\\w)privikla da me uvijek čuje ovako uzdisali(?!\\w)",
+   "privikla da me uvijek čuje ovako uzdisati"
+  ],
+  [
+   "(?<!\\w)pokriti me svojim zaslugama i posvetili(?!\\w)",
+   "pokriti me svojim zaslugama i posvetiti"
+  ],
+  [
+   "(?<!\\w)može li se igdje drugdje osjetili(?!\\w)",
+   "može li se igdje drugdje osjetiti"
+  ],
+  [
+   "(?<!\\w)to je bilo 1oliko lakše bavili se(?!\\w)",
+   "to je bilo toliko lakše baviti se"
+  ],
+  [
+   "(?<!\\w)bilo vanredno teško učili(?!\\w)",
+   "bilo vanredno teško učiti"
+  ],
+  [
+   "(?<!\\w)želja ispunili časovite(?!\\w)",
+   "želja ispuniti časovite"
+  ],
+  [
+   "(?<!\\w)pomaže joj snosili(?!\\w)",
+   "pomaže joj snositi"
+  ],
+  [
+   "(?<!\\w)nije bilo više vidjeli(?!\\w)",
+   "nije bilo više vidjeti"
+  ],
+  [
+   "(?<!\\w)pa je onda prosipali(?!\\w)",
+   "pa je onda prosipati"
+  ],
+  [
+   "(?<!\\w)Ovako se udostojao pokazali(?!\\w)",
+   "Ovako se udostojao pokazati"
+  ],
+  [
+   "(?<!\\w)nisam se usudila ništa kazali(?!\\w)",
+   "nisam se usudila ništa kazati"
+  ],
+  [
+   "(?<!\\w)bilo određeno živjeli(?!\\w)",
+   "bilo određeno živjeti"
+  ],
+  [
+   "(?<!\\w)ne znajući kazali(?!\\w)",
+   "ne znajući kazati"
+  ],
+  [
+   "(?<!\\w)Stanem govorili(?!\\w)",
+   "Stanem govoriti"
+  ],
+  [
+   "(?<!\\w)i tako postali živi(?!\\w)",
+   "i tako postati živi"
+  ],
+  [
+   "(?<!\\w)sigurno pogađali(?!\\w)",
+   "sigurno pogađati"
+  ],
+  [
+   "(?<!\\w)usudih se još jednom zamolili(?!\\w)",
+   "usudih se još jednom zamoliti"
+  ],
+  [
+   "(?<!\\w)na zemlju, rinuti nožicom, prerezati, ostavili(?!\\w)",
+   "na zemlju, rinuti nožicom, prerezati, ostaviti"
+  ],
+  [
+   "(?<!\\w)koliko je bilo moguće sakrili(?!\\w)",
+   "koliko je bilo moguće sakriti"
+  ],
+  [
+   "(?<!\\w)trebalo se još boriti i trpjeli(?!\\w)",
+   "trebalo se još boriti i trpjeti"
+  ],
+  [
+   "(?<!\\w)na dan Božića, stupili(?!\\w)",
+   "na dan Božića, stupiti"
+  ],
+  [
+   "(?<!\\w)da je spreman i čudesa tvorili(?!\\w)",
+   "da je spreman i čudesa tvoriti"
+  ],
+  [
+   "(?<!\\w)Došla sam spasavalii duše(?!\\w)",
+   "Došla sam spasavati duše"
+  ],
+  [
+   "(?<!\\w)a osobito molili(?!\\w)",
+   "a osobito moliti"
+  ],
+  [
+   "(?<!\\w)nije bilo teško vjerovali(?!\\w)",
+   "nije bilo teško vjerovati"
+  ],
+  [
+   "(?<!\\w)dala već unaprijed okusili(?!\\w)",
+   "dala već unaprijed okusiti"
+  ],
+  [
+   "(?<!\\w)naš dragi otac počeli da(?!\\w)",
+   "naš dragi otac početi da"
+  ],
+  [
+   "(?<!\\w)u svima svojim djelima svidjeli(?!\\w)",
+   "u svima svojim djelima svidjeti"
+  ],
+  [
+   "(?<!\\w)usudih se uvečer približili(?!\\w)",
+   "usudih se uvečer približiti"
+  ],
+  [
+   "(?<!\\w)udostojao se opet mi pokazali(?!\\w)",
+   "udostojao se opet mi pokazati"
+  ],
+  [
+   "(?<!\\w)Nikad ga nisam čula govorili(?!\\w)",
+   "Nikad ga nisam čula govoriti"
+  ],
+  [
+   "(?<!\\w)baš kada htjedoh slatko usnuli(?!\\w)",
+   "baš kada htjedoh slatko usnuti"
+  ],
+  [
+   "(?<!\\w)A od djetinjstva slušam govorili(?!\\w)",
+   "A od djetinjstva slušam govoriti"
+  ],
+  [
+   "(?<!\\w)da nastojim vršili(?!\\w)",
+   "da nastojim vršiti"
+  ],
+  [
+   "(?<!\\w)da sam pripravna prolili(?!\\w)",
+   "da sam pripravna proliti"
+  ],
+  [
+   "(?<!\\w)časna majko, zacijelo mislili(?!\\w)",
+   "časna majko, zacijelo misliti"
+  ],
+  [
+   "(?<!\\w)htjedoh već unaprijed stanovali(?!\\w)",
+   "htjedoh već unaprijed stanovati"
+  ],
+  [
+   "(?<!\\w)Kako je slatko upirali(?!\\w)",
+   "Kako je slatko upirati"
+  ],
+  [
+   "(?<!\\w)Odmah stanem spremali(?!\\w)",
+   "Odmah stanem spremati"
+  ],
+  [
+   "(?<!\\w)nije dosta ljubili, to“treba(?!\\w)",
+   "nije dosta ljubiti, to treba"
+  ],
+  [
+   "(?<!\\w)nije tako slatko, kao darovali(?!\\w)",
+   "nije tako slatko, kao darovati"
+  ],
+  [
+   "(?<!\\w)nije teško dali, ai ako(?!\\w)",
+   "nije teško dati, ali ako"
+  ],
+  [
+   "(?<!\\w)već mu kušaju uzeli(?!\\w)",
+   "već mu kušaju uzeti"
+  ],
+  [
+   "(?<!\\w)da je uvijek spreman učinili(?!\\w)",
+   "da je uvijek spreman učiniti"
+  ],
+  [
+   "(?<!\\w)da ga 1e rete; ipak se pod izgovorom, te ću morali(?!\\w)",
+   "da ga terete; ipak se pod izgovorom, te ću morati"
+  ],
+  [
+   "(?<!\\w)kako je moje pravo predali(?!\\w)",
+   "kako je moje pravo predati"
+  ],
+  [
+   "(?<!\\w)da mu dopustim uzeli(?!\\w)",
+   "da mu dopustim uzeti"
+  ],
+  [
+   "(?<!\\w)poslužiti se sa mnom i davali(?!\\w)",
+   "poslužiti se sa mnom i davati"
+  ],
+  [
+   "(?<!\\w)kojim se on udostojava služili(?!\\w)",
+   "kojim se on udostojava služiti"
+  ],
+  [
+   "(?<!\\w)moja je nakana bila razjasnili(?!\\w)",
+   "moja je nakana bila razjasniti"
+  ],
+  [
+   "(?<!\\w)da je lako činili(?!\\w)",
+   "da je lako činiti"
+  ],
+  [
+   "(?<!\\w)moram sasvim sniziti, te nastojali(?!\\w)",
+   "moram sasvim sniziti, te nastojati"
+  ],
+  [
+   "(?<!\\w)prikažem malenom i priopćili(?!\\w)",
+   "prikažem malenom i priopćiti"
+  ],
+  [
+   "(?<!\\w)što sam dan prije rekla, oslabili(?!\\w)",
+   "što sam dan prije rekla, oslabiti"
+  ],
+  [
+   "(?<!\\w)koja ne znadu čitali(?!\\w)",
+   "koja ne znadu čitati"
+  ],
+  [
+   "(?<!\\w)kako se dadu uhvatili(?!\\w)",
+   "kako se dadu uhvatiti"
+  ],
+  [
+   "(?<!\\w)mislila sam vas ovaj put stavili(?!\\w)",
+   "mislila sam vas ovaj put staviti"
+  ],
+  [
+   "(?<!\\w)neisporedivu milost i potpuno shvaćali(?!\\w)",
+   "neisporedivu milost i potpuno shvaćati"
+  ],
+  [
+   "(?<!\\w)ne htjedoh nipošto pokazali(?!\\w)",
+   "ne htjedoh nipošto pokazati"
+  ],
+  [
+   "(?<!\\w)Bilo mi je dopušteno pisali(?!\\w)",
+   "Bilo mi je dopušteno pisati"
+  ],
+  [
+   "(?<!\\w)niti sposobna poučavali(?!\\w)",
+   "niti sposobna poučavati"
+  ],
+  [
+   "(?<!\\w)privuče, znači željeli(?!\\w)",
+   "privuče, znači željeti"
+  ],
+  [
+   "(?<!\\w)baš u molitvi naučili(?!\\w)",
+   "baš u molitvi naučiti"
+  ],
+  [
+   "(?<!\\w)nego šutjeti i plakali(?!\\w)",
+   "nego šutjeti i plakati"
+  ],
+  [
+   "(?<!\\w)ne ustručava se prosili(?!\\w)",
+   "ne ustručava se prositi"
+  ],
+  [
+   "(?<!\\w)u istinu nemoguće iskazali(?!\\w)",
+   "u istinu nemoguće iskazati"
+  ],
+  [
+   "(?<!\\w)čula o njoj govorili(?!\\w)",
+   "čula o njoj govoriti"
+  ],
+  [
+   "(?<!\\w)koje si mi kanio iskazali(?!\\w)",
+   "koje si mi kanio iskazati"
+  ],
+  [
+   "(?<!\\w)htjele bih trčati zemljom, navješćivali(?!\\w)",
+   "htjela bih trčati zemljom, navješćivati"
+  ],
+  [
+   "(?<!\\w)sv\\. Agneze i sv\\. Cecilije stavili(?!\\w)",
+   "sv. Agneze i sv. Cecilije staviti"
+  ],
+  [
+   "(?<!\\w)Meni nije dano izvodili(?!\\w)",
+   "Meni nije dano izvoditi"
+  ],
+  [
+   "(?<!\\w)slavnoj Crkvi, koja će htjeli(?!\\w)",
+   "slavnoj Crkvi, koja će htjeti"
+  ],
+  [
+   "(?<!\\w)neznatnost usuđujem gledali(?!\\w)",
+   "neznatnost usuđujem gledati"
+  ],
+  [
+   "(?<!\\w)mogla, Isuse, pokazali svim(?!\\w)",
+   "mogla, Isuse, pokazati svim"
+  ],
+  [
+   "(?<!\\w)žrtvu ljubavi, znači predali(?!\\w)",
+   "žrtvu ljubavi, znači predati"
+  ],
+  [
+   "(?<!\\w)Nisam vam mogla oikrili(?!\\w)",
+   "Nisam vam mogla otkriti"
+  ],
+  [
+   "(?<!\\w)sile do skrajnosti, a potužili(?!\\w)",
+   "sile do skrajnosti, a potužiti"
+  ],
+  [
+   "(?<!\\w)lukavošću kuša posijali(?!\\w)",
+   "lukavošću kuša posijati"
+  ],
+  [
+   "(?<!\\w)bolničarka došla češće prigledali(?!\\w)",
+   "bolničarka došla češće prigledati"
+  ],
+  [
+   "(?<!\\w)ne žalostili se odveć(?!\\w)",
+   "ne žalostiti se odveć"
+  ],
+  [
+   "(?<!\\w)ne pripisivali sebi(?!\\w)",
+   "ne pripisivati sebi"
+  ],
+  [
+   "(?<!\\w)Ja ne znam štedjeli(?!\\w)",
+   "Ja ne znam štedjeti"
+  ],
+  [
+   "(?<!\\w)i dadem ga procijenili(?!\\w)",
+   "i dadem ga procijeniti"
+  ],
+  [
+   "(?<!\\w)Imala sam navadu često plakali(?!\\w)",
+   "Imala sam navadu često plakati"
+  ],
+  [
+   "(?<!\\w)i poče mi ih sabirali(?!\\w)",
+   "i poče mi ih sabirati"
+  ],
+  [
+   "(?<!\\w)treba je ostavili(?!\\w)",
+   "treba je ostaviti"
+  ],
+  [
+   "(?<!\\w)Volim čekali(?!\\w)",
+   "Volim čekati"
+  ],
+  [
+   "(?<!\\w)Tako je slatko služili(?!\\w)",
+   "Tako je slatko služiti"
+  ],
+  [
+   "(?<!\\w)ne mogući gotovo više govorili(?!\\w)",
+   "ne mogući gotovo više govoriti"
+  ],
+  [
+   "(?<!\\w)muka je započeli dan pun iruda(?!\\w)",
+   "muka je započeti dan pun truda"
+  ],
+  [
+   "(?<!\\w)muka je, davali(?!\\w)",
+   "muka je, davati"
+  ],
+  [
+   "(?<!\\w)imam tek jednu radost: trpjeli(?!\\w)",
+   "imam tek jednu radost: trpjeti"
+  ],
+  [
+   "(?<!\\w)teško je živjeli(?!\\w)",
+   "teško je živjeti"
+  ],
+  [
+   "(?<!\\w)koju je teško razumjeli(?!\\w)",
+   "koju je teško razumjeti"
+  ],
+  [
+   "(?<!\\w)Dragocjenost — malo ga duša zna oikrili(?!\\w)",
+   "Dragocjenost — malo ga duša zna otkriti"
+  ],
+  [
+   "(?<!\\w)korisno znati i naučili(?!\\w)",
+   "korisno znati i naučiti"
+  ],
+  [
+   "(?<!\\w)i protiv volje osjećali(?!\\w)",
+   "i protiv volje osjećati"
+  ],
+  [
+   "(?<!\\w)on odabrao, pristali(?!\\w)",
+   "on odabrao, pristati"
+  ],
+  [
+   "(?<!\\w)On me voli ostavili(?!\\w)",
+   "On me voli ostaviti"
+  ],
+  [
+   "(?<!\\w)samo jednu želju: popeli se na vr hGoreljubavi(?!\\w)",
+   "samo jednu želju: popeti se na vrh Gore ljubavi"
+  ],
+  [
+   "(?<!\\w)Isus ne će te pravde imali(?!\\w)",
+   "Isus ne će te pravde imati"
+  ],
+  [
+   "(?<!\\w)kako je slatko mislili(?!\\w)",
+   "kako je slatko misliti"
+  ],
+  [
+   "(?<!\\w)ona mi pomaže snosili(?!\\w)",
+   "ona mi pomaže snositi"
+  ],
+  [
+   "(?<!\\w)Ja ću za te molili(?!\\w)",
+   "Ja ću za te moliti"
+  ],
+  [
+   "(?<!\\w)ti umiješ njime poslužili(?!\\w)",
+   "ti umiješ njime poslužiti"
+  ],
+  [
+   "(?<!\\w)lijek, koji će te ozdravili(?!\\w)",
+   "lijek, koji će te ozdraviti"
+  ],
+  [
+   "(?<!\\w)ne usuđuje prihvatili(?!\\w)",
+   "ne usuđuje prihvatiti"
+  ],
+  [
+   "(?<!\\w)Tebi je samo izgubili(?!\\w)",
+   "Tebi je samo izgubiti"
+  ],
+  [
+   "(?<!\\w)Vrlo je utješljivo mislili(?!\\w)",
+   "Vrlo je utješljivo misliti"
+  ],
+  [
+   "(?<!\\w)druge njega poznavati i ljubili(?!\\w)",
+   "druge njega poznavati i ljubiti"
+  ],
+  [
+   "(?<!\\w)samo jedno potrebno: radili jedino za Nj i ne činili(?!\\w)",
+   "samo jedno potrebno: raditi jedino za Nj i ne činiti"
+  ],
+  [
+   "(?<!\\w)kao što fi mene ljubiš(?!\\w)",
+   "kao što ti mene ljubiš"
+  ],
+  [
+   "(?<!\\w)ljubio mehe(?!\\w)",
+   "ljubio mene"
+  ],
+  [
+   "(?<!\\w)Ovo ja fo lakše(?!\\w)",
+   "Ovo ja to lakše"
+  ],
+  [
+   "(?<!\\w)to fi se više(?!\\w)",
+   "to ti se više"
+  ],
+  [
+   "(?<!\\w)koliko me je fo umaralo(?!\\w)",
+   "koliko me je to umaralo"
+  ],
+  [
+   "(?<!\\w)majka fo dopušta(?!\\w)",
+   "majka to dopušta"
+  ],
+  [
+   "(?<!\\w)kao da sve fo nije još dosta(?!\\w)",
+   "kao da sve to nije još dosta"
+  ],
+  [
+   "(?<!\\w)Ovo mi se fo dublje(?!\\w)",
+   "Ovo mi se to dublje"
+  ],
+  [
+   "(?<!\\w)progonstvo, fi si htio(?!\\w)",
+   "progonstvo, ti si htio"
+  ],
+  [
+   "(?<!\\w)Na fo reče(?!\\w)",
+   "Na to reče"
+  ],
+  [
+   "(?<!\\w)fo je stoga(?!\\w)",
+   "to je stoga"
+  ],
+  [
+   "(?<!\\w)da je fo jedini(?!\\w)",
+   "da je to jedini"
+  ],
+  [
+   "(?<!\\w)fo ondje mora stanovati(?!\\w)",
+   "to ondje mora stanovati"
+  ],
+  [
+   "(?<!\\w)svidjelo da fi dade(?!\\w)",
+   "svidjelo da ti dade"
+  ],
+  [
+   "(?<!\\w)ove riječi »Kad se Isus uspeona goru pozva ksebione, koje htjede«",
+   "ove riječi »Kad se Isus uspe na goru pozva k sebi one, koje htjede«"
+  ],
+  [
+   "(?<!\\w)osob\\- < noga prava(?!\\w)",
+   "osobnoga prava"
+  ],
+  [
+   "(?<!\\w)Pavao:: »5 milovat ću se, komu šsesmilujemi iskazatću(?!\\w)",
+   "Pavao: »Smilovat ću se, komu se smilujem i iskazat ću"
+  ],
+  [
+   "(?<!\\w)trči, većdo Boga, koji iskazuje milosrđ€e«",
+   "trči, već do Boga, koji iskazuje milosrđe«"
+  ],
+  [
+   "(?<!\\w)ružin sjaj m ljiljanova(?!\\w)",
+   "ružin sjaj i ljiljanova"
+  ],
+  [
+   "(?<!\\w)njegovoj milostižkao i(?!\\w)",
+   "njegovoj milosti kao i"
+  ],
+  [
+   "(?<!\\w)moj,ništa mine će(?!\\w)",
+   "moj, ništa mi ne će"
+  ],
+  [
+   "(?<!\\w)sa mnom, Gospodinel«",
+   "sa mnom, Gospodine!«"
+  ],
+  [
+   "(?<!\\w)jer Je uz vas(?!\\w)",
+   "jer je uz vas"
+  ],
+  [
+   "(?<!\\w)djetinjstvo,\\.i s vama(?!\\w)",
+   "djetinjstvo, i s vama"
+  ],
+  [
+   "(?<!\\w)Dobri mi je bog iskazao(?!\\w)",
+   "Dobri mi je Bog iskazao"
+  ],
+  [
+   "(?<!\\w)cio moj živo! okružuje(?!\\w)",
+   "cio moj život okružuje"
+  ],
+  [
+   "(?<!\\w)moje male srce(?!\\w)",
+   "moje malo srce"
+  ],
+  [
+   "(?<!\\w)Terezija ioi odgovori(?!\\w)",
+   "Terezija joj odgovori"
+  ],
+  [
+   "(?<!\\w)jer ijedragiBogsvemogu ći«",
+   "jer je dragi Bog svemogući«"
+  ],
+  [
+   "(?<!\\w)svemoguć\\?« — »T o: znači(?!\\w)",
+   "svemoguć?« — »To znači"
+  ],
+  [
+   "(?<!\\w)pade Terezijij(?!\\w)",
+   "pade Tereziji"
+  ],
+  [
+   "»Pustiteme,jadna Lujza;eto vidite(?!\\w)",
+   "»Pustite me, jadna Lujza; eto vidite"
+  ],
+  [
+   "(?<!\\w)nego dal se izgovaram(?!\\w)",
+   "nego da se izgovaram"
+  ],
+  [
+   "»TIreba li reći(?!\\w)",
+   "»Treba li reći"
+  ],
+  [
+   "(?<!\\w)To doba ide cd vremena(?!\\w)",
+   "To doba ide od vremena"
+  ],
+  [
+   "(?<!\\w)s kojega se otvorao vidik u daljinu; s pro\\? čelja(?!\\w)",
+   "s kojega se otvarao vidik u daljinu; s pročelja"
+  ],
+  [
+   "(?<!\\w)Kad bin htjela(?!\\w)",
+   "Kad bih htjela"
+  ],
+  [
+   "(?<!\\w)prihvatila bih še ja(?!\\w)",
+   "prihvatila bih se ja"
+  ],
+  [
+   "(?<!\\w)Moj dragi sla nije bio tako za\\+ dovoljan(?!\\w)",
+   "Moj dragi tata nije bio tako zadovoljan"
+  ],
+  [
+   "(?<!\\w)blistahu se već\\+ u(?!\\w)",
+   "blistahu se već u"
+  ],
+  [
+   "(?<!\\w)iz nenadila bi(?!\\w)",
+   "iznenadila bi"
+  ],
+  [
+   "(?<!\\w)tata, mojeimejezapisanonanebulk«",
+   "tata, moje ime je zapisano na nebu!«"
+  ],
+  [
+   "(?<!\\w)kuda! koračam(?!\\w)",
+   "kuda koračam"
+  ],
+  [
+   "(?<!\\w)ja viknem drhćućim(?!\\w)",
+   "ja viknem dršćućim"
+  ],
+  [
+   "(?<!\\w)Vi sad znate dA, dragi(?!\\w)",
+   "Vi sad znate da, dragi"
+  ],
+  [
+   "(?<!\\w)svoje velike kušnje\\.t3 Kako(?!\\w)",
+   "svoje velike kušnje. Kako"
+  ],
+  [
+   "(?<!\\w)kad bi h ovako(?!\\w)",
+   "kad bih ovako"
+  ],
+  [
+   "(?<!\\w)Skočila bih iati na koljena b pripovijedala(?!\\w)",
+   "Skočila bih tati na koljena i pripovijedala"
+  ],
+  [
+   "(?<!\\w)nježnostima, h malom je cvie jetu(?!\\w)",
+   "nježnostima, i malom je cvijetu"
+  ],
+  [
+   "(?<!\\w)no on mI nije(?!\\w)",
+   "no on mi nije"
+  ],
+  [
+   "(?<!\\w)večeri VracaJući se 1z opatije(?!\\w)",
+   "večeri vraćajući se iz opatije"
+  ],
+  [
+   "(?<!\\w)apokon dođe(?!\\w)",
+   "Napokon dođe"
+  ],
+  [
+   "(?<!\\w)moja ma jčica(?!\\w)",
+   "moja majčica"
+  ],
+  [
+   "(?<!\\w)jedne večeTi sasvim(?!\\w)",
+   "jedne večeri sasvim"
+  ],
+  [
+   "(?<!\\w)nije ni naj=\\+ manje sumnjala(?!\\w)",
+   "nije ni najmanje sumnjala"
+  ],
+  [
+   "(?<!\\w)da malo pretijeravam(?!\\w)",
+   "da malo pretjeravam"
+  ],
+  [
+   "(?<!\\w)ne asfećah(?!\\w)",
+   "ne osjećah"
+  ],
+  [
+   "(?<!\\w)donosila tisuću darova5 Ne bih(?!\\w)",
+   "donosila tisuću darova. Ne bih"
+  ],
+  [
+   "(?<!\\w)mala moja Terezija!«_ Kad(?!\\w)",
+   "mala moja Terezija!« Kad"
+  ],
+  [
+   "(?<!\\w)qa je držao(?!\\w)",
+   "ga je držao"
+  ],
+  [
+   "(?<!\\w)zatvorile čitave sale(?!\\w)",
+   "zatvorile čitave sate"
+  ],
+  [
+   "(?<!\\w)bezazlen duh«\\+ Lako(?!\\w)",
+   "bezazlen duh«. Lako"
+  ],
+  [
+   "(?<!\\w)u opaliji(?!\\w)",
+   "u opatiji"
+  ],
+  [
+   "(?<!\\w)ukratko, razmišljavaml«",
+   "ukratko, razmišljavam!«"
+  ],
+  [
+   "(?<!\\w)danima moga života!l U mojoj(?!\\w)",
+   "danima moga života! U mojoj"
+  ],
+  [
+   "(?<!\\w)svoj mali c vijet(?!\\w)",
+   "svoj mali cvijet"
+  ],
+  [
+   "(?<!\\w)lijepu večer; 1€r i iza(?!\\w)",
+   "lijepu večer; jer i iza"
+  ],
+  [
+   "(?<!\\w)izlazile samć od(?!\\w)",
+   "izlazile same od"
+  ],
+  [
+   "(?<!\\w)Ove hi riječi(?!\\w)",
+   "Ove bi riječi"
+  ],
+  [
+   "(?<!\\w)lako pamlila smisao(?!\\w)",
+   "lako pamtila smisao"
+  ],
+  [
+   "(?<!\\w)bio mi je 1ruđ uspješan(?!\\w)",
+   "bio mi je trud uspješan"
+  ],
+  [
+   "(?<!\\w)na va ravom svijetlu(?!\\w)",
+   "na varavom svijetlu"
+  ],
+  [
+   "(?<!\\w)ljubavi, dasadajanjega ljubim(?!\\w)",
+   "ljubavi, da sada ja njega ljubim"
+  ],
+  [
+   "(?<!\\w)tako lako zaći sitrampulice! Dez sumnje(?!\\w)",
+   "tako lako zaći stramputice! Bez sumnje"
+  ],
+  [
+   "(?<!\\w)niti mogu:: golemoga(?!\\w)",
+   "niti mogu golemoga"
+  ],
+  [
+   "(?<!\\w)zaveo dušu moj u«",
+   "zaveo dušu moju«"
+  ],
+  [
+   "(?<!\\w)Mudrost: »2Živol tekao brod(?!\\w)",
+   "Mudrost: »Život je kao brod"
+  ],
+  [
+   "(?<!\\w)ne ostavlja iza sebe nitraga,kudajehitro prošao«“",
+   "ne ostavlja iza sebe ni traga, kuda je hitro prošao«"
+  ],
+  [
+   "(?<!\\w)Boqg dao(?!\\w)",
+   "Bog dao"
+  ],
+  [
+   "(?<!\\w)tako promi, jenila(?!\\w)",
+   "tako promijenila"
+  ],
+  [
+   "(?<!\\w)Gospodine svunoć(?!\\w)",
+   "Gospodine, svu noć"
+  ],
+  [
+   "(?<!\\w)učenicima, uzesammrežuibaci je(?!\\w)",
+   "učenicima, uze sam mrežu i baci je"
+  ],
+  [
+   "(?<!\\w)umirućega Isusa: »2žeđam!«",
+   "umirućega Isusa: »Žeđam!«"
+  ],
+  [
+   "(?<!\\w)strahovitih umorsiava(?!\\w)",
+   "strahovitih umorstava"
+  ],
+  [
+   "(?<!\\w)bojati, va će ga Stići(?!\\w)",
+   "bojati, da će ga stići"
+  ],
+  [
+   "(?<!\\w)samo taštinaižalosi duha(?!\\w)",
+   "samo taština i žalost duha"
+  ],
+  [
+   "(?<!\\w)vidio, daje zamec došlo(?!\\w)",
+   "vidio, da je za me došlo"
+  ],
+  [
+   "(?<!\\w)O svršetku vidiljivogasvijetaiotajnama budućega(?!\\w)",
+   "O svršetku vidljivoga svijeta i o tajnama budućega"
+  ],
+  [
+   "(?<!\\w)u izobilju Ionda postadoh(?!\\w)",
+   "u izobilju I onda postadoh"
+  ],
+  [
+   "(?<!\\w)četrnaest i p6 godina(?!\\w)",
+   "četrnaest i po godina"
+  ],
+  [
+   "(?<!\\w)pet godina i p6\\. Odonda(?!\\w)",
+   "pet godina i po. Odonda"
+  ],
+  [
+   "(?<!\\w)od nje iznenadila\\. < »Ahl« povikah(?!\\w)",
+   "od nje iznenadila. »Ah!« povikah"
+  ],
+  [
+   "(?<!\\w)po maici, g, Gućrinom(?!\\w)",
+   "po majci, g. Guérinom"
+  ],
+  [
+   "(?<!\\w)pripovisjedala bih(?!\\w)",
+   "pripovijedala bih"
+  ],
+  [
+   "(?<!\\w)tisuću miljušnih pitanja(?!\\w)",
+   "tisuću milušnih pitanja"
+  ],
+  [
+   "(?<!\\w)nije imala X pouke(?!\\w)",
+   "nije imala pouke"
+  ],
+  [
+   "(?<!\\w)kako se SITrOmašni mališ(?!\\w)",
+   "kako se siromašni mališ"
+  ],
+  [
+   "(?<!\\w)gosp\\. R€vćrony(?!\\w)",
+   "gosp. Révérony"
+  ],
+  [
+   "(?<!\\w)preč\\. R\\&€vćronya(?!\\w)",
+   "preč. Révéronya"
+  ],
+  [
+   "(?<!\\w)Preč je Re€vćrony(?!\\w)",
+   "Preč. je Révérony"
+  ],
+  [
+   "(?<!\\w)gosp\\. Rćvćrony(?!\\w)",
+   "gosp. Révérony"
+  ],
+  [
+   "(?<!\\w)Gosp\\. Rćvćrony(?!\\w)",
+   "Gosp. Révérony"
+  ],
+  [
+   "(?<!\\w)ne bih li ja promije\\-' nila(?!\\w)",
+   "ne bih li ja promijenila"
+  ],
+  [
+   "(?<!\\w)od bDijeloga mramora(?!\\w)",
+   "od bijeloga mramora"
+  ],
+  [
+   "(?<!\\w)pod prečistim srcem\\. V1\\- djela(?!\\w)",
+   "pod prečistim srcem. Vidjela"
+  ],
+  [
+   "(?<!\\w)Otac, sav upla šen(?!\\w)",
+   "Otac, sav uplašen"
+  ],
+  [
+   "(?<!\\w)njezinu srcu«y a u srcu(?!\\w)",
+   "njezinu srcu« a u srcu"
+  ],
+  [
+   "(?<!\\w)pomogao mi je Pog(?!\\w)",
+   "pomogao mi je Bog"
+  ],
+  [
+   "(?<!\\w)moje dijete«y reče(?!\\w)",
+   "moje dijete« reče"
+  ],
+  [
+   "(?<!\\w)vidjeli Leona(?!\\w)",
+   "vidjeti Leona"
+  ],
+  [
+   "(?<!\\w)predstavio ga Lecnu(?!\\w)",
+   "predstavio ga Leonu"
+  ],
+  [
+   "(?<!\\w)imao bili kruna(?!\\w)",
+   "imao biti kruna"
+  ],
+  [
+   "(?<!\\w)od te ostavljene loplice(?!\\w)",
+   "od te ostavljene loptice"
+  ],
+  [
+   "(?<!\\w)žalost siromašne loplice(?!\\w)",
+   "žalost siromašne loptice"
+  ],
+  [
+   "(?<!\\w)Isus svoje loplice(?!\\w)",
+   "Isus svoje loptice"
+  ],
+  [
+   "(?<!\\w)baca amo, itamo(?!\\w)",
+   "baca amo, i tamo"
+  ],
+  [
+   "(?<!\\w)onim, što je oikrilo(?!\\w)",
+   "onim, što je otkrilo"
+  ],
+  [
+   "(?<!\\w)su mu se dizali qusti(?!\\w)",
+   "su mu se dizali gusti"
+  ],
+  [
+   "(?<!\\w)odjeljenja msqr\\. Legoux(?!\\w)",
+   "odjeljenja msgr. Legoux"
+  ],
+  [
+   "(?<!\\w)povlasticom\\. LU Rimu(?!\\w)",
+   "povlasticom. U Rimu"
+  ],
+  [
+   "(?<!\\w)da dođem por sljednja(?!\\w)",
+   "da dođem posljednja"
+  ],
+  [
+   "(?<!\\w)ljubeznošću,_ kanda(?!\\w)",
+   "ljubeznošću, kanda"
+  ],
+  [
+   "(?<!\\w)Približavao se BDožić(?!\\w)",
+   "Približavao se Božić"
+  ],
+  [
+   "(?<!\\w)u četiri i po poslije podne u vrt pijeti(?!\\w)",
+   "u četiri i po poslije podne u vrt plijeti"
+  ],
+  [
+   "(?<!\\w)naprotiv Vrijeme nam(?!\\w)",
+   "naprotiv vrijeme nam"
+  ],
+  [
+   "(?<!\\w)naš oiklon(?!\\w)",
+   "naš otklon"
+  ],
+  [
+   "(?<!\\w)Oiklonili smo(?!\\w)",
+   "Otklonili smo"
+  ],
+  [
+   "(?<!\\w)na hodo čašću prvo(?!\\w)",
+   "na hodočašću prvo"
+  ],
+  [
+   "(?<!\\w)što je malo larizejal«_ Moj(?!\\w)",
+   "što je malo farizeja!« Moj"
+  ],
+  [
+   "(?<!\\w)reče: »Oospod(?!\\w)",
+   "reče: »Gospod"
+  ],
+  [
+   "(?<!\\w)od Alencon\\-a:; ja(?!\\w)",
+   "od Alencon-a; ja"
+  ],
+  [
+   "(?<!\\w)da se iako ide u nebo(?!\\w)",
+   "da se tako ide u nebo"
+  ],
+  [
+   "(?<!\\w)nešto trpim!«_ \\[onda sam(?!\\w)",
+   "nešto trpim!« I onda sam"
+  ],
+  [
+   "(?<!\\w)našemiu dvorištu(?!\\w)",
+   "našemu dvorištu"
+  ],
+  [
+   "(?<!\\w)kako šu muke(?!\\w)",
+   "kako su muke"
+  ],
+  [
+   "(?<!\\w)riječima: »ITplIn mnogo(?!\\w)",
+   "riječima: »Trpim mnogo"
+  ],
+  [
+   "(?<!\\w)sprovedosmo u irpljenjul«s(?!\\w)",
+   "sprovedosmo u trpljenju!«"
+  ],
+  [
+   "(?<!\\w)perjem i\\. alenconskim(?!\\w)",
+   "perjem i alenconskim"
+  ],
+  [
+   "(?<!\\w)Veliki plavi uvoici(?!\\w)",
+   "Veliki plavi uvojci"
+  ],
+  [
+   "(?<!\\w)liječnici nspavljuju(?!\\w)",
+   "liječnici uspavljuju"
+  ],
+  [
+   "(?<!\\w)da nisam toga nI opazila(?!\\w)",
+   "da nisam toga ni opazila"
+  ],
+  [
+   "(?<!\\w)pa me iako zavede(?!\\w)",
+   "pa me tako zavede"
+  ],
+  [
+   "(?<!\\w)sve kažem inašoj majci(?!\\w)",
+   "sve kažem i našoj majci"
+  ],
+  [
+   "(?<!\\w)mene kor melski život(?!\\w)",
+   "mene karmelski život"
+  ],
+  [
+   "(?<!\\w)Zaručniče, dai da(?!\\w)",
+   "Zaručniče, daj da"
+  ],
+  [
+   "(?<!\\w)bdijete\\.: e“",
+   "bdijete.«"
+  ],
+  [
+   "(?<!\\w)odveć bolestanri a da(?!\\w)",
+   "odveć bolestan a da"
+  ],
+  [
+   "(?<!\\w)potpuno zasirla suzama(?!\\w)",
+   "potpuno zastrla suzama"
+  ],
+  [
+   "(?<!\\w)uostalom rijetkokad su(?!\\w)",
+   "uostalom rijetko kad su"
+  ],
+  [
+   "(?<!\\w)pomisao:: »Dobijem(?!\\w)",
+   "pomisao: »Dobijem"
+  ],
+  [
+   "(?<!\\w)beskorisno mučio,uvidje daje sve(?!\\w)",
+   "beskorisno mučio, uvidje da je sve"
+  ],
+  [
+   "(?<!\\w)Đile su to djelinjaste(?!\\w)",
+   "Bile su to djetinjaste"
+  ],
+  [
+   "(?<!\\w)ivančica, \\$ve cvijeće(?!\\w)",
+   "ivančica, sve cvijeće"
+  ],
+  [
+   "(?<!\\w)kako dragi Dog(?!\\w)",
+   "kako dragi Bog"
+  ],
+  [
+   "»Bilo mi je deset godina«, pripoviječala(?!\\w)",
+   "»Bilo mi je deset godina«, pripovijedala"
+  ],
+  [
+   "(?<!\\w)zavidiela sam(?!\\w)",
+   "zavidjela sam"
+  ],
+  [
+   "(?<!\\w)da učiš risanie(?!\\w)",
+   "da učiš risanje"
+  ],
+  [
+   "(?<!\\w)ja sam šutiela(?!\\w)",
+   "ja sam šutjela"
+  ],
+  [
+   "(?<!\\w)i4rpjela znajući(?!\\w)",
+   "trpjela znajući"
+  ],
+  [
+   "(?<!\\w)da se dabri Bog(?!\\w)",
+   "da se dobri Bog"
+  ],
+  [
+   "(?<!\\w)treba, oizaista, srce(?!\\w)",
+   "treba, o zaista, srce"
+  ],
+  [
+   "(?<!\\w)a tako_je i bilo(?!\\w)",
+   "a tako je i bilo"
+  ],
+  [
+   "(?<!\\w)Jer je sada savmoj posao(?!\\w)",
+   "jer je sada sav moj posao"
+  ],
+  [
+   "(?<!\\w)može to naikrilitić Tad(?!\\w)",
+   "može to natkriliti! Tad"
+  ],
+  [
+   "(?<!\\w)engleski vri, a(?!\\w)",
+   "engleski vrt, a"
+  ],
+  [
+   "(?<!\\w)i zna dušu moju u sebe pretvara!\\.",
+   "i zna dušu moju u sebe pretvara!"
+  ],
+  [
+   "(?<!\\w)LU toj mi nemoći(?!\\w)",
+   "U toj mi nemoći"
+  ],
+  [
+   "(?<!\\w)skrivenih i tajinstvenih značena(?!\\w)",
+   "skrivenih i tajinstvenih značenja"
+  ],
+  [
+   "(?<!\\w)kraljevstvo Božje unama\" Isus(?!\\w)",
+   "kraljevstvo Božje u nama. Isus"
+  ],
+  [
+   "(?<!\\w)To biva u VrIijeme(?!\\w)",
+   "To biva u vrijeme"
+  ],
+  [
+   "(?<!\\w)da je Gospod dobari njegovo(?!\\w)",
+   "da je Gospod dobar i njegovo"
+  ],
+  [
+   "(?<!\\w)ne pjevam S psalmistom(?!\\w)",
+   "ne pjevam s psalmistom"
+  ],
+  [
+   "(?<!\\w)sve duše mogu Diti jednake(?!\\w)",
+   "sve duše mogu biti jednake"
+  ],
+  [
+   "(?<!\\w)svoje n neizmjerno(?!\\w)",
+   "svoje neizmjerno"
+  ],
+  [
+   "(?<!\\w)Ne treba li ihitvoja(?!\\w)",
+   "Ne treba li ih i tvoja"
+  ],
+  [
+   "(?<!\\w)i da mi nebi ulio želja, koje sam oćutijela(?!\\w)",
+   "i da mi ne bi ulio želja, koje sam oćutjela"
+  ],
+  [
+   "(?<!\\w)bijelog cvijeta\\?«\\.\\.",
+   "bijelog cvijeta?«..."
+  ],
+  [
+   "(?<!\\w)cvjetnoga ka leža(?!\\w)",
+   "cvjetnoga kaleža"
+  ],
+  [
+   "»Reci pravedniku,daje sve dobre“",
+   "»Reci pravedniku, da je sve dobro«"
+  ],
+  [
+   "(?<!\\w)hoće sa sasv im malenima(?!\\w)",
+   "hoće sa sasvim malenima"
+  ],
+  [
+   "(?<!\\w)dođe k meni«s Približim(?!\\w)",
+   "dođe k meni«. Približim"
+  ],
+  [
+   "(?<!\\w)ostanem malena r da to(?!\\w)",
+   "ostanem malena i da to"
+  ],
+  [
+   "(?<!\\w)stube savršenstva\\.\\.\\. tvoje su vuke, o(?!\\w)",
+   "stube savršenstva... tvoje su ruke, o"
+  ],
+  [
+   "(?<!\\w)naviješćivah čudesa Tvoja(?!\\w)",
+   "naviješćivah čudesa tvoja"
+  ],
+  [
+   "(?<!\\w)da ću Pustiti vašu(?!\\w)",
+   "da ću pustiti vašu"
+  ],
+  [
+   "(?<!\\w)kad ste mi jednoga aana(?!\\w)",
+   "kad ste mi jednoga dana"
+  ],
+  [
+   "»Mlad s am i(?!\\w)",
+   "»Mlad sam i"
+  ],
+  [
+   "»M vedriji sam od staraca, JET sam(?!\\w)",
+   "»Mudriji sam od staraca, jer sam"
+  ],
+  [
+   "(?<!\\w)dao mi Iskustvo mnogih(?!\\w)",
+   "dao mi iskustvo mnogih"
+  ],
+  [
+   "(?<!\\w)kako hi se mislilo(?!\\w)",
+   "kako bi se mislilo"
+  ],
+  [
+   "(?<!\\w)na nebo svu usrećIvala(?!\\w)",
+   "na nebo svu usrećivala"
+  ],
+  [
+   "(?<!\\w)Jao,a tmine(?!\\w)",
+   "Jao, a tmine"
+  ],
+  [
+   "(?<!\\w)ono je pIIpravno jesti(?!\\w)",
+   "ono je pripravno jesti"
+  ],
+  [
+   "(?<!\\w)Raduj se smrli(?!\\w)",
+   "Raduj se smrti"
+  ],
+  [
+   "(?<!\\w)noć ništavila««\\.\\.",
+   "noć ništavila«..."
+  ],
+  [
+   "(?<!\\w)dignut! A_ipak(?!\\w)",
+   "dignut! A ipak"
+  ],
+  [
+   "(?<!\\w)ono, što h oću da(?!\\w)",
+   "ono, što hoću da"
+  ],
+  [
+   "(?<!\\w)borbe: »G o\\. spodje stijena(?!\\w)",
+   "borbe: »Gospod je stijena"
+  ],
+  [
+   "(?<!\\w)sestre, aova mi(?!\\w)",
+   "sestre, a ova mi"
+  ],
+  [
+   "(?<!\\w)i lako mI pokazao(?!\\w)",
+   "i tako mi pokazao"
+  ],
+  [
+   "(?<!\\w)govore Gospode, GQospode,",
+   "govore Gospode, Gospode,"
+  ],
+  [
+   "(?<!\\w)novu zap ovijed(?!\\w)",
+   "novu zapovijed"
+  ],
+  [
+   "(?<!\\w)ljubio \\.\\. 5 i ja stadoh istra životi(?!\\w)",
+   "ljubio... i ja stadoh istraživati"
+  ],
+  [
+   "(?<!\\w)nova zapov ijed čitam(?!\\w)",
+   "nova zapovijed: čitam"
+  ],
+  [
+   "(?<!\\w)molite se zaone, koji vas progone«\\.\"“",
+   "molite se za one, koji vas progone«."
+  ],
+  [
+   "(?<!\\w)Jeri grješnici ljube one koji ljub enjih«25 A(?!\\w)",
+   "Jer i grješnici ljube one koji ljube njih«. A"
+  ],
+  [
+   "(?<!\\w)daje mu o d milosti(?!\\w)",
+   "daje mu od milosti"
+  ],
+  [
+   "(?<!\\w)da uzajmi od teb e«\\.%",
+   "da uzajmi od tebe«."
+  ],
+  [
+   "(?<!\\w)Malo mije do(?!\\w)",
+   "Malo mi je do"
+  ],
+  [
+   "(?<!\\w)imaju krila m Kasnije(?!\\w)",
+   "imaju krila. Kasnije"
+  ],
+  [
+   "(?<!\\w)mi rase vijetljenja(?!\\w)",
+   "mi rasvijetljenja"
+  ],
+  [
+   "(?<!\\w)dubljinu srcal Kako(?!\\w)",
+   "dubljinu srca! Kako"
+  ],
+  [
+   "(?<!\\w)koja j je prosvjetljenja(?!\\w)",
+   "koja je prosvjetljenja"
+  ],
+  [
+   "(?<!\\w)Egipta: »LIzdigao(?!\\w)",
+   "Egipta: »Uzdigao"
+  ],
+  [
+   "(?<!\\w)u svojoj nutrašnjosli(?!\\w)",
+   "u svojoj nutrašnjosti"
+  ],
+  [
+   "(?<!\\w)sa najvišega tornja Ivrđave(?!\\w)",
+   "sa najvišega tornja tvrđave"
+  ],
+  [
+   "(?<!\\w)nezado\\._ voljna(?!\\w)",
+   "nezadovoljna"
+  ],
+  [
+   "(?<!\\w)da mi raslumačite(?!\\w)",
+   "da mi rastumačite"
+  ],
+  [
+   "(?<!\\w)Dragi Dog otkriva Koprenu(?!\\w)",
+   "Dragi Bog otkriva koprenu"
+  ],
+  [
+   "(?<!\\w)Djetinjom mi pro\\+ stodušnošću(?!\\w)",
+   "Djetinjom mi prostodušnošću"
+  ],
+  [
+   "(?<!\\w)bih nikad vjerovala\\., x(?!\\w)",
+   "bih nikad vjerovala."
+  ],
+  [
+   "»Gosp o d mu(?!\\w)",
+   "»Gospod mu"
+  ],
+  [
+   "(?<!\\w)rekne sve 10«7 Tako(?!\\w)",
+   "rekne sve to«. Tako"
+  ],
+  [
+   "(?<!\\w)Bog uo velikom(?!\\w)",
+   "Bog u velikom"
+  ],
+  [
+   "(?<!\\w)koji iskrovito vidi(?!\\w)",
+   "koji u skrovito vidi"
+  ],
+  [
+   "(?<!\\w)samo stanskog života(?!\\w)",
+   "samostanskog života"
+  ],
+  [
+   "(?<!\\w)duševne po\\- Irebe(?!\\w)",
+   "duševne potrebe"
+  ],
+  [
+   "(?<!\\w)za mirisima tvojim«t\\# O moj(?!\\w)",
+   "za mirisima tvojim«. O moj"
+  ],
+  [
+   "(?<!\\w)Pri vukavši mene(?!\\w)",
+   "Privukavši mene"
+  ],
+  [
+   "»Privuci mel« Kad(?!\\w)",
+   "»Privuci me!« Kad"
+  ],
+  [
+   "(?<!\\w)baš ovaj, 5 kojim(?!\\w)",
+   "baš ovaj, kojim"
+  ],
+  [
+   "»N e m olim, daih uzmeš sa svijeta(?!\\w)",
+   "»Ne molim, da ih uzmeš sa svijeta"
+  ],
+  [
+   "(?<!\\w)ne privuče Otac,koji je mene posla 0«",
+   "ne privuče Otac, koji je mene poslao«."
+  ],
+  [
+   "(?<!\\w)naći ćete, Ššltitei dai će vam se«",
+   "naći ćete, ištite i dat će vam se«"
+  ],
+  [
+   "(?<!\\w)od Oca uime moje, dal će(?!\\w)",
+   "od Oca u ime moje, dat će"
+  ],
+  [
+   "»Privucime k sebi(?!\\w)",
+   "»Privuci me k sebi"
+  ],
+  [
+   "(?<!\\w)Ne dežim za prvim(?!\\w)",
+   "Ne težim za prvim"
+  ],
+  [
+   "(?<!\\w)danas HOVori dijete(?!\\w)",
+   "danas govori dijete"
+  ],
+  [
+   "(?<!\\w)ispunja moje sIC€e(?!\\w)",
+   "ispunja moje srce"
+  ],
+  [
+   "(?<!\\w)i proiepati vam(?!\\w)",
+   "i protepati vam"
+  ],
+  [
+   "(?<!\\w)jedva naslućuje SICe«,\\.",
+   "jedva naslućuje srce«."
+  ],
+  [
+   "(?<!\\w)ne oglašuje s€; ne(?!\\w)",
+   "ne oglašuje se; ne"
+  ],
+  [
+   "(?<!\\w)nalazi zn anosi ljubavi«“ Znanost ljubavil O ta(?!\\w)",
+   "nalazi znanost ljubavi«. Znanost ljubavi! O ta"
+  ],
+  [
+   "(?<!\\w)do tu znanosti Za nju sam dala sve Svoje(?!\\w)",
+   "do tu znanost. Za nju sam dala sve svoje"
+  ],
+  [
+   "(?<!\\w)bez straha Zaspi u(?!\\w)",
+   "bez straha zaspi u"
+  ],
+  [
+   "(?<!\\w)dano malenima s U njegovo(?!\\w)",
+   "dano malenima«. U njegovo"
+  ],
+  [
+   "(?<!\\w)ja vas tjle\\- Šiti, nosit(?!\\w)",
+   "ja vas tješiti, nosit"
+  ],
+  [
+   "(?<!\\w)kao svoje dijele\\. Ovo mi(?!\\w)",
+   "kao svoje dijete. Ovo mi"
+  ],
+  [
+   "(?<!\\w)riisam je nikad zazivala(?!\\w)",
+   "nisam je nikad zazivala"
+  ],
+  [
+   "(?<!\\w)zbog moje sla bosti(?!\\w)",
+   "zbog moje slabosti"
+  ],
+  [
+   "(?<!\\w)da poišiem lijeka(?!\\w)",
+   "da poištem lijeka"
+  ],
+  [
+   "(?<!\\w)bezljubavi: ona(?!\\w)",
+   "bez ljubavi: ona"
+  ],
+  [
+   "(?<!\\w)odličniji put«“! Apostol(?!\\w)",
+   "odličniji put«! Apostol"
+  ],
+  [
+   "(?<!\\w)kakoj plemenita(?!\\w)",
+   "kako plemenita"
+  ],
+  [
+   "(?<!\\w)sam se po služila(?!\\w)",
+   "sam se poslužila"
+  ],
+  [
+   "(?<!\\w)da, stečem prijatelja\\. Sjelivši(?!\\w)",
+   "da stečem prijatelja. Sjetivši"
+  ],
+  [
+   "(?<!\\w)molitve Flizejeve(?!\\w)",
+   "molitve Elizejeve"
+  ],
+  [
+   "(?<!\\w)moja će piesma(?!\\w)",
+   "moja će pjesma"
+  ],
+  [
+   "(?<!\\w)čas savršene ra“ dosti(?!\\w)",
+   "čas savršene radosti"
+  ],
+  [
+   "(?<!\\w)nije samo zalio tako(?!\\w)",
+   "nije samo zato tako"
+  ],
+  [
+   "(?<!\\w)u jednom iranu može(?!\\w)",
+   "u jednom trenu može"
+  ],
+  [
+   "(?<!\\w)sjedinjuje ju s Begom(?!\\w)",
+   "sjedinjuje ju s Bogom"
+  ],
+  [
+   "(?<!\\w)Kako je velika moć molitve! —Molitvom nalikuje(?!\\w)",
+   "Kako je velika moć molitve! — Molitvom nalikuje"
+  ],
+  [
+   "(?<!\\w)vrijednih tvoje ljubavil\\.\\.\\.",
+   "vrijednih tvoje ljubavi!..."
+  ],
+  [
+   "(?<!\\w)Zaklinjem te,baci(?!\\w)",
+   "Zaklinjem te, baci"
+  ],
+  [
+   "(?<!\\w)službenica Božja hjela(?!\\w)",
+   "službenica Božja htjela"
+  ],
+  [
+   "(?<!\\w)rana smrtonosna \\.\\.",
+   "rana smrtonosna..."
+  ],
+  [
+   "(?<!\\w)u kraljev\\- m stvo(?!\\w)",
+   "u kraljevstvo"
+  ],
+  [
+   "(?<!\\w)od presv\\. Srca\\? bila(?!\\w)",
+   "od presv. Srca bila"
+  ],
+  [
+   "(?<!\\w)gotovo razmazila\\.\\. Pa(?!\\w)",
+   "gotovo razmazila... Pa"
+  ],
+  [
+   "(?<!\\w)u vlaž nam podneblju Lisieuxa\\], Za(?!\\w)",
+   "u vlažnom podneblju Lisieuxa. Za"
+  ],
+  [
+   "(?<!\\w)prijeći pu! od(?!\\w)",
+   "prijeći put od"
+  ],
+  [
+   "(?<!\\w)čitav sal da(?!\\w)",
+   "čitav sat da"
+  ],
+  [
+   "(?<!\\w)trpljenja\\.\\.»O(?!\\w)",
+   "trpljenja... »O"
+  ],
+  [
+   "(?<!\\w)u joj ćeliji(?!\\w)",
+   "u toj ćeliji"
+  ],
+  [
+   "(?<!\\w)na kušnje, koje ih čekaju\\.\\.",
+   "na kušnje, koje ih čekaju..."
+  ],
+  [
+   "(?<!\\w)rekao: »»Ne sudite i ne ćeiec ibiti suđeni\\?",
+   "rekao: »Ne sudite i ne ćete biti suđeni«."
+  ],
+  [
+   "(?<!\\w)djece svjetlosti«““ Sama(?!\\w)",
+   "djece svjetlosti«. Sama"
+  ],
+  [
+   "(?<!\\w)glavarica, nije htijela(?!\\w)",
+   "glavarica, nije htjela"
+  ],
+  [
+   "(?<!\\w)uči odmene lukavstvo!«i(?!\\w)",
+   "uči od mene lukavstvo!«"
+  ],
+  [
+   "(?<!\\w)dragi Beg hoće(?!\\w)",
+   "dragi Bog hoće"
+  ],
+  [
+   "(?<!\\w)morali noniziti, što(?!\\w)",
+   "morali poniziti, što"
+  ],
+  [
+   "(?<!\\w)je mi za iren smesti(?!\\w)",
+   "je ni za tren smesti"
+  ],
+  [
+   "(?<!\\w)voća\\.\\.",
+   "voća..."
+  ],
+  [
+   "(?<!\\w)svoje mrtvenje\\.\\. Međutim(?!\\w)",
+   "svoje mrtvenje... Međutim"
+  ],
+  [
+   "(?<!\\w)on bi nambiorekao\\.\\.\\. Da(?!\\w)",
+   "on bi nam bio rekao... Da"
+  ],
+  [
+   "(?<!\\w)nego da izvedeet kud(?!\\w)",
+   "nego da izvedete kud"
+  ],
+  [
+   "(?<!\\w)Ditala sam je, nije(?!\\w)",
+   "Pitala sam je, nije"
+  ],
+  [
+   "(?<!\\w)slušala riječi, kole ja(?!\\w)",
+   "slušala riječi, koje ja"
+  ],
+  [
+   "(?<!\\w)O blažena suinja, kola daje duši toliki miri«",
+   "O blažena šutnja, koja daje duši toliki mir!«"
+  ],
+  [
+   "(?<!\\w)Duhom ljuihinoe\\.",
+   "Duhom ljubavi«."
+  ],
+  [
+   "(?<!\\w)ne popuštajte, ne tarile sebi glave(?!\\w)",
+   "ne popuštajte, ne tarite sebi glave"
+  ],
+  [
+   "(?<!\\w)Lehite li za ucviljenom(?!\\w)",
+   "Letite li za ucviljenom"
+  ],
+  [
+   "(?<!\\w)dobromu PĐogu(?!\\w)",
+   "dobromu Bogu"
+  ],
+  [
+   "»GQovorim o nevjeri(?!\\w)",
+   "»Govorim o nevjeri"
+  ],
+  [
+   "(?<!\\w)žalostan životi«",
+   "žalostan život!«"
+  ],
+  [
+   "(?<!\\w)onomu, što mola svršiti(?!\\w)",
+   "onomu, što mora svršiti"
+  ],
+  [
+   "(?<!\\w)Zar nije dobri Boq rekao(?!\\w)",
+   "Zar nije dobri Bog rekao"
+  ],
+  [
+   "(?<!\\w)već tol_A eto(?!\\w)",
+   "već to! A eto"
+  ],
+  [
+   "(?<!\\w)rajske čekam strane\\.\\.",
+   "rajske čekam strane..."
+  ],
+  [
+   "(?<!\\w)Gospodnju: >»Doći(?!\\w)",
+   "Gospodnju: »Doći"
+  ],
+  [
+   "»N€e, ja još(?!\\w)",
+   "»Ne, ja još"
+  ],
+  [
+   "(?<!\\w)prijaznu riječ\\. Evo Je fiječi(?!\\w)",
+   "prijaznu riječ. Evo te riječi"
+  ],
+  [
+   "(?<!\\w)skoroj smrli(?!\\w)",
+   "skoroj smrti"
+  ],
+  [
+   "(?<!\\w)nasl_On nas gleda(?!\\w)",
+   "nas! On nas gleda"
+  ],
+  [
+   "(?<!\\w)pogađamo, gdje je\\.\\.",
+   "pogađamo, gdje je..."
+  ],
+  [
+   "(?<!\\w)mili Prijetelj(?!\\w)",
+   "mili Prijatelj"
+  ],
+  [
+   "(?<!\\w)vrijedna zavistil_Serafi(?!\\w)",
+   "vrijedna zavisti!_Serafi"
+  ],
+  [
+   "(?<!\\w)proći! Vozi! ćemo(?!\\w)",
+   "proći! Vozit ćemo"
+  ],
+  [
+   "(?<!\\w)Danas pr olivamo(?!\\w)",
+   "Danas prolivamo"
+  ],
+  [
+   "(?<!\\w)su harfep ovješane(?!\\w)",
+   "su harfe povješane"
+  ],
+  [
+   "(?<!\\w)Gospodnju u zemljituđoj(?!\\w)",
+   "Gospodnju u zemlji tuđoj"
+  ],
+  [
+   "(?<!\\w)kamenje na buiu, nego(?!\\w)",
+   "kamenje na putu, nego"
+  ],
+  [
+   "(?<!\\w)božanski predme! potpuno(?!\\w)",
+   "božanski predmet potpuno"
+  ],
+  [
+   "(?<!\\w)Ljubimca!_Da(?!\\w)",
+   "Ljubimca! Da"
+  ],
+  [
+   "(?<!\\w)kroz Voj\\-' nike(?!\\w)",
+   "kroz vojnike"
+  ],
+  [
+   "(?<!\\w)žeđu: podđimoiumrimosnjim\\.u a(?!\\w)",
+   "žeđu: pođimo i umrimo s njim."
+  ],
+  [
+   "(?<!\\w)Iv\\.\\.11, 16\\. 1% Iz\\. 63, 3\\. 1 \\[su 63, Jao,njegovo je(?!\\w)",
+   "Jao, njegovo je"
+  ],
+  [
+   "(?<!\\w)Oltvorimisestromoja zaručnice(?!\\w)",
+   "Otvori mi, sestro moja zaručnice"
+  ],
+  [
+   "(?<!\\w)glava puna roseimoje su vlasi vlažne od noćnih kapi«\\#5 Eto(?!\\w)",
+   "glava puna rose i moje su vlasi vlažne od noćnih kapi«. Eto"
+  ],
+  [
+   "(?<!\\w)zaboravljen\\.\\. Zaborav(?!\\w)",
+   "zaboravljen... Zaborav"
+  ],
+  [
+   "»čovjekom udarenimodBogaiponiženim\\?\\# LU ovoj(?!\\w)",
+   "»čovjekom udarenim od Boga i poniženim«? U ovoj"
+  ],
+  [
+   "(?<!\\w)bude njin:a posvećen(?!\\w)",
+   "bude njima posvećen"
+  ],
+  [
+   "(?<!\\w)pripravno za meju svadbu,\" I što(?!\\w)",
+   "pripravno za moju svadbu. I što"
+  ],
+  [
+   "(?<!\\w)Mila sestro!l Shvaćam(?!\\w)",
+   "Mila sestro! Shvaćam"
+  ],
+  [
+   "(?<!\\w)svijetu; ladnasje pogleda Isus, oitaj je pogled(?!\\w)",
+   "svijetu; tad nas je pogleda Isus, i taj je pogled"
+  ],
+  [
+   "(?<!\\w)tolikom nježnošću\\.\\. Nije(?!\\w)",
+   "tolikom nježnošću... Nije"
+  ],
+  [
+   "(?<!\\w)govoriti: >»Oče naš(?!\\w)",
+   "govoriti: »Oče naš"
+  ],
+  [
+   "(?<!\\w)Kad si bila salata(?!\\w)",
+   "Kad si bila mala"
+  ],
+  [
+   "(?<!\\w)anđela_apostola(?!\\w)",
+   "anđela-apostola"
+  ],
+  [
+   "(?<!\\w)budeš anđko zemaljski(?!\\w)",
+   "budeš anđeo zemaljski"
+  ],
+  [
+   "(?<!\\w)kako se bolja već bijele(?!\\w)",
+   "kako se polja već bijele"
+  ],
+  [
+   "(?<!\\w)pošalje noslenikeei(?!\\w)",
+   "pošalje poslenike...«"
+  ],
+  [
+   "»Dignilte oči(?!\\w)",
+   "»Dignite oči"
+  ],
+  [
+   "(?<!\\w)i li simoja Majka!«",
+   "i ti si moja Majka!«"
+  ],
+  [
+   "(?<!\\w)već: »J a sam cvijetpoljski(?!\\w)",
+   "već: »Ja sam cvijet poljski,"
+  ],
+  [
+   "(?<!\\w)treba da vazda ostlanešrosna kap(?!\\w)",
+   "treba da vazda ostaneš rosna kap"
+  ],
+  [
+   "(?<!\\w)Eto slike moje o Celinice(?!\\w)",
+   "Eto slike moje Celinice"
+  ],
+  [
+   "(?<!\\w)kraljevskim pu lem(?!\\w)",
+   "kraljevskim putem"
+  ],
+  [
+   "(?<!\\w)da qa jepuk slušao sa zanosom\\.7(?!\\w)",
+   "da ga je puk slušao sa zanosom."
+  ],
+  [
+   "(?<!\\w)omolava se tminama(?!\\w)",
+   "omotava se tminama"
+  ],
+  [
+   "(?<!\\w)riječi: >»Dođite, blagoslovljeni(?!\\w)",
+   "riječi: »Dođite, blagoslovljeni"
+  ],
+  [
+   "(?<!\\w)ste mi jeslijbiosamžedanidalistemi piti(?!\\w)",
+   "ste mi jesti; bio sam žedan i dali ste mi piti"
+  ],
+  [
+   "(?<!\\w)nisam imao stana,i primili ste me;biosamutamnici, bolestan, ipomoglistem e\\.",
+   "nisam imao stana, i primili ste me; bio sam u tamnici, bolestan, i pomogli ste me."
+  ],
+  [
+   "(?<!\\w)da nitko zalene zna(?!\\w)",
+   "da nitko za te ne zna"
+  ],
+  [
+   "(?<!\\w)Draga seslirice(?!\\w)",
+   "Draga sestrice"
+  ],
+  [
+   "(?<!\\w)sasvim, zlomi dobrom, šloganalaziumen 1,",
+   "sasvim, zlom i dobrom, što ga nalazi u meni,"
+  ],
+  [
+   "(?<!\\w)pristaje: Što ćešnaćiu zaručnici osim zbor muzički utaboru\\?s\" Poradi(?!\\w)",
+   "pristaje: Što ćeš naći u zaručnici osim zbor muzički u taboru? Poradi"
+  ],
+  [
+   "(?<!\\w)Celina pjeva\\?: Kad(?!\\w)",
+   "Celina pjeva? Kad"
+  ],
+  [
+   "(?<!\\w)napjeve nebeske\\.\\.",
+   "napjeve nebeske..."
+  ],
+  [
+   "(?<!\\w)Cecilija jepjevalau svome srcu\\.\\# kolika(?!\\w)",
+   "Cecilija je pjevala u svome srcu. Kolika"
+  ],
+  [
+   "(?<!\\w)mir ljudima dobre volj e«\\.\\?\\?",
+   "mir ljudima dobre volje«."
+  ],
+  [
+   "(?<!\\w)na visini, ana zemlji(?!\\w)",
+   "na visini, a na zemlji"
+  ],
+  [
+   "(?<!\\w)poniznosti: »Djecojimatelištozajesti\\?«ti dobri(?!\\w)",
+   "poniznosti: »Djeco, imate li što za jesti?« I dobri"
+  ],
+  [
+   "(?<!\\w)nismo ništa uhvatili«\\*“\\? To(?!\\w)",
+   "nismo ništa uhvatili«! To"
+  ],
+  [
+   "(?<!\\w)božanski Lčitelj(?!\\w)",
+   "božanski Učitelj"
+  ],
+  [
+   "»Siđohu vrtorahada vidim voće udolu, dapogledam cvate(?!\\w)",
+   "»Siđoh u vrt oraha da vidim voće u dolu, da pogledam cvate"
+  ],
+  [
+   "(?<!\\w)Ne znah,dušamisesmutiradikolaAminadabovih«\\.\\#",
+   "Ne znah, duša mi se smuti radi kola Aminadabovih«."
+  ],
+  [
+   "(?<!\\w)blago, i lonam se(?!\\w)",
+   "blago, i to nam se"
+  ],
+  [
+   "»Akoikomene ljubi(?!\\w)",
+   "»Ako tko mene ljubi"
+  ],
+  [
+   "(?<!\\w)njega ljubiti,iknjemu ćemo doći i kod njega ćemo se nastaniti«\\.\\?",
+   "njega ljubiti, i k njemu ćemo doći i kod njega ćemo se nastaniti«."
+  ],
+  [
+   "(?<!\\w)zove nestvorem Riječi(?!\\w)",
+   "zove nestvorenom Riječi"
+  ],
+  [
+   "(?<!\\w)što ću Tireći:",
+   "što ću Ti reći:"
+  ],
+  [
+   "(?<!\\w)mila moja sestirice(?!\\w)",
+   "mila moja sestrice"
+  ],
+  [
+   "(?<!\\w)Gospo d ipak(?!\\w)",
+   "Gospod ipak"
+  ],
+  [
+   "(?<!\\w)psić, i ito mi ime(?!\\w)",
+   "psić, i to mi ime"
+  ],
+  [
+   "(?<!\\w)Kako i\\. ne, kad je hhio Ga dođe(?!\\w)",
+   "Kako i ne, kad je htio da dođe"
+  ],
+  [
+   "(?<!\\w)s Lazarom Il svojim(?!\\w)",
+   "s Lazarom i svojim"
+  ],
+  [
+   "(?<!\\w)ugoditi lWičitelju(?!\\w)",
+   "ugoditi Učitelju"
+  ],
+  [
+   "(?<!\\w)razbila je posudu\\*t i sva(?!\\w)",
+   "razbila je posudu i sva"
+  ],
+  [
+   "(?<!\\w)tekućinom\\.\\?",
+   "tekućinom."
+  ],
+  [
+   "(?<!\\w)mjesto što, mu(?!\\w)",
+   "mjesto što mu"
+  ],
+  [
+   "(?<!\\w)uvijek ću trpjeti za mi(?!\\w)",
+   "uvijek ću trpjeti za nj"
+  ],
+  [
+   "(?<!\\w)Bila bih vrio_nesrećna(?!\\w)",
+   "Bila bih vrlo nesrećna"
+  ],
+  [
+   "(?<!\\w)kako mi se činr(?!\\w)",
+   "kako mi se čini"
+  ],
+  [
+   "(?<!\\w)da je on sam pocipuna sreća(?!\\w)",
+   "da je on sam potpuna sreća"
+  ],
+  [
+   "(?<!\\w)mu darujem, kao veče“ vas(?!\\w)",
+   "mu darujem, kao večeras"
+  ],
+  [
+   "(?<!\\w)dajem to ništa\\.\\.",
+   "dajem to ništa..."
+  ],
+  [
+   "(?<!\\w)da izvojšliš pobjedu(?!\\w)",
+   "da izvojštiš pobjedu"
+  ],
+  [
+   "(?<!\\w)U vrijeme pripravena polaganje(?!\\w)",
+   "U vrijeme priprave na polaganje"
+  ],
+  [
+   "(?<!\\w)u kojk kraj(?!\\w)",
+   "u koji kraj"
+  ],
+  [
+   "(?<!\\w)radi njega sa moga(?!\\w)",
+   "radi njega samoga"
+  ],
+  [
+   "(?<!\\w)Ljubiti, kako gajošniikonijeljubio\\.\\.",
+   "Ljubiti, kako ga još nitko nije ljubio..."
+  ],
+  [
+   "(?<!\\w)Dušu mi rasvijeiliše(?!\\w)",
+   "Dušu mi rasvijetliše"
+  ],
+  [
+   "(?<!\\w)riječ, ikoja bi(?!\\w)",
+   "riječ, koja bi"
+  ],
+  [
+   "(?<!\\w)nekoj težoi slikarskoj(?!\\w)",
+   "nekoj težoj slikarskoj"
+  ],
+  [
+   "(?<!\\w)Lice je Tereziiino(?!\\w)",
+   "Lice je Terezijino"
+  ],
+  [
+   "(?<!\\w)misli, da ćul skoro(?!\\w)",
+   "misli, da ću skoro"
+  ],
+  [
+   "(?<!\\w)neizmjerne želje\\.\\.",
+   "neizmjerne želje..."
+  ],
+  [
+   "(?<!\\w)bijelo i rudasio(?!\\w)",
+   "bijelo i rudasto"
+  ],
+  [
+   "(?<!\\w)vaše bi silno janješce(?!\\w)",
+   "vaše bi sitno janješce"
+  ],
+  [
+   "(?<!\\w)čovjek pijeiopet žeđa(?!\\w)",
+   "čovjek pije i opet žeđa"
+  ],
+  [
+   "(?<!\\w)hoće da se bojala gledaj(?!\\w)",
+   "hoće da se bogate gledaj"
+  ],
+  [
+   "(?<!\\w)nakupiti diamanata(?!\\w)",
+   "nakupiti dijamanata"
+  ],
+  [
+   "(?<!\\w)sve suze snaših očiju«t i(?!\\w)",
+   "sve suze s naših očiju« i"
+  ],
+  [
+   "(?<!\\w)čije je>»Lice bilo sakriveno(?!\\w)",
+   "čije je »lice bilo sakriveno"
+  ],
+  [
+   "(?<!\\w)nije prepoznao«\\? Kakve(?!\\w)",
+   "nije prepoznao«. Kakve"
+  ],
+  [
+   "(?<!\\w)nestvorenomu, zbilji\\.\\.",
+   "nestvorenomu, zbilji..."
+  ],
+  [
+   "(?<!\\w)Vašu Ierezicu(?!\\w)",
+   "Vašu Terezicu"
+  ],
+  [
+   "(?<!\\w)u srcu Da pravo(?!\\w)",
+   "u srcu. Da pravo"
+  ],
+  [
+   "(?<!\\w)što čini nepravednims onoga(?!\\w)",
+   "što čini nepravednim onoga"
+  ],
+  [
+   "»O če moj, uzmi odmeneovu čašu« Kako po tom(?!\\w)",
+   "»Oče moj, uzmi od mene ovu čašu«. Kako po tom"
+  ],
+  [
+   "(?<!\\w)razumijte mel Mi(?!\\w)",
+   "razumijte me! Mi"
+  ],
+  [
+   "(?<!\\w)jer gdjedanađemopravoga(?!\\w)",
+   "jer gdje da nađemo pravoga"
+  ],
+  [
+   "(?<!\\w)obiteljske radosh:\\.\\.\\. Koliko(?!\\w)",
+   "obiteljske radosti!... Koliko"
+  ],
+  [
+   "(?<!\\w)sloga, što stiskivani(?!\\w)",
+   "stoga, što stiskivani"
+  ],
+  [
+   "(?<!\\w)duša slisnuta(?!\\w)",
+   "duša stisnuta"
+  ],
+  [
+   "(?<!\\w)visoko pu! nebesa(?!\\w)",
+   "visoko put nebesa"
+  ],
+  [
+   "(?<!\\w)no “gore će(?!\\w)",
+   "no gore će"
+  ],
+  [
+   "»DPoljubi me(?!\\w)",
+   "»Poljubi me"
+  ],
+  [
+   "(?<!\\w)na to, itakne li(?!\\w)",
+   "na to, takne li"
+  ],
+  [
+   "(?<!\\w)zaboraviti svoje dijele(?!\\w)",
+   "zaboraviti svoje dijete"
+  ],
+  [
+   "(?<!\\w)i Isus plače!\\.\\.",
+   "i Isus plače!..."
+  ],
+  [
+   "(?<!\\w)Ditaš me za(?!\\w)",
+   "Pitaš me za"
+  ],
+  [
+   "(?<!\\w)Katikada tražim(?!\\w)",
+   "Katkada tražim"
+  ],
+  [
+   "(?<!\\w)može uze\\- \\- vratiti(?!\\w)",
+   "može uzvratiti"
+  ],
+  [
+   "(?<!\\w)ikad kadre dati\\.\\.",
+   "ikad kadre dati..."
+  ],
+  [
+   "(?<!\\w)Di li ga ljudsko biće(?!\\w)",
+   "Bi li ga ljudsko biće"
+  ],
+  [
+   "(?<!\\w)k Isusu rasianeš(?!\\w)",
+   "k Isusu rastaneš"
+  ],
+  [
+   "(?<!\\w)Gospod ne tiraži(?!\\w)",
+   "Gospod ne traži"
+  ],
+  [
+   "(?<!\\w)stiske: »O če moj; neka(?!\\w)",
+   "stiske: »Oče moj, neka"
+  ],
+  [
+   "(?<!\\w)žurno iono: »Neka(?!\\w)",
+   "žurno i ono: »Neka"
+  ],
+  [
+   "(?<!\\w)Znam, Vi težile(?!\\w)",
+   "Znam, Vi težite"
+  ],
+  [
+   "»Milosrdni Oče,molim(?!\\w)",
+   "»Milosrdni Oče, molim"
+  ],
+  [
+   "(?<!\\w)svetaca, užezimoju(?!\\w)",
+   "svetaca, užezi moju"
+  ],
+  [
+   "(?<!\\w)i prIznajem(?!\\w)",
+   "i priznajem"
+  ],
+  [
+   "(?<!\\w)za njegovu slavu, \\-1o bi(?!\\w)",
+   "za njegovu slavu, to bi"
+  ],
+  [
+   "(?<!\\w)je i obasilti(?!\\w)",
+   "je i obasuti"
+  ],
+  [
+   "(?<!\\w)osjećam, \\-\\.da(?!\\w)",
+   "osjećam, da"
+  ],
+  [
+   "(?<!\\w)Otac Maze!,",
+   "Otac Maze,"
+  ],
+  [
+   "(?<!\\w)predati se popu! djeteta(?!\\w)",
+   "predati se poput djeteta"
+  ],
+  [
+   "(?<!\\w)gozbu nebesku15 Na(?!\\w)",
+   "gozbu nebesku. Na"
+  ],
+  [
+   "(?<!\\w)nikad ušla onamo\\.\\.",
+   "nikad ušla onamo..."
+  ],
+  [
+   "»G dje je blago tvoje, tu je i srce Tvoje«i Zar(?!\\w)",
+   "»Gdje je blago tvoje, tu je i srce tvoje«. Zar"
+  ],
+  [
+   "(?<!\\w)Dosve se slažem(?!\\w)",
+   "Posve se slažem"
+  ],
+  [
+   "(?<!\\w)ruku dobiosamukući onih, kojisu me ljubili«\\.\"",
+   "ruku dobio sam u kući onih, koji su me ljubili«."
+  ],
+  [
+   "(?<!\\w)ne će da čini\\.\\.",
+   "ne će da čini..."
+  ],
+  [
+   "(?<!\\w)LI času, kad(?!\\w)",
+   "U času, kad"
+  ],
+  [
+   "(?<!\\w)ulaska u nebo!\\.\\.",
+   "ulaska u nebo!..."
+  ],
+  [
+   "(?<!\\w)rekao: »Ole, moja(?!\\w)",
+   "rekao: »Gle, moja"
+  ],
+  [
+   "(?<!\\w)razmišljanju\\?\\. Ole, tako(?!\\w)",
+   "razmišljanju? Gle, tako"
+  ],
+  [
+   "»Ole, to će doći(?!\\w)",
+   "»Gle, to će doći"
+  ],
+  [
+   "(?<!\\w)Ole lijepe breskve(?!\\w)",
+   "Gle lijepe breskve"
+  ],
+  [
+   "(?<!\\w)smrti ćeš umrijetil13 \\-",
+   "smrti ćeš umrijeti!« —"
+  ],
+  [
+   "(?<!\\w)dva,ujedinstvujesamojedans(?!\\w)",
+   "dva, u jedinstvu je samo jedan"
+  ],
+  [
+   "(?<!\\w)kako je duša lakat\\.\\.",
+   "kako je duša laka!..."
+  ],
+  [
+   "(?<!\\w)znala sam, da \\[sus(?!\\w)",
+   "znala sam, da Isus"
+  ],
+  [
+   "\\[sus! Ja bi(?!\\w)",
+   "Isus! Ja bi"
+  ],
+  [
+   "(?<!\\w)u izobilju«\\. \\[aj med i to ulje(?!\\w)",
+   "u izobilju«. Taj med i to ulje"
+  ],
+  [
+   "(?<!\\w)da mi pošalje\\. \\[ako sam(?!\\w)",
+   "da mi pošalje. Iako sam"
+  ],
+  [
+   "(?<!\\w)ruku Isusovu\\. 5(?!\\w)",
+   "ruku Isusovu."
+  ],
+  [
+   "(?<=[a-zčćžšđ])([,;])(?=[a-zčćžšđ]{2}|[aiuoskz] )",
+   "\\1 "
+  ],
+  [
+   "»»|>»|» (?=\\w)",
+   "»"
+  ],
+  [
+   "(?<=[^\\s.])\\.\\.(?![.])",
+   "..."
+  ],
+  [
+   "(?<=[a-zčćžšđ])_(?=[A-ZČĆŽŠĐa-zčćžšđ])",
+   " "
+  ],
+  [
+   "\\bLU(?= )",
+   "U"
+  ],
+  [
+   "(?<=[.!?,\\w][«])[_*#]",
+   " "
+  ],
+  [
+   "(?<=[a-zčćžšđ])::(?= )",
+   ":"
+  ],
+  [
+   "(?<=[,:;])[.,:;](?= |$)",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   "(?<!\\w)biti redovnicalk(?!\\w)",
+   "biti redovnica!«"
+  ],
+  [
+   "(?<!\\w)naizanimljivije vidjeti(?!\\w)",
+   "najzanimljivije vidjeti"
+  ],
+  [
+   "(?<!\\w)utemeliiteljica karmelićanka(?!\\w)",
+   "utemeljiteljica karmelićanka"
+  ],
+  [
+   "(?<!\\w)de i ćtoile«",
+   "de l'étoile«"
+  ],
+  [
+   "(?<!\\w)ispovljedaonicu(?!\\w)",
+   "ispovjedaonicu"
+  ],
+  [
+   "(?<!\\w)ze maljsko(?!\\w)",
+   "zemaljsko"
+  ],
+  [
+   "(?<!\\w)majčicaj rastumači(?!\\w)",
+   "majčica rastumači"
+  ],
+  [
+   "(?<!\\w)budućed trpljenja(?!\\w)",
+   "budućeg trpljenja"
+  ],
+  [
+   "(?<!\\w)najpožrivovnijom(?!\\w)",
+   "najpožrtvovnijom"
+  ],
+  [
+   "(?<!\\w)da ga 1ješim(?!\\w)",
+   "da ga tješim"
+  ],
+  [
+   "(?<!\\w)M alog a Is us a!",
+   "Maloga Isusa!"
+  ],
+  [
+   "(?<!\\w)kraju puio\\.",
+   "kraju puta."
+  ],
+  [
+   "(?<!\\w)gardisia straže(?!\\w)",
+   "gardista straže"
+  ],
+  [
+   "(?<!\\w)iza povralika u(?!\\w)",
+   "iza povratka u"
+  ],
+  [
+   "(?<!\\w)nevakinia, a(?!\\w)",
+   "novakinja, a"
+  ],
+  [
+   "(?<!\\w)Beq(?!\\w)",
+   "Bog"
+  ],
+  [
+   "(?<!\\w)obda\\- Tio milostima(?!\\w)",
+   "obdario milostima"
+  ],
+  [
+   "(?<!\\w)šii primile(?!\\w)",
+   "su primile"
+  ],
+  [
+   "(?<!\\w)kdobročinitelju(?!\\w)",
+   "k dobročinitelju"
+  ],
+  [
+   "(?<!\\w)uživat ćemio(?!\\w)",
+   "uživat ćemo"
+  ],
+  [
+   "(?<!\\w)gdjejsi združio(?!\\w)",
+   "gdje si združio"
+  ],
+  [
+   "(?<!\\w)srcal« oUčetiri(?!\\w)",
+   "srca!« U četiri"
+  ],
+  [
+   "(?<!\\w)ljubimlll«",
+   "ljubim!!!«"
+  ],
+  [
+   "(?<!\\w)Želja ijoj(?!\\w)",
+   "Želja joj"
+  ],
+  [
+   "(?<!\\w)obreda ipredano(?!\\w)",
+   "obreda predano"
+  ],
+  [
+   "(?<!\\w)pšeničnopadnuvši(?!\\w)",
+   "pšenično padnuvši"
+  ],
+  [
+   "(?<!\\w)da ga ljubitć(?!\\w)",
+   "da ga ljubite"
+  ],
+  [
+   "(?<!\\w)djetinijskih utjeha(?!\\w)",
+   "djetinjskih utjeha"
+  ],
+  [
+   "(?<!\\w)djela, kakcova(?!\\w)",
+   "djela, kakova"
+  ],
+  [
+   "(?<!\\w)ne sinu ćujle se(?!\\w)",
+   "ne smućujte se"
+  ],
+  [
+   "(?<!\\w)nesavrše nam,",
+   "nesavršenom,"
+  ],
+  [
+   "(?<!\\w)moje malezdjelice(?!\\w)",
+   "moje male zdjelice"
+  ],
+  [
+   "(?<!\\w)pazite, dajeneprevrnete(?!\\w)",
+   "pazite, da je ne prevrnete"
+  ],
+  [
+   "(?<!\\w)negilašnje Žurbe(?!\\w)",
+   "negdašnje žurbe"
+  ],
+  [
+   "(?<!\\w)božariski Zaručnik(?!\\w)",
+   "božanski Zaručnik"
+  ],
+  [
+   "(?<!\\w)zavisti!_Serafi(?!\\w)",
+   "zavisti! Serafi"
+  ],
+  [
+   "(?<!\\w)Ne sfaariše(?!\\w)",
+   "Ne stvariše"
+  ],
+  [
+   "(?<!\\w)gleda jućioko sebe(?!\\w)",
+   "gledajući oko sebe"
+  ],
+  [
+   "(?<!\\w)nikadnasnećedobribĐograstavitijumremlijaprijeTebe, nemisli,",
+   "nikad nas ne će dobri Bog rastaviti; umrem li ja prije Tebe, ne misli,"
+  ],
+  [
+   "(?<!\\w)jače zdru ženenotada(?!\\w)",
+   "jače združene no tada"
+  ],
+  [
+   "(?<!\\w)da on'nasitješi(?!\\w)",
+   "da on nas tješi"
+  ],
+  [
+   "(?<!\\w)nisam se mogla iskaziti(?!\\w)",
+   "nisam se mogla iskazati"
+  ],
+  [
+   "(?<=danas ),?\\s?toga S radošću",
+   "toga s radošću"
+  ],
+  [
+   "u vječnu propas>!\\s?i\\.?",
+   "u vječnu propast!«"
+  ],
+  [
+   "(?<=[a-zčćžšđ] )S(?= (?:bijelom|dva|njim|mišlju|tobom)\\b)",
+   "s"
+  ],
+  [
+   "jer Je ono",
+   "jer je ono"
+  ],
+  [
+   "cio Život osjećate",
+   "cio život osjećate"
+  ],
+  [
+   "kratkoću Života",
+   "kratkoću života"
+  ],
+  [
+   "da Se njezin",
+   "da se njezin"
+  ],
+  [
+   "da mu Se nađe",
+   "da mu se nađe"
+  ],
+  [
+   "obrisi Su bili",
+   "obrisi su bili"
+  ],
+  [
+   "(?<!\\w)Leonijal i moja mala(?!\\w)",
+   "Leonija i moja mala"
+  ],
+  [
+   "(?<!\\w)Llvečer toga(?!\\w)",
+   "Uvečer toga"
+  ],
+  [
+   "(?<!\\w)kao maleno dijele(?!\\w)",
+   "kao maleno dijete"
+  ],
+  [
+   "(?<!\\w)vazda svoje dijele(?!\\w)",
+   "vazda svoje dijete"
+  ],
+  [
+   "(?<!\\w)To dijele ne ostavi(?!\\w)",
+   "To dijete ne ostavi"
+  ],
+  [
+   "(?<!\\w)mu ko dijele(?!\\w)",
+   "mu ko dijete"
+  ],
+  [
+   "(?<!\\w)takovo dijele(?!\\w)",
+   "takovo dijete"
+  ],
+  [
+   "(?<!\\w)Tu jedno dijele(?!\\w)",
+   "Tu jedno dijete"
+  ],
+  [
+   "(?<!\\w)rasipno dijele(?!\\w)",
+   "rasipno dijete"
+  ],
+  [
+   "(?<!\\w)poput late,",
+   "poput tate,"
+  ],
+  [
+   "(?<!\\w)Fio u zoru(?!\\w)",
+   "Eto u zoru"
+  ],
+  [
+   "(?<!\\w)svoju Daulinu(?!\\w)",
+   "svoju Paulinu"
+  ],
+  [
+   "(?<!\\w)LIzdržim se(?!\\w)",
+   "Uzdržim se"
+  ],
+  [
+   "(?<!\\w)LI tebe se uzdam(?!\\w)",
+   "U tebe se uzdam"
+  ],
+  [
+   "(?<!\\w)LI srce mi dođi(?!\\w)",
+   "U srce mi dođi"
+  ],
+  [
+   "(?<!\\w)proslavljaju Doga(?!\\w)",
+   "proslavljaju Boga"
+  ],
+  [
+   "(?<!\\w)volju dobroga Doga(?!\\w)",
+   "volju dobroga Boga"
+  ],
+  [
+   "(?<!\\w)Odlučim sc za(?!\\w)",
+   "Odlučim se za"
+  ],
+  [
+   "(?<!\\w)Sto sam više rasla(?!\\w)",
+   "Što sam više rasla"
+  ],
+  [
+   "(?<!\\w)već dobi Bog(?!\\w)",
+   "već dobri Bog"
+  ],
+  [
+   "(?<!\\w)Ostali malen znači(?!\\w)",
+   "Ostati malen znači"
+  ],
+  [
+   "(?<!\\w)Držali Isusovu riječ(?!\\w)",
+   "Držati Isusovu riječ"
+  ],
+  [
+   "(?<!\\w)moguće ljubili dobroga(?!\\w)",
+   "moguće ljubiti dobroga"
+  ],
+  [
+   "(?<!\\w)postali jedno s vatrom(?!\\w)",
+   "postati jedno s vatrom"
+  ],
+  [
+   "(?<!\\w)one će drčati(?!\\w)",
+   "one će trčati"
+  ],
+  [
+   "(?<!\\w)S ve što je moje(?!\\w)",
+   "Sve što je moje"
+  ],
+  [
+   "(?<!\\w)poslužiti nima(?!\\w)",
+   "poslužiti njima"
+  ],
+  [
+   "(?<!\\w)Pri vuci me(?!\\w)",
+   "Privuci me"
+  ],
+  [
+   "(?<!\\w)me Isusu brzo u nebo(?!\\w)",
+   "me Isus ubrzo u nebo"
+  ],
+  [
+   "(?<!\\w)koj im je potrebna(?!\\w)",
+   "koja im je potrebna"
   ]
  ],
  "names": [
@@ -8344,7 +11492,36 @@
   "pranzini",
   "šutjela",
   "trpljela",
-  "alice"
+  "alice",
+  "dostojali",
+  "cieux",
+  "utješljivije",
+  "najnepoznatiji",
+  "petnaestgodišnje",
+  "plijeti",
+  "pljuštila",
+  "milušnih",
+  "strpljivati",
+  "tajinstvenih",
+  "obavitoj",
+  "poištem",
+  "udostojte",
+  "nutrašnjosti",
+  "bašti",
+  "provizoricom",
+  "desetgodišnja",
+  "zadivljavala",
+  "stiskivalo",
+  "stiskivani",
+  "lisieškom",
+  "griskati",
+  "izagnanstva",
+  "žanjite",
+  "lovski",
+  "icon",
+  "serafskom",
+  "zaželjevši",
+  "alenconskim"
  ],
  "titled": false
 }
