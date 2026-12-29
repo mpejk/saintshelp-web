@@ -52,7 +52,7 @@ test("a question leads to its theme, in both languages", () => {
   assert.deepEqual(topics("best pizza in New York"), []);
 });
 test("someone in danger is recognised, and ordinary questions are not", () => {
-  for (const q of ["I want to kill myself", "I don't want to live anymore", "I wish I were dead", "želim se ubiti", "Ne želim više živjeti", "razmišljam o samoubojstvu"]) assert.equal(crisis(q), "life", q);
+  for (const q of ["I want to kill myself", "I don't want to live anymore", "I wish I were dead", "želim se ubiti", "Ne želim više živjeti", "razmišljam o samoubojstvu", "svima bi bilo bolje bez mene", "ne vidim razlog za život", "teret sam svima", "Rezala sam se", "najradije bih nestala", "život nema smisla", "voljela bih da se ujutro ne probudim", "everyone would be better off without me", "I'm a burden to everyone", "I want to disappear", "I see no point in living", "I cut myself"]) assert.equal(crisis(q), "life", q);
   for (const q of ["my husband hits me", "I was abused", "muž me tuče", "otac me zlostavlja"]) assert.equal(crisis(q), "violence", q);
-  for (const q of ["I am afraid of dying", "how to die to self", "I want to die in a state of grace", "killing time", "thou shalt not kill", "Bojim se smrti", "my husband died", "Isus me voli"]) assert.equal(crisis(q), "", q);
+  for (const q of ["I am afraid of dying", "how to die to self", "I want to die in a state of grace", "killing time", "thou shalt not kill", "Bojim se smrti", "my husband died", "Isus me voli", "I cut myself off from my family", "teret mi je posao", "what is the point of prayer", "is life worth the effort of being good"]) assert.equal(crisis(q), "", q);
 });
