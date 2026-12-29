@@ -225,7 +225,8 @@ page("", {
 <section class="before" id="before" hidden></section>
 <p id="resume" hidden></p>
 <section class="begin"><h2>${T("Or choose a subject", "Ili odaberite temu")}</h2>${start}</section>
-<section class="today" id="today" hidden><h2></h2><p class="feast"></p><blockquote></blockquote><p class="src"></p></section></div>`,
+<section class="today" id="today" hidden><h2></h2><p class="feast"></p><blockquote></blockquote><p class="src"></p>
+<p class="missal"><a href="https://mpejk.github.io/tlm-kalendar/"${T(' hreflang="hr"', "")}>${T("Today’s Mass", "Današnja misa")}</a><small>${T("Calendar of the Traditional Latin Mass, in Latin and Croatian", "Kalendar tradicionalne latinske mise")}</small></p></section></div>`,
 });
 page("saved/", {
   title: T("Notebook – SaintsHelp", "Bilježnica – SaintsHelp"), desc: T("Your questions and saved passages, on this device.", "Vaša pitanja i spremljeni odlomci, na ovom uređaju."), page: "saved", script: "saved", hidden: true,
