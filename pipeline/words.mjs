@@ -22,7 +22,7 @@ for (const lang of ["hr", "en"]) {
   const short = lang === "en" ? "dont cant wont didnt doesnt isnt wasnt couldnt wouldnt shouldnt hasnt havent hadnt arent im ive id ill youre youve theyre theres thats whats wheres hes shes lets".split(" ") : "jel dal kolko tolko kaj nebi".split(" ").slice(0, 5);
   const split = (w) => lang === "hr" && bad.has(w) && /^ne/.test(w) && !bad.has(w.slice(2));      // "neznam": our samples hold a few on purpose
   const good = (w) => (ours.has(w) && !split(w)) || (!bad.has(w) && (spoken.has(w) || books.get(w) > (w.length < 4 ? 20 : 1))) || (names.includes(w) && !notNames.has(up(w))) || books.get(w) > 60;
-  const value = (w) => Math.log(1 + (spoken.get(w) || 0)) + 0.8 * Math.log(1 + (books.get(w) || 0)) + (ours.has(w) ? 6 : 0);
+  const value = (w) => Math.log(1 + (spoken.get(w) || 0)) + 0.8 * Math.log(1 + (books.get(w) || 0)) + (ours.has(w) ? 3.5 + 1.5 * Math.log(1 + ours.get(w)) : 0);
   const known = new Set(names.length ? names : []), list = all.filter((w) => !parts.has(w) && w.length > 1 && (known.has(w) || !bad.has(w) || ours.has(w)) && good(w) && !split(w)).map((w) => [w, value(w)]).concat(short.map((w) => [w, 14])).sort((a, b) => b[1] - a[1]);
   // A word no dictionary has, one letter away from a far commoner one ("teh", "gde"), is a slip of the pen and not a word.
   const sure = list.filter(([w]) => !bad.has(w)), usual = new Map(sure), sp = new Speller(sure.slice(0, 6000).map((x) => x[0]).join("\n"), lang), slip = (w) => bad.has(w) && !(books.get(w) > 200) && !short.includes(w) && !(ours.get(w) > 0) && w.length < 9 && sp.nearest(w, 1).some(([x, c]) => (x.includes(" ") ? lang === "en" : (usual.get(x) || 0) > value(w) + 3 && Math.abs(x.length - w.length) < 2));

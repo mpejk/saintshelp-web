@@ -20,7 +20,7 @@ test("everyday questions with nothing special in them are answered too", async (
   for (const q of ["Što da radim danas", "sto da radim danas", "Što da radim", "Što je danas važno", "Pomozi mi", "Trebam savjet", "Utješi me", "Imao sam loš dan", "Hvala", "Nada", "Odakle početi", "Kako da se promijenim"]) { const r = await e.search(q); assert(r.ids.length >= 3 && !r.far, q); }
 });
 test("a misspelled Croatian question is read rightly", async () => {
-  for (const [q, right] of [["Kako oprostii", "Kako oprosti"], ["strah od smrtti", "strah od smrti"], ["kako se molti", "kako se moliti"], ["nemogu spavati", "ne mogu spavati"], ["neznam sto da radim", "ne znam sto da radim"], ["Što da radm danas", "Što da radim danas"], ["tjeskboa", "tjeskoba"], ["zašto patmio", "zašto patimo"]]) {
+  for (const [q, right] of [["Kako oprostii", "Kako oprostiti"], ["strah od smrtti", "strah od smrti"], ["kako se molti", "kako se moliti"], ["nemogu spavati", "ne mogu spavati"], ["neznam sto da radim", "ne znam sto da radim"], ["Što da radm danas", "Što da radim danas"], ["tjeskboa", "tjeskoba"], ["zašto patmio", "zašto patimo"]]) {
     const r = await e.search(q); assert.equal(r.read, right); assert(r.ids.length, q);
   }
 });
