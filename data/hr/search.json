@@ -1,1 +1,1 @@
-{"weight": {"near": 0.45, "sure": 0.68, "answer": 0.25, "spread": 0.09, "floor": 0.17, "known": 0.57, "same": 0.62, "far": 0.07}, "total": 104521, "dim": 384, "bits": 2, "scale": 0.05041193962097168}
+{"weight": {"near": 0.45, "sure": 0.68, "answer": 0.25, "spread": 0.09, "floor": 0.17, "known": 0.57, "same": 0.62, "far": 0.07}, "total": 104510, "dim": 384, "bits": 2, "scale": 0.05041138827800751}
