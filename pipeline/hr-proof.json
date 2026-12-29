@@ -46,7 +46,9 @@
   ["Veličaristvu", "Veličanstvu"]],
 "duhovni-dnevnik": [
   ["kao daje prvi", "kao da je prvi"],
-  ["bježati oda sla", "bježati oda zla"]],
+  ["bježati oda sla", "bježati oda zla"],
+  ["sladko je slao pred", "sladko je stao pred"],
+  ["umro, Njemu je", "umro. Njemu je"]],
 "excelsior": [
   ["Ne šijete, i ne žanjete", "Ne sijete, i ne žanjete"]],
 "filotea": [
@@ -113,9 +115,11 @@
   ["vjeru. Dok je Isuss njimi govorio", "vjeru. Dok je Isusa njimi govorio"],
   ["žalostile udovice", "žalostne udovice"],
   ["da kleli svećeniku", "da ide k svećeniku"],
-  ["(I. Moj. 22, 22.", "(1. Moj. 22, 22."]],
+  ["(I. Moj. 22, 22.", "(1. Moj. 22, 22."],
+  ["na svadbu. 11 Odatle", "na svadbu. Odatle"]],
 "iskrice-ljubavi": [
-  ["se svaki' put", "se svaki put"]],
+  ["se svaki' put", "se svaki put"],
+  ["kako joj se opire slaba naravi", "kako joj se opire slaba narav!"]],
 "isus-krist": [
   ["podnosi Žalost", "podnosi žalost"],
   ["čuvati, Ponajpiije treba", "čuvati. Ponajprije treba"],
@@ -126,7 +130,10 @@
   ["kao da je Započeo", "kao da je započeo"],
   ["zgode iz Života Isusova", "zgode iz života Isusova"],
   ["je ne krvna žrtva", "je nekrvna žrtva"],
-  ["pišu sveci oci", "pišu sveti oci"]],
+  ["pišu sveci oci", "pišu sveti oci"],
+  ["dakle vjerujete S.«", "dakle vjerujete?«"],
+  ["udovolji i »A sada,«", "udovolji? »A sada,«"],
+  ["sama dobrota i Tko moli", "sama dobrota? Tko moli"]],
 "kako-ces-uzgajati-djecu": [
   [": Dobri kršćanski", "Dobri kršćanski"],
   ["(Luk: 7, 28.)", "(Luk. 7, 28.)"],
@@ -136,7 +143,12 @@
   ["s braćom: ili s tugjom", "s braćom ili s tugjom"],
   ["dobrostivosti: prama", "dobrostivosti prama"],
   ["odgojit će te dobru", "odgojit ćete dobru"],
-  ["koje pe će biti", "koje ne će biti"]],
+  ["koje pe će biti", "koje ne će biti"],
+  ["»Ne prodaje li se", "„Ne prodaje li se"],
+  ["»Roditelji neka", "„Roditelji neka"],
+  ["krjepostima: Naučite", "krjepostima. Naučite"],
+  ["»Kad sve promislimo", "„Kad sve promislimo"],
+  ["prigodi planu bez potrebe", "prigodi planu i bez potrebe"]],
 "kateheticke-propovijedi-1": [
   ["češće primanja sv.", "češće primanje sv."],
   ["b. s, koji", "b. s., koji"],
@@ -206,7 +218,18 @@
   ["Efes, 5, 25", "Efes. 5, 25"],
   ["kršćanskoga Života", "kršćanskoga života"],
   ["Sine! posegni", "»Sine! posegni"],
-  ["nikad zaboraviti“", "nikad zaboraviti«"]],
+  ["nikad zaboraviti“", "nikad zaboraviti«"],
+  ["moljaše Bogu kleknuvši", "moljaše Bogu »kleknuvši"],
+  ["I. Kor. 10, 81;", "I. Kor. 10, 31;"],
+  ["(II. Kor. 1, 1)", "(II. Kor. 7, 1)"],
+  ["poradi razgovori ne zapuštaju", "poradi razgovora ne zapuštaju"],
+  ["e) Gozbe ili časti", "c) Gozbe ili časti"],
+  ["(Iv. 15, 18)", "(Iv. 15, 13)"],
+  ["(Luk. 16, i sl.)", "(Luk. 16, 1 sl.)"],
+  ["Efes. 4, 82.", "Efes. 4, 32."],
+  ["Mat. 5, 28.", "Mat. 5, 23."],
+  ["ili e) poradi službe", "ili c) poradi službe"],
+  ["da budemo sinovi oca", "da budemo »sinovi oca"]],
 "katolicki-katekizam-deharbe": [
   ["jedne naravi:s Bogom", "jedne naravi s Bogom"],
   ["a tko: je učinio", "a tko je učinio"],
@@ -243,7 +266,9 @@
 "lijek-dusevnim-bolima": [
   ["Ispovijedi, — Poznat", "Ispovijedi. — Poznat"],
   ["Nepomuk, Kralj", "Nepomuk. Kralj"],
-  ["smrti, — Ovo", "smrti. — Ovo"]],
+  ["smrti, — Ovo", "smrti. — Ovo"],
+  ["iskreno priznanje bol", "iskreno priznanje i bol"],
+  ["iz opreza ili", "iz neopreza ili"]],
 "ljubav-isusova": [
   ["Cim je tko", "Čim je tko"],
   ["češće pričešću je,", "češće pričešćuje,"],
@@ -292,7 +317,8 @@
   ["smrti itd, Takovih", "smrti itd. Takovih"],
   ["duže -mislili", "duže mislili"],
   ["snila«, Iz", "snila«. Iz"],
-  ["uzgoja svoje djece", "uzgoja svoje djece."]],
+  ["uzgoja svoje djece", "uzgoja svoje djece."],
+  ["Ne, onaj u snu", "Ne, ona i u snu"]],
 "nasljeduj-hrista": [
   ["ni umje- Štine svoje", "ni umještine svoje"],
   ["Listinu treba tražiti", "Istinu treba tražiti"],
@@ -324,7 +350,8 @@
   ["Filozof Ženo", "Filozof Zeno"],
   ["samoga njega, c)", "samoga njega; c)"],
   ["la lumiere", "la lumière"],
-  ["Sta mene briga", "Šta mene briga"]],
+  ["Sta mene briga", "Šta mene briga"],
+  ["»Meni se", "„Meni se"]],
 "o-pristojnom-ponasanju-i-o-cistoci": [
   ["ne moraš reći,", "ne moraš reći."],
   ["prema vome", "prema svome"],
@@ -346,7 +373,11 @@
   ["nebeskoga. — i bolesnik", "nebeskoga. — I bolesnik"],
   ["božansku osuđu", "božansku osudu"],
   ["Isase", "Isuse"],
-  ["Čavat", "Čuvat"]],
+  ["Čavat", "Čuvat"],
+  ["jer ne imađu niti", "jer ne imadu niti"],
+  ["to je lijepo; dobro i", "to je lijepo, dobro i"],
+  ["zadnja daće", "zadnja daća"],
+  ["On je sim umro", "On je sâm umro"]],
 "pouka-o-molitvi": [
   ["svoja Čuvstva", "svoja čuvstva"],
   ["časti it.d.", "časti i t.d."],
@@ -375,11 +406,14 @@
   [",Mogao je", "„Mogao je"],
   ["t. J. što", "t. j. što"],
   [",Javljam vam", "„Javljam vam"],
-  ["Davidovu (Luk, 2", "Davidovu“ (Luk. 2"]],
+  ["Davidovu (Luk, 2", "Davidovu“ (Luk. 2"],
+  ["Zvanje stoji u tom", "Znanje stoji u tom"],
+  ["(Eceli 31", "(Eccli 31"]],
 "propoviedi-o-nauku-krscanskom-5": [
   ["biva vodom. i to", "biva vodom, i to"],
   ["njimi Bog: uvriedio", "njimi Boga uvriedio"],
-  ["k tebi: došao", "k tebi došao"]],
+  ["k tebi: došao", "k tebi došao"],
+  ["G. Ovo je", "6. Ovo je"]],
 "propoviedi-o-nauku-krscanskom-6": [
   [",Od onoga", "„Od onoga"],
   [",Uči se", "„Uči se"],
@@ -413,6 +447,9 @@
   ["iglene ušice, rego U bogatcu", "iglene ušice, nego U bogatcu"],
   ["Isas", "Isus"],
   ["Ignacijo", "Ignacije"]],
+"propovjedi-jirsik-2": [
+  ["Sto pako", "Što pako"],
+  ["za grieh. ,u", "za grieh!“"]],
 "pucke-propoviedi-1": [
   ["iskrnjemu spas. jest", "iskrnjemu spas, jest"]],
 "pucke-propoviedi-2": [
@@ -423,7 +460,8 @@
   ["a ne krepost svojoj", "a ne kreposti svojoj"],
   ["žali ne sreću", "žali nesreću"],
   ["promatrajuć. ako vas", "promatrajuć. Ako vas"],
-  ["toči ni kao", "to čini kao"]],
+  ["toči ni kao", "to čini kao"],
+  ["pokaraj pokoru", "pokara i pokoru"]],
 "pucki-katekizam-2": [
   ["dobrim svladati, (Rimlj.", "dobrim svladati. (Rimlj."],
   ["„ Bolje je ne", "„Bolje je ne"],
@@ -469,7 +507,8 @@
 "razgovor-s-bogom": [
   ["na nebu. Amen,", "na nebu. Amen."],
   ["ljuto kajala, — Sirota", "ljuto kajala. — Sirota"],
-  ["Tazum", "Razum"]],
+  ["Tazum", "Razum"],
+  ["tvoje vječno blaženstvo bila toga ljudem", "tvoje vječno blaženstvo. Radosna osjećam, da nijesam izgubila toga ljudem"]],
 "razlicita-predavanja": [
   ["prijatelja -— dobru", "prijatelja — dobru"],
   ["Nažna", "Nužna"]],
@@ -497,11 +536,15 @@
 "srce-marijino": [
   ["rađuješ", "raduješ"]],
 "sto-malih-pripoviedakah-1": [
-  ["prvi smotrio. „Ne, moj je, poviče", "prvi smotrio.“ „Ne, moj je,“ poviče"]],
+  ["prvi smotrio. „Ne, moj je, poviče", "prvi smotrio.“ „Ne, moj je,“ poviče"],
+  ["za moj stid", "za moj súd"]],
 "sto-malih-pripoviedakah-2": [
   ["podrumu -bavim", "podrumu bavim"],
   ["zemaljskim blagom, Napokon", "zemaljskim blagom. Napokon"],
-  ["„Pusti gal pust!“", "„Pusti ga! pust!“"]],
+  ["„Pusti gal pust!“", "„Pusti ga! pust!“"],
+  ["pjevao stvoritelja na slavu", "pjevao stvoritelju na slavu"],
+  ["na slavu. 0, tada", "na slavu. O, tada"],
+  ["viče škrtcu: Drž ga i drž!“", "viče škrtcu: Drž ga! drž!“"]],
 "sv-jeronim-poslanice-1": [
   ["od griehaa:", "od grieha:"]],
 "sveti-alojzije-gonzaga": [
@@ -524,7 +567,9 @@
 "sveto-pismo-evandjelja-stadler": [
   ["Isus mu reče; Što", "Isus mu reče: Što"],
   ["Betanija. «bješe blizu. Jerusalema oko. Petnačst potrkališta.", "Betanija bješe blizu Jerusalema oko petnaest potrkališta."],
-  ["Gosspode!", "Gospode!"]],
+  ["Gosspode!", "Gospode!"],
+  ["sjede s tobom i za stolom", "sjede s tobom za stolom"],
+  ["jede s njima. I kaza im", "jede s njima. [3] I kaza im"]],
 "sveto-pismo-poslanice-skaric": [
   ["i neče biti više ni smrti", "i neće biti više ni smrti"],
   ["neče biti više ni boli", "neće biti više ni boli"]],
@@ -548,13 +593,16 @@
   ["Blagoslovi i Štiti", "Blagoslovi i štiti"],
   ["na velika milost", "na veliku milost"],
   ["što ji studeno", "što je studeno"],
-  ["vječnu radost Amen", "vječnu radost. Amen"]],
+  ["vječnu radost Amen", "vječnu radost. Amen"],
+  ["želiš moliti ,)", "želiš moliti.)"],
+  ["čim nas slične Angjelima", "čini nas slične Angjelima"]],
 "vjezbaj-se-u-savrsenosti-1": [
   ["običava ih kusali sušom", "običava ih kušati sušom"],
   ["osjetljivoj ugodnosti; što je", "osjetljivoj ugodnosti, što je"],
   ["iz ljubavi Isto tako", "iz ljubavi k Bogu. Isto tako"],
   ["milosti i jj Bogu. služi Gospodinu", "milosti i pomoći, da vjernije služi Gospodinu"],
-  ["u kreposti pomcci, d J toga ne opaža;", "u kreposti i savršenosti, akoprem toga ne opaža;"]],
+  ["u kreposti pomcci, d J toga ne opaža;", "u kreposti i savršenosti, akoprem toga ne opaža;"],
+  ["uvrijedio Boga; koji", "uvrijedio Boga, koji"]],
 "vjezbaj-se-u-savrsenosti-2": [
   ["radi njih, Sv. Dorotej", "radi njih. Sv. Dorotej"],
   ["Kad što kod drveća", "Kao što kod drveća"]],
@@ -584,7 +632,9 @@
   ["i klevetnike.:", "i klevetnike."],
   ["ni Životinje", "ni životinje"],
   ["govoraše: ,Bolje je", "govoraše: „Bolje je"],
-  ["dobar. i blag", "dobar i blag"]],
+  ["dobar. i blag", "dobar i blag"],
+  ["više nego mogu,", "više nego mogu."],
+  ["govoraše: »izim", "govoraše: „Izim"]],
 "zivot-blazene-djevice-marije-1": [
   ["trašite", "tražite"]],
 "zivot-i-nauka-isusa-krista-1": [
