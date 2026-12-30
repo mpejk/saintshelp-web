@@ -101,6 +101,14 @@ export function reading(q, spellers, first) {
 }
 // The same question written properly, for the list on the front page and in the notebook. exact: typed so on purpose
 export function title(q, spellers, first, exact) { const r = reading(q, spellers, first), s = spellers[r.lang]; return s ? s.write(exact ? q : r.text) : null; }
+// The language a question is written in; what could be either ("Padre Pio") belongs to the language of the books.
+export function tongue(q, spellers, first) {
+  if (/[čćšžđ]/i.test(q)) return "hr"; const { hr, en } = spellers; if (!hr || !en) return first;
+  const all = q.match(/\p{L}+/gu) || [], shout = q === q.toUpperCase(), usual = (s, w) => (s.of.has(plain(w)) ? 1 : 0) - Math.log((s.of.get(plain(w)) ?? 4e4) + 30);
+  if (!shout && all.length > 1 && all.every((w) => /^\p{Lu}/u.test(w))) return first;      // only a name
+  let more = 0; all.forEach((w, k) => { if (!k || shout || !/^\p{Lu}./u.test(w)) more += usual(hr, w) - usual(en, w); });      // names decide nothing; "I am sad" has words of both languages, but in which are they the usual ones?
+  return more > 2.4 ? "hr" : more < -2.4 ? "en" : first;
+}
 // Between two guesses that are equally near ("deth": death, depth) the one that makes sense as a question wins.
 export function likeliest(r, search, embed) {
   if (!r.changed || !r.others.length) return r.text;

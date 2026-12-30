@@ -60,19 +60,22 @@ export const asked = {
     for (let n = MOST; n; n >>= 1) if (store.set("asked", l.slice(0, n))) return;      // no room left: keep fewer
   },
   put: (l) => store.set("asked", l),
+  // say: the language the question is written in; lang: that of the books it was asked in. Each language has its own history.
+  own: (x) => (x.say || x.lang) === LANG,
+  mine: () => asked.all().filter(asked.own),
   title: (x) => x.t || x.q.replace(/^./u, (c) => c.toUpperCase()),      // t: the question written properly (write() in spelling.js)
   // Takes out the questions that out() names; they can be brought back for a few seconds. draw: shows the list again
   drop(out, draw) {
     const l = asked.all(), x = l.filter(out); if (x.length) asked.put(l.filter((y) => !out(y))); draw(); if (!x.length) return;
     toast(T("Question deleted", "Pitanje obrisano"), () => { const now = asked.all(); asked.put([...now, ...x.filter((y) => !now.some((z) => z.at === y.at))].sort((a, b) => b.at - a.at)); draw(); });
   },
-  // Questions kept before they were written properly, or while the word lists were missing.
+  // Questions kept before they were written properly and told apart by language, or while the word lists were missing.
   async tidy(draw) {
-    if (asked.all().every((x) => x.t)) return;
+    if (asked.all().every((x) => x.t && x.say)) return;
     try {
-      const { Speller, title } = await import("./spelling.js"), { WORDS } = await import("./parts.js"), s = {};
+      const { Speller, title, tongue } = await import("./spelling.js"), { WORDS } = await import("./parts.js"), s = {};
       for (const l of ["hr", "en"]) { const r = await fetch(`${ROOT}m/${WORDS}/${l}.txt`); if (!r.ok) return; s[l] = new Speller(await r.text(), l); }
-      asked.put(asked.all().map((x) => (x.t ? x : { ...x, t: title(x.q, s, x.lang) || x.q }))); draw();
+      asked.put(asked.all().map((x) => (x.t && x.say ? x : { ...x, t: x.t || title(x.q, s, x.lang) || x.q, say: tongue(x.q, s, x.lang) }))); draw();
     } catch { /* they are shown as they were typed */ }
   },
 };

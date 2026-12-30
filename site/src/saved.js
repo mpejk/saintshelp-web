@@ -1,4 +1,4 @@
-// The notebook: questions with the passages each was given, and the passages saved by hand.
+// The notebook: questions in the language of the page with the passages each was given, and the passages saved by hand.
 import { $, $$, saved, asked, home, esc, T, HR, LANG, plain, full, card, markSaved, toast } from "./app.js";
 import { icons, bin } from "./parts.js";
 
@@ -12,16 +12,16 @@ const again = (x) => `${home(x.lang)}?${new URLSearchParams({ q: x.q, ...(x.in &
 const writers = (x) => [x.lang !== LANG && T("in the Croatian books", "u engleskim knjigama"), ...new Set(x.a.map((p) => p.who))].filter(Boolean).join(" · ");
 
 function counts() {
-  const a = asked.all().length, k = saved.all().length;
+  const a = asked.mine().length, k = saved.all().length;
   $("#tab-asked small").textContent = a || ""; $("#tab-kept small").textContent = k || "";
   $("#asked .empty").hidden = a > 0; $("#kept .empty").hidden = k > 0;
   $("#export").hidden = !(a + k); $("#clear").hidden = !a || $("#asked").hidden;
 }
 function draw() {
   let last = "", h = "";
-  for (const x of asked.all()) {
+  for (const x of asked.mine()) {
     const d = near(x.at); if (d !== last) h += `<h2 class="day">${esc(d)}</h2>`; last = d;
-    h += `<div class="q"><details data-at="${x.at}"><summary><b lang="${x.lang}">${esc(asked.title(x))}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${asked.title(x)}`)}">${bin}</button></div>`;
+    h += `<div class="q"><details data-at="${x.at}"><summary><b lang="${LANG}">${esc(asked.title(x))}</b><small>${esc(writers(x))}</small></summary><div class="a"></div></details><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${asked.title(x)}`)}">${bin}</button></div>`;
   }
   list.innerHTML = h; kept.innerHTML = saved.all().map((q) => card(q, icons)).join(""); markSaved(kept); counts();
   for (const b of $$("[data-act=save]", kept)) {              // here a saved passage can only be taken out
@@ -38,7 +38,7 @@ function fill(d) {
 list.addEventListener("toggle", (e) => { if (e.target.open) fill(e.target); }, true);
 list.addEventListener("click", (e) => {
   const b = e.target.closest("[data-del]"); if (!b) return;
-  const l = asked.all(), at = +b.dataset.del, i = l.findIndex((x) => x.at === at); if (i < 0) return draw();
+  const l = asked.mine(), at = +b.dataset.del, i = l.findIndex((x) => x.at === at); if (i < 0) return draw();
   asked.drop((x) => x.at === at, redraw); ($$(".q .bin", list)[Math.min(i, l.length - 2)] || $("#tab-asked")).focus({ preventScroll: true });
 });
 kept.addEventListener("click", (e) => {
@@ -67,19 +67,19 @@ tabs.forEach((t, i) => {
 });
 function route() {                                            // #asked, #kept, or #q… : one question, opened
   const m = location.hash.match(/^#q(\d+)$/), d = m && $(`details[data-at="${m[1]}"]`);
-  tab(location.hash === "#kept" || (!location.hash && !asked.all().length && saved.all().length) ? "kept" : "asked");
+  tab(location.hash === "#kept" || (!location.hash && !asked.mine().length && saved.all().length) ? "kept" : "asked");
   if (d) { d.open = true; fill(d); d.scrollIntoView({ block: "start" }); }
 }
 draw(); route(); addEventListener("hashchange", route);
 addEventListener("storage", redraw); addEventListener("savedchange", redraw);
 
 $("#clear").addEventListener("click", () => {
-  if (!confirm(T("Delete all questions from this device?", "Obrisati sva pitanja s ovog uređaja?"))) return;
-  const l = asked.all(); asked.put([]); draw(); $("#tab-asked").focus();
-  toast(T("All questions deleted", "Sva su pitanja obrisana"), () => { const now = asked.all(); asked.put([...now, ...l.filter((x) => !now.some((y) => y.at === x.at))]); draw(); });
+  if (!confirm(T("Delete all your questions in English from this device?", "Obrisati sva vaša pitanja na hrvatskom s ovog uređaja?"))) return;
+  const l = asked.mine(); asked.put(asked.all().filter((x) => !asked.own(x))); draw(); $("#tab-asked").focus();
+  toast(T("All questions deleted", "Sva su pitanja obrisana"), () => { const now = asked.all(); asked.put([...now, ...l.filter((x) => !now.some((y) => y.at === x.at))].sort((a, b) => b.at - a.at)); draw(); });
 });
 $("#export").addEventListener("click", () => {
-  const p = (q) => plain(q) + "\n" + full(q.url), l = asked.all(), k = saved.all(), a = document.createElement("a");
+  const p = (q) => plain(q) + "\n" + full(q.url), l = asked.mine(), k = saved.all(), a = document.createElement("a");
   const text = [l.length && T("QUESTIONS", "PITANJA"), ...l.map((x) => `${asked.title(x)}\n${day(x.at)}\n\n${x.a.map(p).join("\n\n")}`), k.length && T("SAVED PASSAGES", "SPREMLJENI ODLOMCI"), ...k.map(p)].filter(Boolean).join("\n\n\n");
   a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" })); a.download = "saintshelp.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 });

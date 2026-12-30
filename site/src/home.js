@@ -41,21 +41,21 @@ async function passage(gid) {
 }
 
 // ---- the notebook ----
-let danger = false, given = [], said = "", read = "", proper = "";        // proper: the question written properly; read: as it was understood, when a word was typed wrong; said: the line that tells so
+let danger = false, given = [], said = "", read = "", proper = "", say = "";        // proper: the question written properly; say: the language it is written in; read: as it was understood, when a word was typed wrong; said: the line that tells so
 // A question and its first three passages are written down on this device, except when someone may be in danger: nobody else should find that here.
 function note() {
   if (danger || !last || !given.length) return;
-  const x = { q: q.value.trim(), lang: LANG, in: where.value, where: where.value && where.selectedOptions[0].textContent, at: Date.now(), a: given, ...(proper && { t: proper }) };
+  const x = { q: q.value.trim(), lang: LANG, in: where.value, where: where.value && where.selectedOptions[0].textContent, at: Date.now(), a: given, ...(proper && { t: proper }), ...(say && { say }) };
   if (note.done === at && asked.has(x)) return; if (!note.fresh && asked.has(x)) return;      // coming back to a list is not asking again
   note.done = at; asked.add(x);
 }
 function before() {
-  const same = (a, b) => asked.title(a) === asked.title(b), all = asked.all(), l = all.filter((x) => (all.find((y) => same(y, x) && y.lang === LANG) || all.find((y) => same(y, x))) === x).slice(0, 3), box = $("#before"); box.hidden = !l.length; if (!l.length) return;
-  box.innerHTML = `<h2>${T("Your last questions", "Vaša posljednja pitanja")}</h2><ul>${l.map((x) => `<li><a href="${BASE}saved/#q${x.at}" lang="${x.lang}">${esc(asked.title(x))}</a><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${asked.title(x)}`)}">${bin}</button></li>`).join("")}</ul><p class="all"><a href="${BASE}saved/#asked">${T("All your questions", "Sva vaša pitanja")}</a></p>`;
+  const same = (a, b) => asked.title(a) === asked.title(b), all = asked.mine(), l = all.filter((x) => (all.find((y) => same(y, x) && y.lang === LANG) || all.find((y) => same(y, x))) === x).slice(0, 3), box = $("#before"); box.hidden = !l.length; if (!l.length) return;
+  box.innerHTML = `<h2>${T("Your last questions", "Vaša posljednja pitanja")}</h2><ul>${l.map((x) => `<li><a href="${BASE}saved/#q${x.at}">${esc(asked.title(x))}</a><button type="button" class="bin" data-del="${x.at}" aria-label="${esc(`${T("Delete the question", "Obriši pitanje")}: ${asked.title(x)}`)}">${bin}</button></li>`).join("")}</ul><p class="all"><a href="${BASE}saved/#asked">${T("All your questions", "Sva vaša pitanja")}</a></p>`;
 }
 $("#before").addEventListener("click", (e) => {
   const b = e.target.closest("[data-del]"); if (!b) return; const i = $$(".bin", $("#before")).indexOf(b), x = asked.all().find((y) => y.at === +b.dataset.del); if (!x) return before();
-  asked.drop((y) => asked.title(y) === asked.title(x), before);       // also when it was asked in the books of the other language 
+  asked.drop((y) => asked.own(y) && asked.title(y) === asked.title(x), before);       // also when it was asked in the books of the other language 
   const l = $$(".bin", $("#before")); (l[Math.min(i, l.length - 1)] || q).focus({ preventScroll: true });
 });
 // The books of the other language are one tap away.
@@ -66,7 +66,7 @@ const elsewhere = (foreign) => `${foreign ? T("Ove su knjige na engleskom.", "Th
 const status = (h) => { $("#status").innerHTML = [said, h].filter(Boolean).join(" "); };
 async function search(text, scope, push, back, exact) {      // exact: take the words as they were typed
   text = text.trim(); if (!text) return;
-  if (push) keep(); clearTimeout(keep.t); last = null; said = ""; read = ""; proper = ""; open = true; given = []; note.fresh = !back;      // after Back the address is already the other one
+  if (push) keep(); clearTimeout(keep.t); last = null; said = ""; read = ""; proper = ""; say = ""; open = true; given = []; note.fresh = !back;      // after Back the address is already the other one
   if (push) history.pushState({}, "", `${BASE}?${new URLSearchParams({ q: text, ...(scope && { in: scope }), ...(exact && { as: "typed" }) })}`);
   at = location.search; history.scrollRestoration = "manual";
   q.value = text; where.value = scope; grow(); q.blur();
@@ -99,7 +99,7 @@ function onMessage({ data: m }) {
   if (m.type === "failed") return fail(m.gone);
   if (m.type === "risk") { danger = true; open = false; $("#direct").innerHTML = helpNote(m.risk, isCroatian(q.value, HR && !location.search.includes("from=en"))); status(""); show({ stage: "full", ids: meta.care }, 3); return; }      // a misspelled cry for help
   if (m.type !== "results") return;
-  proper = m.title || ""; understood(m.read);
+  proper = m.title || ""; say = m.say || ""; understood(m.read);
   if (m.stage === "words") { if (m.ids.length && !last) show(m); waiting(m.ids.length); return; }
   open = false;
   if (touched && last) { note(); pending = m; status(`<button type="button" class="link" id="better">${T("Closer passages were found. Show them", "Pronađeni su bliži odlomci. Prikaži ih")}</button>`); $("#better").onclick = () => { show(pending); pending = null; scrollTo({ top: 0 }); }; return; }
@@ -117,7 +117,7 @@ function keep() { clearTimeout(keep.t); if (last && !results.hidden) try { histo
 
 // m.lead: when passages were chosen by hand for this question, only those come first, be it one; the others wait behind the button
 async function show(m, count = m.lead || 3, y = null) {
-  const mine = id; if (m.read && !said) { proper ||= m.title || ""; understood(m.read); } if (m.theme) subjects([m.theme]); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
+  const mine = id; say ||= m.say || ""; if (m.read && !said) { proper ||= m.title || ""; understood(m.read); } if (m.theme) subjects([m.theme]); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
   if (!m.ids.length) {
     last = null; list.innerHTML = ""; $("#more").hidden = true;
     return status(`<b>${T("No passage here answers that well enough.", "Nijedan odlomak ne odgovara dovoljno dobro.")}</b> ${where.value ? `<button type="button" class="link" id="wide">${T("Search all books", "Traži u svim knjigama")}</button>` : T(`Try it in other words, or <a href="${BASE}themes/">choose a subject</a>.`, `Pokušajte drugim riječima ili <a href="${BASE}themes/">odaberite temu</a>.`)} ${HR || m.foreign ? elsewhere(m.foreign) : ""}`), $("#wide")?.addEventListener("click", () => search(q.value, "", true));
@@ -134,7 +134,7 @@ async function show(m, count = m.lead || 3, y = null) {
     if (first && !h.length) { fail(); return false; }
     if (first) list.innerHTML = ""; first = false; list.insertAdjacentHTML("beforeend", h.join("")); markSaved(list); $("#more").hidden = n >= shown.length;
     if (!last || last.ids !== m.ids) given = $$(".quote", list).slice(0, 3).map(describe);
-    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, theme: m.theme, far: m.far, read: m.read, title: m.title, n }; keep(); if (m.stage === "full" && !lost) note();
+    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, theme: m.theme, far: m.far, read: m.read, title: m.title, say: m.say, n }; keep(); if (m.stage === "full" && !lost) note();
     if (lost && m.stage === "full") status(T("Some passages could not be loaded. Check your connection.", "Neki se odlomci nisu mogli učitati. Provjerite vezu."));
     return true;
   };
