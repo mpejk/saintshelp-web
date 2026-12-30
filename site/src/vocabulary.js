@@ -80,8 +80,8 @@ export function expand(q, hint = false) {
   let text = q.trim(); const hr = isCroatian(q, hint);
   let sure = false; if (hr) { const c = croatian(q); sure = c.known > 1; add(c.other.join(" "), 1); text = [...new Set(c.known ? c.out : c.other)].join(" "); }      // an unknown word may be a name
   add(text, 1);
-  const extra = [];
-  for (const w of new Set(rawWords(text))) { const m = MODERN.get(w); if (m) { add(m, 0.45); extra.push(m); } }
-  return { weights, text, extra: extra.join(" "), foreign: hr, sure };
+  const extra = [], groups = new Map([...weights.keys()].map((t) => [t, []]));      // each word asked, with the words that may stand for it
+  for (const w of new Set(rawWords(text))) { const m = MODERN.get(w); if (m) { const own = terms(w)[0]; if (groups.has(own)) groups.get(own).push(...terms(m)); add(m, 0.45); extra.push(m); } }
+  return { weights, text, extra: extra.join(" "), foreign: hr, sure, groups: [...groups].map(([t, l]) => [t, ...l]) };
 }
 export { stem };

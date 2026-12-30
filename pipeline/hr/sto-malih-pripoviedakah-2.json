@@ -2,7 +2,7 @@
  "title": "Sto malih pripoviedakah za mladež, II. dio",
  "author": "Christoph von Schmid",
  "dates": "1768.–1854.",
- "about": "Njemački katolički svećenik, augsburški kanonik, pisac pripovijedaka za mladež. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+ "about": "Njemački katolički svećenik, augsburški kanonik, pisac pripovijedaka za mladež",
  "translator": "Ivan Filipović",
  "edition": "Zagreb, naklada L. Hartmana, 1867.",
  "written": "",
@@ -16,10 +16,6 @@
  "start": "^@@Vierne sestrice$",
  "stop": "^Sadržaj",
  "text": [
-  [
-   "kao\\s+Ciganin(?=\\s+psovao)",
-   "[…]"
-  ],
   [
    "^80, Pastir",
    "80. Pastir"
@@ -406,6 +402,7 @@
   "žepovah",
   "žepove",
   "žepovih",
-  "žepu"
+  "žepu",
+  "Ciganin"
  ]
 }

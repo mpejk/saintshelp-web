@@ -2,9 +2,7 @@
 """Compute one vector per Croatian passage with the full model (see embed.py). Vectors are cached by text, so only new or changed passages are computed.
 
     EDITION=hr node site/dump.mjs > passages.jsonl
-    python3 pipeline/hr_embed.py MODEL_FOLDER passages.jsonl CACHE.npz OUT.npy RAW
-
-Passages that are never shown (hr_pack.py) are not computed: their row is zero.
+    python3 pipeline/hr_embed.py MODEL_FOLDER passages.jsonl CACHE.npz OUT.npy
 
 The words are cut with data/hr/vocab.txt, exactly as in the browser (run hr_model.py first). THREADS=n limits the processor cores, half of them by default."""
 import hashlib, json, os, re, sys, time
@@ -46,18 +44,17 @@ class Model:
         return v / np.linalg.norm(v, axis=1, keepdims=True)
 
 if __name__ == "__main__":
-    mdir, inp, cache, out, raw = sys.argv[1:6]; M = Model(mdir)
+    mdir, inp, cache, out = sys.argv[1:5]; M = Model(mdir)
     rows = [json.loads(l) for l in open(inp, encoding="utf8")]; txt = [heading(r["h"]) + r["t"] for r in rows]
     key = [hashlib.sha1((M.cfg["name"] + t).encode()).hexdigest()[:20] for t in txt]
     try: z = np.load(cache); have = dict(zip(z["k"].tolist(), z["v"]))
     except FileNotFoundError: have = {}
-    from hr_pack import hidden; hide, _ = hidden(rows, raw)
-    todo = sorted({k: t for k, t, x in zip(key, txt, hide) if not x and k not in have}.items(), key=lambda x: len(x[1])); B = 16
+    todo = sorted({k: t for k, t in zip(key, txt) if k not in have}.items(), key=lambda x: len(x[1])); B = 16
     print(len(rows), "passages,", len(todo), "to embed", flush=True); t0 = last = time.time()
     def save(): np.savez(cache + ".new.npz", k=np.array(list(have)), v=np.array(list(have.values()), np.float16)); os.replace(cache + ".new.npz", cache)
     for i in range(0, len(todo), B):
         b = todo[i:i + B]
         for (k, _), v in zip(b, M.embed([x[1] for x in b])): have[k] = v.astype(np.float16)
         if time.time() - last > 120: save(); last = time.time(); print(i + len(b), "of", len(todo), round((i + len(b)) / (last - t0), 1), "per second", flush=True)
-    save(); V = np.stack([have[k] if not x else np.zeros(384) for k, x in zip(key, hide)]).astype(np.float32); V -= V[~hide].mean(0); V[hide] = 0      # what all passages have in common (see hr_model.py)
+    save(); V = np.stack([have[k] for k in key]).astype(np.float32); V -= V.mean(0)      # what all passages have in common (see hr_model.py)
     np.save(out, V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-9)); s = time.time() - t0; print("done", round(s), "s,", round(len(todo) / max(s, .1), 1), "passages per second")

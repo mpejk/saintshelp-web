@@ -2,9 +2,9 @@
  "title": "Sveti Ćirilo i Metod",
  "author": "Dominik Bartolini",
  "dates": "1813. – 1887.",
- "about": "Kardinal Rimske Crkve (Domenico Bartolini), prestojnik Svetoga zbora obreda. Ovdje su prva tri poglavlja njegove knjige: cijeli život svete braće, od poslanstva među Hazare do smrti i ukopa svetoga Metoda",
+ "about": "Kardinal Rimske Crkve (Domenico Bartolini), prestojnik Svetoga zbora obreda. Život svete braće, s okružnicom Lava XIII. Grande munus, poglavljem o njihovim grobovima i svetim moćima i dodatkom o slikama svetih Petra i Pavla u Vatikanu",
  "translator": "pop Ivan Danilo",
- "edition": "Zadar, Brzotiskom „Narodnoga lista“, 1885. Izostavljeni su predgovori, okružnica Grande munus, bilješke pod crtom, četvrto poglavlje (o grobovima i svetim moćima) i dodatak; na mjestu izostavljene skrižaljke kozarskih pokrajina stoji […].",
+ "edition": "Zadar, Brzotiskom „Narodnoga lista“, 1885. Bilješke pod crtom i latinski izvornik okružnice, otisnut usporedo s prijevodom, nisu uneseni.",
  "written": "",
  "shelf": "lives",
  "order": 63,
@@ -15,11 +15,1083 @@
  "twin": "",
  "fix": [
   [
+   "(?<!\\w)KkojI(?!\\w)",
+   "koji"
+  ],
+  [
+   "(?<!\\w)Kkoji(?!\\w)",
+   "koji"
+  ],
+  [
+   "(?<!\\w)ĆIRILA(?!\\w)",
+   "ĆIRILA"
+  ],
+  [
+   "(?<!\\w)ČIRILA(?!\\w)",
+   "ĆIRILA"
+  ],
+  [
+   "(?<!\\w)oosvadu(?!\\w)",
+   "osvadu"
+  ],
+  [
+   "(?<!\\w)Paltrijarhe(?!\\w)",
+   "Patrijarhe"
+  ],
+  [
+   "\\.sve(?!\\w)",
+   "sve"
+  ],
+  [
+   "(?<!\\w)dragocjena\\. prenes(?!\\w)",
+   "dragocjena, prenes"
+  ],
+  [
+   "'Pape(?!\\w)",
+   "Pape"
+  ],
+  [
+   "(?<!\\w)moljnu\\. ponapr(?!\\w)",
+   "moljnu ponapr"
+  ],
+  [
+   "(?<!\\w)osta- \\.vivši(?!\\w)",
+   "ostavivši"
+  ],
+  [
+   "(?<!\\w)većene\\. '",
+   "većene."
+  ],
+  [
+   "(?<!\\w)Rondinini\\. kaž(?!\\w)",
+   "Rondinini, kaž"
+  ],
+  [
+   "(?<!\\w)Ćirila ",
+   "Ćirila"
+  ],
+  [
+   "\\.to našas(?!\\w)",
+   "to našas"
+  ],
+  [
+   "(?<!\\w)0- stavi(?!\\w)",
+   "ostavi"
+  ],
+  [
+   "(?<!\\w)0- snov(?!\\w)",
+   "osnov"
+  ],
+  [
+   "(?<!\\w)S/lič(?!\\w)",
+   "slič"
+  ],
+  [
+   "< Iz(?!\\w)",
+   "Iz"
+  ],
+  [
+   "(?<!\\w)crkokovnih(?!\\w)",
+   "crkovnih"
+  ],
+  [
+   "(?<!\\w)Briačislav ž(?!\\w)",
+   "Briačislav, ž"
+  ],
+  [
+   "(?<!\\w)0-stavivši(?!\\w)",
+   "ostavivši"
+  ],
+  [
+   "(?<!\\w)Klimenta\\.“ X(?!\\w)",
+   "Klimenta.“"
+  ],
+  [
+   "(?<!\\w)Ćirilai(?!\\w)",
+   "Ćirila"
+  ],
+  [
+   "(?<!\\w)izablude(?!\\w)",
+   "zablude"
+  ],
+  [
+   "(?<!\\w)zitja(?!\\w)",
+   "žitja"
+  ],
+  [
+   "_pokle(?!\\w)",
+   "pokle"
+  ],
+  [
+   "(?<!\\w)viosti(?!\\w)",
+   "viesti"
+  ],
+  [
+   "(?<!\\w)svjedjer(?!\\w)",
+   "svedjer"
+  ],
+  [
+   "(?<!\\w)stvarma(?!\\w)",
+   "stvarima"
+  ],
+  [
+   "(?<!\\w)Vangelju(?!\\w)",
+   "Vangjelju"
+  ],
+  [
+   "(?<!\\w)zgod4(?!\\w)",
+   "zgoda"
+  ],
+  [
+   "(?<!\\w)Znanostii(?!\\w)",
+   "Znanosti"
+  ],
+  [
+   "(?<!\\w)rieču(?!\\w)",
+   "riečju"
+  ],
+  [
+   "(?<!\\w)apostoskom(?!\\w)",
+   "apostolskom"
+  ],
+  [
+   "(?<!\\w)vječnje(?!\\w)",
+   "vječne"
+  ],
+  [
+   "(?<!\\w)uzdrzuje(?!\\w)",
+   "uzdržaje"
+  ],
+  [
+   "(?<!\\w)ČIRILA(?!\\w)",
+   "ĆIRILA"
+  ],
+  [
+   "(?<!\\w)Ceskoga(?!\\w)",
+   "Českoga"
+  ],
+  [
+   "(?<!\\w)Prvošveštenik(?!\\w)",
+   "Prvosveštenik"
+  ],
+  [
+   "(?<!\\w)Boronij(?!\\w)",
+   "Baronij"
+  ],
+  [
+   "(?<!\\w)neprocjenivi(?!\\w)",
+   "neprocjenjivi"
+  ],
+  [
+   "(?<!\\w)znanostii(?!\\w)",
+   "znanosti"
+  ],
+  [
+   "(?<!\\w)riečma(?!\\w)",
+   "riečima"
+  ],
+  [
+   "(?<!\\w)hrvatškim(?!\\w)",
+   "hrvatskim"
+  ],
+  [
+   "(?<!\\w)kašnju(?!\\w)",
+   "kušnju"
+  ],
+  [
+   "(?<!\\w)gornj(?!\\w)",
+   "gornji"
+  ],
+  [
+   "(?<!\\w)vjestaka(?!\\w)",
+   "vještaka"
+  ],
+  [
+   "(?<!\\w)ocrtai(?!\\w)",
+   "ocrta"
+  ],
+  [
+   "(?<!\\w)APOSTOLORVM(?!\\w)",
+   "APOSTOLORUM"
+  ],
+  [
+   "(?<!\\w)Vangjela(?!\\w)",
+   "Vangjelja"
+  ],
+  [
+   "(?<!\\w)iizgledu(?!\\w)",
+   "izgledu"
+  ],
+  [
+   "(?<!\\w)ožtjka(?!\\w)",
+   "ožujka"
+  ],
+  [
+   "(?<!\\w)Vatisanskoga(?!\\w)",
+   "Vatikanskoga"
+  ],
+  [
+   "(?<!\\w)Apostoljskim(?!\\w)",
+   "Apostolskim"
+  ],
+  [
+   "(?<!\\w)stakloi(?!\\w)",
+   "staklo"
+  ],
+  [
+   "(?<!\\w)Dicve(?!\\w)",
+   "Dieve"
+  ],
+  [
+   "(?<!\\w)ivelika(?!\\w)",
+   "velika"
+  ],
+  [
+   "(?<!\\w)dodaiku(?!\\w)",
+   "dodatku"
+  ],
+  [
+   "(?<!\\w)kulugjera(?!\\w)",
+   "kalugjera"
+  ],
+  [
+   "(?<!\\w)Motodom(?!\\w)",
+   "Metodom"
+  ],
+  [
+   "(?<!\\w)Cirla(?!\\w)",
+   "Cirila"
+  ],
+  [
+   "(?<!\\w)stoljna(?!\\w)",
+   "stolna"
+  ],
+  [
+   "(?<!\\w)odioku(?!\\w)",
+   "odielu"
+  ],
+  [
+   "(?<!\\w)razmislanju(?!\\w)",
+   "razmišljanju"
+  ],
+  [
+   "(?<!\\w)dau(?!\\w)",
+   "dan"
+  ],
+  [
+   "(?<!\\w)oćinskoga(?!\\w)",
+   "očinskoga"
+  ],
+  [
+   "(?<!\\w)Girilovo(?!\\w)",
+   "Ćirilovo"
+  ],
+  [
+   "(?<!\\w)naipisima(?!\\w)",
+   "natpisima"
+  ],
+  [
+   "(?<!\\w)dvojijici(?!\\w)",
+   "dvojici"
+  ],
+  [
+   "(?<!\\w)pripoviedju(?!\\w)",
+   "pripoviedju"
+  ],
+  [
+   "(?<!\\w)rrečma(?!\\w)",
+   "riečma"
+  ],
+  [
+   "(?<!\\w)pć u(?!\\w)",
+   "po"
+  ],
+  [
+   "(?<!\\w)ispustivši(?!\\w)",
+   "ispustivši"
+  ],
+  [
+   "(?<!\\w)vruiku(?!\\w)",
+   "vrutku"
+  ],
+  [
+   "(?<!\\w)shvativo(?!\\w)",
+   "shvatimo"
+  ],
+  [
+   "(?<!\\w)Pav6(?!\\w)",
+   "Pavò"
+  ],
+  [
+   "(?<!\\w)bikup4(?!\\w)",
+   "biskupâ"
+  ],
+  [
+   "(?<!\\w)Ceh4(?!\\w)",
+   "Čehâ"
+  ],
+  [
+   "(?<!\\w)Korutan4(?!\\w)",
+   "Korutanâ"
+  ],
+  [
+   "(?<!\\w)Pap&",
+   "Papâ"
+  ],
+  [
+   "(?<!\\w)0očima(?!\\w)",
+   "očima"
+  ],
+  [
+   "(?<!\\w)Uiril(?!\\w)",
+   "Ćiril"
+  ],
+  [
+   "(?<!\\w)jirilu(?!\\w)",
+   "Ćirilu"
+  ],
+  [
+   "(?<!\\w)Uarigracki(?!\\w)",
+   "Carigracki"
+  ],
+  [
+   "(?<!\\w)Car ",
+   "Car"
+  ],
+  [
+   "(?<!\\w)podig6(?!\\w)",
+   "podigò"
+  ],
+  [
+   "(?<!\\w)stek6(?!\\w)",
+   "stekò"
+  ],
+  [
+   "(?<!\\w)poš6(?!\\w)",
+   "pošò"
+  ],
+  [
+   "(?<!\\w)Čirilo(?!\\w)",
+   "Ćirilo"
+  ],
+  [
+   "(?<!\\w)Čirila(?!\\w)",
+   "Ćirila"
+  ],
+  [
+   "(?<!\\w)Čiril(?!\\w)",
+   "Ćiril"
+  ],
+  [
+   "(?<!\\w)Čirilu(?!\\w)",
+   "Ćirilu"
+  ],
+  [
+   "(?<!\\w)Ciril(?!\\w)",
+   "Ćiril"
+  ],
+  [
+   "(?<!\\w)Cirila(?!\\w)",
+   "Ćirila"
+  ],
+  [
+   "(?<!\\w)Ciriiu(?!\\w)",
+   "Ćirilu"
+  ],
+  [
+   "(?<!\\w)Cirilu(?!\\w)",
+   "Ćirilu"
+  ],
+  [
+   "(?<!\\w)Cirilo(?!\\w)",
+   "Ćirilo"
+  ],
+  [
+   "(?<!\\w)S\\. 0\\. Pap(?!\\w)",
+   "S. O. Pap"
+  ],
+  [
+   "(?<!\\w)S\\. 0\\.",
+   "S. O."
+  ],
+  [
+   "(?<!\\w)Ćirilai Metoda(?!\\w)",
+   "Ćirila i Metoda"
+  ],
+  [
+   "(?<!\\w)došć(?!\\w)",
+   "došò"
+  ],
+  [
+   "(?<!\\w)pošoć(?!\\w)",
+   "pošò"
+  ],
+  [
+   "(?<!\\w)0- ",
+   "o-"
+  ],
+  [
+   "(?<!\\w)crljenkom(?!\\w)",
+   "crljenkom"
+  ],
+  [
+   "(?<!\\w)Hadrijan Il(?!\\w)",
+   "Hadrijan II"
+  ],
+  [
+   "(?<!\\w)Hadrijana Il(?!\\w)",
+   "Hadrijana II"
+  ],
+  [
+   "(?<!\\w)nam sei ovo(?!\\w)",
+   "nam se i ovo"
+  ],
+  [
+   "(?<!\\w)Methodium\\.'Ali(?!\\w)",
+   "Methodium. Ali"
+  ],
+  [
+   "(?<!\\w)persequens:!",
+   "persequens:"
+  ],
+  [
+   "(?<!\\w)Dei; !ito(?!\\w)",
+   "Dei; i to"
+  ],
+  [
+   "(?<!\\w)S anctorum(?!\\w)",
+   "Sanctorum"
+  ],
+  [
+   "\\(A rchiv tir(?!\\w)",
+   "(Archiv für"
+  ],
+  [
+   "\\(G esehehtsquellen(?!\\w)",
+   "(Geschichtsquellen"
+  ],
+  [
+   "(?<!\\w)Geschichteder(?!\\w)",
+   "Geschichte der"
+  ],
+  [
+   "(?<!\\w)etvenerabile(?!\\w)",
+   "et venerabile"
+  ],
+  [
+   "(?<!\\w)discipulisslovenicis(?!\\w)",
+   "discipulis slovenicis"
+  ],
+  [
+   "(?<!\\w)bispupskim(?!\\w)",
+   "biskupskim"
+  ],
+  [
+   "(?<!\\w)sveće- \\.ništvo(?!\\w)",
+   "svećeništvo"
+  ],
+  [
+   "(?<!\\w)li- “bera diseipulos(?!\\w)",
+   "libera discipulos"
+  ],
+  [
+   "(?<!\\w)Čommemo0- ratio(?!\\w)",
+   "Commemoratio"
+  ],
+  [
+   "(?<!\\w)eratetmultis(?!\\w)",
+   "erat et multis"
+  ],
+  [
+   "(?<!\\w)G rčko(?!\\w)",
+   "Grčko"
+  ],
+  [
+   "(?<!\\w)bea--\\| tum(?!\\w)",
+   "beatum"
+  ],
+  [
+   "(?<!\\w)do- kaz(?!\\w)",
+   "dokaz"
+  ],
+  [
+   "(?<!\\w)vela\\.po(?!\\w)",
+   "vela po"
+  ],
+  [
+   "(?<!\\w)podmetnuto\\. po(?!\\w)",
+   "podmetnuto, po"
+  ],
+  [
+   "(?<!\\w)braća\\. prie(?!\\w)",
+   "braća, prie"
+  ],
+  [
+   "(?<!\\w)g 1851(?!\\w)",
+   "g. 1851"
+  ],
+  [
+   "(?<!\\w)Koceljem(?!\\w)",
+   "Koceljem"
+  ],
+  [
+   "(?<!\\w)pribljegli(?!\\w)",
+   "pribjegli"
+  ],
+  [
+   "(?<!\\w)potkrpima(?!\\w)",
+   "potkrpina"
+  ],
+  [
+   "(?<!\\w)Zlatnompragu(?!\\w)",
+   "Zlatnompragu"
+  ],
+  [
+   "(?<!\\w)vražđebno(?!\\w)",
+   "vraždebno"
+  ],
+  [
+   "(?<!\\w)raskomađana(?!\\w)",
+   "raskomadana"
+  ],
+  [
+   "(?<!\\w)p\\.\\. stolicu(?!\\w)",
+   "p. stolicu"
+  ],
+  [
+   "(?<!\\w)Rim;ali(?!\\w)",
+   "Rim; ali"
+  ],
+  [
+   "(?<!\\w)saaxit(?!\\w)",
+   "sanxit"
+  ],
+  [
+   "(?<!\\w)devehnut(?!\\w)",
+   "devehunt"
+  ],
+  [
+   "(?<!\\w)po- \\| kazuje(?!\\w)",
+   "pokazuje"
+  ],
+  [
+   "(?<!\\w)dies VIdie(?!\\w)",
+   "die VI die"
+  ],
+  [
+   "(?<!\\w)certamina Methodii(?!\\w)",
+   "certamina Methodii"
+  ],
+  [
    "\\bNikola i (?=pozvao|preminu)",
    "Nikola I "
+  ],
+  [
+   "(?<!\\w)pć u(?!\\w)",
+   "po u"
+  ],
+  [
+   "(?<!\\w)do- kaz(?!\\w)",
+   "dokaz"
+  ],
+  [
+   "'je okol(?!\\w)",
+   "je okol"
+  ],
+  [
+   "(?<!\\w)Hadrian 1l\\.",
+   "Hadrian II."
+  ],
+  [
+   "(?<!\\w)kanunik4(?!\\w)",
+   "kanunikâ"
+  ],
+  [
+   "(?<!\\w)Ćirila1 Metoda(?!\\w)",
+   "Ćirila i Metoda"
+  ],
+  [
+   "(?<!\\w)filo-Z0fa(?!\\w)",
+   "filozofa"
+  ],
+  [
+   "(?<!\\w)M etod(?!\\w)",
+   "Metod"
+  ],
+  [
+   "(?<!\\w)slogaivida(?!\\w)",
+   "sloga i vida"
+  ],
+  [
+   "(?<!\\w)zanaćije\\.",
+   "zanaćije"
+  ],
+  [
+   "(?<!\\w)Petra l Pavla(?!\\w)",
+   "Petra i Pavla"
+  ],
+  [
+   "(?<!\\w)Pri poviedanju(?!\\w)",
+   "Pripoviedanju"
+  ],
+  [
+   "(?<!\\w)U natoč(?!\\w)",
+   "Unatoč"
+  ],
+  [
+   "(?<!\\w)u natoč(?!\\w)",
+   "unatoč"
+  ],
+  [
+   "(?<!\\w)Metodu, Nab(?!\\w)",
+   "Metodu. Nab"
+  ],
+  [
+   "(?<!\\w)Ćirilau(?!\\w)",
+   "Ćirila"
+  ],
+  [
+   "(?<!\\w)ozlatjen\\. svetih(?!\\w)",
+   "ozlatjen, svetih"
+  ],
+  [
+   "(?<!\\w)ipak\\. nije(?!\\w)",
+   "ipak nije"
+  ],
+  [
+   "(?<!\\w)i pć u(?!\\w)",
+   "i po u"
+  ],
+  [
+   "(?<!\\w)fil o- Z0fa(?!\\w)",
+   "filozofa"
+  ],
+  [
+   "(?<!\\w)se 0osv(?!\\w)",
+   "se osv"
+  ],
+  [
+   "(?<=[a-zčćšžđ]{5})\\.(?= (?:i|a|ali|da|koji|koja|koje|kojega|kojemu|to|po|nego|jer|te|pa|kako|gdje|kad|kada|što)\\b)",
+   ","
+  ],
+  [
+   "(?<=[^\\W\\d_])-_ ?(?=[a-zčćšžđ])",
+   ""
+  ],
+  [
+   "(?<=[^\\W_])_ ?(?=[^\\W_])",
+   " "
+  ],
+  [
+   "_",
+   ""
+  ],
+  [
+   "(?<=\\s)[.,;:'*•■|°^~]+(?=[a-zčćšžđ]{2})",
+   ""
+  ],
+  [
+   "(?<=\\s)[|\\\\~^•■*°<>]+(?=\\s)",
+   ""
+  ],
+  [
+   "(?<!\\w)[0O]- ?(?=[a-zčćšžđ]{3})",
+   "o"
+  ],
+  [
+   "  +",
+   " "
   ]
  ],
  "text": [
+  [
+   "^= Til$",
+   "\n"
+  ],
+  [
+   "^ad Vii =$",
+   "\n"
+  ],
+  [
+   "^že ix =$",
+   "\n"
+  ],
+  [
+   "^1 Koji u Hristovoj vjeri živeći nakon mnogo vremena\\npovratiše dušu Hristu, svete primjere za sobom ostavljajući po\\-\\ntomcima do današnjega dneva\\.$",
+   "\n"
+  ],
+  [
+   "^i\\-$",
+   "\n"
+  ],
+  [
+   "^' Za našega vremena, našega radi naroda, zakoga niko nigda\\nskrbio nije, do vrline podiže učitelja našega blaženoga Metoda\\.$",
+   "\n"
+  ],
+  [
+   "^_ ži —$",
+   "\n"
+  ],
+  [
+   "^! Učitelja našega blaženoga Metoda za našega vremena,\\nnašega radi naroda, koga sve vrline i borbe s ovim Bogu u\\-\\ngodnim muževima pojedince prispodobiti ne stidimo se\\.$",
+   "\n"
+  ],
+  [
+   "^= xu \\-$",
+   "\n"
+  ],
+  [
+   "^—xv —$",
+   "\n"
+  ],
+  [
+   "^! A ti zgora sveta i poštovana glavo, tvojim molitvama\\npogledavši na nas koji tebe želimv, oslobodi učenike tvoje od\\nsvake pogibeli, i šireći nauk i progoneći jeres\\.$",
+   "\n"
+  ],
+  [
+   "^xi —$",
+   "\n"
+  ],
+  [
+   "^! Takodjer i sada Bugarsku zemlju osvjetlaše ovih zadnjih\\nvremena blaženi oci i učitelji, svietli naucima i čudesima,\\nživotom i besjedom, postavljeni o desnu Bogu\\.$",
+   "\n"
+  ],
+  [
+   "^e xvi —$",
+   "\n"
+  ],
+  [
+   "^1 Oj trudi i borbe Metoda i Trojica u svojstvima pomu\\-\\nčena! na biskupsku stolicu podižu ili pače kroz ovoga stolicu\\nponizuju, i koliko je kroz Metoda sjajna bila i mnozim svietila\\ntoliko je kroz Viknika u spilju tmine zašla\\.\\n+kk$",
+   "\n"
+  ],
+  [
+   "^= xvi! —$",
+   "\n"
+  ],
+  [
+   "^1 U prievodu je zemljovid izostavljen iz nestašice rezbara,\\na svaki zemljovid onih strana može štiocu služiti uz skrižaljku,\\nkoju će na svom mjestu nači\\. Prev\\.$",
+   "\n"
+  ],
+  [
+   "^— xx —$",
+   "\n"
+  ],
+  [
+   "^— xXxiv —$",
+   "\n"
+  ],
+  [
+   "^—_ st —$",
+   "\n"
+  ],
+  [
+   "^— XXvi —$",
+   "\n"
+  ],
+  [
+   "^— XVI —$",
+   "\n"
+  ],
+  [
+   "^\\$$",
+   "\n"
+  ],
+  [
+   "^—_ii4 —$",
+   "\n"
+  ],
+  [
+   "^1 Nicola Signorile u Pismohrani Colenna, Cud\\. II, A 50,\\nlist 45, 1\\.\\n+De Ecclesia Sancti Clementis\\.\\n+»iln Ecclesia Sancti Clementis sunt infrascriptae Sanstorum\\nReliquiae videlicet \\. \\.\\.\\. Item de Reliquiis Sancti Grisogoni,\\nSancti Stephani Pa ge, Sancti Alexandri, Sancti Calixti, Sancti\\nBonifacii, Sancti Pantaleonis, Sanctorum Prothi et Jacinti,\\nSANCTI CYRILLI, Sanctorum Nerei et Archilei \\.\\.\\.\\.\\. “ etc\\.$",
+   "\n"
+  ],
+  [
+   "^— 115 —$",
+   "\n"
+  ],
+  [
+   "^! Franciscus del Sodo ms\\. Cod\\. Vatic\\., qui sua aetate\\nSancti Cyrilli sacellum ex dextero latere Basilicae ad ingre\\-\\ndientium erectum fuisse tradis, ibique corpus ejus rewuiescere\\.\\n\\(Ita tradit Rondininius in sua Basilica Sancti Clementis\\)\\.$",
+   "\n"
+  ],
+  [
+   "^\\- 1168 —$",
+   "\n"
+  ],
+  [
+   "^1 Baronius in Annotationibus ad Martyrologium Ro\\-\\nmanum\\.\\n+»Porro iidem \\(SS\\. Cqrillus et Metodius\\) Romae morientes\\nmiraculis clari sepulti sunt, quorum sacras reliquias nuper sub\\naltari in ejusdem ecclesiae \\(S\\. Clementis\\) sacello pervetusto\\nrepertas esse accepi“\\.\\n+\\. \\* Fr\\. Angoli Rocca Camertis Ordin\\. s\\. Augustini Aposto\\-$",
+   "\n"
+  ],
+  [
+   "^—_ žu —$",
+   "\n"
+  ],
+  [
+   "^' Joannes Dubrovius in Historia Bohemiae, Lib\\. II\\.\\n+\\. »Quum Svatoplukus Rex in Clerum saeviret omni\\-\\nbusque sceleribus et vitiis homo sanguinarius flagraret, beatus\\nMethudius gregis sui perditionem ferre non valens, Romam i\\-\\nterum redierit, atque illic ex hac luce migraverit, in Ecclesia\\nsancti Clementis sepultus“\\. ,\\n+\\* Coletus in Illyrico sacro, tom\\. VIII, str\\. 296, not\\. 4\\.\\n+nCyrillum et Methodium supremum diem Romae obiisse$",
+   "\n"
+  ],
+  [
+   "^— 118$",
+   "\n"
+  ],
+  [
+   "^_ 119 —$",
+   "\n"
+  ],
+  [
+   "^—_ #0 —$",
+   "\n"
+  ],
+  [
+   "^_ swi$",
+   "\n"
+  ],
+  [
+   "^! P\\. Theodorus Moreto apud Bolland\\. Acta Sanctorum,\\nloc\\. sap\\. citat\\.\\n+\"Nuper visitabam Ecclesiam Collegiatam Brunensem S\\.\\nPetri ubi in thesauro ejusdem Ecelesiae S\\. Cyrilli Episcopi, et\\ncum S\\. Methodio Apostolo Moraviae, os brachii integrum mihi\\nostensum est in antiquissima argentea theca inclusum“\\.\\n+\\* Seribit nempe an\\. 1062 frater M\\. praepositus de Ray\\-\\ngrad S\\. \\(Severo\\) Pragensi episcopo, se invenisse in libro quodam,\\nqui est ecclesiae S\\. Petri in Bruna et iscribitur his verbis:\\nIncipiunt traditiones et portiones ecclesiae S\\. Petvi in monte —\\nin cujus initiante charta prima conscriptus est sequens notitiae\\ntenor in hunc modum: \\+ C \\+\\. In nomine patris et fllii et spi\\-\\nritus sancti, Amen\\. Anno ab incarnatione Domini nostri Jesu\\nChristi DCCCLXXXIIII, consecrata est haec Ecclesia in ho\\-\\nnore beatorum Petri et Pauli principum Apostolorum Dei per\\nreverendissimum in Christo patrem Methodium archiepiscopum\\nMaravensem, ipso eorundem festi die dicato, ac prima ejus dos\\nin Brne et Luze confirmabatur scripti tenore coram Zuatoplch\\nduce glorioso et populo illegibili\\. Amen in eternum\\. Amen,\\namen, \\- Et hio finis\\.$",
+   "\n"
+  ],
+  [
+   "^— i —$",
+   "\n"
+  ],
+  [
+   "^1 Eminentissime ac Illustrissime Domine Cardinalis\\.\\n+Aestimatissimis literis, quas Eminentia Tua die XIII A\\-\\n\\.prilis a\\. co\\. mihi scribere dignata, satisfacturus, haec ad bene\\-\\nvolam notitiam referre mihi honori duco\\.\\n+Quae P\\. Theodorus Moretus in Volumine I Sanctorum\\nActorum a\\. 1630 de reliquiis S\\. Cyrilli, Moraviae Apostoli, in\\nEcclesia Collegiata \\(nunc Cathedrali\\) SS\\. Petri et Pauli Brunae\\nasservatis scripsit, veritate omnino nitebantur\\. Juxta antiquas\\nrelationes in Arehivio Capituli Brunensis obvias Dr\\. Augustinus\\nKasebrod, vulgo Olomucensis dictus, Ececlesiarum Cathedralis\\nOlomucensis et Collegiatae Brunensis ab a\\. 1506\\-1513 Praepo\\-\\nsitus, Wladislai Bohemiae et Hungariae Regis Secretarius su\\-\\npremus, vir ob insignem eruditionem, cujus multa documenta\\nscripto reliquerat, aetate sua celebratissimus, praeter insignem\\nparticulam S\\. Crucis, in pura aurea magna cruce inclusam\\n\\(quae hodie adhuc in Ecclesia Brunensi extat\\) etiam brachium\\nS\\. Cyrilli Moraviae Apostoli, magna argentea theca ornatum\\n+Eeclesine Collegiatae SS\\. Petri et Pauli Brunae dono dedit\\.“\\nAb hoc tempore thesaurus hic sacer fidelissime in Ecclesia me\\-\\nmorata custodiebatur, atque quibusdam in solemnitatibus, prae\\-\\nsertim in festo SS\\. Cyrilli et Methodii publice exponebatur fi\\-\\ndelium osculo honorandus\\. Testes huius sunt ,Inventaria“ an\\-\\ntiqua, quae adhucdum supersunt\\. Sic in Inventariis latino ser\\-\\nmone scriptis de a\\. 1646, 1655 commemoratur ,Brachium ar\\-\\ngenteum cum Reliquiis S\\. Cyrilli Moraviae Apostoli“; item in\\nInventariis germanico idiomate exaratis a\\. 1751, 1493\\. 1801\\n1805 scribitur ,Brachium S\\. Cyrilli, Moraviae Aposloli argento\\ninclusum\\.“\\n+Veruntamen in Iventario a, 1811 exarato et reliquis ye\\-\\n+—_ 128 —\\n+što je donio g\\. 1680 0\\. Mureto, to jest da se kost\\nsamo s\\. Cirila hranila u Zbornoj Crkvi ss\\. Apostola\\nPetra i Pavla sada Stolnoj u Brnu\\. Pa nam pripo\\-\\npovieda kako su te svete moći nabavljene, to jest:\\nNaučitelj Agustin Kasebrod, obično nazvan Olomucki,\\nPrestojnik Stolne Olomucke i Zborne Crkve u Brnu od\\ng\\. 1906\\-1513, poglaviti tajnik Vladislava kralja Ueskoga\\ni Ugarskoga, glasoviti muž svoga vremena i znatan\\nsa svoje učenosti, koje je ostavio svjedožbu u svojim\\npismima, darova Zbornoj Crkvi ss\\. Apostola Petra i\\n+centioribus nulla amplius mentio hujus sancti brachii occurrit\\.\\nQuum nimirum anno 1811, ut reipubblicae continuis bellis ad\\-\\nversus Napoleonem gerendis exhaustae succurreretur, Ecclesiae\\.\\nsuppellečtilem argenteam fere omnem pubblici aerarii usibus\\ntradere juberentur, etiam Ecclesia Cathedralis Brunensis quae\\-\\ncumque vasa sacra Argentea \\(una monstrantia seu Ostensorio\\nro SS Sacramento excepta\\) et proin etiam argenteam thecam,\\nin qua brachium S\\. Cyrilli inclusum erat, publicis usibus tra\\-\\ndidit Qua occasione, quod maxime dolendum est, ipsum san\\-\\nctum brachium, incuria verosimiliter Canonici, qui tunc Custo\\-\\ndis munus obibat, deperditum est, nec unquam; non obstantibus\\ninvestigationibus diligentissimis seriori tempore institutis, detegi\\npotuit\\.\\nDe cetero in Monasterio Rayhradensi Ord\\. S\\. Benedicti\\nprope Brunam asservatur ad hunc usque diem particula ,de\\nrachio S\\. Cyrilli Episcopi Moravorum Apostoli“, quam Capi\\-\\ntulum Brunense, ut sigillum ejus adhuc illaesum et inscriptio\\ntestatur, saeculo XVIII\\. memorato Monasteri> donaverat\\. Haec\\nreferens atque intimos profundissimae venerationis sensus insimul\\nprofitens cum manuum osculo persevero\\nEminentiae tuaoe Illustrissimae\\n+Brunae Mor\\. die 20\\. Aprilis 1881\\.\\n+Humillimus et devotissimus\\n1 Carolus Noetting\\nEpiscopus\\nEminentissimo ac Illustrissimo\\nDomino Domino\\nDominico S\\. R\\. E\\. Cardinali Bartolinio$",
+   "\n"
+  ],
+  [
+   "^_ id \\-$",
+   "\n"
+  ],
+  [
+   "^_ 15 —$",
+   "\n"
+  ],
+  [
+   "^! Slavni pisac ovoga djela, uzoriti Stožernik Bartolini, pokle\\nje ova njegova knjiga već tiskana izišla, sabrao je novih podataka\\no moćima ss\\. Cirila i Metoda, i pismom 4 svibnja 1882 meni\\nih poslao, da ih prevodu njegova djela dodadem\\.\\n+Nadovezujući na nedjelo franceskom vojskom počinjeno u\\ncrkvi s\\. Klimenta g\\. 1798, uzoriti Stožernik piše ovako:\\n+»Ob ovoj povjesnoj zgodi nadostavljam rukopisnu uspo\\-\\n»menu, našastu, ovo ima koji mjesec, u pismohrani tajnice uzor\\.\\n»stožernika Namjesnika izvadjenu iz, bilježničkoga pisma, iz\\nnkoje se vidi da su g\\. 1798 moći s\\. Girila prenesene u crkvu\\n»8: Maria in Vallicella, nazvanu Nova Crkva, pa nekoliko dana\\n»kzašnje opet povraćene u crkvu s\\. Klimenta i sahranjene pod\\n»otar s\\. Dominika gdje su i prie bile, a potle otole izvadjene i\\nnrastrkane, kako sam u knjizi pripovjedio“\\.\\n+\\.\\n+ra\\n1\\n+_ 196$",
+   "\n"
+  ],
+  [
+   "^Evo u izvorniku bilježničkih pisama, koja se na ti prenos\\nodnose\\.\\n+Per gli atti del Notaro Parchetti del 1798, del quale,\\noggi, anno 1882, & il successore Notaro Regio Cassio\\.\\n+nSanti Cirillo e Metodio a di 18 agosto 1798\\.\\n+»Essendomi io inf\\.o Notaro portato ad istanza della V\\.\\nnCong ne dell'Oratorio di Roma, e per essa il cittadino P\\. Lo\\-\\n»renzo Agostini Sagrestano maggiore della Chiesa di S\\. Maria\\nsin Vallicella, nella Chiesa di S\\. Clemente, unitamente al cit\\-\\n»tadino Luigi Especo Segretario della municipalita del 3 Cir\\-\\n»condario, ed il cittadino Gio: Battista Rasi, ed entrati in detta\\n»OChiesa, e pervenuti alValtare che sta subito che si entra alla\\n»destra della porta dedicato a S\\. Domenico, por mezzo del cit\\-\\nntadino Gio: Batt\\.a Altanesi e suo compagno Bartolomeo si &\\n»aperta la ferrata di metallo dorato sigillata con due sigilli di\\n»Plombo con arma, fu estratto un vaso di marimo con coper\\-\\n»Chio, ed apertolo, si vidde esservi entro delle ossa mischiate\\n»con terra coperte da un pezzo di marmo serpentino, e secondo\\n»le memorie e testimonianze del Cardinal Baronio il d\\.\\* O\\.\"\\nzAgostini dice di certo che vi sono rinchiuse le Reliquie dei\\n»55\\. Cirillo e Metodio, il vaso fu subito rinchiuso, e non si tocco\\n»Cosa veruna, essendovi stato anche presente un P\\. Domenicano\\n»Irlandese\\.\\n+»Qual vaso il med\\.\" Citt\\.\" P\\. Agostini lo fece porre in\\npuna carrozza ed entratovi esso e li Cittadini Luigi Especo e\\n»Giov: Batt\\.a Rasi con me Notaro, & stato trasportato alla sud\\.\\n»V\\. Chiesa di S\\. Maria in Vallicella, e fu rinchiuso entro Val\\-\\n»tare vicino alla cassa del Corpo di S\\. Filippo Neri\\. Ora ecc\\.\\n»non solo ecc\\. presenti sud\\.i testimoni\\.\\n+A di 27 Agosto 1798\\.\\n+»Alla presenza del Citt\\. Saverio Passeri Vicegerente di\\n»Roma, e del Ci\" Gioachino Giaciuti suo Segretario e testi\\-\\n»moni infri e delli Cittii Saverio Agostini Sagrestano_ mag\\-\\n»giore della V\\. Chiesa di S\\. M\\.a in Vallicella e Gio: Batt\\.a\\n+\\- 127 —$",
+   "\n"
+  ],
+  [
+   "^nRasi fu aperto il vaso ritrovato nella chiesa di S\\. Clemente,\\nne trasportato in d\\.a Chiesa di S\\. M\\.a in Vallicella, conforme\\n»apparisce dal Rogito di tal consegna rogato il 18 agosto, al\\n»duale ecc\\. ed apertosi il detto vaso e riconosciuto, vi fu messa\\n»Sopra una lastra di piombo e furonvi posti i sigilli di piombo\\.\\n»Di poi queste SS\\. Reliquie furono restituite alla detta Chiesa\\n»di S\\. Clemente, e riposte nello stesso altare, ecc\\. ecc\\. ecc\\.“\\n+Moći pak s\\. Cirila, sačuvane u Rajhradskom manastiru\\ndospješe g\\. 1881 u Rim, evo kako:\\n+»Moći s\\. Čirila, koje su za Slavenskog hodočašća prošaste\\n»godine izložene bile u crkvi s\\. Klimenta, jesu one, o kojima\\n»u svojoj knjizi kažem, da se nahode u benedkitinskom manastiru\\n»Rajhradskom, blizu Brna, odkle ih je prigodom hodočašća \\-\\nndonio jedan kalugjer onoga manastira S\\. O\\. Papi Lavu XIII\\n»na dar\\.“\\n+Napokon piše uzoriti Stožernik o istim močima i ovo:\\n+nDruga još oveća kost sahranjena jest u stolnoj crkvi s\\.\\n» Vida u Zlatnompragu, od koje O\\. Martinov kaže da je otki\\-\\nnnut ulomak i darovan drugoj crkvi\\. Pri meni se nahodi na\\-\\nncrt te kosti\\. potvrdjen svjedožbom stožernika Miroslava knjaza\\n»Firstenberga, Olomuckoga nadbiskupa\\. “\\n+Odovle se razabire, ako su svetogrdnom grabeži i sramot\\-\\nnim nehajstvom tjelesa ss Apostola slavenskih rastrošena i iz\\-\\ngubljena, ipak je božija Providnost po gdjekoji ostanak svetih\\nmoći sačuvala vječitomu Rimu, gdje su ss\\. Čirilo i Metod pri\\-\\nmili apostolsku vlast, Bogom sudjena njihova poslanstva u sla\\-\\nvenski rod, i onoj zemlji gdje su poglavito tu vlast vršili!\\n+Još mi budi dopušteno ovdje i to opaziti, kako se potvr\\-\\ndjuje da su prevratne franceske vojske posvuda himbeno utaža\\-\\nvale strah, uzbudjen pri svom dolazku, da potle prevarene narode\\nucvile\\. Rimljani su povjerovali, da će one mirnou Rimu boraviti,\\npa povratiše na svoje mjesto skrivene isprva svete moći, a kad\\ntamo te vojske počiniše na njima poznato razgrdje; Dubrovčani\\ngostoljubivo otvoriše njima vrata svoga grada, da se u njem\\nodmore, a one okrenu Dubrovnik i dubrovčane pod svoj že\\-\\nljezni jaram!\\n+Prevoditelj\\.\\n+_ 18 —$",
+   "\n"
+  ],
+  [
+   "^— 129 —$",
+   "\n"
+  ],
+  [
+   "^1 U popisu moči Vatikanskoga hrama, kojije napisao Gia\\-\\ncomo Grimaldi g\\. 1617, izmedju ostalih pod br 48 štije se:\\n» Tabula SS\\. Imaginum Apostolorum Petri et Pauli, quae ap\\-\\nparuerunt Costantino Imperatori\\.\\n+Fol\\. 52\\. Tabula antiquissima altitudinis trium palmorum\\ncum dimidio, in qua conspiciuntur uplotae imagines Salvatoris\\nNostri, et apostolorum Petri et Pauli, qui apparuerunt Costan\\-\\ntino Imperatori, quando divina gratia excitatus Christi fidem\\nsuscipere decrevit\\. In summitate yconae in rota est imago Sal\\-\\nvatoris Nostri Jesu Cristi\\. A dexteris ejus beatus Petrus scrip\\-\\nturae rotulum manu gerens; a sinistris Beatus Paulus librum$",
+   "\n"
+  ],
+  [
+   "^184 —$",
+   "\n"
+  ],
+  [
+   "^sinistra, et dextera elevata in actu praedicationis umbilico te\\-\\nnus efficti: supra eorum capita leguntur ipsorum Apostolorum\\n«nomina literis rubris Ruthenis, ut Rutheni Episcopi, qui sub\\nClemente VIII ad unionem Ecclesiae venerunt me audiente af\\-\\nfirmarunt\\. Infra Costantinus Maximus pronus ante beatum Sil\\-\\nvestrum sacram benedictionem suscipiens ; a lateribus ejus duo\\nnobiles graeco habitu pariter depicti cernuntur\\. Preciosissima\\nReliquia est, et in Christiano Orbe celeberrima\\. In capsa te\\-\\ngente dictas sacras imagines in giro sunt hae Reliquiae loculis\\nocto distinctae: Sanctorum quatuor Coronatorum; De petra ad\\nquam fuit flagellatus Jesus Christus; Sanctorum Vicentii et\\naliorum; Reliquiae Sanctorum Innocentum ; Sancti Sergii Mar\\-\\ntyris; De ossibus, velo, et cute Sanctae Constantiae Virginis ;\\nReliduiae Sancti Antonii, et Sancti Sixti papae et martyris;\\nReliquiae Sancti Quirici Martyris; Item dens saucti Leodegarii\\nMartyris\\.“\\n+“185 —$",
+   "\n"
+  ],
+  [
+   "^1 Fol\\. 77 Appendicis ad n\\. 48, fol\\. 52\\.\\n+»Quomodo Sanctus Silvester Papa ostendit Imperatori Con\\-\\nstantino Tabulam cum Imaginibus Apostolorum Petri et Pauli\\nquae hodie in Vaticana Basilica honorificeutissime asservatur,\\nex quibus Imaginibus tales fuisse qui sibi in somnis apparue\\-\\nrunt confessus est“\\.\\n+2 Cancellieri, De Saorariis Basilicae Vaticanae vol\\. IV,\\n+ag\\. 1691\\. — LXX\\. Prastare slike SS\\. Apostola Petra i Pavlu\\.\\nDve su slike naslikane na dasci i na okviru oko njih štije se:\\n+“In honorem Sanctorum Apostolorum Petri et Pauli Paulus\\nBizonus Romanus hujus Sacrosanctae Basilicae olim Canonicus\\nexornavit\\.“\\n+3 Cancellieri, str\\. 1665\\. \\(Indices Reliquiarum Basilicae Va\\-\\nticanac ab Alpharano adornati\\)\\.\\n+»In 86\\. est Tabula, in qua sunt depictae Imagines San\\-\\nctorum Avostolorum Petri et Pauli, in quorum medio etiam est\\nsanctissima Effigies Salvatoris, quae apparuerunt in quiete Con\\-\\nstantino Imperatori, quando ostensis sibi dictis imaginibns a\\nBeato Silvestro Papa e Soracte monte a se accersito agnovit,\\nconversusque ad fidem ab eodem Beato Silvestro baptizatus,\\net a lepra mundatus; octavo die post susceptum baptismum\\nhanc fabricam Templi\\- primae Sedis Principis Apostolorum ae\\-\\ndificavit, multisque praediis attributis locupletavit, muneribus\\namplissimis exornavit\\. Circumcirca hanc tabulam sunt appositae\\nhae Reliquiae \\. \\.\\. \\.“ etc,$",
+   "\n"
+  ],
+  [
+   "^— 186 —$",
+   "\n"
+  ],
+  [
+   "^18% —$",
+   "\n"
+  ],
+  [
+   "^= 189 —$",
+   "\n"
+  ],
+  [
+   "^_— 140 —$",
+   "\n"
+  ],
+  [
+   "^—idl —$",
+   "\n"
+  ],
+  [
+   "^— la —$",
+   "\n"
+  ],
+  [
+   "^\\-i4 —$",
+   "\n"
+  ],
+  [
+   "^\\-— 145 —$",
+   "\n"
+  ],
+  [
+   "^10$",
+   "\n"
+  ],
+  [
+   "^— 1468 —$",
+   "\n"
+  ],
+  [
+   "^— i —$",
+   "\n"
+  ],
+  [
+   "^—_ 148 —$",
+   "\n"
+  ],
+  [
+   "^— 160 —$",
+   "\n"
+  ],
+  [
+   "^— 11 —$",
+   "\n"
+  ],
+  [
+   "^! Joseph Card\\. Garampi, De Nummo argenteo Benedicti\\nIII P\\. M\\. Dissertatio, Romae 1749, B5 124 et 125\\.\\.\\. ,\\n»Restat adhuc in Vaticanae Basilicae Saorario insignis\\n+Pregledali smo Asemana, ali u razjašnjivanju re\\-\\nčenoga koledara, premda spominje o inim slikama sve\\-\\ntih Apostola Petra i Pavla, ob ovoj Vatikanskoj nema\\nni rieči\\. Svakako njegovo mnenje Garampu izjavljeno\\nnama je dosta; i zato se dragovoljno pridružujemo\\nmnenju veleučenih muževa Garampa i Asemana, i\\npresvietlih Kukuljevića i Račkoga: te pridržavši sebi\\nkašnje da odgovorimo na razloge ovoga zadnjega o\\ndobi one Ikone, izložiti ćemo svoje mnenje\\.\\n+Sva navedena pisma tvrđe, da je ova Ikona pra\\-\\nstara, kakono su to ustvrdila i dva slavna vještaka\\nPrepoštovanim Zborom skoro pozvana i malo više\\nspomenuta: omjera i slog, po slavnom Laisu, da su\\nvizantinski, posve stari, možda iz IX vieka ; a natpisi\\nslavenskim pismenima da znače, što ona pripada Sla\\-\\nvenstvu\\. Razglabajući na ovom temelju predmet slike,\\nmoralo bi se uzeti, pokle je s\\. Metod zajedno s bra\\-\\ntom s\\. Cirlom primio od Hadrijana II biskupsku\\nposvetu, i pokle je njemu iza smrti s\\. Čirila isti Prvo\\-\\nsveštenik potvrdio poslanstvo u Moravljanje uz vi\\-\\nsoku čast od boka Poslanika svim Slavenima, da\\nje on dao naslikati ovu Ikonu komu vizantinskomu\\numjetniku, kojih se mnogo onda u Rimu nahodilo,\\nzabavljenih u naslikavanju svetih Hramova, da bi tim\\n+vetustissima Tabula, in qua Sanctorum Apostolorum Petri et\\nPauli protomae appar&nt\\. Eas Nicolai I, vel Hadriani II tem\\-\\npore depictas fuisse, testatus est mihi doctissimus Praesul Jo\\-\\nsephus Simon Assemannus ejusdem Basilicae Canonicus et Bi\\-\\nbliothecae Vaticanae Praefectus, qui praedictas Apostolorum I\\-\\nmagines doctissime illustravit in Commentario insignis Kalen\\-\\ndarii Graeco\\-Moschi, in eadem Bibliotheca asservati, quod ma\\-\\ngno litterarum bono propediem in lucem est prolaturus\\. Eorum\\nautem Capita nuda prorsus apparent et barbata, prout in ce\\-\\nteris aliis monumentis observantur\\.“$",
+   "\n"
+  ],
+  [
+   "^— 153 —$",
+   "\n"
+  ],
+  [
+   "^! Iz izvješća g\\. 1859, gore pomenuta doznajemo, da je\\nIkona, na kojoj su svete slike, naslikana na dasci navadnoga\\ndrva obično nazvana jablan \\(albuecio\\); a pokle ovo drvo raste u\\nRimskom polju, pruža nam potvrdu da je slikarija naslikana ne\\ninudje nego u Rimu\\.$",
+   "\n"
+  ],
+  [
+   "^10\\*$",
+   "\n"
+  ],
+  [
+   "^—_i4—$",
+   "\n"
+  ],
+  [
+   "^— 155 —$",
+   "\n"
+  ],
+  [
+   "^! In quodam Inventario an\\. 1455 legitur :\\n+»Una Tabula cum ymaginibus Apostolorum Petri et Pauli\\nquae dicitur Constantini, quae est apud altare majus\\.“$",
+   "\n"
+  ],
+  [
+   "^— 1566 —$",
+   "\n"
+  ],
+  [
+   "^— 157 —$",
+   "\n"
+  ],
+  [
+   "^—_ i88—$",
+   "\n"
+  ],
+  [
+   "^— 160 —$",
+   "\n"
+  ],
+  [
+   "^m$",
+   "\n"
+  ],
+  [
+   "^— 162 —$",
+   "\n"
+  ],
+  [
+   "^— 168 —$",
+   "\n"
+  ],
+  [
+   "^— 14 —$",
+   "\n"
+  ],
+  [
+   "^— 166 —$",
+   "\n"
+  ],
+  [
+   "^— 17 —$",
+   "\n"
+  ],
+  [
+   "^— 188 —$",
+   "\n"
+  ],
+  [
+   "^= 169 —$",
+   "\n"
+  ],
+  [
+   "^— #0 —$",
+   "\n"
+  ],
+  [
+   "^— i —$",
+   "\n"
+  ],
+  [
+   "^\\-— 1 —$",
+   "\n"
+  ],
+  [
+   "^_ im —$",
+   "\n"
+  ],
+  [
+   "^— 14 —$",
+   "\n"
+  ],
+  [
+   "^\\-— 175 —$",
+   "\n"
+  ],
+  [
+   "^—l77—$",
+   "\n"
+  ],
+  [
+   "^SLAVENSKIM \\. HODOČASNICIMA\\.\\nKOJI \\. POHODE \\. APOSTOLSKE \\. GROBOVE\\nI\\. SVETKUJU \\. BLAGDAN\\nSVETIH\\nĆIRILA \\. I\\. METODA\\nDOMINIK \\. STOŽERNIK \\. BARTOLINI\\nSJEDINJEN \\. S \\. NJIMA \\. U\\. VJERI \\.I\\. BOGOLJUPSTVU\\n+PRIKAZUJE\\.\\n+Digitized by Google$",
+   "\n•SLAVENSKIM HODOČASNICIMA KOJI POHODE APOSTOLSKE GROBOVE I SVETKUJU BLAGDAN SVETIH ĆIRILA I METODA\n\nDOMINIK STOŽERNIK BARTOLINI SJEDINJEN S NJIMA U VJERI I BOGOLJUPSTVU PRIKAZUJE.\n"
+  ],
+  [
+   "^PREDGOVOR\\.\\n+oso\\n+\\| ma tomu više od stoljeća, što se učenjaci trude$",
+   "\n•PREDGOVOR\n\nIma tomu više od stoljeća, što se učenjaci trude"
+  ],
+  [
+   "^PTIOCIMA PREVODITELJ\\.\\n+Yva je knjiga, kako to sam uzoriti pisac u svom$",
+   "\n•ŠTIOCIMA PREVODITELJ\n\nOva je knjiga, kako to sam uzoriti pisac u svom"
+  ],
+  [
+   "^Digitized by Google\\n+SVETOMU \\. PETRU\\nPOGLAVICI \\. APOSTOLSKOMU\\nI\\nLAVU \\. XIII\\nNJEGOVU \\. NASLIEDNIKU\\nPOP \\. IVAN \\. DANILOV\\nSVOJ \\. TRUD\\nPOSVEĆUJE\\.$",
+   "\n•SVETOMU PETRU POGLAVICI APOSTOLSKOMU I LAVU XIII NJEGOVU NASLIEDNIKU\n\nPOP IVAN DANILOV SVOJ TRUD POSVEĆUJE.\n"
+  ],
+  [
+   "^VENERABILIBVS FRATRIBVS$[\\s\\S]*?(?=^POGLAVJE I\\.$)",
+   "\n•POŠTOVANOJ BRAĆI PATRIARHIMA PRVOSTOLJNICIMA NADBISKUPIMA I BISKUPIMA KATOLIČKOGA SVIETA U MILOSTI I SAOPĆENJU S APOSTOSKOM STOLICOM STOJEĆIMA\n\nPOŠTOVANA BRAĆO POZDRAV I APOSTOSKI VAM BLAGOSLOV\n\nVeliki nalog širiti hristjansko ime, blaženomu Petru Apostoskomu Poglavici i njegovim Nasljednicima osobitim načinom povjeren, Rimske Prvosveštenike potače, da svetoga Vangjelja vjestnike raznim vasione narodima u razna vremena šiljati nastoje, kako bi se činilo da slava i mudrost milostivoga Boga iziskuje. — Toga radi kako Augustina k Britanima na duhovni uzgoj izaslaše, Patrika k Ircima, Bonifacija Germanima, Vilebrorda k Phrisima, Batavima, Belgama, i ine često k drugima; tako i apostolsko zvanje po Slavenskim narodima vršiti, oblast udieliše Ćirilu i Metodu, presvetim mužima, kojih nastojanjem i prevelikim trudima svršeno jest, da oni Vangjeosku svieću ugledaju i da iz neotesana življenja budu na ljucki i prosvietlieni goj prevedeni.\n\nĆirila i Metoda, preplemenitu dvojicu Apostola, ako od čovječega pamtivieka, pominjući njihova dobročinstva, cielo Slavenstvo slaviti nigda ne prestade, ne manjom doisto ljubavi častiti je vikla Rimska Crkva, koja je i obojicu za svega života, na mnogo načina poštovala i jednoga od njih nije htjela smrtnih ostanaka ostati lišena. — S toga je još g. 1863 Slavenskoga roda Cesima, Moravcima i Hrvatima, koji su blagdan na čast Ćirilu i Metodu svake godine dne 9 mjeseca ožujka slaviti običavali, dozvolom Pija IX neumrle uspomene dopušteno, da unapried peti dan mjeseca srpnja svetkuju i časoslovne molitve na Ćirila i Metoda uspomenu vrše. A ne vele po tom, dok je bio Veli Sabor u Vatikanu, mnogi Biskupi od ove Apostolske Stolice prošnjom zapitaše, da njihovo štovanje i stanoviti blagdan bude na svukoliku crkvu raširen. Nu pokle do današnjega dneva ostade stvar neriešena i mienama vremena bje po onim predielima državno stanje promienjeno, zgodan se Nam čini prispio čas, da pomožemo Slavenskim narodima, kojih bezbjednost i spas teško nam na srcu leži. Čim dakle ne trpimo da bi oni u ičem poželili očinsku Našu ljubav, tim hoćemo da se na šire rasprostrani i uzmnoži štovanje presvetih muževa, koji kako njegda sijanjem katoličke vjere, Slavenske narode od pogube na spas prizvaše, tako će ih sada nebeskim odvjetovanjem moćno braniti. Nek se pak svjetlije vidi, kakovi su ti, koje katoličkoj vasioni na poklon i poštovanje prikazujemo, godi Nam njihovih čina povjestnicu na kratko istaknuti.\n\nĆirilo i Metod rodjena braća iz prebogate porodice u Solunu, za rana podjoše u Carigrad, da bi u istom gradu poglavitom na Istoku ljucke knjige izučili. Niti ostade skrivena umna iskra, koju se već onda u mladićima pomaljase; obojica bo brzo veoma prospješe; a navlastito Ćirilo, koji je toliku hvalu u znanosti steko, da je osobite radi časti Mudroslovom nazivan. Ne vele potom Metod se zakalugjeri; a Ćirilo bje dostojnim scienjen, da mu carica Teodora, savjetom Ignatija Patriarhe, povjeri poso obučavanja u hristjanskoj vjeri Kozara, iza Krima naseljenih, koji vrsne svećenike u Carigradu izmolili bijahu. — Toga se on naloga dragovoljno primi. Došav dakle u Kerson u Tauridi, oko domaćega jezika onoga naroda, kako neki kažu, nekoliko je vremena nastojao: i u to vrieme presretnom kobi zgodi mu se, da nadje svete moći s. Klimanta I. P. M., koje je doisto lako pripoznao, koli po pronošenoj starinskoj uspomeni, toli po sidru, s kojim se znalo da je prehrabri mučenik zapoviedju cara Trajana u more utopljen pak onda pokopan. — Stekavši tako dragocienjeno blago, zadje po gradovima i selima u Kozare; koje svojim naukom izučene i Božijim duhom nadahnute, zatrvši mnogostruko sujevierje, Isusu Hristu pribavi. Novu hristjansku općinu najljepše ustanovši, umjerenosti zajedno i ljubavi znamenit primjer dade, kada je sve od domorodaca ponudjene darove odbio, izim slobodjenja robova, koji ime hristjansko spovjedahu. — Onda se veselo u Carigrad povrati, te u Polyehronski monastir, u koji bijaše Metod već ušo, i sami se Ćirilo zakloni.\n\nMedju tim glas o uspješnom djelovanju medju Kozarima stigo bijaše do Rastislava, Moravskoga knjaza. Ovaj, potaknut kozarskim primjerom, zametne dogovor s carem Mihajlom III da dobavi nekoliko vangjeoskih poslenika iz Carigrada, niti je, što željaše, mučno isprosio. Tolikim već činima dična vrlina i poznata u Ćirilu i Metodu da iskrnjima pomognu, želja učiniše, da oni budu odredjeni na otpremu u Moravsku. A kad udariše putem kroz Bugarsku u hristjanskoj vjeri upućenu, nigdje ne propuštiše zgode da nauk sveti ne šire. U Moravsku paka primljeni budu gorućom željom i svećanim veseljem velebrojnoga mnoštva, izišla do državne granice njima na susret. Ne počasiše časa da ne stanu hristjanskim naukom napajati duše i uzdizati ih do uhvanja nebesnoga blaga; i to tolikom snagom, tako radinom prilježnosti, da je ne vele vremena postajalo te je Moravski narod dragovoljno hristjansko ime zagrlio. K tomu je ne malo doprinielo poznavanje slavenskoga jezika, već prie Ćirilom pribavljeno, i mnogo pomogoše obojega Zavjeta knjige, vlastitim naroda govorom prevedene. Zato cieli Slavenski rod vele je njemu dužan, što je ne samo hristjanske vjere, nego i ljucke prosvjete blagodat od njega primio: Ćirilo bo i Metod najprvi iznadjoše sama pismena, kojima se jezik istih Slavena piše i izrazuje, stoga su ne bez razloga kano osnovatelji istoga jezika smatrani.\n\nIz toliko udaljenih i odieljenih zemalja svršenih čina slavu dični glas bijaše u Rimu naviestio. — Te tako kada je Papa Nikola I zapovjedio, da izvrsna braća u Rim dodju, oni namah poslušati odlučiše, i veselo krenuvši put Rima, moći s. Klimenta sobom ponesoše. Kada to začu Hadrijan II, koji bijaše nastupio mjesto umrloga Nikole, pratnjom svećeništva i pučanstva, iskazivanjem velike časti izadje svietlim gostima na susret. Tielo s. Klimenta velikim iznenada čudesima proslavljeno, sjajnim svetkovanjem bje uneseno u hram na samim razvalinama očinskoga doma hrabrenoga mučenika za Cara Constantina sagradjen. Potom Ćirilo i Metod o svom apostolovanju, koje su sveto i trudno obavljali Velikomu Prvosvešteniku pred svećeništvom izvješće položiše. I jer su prekoreni, da su protiva starinskim ustanovama i najsvetijim običajima uradili, što su u vršenju svetoga čina Slavenski jezik rabili, obraniše se razlozima tako tvrdim i sjajnim, da su njima to Prvosveštenik i cielo svećeništvo i pohvalili i odobrili. Onda obojica, pokle su po obliku katoličkoga ispoviedanja izrekli prisegu, i zakleli se da će u vjeri blaženoga Petra i Rimskih Prvosveštenika ostati, od istoga su Hadrijana biskupima nastavljeni i posvećeni, i mnogi njihovi učenici na razne svetih redova stepene redjeni.\n\nBijaše ipak Bogom odredjeno, da Ćirilo u Rimu život svrši godine 869 dne 14 veljače, zreliji vrlinama nego godinama. Iznesen bje javnim sprovodom i veličajnom spravom, sve isto kako je običaj za Rimske Prvosveštenike, i u grob, koji Hadrijan sebi bijaše zgradio, velom čašću bje ukopan. Sveto pokojnika tielo, jer puk rimski nije pustio da bude u Carigrad odneseno, prem je to zahtiovala želja prežalosne majke, premješteno bje u s. Klimenta i sahranjeno blizu njegovih moći, koje je sami Ćirilo toliko godina poklonom čuvao. Kada je pak provožen kroz grad pod svećanim pjesana pjevanjem, ne toliko sprovoda koliko slavja sjajem, činilo se kao da je rimski puk presvetomu čovjeku okušaje nebeske slave prikazivao. Kada je ovo svršeno, Metod zapovjedju i blagoslovom Veloga Prvosveštenika na obični čin apostoskoga zvanja u Moravsku se biskupom povrati. U onoj zemlji duhom postav slika stadu, s dneva na dan to većom skrblju služiti katoličkoj vjeri nastojaše; buntovnim novotarima, da nebi bezumjem mnenja katoličko ime ockvrnili, snažno se opirati; knjaza Svetopluka, Rastislavova nasljednika, u vjeri poučavati; njega istoga s puta svoje dužnosti zašla posvješćivati, prekarati, napokon zabranom svetotajstva kazniti. S ovoga uzroka zadobi mržnju tamnoga i gnusnoga samosilnika, koji ga je u progon izagnao. No malo potle povraćen, zgodnim opomenama izradi, da knjaz promienjena srca znakove pokaže i da razumije što mu je prijašnji život novim redom življenja pokajati. To je pak čudnovato, što budna Metodova ljubav, prošavši preko Moravske granice, kakono je za Ćirila živa do Primorskih i Srpskih doprla, tako je sada i Panonce obuhvaćala, kojih knjaza po imenu Kocelja u katoličkoj vjeri nauči, i u dužnosti uzdrža; i Bugare, koje takodjer s njihovim kraljem Bogorisem u hristjanskoj vjeri potvrdi; i Dalmatince, s kojima je dielio i saopćivao nebeske darove; i Korutane, u kojih se mnogo istrudio da ih privede k poznavanju i štovanju jedinoga Boga pravoga. Nego je to njemu porodilo dosade. Neki bo iz nove hristjanske općine, jer Metodova hrabrena djela i vrlinu nenavidjahu, pred Ivanom VIII Hadrijanovim nasljednikom, njega nevina optužiše sumnjivom vjerom i povriedjenom navadom svojih starijih, koji su pri svetom činu jedino grčki ili latinski jezik a izim tizih nijedan ini rabiti običavali. Tada Prvosveštenik za čistoću vjere i starinske stege preskrban, Metodu u Rim pozvanu zapovjedi da zločine opere i sama sebe očisti. On, kako svedjer bijaše na posluh gotov i oslonjen na svjedočanstvo svoje saviesti, kada je godine 880 pred Ivana i nekoliko biskupâ i rimsko svećeništvo pristupio, lako je predobio, da je sasvim vjeru i stanovito sam držao i ine marljivo učio, koju uz prisustvo i odobravanje Hadrijana izjavljenu, nad grobom poglavice Apostolskoga bijaše prisegom potvrdio: što se pak Slavenskoga jezika u službi božijoj rabljena tiče, da je dobrim razlogom, po dozvoli istoga Hadrijana Prvosveštenika, čemu se sveto pismo ne protivi, po pravu učinio. Kojom besjedom tako se od svakojake sumnje grieha oprosti, da tu namah Metoda Prvosveštenik zagrliv, njegovu nadbiskupku vlast i Slavensko poslanstvo dragovoljno zapovjedi da potvrdjeno ostane. Suviše, izabravši nekoliko biskupa, kojima bi sam Metod priestojao i kojih bi djelom u upravi hristjanstva potpomožen bio, najčasnijim pismom priporučena, cielim punomoćjem njega u Moravsku natrag posla. — Sve ove stvari potle vrhovni Prvosveštenik potvrditi izvoli knjigama na Metoda poslanim, a to kada je ovomu opet bilo nenavidost zlobnika pretrpjeti. Stoga mirnim srcem, s Velim Prvosveštenikom i s cielom rimskom Crkvom tiesnim ljubavi i vjere vezom sjedinjen, sebi doznačen nalog mnogo budnije ispunjati ustrajaše; niti je dugo očekan izvrsni djela plod. Čim bo najprie on glavom Brzivoja Českoga knjaza, potle Ludmilu njegovu ženu kroz jednoga sveštenika na katoličku vjeru privede, na kratko učini da se po onom narodu hristjansko ime dugo i široko razglasi. Isto doba nastojao je da Vangjeosku svieću unese u Poljsku; kamo uljezarši kroz Galič, u Lavovu biskupsku stolicu ustanovi. Otole, kako neki pripovjediše, svrativ se u vlastitoga imena Moskovsku, biskupsku stolicu Kicevsku ustanovi. S ovim doisto nevenulim lovorviencem povrati se u Moravsku k svojima; i ćuteći već da naginje k svrsi vremenitoga života, sam sebi nasliednika odredi; te svećeništvo i puk najpokonjim naucima na krepost opomenuvši, tiho svrši oni život, koji je njemu put k nebu bio. — Kakono je Ćirila Rim, tako je Metoda umirućega Moravska oplakala, izgubljena požalila, na svaki način sprovod mu proslaviši.\n\nOvih zgoda spominjanje, Poštovana Braćo, vele Nam se ugodno pridesi; niti Nas malo gane, kada se daleko natrag obazremo na sjajno izvrsnim početcima, Slavenskih naroda s Rimskom Crkvom sjedinjenje. Dva bo ova hristjanskoga imena širitelja, o kojima smo govorili, iz Carigrada doista k poganim narodima podjoše, ali je ipak trebovalo, da njihovo poslanstvo ova Apostoska Stolica, katoličkoga jedinstva središte, ili uprav zapovjedi, ili, što se veće od jednoga puta dogodilo, da redovito i zakonito potvrdi. Zaista ovdje u Gradu Rimu oni su i o nalogu primljenom razlog dali, i na osvade odgovorili; ovdje su na grobovima Petra i Pavla katoličku vjeru prisegli, i biskupsko posvećenje primili zajedno s vlašću, pridržavši redova razliku, svetu državu ustanovljivati. Napokon odovle je poraba slavenskoga jezika u presvetim činima isprošena; i ove godine deseti se ispunja viek od kada je Ivan VIII V. P. na Svetopluka Moravskoga knjaza ovako pisao: Slavensko pismo … iz koga Bogu dužne hvale odjekuju, pravom hvalimo i u istom jeziku da se Hrista Gospoda Našega nauk i diela pripoviedaju zapoviedamo. Niti čistoj vjeri i nauku šta prieči ili mise u istom slavenskom jeziku pjevati ili sveto Vangjelje, božanstvena li štenja Novoga i Staroga Zavjeta prevedena i istumačena štiti, i cielo ostalo časoslovje pjevati. Koji je običaj nakon mnogo zgoda potvrdio Benedikat XIV apostolskim knjigama god. 1754 dne 15 kolovoza danim. — Rimski Prvosveštenici pak, koliko ih god puta da pomognu zamoliše poglavice, koji su prepostavljeni narodima Ćirila i Metoda trudom na hristjanske obrede prevedenim, nigda nisu skrivili, da bi se poželilo njihove u pripomaganju dobrostivosti, u poučavanju blagosti, u savjetovanju ljubežljivosti, u svakom poslu, gdje bi samo mogli, najizvrsnije dobrovoljnosti. — A pred ostalim Rastislav, Svetopluk, Kocelj, sveta Ludmila, Bogoris znamenitu milošću Prešastnika Naših po zgodi vremena okušali jesu.\n\nNiti je po smrti Ćirila i Metoda zaostala ili oslabila Rimskih Prvosveštenika očinska skrb za Slavenske narode; nego je svedjer prosjala štićenjem u njih svetosti vjere i čuvanjem narodnoga prospjeha. Doista posla Nikola I Bugarima iz Rima svećenike, koji bi narod poučavali, i biskupe Populonskoga i Poratskoga, koji bi novu hristjansku općinu uredili; takodjer u čestim bugarskim prepirkama o svetom pravu on sam najljubeznivije odgovore dade, u kojima i oni, koji su manje Rimskoj Crkvi prijazni, preveliku mudrost hvale i priznaju. Po žalobnoj pak inada nezgodi, hvala idje Inokenta III što je Bugare s katoličkom Crkvom pomirio, a Grgura IX, Inokenta IV, Nikolu IV, Jevgenija IV što su ih u pomirenja milosti uzdržali. — Takodjer prama Bošnjacima i Hercegovcima, opakih mnenja jazvom prevarenim, znamenito je prosjala Prešastnika Naših ljubav, to jest Inokenta III i Inokenta IV, koji iskorieniti iz srdaca zabludu; Grgura IX, Klimenta VI, Pija II, koji svete vlasti stepene po onim krajevima stavno utvrditi nastojahu. — Niti mali ni najzadnji dio svoje skrbi ima se scieniti da su Inokenat III, Nikola IV, Benedikat XI, Klimenat V za Srbe uložili, od kojih su varke na oslablivanje vjere lukavo zgotovljene najprovidnije odvratili. — Dalmatinci jošte i Primorci za postojanost u vjeri i zamjenitost usluga od Ivana X, od Grgura VII, od Grgura IX, od Urbana IV osobitu prijazan i vele dične pohvale dostigoše. Napokon u samoj Sriemskoj Crkvi, šestoga vieka navaljivanjem varvara porušenoj, pa potle milim nastojanjem Stjepana I Ugarskoga kralja uspostavljenoj, mnogo je spomenika Grgura IX i Klimenta XIV dobrohotnosti.\n\nČega radi vidimo da je Bogu zahvaliti, što nam se na ruku prigoda pruža, da Slavenskomu rodu ugodimo, i njima općenu korist učinimo, ne manjim svakako nastojanjem nego se u Našim Prešastnicima u svako doba opazilo. Ovo naime gledamo, ovo jedino želimo, na svaki način nastojati da narodi Slavenskoga poriekla obilnije biskupima i svećenicima oskrbljeni budu; da u ispoviedanju prave vjere, i posluhu istinite Isusa Hrista Crkve budu potvrdjeni, i kušnjom svaki dan to više ušćute, kolika se sila dobara iz ustanova katoličke Crkve u domaći život i u sve državne redove izlieva. One svakako Crkve najveći i najači dio Naše skrbi k sebi prizivlju; niti je šta za čim vruće hlepimo, nego da bi mogli njihovu blagostanju i prospjehu providjeti, i dojednu svedjer sponom sloge s Nama imati sjedinjenu, što je najveća i najbolja sveza bezbjednosti. Ostaje još da pridahne odluke Naše i započeto podpomože bogat milosrdjem Bog. Mi uz to pred njim odvjetnicima uzimljemo Ćirila i Metoda Slavenske naučitelje, kojih kako hoćemo da se štovanje raširi, tako se uzdamo da će Nas nebesno odvjetovanje pomoći.\n\nZapoviedamo dakle da se, na odredjeni dan peti mjeseca srpnja, koji je sretne uspomene Pij IX ustanovio, u koledar Rimske i sveopće Crkve uvrsti, i svakoga godišta svetkuje blagdan svetih Ćirila i Metoda dvostruka manjega obreda Cinom i vlastitom Misom, koje je sveti Zbor nad zakonitim obredima odobrio.\n\nVama pak svima, Poštovana Braćo, nalažemo, da ove Naše Knjige objaviti poskrbite, i što je u njima propisano, da naredite, svi iz crkovnjačkoga reda, koji božiji čin po obredu Rimske crkve služe, neka opslužuju svaki po svojim Crkvama, pokrajnama, gradovima, biskupijama i redovničkim stanovima. Napokon hoćemo, Vašim savjetom i bodrenjem da se svagdje pita i moli u Ćirila i Metoda, milošću kojom su pred Bogom mogući, po cielom Istoku da hristjanstvo štite, proseći katoličkim ljudma postojanost, razlučenim ponovljene s pravom Crkvom sloge želju.\n\nOvo, kako je gore upisano, tako stanovito i tvrdo da bude zapoviedamo, unatoč svetoga Pija V Pape Prešasnika Našega i inim Apostolskim ustanovama o preinaki Časoslova i Misala Rimskoga izdanim, ustavima takodjer i običajima, ako i bespomenima, i ostalim kakvimgod potrivnima.\n\nNebesnih pak darova naziv i poglavite Naše dobrohotnosti zalog, Apostolski blagoslov Vama svima, Poštovana Braćo, i svemu Svećeništvu i puku, pojedinomu od Vas povjerenu, preljubeznivo u Gospodu udieljujemo.\n\nDano u Rimu kod svetoga Petra dne 30 rujna godišta 1880, Prvosveštenstva Našega godišta trećega.\n\nLAV PP. XIII.\n\n"
+  ],
+  [
+   "^POGLAVJE IV\\.$\\n+^O grobima svetih[^\\n]*$",
+   "\n•Poglavje IV. O grobima svetih Ćirila i Metoda i njihovim svetim moćima. Zaključak\n"
+  ],
+  [
+   "^DODATAK\\.$\\n[\\s\\S]*?^HRANJENIM U VATIKANSKOM HRAMU\\.$",
+   "\n•Dodatak. O prastarim velečasnim slikama slavenskim svetih Apostola Petra i Pavla hranjenim u Vatikanskom hramu\n"
+  ],
+  [
+   "^12\\n+Digitized by Google\\n+(?=HaZA)",
+   "\n\n"
+  ],
+  [
+   "^HaZA Lo\\.$",
+   "KRAJ TEKSTA"
+  ],
   [
    "(^harač i knjaza prednje Bugarske, koji ga je njima\\n+plaćao još za vremena istoga Teophana '\\. Ovomu je)$\\n[\\s\\S]*?(?=^piscu dostojno vjerovati, jer je bio dopisao svoj lje-\\n+topis do XI godišta carevanja Kostantina Poganjenja,$)",
    "\\1\\n"
@@ -453,8 +1525,8 @@
    "\\1\\n"
   ],
   [
-   "(^sio Mariji, koja bijaše Ecclesia synodalis, zboma\\n+mi \\| Crkva, u koju je pokopan s\\. Metod\\.)$[\\s\\S]*\\Z",
-   "\\1\\n\\nKRAJ TEKSTA"
+   "(^sio Mariji, koja bijaše Ecclesia synodalis, zboma\\n+mi \\| Crkva, u koju je pokopan s\\. Metod\\.)$",
+   "\\1"
   ],
   [
    "(^jezik\\. Uzam grčka slova, njima doda ih nekoliko, što)\\n+(?=^je sam izmislio, i tako složi bukvicu vlastitoga svoga$)",
@@ -538,7 +1610,7 @@
   ],
   [
    "^bernije u ovoj skrižaljci naznačene\\.$",
-   "bernije u ovoj skrižaljci naznačene. […]"
+   "bernije u ovoj skrižaljci naznačene.\n\nKozarska zemlja prispodobljena s Ruskom Carevinom. Imena gubernijâ ili pokrajinâ; zemljopisne milje četvorne; gubernije spadaju na:\n\nNa istok, na Istočnu Rusiju: 1. Gubernija Astrakanska, brž polovica, oko 1400,00; 2. Saratovska, brž ciela, oko 2000,00.\n\nNa sjever, na Veliku Rusiju: 1. Gubernja Voroneška, ciela, 1209,42; 2. Kurska, ciela, 818,41; 3. Tambovska, dvie tretine, oko 800,00; 4. Orelska, ciela, 856,99; 5. Tulska, ciela, 554,99; 6. Rjasanska, dvie tretine, oko 400,00; 7. Kalugska, brž ciela, oko 570,00; 8. Moskovska, brž ciela, oko 580,00; 9. Smolenska, posve mali dio; 10. Pensaska, brž polovica, oko 300,00.\n\nNa zapad, na Zapadnu Rusiju: 1. Gubernija Mohilevska, brž polovica, oko 440,00; 2. Podoljska, brž polovica, oko 400,00. Na Malu Rusiju: 1. Gubernija Karkovska, ciela, 985,16; 2. Poltavska, ciela, 896,66; 3. Crnigovska, ciela, 999,88; 4. Kijevska, ciela, 913,96.\n\nNa jug, na Južnu Rusiju: 1. Pokrajna Besarabska, ciela, oko 653,00; 2. Gubernja Kersonska, ciela, 1332,03; 3. Krimska, brž ciela, oko 1160,00; 4. Pokrajna Donskih Kozaka, ciela, 2934,03; 5. Gubernija Jekaterinoslavska, ciela, 1205,20; 1. Gubernija Predkavkaska, ciela, oko 3000,00. 25,418,79.\n\n"
   ],
   [
    "^Kada je Carica javila želju Kozar4 patrijarhi I-$",
@@ -1947,14 +3019,30 @@
   [
    "^• POGLAVJE III\\.\\n+(S\\. Metod[^\\n]*Moravsku) - (Obrati[^\\n]*)\\n+([^\\n]*narod) - ([^\\n]*)\\n+([^\\n]*Crkve) - (Povrati[^\\n]*Moravsku) - ([^\\n]*)\\.$",
    "• Poglavje III. \\1. \\2 \\3. \\4 \\5. \\6. \\7"
+  ],
+  [
+   "^» ?\\\"?(?=\\S)",
+   ""
+  ],
+  [
+   "^[,‚]{1,2}(?=[A-ZČĆŠŽĐ])",
+   "„"
+  ],
+  [
+   "(?<=[\\s(:])[,‚]{1,2}(?=[A-ZČĆŠŽĐa-zč])",
+   "„"
+  ],
+  [
+   "(?<=[a-zčćšž“»).,]) ?[*'!’]+(?= [A-ZČĆŠŽĐ(]|$)",
+   ""
   ]
  ],
- "start": "^• Poglavje I\\.",
+ "start": "^• ?SLAVENSKIM HODOČAS",
  "stop": "^KRAJ TEKSTA",
  "heads": [
   [
    1,
-   "^• "
+   "^• ?"
   ]
  ],
  "titled": false,

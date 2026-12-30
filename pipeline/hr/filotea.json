@@ -13,9 +13,117 @@
  "file": 0,
  "evidence": "SV. FRANJO SALEŠKI: UVOD U POBOŽNI ŽIVOT (FILOTEA). PRIREDIO: ZBOR DUHOVNE MLADEŽI SENJSKE. ZAGREB 1922. KNJIGOTISKARA C. ALBRECHT. — Nihil obstat: Dr. Josephus Lončarić, censor. Imprimatur: Zagreb, 4. travnja 1922., Dr. Dominicus Premuš, episcopus, vicarius generalis.",
  "rights": "Sv. Franjo Saleški † 1622. Prijevod je objavljen 1922. bez imena prevoditelja (predgovor: „Jedan svećenik senjske biskupije ponovno ga pohrvatio prema izvorniku“); rok za bezimeno djelo teče od objave.",
- "start": "^•Posvetnica Isusu",
+ "start": "^•Predgovor$",
  "stop": "^SADRŽAJ\\.",
  "text": [
+  [
+   "^PREDGOVOR\\.$[\\s\\S]*?^Zbor duhovne mladeži senjske\\.$",
+   "¤Predgovor\n\nEvo ti, čitatelju, djela stara, ali nezastarjela. Prvi put ugleda svijet 1609. Odonda iziđe mnogo puta, bi prevedeno na nekih dvadesetak jezika, a evo, danas je isto onako mlado, svježe i prikladno kao i prije 313 godina.\n\nPisac je ovoga djela veliki biskup, veliki svetac i crkveni naučitelj, the gentleman saint, — kako ga zove Leigh Hunt — sv. Franjo Saleski. Rodio se 21. kolovoza 1567. u gradu Salesu kod Annecyja u Savoji. Učio je filozofiju i teologiju u Parizu 1580./84., a pravo u Padovi 1584./88. Na želju roditelja postade odvjetnikom, ali ga srce povuče u svećenički stalež. Roditelji pristadoše i mladi Franjo bi 1593. zaređen za svećenika. Iza šest godina postade pomoćnikom ženevskoga biskupa, kojega naslijedi 1602. Preminu na povratku iz Avignona 1622. Vazda u poslu, to propovijedajući, to ispovijedajući, to svjetujući i karajući, to rješavajući razne poteškoće, pri koncu života izjavi, da se ni cigli dan nije mogao baviti samo s dragom knjigom. A ipak je napisao mnogo divotnih djela neprocjenljive vrednote. Najznamenitija su mu djela: Le Livre des Controverses, la Défense de l' Etendard de la Sainte Croix, Traite de l' Amour de Dieu (remekdjelo) i L' Introduction á la vie dévote. Ovo je posljednje djelo postalo od listova, što ih je sv. biskup pisao svojoj rođakinji gospođi Lujzi Charmoisy, a poslije štošta nadodao. Glavno je klasičko izdanje izašlo 1619.\n\nTo je djelo pohrvatio prvi put jedan svećenik nadbiskupije zagrebačke i dva puta objelodanio pod naslovom Filotea ili Bogomila, jer sveti biskup neprestano govori u njemu Bogomili misleći na svaku kršćansku dušu, koja teži za pobožnim životom.\n\n„Zbor Duhovne mladeži senjske\" preinači za mladež djelo sv. Franje te ga izda g. 1911. pod naslovom „Kršćanska bogoljubnost\". Međutim nema više ni prijašnjih izdanja ni Zborova izdanja, a mnogo pobožnih duša čezne za pravom duševnom okrepom. Stoga je Zbor odlučio — slaveći 75-godišnjicu svoga opstanka — ponovno izdati ovo divno djelo velikoga biskupa, i to potpuno i nepreinačeno, da bude priručnik za sve, a ne samo za mladež. Jedan svećenik senjske biskupije ponovno ga pohrvatio prema izvorniku. Nastojao je, da prilagodi prijevod današnjem hrvatskom jeziku. Koliko je uspio, sudi ti, čitatelju.\n\nNaslov je u ovome izdanju uzet prema originalnom naslovu, a najbolje odgovara i sadržini djela.\n\nDao dobri Bog, da bi ovo djelo doista bilo mnogim dušama uvod u pobožni život!\n\nZbor duhovne mladeži senjske."
+  ],
+  [
+   "^l»ke\\. SvefaS<Djevjce, \"preporuči0\\^ nakane 1 od\\*$[\\s\\S]*?^štaka i pukik neznalica\\. A tebi je Promisao đao$",
+   "3. Moli se! Bože utvrdi mi ove nakane i odluke. Sveta Djevice, preporuči mene i sve, za koje moram moliti, milosrđu svoga Sina itd.\n\nOče naš, Zdravo Marijo.\n\nKad svršiš razmatranje, prošeći se i od svoga promatranja saberi pobožnu kiticu, pa je češće kroz dan pomiriši.\n\n¤¤Glava. Drugo razmatranje. Zašto smo stvoreni?\n\nPriprava. 1. Predoči Boga.\n\n2. Moli, da te nadahne.\n\nPromotri.\n\n1. Bog te nije stvorio na ovaj svijet, jer bi te možda trebao. Ti mu ne možeš ništa koristiti. Stvorio te samo stoga, da ti pokaže svoju dobrotu, da ti dade milost i slavu. I zato ti je dao razum, da ga spoznaš, pamet, da ga se sjećaš, volju, da ga ljubiš, maštu, da predočiš njegova dobročinstva, oči, da gledaš njegova divna djela, jezik, da ga slaviš, a tako i druge sposobnosti.\n\n2. Budući da si eto zato na svijetu, moraš odbaciti i kloniti se svih protivnih djela, a prezreti kao tašta i suvišna ona, što ne vode k ovoj svrsi.\n\n3. Promisli, kako je nesrećan svijet, koji na to ne pomišlja, već živi, kanda vjeruje, da nije za drugo stvoren, već da gradi kuće, sadi drveće, stječe blago i zbija šale.\n\nČuvstva i odluke.\n\n1. Zastidi se i prekori dušu, što je dosele bila tako jadna, te je vrlo malo ili nimalo na sve to mislila. Jao, Bože moj, reci mi, na što sam mislila, kad nisam mislila na te? Čega sam se sjećala, kad sam tebe zaboravljala? Što sam ljubila, kad nisam ljubila tebe? A joj, morala sam se hraniti istinom, a pitala sam se taštinom i služila sam svijetu, koji je stvoren, da meni služi.\n\n2. Zamrzi na prošli život. Odričem vas se tašte misli i nekorisna umovanja. Odričem vas se, mrske i tašte uspomene, nevjerna i nepoštena prijateljstva, izgubljene i jadne usluge, ružne nagrade, dosadne udvornosti.\n\n3. Obrati se Bogu. Odsele ću, Bože i Spasitelju moj, misliti na te. Nikada ne ću više misliti na ono, što je tebi nemilo. Do groba ću se sjećati goleme tvoje dobrote, što si mi je iskazao. Ti ćeš biti slast moga srca, užitak mojih čuvstava. Ah, odsele ću se odvraćati od ovih i onih trica i zabava, kojima sam se bavio, od ovih i onih ispraznih poslova, kojima sam tratio dragocjene dane, od ovakih i onakih nagnuća, što su mi zapletala srce. Zato ću upotrebiti ovo i ovo.\n\nZaglavak.\n\n1. Zahvali Bogu, što te je stvorio za tako uzvišenu svrhu. Stvorio si me, Gospode, za se da na vijeke uživam tvoju beskrajnu slavu. Kad ću je biti dostojan, kad li ću te slaviti kako moram?\n\n2. Prikaži se Bogu. Prikazujem ti, dragi moj Stvoritelju, sva ova čuvstva i odluke, svu svoju dušu i srce.\n\n3. Moli se. Molim te, Bože, neka ti ugode moje želje i odluke. Daj svoj sveti blagoslov mojoj duši, da ih može ispuniti, radi zasluga što je svojom krvlju stekao Tvoj sin, raspet na križu itd.\n\nSpleti pobožnu kiticu.\n\nGLAVA JEDANAESTA.\n\nTreće razmatranje.\n\nDobročinstva Božja.\n\n1. Predoči Boga.\n\n2. Moli mu se, da te nadahne.\n\nPromotri.\n\nTjelesno milenje, što ti je Bog dao. Kakvo ti je tijelo, kako ga je ugodno uzdržavati, kakvo je zdravlje, koliko utjehe, koliko prijatelja i pomoćnika! Usporedi sve to s drugim ljudma, boljim od tebe, koji nemaju tih dobročinstava: neki su boležljivi, sakati; druge svjetina grdi, ruži i prezire; neki stanuju u bijedi i siromaštvu. A Bog nije htio, da ti budeš tako jadna.\n\n2. Promotri duševne darove. Koliko je na svijetu tupih, mahnitih, ludih. A zašto nisi ti? Bog ti je bio osobito milostiv. Koliko je ljudi prostaka i pukih neznalica. A tebi je Promisao dao"
+  ],
+  [
+   "^ti i ne tišti savjesti smrtni grijeh\\. U ispovijedi$[\\s\\S]*?^saviest jer bi ih mogli izgovarati i svi sveci u$",
+   "ti ne tišti savjesti smrtni grijeh. U ispovijedi\nćeš dobiti ne samo odriješenje od svih lakih\ngrijeha, što ih ispovjediš, nego i veliku snagu\nda ih se unaprijed možeš kloniti, veliku svjetlost\nda ih možeš razaznavati i obilatu milost da\nnaknadiš štetu, što su ti nanijeti. Vježbat ćeš se\nu krepostima : poniznosti, poslušnosti, bezaz-\nlenosti i ljubavi, pa ćeš se u samoj ispovijedi\nviše vježbati u kreposti nego u ičem drugom.\nUvijek žali iskreno, što si sagriješila, pa bili\ngrijesi, što ih ispovijedaš, i sićušni. Čvrsto od-\nluči čvrsto, da ćeš se unaprijed popraviti. Mnogi\nispovijedaju od navade i kao za ukras male\ngrijehe, a ne misle, da ih poprave, pa ostaju\nnjima opterećeni svega svoga vijeka i tako gube\nmnogo duhovnih dobara i koristi. Ako se dakle\nispovijedaš, da si slagala, pa i ne naudila ni-\nkome, izgovorila neurednu riječ ili da si se od-\nviše igrala, pokaj se za to i odluči čvrsto, da\nćeš se popraviti. Zloporaba je da ispovijedaš\nbilo kakav grijeh, smrtni ili laki, a ne ćeš da\nga se riješiš. Upravo je zato ispovijed i naređena.\nOkani se onih suvišnih tužaba, na koje su\nmnogi navikli: nisam ljubila Boga, koliko bih\nmorala; nisam se molila pobožno kao što bih\nmorala; nisam ljubila bližnjega, kako bih mo-\nrala; nisam. primala sv. sakremenata, s počita-\nnjem, kako bih morala itd. Iz onih bo tužaba\nne će moći ispovjednik razabrati, kakva ti je\nsavjest, jer bi ih mogli izgovarati i svi sveci u"
+  ],
+  [
+   "^Nu može se desiti štošta, ne samo s tvoje$[\\s\\S]*?^nikako ne može svladati poteškoća\\. Ne može se$",
+   "Nu može se desiti štošta, ne samo s tvoje\nstrane van i od onih s kojima živiš, te razboritu\nispovjedniku dade povod, da ti zabrani češću\npričest. Možda si n. pr. pod tuđom vlašću, a\noni su, koje moraš slušati ili štovati, slabo po-\nučeni ili zasukani, pa se smućuju i uznemiruju,\nvideći, gdje se često pričešćuješ. Bilo bi možda\ndobro sve prosuditi pa se prilagoditi nekako\nnjihovoj slabosti, te se pričešćivati svakih pet-\nnaest dana. Ali to vrijedi samo onda, kad se\nnikako ne može svladati poteškoća. Ne može se"
+  ],
+  [
+   "^manje svakoga mjeseca\\. 1$[\\s\\S]*?^cešćivati ni majka ni žena ni muž ni otac\\. Ne$",
+   "manje svakoga mjeseca.\n\nAko si pametna, ne će ti se braniti češće pričešćivati ni majka ni žena ni muž ni otac. Ne"
+  ],
+  [
+   "^nici ne pMaju i ne vrag«, duga onim\\* top$[\\s\\S]*?^duhovnoga oca\\.$",
+   "nici ne plaćaju i ne vraćaju duga onima, koji\nzatraže. Nije pristojno, ako i nije grijeh, da tražiš\nženidbeni dug onoga dana, kad se pričestiš ; ali\nnije nedolično, pače je zaslužno da ga daješ.\nAko se ko dakle želi iz pobožnosti pričestiti,\nne može mu se toga radi uskratiti pričest. Stalno\nje, da su se prvi kršćani pričešćivali danomice,\npremda su bili oženjeni i imali dosta djece. Stoga\ni rekoh, da česta pričest nije na teret ni rodi-\nteljima ni ženama ni muževima, samo ako je\npametna i razborita duša, što se pričešćuje. Od\ntjelesnih bolesti ne može ni jedna zapriječiti sv.\npričesti osim one, koja često prouzroči bacanje.\nKo hoće da se pričešćuje svaki osmi dan ne\nsmije imati ni smrtnoga grijeha ni sklonosti na\nlake grijehe, a k tomu mora živo željeti da se\npričesti. Nu ko hoće da se pričešćuje danomice,\nmora savladati sve zločeste sklonosti i slušati\nduhovnoga oca."
+  ],
+  [
+   "^Već se naveče uoči sv\\. pričesti P°čm \\.ji\\^raniie$[\\s\\S]*?^miti\\. Urani, vesela radi sreće, sro j s$",
+   "Već se naveče uoči sv. pričesti počni pripravljati ljubeznim uzdasima i poletima. Pođi ranije na počinak, da uzmogneš bolje uraniti. Preneš li se noću, odmah srcem i ustima izgovaraj slatke riječi, da ti zamiriše duša čekajući Zaručnika, koji bdije, dok ti spavaš, i sprema ti obilate darove i milosti, samo ako ih ti uzmogneš primiti. Urani, vesela radi sreće, što joj se nadaš."
+  ],
+  [
+   "^„Pazite, sinci, da se ne rastanete\\. Oba ste blizu$[\\s\\S]*?^Ffranjo ljubio siromaštvo, pa ga je zvao svojom$",
+   "„Pazite, sinci, da se ne rastanete. Oba ste blizu svrhe. Ne zateče li vas anđeo zajedno, izgubiste lako svoj vijenac“.\n\nSveti je kralj Luj kao za plaću pohađao bolnice i bolesnike dvorio svojima rukama. Sv. je Franjo ljubio siromaštvo, pa ga je zvao svojom"
+  ],
+  [
+   "^bit ćemo i dobri anđeli\\. Ali čekajući prionimO$[\\s\\S]*?^svojim putem nižim ali stalnijim, neugledmjim,$",
+   "bit ćemo i dobri anđeli. Ali čekajući prionimo\nbezazleno, ponizno i pobožno uz male kreposti,\nšto ih je Gospod naš prepustio da stječemo svojim\nmarom i mukom. To su: strpljivost, dobrota,\nmrtvenje srca, poniznost, poslušnost, siromaštvo,\nčistoća, mekoća prema bližnjemu, podnašanje\nnjegovih mana, marljivost i sveta gorljivost.\nPrepustimo dragovoljno uzvišene darove du-\nšama uzvišenim. Mi ne zavrijedismo tako uzvi-\nšena mjesta u službi Božjoj. Bit ćemo presrečni,\nslužimo li mu samo u kuhinji, u krušnici, kao\nsluge, trhonoše, sobari. Ako se njemu svikne,\nnek nas uvede u svoju sobu ili u tajno vijeće.\nOvaj Kralj slave, Bogomilo, ne nagrađuje svojih\nsluga po častima, što ih obnašaju, van po lju-\nbavi i poniznosti, kojom ih vrše. Saul tražeći\nmagarca svoga oca, nađe kraljevstvo Izraelsko.\nRebeka napojivši deve Abrahamove postade\nzaručnicom njegova sina. Ruta pabirčeći klasje\nza Bozovim žeteocima i spavajući uz njegove\nnoge bi pozvana k njemu i postade mu zaruč-\nnicom. Zaista, koji traže tako visoke i uzvišene\nizvanredne stvari, veoma se lako razočaraju,\nprevare i zablude. Često se desi, da oni, koji\nmisle, e su anđeli, nisu ni dobri ljudi, pa su\nzbilja veći na riječi i na jeziku nego na srcu i\nna djelu. Ipak ne smijemo nikoga naprečac pre-\nzirati ni osuđivati, zahvaljujmo Bogu, što su\nnas drugi premašili, a mi stupajmo ponizno\nsvojim putem nižim ali stalnijim, neuglednijim,"
+  ],
+  [
+   "^Tuhnvliala se ili okretala ražanj, ako samo$[\\s\\S]*?^nazubni, sve mu zamjeravamo neprestance$",
+   "zabavljala se ili okretala ražanj, ako samo\nznadeš dobro obavljati svoje poslove, ako budeš\nradila, jer Bog hoće, da radiš, steći ćeš u Bogu\nvelike zasluge.\n\nGLAVA TRIDESET I ŠESTA.\n\nTreba imati pravedan i razuman duh.\nLjudi smo samo po razumu, pa ipak su rijetki\nzbilja razumni ljudi. Samoljublje nam obično\nporemeti razum, pa nas neopazice vabi na\ntisuće sitnih ali opasnih nepravda i bezakonja,\nkoja uništuju vinograd poput malih lisica u\nPjesmi nad pjesmama. Čovjek ne pazi na njih,\njer su malene, ali počine silne štete, jer ih je\nsila. A nije li sve ovo nepravedno i bezumno ?\nBližnjega optužujemo radi malenkosti, a sami\nsebe ispričavamo i u velikim  pogrješkama.\nRado bismo skupo prodali, a cijene kupiti.\nRado bismo, da se u tuđoj kući sudi po pravici,\na u našoj da se milosrdno gleda kroz prste.\nHoćemo, da se naše riječi dobro shvate, a\nizusti li nama ko riječ, gradimo od muhe med-\nvjeda. Rado bismo, da nam susjed za plaću\ndade svoje imanje, a nije li pravednije, da\nnjemu ostane imanje a nama novci? Zamjeramo\nnjemu, što ne će da pristane uz našu volju, a\nnema li više prava on da se srdi na nas, što\nmu hoćemo da smetamo? Ako nam je omiljela\nkakva vježba, već ne držimo ništa do drugih i\nkudimo sve, što nam nije po ćudi. Ako koji\nnaš podložnik nije uljudan ili ako smo na nj\nnazubni, sve mu zamjeravamo, neprestance"
+  ],
+  [
+   "^večere malko okrijepiti duhovnom i pobožnofn$[\\s\\S]*?^razmislivši\\), ražezi opet u svome srcu vatru$",
+   "večere malko okrijepiti duhovnom i pobožnom hranom. Zato prije večere upotrebi zgodno vrijeme, padni ničice pred Bogom, saberi se pred raspetim Isukrstom (predoči ga malo razmislivši), ražezi opet u svome srcu vatru"
+  ],
+  [
+   "^OVdje, draga Bogomilo, želim, da osobito$[\\s\\S]*?^Pravo nauTje mjesto u Bogu, a gdje smo mi\\^$",
+   "Ovdje, draga Bogomilo, želim, da osobito voljko poslušaš moj savjet; jer je u tom jedno od najuspješnijih sredstava za tvoj duhovni napredak.\n\nPomisli što češće kroz dan na nazočnoga Boga na koji god od onih četiriju načina, što ih razložih. Promisli, što radi Bog, a što ti radiš: vidjet ćeš, da su Njegove oči uprte u te i da te neprestance gledaju s beskrajnom ljubavlju. Reci: „Bože moj, zašto ja da ne gledam sveudilj u Te, kao što Ti gledaš u me? Zašto Ti tako često misliš na me, Gospode, a zašto ja tako rijetko mislim na te? Gdje ono dušo moja? Pravo nam je mjesto u Bogu, a gdje smo mi?"
+  ],
+  [
+   "^\\. v : w$",
+   ""
+  ],
+  [
+   "^\\^ ' Mp \\|ll\\|l »I , \\.$",
+   ""
+  ],
+  [
+   "^ppr\\*' \\\\ \\- ’\\-'su »■ /$",
+   ""
+  ],
+  [
+   "^Ove sam tačke razložio nešto opširnije, jer$[\\s\\S]*?^Kakve ga \"t\\?asti napastuju\\? U iemn smo na\\|\\-$",
+   "Ove sam tačke razložio nešto opširnije, jer\ninače nije moguće razabrati duševnoga napretka.\n\nA što je do ispitivanja grijeha, to je za ispovijed\nonih, kojima nije puno do duhovnog napretka.\n\nMeđutim ne treba da razbijamo glavu po-\njedinim člancima nego možemo posve mirno\nrazmatrati, kako smo se vladali s obzirom na\nnaše odluke i kakve smo znatne grijehe počinili.\n\nA da sve još stegnemo, ispitujmo se samo\no našim strastima. Ako li nam je dosadno u\ntančine pretresati, kao što je rečeno, možemo\nse naprosto pitati : kakvi smo bili i kako smo\nse vladali:\n\nGlede na ljubav prema Bogu, prema bližnjemu,\nprema sebi.\n\nGlede na mržnju na vlastite i na tuđe grijehe.\nJer moramo nastojati da iskorijenismo svoje i\ntuđe grijehe.\n\nGlede na blago, naslade i časti.\n\nGlede na strah od griješne prigode i od gu\nbitka vremenitih dobara. Ovoga se odviše bojimo,\na one premalo.\n\nGlede na žalost: nismo li se odviše žalostili\nradi ispraznih stvari.\n\nGlede na veselje: nismo li se odviše veselili\nradi nevrijednih stvari.\nNapokon kakve su nam požude osvojile srce ?\nKakve ga strasti napastuju? U čemu smo naj- čemu smo naj-"
+  ],
+  [
+   "^pa baci bestidni ili ljubavni pogled, lako se$[\\s\\S]*?^SrMoZjatrB\\^ogomilo, ovake su bezočne zabave$",
+   "pa baci bestidni ili ljubavni pogled, lako se srce zatravi i otrova.\n\nMoja Bogomilo, ovake su bezočne zabave"
+  ],
+  [
+   "^van da se A,i « sel Ne\\*tat\\.ćeJS$",
+   "van da se mučiš. Ali ne boj se! Nestat će tih"
+  ],
+  [
+   "^\\] U K ad\\^ 6 obohš' J°p rikaži sve svoje boli, muke i$",
+   "jući njegov život.\n\nKad oboliš, prikaži sve svoje boli, muke i"
+  ],
+  [
+   "riti u svome srcu i sa svojim djelima nasljed",
+   "riti u svome srcu i sa svojim djelima nasljedu-"
+  ],
+  [
+   "^Šemu kao sv\\. Marta\\. U materi je gledala BI\\.$[\\s\\S]*?^bude u malom vjeran, postavit će se nad mno\\-$",
+   "šemu kao sv. Marta. U materi je gledala BI.\nGospu, u braći apostole. Tako je poticala sebe,\nda u duhu dvori sav nebeski dvor, a laćala se\ntih dosadnih posala s velikom milinom, znajući,\nda je to Božja volja. Navedoh ti ovaj primjer,\nBogomilo, da vidiš, kako je potrebno da sve\nnaše poslove, pa i najneznatnije, namijenimo na službu Božanskoga veličanstva.\nStoga ti od sve duše preporučujem, da na-\nsljeduješ onu krepku ženu, što veliki Salamon\ntoliko hvali, ženu, koja je, kako veli, položila\nruku svoje na krepke, veledušne i uzvišene\nstvari, a nije se stidjela presti i okretati vreteno.\n»Ruku svoju položi na krepka djela, a njeni\nprsti prionuše uz vreteno“. Lati se i sama krep-\nkih stvari, vježbaj se, moli se i razmatraj, pri-\nmaj sakramente, pobuđuj duše na ljubav Božju,\nnadahnjuj srca dobrim mislima, a napokon prema\nSVOme zvanju čini velika i zamašna djela. Ali\nne zaboravi ni svoga vretena ni preslice, i ti\nvrši male i skromne kreposti, koje poput cvijeća\nrastu ispod križa. Dvori siromahe, posjećuj\nbolesnike, brini se za porodicu, ovršuj poslove\nza to potrebne, budi marljiva i nikad ne ljen-\nčari. A usred tih poslova pomatraj poput sv.\nKatarine.\n\nRijetko se desi zgoda, da čovjek u velikom\nBogu služi, u malom može redovito. A „ko\nbude u malom vjeran, postavit će se nad mno-"
+  ],
+  [
+   "^nnhnT Zat° Se Često$",
+   "da živi uvijeke ko je blaguje. Zato ko se često"
+  ],
+  [
+   "^dU2°ŠtoSmisliš° o zapovijedima Božjim\\? Jesu h$",
+   "duhovnoga života.\n\n2. Što misliš o zapovijedima Božjim? Jesu li"
+  ],
+  [
+   "^nrilnčila da ea ni za što pod nebom ne ce$",
+   "odlučila, da ga ni za što pod nebom ne će"
+  ],
+  [
+   "^((?:Priprava|Promatranje|Promotri|Promisli|Zaglavak|Izbor)[.:])$",
+   "\nKako ovako \\1\n"
+  ],
+  [
+   "^Promatranj e\\.$",
+   "\nKako ovako Promatranje.\n"
+  ],
+  [
+   "^Promatranje,$",
+   "\nKako ovako Promatranje.\n"
+  ],
   [
    "^[•■♦ ]+",
    ""
@@ -107,10 +215,6 @@
   [
    "^••Glava\\.\\ \\n+Prvo\\ razmatranje\\n",
    "••Glava. Prvo razmatranje. O stvorenju\n\n"
-  ],
-  [
-   "^••Glava\\.\\ \\n+Dr°go\\ raz\\ matranje\\.\\n",
-   "••Glava. Drugo razmatranje. Zašto smo stvoreni?\n\n"
   ],
   [
    "^••Glava\\.\\ \\n+Treće\\ razmatranje\\.\\n",
@@ -549,96 +653,8 @@
    "••Glava. Tri posljednje i poglavite opomene\n\n"
   ],
   [
-   "^KNJIOOTISKARA\\ C\\.\\ ALBRECHT\\.$",
-   "[…]"
-  ],
-  [
-   "^ORD1NARIATUS\\ ARCHIDIOECESIS\\ 7\\.A0RAB1ENSIS\\.$",
-   "[…]"
-  ],
-  [
-   "^Dr\\.\\ JOSEPHUS\\ LONČAR1Ć$",
-   "[…]"
-  ],
-  [
-   "^ta\\ \\^\\ \\^\\ crkveni\\ \\^aučUe\\^\\ fte\\^enjleman\\^\\ samt\\^—$",
-   "[…]"
-  ],
-  [
-   "^ssj£\\ ,i,\\ tsf\\ gFoš\\ 2fi\\~Zk$",
-   "[…]"
-  ],
-  [
-   "^hI6\\ niPtt\\ i'rpmekdielo'\\)\\ i\\ L’\\ Introduction\\ a\\ la\\ vie$",
-   "[…]"
-  ],
-  [
-   "^l»ke\\.\\ SvefaS<Djevjce,\\ \"preporuči0\\^\\ nakane\\ 1\\ od\\*$",
-   "[…]"
-  ],
-  [
-   "^W\\ SinaSS\\ za$",
-   "[…]"
-  ],
-  [
-   "^tagsnCimT\\ aapTeWa0dsrc°:azS\\.o\\ 6n\\ npotrebiti\\ ovo$",
-   "[…]"
-  ],
-  [
-   "^mo\\^e\\ M\\^fodfate”\\ Daj\\ \\^voj'\\ sviti\\ fcUgg\\*$",
-   "[…]"
-  ],
-  [
-   "^je\\ «jdo8nkaSUS\\\\St°\\ Ve\\ B°g\\ đao\\-\\ Kakvo\\ «$",
-   "[…]"
-  ],
-  [
-   "^moćnik\\?JeiJskn°llkH\\-Utiehe’\\ k0lik0\\ Priiatelja\\ i\\ po\\-$",
-   "[…]"
-  ],
-  [
-   "^ZTži\\ Mki\\ sianuju\\ “W\\ SJfcA$",
-   "[…]"
-  ],
-  [
-   "^ispovijedaš,\\ da\\ si\\ slagala,\\ P»\\ '\\ «\\ »audtla\\ m\\-_$",
-   "[…]"
-  ],
-  [
-   "^nwŽSfedMk“adad\\-e\\ P°VOd’\\ da\\ H\\ zabrani\\ češću$",
-   "[…]"
-  ],
-  [
-   "^it\\ «edkoČd°ak\\|Pea£želi\\ iz\\.\\ pobožnosti\\ pričestlti,$",
-   "[…]"
-  ],
-  [
-   "^tjelesnih\\ boles\\^ne\\^\\ m$",
-   "[…]"
-  ],
-  [
-   "^Mo\\ svoj\\ vijenac0\\.$",
-   "[…]"
-  ],
-  [
-   "^ISge\\ trtaoše,\\ sobari\\ Ako\\ se\\ ajemu\\ sV\\*„e$",
-   "[…]"
-  ],
-  [
-   "^\\.\\ v\\ :\\ w$",
-   "[…]"
-  ],
-  [
-   "^\\^\\ '\\ Mp\\ \\|ll\\|l\\ »I\\ ,\\ \\.$",
-   "[…]"
-  ],
-  [
-   "^ppr\\*'\\ \\\\\\ \\-\\ ’\\-'su\\ »■\\ /$",
-   "[…]"
-  ],
-  [
-   "\\[…\\](?:\\s*\\n+\\s*\\[…\\])+",
-   "[…]"
+   "¤",
+   "•"
   ]
  ],
  "heads": [
@@ -663,7 +679,6 @@
    "Glava {r}"
   ]
  ],
- "skip": "Drugo razmatranje\\. Zašto smo stvoreni",
  "fix": [
   [
    "(?<=\\w)[-—]+(?=[.,;:!?])",
@@ -2216,6 +2231,210 @@
   [
    "(?<!\\w)Žarovi u pomoć(?!\\w)",
    "Zazovi u pomoć"
+  ],
+  [
+   "J° \"iazem",
+   "To kažem"
+  ],
+  [
+   "što su ljud!\" lk preporučivali",
+   "što su ga toliko preporučivali"
+  ],
+  [
+   "tisi / mi krov",
+   "ti si mi krov"
+  ],
+  [
+   "premnogo p/ita",
+   "premnogo puta"
+  ],
+  [
+   "van kaži je \\.5‘ J1 taštine",
+   "van kaži jesi li slagala iz taštine"
+  ],
+  [
+   "raju mogli S i tl\\)efne smrti",
+   "raju mogli očuvati od tjelesne smrti"
+  ],
+  [
+   "zasukani nerazbont! onda",
+   "zasukani i nerazboriti, onda"
+  ],
+  [
+   "koja tew hrani",
+   "koja te hrani"
+  ],
+  [
+   "radili k\"!°’ kad",
+   "radili krivo, kad"
+  ],
+  [
+   "i ti oes",
+   "i ti ćeš"
+  ],
+  [
+   "\\(uza \\$2 svoju",
+   "(uza svu svoju"
+  ],
+  [
+   "plakati s zaPla“ kanima\";",
+   "plakati s zaplakanima\";"
+  ],
+  [
+   "zar etova se,",
+   "zavjetova se,"
+  ],
+  [
+   "može relji:",
+   "može reći:"
+  ],
+  [
+   "Tako je cnaj",
+   "Tako je onaj"
+  ],
+  [
+   "sveticu/, mjesto da\\? je hvalim",
+   "sveticu, mjesto da je hvalim"
+  ],
+  [
+   "dokazuje/da se",
+   "dokazuje, da se"
+  ],
+  [
+   "zazele potpunoga",
+   "zažele potpunoga"
+  ],
+  [
+   "neuglednijim, «ppiwpi ali",
+   "neuglednijim, ali"
+  ],
+  [
+   "onda čedno J\\?\" javi,",
+   "onda čedno izjavi,"
+  ],
+  [
+   "Tako se i om štoidu za",
+   "Tako se i oni što idu za"
+  ],
+  [
+   "David je žu°dedl S draguljem",
+   "David je poredi s draguljem"
+  ],
+  [
+   "A zisto želimo",
+   "A zašto želimo"
+  ],
+  [
+   "\"jetko, ier bi",
+   "rijetko, jer bi"
+  ],
+  [
+   "prave pnhke",
+   "prave prilike"
+  ],
+  [
+   "srce biti tvoieP",
+   "srce biti tvoje?"
+  ],
+  [
+   "vrti i r\\*nJ: loži",
+   "vrti ražanj, loži"
+  ],
+  [
+   "zanose i ushi,",
+   "zanose i ushite,"
+  ],
+  [
+   "i pontike,",
+   "i ponuke,"
+  ],
+  [
+   "i \\- slasti ilitšto",
+   "i slasti ili što"
+  ],
+  [
+   "Bog nanaa",
+   "Bog nama"
+  ],
+  [
+   "omrziosv",
+   "omrzio sv."
+  ],
+  [
+   "hsti i dušu",
+   "tišti i dušu"
+  ],
+  [
+   "već rek°h> što",
+   "već rekoh, što"
+  ],
+  [
+   "Božja, duhovn štivo",
+   "Božja, duhovno štivo"
+  ],
+  [
+   "uzdasi, isp \\], savjeti",
+   "uzdasi, ispovijed, savjeti"
+  ],
+  [
+   "Raduje U tfše srce",
+   "Raduje li ti se srce"
+  ],
+  [
+   "kad te\\^°Liub\\?š li se",
+   "kad te Bog pozove. 2. Ljubiš li se"
+  ],
+  [
+   "ova\\] vidljivi",
+   "ovaj vidljivi"
+  ],
+  [
+   "rumr»i\\|r od",
+   "rumenije od"
+  ],
+  [
+   "balovijiisu po",
+   "balovi nijesu po"
+  ],
+  [
+   "nam je ko vomilio",
+   "nam je ko omilio"
+  ],
+  [
+   "naj\\- čemu smo najviše",
+   "najviše"
+  ],
+  [
+   "gu bitka",
+   "gubitka"
+  ],
+  [
+   "rodila čovjeka w začela",
+   "rodila čovjeka.\" Ti si začela"
+  ],
+  [
+   "na svjetu\\. Isukrsta\\.",
+   "na svjetu: Isukrsta."
+  ],
+  [
+   "vrti i r\\*nJ: loži",
+   "vrti ražanj, loži"
+  ],
+  [
+   "Sjeti se onda rijeci",
+   "Sjeti se onda riječi"
+  ],
+  [
+   "^Kako ovako ",
+   ""
+  ],
+  [
+   "^Zagla vak\\.$",
+   "Zaglavak."
+  ],
+  [
+   "^Čuvstva i od luke\\.$",
+   "Čuvstva i odluke."
   ]
  ],
  "names": [

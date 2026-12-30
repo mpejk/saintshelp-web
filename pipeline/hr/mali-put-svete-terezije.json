@@ -14,6 +14,26 @@
  "rights": "Tiskano 1945. (prvi put 1939.); priređivač se potpisao samo slovima F. K., puno ime nije navedeno. Slučaj: bez imena, tiskano do 1945.",
  "text": [
   [
+   "^IZDAVAČ$",
+   "Izdavač. ⏎"
+  ],
+  [
+   "^\\* »Poviest jedne duše«, Životopis sv\\. Terezije\\n(?:[^\\n]*\\n)*?Zagreb 1935\\.$",
+   ""
+  ],
+  [
+   "^koga kršćanina\\. Život je sv\\. Terezije bio dodu-$",
+   "koga kršćanina. Život je sv. Terezije bio dodu-"
+  ],
+  [
+   "^Taj put je tako bliz i tako prilagođen za stm-$",
+   "\nTaj put je tako bliz i tako prilagođen za sva-"
+  ],
+  [
+   "^jezikom žrtve i odricanja\\. Njezin je život bio stal-\\n(?:[^\\n]*\\n)*?učenik« \\(Lk 14, 27\\)\\. A to ipak nije »put posut$",
+   "jezikom žrtve i odricanja. Njezin je život bio stal[…] ne uzme svoj križ i ne sliedi me, ne može biti moj\nučenik« (Lk 14, 27). A to ipak nije »put posut"
+  ],
+  [
    "novak i\\-\\n+n j a",
    "novakinja"
   ],
@@ -158,12 +178,12 @@
    "A sada, mila golubice"
   ]
  ],
- "start": "^@@1\\.",
+ "start": "^PREDGOVOR$",
  "stop": "^SADRŽA[DJ]",
  "heads": [
   [
    1,
-   "^@@"
+   "^PREDGOVOR$|^@@"
   ]
  ],
  "titled": false,
@@ -185,7 +205,8 @@
   "@@15. Životna svrha": "15. Životna svrha",
   "@@16. Pjesma ljubavi": "16. Pjesma ljubavi",
   "@@17. Izgaranje u ljubavi": "17. Izgaranje u ljubavi",
-  "@@18. U v3ečnu radost": "18. U vječnu radost"
+  "@@18. U v3ečnu radost": "18. U vječnu radost",
+  "PREDGOVOR": "Predgovor"
  },
  "names": [
   "blagoslovenoj",
@@ -459,6 +480,30 @@
   [
    "^7 mene",
    "I mene"
+  ],
+  [
+   "»Poviest jedne duše «,\\* što(?![^\\W\\d_])",
+   "»Poviest jedne duše«, što"
+  ],
+  [
+   "(?<![^\\W\\d_])savršenosti< Sv\\.",
+   "savršenosti. Sv."
+  ],
+  [
+   "(?<![^\\W\\d_])Terezi ju(?![^\\W\\d_])",
+   "Tereziju"
+  ],
+  [
+   "(?<![^\\W\\d_])putem « svagdanjeg(?![^\\W\\d_])",
+   "putem« svagdanjeg"
+  ],
+  [
+   "(?<![^\\W\\d_])milosrđe\\. 1 to(?![^\\W\\d_])",
+   "milosrđe. I to"
+  ],
+  [
+   "(?<![^\\W\\d_])duše «, što ga(?![^\\W\\d_])",
+   "duše«, što ga"
   ]
  ]
 }

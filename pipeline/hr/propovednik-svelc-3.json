@@ -13,7 +13,7 @@
  "dates": "",
  "title": "Propovědnik, knjiga III.: sveti govori na blagdane",
  "about": "Svećenik Zagrebačke nadbiskupije. Dvadeset i sedam starih pučkih propovijedi u izvornom pravopisu (ě = ije ili je, èr = r): kratak život sveca ili smisao blagdana i pouka za život, od svetoga Andrije u studenom do svetoga Marka u travnju",
- "edition": "Zagreb, tiskom Narodne tiskarnice dra. Ljudevita Gaja, 1855. Tiskarske pogreške stare knjige ostavljene su kako jesu; dvije uvredljive rečenice o Izraelcima izostavljene su i označene s […]",
+ "edition": "Zagreb, tiskom Narodne tiskarnice dra. Ljudevita Gaja, 1855. Tiskarske pogreške stare knjige ostavljene su kako jesu",
  "written": "1855.",
  "order": 66,
  "ia": "propovednik_knjiga_iii_1855-vilhelm_svelc",
@@ -22,16 +22,8 @@
  "rights": "Izvorno hrvatsko djelo, tiskano 1855. u Zagrebu, dakle prije 1915.; godina smrti pisca Vilhelma Švelca, svećenika Zagrebačke nadbiskupije, nije nađena.",
  "fix": [
   [
-   "doći će vèrhu njega, kao što je došla vèrhu Izraelacah\\.",
-   "doći će vèrhu njega. […]"
-  ],
-  [
    "strahovitom smèrlju",
    "strahovitom smèrtju"
-  ],
-  [
-   "Izraelci zapeljani od svojih svetjenikah.*?tèrpěti moraju\\.",
-   "[…]"
   ]
  ],
  "names": [

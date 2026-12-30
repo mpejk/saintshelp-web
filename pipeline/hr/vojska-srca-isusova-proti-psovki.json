@@ -2,7 +2,7 @@
  "title": "Vojska Srca Isusova proti psovki, kletvi i proklinjanju",
  "author": "Glavni odbor Vojske Srca Isusova",
  "dates": "",
- "about": "Pisac nije poimence naveden. Izostavljena su pravila i uredba družbe, popisi i pjesme s notama.",
+ "about": "Pisac nije poimence naveden. Note uz dvije pjesme na kraju knjige nisu prenesene.",
  "translator": "",
  "edition": "Zagreb, Antun Scholz, 1904.",
  "written": "1903.",
@@ -12,9 +12,21 @@
  "file": 0,
  "evidence": "VOJSKA SRCA ISUSOVA PROTI PSOVKI, (KLETVI) I PROKLINJANJU. IZDAO GLAVNI ODBOR. ZAGREB. TISAK I NAKLADA ANTUNA SCHOLZA. Imprimatur. U ZAGREBU, dne 17. studenoga 1903. JURAJ, nadbiskup.",
  "rights": "Tiskano 1904., anonimno izdanje odbora; bez imena pisca.",
- "start": "^I\\. Psovka \\(kletva\\) rastavlja|^@@Psovka",
- "stop": "^Dodatak\\.$",
+ "start": "^@@U boj!",
+ "stop": "^ĐaOopija",
  "text": [
+  [
+   "^Ustaj, rode, Kralj ti zbori:\\n(?:[^\\n]*\\n)*?Bogohulje mora past!$",
+   "\nUstaj, rode, Kralj ti zbori: ⏎ Dogji pod mog Srca stijeg! ⏎ Mjesto kletve nek se ori ⏎ Božjom hvalom dol i brijeg! ⏎ Kriste, Kralju nebesnika, ⏎ Budi kraljem puka svog! ⏎ Srcu Tvome ljubav, dika, ⏎ Sveti, sveti, sveti Bog! ⏎ Oci naši niz vjekova ⏎ Za krst časni znali mrijet; ⏎ Taj amanet pradjedova ⏎ Zar da huli mlagji svijet?! ⏎ Srdžba Božja nebom planu, ⏎ Zemlja strepi, grmi raj; ⏎ Naprijed rode! borba svanu; ⏎ Psovki, kletvi budi kraj! ⏎ Dosta, Srce, strijela, jeda ⏎ Sasu na Te zlobe grom; ⏎ U red bojni već se reda ⏎ Za čast Tvoju širi dom. ⏎ Bog to hoće, u boj sveti! ⏎ Nagrada je neba slast. ⏎ Bog to hoće, dušman kleti: ⏎ Bogohulje mora past!\n"
+  ],
+  [
+   "^8\\. U svakoj je biskupiji „Vojsci\" načelu diece-\\n(?:[^\\n]*\\n)*?zanski od biskupa imenovani povjerenik \\(s odborom\\)\\.$",
+   "8. U svakoj je biskupiji „Vojsci\" načelu diecezanski od biskupa imenovani povjerenik (s odborom),"
+  ],
+  [
+   "^,,A ko će s Bogom bojak biti\\?\\n(?:[^\\n]*\\n)*?Al’ ih siku božiji križari\\.\" \\(Kačić\\.\\)$",
+   "\nA ko će s Bogom bojak biti? ⏎ Ko li Božju vojsku pridobiti? ⏎ Pobigoše Turci Janjičari ⏎ Al’ ih siku božiji križari.\" (Kačić.)\n"
+  ],
   [
    "^I\\. Psovka \\(kletva\\) rastavlja\\n+narod od Boga\\.$",
    "@@Psovka (kletva) rastavlja narod od Boga"
@@ -34,10 +46,6 @@
   [
    "^2\\. Dvije — tri hrvatskim roditeljima\\.$",
    "@@Dvije — tri hrvatskim roditeljima"
-  ],
-  [
-   "^3\\. Hrvatski štit Srca Isusova\\.$",
-   "@@SKIP"
   ],
   [
    "^I\\. Što može dobra ispovijed\\.$",
@@ -66,16 +74,130 @@
   [
    "^7\\. Zadnja čaša\\.$",
    "@@Zadnja čaša"
-  ]
- ],
- "cuts": [
-  [
-   "^Uredba i pravila",
-   "^@@Dvije"
   ],
   [
-   "^@@SKIP",
-   "^@@Što može"
+   "^Bilo je godine 1\\.456\\. Sa",
+   "\n@@U boj!\nBilo je godine 1456. Sa"
+  ],
+  [
+   "^III\\.\\n+Uredba i pravila[^\\n]*$",
+   "\n@@Uredba i pravila „Vojske Srca Isusova“\n"
+  ],
+  [
+   "^IV\\.\\n+Kuća Srca Isusova\\.\\n+I\\. Naš cilj\\.$",
+   "\n@@Kuća Srca Isusova. Naš cilj\n"
+  ],
+  [
+   "^3\\. Hrvatski štit Srca Isusova\\.$",
+   "\n@@Hrvatski štit Srca Isusova\n"
+  ],
+  [
+   "^4\\. Zajednička molitva i pjesma\\.$",
+   "\n@@Zajednička molitva i pjesma\n"
+  ],
+  [
+   "^V\\.\\n+Po izbor čete\\.$",
+   "\n@@Po izbor čete\n"
+  ],
+  [
+   "^I\\. Poslanici ili misijonari\\.$",
+   "\n@@Poslanici ili misijonari\n"
+  ],
+  [
+   "^2\\. Treći red\\.$",
+   "\n@@Treći red\n"
+  ],
+  [
+   "^3\\. Razne bratovštine\\.$",
+   "\n@@Razne bratovštine\n"
+  ],
+  [
+   "^4\\. Katolički listovi, časopisi i zgodne\\n+brošurice\\.$",
+   "\n@@Katolički listovi, časopisi i zgodne brošurice\n"
+  ],
+  [
+   "^5\\. Hrvatska mladež\\.$",
+   "\n@@Hrvatska mladež\n"
+  ],
+  [
+   "^VI\\.\\n+Župa Srca Isusova\\.$",
+   "\n@@Župa Srca Isusova\n"
+  ],
+  [
+   "^VII\\.\\n+Hrvatska: dom Srca Isusova\\.$",
+   "\n@@Hrvatska: dom Srca Isusova\n"
+  ],
+  [
+   "^VIII\\.\\n+Pripovijetke, koje pokazuju, kako se pojedinac može\\n+osloboditi zle navade\\.$",
+   ""
+  ],
+  [
+   "^Dodatak\\.\\n+I\\. Posvetna molitva\\.$",
+   "\n@@Dodatak. Posvetna molitva\n"
+  ],
+  [
+   "^2\\. Pohvale presv\\. Imenu Božjemu,$",
+   "\n@@Pohvale presv. Imenu Božjemu\n"
+  ],
+  [
+   "^:3\\. Davorija ,,Vojske Srca Isusova\"\\.$",
+   "\n@@Davorija „Vojske Srca Isusova“\n"
+  ],
+  [
+   "^x ?\\) Preporučamo vrlo lijepu[^\\n]*\\n[^\\n]*$",
+   ""
+  ],
+  [
+   "^Glasnik presv\\. Srca Isusova rado",
+   "Glasnik presv. Srca Isusova rado"
+  ],
+  [
+   "^'\\) Tako naredba kr\\. zem(?:[^\\n]*\\n){4}",
+   ""
+  ],
+  [
+   "^’\\) Petar Barbarić, hrvatski[^\\n]*\\n+[^\\n]*$",
+   ""
+  ],
+  [
+   "^10\\. Napokon",
+   "10. Napokon"
+  ],
+  [
+   "^V\\|V.*$",
+   ""
+  ],
+  [
+   "^’c$",
+   ""
+  ],
+  [
+   "^stoća\\. Zato misijonari(?:[^\\n]*\\n+){11}",
+   "stoća. Zato misijonari i nastoje najviše, da iskorijene\nte pogrješke i to često s velikim uspjehom. Ima župa,\nu kojima je po svetim misijama ovih mana gotovo\nsasma nestalo.\n\nMilost Božja za svetih misija čudnovato djeluje\ni narod je obično na sve spreman. Za stalno držimo,\nda će se tom zgodom i starješine kuća radosno odaz-\nvati pozivu misijonarovu, da u svojim kućama ne\ntrpe ni psovke ni proklinjanja ni besramnosti u govoru,\nda svoju kuću učine kućom Srca Isusova.\n\n"
+  ],
+  [
+   "^—? ?7[2-5] ?—?$",
+   ""
+  ],
+  [
+   "^(„Pristajete li na to\\?“)\n+",
+   "\\1 "
+  ],
+  [
+   "^(\\.\\.\\*■ )klinje",
+   "klinje"
+  ],
+  [
+   "okolo slike: „Srce moje koji štuju,\n+",
+   "okolo slike: „Srce moje koji štuju, "
+  ],
+  [
+   "^Dalmacije:\\n+",
+   "Dalmacije: "
+  ],
+  [
+   "vrli redovnik iz\\n+Dalmacije: ",
+   "vrli redovnik iz Dalmacije:\n\n"
   ]
  ],
  "heads": [
@@ -90,13 +212,29 @@
   "@@Nečistoća truje narod u sebi": "Nečistoća truje narod u sebi",
   "@@Složimo se!": "Složimo se!",
   "@@Dvije — tri hrvatskim roditeljima": "Dvije — tri hrvatskim roditeljima",
-  "@@Što može dobra ispovijed": "Što može dobra ispovijed",
+  "@@Što može dobra ispovijed": "Pripovijetke, koje pokazuju, kako se pojedinac može osloboditi zle navade. Što može dobra ispovijed",
   "@@Kako se vojnik odučio od psovke": "Kako se vojnik odučio od psovke",
   "@@Kako je gostioničar prestao psovati": "Kako je gostioničar prestao psovati",
   "@@Lijek bez pare": "Lijek bez pare",
   "@@Uzeo sam zavjet": "Uzeo sam zavjet",
   "@@Munjovod": "Munjovod",
-  "@@Zadnja čaša": "Zadnja čaša"
+  "@@Zadnja čaša": "Zadnja čaša",
+  "@@U boj!": "U boj!",
+  "@@Uredba i pravila „Vojske Srca Isusova“": "Uredba i pravila „Vojske Srca Isusova“",
+  "@@Kuća Srca Isusova. Naš cilj": "Kuća Srca Isusova. Naš cilj",
+  "@@Hrvatski štit Srca Isusova": "Hrvatski štit Srca Isusova",
+  "@@Zajednička molitva i pjesma": "Zajednička molitva i pjesma",
+  "@@Po izbor čete": "Po izbor čete",
+  "@@Poslanici ili misijonari": "Poslanici ili misijonari",
+  "@@Treći red": "Treći red",
+  "@@Razne bratovštine": "Razne bratovštine",
+  "@@Katolički listovi, časopisi i zgodne brošurice": "Katolički listovi, časopisi i zgodne brošurice",
+  "@@Hrvatska mladež": "Hrvatska mladež",
+  "@@Župa Srca Isusova": "Župa Srca Isusova",
+  "@@Hrvatska: dom Srca Isusova": "Hrvatska: dom Srca Isusova",
+  "@@Dodatak. Posvetna molitva": "Dodatak. Posvetna molitva",
+  "@@Pohvale presv. Imenu Božjemu": "Pohvale presv. Imenu Božjemu",
+  "@@Davorija „Vojske Srca Isusova“": "Davorija „Vojske Srca Isusova“"
  },
  "titled": false,
  "notes": "^\\W{0,2}\\*+\\)|^’\\)",
@@ -130,6 +268,318 @@
   [
    "(?<=[.!?]) ?['`‘’*#|_~^=<>.]+$",
    ""
+  ],
+  [
+   "„0 Bože moj(?![^\\W\\d_])",
+   "„O Bože moj"
+  ],
+  [
+   "(?<![^\\W\\d_])spasi nas, koje si(?![^\\W\\d_])",
+   "spasi nas, koje si"
+  ],
+  [
+   "(?<![^\\W\\d_])našega majstora radio\\. Ni ja(?![^\\W\\d_])",
+   "našega majstora radio. Ni ja"
+  ],
+  [
+   "(?<![^\\W\\d_])maiu četu(?![^\\W\\d_])",
+   "malu četu"
+  ],
+  [
+   "(?<![^\\W\\d_])k 0\\. van Kaloen(?![^\\W\\d_])",
+   "k O. van Kaloen"
+  ],
+  [
+   "(?<![^\\W\\d_])volje\\? 0 kako(?![^\\W\\d_])",
+   "volje? O kako"
+  ],
+  [
+   "(?<![^\\W\\d_])kuća blagoslova(?![^\\W\\d_])",
+   "kuća blagoslova"
+  ],
+  [
+   "0 kako će sretna(?![^\\W\\d_])",
+   "O kako će sretna"
+  ],
+  [
+   "(?<![^\\W\\d_])js milim(?![^\\W\\d_])",
+   "s milim"
+  ],
+  [
+   "(?<![^\\W\\d_])povjerenik \\(s odborom\\)\\. koji(?![^\\W\\d_])",
+   "povjerenik (s odborom), koji"
+  ],
+  [
+   "(?<![^\\W\\d_])broj „kućci Srca(?![^\\W\\d_])",
+   "broj „kuća Srca"
+  ],
+  [
+   "(?<![^\\W\\d_])i da sc utopi(?![^\\W\\d_])",
+   "i da se utopi"
+  ],
+  [
+   "(?<![^\\W\\d_])koji čije mu drago(?![^\\W\\d_])",
+   "koji čije mu drago"
+  ],
+  [
+   "(?<![^\\W\\d_])odvrati rnali\\.\\^",
+   "odvrati mali."
+  ],
+  [
+   "(?<![^\\W\\d_])obratit'",
+   "obratiti"
+  ],
+  [
+   "(?<![^\\W\\d_])pohrli-kući(?![^\\W\\d_])",
+   "pohrli kući"
+  ],
+  [
+   "(?<![^\\W\\d_])kuci i(?![^\\W\\d_])",
+   "kući i"
+  ],
+  [
+   "(?<![^\\W\\d_])piigode(?![^\\W\\d_])",
+   "prigode"
+  ],
+  [
+   "(?<![^\\W\\d_])ispunis\\)",
+   "ispuniš)"
+  ],
+  [
+   "(?<![^\\W\\d_])Do-, rnimka(?![^\\W\\d_])",
+   "Dominika"
+  ],
+  [
+   "(?<![^\\W\\d_])Tamošnji\\. naime(?![^\\W\\d_])",
+   "Tamošnji naime"
+  ],
+  [
+   "(?<![^\\W\\d_])primio, je(?![^\\W\\d_])",
+   "primio je"
+  ],
+  [
+   "(?<![^\\W\\d_])u’koje(?![^\\W\\d_])",
+   "u koje"
+  ],
+  [
+   "(?<![^\\W\\d_])sv krunice(?![^\\W\\d_])",
+   "sv. krunice"
+  ],
+  [
+   "(?<![^\\W\\d_])izbor ćete(?![^\\W\\d_])",
+   "izbor čete"
+  ],
+  [
+   "(?<![^\\W\\d_])načinom;, ali neprijatelji,, na(?![^\\W\\d_])",
+   "načinom; ali neprijatelji, na"
+  ],
+  [
+   "(?<![^\\W\\d_])žarne znate(?![^\\W\\d_])",
+   "ta znate"
+  ],
+  [
+   "(?<![^\\W\\d_])spunim pravom(?![^\\W\\d_])",
+   "s punim pravom"
+  ],
+  [
+   "(?<![^\\W\\d_])još bi bolje bilo(?![^\\W\\d_])",
+   "Još bi bolje bilo"
+  ],
+  [
+   "(?<![^\\W\\d_])časopisima\\., Nu(?![^\\W\\d_])",
+   "časopisima. Nu"
+  ],
+  [
+   "(?<![^\\W\\d_])u \\.kući(?![^\\W\\d_])",
+   "u kući"
+  ],
+  [
+   "(?<![^\\W\\d_])jer,govorilo(?![^\\W\\d_])",
+   "jer govorilo"
+  ],
+  [
+   "(?<![^\\W\\d_])ivženska(?![^\\W\\d_])",
+   "i ženska"
+  ],
+  [
+   "(?<![^\\W\\d_])Otac bez- božan(?![^\\W\\d_])",
+   "Otac bezbožan"
+  ],
+  [
+   "(?<![^\\W\\d_])svojinu psovanjem(?![^\\W\\d_])",
+   "svojim psovanjem"
+  ],
+  [
+   "(?<![^\\W\\d_])svoga, sinčića(?![^\\W\\d_])",
+   "svoga sinčića"
+  ],
+  [
+   "(?<![^\\W\\d_])posve, a-, kuća(?![^\\W\\d_])",
+   "posve, a kuća"
+  ],
+  [
+   "(?<![^\\W\\d_])molite\\., radite(?![^\\W\\d_])",
+   "molite, radite"
+  ],
+  [
+   "(?<![^\\W\\d_])očinska, kuća(?![^\\W\\d_])",
+   "očinska kuća"
+  ],
+  [
+   "(?<![^\\W\\d_])vele vri jednoga(?![^\\W\\d_])",
+   "vele vrijednoga"
+  ],
+  [
+   "(?<![^\\W\\d_])u\\. svim(?![^\\W\\d_])",
+   "u svim"
+  ],
+  [
+   "„Vojsi\"",
+   "„Vojsci\""
+  ],
+  [
+   "(?<![^\\W\\d_])joze\"",
+   "Joze\""
+  ],
+  [
+   "(?<![^\\W\\d_])kralj, zemaljske(?![^\\W\\d_])",
+   "kralj. zemaljske"
+  ],
+  [
+   "(?<![^\\W\\d_])S druge(?![^\\W\\d_])",
+   "S druge"
+  ],
+  [
+   "(?<![^\\W\\d_])Imprirnatur(?![^\\W\\d_])",
+   "Imprimatur"
+  ],
+  [
+   "\\.— Pio IX(?![^\\W\\d_])",
+   "— Pio IX"
+  ],
+  [
+   "(?<![^\\W\\d_])oprosli mogu(?![^\\W\\d_])",
+   "oprosti mogu"
+  ],
+  [
+   "(?<![^\\W\\d_])Godine 1\\.704\\. umrije(?![^\\W\\d_])",
+   "Godine 1704. umrije"
+  ],
+  [
+   "(?<![^\\W\\d_])čitav narod\\.\\.",
+   "čitav narod."
+  ],
+  [
+   "(?<![^\\W\\d_])cijeli narod\\.\\.",
+   "cijeli narod."
+  ],
+  [
+   "(?<![^\\W\\d_])hrvatskoj kući, 11\\.",
+   "hrvatskoj kući. 11."
+  ],
+  [
+   "(?<![^\\W\\d_])poduzeću, dobru organizaciju(?![^\\W\\d_])",
+   "poduzeću, dobru organizaciju"
+  ],
+  [
+   "„Vojska\",\\. dok(?![^\\W\\d_])",
+   "„Vojska\", dok"
+  ],
+  [
+   "(?<![^\\W\\d_])Hrvatsku,, ne(?![^\\W\\d_])",
+   "Hrvatsku, ne"
+  ],
+  [
+   "(?<![^\\W\\d_])da\\. udarimo(?![^\\W\\d_])",
+   "da udarimo"
+  ],
+  [
+   "(?<![^\\W\\d_])na\\. počasnoj(?![^\\W\\d_])",
+   "na počasnoj"
+  ],
+  [
+   "(?<![^\\W\\d_])Isusova!:",
+   "Isusova!"
+  ],
+  [
+   "(?<![^\\W\\d_])moguće\\.\\. Nije(?![^\\W\\d_])",
+   "moguće. Nije"
+  ],
+  [
+   "(?<![^\\W\\d_])Imena, župa(?![^\\W\\d_])",
+   "Imena župa"
+  ],
+  [
+   "(?<![^\\W\\d_])grješni običaji(?![^\\W\\d_])",
+   "grješni običaji"
+  ],
+  [
+   "(?<![^\\W\\d_])i js milim(?![^\\W\\d_])",
+   "i s milim"
+  ],
+  [
+   "(?<![^\\W\\d_])za tvoje \\.naše(?![^\\W\\d_])",
+   "za tvoje naše"
+  ],
+  [
+   "(?<![^\\W\\d_])i iskorijeni(?![^\\W\\d_])",
+   "i iskorijeni"
+  ],
+  [
+   "^n kojem će hrvatski",
+   "u kojem će hrvatski"
+  ],
+  [
+   "(?<![^\\W\\d_])akuća njegova(?![^\\W\\d_])",
+   "a kuća njegova"
+  ],
+  [
+   "(?<![^\\W\\d_])odgovara: \\.,,A kako(?![^\\W\\d_])",
+   "odgovara: „A kako"
+  ],
+  [
+   "(?<![^\\W\\d_])vele vri jednoga(?![^\\W\\d_])",
+   "vele vrijednoga"
+  ],
+  [
+   "(?<![^\\W\\d_])shodnim- načinom(?![^\\W\\d_])",
+   "shodnim načinom"
+  ],
+  [
+   "(?<![^\\W\\d_])to isto obećaju\\. Zatim(?![^\\W\\d_])",
+   "to isto obećaju. Zatim"
+  ],
+  [
+   "(?<![^\\W\\d_])vrućemolili(?![^\\W\\d_])",
+   "vruće molili"
+  ],
+  [
+   "(?<![^\\W\\d_])kućestarješine(?![^\\W\\d_])",
+   "kuće-starješine"
+  ],
+  [
+   "(?<![^\\W\\d_])kletvi, 1 \\) a(?![^\\W\\d_])",
+   "kletvi, a"
+  ],
+  [
+   "(?<![^\\W\\d_])hramu, n kojem(?![^\\W\\d_])",
+   "hramu, u kojem"
+  ],
+  [
+   "(?<![^\\W\\d_])iznio-liti(?![^\\W\\d_])",
+   "izmoliti"
+  ],
+  [
+   "(?<![^\\W\\d_])već devet, dana(?![^\\W\\d_])",
+   "već devet dana"
+  ],
+  [
+   "(?<![^\\W\\d_])i u narodu i iskorijeni(?![^\\W\\d_])",
+   "i u narodu iskorijeni"
+  ],
+  [
+   "(?<![^\\W\\d_])A m e n!",
+   "Amen!"
   ]
  ],
  "names": [

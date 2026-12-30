@@ -32,10 +32,10 @@ export function toast(msg, undo) {
 export function describe(el) {
   const text = $$("blockquote p", el).map((p) => { const c = p.cloneNode(true); $$("sup", c).forEach((s) => s.remove()); $$("br", c).forEach((b) => b.replaceWith("\n")); return c.textContent.trim(); }).join("\n\n");
   const s = $(".src", el), g = (q) => $(q, s)?.textContent.trim() || "";
-  return { k: el.dataset.b + ":" + el.dataset.p, lang: el.lang || LANG, text, who: g("b"), title: g("cite"), ref: g(".ref"), cred: g(".cred"), url: $(".more", el)?.getAttribute("href") };
+  return { k: el.dataset.b + ":" + el.dataset.p, lang: el.lang || LANG, text, who: g("b"), title: g("cite"), ref: g(".ref"), cred: g(".cred"), ...($(".remark", el) && { note: $(".remark", el).textContent.trim() }), url: $(".more", el)?.getAttribute("href") };
 }
 export const source = (q) => [q.who, q.title, q.ref].filter(Boolean).join(", ") + (q.cred ? ` (${q.cred})` : "");
-export const plain = (q) => `${q.lang === "hr" ? "„" : "“"}${q.text}”\n— ${source(q)}`;
+export const plain = (q) => `${q.lang === "hr" ? "„" : "“"}${q.text}”\n— ${source(q)}${q.note ? `\n${q.note}` : ""}`;
 // Passage numbers can move when a book is corrected; the opening words tell whether a number still means the same passage.
 export const opening = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim().slice(0, 60);
 export const full = (u) => new URL(u, location.href).href;
@@ -83,7 +83,7 @@ export const asked = {
 // A passage kept on this device, as the same card the results show.
 export function card(q, icons) {
   const [b, p] = q.k.split(":"), text = q.text.split("\n\n").map((x) => `<p>${esc(x).replace(/\n/g, "<br>").replace(/^(\d{1,3}(?:\.| Q\.)) /, '<span class="no">$1</span> ')}</p>`).join("");
-  return `<article class="quote" lang="${esc(q.lang || "en")}" data-b="${esc(b)}" data-p="${esc(p)}"><blockquote>${text}</blockquote><p class="src"><b>${esc(q.who)}</b> ${q.title ? `<cite>${esc(q.title)}</cite>` : ""}<span class="ref">${esc(q.ref)}</span><span class="cred">${esc(q.cred)}</span></p><div class="row"><a class="more" href="${esc(saved.url(q))}">${T("Read in the book", "Čitaj u knjizi")}</a>${icons}</div></article>`;
+  return `<article class="quote" lang="${esc(q.lang || "en")}" data-b="${esc(b)}" data-p="${esc(p)}"><blockquote>${text}</blockquote><p class="src"><b>${esc(q.who)}</b> ${q.title ? `<cite>${esc(q.title)}</cite>` : ""}<span class="ref">${esc(q.ref)}</span><span class="cred">${esc(q.cred)}</span></p>${q.note ? `<p class="remark">${esc(q.note)}</p>` : ""}<div class="row"><a class="more" href="${esc(saved.url(q))}">${T("Read in the book", "Čitaj u knjizi")}</a>${icons}</div></article>`;
 }
 
 export async function copy(t) {

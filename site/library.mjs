@@ -1,6 +1,16 @@
 // Loads every book, numbers its passages and lays it out on reader pages.
 import { loadCatalog, loadBook, words } from "./passages.mjs";
 import { edition } from "./editions.mjs";
+import fs from "node:fs";
+import path from "node:path";
+import { ROOT } from "./passages.mjs";
+import { PEOPLE } from "./src/people.js";
+
+// library/signed.txt: letters, chapters and notes that someone else wrote than the author of the book.   book | heading, or its beginning | who wrote it
+const list = (f, n) => { try { return fs.readFileSync(path.join(ROOT, f), "utf8").split("\n").filter((l) => l.trim() && !l.startsWith("##")).map((l) => { const x = l.split(" | ").map((y) => y.trim()); if (x.length !== n) throw new Error(`${f}: ${l}`); return x; }); } catch (e) { if (e.code === "ENOENT") return []; throw e; } };
+export const SIGNED = list("library/signed.txt", 3);
+// library/notes.txt: what we add beside a passage, never in it.   book | how the passage begins | the note
+export const NOTES = list("library/notes.txt", 3);
 
 const AIM = 2300, LIMIT = 3600;
 export const SHELVES = [
@@ -29,9 +39,9 @@ function paginate(book) {
   return pages;
 }
 
-export function verses(p) {                                   // [first, last] verse of a Bible passage
+export function verses(p) {                                   // the verse numbers of a Bible passage
   const v = p.parts.map((x) => +(x.text.match(/^\[(\d+)\]/) || [])[1]).filter(Boolean);
-  return v.length ? [v[0], v.at(-1)] : null;
+  return v.length ? v : null;
 }
 
 export function sectionRef(book, s) {
@@ -43,8 +53,17 @@ const memo = {};
 export function library(lang = edition().lang) {
   if (memo[lang]) return memo[lang];
   let o = 0;
-  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); b.pages = paginate(b); b.o = o; o += b.count; return b; });
+  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); for (const s of b.sections) { const h = s.path.join(" > "), r = SIGNED.filter((x) => x[0] === c.slug && h.startsWith(x[1])).sort((x, y) => y[1].length - x[1].length)[0]; if (r) s.by = r[2]; }
+    for (const [slug, open, note] of NOTES) if (slug === c.slug) { const p = b.sections.flatMap((s) => s.passages).find((x) => passageText(x).startsWith(open)); if (!p) throw new Error(`library/notes.txt: no passage of ${slug} begins with “${open}”`); p.note = note; }
+    b.pages = paginate(b); b.o = o; o += b.count; return b; });
   books.sort((a, b) => a.o - b.o);
   return (memo[lang] = { books, total: o });
 }
 export const passageText = (p) => p.parts.map((x) => x.text).join(" ").replace(/\\n/g, " ");
+
+// For the search: by = [first passage, the one after the last, who wrote it] wherever that is not the author of the book; elsewhere = the persons (people.js) whose own words the other edition has
+const authors = (lang) => new Set(library(lang).books.flatMap((b) => [b.author, ...b.sections.map((s) => s.by).filter(Boolean)]));
+export function signatures(lang) {
+  const by = library(lang).books.flatMap((b) => b.sections.filter((s) => s.by && s.passages.length).map((s) => [b.o + s.passages[0].n, b.o + s.passages.at(-1).n + 1, s.by]));
+  const there = authors(lang === "hr" ? "en" : "hr"); return { by, elsewhere: PEOPLE.filter((p) => p.by.some((a) => there.has(a))).map((p) => p.id) };
+}

@@ -1,3 +1,4 @@
+import { stem } from "./croatian.js";
 // A wrong letter must not cost anyone an answer: a word that no list knows is read as the nearest word that one knows.
 // Only the question is corrected, never a quotation, and the visitor is told what was searched for.
 //   known words: site/words/*.txt, the most usual first (made by pipeline/words.mjs)
@@ -43,6 +44,8 @@ export class Speller {
     this.list.forEach((w, i) => { this.rank.set(w, i); if (!this.of.has(this.key[i])) this.of.set(this.key[i], i); });
     if (lang === "hr") this.key.forEach((k, i) => { if (/đ/.test(this.list[i])) { const d = plain(this.list[i].replace(/đ/g, "dj")); if (!this.of.has(d)) this.of.set(d, i); } });      // "andjeo" is written rightly enough
   }
+  // another case or number of a word on the list is no mistake: inteligencija, inteligenciji
+  bends(w) { if (this.lang !== "hr" || w.length < 7) return false; this.stems ||= new Set(this.list.filter((x) => x.length > 5).map((x) => stem(x.normalize("NFC")))); return this.stems.has(stem(w)); }
   knows(w) { return this.of.has(plain(w)); }
   // The nearest known words, the likeliest first, as [word, cost].
   nearest(w, many = 3) {
@@ -70,6 +73,8 @@ export class Speller {
       if (this.rank.has(low)) { known++; return; }
       const same = this.of.get(plain(low)) ?? this.of.get(plain(low).replace(/s$/, "")); if (same !== undefined && (this.of.has(plain(low)) || /[’'`]s$/.test(low))) { known++; if (marks && this.of.has(plain(low))) guess.push([m.index, m[0], [[this.list[same], 0]], true]); return; }
       if (/[’'`]/.test(low) && this.lang === "en" && low.split(/[’'`]/).every((x) => x.length < 3 || this.knows(x))) { known++; return; }
+      if (this.bends(low)) { known++; return; }
+      const cap = (x) => x && /^\p{Lu}/u.test(x[0]); if (!shout && cap(m) && (cap(all[k + 1]) || (k && cap(all[k - 1])))) return;      // two words with capitals are a name: Padre Pio
       const near = this.nearest(low); if (k && !shout && /^\p{Lu}/u.test(w) && !(near.length && w.length > 4 && this.of.get(plain(near[0][0])) < 4000)) return;      // a name
       if (near.length) guess.push([m.index, m[0], near, false]);
     });

@@ -1,4 +1,5 @@
 import { $, $$, HR, LANG, act, saved, store, source, opening } from "./app.js";
+import { verseSpan } from "./bible.js";
 const text = $(".text"), pick = $(".pick"), book = text.dataset.b, title = $(".bar b").textContent, author = $(".bar a span").textContent;
 let current = null;
 const words = (e) => { const c = e.cloneNode(true); $$("sup", c).forEach((s) => s.remove()); $$("br", c).forEach((b) => b.replaceWith("\n")); return c.textContent.trim(); };
@@ -6,10 +7,10 @@ const words = (e) => { const c = e.cloneNode(true); $$("sup", c).forEach((s) => 
 function select(n, scroll) {
   const parts = $$(`[data-p="${n}"]`, text); if (!parts.length) return;
   $$(".on", text).forEach((e) => e.classList.remove("on")); parts.forEach((e) => e.classList.add("on"));
-  const h = parts[0].closest("section").dataset.h, bible = text.dataset.bible;
+  const h = parts[0].closest("section").dataset.h, bible = text.dataset.bible, by = parts[0].closest("section").dataset.by;
   const vs = parts.map((e) => $("sup", e)?.textContent).filter(Boolean);
-  current = { k: `${book}:${n}`, lang: LANG, text: parts.map(words).join(bible ? " " : "\n\n"), who: bible ? h + (vs.length ? `${HR ? ", " : ":"}${vs[0]}${vs.length > 1 ? "–" + vs.at(-1) : ""}` : "") : author, title: bible ? "" : title, ref: bible || h, cred: text.dataset.cred || "", url: `${location.pathname}#p${n}` };
-  $("p", pick).textContent = [current.who, current.ref].filter(Boolean).join(", ");
+  current = { k: `${book}:${n}`, lang: LANG, text: parts.map(words).join(bible ? " " : "\n\n"), who: bible ? h + (vs.length ? `${HR ? ", " : ":"}${verseSpan(vs, HR)}` : "") : by || author, title: bible ? "" : parts[0].closest("section").dataset.in || title, note: parts[0].dataset.note || "", ref: bible || h, cred: text.dataset.cred || "", url: `${location.pathname}#p${n}` };
+  $("p", pick).textContent = [current.who, current.ref].filter(Boolean).join(", ") + (current.note ? `. ${current.note}` : "");
   $('[data-act="save"]', pick).setAttribute("aria-pressed", saved.has(current)); pick.hidden = false;
   if (scroll) parts[0].scrollIntoView({ block: "center" });
 }

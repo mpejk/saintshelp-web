@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""After corrections in the texts: everything that points at a passage by its opening words gets the corrected words.
+"""After corrections in the texts: the sayings of library/hr/days.txt get the corrected words.
 
-  python3 pipeline/hr_follow.py OLD_TEXTS          OLD_TEXTS: a copy of library/hr/texts/ from before (the same paragraphs, line by line)
-
-Follows pipeline/hr-out.json, site/answers.hr.json, site/themes.hr.json and the sayings of library/hr/days.txt."""
+  python3 pipeline/hr_follow.py OLD_TEXTS          OLD_TEXTS: a copy of library/hr/texts/ from before (the same paragraphs, line by line)"""
 import difflib, json, os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); OLD = sys.argv[1] if len(sys.argv) > 1 else ""; NEW = R + "/library/hr/texts"
 flat = lambda l: re.sub(r"\s+", " ", l.replace("\\n", " ")).strip()
@@ -37,23 +35,9 @@ if __name__ == "__main__":
     def go(slug, w, whole=False):
         if slug not in books: books[slug] = Book(slug) if os.path.exists(f"{OLD}/{slug}.txt") and os.path.exists(f"{NEW}/{slug}.txt") else None
         return books[slug].follow(w, whole) if books[slug] else None
-    def points(o, f):                                                                             # [slug, number, "opening words"] anywhere inside
-        if isinstance(o, list) and len(o) == 3 and isinstance(o[1], int) and isinstance(o[2], str):
-            n = go(o[0], o[2])
-            if n and n != o[2]: count[f] = count.get(f, 0) + 1; return [o[0], o[1], n]
-            return o
-        return [points(x, f) for x in o] if isinstance(o, list) else {k: points(v, f) for k, v in o.items()} if isinstance(o, dict) else o
-    for f in ("site/answers.hr.json", "site/themes.hr.json"):
-        p = f"{R}/{f}"; o = json.load(open(p, encoding="utf8")); json.dump(points(o, f), open(p, "w", encoding="utf8"), ensure_ascii=False, indent=1)      # site/rethread.mjs writes them in their own form
-    p = R + "/pipeline/hr-out.json"; o = json.load(open(p, encoding="utf8"))
-    for k, l in o.items():
-        for i, w in enumerate(l):
-            n = go(k, w)
-            if n and n != w: l[i] = n; count["hr-out"] = count.get("hr-out", 0) + 1
-    json.dump(o, open(p, "w", encoding="utf8"), ensure_ascii=False, indent=1); open(p, "a").write("\n")
     p = R + "/library/hr/days.txt"; L = open(p, encoding="utf8").read().split("\n"); slug = L[0].strip()
     for i, l in enumerate(L):
-        if l.count("|") == 2:
-            d, w, a = l.split("|"); n = go(slug, w)
+        if l.count("|") >= 2:
+            d, w, a = l.split("|", 2); n = go(slug, w)
             if n and n != w: L[i] = f"{d}|{n}|{a}"; count["days"] = count.get("days", 0) + 1
     open(p, "w", encoding="utf8").write("\n".join(L)); print("followed:", count)

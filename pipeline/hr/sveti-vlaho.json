@@ -2,7 +2,7 @@
  "title": "Sveti Vlaho, biskup i mučenik od Sevasta",
  "author": "Stijepo Skurla",
  "dates": "",
- "about": "Kanonik u Dubrovniku. Život i mučeništvo svetoga Vlaha, zaštitnika Dubrovnika i zagovornika u bolestima grla. Uzet je samo početak knjige (prva dva poglavlja prvoga razdjela); izostavljene su bilješke i ostala poglavlja, koja govore o moćima, o štovanju sveca i o dubrovačkoj povijesti",
+ "about": "Kanonik u Dubrovniku. Život i mučeništvo svetoga Vlaha, zaštitnika Dubrovnika i zagovornika u bolestima grla, njegovo štovanje na istoku i zapadu, obrana i čašćenje sveca u Dubrovniku te opaske s ispravama.",
  "translator": "",
  "edition": "Dubrovnik, Tiskom Dragutina Pretnera, 1871.",
  "written": "1870.",
@@ -16,24 +16,100 @@
  "rights": "Tiskano u Dubrovniku 1871.; godina smrti pisca nije nađena.",
  "text": [
   [
+   "^VJEČITOJ USPOMENI$[\\s\\S]*?^SPISATELJ\\.$",
+   "••• Posveta\n\nVječitoj uspomeni starijeh Dubrovčana a sadašnjijem na izgled posvećuje spisatelj."
+  ],
+  [
+   "^Čitateljima\\.$[\\s\\S]*?^vsobito objetovanje Dubrovčana prema sv\\. Vlahu,$",
+   "••• Čitateljima\n\nOsobito objetovanje Dubrovčana prema sv. Vlahu,"
+  ],
+  [
+   "^RAZDIO PRVI\\.$[\\s\\S]*?^sv\\. Vlaha\\.$",
+   "••• Razdio prvi. Mučenstvo i općeno štovanje sv. Vlaha"
+  ],
+  [
+   "^Kako bi štovana svečeva uspomena u istoku\\. Što se zgodi od$[\\s\\S]*?^stanje Sevasta i svećeva groba\\.$",
+   "•••• III. Kako bi štovana svečeva uspomena u istoku. Što se zgodi od njegovijeh moći i hrama koji prikrivaše svečev grob. Sadašnje stanje Sevasta i svečeva groba"
+  ],
+  [
+   "^IV\\.$[\\s\\S]*?^poštuju po Europi\\.$",
+   "•••• IV. Rasprostranjenje štovanja sv. Vlaha po zapadu. Crkve na glasu. Čudesa po njegovu isprošenju učinjena. Njegove moći koje se poštuju po Europi"
+  ],
+  [
+   "^Arbanačka predaja o rodnome mjestu sv\\. Vlaha, Rasprava popa$[\\s\\S]*?^skoga Sevasta\\.$",
+   "•••• V. Arbanačka predaja o rodnome mjestu sv. Vlaha. Rasprava popa Stjepana Rusića, kojom bi htio dokazati da sv. Vlaho bi biskup i mučenik u Macedonskom Sevastu. Oprovrgnuće Rusićevijeh zahtijevanja, i dokazanja da svetac bi iz Jermenskoga Sevasta"
+  ],
+  [
+   "^RAZDIO DRUGI\\.$[\\s\\S]*?^u Dubrovniku\\.$",
+   "••• Razdio drugi. Obrana i čašćenje sv. Vlaha u Dubrovniku"
+  ],
+  [
+   "^Postanak Dubrovnika\\. Borbe megju Mlečićima i Neretvanima\\.$[\\s\\S]*?^branitelja\\.$",
+   "•••• I. Postanak Dubrovnika. Borbe megju Mlečićima i Neretvanima. Kako Mlečići nasrnu na Dubrovnik, a sv. Vlaho čudnovato ga sačuva. Odabranje Sveca za poglavitog Dubrovačkoga Obranitelja"
+  ],
+  [
+   "^II\\.$[\\s\\S]*?^komu se grad nalazaše, i kako ga oslobodi sv\\. Vlaho\\.$",
+   "•••• II. Muhamedove prijetnje protiv Dubrovniku. Pogibeljno stanje u komu se grad nalazaše, i kako ga oslobodi sv. Vlaho"
+  ],
+  [
+   "^IH\\.$[\\s\\S]*?^u trešnji god\\. 1667\\. Svečeva obećanja ispunjena\\.$",
+   "•••• III. Očita svečeva obrana prigodom trešnje god. 1520. Padnuće grada u trešnji god. 1667. Svečeva obećanja ispunjena"
+  ],
+  [
+   "^Vjerozakon zaštićen i uzdržali\\. Pogibelji kojim Dubrovčani bjehu$[\\s\\S]*?^svečeve obrane\\.$",
+   "•••• IV. Vjerozakon zaštićen i uzdržan. Pogibelji kojim Dubrovčani bjehu izloženi u tom obziru, i njihova revnost za svoju vjeru. Dokaz svečeve obrane"
+  ],
+  [
+   "^V\\.$[\\s\\S]*?^sjede iglica\\.$",
+   "•••• V. Posobne neke svečeve milosti. Vlašina pomoć prigodom glada god. 1716, i bezvlagje god. 1763. Kužna nemoć tolikrati oćerana. Žena izbavljena iz čeljusti smrti, pošto joj u grlo zasjede iglica"
+  ],
+  [
+   "^VI\\.$[\\s\\S]*?^Opsjeda Dubrovnika g\\. 1806 i 1814, i padnuće Republike\\.$",
+   "•••• VI. Opsjeda Dubrovnika g. 1806 i 1814, i padnuće Republike"
+  ],
+  [
+   "^Kolera\\-morbus gg\\. 1836, 1849, 1855 i 1867\\.$",
+   "•••• VII. Kolera-morbus gg. 1836, 1849, 1855 i 1867"
+  ],
+  [
+   "^Crkve na svečevu slavu uzdignute u gradu; po državnom zemlji\\-$[\\s\\S]*?^štu; i u inokrajinam\\.$",
+   "•••• VIII. Crkve na svečevu slavu uzdignute u gradu; po državnom zemljištu; i u inokrajinam"
+  ],
+  [
+   "^IX\\.$[\\s\\S]*?^svečanosti\\.$",
+   "•••• IX. Svečanosti kojim se slavila svečeva uspomena u staro doba. Svečani običaji u prošastome vijeku. Kako se sada slave svečeve svečanosti"
+  ],
+  [
+   "^0 moćima sv\\. Vlaha koje se poštuju n Dubrovnika\\.$",
+   "•••• X. O moćima sv. Vlaha koje se poštuju u Dubrovniku"
+  ],
+  [
+   "^Opaske i razjasnjivanja\\.$",
+   "••• Opaske i razjasnjivanja"
+  ],
+  [
+   "^2\\. \\(na str\\. 11\\.\\) Toliko Maksiminov koliko Licinijev progon$",
+   "1. (na str. 11.) Toliko Maksiminov koliko Licinijev progon"
+  ],
+  [
    "\\n\\W*[*♦•]+ ?\\).*\\n(?:.*\\n){0,14}?(?=Digitized by)",
    "\n\n"
   ],
   [
    "^Rodno\\ mjesto\\ sv\\.\\ Vlaha\\.\\ Njegov\\ izbor\\ za\\ Sevackoga\\ Biskupa,\\ i\\n+pastijerska\\ lijevoga\\ revnost\\ u\\ vrijeme\\ crkovnoga\\ progona\\.$",
-   "\n••• I. Rodno mjesto sv. Vlaha. Njegov izbor za Sevackoga Biskupa, i pastijerska njegova revnost u vrijeme crkovnoga progona\n"
+   "\n•••• I. Rodno mjesto sv. Vlaha. Njegov izbor za Sevackoga Biskupa, i pastijerska njegova revnost u vrijeme crkovnoga progona\n"
   ],
   [
    "^Utamničenje\\ sv\\.\\ Biskupa\\ čudesima\\ proslavljeno\\.\\ Teledušno\\ nje\\-\\n+govo\\ spovijedanje\\ pred\\ sucem\\.\\ Različita\\ mučenstva\\ koja\\ pod\\-\\n+nese\\ dokle\\ bude\\ na\\ smrt\\ osugjen\\.$",
-   "\n••• II. Utamničenje sv. Biskupa čudesima proslavljeno. Teledušno njegovo spovijedanje pred sucem. Različita mučenstva koja podnese dokle bude na smrt osugjen\n"
+   "\n•••• II. Utamničenje sv. Biskupa čudesima proslavljeno. Teledušno njegovo spovijedanje pred sucem. Različita mučenstva koja podnese dokle bude na smrt osugjen\n"
   ],
   [
    "(?<=\\w) [—–](\\n+)(?=\\S)",
    "\\1— "
   ]
  ],
- "start": "^••• I\\. Rodno",
- "stop": "^Kako bi štovana",
+ "start": "^••• Posveta",
+ "stop": "^Gdje je što\\.$",
  "heads": [
   [
    1,
@@ -49,7 +125,7 @@
   ]
  ],
  "titled": false,
- "alike": false,
+ "alike": true,
  "notes": "^\\W*[*♦•]+ ?\\)",
  "run": "Digitized by|^\\W*Google\\W*$|v\\^\\.ooQle",
  "sub": [
@@ -86,7 +162,88 @@
    " "
   ]
  ],
- "fix": [],
+ "fix": [
+  [
+   "đ(?!gje)",
+   "d"
+  ],
+  [
+   "Đlesius",
+   "Blesius"
+  ],
+  [
+   "Đ",
+   "D"
+  ],
+  [
+   "(?<=[a-zčš])\\^j",
+   "lj"
+  ],
+  [
+   "(?<=[a-zčš])\\^(?=[ ,.;])",
+   "a"
+  ],
+  [
+   "stanuo na povrću •popustljive",
+   "stanuo na povrću popustljive"
+  ],
+  [
+   "naSevacku",
+   "na Sevacku"
+  ],
+  [
+   "naEulogija",
+   "na Eulogija"
+  ],
+  [
+   "da je sv\\. VIako,",
+   "da je sv. Vlaho,"
+  ],
+  [
+   "Dubrovnik, ♦ jer",
+   "Dubrovnik, jer"
+  ],
+  [
+   "način \\^neprijatelj",
+   "način neprijatelj"
+  ],
+  [
+   "Boga hvalimo>,",
+   "Boga hvalimo,"
+  ],
+  [
+   "po VIa sin u",
+   "po Vlašinu"
+  ],
+  [
+   "Ragus<e in",
+   "Ragusae in"
+  ],
+  [
+   "\\^odvezaše",
+   "odvezaše"
+  ],
+  [
+   "u GjenOvu",
+   "u Gjenovu"
+  ],
+  [
+   "kojimuđrago",
+   "kojimudrago"
+  ],
+  [
+   "Sainte ChapeMe„nalaze",
+   "Sainte Chapelle„ nalaze"
+  ],
+  [
+   "povraćati• s toga",
+   "povraćati: s toga"
+  ],
+  [
+   "Gundulić\\*\\*\\^:",
+   "Gundulić:"
+  ]
+ ],
  "words": {
   "pođnije": "podnije",
   "đoprije": "doprije",
@@ -112,5 +269,6 @@
   "zaklinjajući",
   "zapovidje",
   "zlamenujući"
- ]
+ ],
+ "poems": 40
 }

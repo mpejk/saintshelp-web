@@ -76,6 +76,10 @@ def scan_blocks(path, o, scans=()):
                 U = sum(c.isupper() for c in l) > .6 * len(k)
                 if any(abs(len(w) - len(k)) <= .25 * len(w) and (U == up or o.get("heads_low")) and (w == k or len(w) > 7 and difflib.SequenceMatcher(None, w, k).ratio() >= low) for w, up in want): lines[i] = "¤"
     for i in o.get("blank", []): lines[i] = ""             # footnotes and scraps the rules below would miss
+    for i, p in o.get("line", {}).items():                 # one line only: (what the scan reads, what is printed), or the whole line
+        if isinstance(p, str): lines[i] = p
+        elif p[0] in lines[i]: lines[i] = lines[i].replace(p[0], p[1], 1).strip()
+        else: print(f"!! line {i}: {p[0]!r} not found")
     for i, h, k in o.get("marks", []):
         if isinstance(k, str): i = next(j for j in range(i, i + 400) if "observe the" in lines[j] or "without" in lines[j]) if False else next(j for j in range(i, i + 40) if not lines[j]); k = 0
         for j in range(i, i + max(k, 1)): lines[j] = ""
@@ -161,6 +165,9 @@ def scan_blocks(path, o, scans=()):
     PART = re.compile(o["part"]) if o.get("part") else None
     if o.get("first"): out.insert(0, ("head", "I."))
     res = []; page = False; n = 0; part = 0; title = False
+    def argument(s):
+        if len(res) > 2 and res[-1][0] == "up" and res[-3] == (8, "Summary"): res[-2] = ("p", res[-2][1] + " " + s)
+        else: res.extend([(8, "Summary"), ("p", s), ("up", "")])
     upper = lambda x: sum(c.isupper() for c in x) / max(1, sum(c.isalpha() for c in x))
     for b in out:
         if b[0] == "page": page = True; continue
@@ -187,19 +194,24 @@ def scan_blocks(path, o, scans=()):
         if title == "skip":
             if len(s.split()) < 45 and (upper(s) > .55 or k and len(u) / k > .22 or not k or not ends(s) and len(s.split()) < 14): continue
             title = False if not o.get("dropcap") else "cap"
-        if k and len(u) / k > o.get("foreign", .45) or not k and len(s) < 25 and not re.search(r"[A-Za-z]{3}", s): page = True; continue    # Latin, or an ornament read as letters
+        if (k and len(u) / k > o.get("foreign", .45) or not k and len(s) < 25 and not re.search(r"[A-Za-z]{3}", s)) and not (o.get("real") and re.search(o["real"], s)):
+            if os.environ.get("DROPPED"): print("   DROPPED", s[:200])
+            page = True; continue    # Latin, or an ornament read as letters
         s = fix_line(re.sub(r"\s+([,;:.!?])", r"\1", s), V); s = re.sub(r"\s?—\s?", "—", s)
         s = re.sub(r"(?<=\w)' (?=s\b)", "'", s)
+        if o.get("summary") and len(res) > 2 and res[-1][0] == "up" and re.search(r"[A-Za-z,]$", res[-2][1]) and len(s.split()) < 15: argument(s); continue      # its last line
         if o.get("summary") and title != True and res and res[-1][0] == 2 and len(s.split()) < 60 and upper(s) < .55:      # the editor's summary under the heading, known from the table of contents
             k = re.sub(r"[^a-z]", "", s.lower())
-            if len(k) > 11 and all(any(x[i:i + 12] in front for i in range(max(1, len(x) - 11))) for x in (k[:26], k[-22:])): continue
+            if len(k) > 11 and all(any(x[i:i + 12] in front for i in range(max(1, len(x) - 11))) for x in (k[:26], k[-22:])): res += [(8, "Summary"), ("p", s), ("up", "")]; continue
         if title or o.get("dropcap") and res and res[-1][0] == 2:                                       # the chapter's title follows its number
             if title != "cap" and upper(s) > .55 and len(s.split()) < 60 or o.get("titled") == "p" and title == True and len(s.split()) < 45:
-                res[-1] = (2, res[-1][1] + (" " if title == 2 else ". ") + re.sub(r"\W*\d*\W*$", "", s)); title = 2; continue
-            if o.get("arg") and re.match(r"\S{1,2}[.,] ", s) and re.search(r" 2[.,] ", s) and len(s.split()) < 140 and not re.search(r"[.?!'] [i1Il][.,]\s[A-Z' ]*[A-Z]{2,}", s): continue
-            if o.get("arg"):                               # an editor's summary, set small before the first words, is left out
+                j = max(j for j, b in enumerate(res) if b[0] == 2); res[j] = (2, res[j][1] + (" " if title == 2 else ". ") + re.sub(r"\W*\d*\W*$", "", s)); title = 2; continue
+            if o.get("arg") and re.match(r"\S{1,2}[.,] ", s) and re.search(r" 2[.,] ", s) and len(s.split()) < 140 and not re.search(r"[.?!'] [i1Il][.,]\s[A-Z' ]*[A-Z]{2,}", s): argument(s); continue
+            if o.get("arg"):                               # an editor's summary, set small before the first words, stands by itself below the chapter
                 m = re.search(r"(?:^|\s)[i1Il][.,]\s(?=[A-Z]+[ '’][A-Z]*[A-Z]{2,})", s)
-                if m: s = s[m.end():]
+                if m:
+                    if m.start() > 0: argument(s[:m.start()])
+                    s = s[m.end():]
             s = re.sub(r"^((?:[A-Z]['’]?)+)(?: ([A-Z]{2,}))?(?=[ ,])", lambda m: (m.group(1)[0] + m.group(1)[1:].lower() if len(m.group(1)) > 1 else m.group(1)) + (" " + m.group(2).lower() if m.group(2) else ""), s) if not o.get("dropcap") and re.match(r"[A-Z'’]{3,}|[A-Z] [A-Z]{2,}", s) else s
             if o.get("dropcap"): s = dropcap(s, V)
             title = False
@@ -284,7 +296,12 @@ def ccel_blocks(path, tidy, norm):
                 if h and not titled: out.append((lv + .5, h))
             elif c.name in ("p", "l", "argument", "attr"):
                 ls = text(c)
+                if ls and c.get("class") == "def" and out and out[-1][0] == "p": out[-1] = ("p", out[-1][1] + ": " + " ".join(ls)); continue
                 if ls: out.append(("p", ("\\n" if len(ls) > 2 and sum(map(len, ls)) / len(ls) < 62 else " ").join(ls)))
+            elif c.name == "glossary":
+                for q in c.find_all("term"):
+                    d = q.find_next_sibling(True)
+                    if d is not None and d.name == "def": out.append(("p", " ".join(text(q)) + ": " + " ".join(text(d)).rstrip(" .") + "."))
             elif c.name in ("verse", "lg"):
                 ls = [" ".join(text(x)) for x in c.find_all("l")] or text(c)
                 if ls: out.append(("p", "\\n".join(x for x in ls if x)))

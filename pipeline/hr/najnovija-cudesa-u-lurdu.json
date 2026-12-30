@@ -2,7 +2,7 @@
  "title": "Najnovija čudesa u Lurdu",
  "author": "Bl. Ivan Merz",
  "dates": "1896. – 1928.",
- "about": "Hrvatski katolički laik i odgojitelj mladeži. Zapisi s hodočašća u Lurd u kolovozu 1924.: bolesnici, molitve i ozdravljenja, kako ih je sam vidio i čuo. Izostavljene su bilješke pod tekstom i jedna rečenica o starokatoličkom biskupu (označeno s […])",
+ "about": "Hrvatski katolički laik i odgojitelj mladeži. Zapisi s hodočašća u Lurd u kolovozu 1924.: bolesnici, molitve i ozdravljenja, kako ih je sam vidio i čuo. Izostavljene su bilješke pod tekstom.",
  "translator": "",
  "edition": "Zagreb, 1924.",
  "written": "1924.",
@@ -15,6 +15,22 @@
  "evidence": "Dr. Ivan Merz. NAJNOVIJA ČUDESA U LURDU. (Zaključak: „U Zagrebu, 21. listopada 1924. Dr phil. Ivan Merz.“)",
  "rights": "Tiskano 1924.; pisac umro 10. svibnja 1928.",
  "text": [
+  [
+   "^»ITko je to vidio, svie- ?\\n+(?:dočio|dočio) je: i njegovo ie ?\\n+sviedočanstvo istinito«\\. ?\\n+AG? Ivan XIX, 35\\. *$",
+   "\n\n@@M »Tko je to vidio, svjedočio je: i njegovo je svjedočanstvo istinito«. ⏎ Ivan XIX, 35.\n\n"
+  ],
+  [
+   "Iz Lurda sam poslao starokatoličkom bi-?\\s*skupu N\\. Kalođeri sliku ozdravljenice Parizot,\\s*kako sjedi u Liiečničkom",
+   "Iz Lurda sam poslao starokatoličkom biskupu N. Kalođeri sliku ozdravljenice Parizot, kako sjedi u Liječničkom"
+  ],
+  [
+   "^Dr phil\\. Ivan Merz\\. *$",
+   "⏎ Dr phil. Ivan Merz."
+  ],
+  [
+   "^\\[G9 *$",
+   "@@KRAJ"
+  ],
   [
    "^U\\ DJEVIČINOM\\ GRADU\\.\\n+Tuluza,\\ 21\\.\\ VIII\\.\\ 1924\\.$",
    "\n••• U Djevičinom gradu\n\n•••• Tuluza, 21. VIII. 1924.\n"
@@ -60,10 +76,6 @@
    "\n•••• Lurd, 25. VIII. 1924. 3 sata\n"
   ],
   [
-   "^Iz\\ Lurda\\ sam\\ poslao\\ starokatoličkom\\ bi\\-\\n+skupu\\ N\\.\\ Kalođeri\\ sliku\\ ozdravljenice\\ Parizot,\\n+kako\\ sjedi\\ u\\ Liiečničkom\\ Uredu\\ okružena\\n+mnogim\\ liječnicima\\ \\(slika\\ na\\ str\\.\\ 14\\.\\)\\.\\ Ne\\ bi\\ li\\n+mu\\ ona\\ pokazala,\\ da\\ je\\ Crkva\\ rimokatolička,\\n+jedina\\ prava\\ Crkva\\ Božja\\.$",
-   "[…]"
-  ],
-  [
    "^ODLAZAK\\ IZ\\ LURDA\\.$",
    "\n••• Odlazak iz Lurda\n"
   ],
@@ -84,8 +96,8 @@
    "\\1— "
   ]
  ],
- "start": "^••• U Djev",
- "stop": "^U Zagrebu, 21\\. listopada",
+ "start": "^@@M",
+ "stop": "^@@KRAJ",
  "heads": [
   [
    1,
@@ -150,6 +162,10 @@
   [
    "na poznatvj",
    "na poznatoj"
+  ],
+  [
+   "^@@M ",
+   ""
   ]
  ],
  "words": {
@@ -179,6 +195,9 @@
   "pćritonite",
   "srasline",
   "sušićave",
-  "tuberculeuse"
+  "tuberculeuse",
+  "Kalođeri",
+  "Parizot",
+  "starokatoličkom"
  ]
 }

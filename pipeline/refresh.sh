@@ -13,4 +13,3 @@ node site/dump.mjs > "$RAW/passages.jsonl"
 $PY pipeline/embed.py "$MODEL" "$RAW/passages.jsonl" "$RAW/vectors-cache.npz" "$RAW/vectors.npy"
 $PY pipeline/pack_vectors.py "$RAW/vectors.npy" "$RAW/passages.jsonl"
 $PY pipeline/pack_model.py "$MODEL" data
-node site/rethread.mjs

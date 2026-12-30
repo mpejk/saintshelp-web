@@ -2,7 +2,7 @@
  "title": "Razgovor o duši",
  "author": "Ferdo Rožić",
  "dates": "1877.–1949.",
- "about": "Tajnik Društva sv. Jeronima; razgovor o ljudskoj duši, iz zbornika „Poučni razgovori“. Nekoliko rečenica o drugim narodima izostavljeno je; mjesta su označena s […].",
+ "about": "Tajnik Društva sv. Jeronima; razgovor o ljudskoj duši, iz zbornika „Poučni razgovori“.",
  "translator": "",
  "edition": "Zagreb, Društvo sv. Jeronima, „Poučni razgovori“ V, 1910.",
  "written": "",
@@ -16,16 +16,28 @@
  "stop": "^Ferdo Rožić\\.$",
  "text": [
   [
-   "\\s*\\W{0,3}A što je s crncima\\?[\\s\\S]{500,4500}?rado čujem!\\W+reče Niko\\.",
-   " […]\\n\\n"
-  ],
-  [
-   "[—\\- ]*Tako je to napose kod divljih[\\s\\S]{50,400}?tjelesno\\s+zaostali\\.",
-   " […]"
-  ],
-  [
    "^Razgovor o duši\\.$",
    "@@Razgovor o duši"
+  ],
+  [
+   "„Sumnjamo 11 dakle, kaže Francuz\\s+Moreau „da",
+   "„Sumnjamo li dakle, kaže Francuz\nMoreau, „da"
+  ],
+  [
+   "ostaje isti \\. „Sumnj",
+   "ostaje isti“. „Sumnj"
+  ],
+  [
+   "djelovati ;\\n",
+   "djelovati;\n"
+  ],
+  [
+   "kđko\\s",
+   "kako "
+  ],
+  [
+   "rad\\. — - Tako",
+   "rad. — Tako"
   ]
  ],
  "heads": [
@@ -135,6 +147,15 @@
   "zemske",
   "zemskom",
   "zgotavljao",
-  "čujenje"
+  "čujenje",
+  "Buchner",
+  "Davis",
+  "Daviš",
+  "Kafra",
+  "Kafri",
+  "Moreau",
+  "Papuanci",
+  "Siamezi",
+  "Waitz"
  ]
 }

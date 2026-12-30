@@ -2,7 +2,7 @@
  "title": "O pristojnom ponašanju i o čistoći",
  "author": "Josip Kotarski",
  "dates": "",
- "about": "Župnik u Loboru. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+ "about": "Župnik u Loboru",
  "translator": "",
  "edition": "Zagreb, Društvo sv. Jeronima, 1890.",
  "written": "1890.",
@@ -16,10 +16,6 @@
  "start": "^Predgovor\\.$",
  "stop": "^(KAZALO|Kazalo|SADRŽAJ|Sadržaj)",
  "text": [
-  [
-   "\\s+kao\\s+malu\\s+ci-?\\s*gančad\\s+izpod\\s+šatora",
-   " […]"
-  ],
   [
    "^\\W{0,6}(?:HI|ll|Ill|[IVX]{1,5})\\. ((?:Ovako|O pristojnu|Odielo|Stan i|Kako se|Gospodari|Kada se|Vjenčanje i|Porod i|O pisanju|Moli i radi)[^\\n]*?)[ /]*\\n+((?:starješinom|spolu|\\(?stionici|od kuće i kući|krajeva|svojoj obitelji)[^\\n]*)$",
    "@@\\1 \\2"
@@ -302,6 +298,7 @@
   "žep",
   "žepa",
   "žepni",
-  "žepu"
+  "žepu",
+  "cigančad"
  ]
 }

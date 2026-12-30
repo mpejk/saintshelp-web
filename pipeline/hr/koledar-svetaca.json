@@ -4,7 +4,7 @@
  "dates": "",
  "about": "Životi svetaca za svaki dan, pisani ikavicom za puk, s odobrenjem splitskoga biskupskog ureda (1896.); u predgovoru se pisac potpisao samo riječju „Pisac“",
  "translator": "",
- "edition": "Split, Nakladom Narodne Tiskare, 1898. Dostupna snimka završava s 31. srpnjem; mjeseci od kolovoza do prosinca nedostaju. Izostavljeni su predgovor, tablica pomičnih blagdana i dnevni popisi iz Rimskoga martirologija.",
+ "edition": "Split, Nakladom Narodne Tiskare, 1898. Dostupna snimka završava s 31. srpnjem; mjeseci od kolovoza do prosinca nedostaju. Nedostaje i tablica pomičnih blagdana za godine 1897.–1950.",
  "written": "",
  "shelf": "lives",
  "order": 62,
@@ -13,7 +13,7 @@
  "evidence": "KOLEDAR svih Svetaca i Svetica Božjih ili ŽIVOTI SVETACA za sve dneve godišta i sve godišnje Svetkovine pomične i nepomične i potpuni privod RIMSKOGA MARTIROLOGIJA. Knjiga dilom složena a dilom privedena po Crkovnim izvorima. Odobrenjem Crkovne Vlasti. U Splitu, Nakladom Narodne Tiskare, 1898. Imprimatur. Ex Curia Episcopali, Spalati die 3 Junii 1896, V. Valle, Prov.rius Gen.lis. (Tekst: vlastito čitanje snimke.)",
  "rights": "Nitko nije naveden (ni pisac ni prevoditelj), a tiskano je 1898., prije 1945. Dokaz: naslovna stranica i predgovor, potpisan samo „Pisac“.",
  "twin": "",
- "start": "^• O svetkovinama u opće",
+ "start": "^• Uvod$",
  "heads": [
   [
    1,
@@ -1944,16 +1944,108 @@
  ],
  "text": [
   [
+   "^Žjnao sam\\. dla je u mnogim jevicima priredeno Rimsko$[\\s\\S]*?^Ce$",
+   "• Uvod\n\nZnao sam, da je u mnogim jezicima privedeno Rimsko Martirologije, to jest ona knjiga, u kojoj su upisani svi sveti mučenici, ispovidnici, sve svete divice i udovice, što se priko godine svetkuju ili spominju po naredbi naše svete Matere Crkve; pak sam hotio da tu knjigu i u hrvatski jezik privedem. A da ragja moja bude bolja i puku ugodnija opisao sam u kratko i sve svetkovine pomične i nepomične, a i živote svetaca za sve dneve godišta, po ovim crkvenim knjigama:\n\nPrvo: Martirologije Rimsko izdano u talijanskom jeziku godine 1886 od Salesianske Tiskarne u Torinu.\n\nDrugo: Životi Svetaca od opata Rohrbachera po talijanskom privodu;\n\nTreće: Životi Svetaca, koje izdade Sveto-Jeronimsko Društvo u Zagrebu.\n\nKako ovako Četvrto: Sveto Pismo, a\n\nPeto: Rimsko časoslovlje.\n\nZnam doisto, da će ova knjiga narodu našemu dobro doći i da će je svaki pravovirni kršćanin rado čitati.\n\nSvakoj obitelji biti će korisno, bude li na večer čitala život kojega sveca i spominjala odabranike one, koji su za ispovidanje i priznavanje Isusa Krsta, za obranu svetih Evangjelskih istina prolili svoju krv, ili se po kršćanskim kripostima u Bogu posvetili i učinili dostojni slave vikovite.\n\nKako ovako Pisac."
+  ],
+  [
+   "^Druge nedilje miseca Listopada\\.$[\\s\\S]*?^prislavnom Imenu Isusovu\\.$",
+   "Druge nedilje miseca Listopada.\n\nMaterinstvo blažene Divice Marije.\n\nTreće nedilje miseca Listopada.\n\nNeoskvrnjena čistoća blažene Divice Marije.\n\nDruge nedilje miseca Studenoga.\n\nPokroviteljstvo prisvete i priblažene Divice Marije.\n\n•• Svetkovine nepomične\n\nOvaj misec je posvećen prislavnom Imenu Isusovu."
+  ],
+  [
+   "^U Rimu sveti Ivan Kalibita \\(kolibar\\)\\. Bijaše sin bogatoga$[\\s\\S]*?^sancone, gdi se \\# daulanas nalai\\.$",
+   "U Rimu sveti Ivan Kalibita (kolibar). Bijaše sin bogatoga Carigragjanina, ter odmah od ditinstva ode od očeve kuće, da živi megju izvrsnim redovnicima. Nakon šest godina vrati se u Carigrad, vas u prnjama odiven, i nastani se u nevoljnoj kolibici (grčki kalybe) i odtud mu pridivak kolibar a grčki kalibita. Ta kolibica bijaše blizu kuće njegovih roditelja, koji ga nepoznavaše, a hranijaše ga svojim milodarjem. On je u onoj kolibici živio u poniznosti, krotkosti, ustrpljivosti i nepristanoj molitvi; a materi se je očitovao samo malo prije smrti svoje.\n\nPriminuo je god. 430, a bijaše u onoj kolibici i ukopan kako god je zaželio. Nad njegovim grebom sagradiše, zatim njegovi roditelji krasnu crkvu. Glava njegova, u krasnom i skupocinom moćniku sahranjena, stajaše u Carigradu do godine 1204. A kad Latinjani zauzeše oni grad, bijaše iz Carigrada prinešena u Besancone, gdi se i dandanas nalazi."
+  ],
+  [
+   "^U Barceloni sveti Rajmund od Pennafort\\. Njegovo se ro\\-$[\\s\\S]*?^redio je, da se svetkuje danas\\.$",
+   "U Barceloni sveti Rajmund od Pennafort. Njegovo se rogjenje svetkuje na sedam ovoga. Rogjen godine 1175 u Kataloniji, odgojen u dobroti i bogoljupstvu, izuči pravne nauke i postade doktorom i naučiteljem prava na sveučilištu u Bolonji. Ali ponešen za skromnim bogoljubnim životom, ugje godine 1222 u stopro zavedeni Red svetoga Dominika, baš osam miseci po njegovoj smrti. U redu bijaše pravi ures: mudar, naučan, dobar, pokoran, bogoljuban; ter je mnoga i mnoga dobra učinio crkvi i viri. Ovi sveti redovnik priminuo je godine 1275. Bilo mu sto godina. Bijaše po mnogobrojnim čudesima posvećen godine 1601. Klimento deseti odredio je, da se svetkuje danas."
+  ],
+  [
+   "^U Rimu druga uspomena svete Agneze, divice i mučenice\\.$[\\s\\S]*?^gragjena krasna Crkva\\.$",
+   "U Rimu druga uspomena svete Agneze, divice i mučenice. Sveta Agneza na Nomentanskom putu pogubljena, bijaše ondi i sahranjena. Nad njezinim grobom dolazijahu roditelji njezini da plaču svoje dite, a ona im se objavi u zboru sveti Divica i reče: nemojte me plakati, jerbo živim na nebesim sa onim, kojega sam na zemlji svom dušom ljubila. Kad nakon nikoliko godina Kostancija, kći Kostantina velikoga, tražeći neizličivoj rani likarije, nebudući jošte krštena, pogje na grob svete Agneze i nad njim je obuze san, i začu gdi joj sveta Agneza govori: Kostancijo! viruj u Krsta Sina Božjega, koji će te ozdraviti. Kostancija primi sveto kršćenje, i ozdravi kao i njezin otac Kostantin. Nad njezinim grobom bijaše sagragjena krasna Crkva."
+  ],
+  [
+   "^Isto\\. danas, u Rimu na Portueskom putu, sveti mučenici Ćiro$[\\s\\S]*?^bacher 31 sičnja\\)\\.$",
+   "Isto danas, u Rimu na Portueskom putu, sveti mučenici Ćiro i Ivan, kojima radi ispovidanja Krsta bijahu otsičene glave. (U gradu Aleksandriji po zapovidi namisnika Siria). Njihova su tilesa u Rimu u Crkve, posvećenoj njihovom imenu. U isto vrime bijaše mučena i pogubljena Anastasija sveta i njezine tri kćeri, svete divice, Teotista od petnaest, Teodota od trinaest a Eudosia od jedanaest godina, koje su oni ohrabrili i na mučeništvo pripravili). (Rohrbacher 31 sičnja)."
+  ],
+  [
+   "^Na znanje:$[\\s\\S]*?^svaki svezak, pa će ih odmah primiti\\.$",
+   ""
+  ],
+  [
+   "^U Rimu sveti Grgur drugi papa, koji se je junački borio su\\-$[\\s\\S]*?^se svetkuje na 28 studenoga\\.$",
+   "U Rimu sveti Grgur drugi papa, koji se je junački borio suprot opačini Leona Isauriha, i poslao u Nimačku svetoga Bonifacija, da pripovida sveto Evangjelje. Po smrti svetoga oca pape Kostantina bijaše na 19 svibnja 715 izabran i posvećen za naslidnika svetoga Petra sveti Grgur drugi po ovom imenu. Upravljao je Crkvom petnaest godina, osam miseci i dvadeset i četiri dana. Leon Isaurih pak bijaše cesar u Carigradu te on godine 726 bijaše cesarskim proglasom izjavio, da je poštovanje svetih prilika idološtovstvo. Ovom ikonoklasti, to jest kršitelju prilika, stade čvrsto na put sveti Grgur. Ovoga velikoga papu naslidi sveti Grgur treći, koji se svetkuje na 28 studenoga."
+  ],
+  [
+   "^U Arecu u Toškanskoj sveti Grgur deseti, Piažentinac\\. Bijaše:$[\\s\\S]*?^cencij peti\\.$",
+   "U Arecu u Toškanskoj sveti Grgur deseti, Piažentinac. Bijaše u Liegi-u nadgjakon i onda ga za papu izabraše. On je držao drugi crkveni sabor u Lionu, ter je Istočnjake (Grke) u jedinstvo crkve primio i izravnao nesloge megju kršćanima; on je i zametnuo posao o oslobogjenju Svetih Zemalja, i Crkvom prisveto upravljao. Po smrti Klimenta četvrtoga bijaše godine 1272 izabran sveti Grgur, deseti ovim imenom. On je Istočnjake, rišćane na Lionskom Saboru u Rimu Crkvi pridružio. Upravljao je Crkvom tri godine, devet misecih i petnaest dana, pak je sveto s ovoga svita priminuo godine 1276 na 10 sičnja. Bijaše mu za naslidnika izabran Inocencij peti."
+  ],
+  [
+   "^U Jerusolimu sveti Ciril\\. biskup\\. ffogjen 1 Jerusolinu okolo$[\\s\\S]*?^tonske laže\\. Zato je mnoge uvride od njih pritrpio_ i bio često$",
+   "U Jerusolimu sveti Ciril, biskup. Rogjen u Jerusolimu okolo godine 315 bijaše godine 345 regjen u misnike ter napokon posvećen za biskupa one crkve. On je divno protumačio i pripovidao istine naše svete vire; ter mudrošću svojom pobijaše nevirnike i krivovirne odmetnike. On utvrgjuje u čoviku viru, govoreći: Čovik je sastavljen od duše i tila. Bog je oboje stvorio. Duša je u hotinju svomu slobodna. Duša je jedno od najizvrsnijih stvorenja Božjih; On je nju stvorio priličitu sebi. Duša je neumrla i utrunuti nemože kao tilo, jer ju je Bog neumrlu stvorio. Duša po slobodnom hotinju svomu može dilovati i činiti što ju god volja. Niti su zvizde, niti je des, koji čovika i priko hotinja na grih navodi. Ovako je sveti Ciril pobijao izprazan poganski nauk, po kojemu svit virovaše, da se ljusko biće može kojekakovim čarima i učinima stegnuti pak i usilovati na grih i na opačinu svaku. On je u kriposti i mudrosti svojoj i na nesritne krivovirne Arijance udarao i pobijao njihove sotonske laži. Zato je mnoge uvride od njih pritrpio_ i bio često"
+  ],
+  [
+   "^\\. U Rimu sveti Sisto treći, papa i ispovidnik\\. Kad je papa sveti$[\\s\\S]*?^travnja\\.$",
+   "U Rimu sveti Sisto treći, papa i ispovidnik. Kad je papa sveti Čelestin, na 26 srpnja 432 s' ovoga svita priminuo, bijaše mu za naslidnika izabran i posvećen sveti Sisto treći ovim imenom, a rogjeni Rimljanin. Budući izgledno i sveto crkvom upravljao jedno osam godina, sveto s' ovoga svita priminu miseca kolovoza 440, a bijaše mu za naslidnika izabran i posvećen nadgjakon njegov, sveti Leon Veliki. Sveti Čelestin svetkuje se na 6 a sveti Leon na 11 travnja."
+  ],
+  [
+   "^U Rimu sveti Anicet, papa i mučenik, koji je pod progon\\-$[\\s\\S]*?^sveti Soter, mučenik\\)\\.$",
+   "U Rimu sveti Anicet, papa i mučenik, koji je pod progonstvom Marka Aurelija Antonina i Lucija Vera, stekao krunu mučeništva. (Po smrti svetoga mučenika Pia prvoga, bijaše oko godine 157 izabran za naslidnika Blaženoga Petra apoštola, sveti Anicet rodom iz grada Ancise u Siriji. Redio je sedamnaest popova, četri gjakona i devet biskupa. Upravljao je crkvom osam godina, osam misecih i dvadeset i četri dana. Završio je mučenički svoje apoštolsko zvanje. Njegovo tilo bijaše sahranjeno na Apijskom putu, u grobištu, koje se je kasnije Kalistovo prozvalo. Naslidnikom bijaše mu sveti Soter, mučenik)."
+  ],
+  [
+   "^U Rimu rogjenje svetoga Sotera, pape mučenika\\. Po smrti$[\\s\\S]*?^bijaše sahranjeno u grobištu, koje se je kašnje kalistovo proxvalo\\.$",
+   "U Rimu rogjenje svetoga Sotera, pape mučenika. Po smrti svetoga Aniceta, papa, bijaše (oko godine 170) izabran na njegovo misto sveti Soter, rogjen u Fondiu u Kampaniji. Upravljao je crkvom tri godine, jedanaest miseci i osamnaest dana. Stekao je krunu mučeništva pod cesarem Markom Aurelijem. Tilo njegovo bijaše sahranjeno u grobištu, koje se je kašnje kalistovo prozvalo."
+  ],
+  [
+   "^U Milanu svetinje se spomena sretoja Natala \\(Moje\\) bi\\-$[\\s\\S]*?^dene F41 sveto 1 \\(rospodinu prinio\\.$",
+   "U Milanu svetkuje se uspomena svetoga Natala (Bože) biskupa. Po smrti biskupa Teodora, bi on u onomu gradu izabran na misto njegovo. Bijaše čovik duboka nauka i izgledna bogoljupstva. Borio se je živo i slavodobitno suproć Arijancima, koji su se u ono doba opet podigli bili. Četvrti sabor one biskupije spominjući dobrotu, mudrost i svetost njegovu, žali što nije dugo na upravi crkve bio; jer ne biskupova nego samo četrnaest misecih, budući godine 741 sveto u Gospodinu priminuo."
+  ],
+  [
+   "^U Solamanci u Španjolskoj sveti Ivan ispovidnik, reda pusti\\-$[\\s\\S]*?^što mu bezbožnici bijahu izkopali i izčupali\\.$",
+   "U Solamanci u Španjolskoj sveti Ivan ispovidnik, reda pustinjaka svetoga Augustina, svitao po ljubavi za virom, svetosti života i čudesima. — On se rodi od bogatih i plemenitih roditelja u mistu Sahagunu u Lionskom kraljevstvu, u Španjolskoj. Posvetivši se misništvu, bi imenovan kanonikom stolne crkve u Burgos; a godine 1463 prigje u red Agostinianaca, koji su u Salamanci imali jedan manastir. — U pripovidanju i poučavanju mladeži bijaše baš velik. Čista i dobra srca, bijaše bogoljuban i zato mu molitva bijaše najugodnija zabava. Ovi sveti čovik priminu na 11 lipnja 1479, i bi megju svece ubrojen od svetoga oca pape Aleksandra osmoga.\n\nU Rimu sveti Leon treći papa. Na 26 prosinca 795 bijaše po smrti svetoga oca pape Adrijana prvoga izabran na misto njegovo Leon treći, rodom iz istoga grada, čovik dobar i milostivan, koji pravom kršćanskom ljubavi pomagaše nevoljnicima i siromasima. On je uzdigao sjaj crkve i papinsku oblast, i mnogo ulipšao i bogato uresio rimske crkve. Priminu godine 816, a za njim bijaše izabran sveti Stipan peti. Bog mu svemogući povrati oči i jezik, što mu bezbožnici bijahu izkopali i izčupali."
+  ],
+  [
+   "^U Rimu sveti Lron drugi papa\\. Godine 682 po smrti svetoga$[\\s\\S]*?^naslidnik sveti Benedikt drugi\\.$",
+   "U Rimu sveti Leon drugi papa. Godine 682 po smrti svetoga oca pape Agatona, bijaše za naslidnika Petra svetoga izabran sveti Leon, drugi ovim imenom, čovik dubokih nauka a izvrstan i u glazbenom pjevanju, koje je mnogo uredio. Malo je vrimena vladao svetom Crkvom, jer je na 23 svibnja godine 684 završio svoj sveti život; ali je ipak privelika dobra učinio obraćenjem nevirnika na Krstovu viru a navlastito pomagajući siromahe i nevoljnike, kojima bijaše pravi otac i utišitelj. Bijaše mu naslidnik sveti Benedikt drugi."
+  ],
+  [
+   "^Sreta Marina, narešena lipint krepostima, svetla po čedesima,$[\\s\\S]*?^preslavni njesta spomen\\.$",
+   "Sveta Marina, narešena lipim kripostima, svitla po čudesima, cvaše, kaono odabrani cvit Gospodinov u Bitiniji, posvetivši svoj život pokorom, molitvom i osobitom nemarnosti za svim svitovnim stvarima. Njezini sveti ostanci, ili moći njezine, bijahu trinaestoga vika iz Carigrada prinešeni u Mletke i lipo sahranjeni u crkvi svetoga Liberata, koja se zatim crkvom svete Marine prozva; i u onoj se Crkvi sveti ostanci njezini i dandanas nepokvareni nalaze. Dužda mletački sa Vićem, godine 1512 ubroji ovu sveticu megju zaštitnike grada Mletaka, da time izkažu svoju harnost, što po njezinom odvitovanju od mnogoga zla bijahu oslobogjeni; i odlučiše sjajno i blagdanski sa svim pukom, u današnji dan svetkovati prislavni njezin spomen."
+  ],
+  [
+   "^Polovicom prvoga vika bijaše u Rimu gospogja imenom Per\\-$[\\s\\S]*?^sahrani\\.$",
+   "Polovicom prvoga vika bijaše u Rimu gospogja imenom Perpetua. Nju je sveti Petar Apoštol priveo Krstovoj viri, a ona je pak obratila čovika svoga imenom Afrikana i u kršćanstvu odgojila sina Nazarija, i svu domaću čeljad k' istini privela. Kad je Nazarij ponarestao, ode sa momkom svojim Čelsijem da pripovida Krstove istine. Došavši u Treviri, uhvatiše ih pogani, ter ih u more oba baciše. Oslobodivši se po milosti Božjoj, pogjoše u grad Milan. Pripovidajući u gradu onomu Evangjeoske istine, bijahu optuženi prefektu Anolinu. On ih dade ponajprije u tamnici dugo mučiti, ter onda mačem pogubiti. To bijaše oko godine 60 po Isukrstovom porogjenju. Njihova sveta tilesa bijahu ukopana izvan rimskih vrata. Sveti Ambrosij, biskup, po Božjem objavljenju nagje ih onda, ter ih velikom slavom u grad prinese i pristojno sahrani."
+  ],
+  [
+   "^Danas isto, u Splitu u Daliaciji prienešenje svetoga Dujma,$[\\s\\S]*?^pridubokoj starosti godine 418\\.$",
+   "Danas isto, u Splitu u Dalmaciji prienešenje svetoga Dujma, biskupa i mučenika, kojega se rogjenje svetkuje na sedam svibnja.\n\nSveti Dujam bijaše ukopan u Solinu u crkvi, koju je on sagradio bio. Sedmoga vika Huni i Avari, narodi divlji, bijahu Solin osvojili i razorili. Tilo svetoga Dujma kao i ono svetoga Anastasija bijaše ostalo pod ruševinama. No netom prvi nadbiskup splitski, Ivan Ravenjanin, godine 652 pročisti Mauzolej (grobni spomenik) Dioklecijanov u Splitu, i obrati ga u crkvu kršćansku posvetivši je Uznešenju Bl. D. Marije, na 28 i 29 miseca srpnja spomenute godine iskopa ispod ruševina i prini iz Solina u Split i sahrani velikom svečanošću u netom posvećenu crkvu, tilesa rečenih svetih odabranika, Dujma i Anastasija (Staša), koje puk još uvik velikim bogoljupstvom štuje i slavi.\n\nU Trojes u Francuskoj sveti Lup (Vuko), biskup i ispovidnik (rogjen u Lotringiji oko god. 383) koji bijaše sa svetim Germanom pošao u Englesku da unište krivovirstvo Pelagija (koji je tvrdio da neimade griha istočnoga i da čovik može i bez milosti Božje spasonosno dilovati i postići blaženstvo vikovito). Sa neprestanim i vrućim molitvama obrani sveti Luka grad Trojes od srdžbe Atile (Hunskoga vogje i kralja koji u ono doba haraše svu Francusku) i napokon, budući pedeset i dvi godine sveto misnikovao, upočinu u miru, u pridubokoj starosti godine 478."
+  ],
+  [
+   "^2s4a$",
+   ""
+  ],
+  [
+   "Danas isto, \\+ Zadru a Dalmaciji prenešenje sreloga Donata,\\nhiskipa\\.",
+   "Danas isto, u Zadru u Dalmaciji prenešenje svetoga Donata, biskupa."
+  ],
+  [
+   "bijahu najprije iznemo\\- >\\n\\n\\. žene",
+   "bijahu najprije iznemo-\nžene"
+  ],
+  [
+   "Vimotej i Venust\\.",
+   "Vimotej i Venust.\n"
+  ],
+  [
+   "^([^\\n]*)go-\\ndine (\\d+\\.\\)?)$",
+   "\\1godine \\2"
+  ],
+  [
    "^Q SVETKOVINAMA U OPĆE\\.$",
    "• O svetkovinama u opće"
   ],
   [
    "^ž\\n[\\s\\S]*?^SETKOMNE POMIČNE$[\\s\\S]*?(?=^U nedilju drugu po Bogojavljenju)",
    "•• Svetkovine pomične\n\n"
-  ],
-  [
-   "^Druge nedilje miseca Listopada\\.\\n[\\s\\S]*?(?=^J\\. Sičnja\\.$)",
-   "•• Svetkovine nepomične\n\n"
   ],
   [
    "^U nedilju drugu po Bogojavljenju ili Vodokršću\\.\\n+Prisveto Ime Isusovo\\.$",
@@ -2894,858 +2986,6 @@
   [
    "(?<=\\n)1\\. Srpnja\\.(?=\\n+Sveti Ignacij Loyolstki$)",
    "••• 31. Srpnja"
-  ],
-  [
-   "(^••• 1\\. Sičnja\\n[\\s\\S]*?)^Evo sada spomen Svetaca i Svetica po Rimskom$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Sičnja\\n[\\s\\S]*?)^Danas je osmina svetoga Stipana prvomučenika\\. — U Rimu$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Sičnja\\n[\\s\\S]*?)^Danas je osmina svetoga Ivana Apoštola i Evangjelištara\\. —$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Sičnja\\n[\\s\\S]*?)^Danas je osmina svetih Mladenaca\\. — U Rimu pak sveti$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Sičnja\\n[\\s\\S]*?)^Danas je nadvečerje ili uočidan svetom Bogojavljenju ili Vo-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Sičnja\\n[\\s\\S]*?)^Danas isto spominje se u Reimskom kraju muka svete Makre$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuje se u Antiohiji sveti Kler djakon, koji$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Sičnja\\n[\\s\\S]*?)^Danas isto u Bovć \\(Beauvais\\) u Franeuskoj sveti mučenici$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Sičnja\\n[\\s\\S]*?)^Danas isto: u Cesarijenskoj Mauritaniji sveta Marcijana divica,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuje se u Kipru blaženi Nikanor, djakon,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Sičnja\\n[\\s\\S]*?)^Svetkuju se ili spominju isto danas, u Africi sveti Silvij mu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Sičnja\\n[\\s\\S]*?)^Isto je danas, u Akaji sveti Satir mučenik\\. On prolazeći prid$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Sičnja\\n[\\s\\S]*?)^Danas je osmina od prisvetoga Bogojavljenja, a isto se svet-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuje se ili spominje:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju: '$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Sičnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Sičnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Sičnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Sičnja\\n[\\s\\S]*?)^Isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Sičnja\\n[\\s\\S]*?)^Danas je isto, u Rimu na Nomentanskom putu spomen rogje-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Sičnja\\n[\\s\\S]*?)^Isto danas u Antiohiji spomen niuke blaženoga Hipolita, popa\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 31\\. Sičnja\\n[\\s\\S]*?)^Isto\\. danas, u Rimu na Portueskom putu, sveti mučenici Ćiro$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Smirni sveti Pionij, pop i mučenik\\. On je na-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Veljače\\n[\\s\\S]*?)^Isto je danas u Rimu na Salarijskom putu uspomenuće muke$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Veljače\\n[\\s\\S]*?)^Isto danas u Africi sveti Ćelerin, gjakon\\. koji je bio zatvoren$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Rimu sveti Futihij, mučenik, koji je život svoj$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Veljače\\n[\\s\\S]*?)^Isto danas, U Pontu \\(do crnoga mora\\) uspomenuće primnogih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Veljače\\n[\\s\\S]*?)^Danas isto sveti Tito, biskup i ispovidnik\\. Njegovo se rogjenje:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Londonu u Engleskoj, rogjenje blaženoga Augula$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Veljače\\n[\\s\\S]*?)^Isto danas i sveti Jerolim Emiliani, ispovidnik i utemeljitelj$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Rimu muka svetih mučenika Aleksandra i dru\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Rimu sveti mučenici Žotik, Irenej, Hjacint i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Numidiji uspomenuće primnogih svetih muče-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Veljače\\n[\\s\\S]*?)^Danas isto u Africi sveti Damjan, vojnik i mučenik\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Antiohiji rogjenje svetoga Agaba, proroka, o ko-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Rimu sveti mučenici Vital\\. Felikola i Zenon\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Veljače\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Veljače\\n[\\s\\S]*?)^Isto danas svetkuje se rogjenje blaženoga Onesima, u kojemu$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Veljače\\n[\\s\\S]*?)^Danas isto u Česareji i sveti Teodul, mučenik\\. On bijaše sta-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Veljače\\n[\\s\\S]*?)^Isto danas\\. u Ostiji sveti mučenici Maksim i Klaudij, braća i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Veljače\\n[\\s\\S]*?)^U Africi sveti mučenici Publij, Julijan, Marčel i drugovi\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Veljače\\n[\\s\\S]*?)^Isto danas svetkuje se u 'Tiru u Feniciji uspomenuće primnogih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Siciliji rogjenje sedamdeset i devet svetih mu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Jerapolju u Frigiji blaženi Papia, biskup onoga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Veljače\\n[\\s\\S]*?)^Danas je žežin svetoga Matije upoštola\\. \\(Godine pristupne, ove$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Veljače\\n[\\s\\S]*?)^Danas isto u Rimu sveta Primitiva, mučenica\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Veljače\\n[\\s\\S]*?)^\\. Danas isto, u Egiptu rogjenje svetih mučenika Viktorina,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Veljače\\n[\\s\\S]*?)^Danas isto, u Pergi, u Panfiliji rogjenje blaženoga \\.\\. Netosa, bi-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Rimu rogjenje svetih mučenika Aleksandra,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Veljače\\n[\\s\\S]*?)^Isto danas, u Rimu rogjenje svetih mučenika Makarija, Ru-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Veljače\\n[\\s\\S]*?)^Od svetkovina pomičnih, ovoga miseca dolazi nikojih godina čista srida,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Rimu rogjenje svetih mučenika Leona, Donata,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Ožujka\\n[\\s\\S]*?)^Danas isto, na Latinskom putu sveti mučenici Jovin i Vasilj\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Bambergi sveta Kunegunda, cesaricai zaručnica$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Ožujka\\n[\\s\\S]*?)^Danas isto u Rimu\\. svetkuje se na Apijskom putu spomen$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Antiohiji svetkuje se rogjenje svetoga Foke, mu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Nikomediji rogjenje svetih mučenika Viktora i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Ožujka\\n[\\s\\S]*?)^Danas isto\\. u 'Puburbu u Mauritaniji rogjenje svetih prislavnih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Ožujka\\n[\\s\\S]*?)^Danas isto u Antinou gradu u Egiptu rogjenje svetih muče-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Sebasti u Jermenskoj rogjenje četrdeset svetih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Apameji u Frigiji rogjenje svetih mučenika Kaja$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Kartagu sveti mučenici Heraklij i Zosim\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Rimu uspomena svetoga Mamilijana, mu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Nikomediji rogjenje svetih mučenika Macedonija,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Rimu na _Veranskoj poljani sveti Leon, biskup$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Česareji u Kapadociji muka svetoga Longina,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Ožujka\\n[\\s\\S]*?)^Isto danas, u Mimu muka svetoga Ciriaka, gjakona, kojemu$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Jerusolimu sveti Josip od Arimateje\\. plemeniti$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Česareji\\. u Palestini svetkuje se rogjenje svetoga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Ožujka\\n[\\s\\S]*?)^Danas je isto, u Sorentu spomen svetih mučenika Kvinta\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Ožujka\\n[\\s\\S]*?)^Isto je danas, u Žudinskoj sveti Joahim otac priblažene Divice$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Aeksandriji uspomenuće svetih mučenika, koji$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Ožujka\\n[\\s\\S]*?)^Danas isto svetkuje se, u Narboni u Francuskoj sveti Pavao,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Ožujka\\n[\\s\\S]*?)^Danas isto svetkuju se u Africi sveti mučenici Viktorijan,\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Ožujka\\n[\\s\\S]*?)^Isto danas svetkuju se u Rimu sveti mučenici Marko i Ti-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Rimu, spomen svetoga Kvirina, mučenika, koji$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Rimu krune svetih mučenika Petra Marcijana,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Ožujka\\n[\\s\\S]*?)^Danas isto\\. u Drisipari u Traciji sveti Aleksander vojnik, ko-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Ožujka\\n[\\s\\S]*?)^Danas isto, svetkuje se u Česaroji u Palestini rogjenje svetih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Ožujka\\n[\\s\\S]*?)^Isto\\. danas, u Eliopolju do Libanske gore bijaše pod cesarom$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Ožujka\\n[\\s\\S]*?)^Danas isto, u Rimu svetkuje se na Apijskom putu muka bla-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 31\\. Ožujka\\n[\\s\\S]*?)^Isto je danas, u Africi uspomenuće svetih mučenika 'Teodula,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Travnja\\n[\\s\\S]*?)^Danas je isto u Rimu, muka svete \"Teodore, sestre prisvitloga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Travnja\\n[\\s\\S]*?)^Isto danas u Solunu sveta Irena, divica\\. koja budući usuproć$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Travnja\\n[\\s\\S]*?)^Danas isto, u Aleksandriji sveti Edesij, mučenik, brat sve-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuje se u Rimu rogjenje svetih mučenika Di-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Travnja\\n[\\s\\S]*?)^Isto se danas svetkuje u Rimu rogjenje primnogih svetih\\.mu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Travnja\\n[\\s\\S]*?)^Isto danas, u Pergamu u Aziji sveti Antipa, svidok viran,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Travnja\\n[\\s\\S]*?)^Danas isto, u Veroni muka svetoga Zenona, biskupa, koji je$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Travnja\\n[\\s\\S]*?)^Isto se danas svetkuju ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Travnja\\n[\\s\\S]*?)^Danas isto, u Terni-m sveti Prokul, biskup i mučenik\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Travnja\\n[\\s\\S]*?)^Istoga dana svetkuju se u Rimu sveta Basilisa \\(Vasilisa\\) i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Travnja\\n[\\s\\S]*?)^Svetkuje se danas, u Korintu rogjenje svetih mučenika Kalista,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Travnja\\n[\\s\\S]*?)^lsto danas svetkuju se ili spominju, <$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Travnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Travnja\\n[\\s\\S]*?)^Isto danast svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju :$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Travnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Svibnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Svibnja\\n[\\s\\S]*?)^Danas isto u Rimu sveti mučenici Saturnin, Neopol, German$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Svibnja\\n[\\s\\S]*?)^Danas se svetkuje Našašće a na 14 rujna Uzvišenje$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Svibnja\\n[\\s\\S]*?)^Isto danas :$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Svibnja\\n[\\s\\S]*?)^Isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Svibnja\\n[\\s\\S]*?)^Danas isto: :$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Svibnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Svibnja\\n[\\s\\S]*?)^Isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Svibnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Svibnja\\n[\\s\\S]*?)^Isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Svibnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Svibnja\\n[\\s\\S]*?)^Danas isto, u Rimu na Ardentinskom putu sveti Nerej i Ahilej,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Svibnja\\n[\\s\\S]*?)^Isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Svibnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Svibnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Svibnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Svibnja\\n[\\s\\S]*?)^Danas isto: ' '$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Svibnja\\n[\\s\\S]*?)^1sto danas, u Rimu sveti Felicij iz Kantaliće, ispovidnik, reda\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Svibnja\\n[\\s\\S]*?)^Danas isto, u Rimu sveta Pudentijana, divica, kći svetoga Pu-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Svibnja\\n[\\s\\S]*?)^Danas isto\\. u Rimu na Salarijskom putu rogjenje svete Va-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Svibnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Svibnja\\n[\\s\\S]*?)^Isto danas, u Rimu sveti mučenici, Kaustin, Vimotej i Venust\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Svibnja\\n[\\s\\S]*?)^Danas isto, \\+ Zadru a Dalmaciji prenešenje sreloga Donata,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Svibnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Svibnja\\n[\\s\\S]*?)^Danas isto, u Florenciji sveta Marija Mandalina \\(Pazzi\\) divica,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Svibnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Svibnja\\n[\\s\\S]*?)^Svetkuje se isto danas:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Svibnja\\n[\\s\\S]*?)^Isto danas u Sardenji sveti mučenici Emilij, Felicij, Priam i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Svibnja\\n[\\s\\S]*?)^Danas isto, u Rimu na Aurelijskom putu sveti Restitutus,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Svibnja\\n[\\s\\S]*?)^Danas isto u Rimu na _Aureljskom putu rogjenje svetoga I'e-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 31\\. Svibnja\\n[\\s\\S]*?)^U Akvileji sveti mučenici Kancij\\. Kancijan_ i Kancijanila$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Rimu sveti Juventij, mučenik\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Lipnja\\n[\\s\\S]*?)^Isto danas u Tranim, u Pulji, svetkuje se uspomena svetoga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Areci u Toškanskoj, sveti mučenici Pergentin i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Lipnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Lipnja\\n[\\s\\S]*?)^Isto danas u Egiptu rogjenje svetih mučenika Marcijana, Ni-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Lipnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Carigradu rogjenje svetoga Pavla, biskupa onoga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Aix u Francuskoj sveti Maksimim, prvi biskup-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Lipnja\\n[\\s\\S]*?)^Isto danas svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Rimu na Salarijskom putu muka blaženoga Ge-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Lipnja\\n[\\s\\S]*?)^Danas isto spominju se:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Lipnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Rimu na Ardeatinskom putu, rogjenje svete Fe-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Lipnja\\n[\\s\\S]*?)^Danas isto u Palestinskoj Samarij sveti Elisej, prorok, od$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Lipnja\\n[\\s\\S]*?)^Isto danas, u Dorostoru u Misiji sveti Esihij, vojnik, koji pod$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Resanconu u Francuskoj sveti mučenici Fereol,\\.$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Rimu rogjenje dvista sedamdeset i dvajuh svetih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Malagi u Španjolskoj sveti mučenici Ćirijak i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Lipnja\\n[\\s\\S]*?)^lsto danas u Florenciji sveta Julijana Falconieri, utemeljite-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Rimu pohrana svetoga Novata, sina blaženoga$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Rimu sveta Demetrija, divica, koja pod Juli-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Lipnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju: Na planini Araratu muka$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Lipnja\\n[\\s\\S]*?)^Danas je nadvečerje ili uočidan svetoga Ivana Krstitelja, a$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Lipnja\\n[\\s\\S]*?)^Danas je isto u Rimu uspomenuće primnogih svetih mučenika,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Lipnja\\n[\\s\\S]*?)^Danas isto, u Guletskom kraju nedaleko od Nuska sveti Vil-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Lipnja\\n[\\s\\S]*?)^Danas isto, kraj Trenta sveti Vigilej, biskup, koji tražeći da$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Lipnja\\n[\\s\\S]*?)^Isto danas, u Galiciji sveti Krescentij, učenik blaženoga Pavla$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Lipnja\\n[\\s\\S]*?)^Danas je nadvečerje ili uočidan svetih Apoštola Petra i Pavla,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Lipnja\\n[\\s\\S]*?)^Danas isto spominju se: u Argenton-skom kaštelu sveti Marčel,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Lipnja\\n[\\s\\S]*?)^Danas isto spominju se: u Limože \\(Limogs\\) u Francuskoj sveti$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 1\\. Srpnja\\n[\\s\\S]*?)^Danas je i osmina svetoga Ivana Krstitelja, a svetkuje se isto$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 2\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 3\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Aleksandriji sveti mučenici Trifun i drugih$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 4\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 5\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Rimu sveta Zoa, mučenica, žena blaženoga Ni-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 6\\. Srpnja\\n[\\s\\S]*?)^Danas je i osmina svetih Apoštola Petra i Pavla, a svetkuju$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 7\\. Srpnja\\n[\\s\\S]*?)^Isto danas u Rimu sveti mučenici Klaudij\\. nadtamuničar, Niko-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 8\\. Srpnja\\n[\\s\\S]*?)^Danas isto u Maloj Aziji sveti Akvila i Priscilla, njegova$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 9\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Briclli u Holandiji devetnaest svetih mučenika$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 10\\. Srpnja\\n[\\s\\S]*?)^Isto danas, u Rimu takogjer svete divice i mučenice\\. Rufina$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 11\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Nikopoliu u Jermenskoj rogjenje svetih muče-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 12\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 13\\. Srpnja\\n[\\s\\S]*?)^Danas isto:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 14\\. Srpnja\\n[\\s\\S]*?)^Danas isto :$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 15\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Rimskoj Luci rogjenje svetih mučenika Eutro-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 16\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Poljskoj blaženi Ceslav, jedan od prvih slidbe-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 17\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Kartagu rogjenje svetih mučenika Šilitanaca i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 18\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Tivolim sveta Simforosa, žena svetoga Getulija$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 19\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 20\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 21\\. Srpnja\\n[\\s\\S]*?)^Danas isto u Masiliji rogjenje svetoga Viktora, koji vojnik$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 22\\. Srpnja\\n[\\s\\S]*?)^Danas isto u Filipi-m sveta Sintihija, koju spominje blaženi$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 23\\. Srpnja\\n[\\s\\S]*?)^Danas isto u Mans-u u Francuskoj sveti Liborij, biskup i$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 24\\. Srpnja\\n[\\s\\S]*?)^Danas je nadvečerje, \\(uočidan\\) svetoga Jakova, Apoštola; a$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 25\\. Srpnja\\n[\\s\\S]*?)^Danas isto spominju se:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 26\\. Srpnja\\n[\\s\\S]*?)^Danas isto svetkuju se ili spominju:$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 27\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Nikomediji muka svetoga Pantaleona, ličnika, ko-$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 28\\. Srpnja\\n[\\s\\S]*?)^Svetkuje se danas u Rimu i uspomena svetoga Inocencija, pape$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 29\\. Srpnja\\n[\\s\\S]*?)^Danas isto, u Splitu u Daliaciji prienešenje svetoga Dujma,$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 30\\. Srpnja\\n[\\s\\S]*?)^Danas isto u Cesareji u Kapadociji sveta Julita, mučenica, \\*$[\\s\\S]*?(?=^••• )",
-   "\\1\\n"
-  ],
-  [
-   "(^••• 31\\. Srpnja\\n[\\s\\S]*?)^Danas je isto u Česareji muka blaženoga Fabija, mučenika,$[\\s\\S]*?\\Z",
-   "\\1\\n"
   ],
   [
    "^Obrizovanje Gospodina našega Isusa\\n+Krsta, Mlado Lito\\.$",
@@ -11692,7 +10932,1200 @@
   [
    "Vojvoda\\. Herman",
    "Vojvoda Herman"
+  ],
+  [
+   "^Kako ovako ",
+   ""
+  ],
+  [
+   "(?<!\\S)okanite se idolslih praxnovirstva t(?!\\S)",
+   "okanite se idolskih praxnovirstva t"
+  ],
+  [
+   "(?<!\\S)svetoga Antera pape\\. koji je(?!\\S)",
+   "svetoga Antera pape, koji je"
+  ],
+  [
+   "(?<!\\S)i milosti čudesć\\. Po naredbi(?!\\S)",
+   "i milosti čudesi. Po naredbi"
+  ],
+  [
+   "(?<!\\S)mučenici Vital \\(Živkol\\. Revokat i(?!\\S)",
+   "mučenici Vital (Živko. Revokat i"
+  ],
+  [
+   "(?<!\\S)U Egiptu\\. u Raitu,(?!\\S)",
+   "U Egiptu, u Raitu,"
+  ],
+  [
+   "(?<!\\S)po svetosti života\\. po viri(?!\\S)",
+   "po svetosti života, po viri"
+  ],
+  [
+   "(?<!\\S)su danas dra sveta Isidora,(?!\\S)",
+   "su danas dva sveta Isidora,"
+  ],
+  [
+   "(?<!\\S)jednom rogjenje mučeniki, bijahu od(?!\\S)",
+   "jednom rogjenje mučenika, bijahu od"
+  ],
+  [
+   "(?<!\\S)Bijahu bičevani\\. probađani\\. prožeženi, odrpani(?!\\S)",
+   "Bijahu bičevani. probadani. prožeženi, odrpani"
+  ],
+  [
+   "(?<!\\S)koji u evitu liposti i(?!\\S)",
+   "koji u cvitu liposti i"
+  ],
+  [
+   "(?<!\\S)je angjeo utišiv\\. Bijaše bačen(?!\\S)",
+   "je angjeo utišio. Bijaše bačen"
+  ],
+  [
+   "(?<!\\S)sveti Mauro biskup\\. sjajan po(?!\\S)",
+   "sveti Mauro biskup, sjajan po"
+  ],
+  [
+   "(?<!\\S)se svetkuje ma 26 prosinca\\)\\.(?!\\S)",
+   "se svetkuje na 26 prosinca)."
+  ],
+  [
+   "(?<!\\S)pod prisidnikom DLucijem\\.(?!\\S)",
+   "pod prisidnikom Lucijem."
+  ],
+  [
+   "(?<!\\S)otsičena, a sretknje se ua(?!\\S)",
+   "otsičena, a svetkuje se ua"
+  ],
+  [
+   "(?<!\\S)sretknje se ua 29 srpnja\\.(?!\\S)",
+   "sretknje se na 29 srpnja."
+  ],
+  [
+   "(?<!\\S)Nabora i Velicija, usnu u(?!\\S)",
+   "Nabora i Felicija, usnu u"
+  ],
+  [
+   "(?<!\\S)i premite wu posidovanje kraljestvo(?!\\S)",
+   "i premite u posidovanje kraljestvo"
+  ],
+  [
+   "(?<!\\S)sveti Ćelerin, gjakon\\. koji je(?!\\S)",
+   "sveti Ćelerin, gjakon, koji je"
+  ],
+  [
+   "(?<!\\S)poštede svoj život\\. ter za(?!\\S)",
+   "poštede svoj život, ter za"
+  ],
+  [
+   "(?<!\\S)priveliko mnoštvo pravovirnika\\. koje htide(?!\\S)",
+   "priveliko mnoštvo pravovirnika, koje htide"
+  ],
+  [
+   "(?<!\\S)Maloj Jermenskoj vogjenje svetih mučenika(?!\\S)",
+   "Maloj Jermenskoj rogjenje svetih mučenika"
+  ],
+  [
+   "(?<!\\S)tako u radosti\\. ode, da(?!\\S)",
+   "tako u radosti ode, da"
+  ],
+  [
+   "(?<!\\S)biskup Viene i\\. mučenik\\.(?!\\S)",
+   "biskup Viene i mučenik."
+  ],
+  [
+   "(?<!\\S)koji pod pro\\- \\.gonstvom cesara Decija,(?!\\S)",
+   "koji pod progonstvom cesara Decija,"
+  ],
+  [
+   "(?<!\\S)na put sveti Grgur\\. Ovoga(?!\\S)",
+   "na put sveti. Grgur. Ovoga"
+  ],
+  [
+   "(?<!\\S)dugo izbiven paonda zatvoren u(?!\\S)",
+   "dugo izbiven pa onda zatvoren u"
+  ],
+  [
+   "(?<!\\S)sedamdeseti dva NKrstovih učenika\\.(?!\\S)",
+   "sedamdeseti dva Krstovih učenika."
+  ],
+  [
+   "(?<!\\S)po za ' svetim Markom,(?!\\S)",
+   "po za  svetim Markom,"
+  ],
+  [
+   "(?<!\\S)svetoga Matije upoštola\\. \\(Godine pristupne,(?!\\S)",
+   "svetoga Matije apoštola. (Godine pristupne,"
+  ],
+  [
+   "(?<!\\S)mu zažarenim gvozdum ožežena sva(?!\\S)",
+   "mu zažarenim gvozdom ožežena sva"
+  ],
+  [
+   "(?<!\\S)od svetoga Silvestra\\. pape, i(?!\\S)",
+   "od svetoga Silvestra, pape, i"
+  ],
+  [
+   "(?<!\\S)U Trevirin sveti Modest,(?!\\S)",
+   "U Treviriu sveti Modest,"
+  ],
+  [
+   "(?<!\\S)biskup i dispovidnik\\.(?!\\S)",
+   "biskup i ispovidnik."
+  ],
+  [
+   "(?<!\\S)Danske € Naksonske\\.(?!\\S)",
+   "Danske € Saksonske."
+  ],
+  [
+   "(?<!\\S)dotaklo gvožgje \\(fuko se bijaše(?!\\S)",
+   "dotaklo gvožgje (tako se bijaše"
+  ],
+  [
+   "(?<!\\S)zaručnica svetoga Henrika\\. koji se(?!\\S)",
+   "zaručnica svetoga Henrika, koji se"
+  ],
+  [
+   "(?<!\\S)koji se stotknje na 15(?!\\S)",
+   "koji se svetkuje na 15"
+  ],
+  [
+   "(?<!\\S)i tako =tekoše krunu slave(?!\\S)",
+   "i tako =stekoše krunu slave"
+  ],
+  [
+   "(?<!\\S)dana i svoti Kajo, časnik(?!\\S)",
+   "dana i sveti Kajo, časnik"
+  ],
+  [
+   "(?<!\\S)uspomena poglavito svetkujena osam rujna,(?!\\S)",
+   "uspomena poglavito svetkuje na osam rujna,"
+  ],
+  [
+   "(?<!\\S)pod Severom siao mudrošću i(?!\\S)",
+   "pod Severom slao mudrošću i"
+  ],
+  [
+   "(?<!\\S)svetoga Silvestra pape\\. znao je(?!\\S)",
+   "svetoga Silvestra pape, znao je"
+  ],
+  [
+   "(?<!\\S)Danas isto\\. u 'Puburbu(?!\\S)",
+   "Danas isto, u 'Puburbu"
+  ],
+  [
+   "(?<!\\S)U Brošiji sveti Gaudiosij\\.(?!\\S)",
+   "U Brešiji sveti Gaudiosij."
+  ],
+  [
+   "(?<!\\S)iz svoga građa, po naredbi(?!\\S)",
+   "iz svoga grada, po naredbi"
+  ],
+  [
+   "(?<!\\S)cesara Valenta Arijanica\\.(?!\\S)",
+   "cesara Valenta Arijanca."
+  ],
+  [
+   "(?<!\\S)pape Leona trinacstoga, svetkuju se(?!\\S)",
+   "pape Leona trinaestoga, svetkuju se"
+  ],
+  [
+   "(?<!\\S)pak ih narešiše lipim kršćanskim(?!\\S)",
+   "pak ih naresiše lipim kršćanskim"
+  ],
+  [
+   "(?<!\\S)Istoga\\. dana sveti(?!\\S)",
+   "Istoga dana sveti"
+  ],
+  [
+   "(?<!\\S)sveti Prob\\(us\\), biskup\\. kojemu se(?!\\S)",
+   "sveti Prob(us), biskup, kojemu se"
+  ],
+  [
+   "(?<!\\S)Juvenal i Fleukterij\\.(?!\\S)",
+   "Juvenal i Eleukterij."
+  ],
+  [
+   "(?<!\\S)glava\\. posli nogo je pritrpio(?!\\S)",
+   "glava. posli nego je pritrpio"
+  ],
+  [
+   "(?<!\\S)Tako zajedno x njima steče(?!\\S)",
+   "Tako zajedno s njima steče"
+  ],
+  [
+   "(?<!\\S)sveti Julijan, mučenik\\. koji po(?!\\S)",
+   "sveti Julijan, mučenik koji po"
+  ],
+  [
+   "(?<!\\S)sveti mučenici Meksander i Feodor\\.(?!\\S)",
+   "sveti mučenici Aleksander Feodor."
+  ],
+  [
+   "(?<!\\S)bijaše « sažgan\\. jer je(?!\\S)",
+   "bijaše « sažgan, jer je"
+  ],
+  [
+   "(?<!\\S)južnom Brabantu «veta Gertruda\\. divica\\.(?!\\S)",
+   "južnom Brabantu «sveta Gertruda. divica."
+  ],
+  [
+   "(?<!\\S)svoga života hedila putem savršenosti(?!\\S)",
+   "svoga života hodila putem savršenosti"
+  ],
+  [
+   "(?<!\\S)Jerusolimske crkve pe misto Narcisa(?!\\S)",
+   "Jerusolimske crkve za misto Narcisa"
+  ],
+  [
+   "(?<!\\S)šestunestoj godini «roga života\\. Meksander(?!\\S)",
+   "šestunestoj godini «svoga života. Meksander"
+  ],
+  [
+   "(?<!\\S)i na nesritne krivovirne Arijance(?!\\S)",
+   "i na nesretne krivovirne Arijance"
+  ],
+  [
+   "(?<!\\S)Toškanskom gradu Dukki rogjenje svetoga(?!\\S)",
+   "Toškanskom gradu Lukki rogjenje svetoga"
+  ],
+  [
+   "(?<!\\S)rogjenje svetoga IFredijana, biskupa, svitla(?!\\S)",
+   "rogjenje svetoga Fredijana, biskupa, svitla"
+  ],
+  [
+   "(?<!\\S)kripošću čudesa\\. Sv etkuje se osobitom(?!\\S)",
+   "kripošću čudesa. Svetkuje se osobitom"
+  ],
+  [
+   "(?<!\\S)prinešeno sveto vjegovo tilo\\.(?!\\S)",
+   "prinešeno sveto njegovo tilo."
+  ],
+  [
+   "(?<!\\S)bi otsičena lava\\. te tako(?!\\S)",
+   "bi otsičena glava. te tako"
+  ],
+  [
+   "(?<!\\S)Vadi selo ževot njegov megju(?!\\S)",
+   "Vadi selo život njegov megju"
+  ],
+  [
+   "(?<!\\S)i u omoj upravljenoj Kološjanin\\.(?!\\S)",
+   "i u onoj upravljenoj Kološjanin."
+  ],
+  [
+   "(?<!\\S)po svetim diliva i čudesima\\.(?!\\S)",
+   "po svetim dilima i čudesima."
+  ],
+  [
+   "(?<!\\S)pogubljeni od Arijanaci i pogani,(?!\\S)",
+   "pogubljeni od Arijanaca i pogani,"
+  ],
+  [
+   "(?<!\\S)\\( Fazedale st bili kršćani,(?!\\S)",
+   "( Fazedale su bili kršćani,"
+  ],
+  [
+   "(?<!\\S)kršćani, ali krevovtvni slidbenici Arija,(?!\\S)",
+   "kršćani, ali krivovirni slidbenici Arija,"
+  ],
+  [
+   "(?<!\\S)Gospodina našega Isukyrsta\\.\\)(?!\\S)",
+   "Gospodina našega Isukrsta.)"
+  ],
+  [
+   "(?<!\\S)sveti Pelagij, biskup\\. koji je(?!\\S)",
+   "sveti Pelagij, biskup, koji je"
+  ],
+  [
+   "(?<!\\S)Danas isto\\. u Drisipari(?!\\S)",
+   "Danas isto, u Drisipari"
+  ],
+  [
+   "(?<!\\S)se u Česaroji u Palestini(?!\\S)",
+   "se u Česareji u Palestini"
+  ],
+  [
+   "(?<!\\S)mnogo priokrutnih načina\\. a onda(?!\\S)",
+   "mnogo priokrutnih načina, a onda"
+  ],
+  [
+   "(?<!\\S)reda svetoga Pranćiska\\. Njesino je(?!\\S)",
+   "reda svetoga Franćiska. Njesino je"
+  ],
+  [
+   "(?<!\\S)WU Cesareji u(?!\\S)",
+   "U Cesareji u"
+  ],
+  [
+   "(?<!\\S)rogjenje svetoga Anfiana,\\. mučenika\\. Ukorivši(?!\\S)",
+   "rogjenje svetoga Anfiana, mučenika. Ukorivši"
+  ],
+  [
+   "(?<!\\S)koji je muče\\- > ništvom i krvlju(?!\\S)",
+   "koji je mučeništvom i krvlju"
+  ],
+  [
+   "(?<!\\S)pripovidao po na\\- \\- redbi svetoga Petra(?!\\S)",
+   "pripovidao po naredbi svetoga Petra"
+  ],
+  [
+   "(?<!\\S)u onomu građu upravljao izglednom(?!\\S)",
+   "u onomu gradu upravljao izglednom"
+  ],
+  [
+   "(?<!\\S)i drugih sedam\\. koji svi(?!\\S)",
+   "i drugih sedam, koji svi"
+  ],
+  [
+   "(?<!\\S)Publija, Frontona, TFelicija, Cecilijana, Eventija,(?!\\S)",
+   "Publija, Frontona, Felicija, Cecilijana, Eventija,"
+  ],
+  [
+   "(?<!\\S)U istomu građu sveti Kajo(?!\\S)",
+   "U istomu gradu sveti Kajo"
+  ],
+  [
+   "(?<!\\S)Kremencij, koji ispoviđajući viru Krstovu(?!\\S)",
+   "Kremencij, koji ispovidajući viru Krstovu"
+  ],
+  [
+   "(?<!\\S)nadbiskup onoga grada,\\. koji izrekavši(?!\\S)",
+   "nadbiskup onoga grada, koji izrekavši"
+  ],
+  [
+   "(?<!\\S)utemeljitelja reda Službeniki blažene Divice(?!\\S)",
+   "utemeljitelja reda Službenik blažene Divice"
+  ],
+  [
+   "(?<!\\S)veći dio varoda, koji stanovaše(?!\\S)",
+   "veći dio naroda, koji stanovaše"
+  ],
+  [
+   "(?<!\\S)prikazan opakim sudovima\\.\\. Nehtijući se(?!\\S)",
+   "prikazan opakim sudovima. Nehtijući se"
+  ],
+  [
+   "(?<!\\S)na veliki petak,: bijahu zaklani(?!\\S)",
+   "na veliki petak, bijahu zaklani"
+  ],
+  [
+   "(?<!\\S)na veliki petak\\. za vladanja(?!\\S)",
+   "na veliki petak, za vladanja"
+  ],
+  [
+   "(?<!\\S)drugi klerici; zatin Marća i(?!\\S)",
+   "drugi klerici; zatim Marća i"
+  ],
+  [
+   "(?<!\\S)propatio po krivovircima\\. koji pobijahu(?!\\S)",
+   "propatio po krivovircima, koji pobijahu"
+  ],
+  [
+   "(?<!\\S)Franjevačkim crkvama prinečšenje svetoga Petra(?!\\S)",
+   "Franjevačkim crkvama prinešenje svetoga Petra"
+  ],
+  [
+   "(?<!\\S)Nerunovim progonstvom bijahu\\. po naredbi(?!\\S)",
+   "Nerunovim progonstvom bijahu po naredbi"
+  ],
+  [
+   "(?<!\\S)državi, sveti Iuminat, ispovidnik\\.(?!\\S)",
+   "državi, sveti Iluminat, ispovidnik."
+  ],
+  [
+   "(?<!\\S)čvrsto u Nrstovoj viri, bijahu(?!\\S)",
+   "čvrsto u Krstovoj viri, bijahu"
+  ],
+  [
+   "(?<!\\S)njegov glas osin u molitvi\\.(?!\\S)",
+   "njegov glas osim u molitvi."
+  ],
+  [
+   "(?<!\\S)Amfipolju\\. te onila odveden u(?!\\S)",
+   "Amfipolju. te onda odveden u"
+  ],
+  [
+   "(?<!\\S)podnila pod eesarem Antoninom i(?!\\S)",
+   "podnila pod cesarem Antoninom i"
+  ],
+  [
+   "(?<!\\S)u u Spanjolskoj sveti Petar(?!\\S)",
+   "u u Španjolskoj sveti Petar"
+  ],
+  [
+   "(?<!\\S)sveti Petar Regalatus\\. ispovidnik, reda(?!\\S)",
+   "sveti Petar Regalatus, ispovidnik, reda"
+  ],
+  [
+   "(?<!\\S)Rimu sveti Paškalj\\. papa, koji(?!\\S)",
+   "Rimu sveti Paškalj, papa, koji"
+  ],
+  [
+   "(?<!\\S)primnoga tilesa mučeniki, te ih(?!\\S)",
+   "primnoga tilesa mučenika, te ih"
+  ],
+  [
+   "(?<!\\S)U Spanjolskoj sveti Torkvat,(?!\\S)",
+   "U Španjolskoj sveti Torkvat,"
+  ],
+  [
+   "(?<!\\S)ter u Spanjolsku poslani da(?!\\S)",
+   "ter u Španjolsku poslani da"
+  ],
+  [
+   "(?<!\\S)sveti Hubald, biskup\\. svitao po(?!\\S)",
+   "sveti Hubald, biskup, svitao po"
+  ],
+  [
+   "(?<!\\S)U Kaleedoniji sveti mučenici,(?!\\S)",
+   "U Kalcedoniji sveti mučenici,"
+  ],
+  [
+   "(?<!\\S)Kantaliće, ispovidnik, reda\\. manjih kapucina,(?!\\S)",
+   "Kantaliće, ispovidnik, reda: manjih kapucina,"
+  ],
+  [
+   "(?<!\\S)Asterij, Aleksander if drugovi, koji(?!\\S)",
+   "Asterij, Aleksander i drugovi, koji"
+  ],
+  [
+   "(?<!\\S)su tri dićaka\\.(?!\\S)",
+   "su tri dičaka."
+  ],
+  [
+   "(?<!\\S)u progonstvo poslače, ter zaslužiše(?!\\S)",
+   "u progonstvo poslaše, ter zaslužiše"
+  ],
+  [
+   "(?<!\\S)koji pod cesurem Maksimijanom i(?!\\S)",
+   "koji pod cesarem Maksimijanom i"
+  ],
+  [
+   "(?<!\\S)zlamenita po ustepljivosti i ljubavi,(?!\\S)",
+   "zlamenita po ustrpljivosti i ljubavi,"
+  ],
+  [
+   "(?<!\\S)udušeni ili po\\- Jaganom vatrom izgoreni\\.(?!\\S)",
+   "udušeni ili polaganom vatrom izgoreni."
+  ],
+  [
+   "(?<!\\S)Krsta veruge, tamnovanje\\. bičeve i(?!\\S)",
+   "Krsta veruge, tamnovanje, bičeve i"
+  ],
+  [
+   "(?<!\\S)Bolonji prinešenje svetoga Dominika\\. ispovidnika\\.(?!\\S)",
+   "Bolonji prinešenje svetoga. Dominika. ispovidnika."
+  ],
+  [
+   "(?<!\\S)i milosti čudesti\\.(?!\\S)",
+   "i milosti čudesa."
+  ],
+  [
+   "(?<!\\S)prinešenje svetoga I\"ranćiska, ispovidnika za(?!\\S)",
+   "prinešenje svetoga Franćiska, ispovidnika za"
+  ],
+  [
+   "(?<!\\S)prislavno mučeništvo svoje\\. zadobivši krunu(?!\\S)",
+   "prislavno mučeništvo svoje, zadobivši krunu"
+  ],
+  [
+   "(?<!\\S)Urgelu u Spanjolskoj \\(Varagoneskoj\\) sveti(?!\\S)",
+   "Urgelu u Španjolskoj (Varagoneskoj) sveti"
+  ],
+  [
+   "(?<!\\S)\\(Rada\\) sveti Kleukterij, ispovidnik\\.(?!\\S)",
+   "(Rada) sveti Eleukterij, ispovidnik."
+  ],
+  [
+   "(?<!\\S)rogjenje svetoga I'elicija, pape i(?!\\S)",
+   "rogjenje svetoga Felicija, pape i"
+  ],
+  [
+   "(?<!\\S)vojnik, koji no milosti Božjoj(?!\\S)",
+   "vojnik, koji po milosti Božjoj"
+  ],
+  [
+   "(?<!\\S)Tibar utopljen završiv ši tako mučeništvo\\.(?!\\S)",
+   "Tibar utopljen završivši tako mučeništvo."
+  ],
+  [
+   "(?<!\\S)megju svece ubroji\\. papa Benedikt(?!\\S)",
+   "megju svece ubroji papa Benedikt"
+  ],
+  [
+   "(?<!\\S)se ipak čvr\\- «sto i jako,(?!\\S)",
+   "se ipak čvrsto i jako,"
+  ],
+  [
+   "(?<!\\S)657 bijaše mw xa naslidnika(?!\\S)",
+   "657 bijaše mu xa naslidnika"
+  ],
+  [
+   "(?<!\\S)i slavan ispov idnik\\.(?!\\S)",
+   "i slavan ispovidnik."
+  ],
+  [
+   "(?<!\\S)bijahu otsičene nav\\.(?!\\S)",
+   "bijahu otsičene glave."
+  ],
+  [
+   "(?<!\\S)Dorotej, pop, koji\\. budući mnoga(?!\\S)",
+   "Dorotej, pop, koji, budući mnoga"
+  ],
+  [
+   "(?<!\\S)Maksimim, prvi biskuponoga grada\\. Kaže(?!\\S)",
+   "Maksimim, prvi biskup onoga grada. Kaže"
+  ],
+  [
+   "(?<!\\S)da je s' ovoga svita(?!\\S)",
+   "da je s ovoga svita"
+  ],
+  [
+   "(?<!\\S)drugih dvadeset mučeniki za vladanja(?!\\S)",
+   "drugih dvadeset mučenika za vladanja"
+  ],
+  [
+   "(?<!\\S)Anastasij, prorok, Telicij, koludar i(?!\\S)",
+   "Anastasij, prorok, Felicij, koludar i"
+  ],
+  [
+   "(?<!\\S)biskup i Kolmacij\\. gjakon, koji(?!\\S)",
+   "biskup i Kolmacij, gjakon, koji"
+  ],
+  [
+   "(?<!\\S)mista nazvanoga Skupština\\. mučenika\\.(?!\\S)",
+   "mista nazvanoga Skupština mučenika."
+  ],
+  [
+   "(?<!\\S)Sutriu u Foškanskoj sveti Felicij,(?!\\S)",
+   "Sutriu u Toškanskoj sveti Felicij,"
+  ],
+  [
+   "(?<!\\S)sveti Vilhelm, ispov idnik\\. otac pustinjak(?!\\S)",
+   "sveti Vilhelm, ispovidnik. otac pustinjak"
+  ],
+  [
+   "(?<!\\S)po svemu svitu\\. ter mnogi,(?!\\S)",
+   "po svemu svitu, ter mnogi,"
+  ],
+  [
+   "(?<!\\S)si ruke peru\\. gdi svim(?!\\S)",
+   "si ruke peru, gdi svim"
+  ],
+  [
+   "(?<!\\S)svim nastojanjem služi'i dvori nemoćnike,(?!\\S)",
+   "svim nastojanjem služi dvori nemoćnike,"
+  ],
+  [
+   "(?<!\\S)je za katolič: ansku viru(?!\\S)",
+   "je za katoliče: ansku viru"
+  ],
+  [
+   "(?<!\\S)Trajanom mukom zaviši svoj sveti(?!\\S)",
+   "Trajanom mukom završi svoj sveti"
+  ],
+  [
+   "(?<!\\S)Palestini sveti Anetij\\. mučenik, koji(?!\\S)",
+   "Palestini sveti Anetij, mučenik, koji"
+  ],
+  [
+   "(?<!\\S)je ipak privelika dobra učinio(?!\\S)",
+   "je ipak prevelika dobra učinio"
+  ],
+  [
+   "(?<!\\S)godine 757 xa naslidnika izabran(?!\\S)",
+   "godine 757 za naslidnika izabran"
+  ],
+  [
+   "(?<!\\S)k' počinku pravedniki prizvan\\.(?!\\S)",
+   "k' počinku pravednika prizvan."
+  ],
+  [
+   "(?<!\\S)pod prisidnikom Dignianom\\. bi oblovnim(?!\\S)",
+   "pod prisidnikom Dignianom, bi oblovnim"
+  ],
+  [
+   "(?<!\\S)uhvaćen od krivovirniki\\. Posli svakovrsnih(?!\\S)",
+   "uhvaćen od krivovirnika. Posli svakovrsnih"
+  ],
+  [
+   "(?<!\\S)rogjena u IKampaniji, bi uhvaćena(?!\\S)",
+   "rogjena u Kampaniji, bi uhvaćena"
+  ],
+  [
+   "(?<!\\S)vikovite slave\\. S' njima bijahu(?!\\S)",
+   "vikovite slave. S njima bijahu"
+  ],
+  [
+   "(?<!\\S)Pelegrin, Lucijan, Pompci, Fsikij, Papij\\.(?!\\S)",
+   "Pelegrin, Lucijan, Pompei, Fsikij, Papij."
+  ],
+  [
+   "(?<!\\S)pod Aurelijanovim progorstee om pogubljeni\\.(?!\\S)",
+   "pod Aurelijanovim progonstvom pogubljeni."
+  ],
+  [
+   "(?<!\\S)Oltara\\. od krivovirniki Kalvinista na(?!\\S)",
+   "Oltara. od krivovirnika Kalvinista na"
+  ],
+  [
+   "(?<!\\S)pape Klimenta desetoga\\. a megju(?!\\S)",
+   "pape Klimenta desetoga, a megju"
+  ],
+  [
+   "(?<!\\S)muka bi otsičena\\. glava i(?!\\S)",
+   "muka bi otsičena glava i"
+  ],
+  [
+   "(?<!\\S)podnivši mnogo mukć dogje do(?!\\S)",
+   "podnivši mnogo muk dogje do"
+  ],
+  [
+   "(?<!\\S)koji pod cearem 'Frajanom i(?!\\S)",
+   "koji pod cesarem 'Frajanom i"
+  ],
+  [
+   "(?<!\\S)mučenica, kojoj pod\\. cesarem Dioklecijanom(?!\\S)",
+   "mučenica, kojoj po. cesarem Dioklecijanom"
+  ],
+  [
+   "(?<!\\S)koji pod ecsarem Severom i(?!\\S)",
+   "koji pod cesarem Severom i"
+  ],
+  [
+   "(?<!\\S)Britaniji sveti Turijan\\. biskup i(?!\\S)",
+   "Britaniji sveti Turijan, biskup i"
+  ],
+  [
+   "(?<!\\S)Miumu sveti Kamit Lellis, ispovidnik,(?!\\S)",
+   "Miumu sveti Kamil Lellis, ispovidnik,"
+  ],
+  [
+   "(?<!\\S)služe i dvore\\. kao milosrdna(?!\\S)",
+   "služe i dvore, kao milosrdna"
+  ],
+  [
+   "(?<!\\S)svetoga oca pape Benedikta četrnaestoga\\.(?!\\S)",
+   "svetoga oca pape. Benedikta četrnaestoga."
+  ],
+  [
+   "(?<!\\S)on onda podnese\\. muku\\.(?!\\S)",
+   "on onda podnese muku."
+  ],
+  [
+   "(?<!\\S)čovika velike svetosti, Ovaj svitao(?!\\S)",
+   "čovika velike svetosti. Ovaj svitao"
+  ],
+  [
+   "(?<!\\S)čudesima i naučenosti\\. bi jedan(?!\\S)",
+   "čudesima i naučenosti, bi jedan"
+  ],
+  [
+   "(?<!\\S)Arija zaslužena pedipsa\\. jer je(?!\\S)",
+   "Arija zaslužena pedipsa, jer je"
+  ],
+  [
+   "(?<!\\S)svoje stolice\\. odaguan, uo Veroli\\-m(?!\\S)",
+   "svoje stolice. odagnan, uo Veroli-m"
+  ],
+  [
+   "(?<!\\S)U Palermu načašće tila svete(?!\\S)",
+   "U Palermu našašće tila svete"
+  ],
+  [
+   "(?<!\\S)sahrana blaženoga Dernarda\\. Badenskoga, markgrofa,(?!\\S)",
+   "sahrana blaženoga Bernarda. Badenskoga, markgrofa,"
+  ],
+  [
+   "(?<!\\S)učenika pod ecesarem Dioklecijanom\\.(?!\\S)",
+   "učenika pod cesarem Dioklecijanom."
+  ],
+  [
+   "(?<!\\S)sveti Hilarin, koluđar, koji uhvaćen(?!\\S)",
+   "sveti Hilarin, koludar, koji uhvaćen"
+  ],
+  [
+   "(?<!\\S)sveti Dominion \\(Dujani\\)\\. mučenik\\.(?!\\S)",
+   "sveti Dominion (Dujam). mučenik."
+  ],
+  [
+   "(?<!\\S)i Rufine, koje\\. pod prisidnikom(?!\\S)",
+   "i Rufine, koje pod prisidnikom"
+  ],
+  [
+   "(?<!\\S)Kordovi sveta Anren \\(Zlatka\\)\\. koja(?!\\S)",
+   "Kordovi sveta Aurea (Zlatka). koja"
+  ],
+  [
+   "(?<!\\S)budući jedanput pala\\. ali pokajavši(?!\\S)",
+   "budući jedanput pala, ali pokajavši"
+  ],
+  [
+   "(?<!\\S)Makrina\\. divica\\. sestra\\. svetoga Vasilija(?!\\S)",
+   "Makrina. divica. sestra svetoga Vasilija"
+  ],
+  [
+   "(?<!\\S)slavodobitnim dospitkom upočinu u Žudinskoj\\.(?!\\S)",
+   "slavodobitnim dospitkom počinu u Žudinskoj."
+  ],
+  [
+   "(?<!\\S)poradi\\. bezbožnosti muhamedđanske i okrutnosti,(?!\\S)",
+   "poradi. bezbožnosti muhamedanske i okrutnosti,"
+  ],
+  [
+   "(?<!\\S)selu u IFraneuskoj sveti Vulmar,(?!\\S)",
+   "selu u Francuskoj sveti Vulmar,"
+  ],
+  [
+   "(?<!\\S)'Troves sveta Julija\\. divica i(?!\\S)",
+   "'Troves sveta Julija, divica i"
+  ],
+  [
+   "(?<!\\S)drugova pod cesareni Aurelijanom\\.(?!\\S)",
+   "drugova pod cesarem Aurelijanom."
+  ],
+  [
+   "(?<!\\S)U Antiokiji svoti Ćiril, biskup\\.(?!\\S)",
+   "U Antiokiji sveti Ćiril, biskup."
+  ],
+  [
+   "(?<!\\S)Ćiril, biskup\\. «vitao po naučenosti(?!\\S)",
+   "Ćiril, biskup. «svitao po naučenosti"
+  ],
+  [
+   "(?<!\\S)prisidnikom Dacijanom, prošavo mnoge muke\\.(?!\\S)",
+   "prisidnikom Dacijanom, prošav mnoge muke."
+  ],
+  [
+   "(?<!\\S)sve mnoštvo okalostojećih, a napokon(?!\\S)",
+   "sve mnoštvo okolostojećih, a napokon"
+  ],
+  [
+   "(?<!\\S)tilesa prinese Greur peti u(?!\\S)",
+   "tilesa prinese Grgur peti u"
+  ],
+  [
+   "(?<!\\S)U Ffesu rogjenje svetih(?!\\S)",
+   "U Efesu rogjenje svetih"
+  ],
+  [
+   "(?<!\\S)Nervegiji sveti Olao\\. kralj i(?!\\S)",
+   "Nervegiji sveti Olao, kralj i"
+  ],
+  [
+   "(?<!\\S)u Rim povedđeni, bijahu poradi(?!\\S)",
+   "u Rim povedeni, bijahu poradi"
+  ],
+  [
+   "(?<!\\S)na gvozdenom roštelju\\. ter ih(?!\\S)",
+   "na gvozdenom roštelju, ter ih"
+  ],
+  [
+   "(?<!\\S)Krstove svete viro\\.(?!\\S)",
+   "Krstove svete vire."
+  ],
+  [
+   "idolslih praxnovirstva t nečistih",
+   "idolskih praznovirstva i nečistih"
+  ],
+  [
+   "biskup Damaska t mučenik",
+   "biskup Damaska i mučenik"
+  ],
+  [
+   "vire prognan t potajno",
+   "vire prognan i potajno"
+  ],
+  [
+   "Vangaxahi",
+   "Vangazahi"
+  ],
+  [
+   "Gospodina našexa",
+   "Gospodina našega"
+  ],
+  [
+   "Gospodina Našexa",
+   "Gospodina Našega"
+  ],
+  [
+   "uhvaćen t odveden",
+   "uhvaćen i odveden"
+  ],
+  [
+   "Njextn je",
+   "Njezin je"
+  ],
+  [
+   " xa ",
+   " za "
+  ],
+  [
+   "bijaše mw",
+   "bijaše mu"
+  ],
+  [
+   "naslidnika txabran",
+   "naslidnika izabran"
+  ],
+  [
+   "S2xtus",
+   "Sixtus"
+  ],
+  [
+   "idolskih praxnovirstva t nečistih",
+   "idolskih praznovirstva i nečistih"
+  ],
+  [
+   "nauženosti i čudestima",
+   "naučenosti i čudesima"
+  ],
+  [
+   "flerentinac\\. karmelitanac",
+   "florentinac, karmelitanac"
+  ],
+  [
+   "Bijaše snerimenil",
+   "Bijaše suvrimenik"
+  ],
+  [
+   "najslavnija od vremskih gospogja\\. Dijuše",
+   "najslavnija od rimskih gospogja. Bijaše"
+  ],
+  [
+   "te priminn \\+ Betlehemu",
+   "te priminu u Betlehemu"
+  ],
+  [
+   "Njen je širot",
+   "Njen je život"
+  ],
+  [
+   "\\(Vid; žerot svetoga Vincencija, gjakona, na 22 sičnjaj",
+   "(Vidi život svetoga Vincencija, gjakona, na 22 sičnja"
+  ],
+  [
+   "u Minimi\\-Na ajmanji",
+   "u Minimi-Najmanji"
+  ],
+  [
+   "Minimi\\-Na ajmanji",
+   "Minimi-Najmanji"
+  ],
+  [
+   "mno\\- Zim neugodnostima",
+   "mnogim neugodnostima"
+  ],
+  [
+   "po zazovidi",
+   "po zapovidi"
+  ],
+  [
+   "mučeništvom okrunjevi",
+   "mučeništvom okrunjeni"
+  ],
+  [
+   "pod Decijem ecsarem",
+   "pod Decijem cesarem"
+  ],
+  [
+   "učenici sv ctoga",
+   "učenici svetoga"
+  ],
+  [
+   "Decijevim progonstv om,",
+   "Decijevim progonstvom,"
+  ],
+  [
+   "kojije kriposnoi valjano",
+   "koji je kriposno i valjano"
+  ],
+  [
+   "prinemilo nučen",
+   "prinemilo mučen"
+  ],
+  [
+   "Danske € Saksonske",
+   "Danske i Saksonske"
+  ],
+  [
+   "Kunegunda, cesaricai zaručnica",
+   "Kunegunda, cesarica i zaručnica"
+  ],
+  [
+   "tako =stekoše",
+   "tako stekoše"
+  ],
+  [
+   "Eugenija, A gateodora",
+   "Eugenija, Agateodora"
+  ],
+  [
+   "sveti \\(rerasim,",
+   "sveti Gerasim,"
+  ],
+  [
+   "u svetosti evao",
+   "u svetosti cvao"
+  ],
+  [
+   "upravljati € \"rkvom",
+   "upravljati Crkvom"
+  ],
+  [
+   "i nebudućt nikako",
+   "i nebudući nikako"
+  ],
+  [
+   "dana rogrenje svetoga",
+   "dana rogjenje svetoga"
+  ],
+  [
+   "otrovnih zmijurins",
+   "otrovnih zmijurina"
+  ],
+  [
+   "sto i šestunestoj",
+   "sto i šestnaestoj"
+  ],
+  [
+   "Crospodinu",
+   "Gospodinu"
+  ],
+  [
+   "godini «svoga",
+   "godini svoga"
+  ],
+  [
+   "megju sretkovinennt pomičnini",
+   "megju svetkovinam pomičnim"
+  ],
+  [
+   "Vadi selo život",
+   "Vidi sveti život"
+  ],
+  [
+   "U pridnbokoj",
+   "U pridubokoj"
+  ],
+  [
+   "slavnije mučečeništvom",
+   "slavnije mučeništvom"
+  ],
+  [
+   "životu ičudesima",
+   "životu i čudesima"
+  ],
+  [
+   "prodati napokon'i",
+   "prodati napokon i"
+  ],
+  [
+   "vremenom istotmeni",
+   "vremenom istoimeni"
+  ],
+  [
+   "po erangjeoskom",
+   "po evangjeoskom"
+  ],
+  [
+   "sa svetom Il avijom",
+   "sa svetom Flavijom"
+  ],
+  [
+   "odredivči,",
+   "odredivši,"
+  ],
+  [
+   "koji bijahu kopljen",
+   "koji bijahu kopljem"
+  ],
+  [
+   "Isto danast svetkuju",
+   "Isto danas svetkuju"
+  ],
+  [
+   "Krstovoj virr po",
+   "Krstovoj viri po"
+  ],
+  [
+   "\\(rospodinovo",
+   "Gospodinovo"
+  ],
+  [
+   "kralja Hunerika ovtsičene",
+   "kralja Hunerika otsičene"
+  ],
+  [
+   "volini žažarenoj",
+   "volini zažarenoj"
+  ],
+  [
+   "na misto njigovo",
+   "na misto njegovo"
+  ],
+  [
+   "naučenošću i čadesima",
+   "naučenošću i čudesima"
+  ],
+  [
+   "Decijevim pro\\- \\.gonstvom",
+   "Decijevim progonstvom"
+  ],
+  [
+   "pro\\- \\.gonstvom",
+   "progonstvom"
+  ],
+  [
+   "stavljen, bi otsićena",
+   "stavljen, bi otsičena"
+  ],
+  [
+   "na 15 ovoya",
+   "na 15 ovoga"
+  ],
+  [
+   "LDaodicejem",
+   "Laodicejem"
+  ],
+  [
+   "krunu mačeništva",
+   "krunu mučeništva"
+  ],
+  [
+   "Barbarom, kopljen",
+   "Barbarom, kopljem"
+  ],
+  [
+   "svetih koladara",
+   "svetih koludara"
+  ],
+  [
+   "Florenciji blažkna",
+   "Florenciji blažena"
+  ],
+  [
+   "sa zažerenim",
+   "sa zažarenim"
+  ],
+  [
+   "mnoge pitomee\\. Zatim zveto",
+   "mnoge pitomce. Zatim sveto"
+  ],
+  [
+   "spominje sveti \\(irgur",
+   "spominje sveti Grgur"
+  ],
+  [
+   "brata kralja lruda",
+   "brata kralja Iruda"
+  ],
+  [
+   "sveti koluđari mučenici",
+   "sveti koludari mučenici"
+  ],
+  [
+   "gradu u lsauriji",
+   "gradu u Isauriji"
+  ],
+  [
+   "za krstovu viru",
+   "za Krstovu viru"
+  ],
+  [
+   "Peregrina, koji dušavši",
+   "Peregrina, koji došavši"
+  ],
+  [
+   "oblovnim kadžijama",
+   "oblovnim kandžijama"
+  ],
+  [
+   "udavljen, tetako",
+   "udavljen, te tako"
+  ],
+  [
+   "Arijanacl",
+   "Arijanaca"
+  ],
+  [
+   "i \\[sidora",
+   "i Isidora"
+  ],
+  [
+   "mučeni i prinemilo poguboljeni",
+   "mučeni i prinemilo pogubljeni"
+  ],
+  [
+   "i nemoćnikfi\\.",
+   "i nemoćniki."
+  ],
+  [
+   "za katoliče: ansku",
+   "za katoličansku"
+  ],
+  [
+   "svetoga Vi\\-: libroda",
+   "svetoga Vilibroda"
+  ],
+  [
+   "slave grada vikovišnjega",
+   "slave grada vikovičnjega"
+  ],
+  [
+   "koja pod casarem",
+   "koja pod cesarem"
+  ],
+  [
+   "progonstvom ecsara",
+   "progonstvom cesara"
+  ],
+  [
+   "priminu slovoga svita",
+   "priminu s ovoga svita"
+  ],
+  [
+   "zavišiše mučeništvo",
+   "završiše mučeništvo"
+  ],
+  [
+   "bijaše Pra\\- \\*vedni",
+   "bijaše Pravedni"
+  ],
+  [
+   "napokon pod žrenjem",
+   "napokon pod žrvnjem"
+  ],
+  [
+   "po čudesin",
+   "po čudesima"
+  ],
+  [
+   "zaniče Krsta, otsikožše",
+   "zaniče Krsta, otsikoše"
+  ],
+  [
+   "svetih Jeronima \\*t Augustina\\. m",
+   "svetih Jeronima i Augustina."
+  ],
+  [
+   "pod eesarem",
+   "pod cesarem"
+  ],
+  [
+   " \\(Gospodinu",
+   " Gospodinu"
+  ],
+  [
+   "Digitized by G oogle",
+   ""
+  ],
+  [
+   "oca pape\\. Benedikta",
+   "oca pape Benedikta"
   ]
  ],
- "keep": "^(?:\\d+ )?(?:godine|sičnja|veljače|ožujka|travnja|svibnja|lipnja|srpnja)\\b"
+ "keep": "^(?:\\d+ )?(?:godine|sičnja|veljače|ožujka|travnja|svibnja|lipnja|srpnja)\\b",
+ "stop": "^£1j"
 }

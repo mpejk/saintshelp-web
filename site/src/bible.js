@@ -25,3 +25,9 @@ export function bibleRef(t, lang = "en") {
   }
   return { book, chapter, verse: +m[3] || null, note };
 }
+
+// The verses a passage really holds: [15, 16, 18, 19] → "15–16, 18–19", in Croatian "15–16.18–19". A verse that is missing is never covered up.
+export function verseSpan(list, hr) {
+  const runs = []; for (const v of list.map(Number)) { const r = runs.at(-1); if (r && v === r[1] + 1) r[1] = v; else if (!r || v !== r[1]) runs.push([v, v]); }
+  return runs.map(([a, z]) => (z > a ? `${a}–${z}` : a)).join(hr ? "." : ", ");
+}

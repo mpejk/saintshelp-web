@@ -29,16 +29,18 @@ test("the reader shows the words of the book", () => {
     const real = b.sections.flatMap((s) => s.passages.flatMap((p) => p.parts.map((x) => [p.n, x.text]))); assert.deepEqual(shown, real, b.slug);
   }
 });
-test("theme pages quote the library exactly", () => {
-  const ids = [];
-  for (const [d, f] of [["", "themes.json"], ["hr", "themes.hr.json"]]) { let n = 0; const all = JSON.parse(fs.readFileSync(path.join(ROOT, "site", f), "utf8")).groups.flatMap((g) => g.themes); ids.push(all.map((t) => t.id).join());
-  for (const t of all) {
-    assert(t.passages.length >= (d ? 3 : 4), `${t.id} has ${t.passages.length} passages`); assert(t.en && t.hr);
-    const h = fs.readFileSync(path.join(DIR, d, "themes", t.id, "index.html"), "utf8");
+test("subject pages quote the library exactly", () => {
+  const all = JSON.parse(fs.readFileSync(path.join(ROOT, "site/themes.json"), "utf8")).groups.flatMap((g) => g.themes);
+  for (const d of ["", "hr"]) for (const t of all) {
+    const h = fs.readFileSync(path.join(DIR, d, "themes", t.id, "index.html"), "utf8"); let n = 0;
     for (const m of h.matchAll(/data-b="([^"]+)" data-p="(\d+)"><blockquote>(.*?)<\/blockquote>/gs)) { n++; const p = books.find((b) => b.slug === m[1]).sections.flatMap((s) => s.passages).find((x) => x.n === +m[2]); assert.equal(un(m[3]), p.parts.map((x) => x.text).join("")); }
+    assert(n >= 3, `${d} ${t.id}: ${n}`);
   }
-  assert(n > (d ? 180 : 250), `${d} ${n} quotations`); }
-  assert.equal(ids[0], ids[1], "both editions have the same subjects");
+});
+test("a letter by someone else is signed with that name, in the reader and in the results", () => {
+  const page = (b, n) => fs.readFileSync(path.join(DIR, dir(b), "read", b.slug, String(b.pages.findIndex((pg) => pg.some((x) => x.passages.some((p) => p.n === n))) + 1), "index.html"), "utf8");
+  const b = books.find((x) => x.slug === "jerome-letters"), s = b.sections.find((x) => x.path[0].startsWith("Letter 56.")); assert.equal(s.by, "St. Augustine"); assert(page(b, s.passages[0].n).includes('data-by="St. Augustine"'));
+  const d = books.find((x) => x.slug === "duhovni-dnevnik"), p = d.sections.flatMap((x) => x.passages).find((x) => x.note); assert.match(p.note, /Anzelmo/); assert(page(d, p.n).includes(p.note));
 });
 test("nothing is loaded from other servers, and no key is in the site", () => {
   for (const f of files.filter((x) => /\.(js|css)$/.test(x)).concat(html.filter((_, i) => i % 50 === 0))) {

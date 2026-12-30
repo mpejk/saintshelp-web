@@ -2,7 +2,7 @@
  "title": "Katehetičke propovijedi. O vjeri. Treća knjiga: Od četvrtoga do desetoga članka",
  "author": "Ivan Ev. Zollner",
  "dates": "",
- "about": "Njemački katolički propovjednik. Neke rečenice i odlomci neprijateljski prema drugim narodima i vjerama izostavljeni su; mjesta izostavljenih rečenica označena su s […]. Izostavljene su i cijele propovijedi XVIII., XIX., XX., XXII., XXIV. i XXV. (prepirka s drugim kršćanskim crkvama)",
+ "about": "Njemački katolički propovjednik",
  "translator": "Stjepan Butura",
  "edition": "Zagreb, Tisak C. Albrechta (Maravić i Dečak), 1905.",
  "written": "",
@@ -15,7 +15,7 @@
  "notes": "^†††",
  "rights": "Tiskano 1905.–1907.; prevoditelj i priregjivač Stjepan Butura, svećenik i duhovnik u bolnici milosrdnih sestara u Zagrebu već 1904., godina smrti nije nađena; Ivan Ev. Zollner, njemački propovjednik (Katechetische Predigten, Regensburg oko 1886.), godine života nisu nađene.",
  "evidence": "KATEHETIČKE PROPOVIJEDI. PRIREDIO IH PO IVANU EV. ZOLLNERU STJEPAN BUTURA, DUHOVNIK U BOLNICI MIL. SESTARA. II. GODIŠTE. O VJERI. TREĆA KNJIGA. OD ČETVRTOGA DO DESETOGA ČLANKA. U ZAGREBU, TISAK C. ALBRECHTA (MARAVIĆ I DEČAK) 1905. Imprimatur: Zagreb, 30. studenoga 1904. (vlastito čitanje snimke)",
- "start": "^•••\\|I\\. Prva nedjelja adventa",
+ "start": "^•••\\|Preuzvišenomu",
  "nth": 0,
  "stop": "^•END•$",
  "heads": [
@@ -1799,68 +1799,8 @@
    "dà, "
   ],
   [
-   "Svi ti kršćani, zvali se katolici.*?naučavanu vjeru\\.",
-   " […] "
-  ],
-  [
-   "Po mnijenju sv\\. oca antikrist će biti porijetla židovskoga.*?\\(Jer\\. 8, 16\\)\\.",
-   " […] "
-  ],
-  [
-   "Židovi će s toga uz njega.*?Mesiju\\.",
-   " […] "
-  ],
-  [
-   "I današnji židovi ponavljaju psovke.*?razapeli\\.( Cijeli dakle narod[^.]*\\.)?",
-   " […] "
-  ],
-  [
-   ", dok\\. će djeca kraljevstva, t\\. j\\. židovi radi svoje nevjere za uvijek biti zabačeni",
-   " […] "
-  ],
-  [
-   "Focije, častohljepni i okrutni čovjek.*?razni zemaljski interesi\\.",
-   " […] "
-  ],
-  [
-   "I u Europi osobito sada u Francuskoj trpi crkva mnogo od slobodnih zidara.*?biti\\.",
-   " […] "
-  ],
-  [
-   "(?<=Jeruzalema grada, )koji je ubio Boga(?= Isusa)",
-   " […] "
-  ],
-  [
-   "Napokon se smatrali i oni, koji su papi ili svojim.*?zloporabe\\.",
-   " […] "
-  ],
-  [
-   "Ovamo spadaju svi duhovni predstojnici protestanata.*?krv Kristovu\\.",
-   " […] "
-  ],
-  [
-   "Ali ti progoni nijesu bili dugotrajni, jer su židovi.*?zabačen narod\\.",
-   " […] "
-  ],
-  [
-   "(?<=stavio je )zaslijepljene židove(?= u bijes)",
-   " […] "
-  ],
-  [
-   "Isto tako oni, koji nijesu članovi katoličke crkve.*?njihovoj sudbini,",
-   " […] "
-  ],
-  [
-   "Kako bi zlo s nama bilo, kad sa toliko milijuna.*?oprostiti ih\\.",
-   " […] "
-  ],
-  [
-   "Činimo na neki način, što su židovi učinili.*?razapet\\.",
-   " […] "
-  ],
-  [
-   "Ista sudbina stigla je našu sv\\. crkvu u mnogim zemljama Europe.*?krivovjerju\\.",
-   " […] "
+   ", dok\\. će djeca kraljevstva",
+   ", dok će djeca kraljevstva"
   ],
   [
    "2, š=\\S*41\\S*( :)? Eto",
@@ -3685,7 +3625,79 @@
   [
    "^\\s+|\\s+$",
    ""
+  ],
+  [
+   "\\boli\\.(?= sakram)",
+   "olt."
+  ],
+  [
+   "\\bGod\\. I513",
+   "God. 1513"
+  ],
+  [
+   "Hieronirua",
+   "Hieronima"
+  ],
+  [
+   "Eeolaskoj",
+   "Engleskoj"
+  ],
+  [
+   "Indijiiu istoj",
+   "Indiji i u istoj"
+  ],
+  [
+   "kato-\\. učio",
+   "katolike učio"
+  ],
+  [
+   "^2, Da jesta crkva",
+   "2. Da je ta crkva"
+  ],
+  [
+   "^3\\. Data vidljiva",
+   "3. Da ta vidljiva"
+  ],
+  [
+   "kralj gradova Ivanića",
+   "kralj. gradova Ivanića"
+  ],
+  [
+   "^2, Da je ?sta crkva vidljiva|^2[.,] Da jesta crkva vidljiva",
+   "2. Da je ta crkva vidljiva"
+  ],
+  [
+   "^Amen\\. ⏎$",
+   "Amen."
+  ],
+  [
+   "danas protumačio: da je Krist",
+   "danas protumačio: 1) da je Krist"
+  ],
+  [
+   "a ne više crkvi, da je crkva od Krista",
+   "a ne više crkvi, 2) da je crkva od Krista"
+  ],
+  [
+   "vidjeti i opaziti, i da jedna od Krista",
+   "vidjeti i opaziti, i 3) da jedna od Krista"
+  ],
+  [
+   "dokazati da je ona: Katolička ili općenita\\. Apostolska\\.",
+   "dokazati da je ona: 1) Katolička ili općenita. 2) Apostolska."
   ]
  ],
- "skip": "^(XVIII|XIX|XX|XXII|XXIV|XXV)\\. "
+ "text": [
+  [
+   "^•••\\|I\\. Prva nedjelja adventa",
+   "•••|Preuzvišenomu i prečasnomu gospodinu gospodinu Jurju Posiloviću\n\nMetropoliti hrvatskomu, nadbiskupu zagrebskomu, tajnomu savjetniku njegovog veličanstva, opatu bl. Djevice Marije od Topuskog, pokrovitelju književnoga društva sv. Jeronima, začasnomu gradjaninu kralj. gradova Ivanića, Senja i Požege, doktoru sv. bogoslovja itd. itd.\n\nU znak sinovske odanosti i zahvalnosti smjerno posvećuje ovo djelo pisac.\n\n•••|I. Prva nedjelja adventa"
+  ]
+ ],
+ "sub": [
+  [
+   "^\\W{0,3}Amen\\W{0,4}$",
+   "\nAmen. ⏎\n"
+  ]
+ ],
+ "keep": "^Amen\\. ⏎$"
 }

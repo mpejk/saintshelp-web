@@ -14,7 +14,6 @@
  "order": 12,
  "file": 1,
  "evidence": "PROF. FRANJO SPIRAGO. KATOLIČKI PUČKI KATEKIZAM PEDAGOŠKI I SAVREMENO IZRAGJEN. PO ŠESTOM IZDANJU PREVEO STJEPAN BUTURA, UPRAVITELJ U BOLNICI MILOSRDNIH SESTARA. TREĆI DIO: SREDSTVA MILOSTI. U ZAGREBU. TISAK „HRVATSKOG KATOLIČKOG TISKOVNOG DRUŠTVA“, 1913. Nihil Obstat: Dr. Iosephus Lončarić. Imprimatur: Zagrabiae, 29. Septembris 1913. Dr. Gustav Baron, Vicarius Generalis.",
- "skip": "Vjerska društva$",
  "start": "^•••\\|Sredstva milosti",
  "nth": 0,
  "stop": "^•END•$",

@@ -4,7 +4,7 @@
  "dates": "† 1732.",
  "about": "Isusovac u Limi u Peruu, začetnik pobožnosti triju ura",
  "translator": "P. Pimo Trosani; godine života nisu nađene",
- "edition": "VI. izdanje, Dubrovnik, D. Pretner, 1897. Latinske molitve, dvojezični zaziv Duha Svetoga i upute o redu pobožnosti ovdje su ispušteni",
+ "edition": "VI. izdanje, Dubrovnik, D. Pretner, 1897.",
  "written": "18. stoljeće",
  "shelf": "classics",
  "order": 61,
@@ -12,7 +12,7 @@
  "file": 0,
  "evidence": "Naslovna strana: „Pobogoljubnost za Petak Veliki na uspomenu … Jezusa na križu. Preveo P. Pimo Trosani. Dodatkom Muke Gospodinove ili plača Gospina u pjesmi. VI. izdanje. U Dubrovniku, nakladom D. Pretnera, 1897.“ Predgovor prevoditelja: pobožnost je počela u Limi „upravljenjem … Otac Petar Messia Družbe Jezusove“. Knjiga ne navodi izrijekom pisca samih razmatranja.",
  "rights": "Prevedeno potkraj 18. stoljeća (prevoditeljev predgovor spominje papu Pija VI.), VI. izdanje 1897.; sve prije 1915.",
- "start": "^§1 Početna",
+ "start": "^§1 Predgovor",
  "stop": "^Svibanj posve",
  "heads": [
   [
@@ -28,16 +28,64 @@
  "poems": 40,
  "text": [
   [
-   "^Zatijem će se rijeti slijedeća\\n+2\\n+18\\n+MOLITVA\\.(?=\\n+Pribolesna Djevice Marijo !)",
-   "\n§1 Početna molitva Djevici Mariji\n"
+   "^Pr esk nba\\. oš ado ite a EE g aii sai Ea KE\\n(?:[^\\n]*\\n)*?u crkvi svetoga Vlaha Mučenika$",
+   "u crkvi svetoga Vlaha Mučenika"
+  ],
+  [
+   "^\\(I hoče rijeti :\\)$",
+   "(I hoće rijeti:) ⏎\n"
+  ],
+  [
+   "^Jesus \\.autem emissa voce\\n(?:[^\\n]*\\n)*?magna expiravit\\.$",
+   "\nJesus autem emissa voce magna expiravit. ⏎\n"
+  ],
+  [
+   "^Klečeći pak svak, Otac du-\\n(?:[^\\n]*\\n)*?deću, molitvu\\.$",
+   "\nKlečeći pak svak, Otac duhovni, t. j. Uputitelj govori slijedeću molitvu.\n"
+  ],
+  [
+   "^Vrhu svega česa razmislimo\\n(?:[^\\n]*\\n)*?čim se pjeva, što slijedi :$",
+   "\nVrhu svega česa razmislimo čim se pjeva, što slijedi:\n"
+  ],
+  [
+   "^Za svakom od ovijeh moli-\\n(?:[^\\n]*\\n)*?jem ostalijem, opsluživa se isti red$",
+   "\nZa svakom od ovijeh molitava Prisvetoj Djevici Mariji rijet će se pet Očenaša i jedna zdrava Marija, govoreći sama tri Očenaša iza najposlijedne molitve, da svrši tako broj tridesti i tri, na čast i slavu godišta Božanstvenoga Otkupitelja; i moće se pristaviti svaki put jedan pjesan od Stabat Mater, na koju puk će odgovorit, kako gori:\n\nSveta Majko čin da ćutim ⏎ U bolesti itd.\n\nSjede se, i prohodi se na drugu riječ, u kojoj, kako u svijem ostalijem, opsluživa se isti red i način, kako i u prvoj.\n"
+  ],
+  [
+   "^i način, kako \\+ u prvoj\\.$",
+   ""
+  ],
+  [
+   "^Zvanje\\n(?:[^\\n]*\\n)*?MOLITVA\\.$",
+   "\n§1 Zvanje\n\nNemiloga prika od puka ⏎ Propet naše za krivine ⏎ Bog i Čovjek po sred muka ⏎ Već je blizu da premine.\n\nVi, kî v'jerni njem živete, ⏎ Ne pustite čase ove: ⏎ Hodte r'ječi da čujete ⏎ Napokonje Jezusove.\n\nČim dospije pjevanje, učinit će Otac duhovni jedan kratak predgovor; iza toga kleknut će svak i zazvut u pomoć Duha Svetoga pjevajući\n\n§1 Zazivanje Duha Svetoga\n\nDogji nam, Duše presveti, ⏎ Rasv'jetli uma tamnosti ⏎ I srca što si stvorio ⏎ Višnjom nadari milosti.\n\nDar si nebeski najdraži, ⏎ Utjeha ime Tebi je, ⏎ Vrelo si žarke ljubavi ⏎ Što skrušnu dušu razgrije.\n\nStjeću po Tebi kršćani ⏎ Sedmero dara mudrosti, ⏎ Po Tebi tugje jezike ⏎ Govore ljudi preprosti.\n\nVladaj Ti naša ćućenstva, ⏎ Ljubavi daj nam radosti ⏎ I slabost t'jela ljuckoga ⏎ Ojačaj božjom kreposti.\n\nMir nami podaj, prevare ⏎ Pakljene smeti propasti, ⏎ Čini da tvojom obranom ⏎ Budemo odoljet napasti.\n\nOca nas uči vječnoga ⏎ S njegovim Sinom spoznati, ⏎ I s tobom Duhom svetijem ⏎ U jednom trojstvu štovati.\n\nBožijeg Oca i Sina, ⏎ Koji smrt dobi, hvalimo ⏎ I duha svete mudrosti ⏎ Za v'jeke v'jeka slavimo.\n\nVeni, creator Spiritus, ⏎ Mentes tuorum visita, ⏎ Imple Superna gratia ⏎ Quæ tu creasti pectora.\n\nQui diceris Paraclitus, ⏎ Altissimi donum Dei, ⏎ Fons vivus, ignis, caritas ⏎ Et spiritalis unctio.\n\nTu septiformis munere, ⏎ Digitus Paternæ dexteræ, ⏎ Tu rite promissum Patris, ⏎ Sermone ditans guttura.\n\nAccende lumen sensibus, ⏎ Infunde amorem cordibus, ⏎ Infirma nostri corporis ⏎ Virtute firmans perpeti.\n\nHostem repellas longius, ⏎ Pacemque dones protinus: ⏎ Ductore sic te prævio ⏎ Vitemus omne noxium.\n\nPer te sciamus da Patrem ⏎ Noscamus atque Filium, ⏎ Teque utriusque Spiritum ⏎ Credamus omni tempore.\n\nDeo Patri sit gloria ⏎ Eiusque soli Filio ⏎ Cum Spiritu Paraclito ⏎ Nunc et per omne sæculum. ⏎ Amen.\n\nZatijem će se rijeti slijedeća molitva.\n\n§1 Početna molitva Djevici Mariji\n"
+  ],
+  [
+   "^Predgovor na VI\\. izdanje\\.$",
+   "\\n§1 Predgovor na VI. izdanje\\n"
+  ],
+  [
+   "^Digitized by Google$",
+   ""
+  ],
+  [
+   "^Nakladnik$",
+   "Nakladnik ⏎"
+  ],
+  [
+   "^Bogoljubnom štiocu prevoditeli\\.$",
+   "\\n§1 Bogoljubnom štiocu prevoditelj\\n"
+  ],
+  [
+   "^Napomena štiocu\\.$",
+   "\\n§1 Napomena štiocu\\n"
   ],
   [
    "^Po tom se dospije ova moli\\-\\n+tva, pjeva hor što slijedi\\.\\n+Blizu Križa s tobom stati,\\n+Tebe žudim združivati\\n+I u plaču ja sljediti\\.\\n+Na što puk odgovara\\n+Sveta Majko čin da ćutim\\n+U bolesti srca moga\\n+Rane i bolest Sinka tvoga\\.\\n+20\\n+V\\. Ora pro nobis virgo dolo\\-\\n+rosissima\\.\\n+R\\. Ut digni efficiamur promis\\-\\n+sionibus Christi\\.\\n+OREMUS\\.\\n+Deus in cujus passione se\\-\\n+cundum Simeonis Prophetiam dul\\-\\n+cissimam animam gloriose virgi\\-\\n+nis, et matris Marie doloris gla\\-\\n+dius pertransivit; concede propi\\-\\n+tius, ut ejus gloriosis meritis, et\\n+precibus omnium Sanctorum cruci\\n+fideliter_ adstantium intercedenti\\-\\n+bus, passionis tue effectum feli\\-\\n+cem consequamur\\. Per Christum\\n+Dom\\. nostrum\\. Amen\\.\\n+\\(1 hoće rijeti\\.\\)\\n+21\\n+V\\. Moli za nas djevice pribo\\-\\n+lesna\\.\\n+R\\. Da se dostojni učinimo o\\-\\n+bećanja Isukrstovijeh\\.\\n+MOLIMO\\.(?=\\n+Bože, u koga muci po pro\\-)",
-   "\n[…]\n\n§2 Molimo\n"
+   "\n\nPo tom se dospije ova molitva, pjeva hor što slijedi.\n\nBlizu Križa s tobom stati, ⏎ Tebe žudim združivati ⏎ I u plaču ja sl'jediti.\n\nNa što puk odgovara\n\nSveta Majko čin da ćutim ⏎ U bolesti srca moga ⏎ Rane i bolest Sinka tvoga.\n\nV. Ora pro nobis virgo dolorosissima. ⏎ R. Ut digni efficiamur promissionibus Christi.\n\nOremus. ⏎ Deus in cujus passione secundum Simeonis Prophetiam dulcissimam animam gloriosæ virginis, et matris Mariæ doloris gladius pertransivit; concede propitius, ut ejus gloriosis meritis, et precibus omnium Sanctorum cruci fideliter adstantium intercedentibus, passionis tuæ effectum felicem consequamur. Per Christum Dom. nostrum. Amen.\n\n(I hoće rijeti.) ⏎\n\nV. Moli za nas djevice pribolesna. ⏎ R. Da se dostojni učinimo obećanja Isukrstovijeh.\n\n§2 Molimo\n"
   ],
   [
    "^Svak sjedi, a uputitelj to\\n+jest Otac duhovni na nogama, \\+\\n+gologlav u sve glase govori\\.\\n+22\\n+PRVA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Oče, prosti njima jer ne zna\\-\\n+du što čine\\.\\n+Za tim štije tl čini štiti\\n+slijedeće\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
-   "\n§1 Prva riječ koju reče Jezus na Križu. Oče, prosti njima jer ne znadu što čine\n"
+   "\n\nSvak sjedi, a uputitelj to jest Otac duhovni na nogama, i gologlav u sve glase govori.\n\n§1 Prva riječ koju reče Jezus na Križu. Oče, prosti njima jer ne znadu što čine\n\nZa tim štije ili čini štiti slijedeće razmišljanje.\n"
   ],
   [
    "^DRUGA RIJEČ\\n+koju reče Jezus na Križu\\. \\-\\n+Danas ćeš biti sa mnom u\\n+raju,\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
@@ -45,23 +93,23 @@
   ],
   [
    "^Pet Očenaša, jedna Zdrava\\n+Marija € jedan pjesan od Stabat\\n+Mater\\. :\\n+TREĆA RIJEČ\\.\\n+koju reče Jezus na križu Majci\\n+Presvetoj\\n+Ženo eto sina tvoga\\.\\n+43\\n+Pak reče učeniku Ivanu\\n+Eto Majke tvoje\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
-   "\n§1 Treća riječ koju reče Jezus na križu Majci Presvetoj: Ženo eto sina tvoga. Pak reče učeniku Ivanu: Eto Majke tvoje\n"
+   "\n\nPet Očenaša, jedna Zdrava Marija i jedan pjesan od Stabat Mater.\n\n§1 Treća riječ koju reče Jezus na križu Majci Presvetoj: Ženo eto sina tvoga. Pak reče učeniku Ivanu: Eto Majke tvoje\n"
   ],
   [
    "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat Mater\\.\\n+ČETVRTA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Bože moj, Bože moj, čemu\\n+gi mo ostavio\\.\\n+RAZMIŠLJANJE\\.(?=\\n+\\. POGLAVJE I\\.)",
-   "\n§1 Četvrta riječ koju reče Jezus na Križu. Bože moj, Bože moj, čemu si me ostavio\n"
+   "\n\nPet Očenaša, jedna Zdrava Marija i pjesan od Stabat Mater.\n\n§1 Četvrta riječ koju reče Jezus na Križu. Bože moj, Bože moj, čemu si me ostavio\n"
   ],
   [
    "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat\\. Mater\\.\\n+60\\n+PETA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Žedan sam\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
-   "\n§1 Peta riječ koju reče Jezus na Križu. Žedan sam\n"
+   "\n\nPet Očenaša, jedna Zdrava Marija i pjesan od Stabat Mater.\n\n§1 Peta riječ koju reče Jezus na Križu. Žedan sam\n"
   ],
   [
    "^Pet Očenaša, jedna Zdrava\\n+Marija \\# pjesan od Stabat Mater\\.\\n+ŠESTA RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Jur je sve dovršeno\\.\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
-   "\n§1 Šesta riječ koju reče Jezus na Križu. Jur je sve dovršeno\n"
+   "\n\nPet Očenaša, jedna Zdrava Marija i pjesan od Stabat Mater.\n\n§1 Šesta riječ koju reče Jezus na Križu. Jur je sve dovršeno\n"
   ],
   [
    "^Pet Očenaša, jedna Zdrava\\n+Marija € pjesan od Stabat Mater\\.\\n+SEDMA I NAJPOSLJEDNA\\n+RIJEČ\\n+koju reče Jezus na Križu\\.\\n+Oče, u ruko tvoje priporu\\-\\n+čivam duh moj\\. \\|\\n+TT\\n+RAZMIŠLJANJE\\.(?=\\n+POGLAVJE I\\.)",
-   "\n§1 Sedma i najposljedna riječ koju reče Jezus na Križu. Oče, u ruke tvoje priporučivam duh moj\n"
+   "\n\nPet Očenaša, jedna Zdrava Marija i pjesan od Stabat Mater.\n\n§1 Sedma i najposljedna riječ koju reče Jezus na Križu. Oče, u ruke tvoje priporučivam duh moj\n"
   ],
   [
    "^POGLAVJE I\\.(?=\\n+\\| Viseći o Križu Jesus Isukrst)",
@@ -172,16 +220,12 @@
    "\n§2 Molitva\n"
   ],
   [
-   "^tava Prisvetoj Djevici Mariji ri\\-\\n+jet će se pet Očenaša 2 jedna zdra\\-\\n+va Marija, govoreći sama tri O\\-\\n+čenaša iza najposlijedne molitve,\\n+da svrši tako broj tridesti \\+ tri,\\n+na čast i slavu\\. godišta Božan\\-\\n+stvenoga Otkupitelja; % moće se\\n+pristaviti svaki put jedan pjesan\\n+od Stabat Mater, na koju puk će\\n+odgovorit, kako gori:\\n+Sveta Majko čin da ćutim\\n+U bolesti itd,\\n+82\\n+Sjede se, \\# prohodi se na\\n+drugu riječ, u kojoj, kako u svi\\-\\n+jem ostalijem, opsluživa se isti red\\n+i način, kako \\+ u prvoj\\.$",
-   "\n"
-  ],
-  [
    "^Čim ovo dospije, sjestiće svak,\\n+a Otac Duhovni učiniće jedan go\\-\\n+rući razgovor više smrti Jeguso\\-\\n+ve, vladajući se vremenom, koje\\n+izostaje da se dovrše tri ure, a\\n+paka zaglavit će klečeći s moli\\-\\n+tvom, koja slijede\\.\\n+MOLITVA(?=\\n+Pribolesna Djevice! za ono)",
-   "\n§1 Zaključna molitva\n"
+   "\n\nČim ovo dospije, sjestiće svak, a Otac Duhovni učiniće jedan gorući razgovor više smrti Jezusove, vladajući se vremenom, koje izostaje da se dovrše tri ure, a paka zaglavit će klečeći s molitvom, koja slijedi.\n\n§1 Zaključna molitva\n"
   ],
   [
    "^Tri Očenaša, jedna Zdrava\\n+\\. Marija, i redci od Stabat Mater\\n+koji ostaju do svrhe\\. Sve se ima\\n+dopjevat, ako vrijeme dopušta\\.\\n+MOLIMO(?=\\n+Pogledaj, molimo te Gospo\\-)",
-   "\n§2 Molimo\n"
+   "\n\nTri Očenaša, jedna Zdrava Marija, i redci od Stabat Mater koji ostaju do svrhe. Sve se ima dopjevat, ako vrijeme dopušta.\n\n§2 Molimo\n"
   ],
   [
    "^da i i dn i šao:\\n+\\+88\\n+i prač Blažene Gospe\\.(?=\\n+Stašo Majka\\. boležljiva)",
@@ -189,7 +233,7 @@
   ],
   [
    "^Tako budi\\.\\n+Ne budući se još ispunile u\\-\\n+re da se potpuno dovrši družba\\n+propetomu Spasitelju u njegovu\\n+smrtnomu rvanju, slijediće se bo\\-\\n+goljubno činiti\\.\\n+POKLON\\.\\n+Ranam prisvetijem Gospodina\\n+Našega Isukrsta\\.$",
-   "\n§1 Poklon ranam prisvetijem Gospodina našega Isukrsta\n"
+   "\n\nTako budi. ⏎\n\nNe budući se još ispunile ure da se potpuno dovrši družba propetomu Spasitelju u njegovu smrtnomu rvanju, slijediće se bogoljubno činiti.\n\n§1 Poklon ranam prisvetijem Gospodina našega Isukrsta\n"
   ],
   [
    "^RANI NOGE LIJEVE\\.(?=\\n+Pozdravljam te, klanjam ti)",
@@ -213,7 +257,7 @@
   ],
   [
    "^Tri Zdrave Marije, \\# jedno:\\n+Slava Ocu Mariji Prisvetoj u po\\-\\-\\n+štovanje onoga što ona podne\\-\\n+se u ove tri ure\\.\\n+MOLITVA PRISVETOJ DJEVICI\\n+MARIJI\\.(?=\\n+Prižalosna Majko i Gospo,)",
-   "\n§2 Molitva Prisvetoj Djevici Mariji\n"
+   "\n\nTri Zdrave Marije, i jedno: Slava Ocu Mariji Prisvetoj u poštovanje onoga što ona podnese u ove tri ure.\n\n§2 Molitva Prisvetoj Djevici Mariji\n"
   ],
   [
    "^pd\\n+\\(KD\\n+PUT op KRIŽA\\.\\n+FE\\n+“MOLITVA\\.(?=\\n+S tobom danas, Gospodine, ,)",
@@ -577,18 +621,6 @@
   ],
   [
    "(?<=[a-zčćžšđ,;:] )[-:'.&](?=[a-zčćžšđ])",
-   ""
-  ],
-  [
-   "^Vrhu svega česa razmislimo\\n?čim se pjeva, što slijedi:\\n",
-   ""
-  ],
-  [
-   "\\nKlečeći pak svak[\\s\\S]*$",
-   ""
-  ],
-  [
-   "^Za svakom od ovijeh moli-$",
    ""
   ],
   [
@@ -990,6 +1022,138 @@
   [
    " $",
    ""
+  ],
+  [
+   "(?<![^\\W\\d_])rad svoje zamašitosti(?![^\\W\\d_])",
+   "rad svoje zamašitosti"
+  ],
+  [
+   "(?<![^\\W\\d_])kod ' nas amo(?![^\\W\\d_])",
+   "kod nas amo"
+  ],
+  [
+   "(?<![^\\W\\d_])koja sada pobožnicima(?![^\\W\\d_])",
+   "koja sada pobožnicima"
+  ],
+  [
+   "(?<![^\\W\\d_])popa“ ljeno i dopunjeno(?![^\\W\\d_])",
+   "popravljeno i dopunjeno"
+  ],
+  [
+   "(?<![^\\W\\d_])zasijeca u ista predmet(?![^\\W\\d_])",
+   "zasijeca u isti predmet"
+  ],
+  [
+   "(?<![^\\W\\d_])Muku Gospodinova\\. u(?![^\\W\\d_])",
+   "Muku Gospodinovu u"
+  ],
+  [
+   "(?<![^\\W\\d_])potreba\\. pobožnika(?![^\\W\\d_])",
+   "potreba pobožnika"
+  ],
+  [
+   "(?<![^\\W\\d_])upo- ravljenjem(?![^\\W\\d_])",
+   "uporavljenjem"
+  ],
+  [
+   "(?<![^\\W\\d_])onijem stranami(?![^\\W\\d_])",
+   "onijem stranami"
+  ],
+  [
+   "(?<![^\\W\\d_])Jezusove, Napredak(?![^\\W\\d_])",
+   "Jezusove. Napredak"
+  ],
+  [
+   "(?<![^\\W\\d_])P\\. iP\\. Arćibiskupa(?![^\\W\\d_])",
+   "P. i P. Arćibiskupa"
+  ],
+  [
+   "(?<![^\\W\\d_])pravijem čustvom(?![^\\W\\d_])",
+   "pravijem čustvom"
+  ],
+  [
+   "(?<![^\\W\\d_])molitava i razgovora\\. koji(?![^\\W\\d_])",
+   "molitava i razgovora, koji"
+  ],
+  [
+   "(?<![^\\W\\d_])na ona ćućenja\\. koja(?![^\\W\\d_])",
+   "na ona ćućenja, koja"
+  ],
+  [
+   "(?<![^\\W\\d_])zapovijedi vazmene(?![^\\W\\d_])",
+   "zapovijedi vazmene"
+  ],
+  [
+   "(?<![^\\W\\d_])štenja\\. molitava(?![^\\W\\d_])",
+   "štenja, molitava"
+  ],
+  [
+   "(?<![^\\W\\d_])o- va, to jest(?![^\\W\\d_])",
+   "ova, to jest"
+  ],
+  [
+   "(?<![^\\W\\d_])Za sve u ovom zabavi(?![^\\W\\d_])",
+   "Za sve u ovom zabavi"
+  ],
+  [
+   "(?<![^\\W\\d_])pokli 0- svem(?![^\\W\\d_])",
+   "pokli osvem"
+  ],
+  [
+   "(?<![^\\W\\d_])pod_ Križem\\. gdje(?![^\\W\\d_])",
+   "pod Križem, gdje"
+  ],
+  [
+   "(?<![^\\W\\d_])čas oni\\. u komu(?![^\\W\\d_])",
+   "čas oni, u komu"
+  ],
+  [
+   "(?<![^\\W\\d_])general(?![^\\W\\d_])",
+   "general"
+  ],
+  [
+   "(?<![^\\W\\d_])otkupljenje \\#",
+   "otkupljenje?"
+  ],
+  [
+   "(?<![^\\W\\d_])mukom inačinom(?![^\\W\\d_])",
+   "mukom i načinom"
+  ],
+  [
+   "(?<![^\\W\\d_])u pjesni \\. da(?![^\\W\\d_])",
+   "u pjesni da"
+  ],
+  [
+   "(?<![^\\W\\d_])mogu ti\\. služiti(?![^\\W\\d_])",
+   "mogu ti služiti"
+  ],
+  [
+   "(?<![^\\W\\d_])progji na prvo i tako slijedi do svrhe : godine(?![^\\W\\d_])",
+   "progji na prvo i tako slijedi do svrhe godine"
+  ],
+  [
+   "(?<![^\\W\\d_])i pro-- Svijetli(?![^\\W\\d_])",
+   "prosvijetli"
+  ],
+  [
+   "(?<![^\\W\\d_])grešnika jedan sam(?![^\\W\\d_])",
+   "grešnika jedan sam"
+  ],
+  [
+   "(?<![^\\W\\d_])nami jenjen(?![^\\W\\d_])",
+   "namijenjen"
+  ],
+  [
+   "(?<![^\\W\\d_])Gospo\\+ dinove(?![^\\W\\d_])",
+   "Gospodinove"
+  ],
+  [
+   "\\.se u 12",
+   "se u 12"
+  ],
+  [
+   "(?<![^\\W\\d_])zazvut u pomoć(?![^\\W\\d_])",
+   "zazvut u pomoć"
   ]
  ],
  "names": [
@@ -1311,5 +1475,6 @@
   "§2 Pristalište XIV. Jezus postavljen u grob": "Pristalište XIV. Jezus postavljen u grob",
   "§1 Uzdasi k Mariji Majci boležljivoj": "Uzdasi k Mariji Majci boležljivoj",
   "§1 Isukrstova muka. Plač B. Djevice Marije, što se obično pjeva u Veliki Petak": "Isukrstova muka. Plač B. Djevice Marije, što se obično pjeva u Veliki Petak"
- }
+ },
+ "first": "Predgovor na VI. izdanje"
 }

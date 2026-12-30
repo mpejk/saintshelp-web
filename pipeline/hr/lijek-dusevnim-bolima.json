@@ -11,26 +11,13 @@
  "ia": "lijek_dusevnim_bolima_1929-u_talija",
  "evidence": "LIJEK DUŠEVNIM BOLIMA. SPLIT, NAKLADA HRVATSKE KNJIŽARE. Neka se tiska! Od Biskupskog Ordinarijata. Split, 8. veljače 1929. Biskup: Dr. Kv. Kl. Bonefačić. LEONOVA TISKARA, SPLIT, 1929.",
  "rights": "Pisac umro 22. studenoga 1943. (hr.wikipedia.org/wiki/Urban_Talija). Tiskano 1929.",
- "start": "^I\\. DIO",
+ "start": "^UVOD$",
  "stop": "^SADRŽAJ",
- "cuts": [
-  [
-   "^.{0,3}Opažaju se i nijesu",
-   "^8\\. NEPRED"
-  ],
-  [
-   "^\\. — I između ispovjednika",
-   "^—_ 8"
-  ],
-  [
-   "^mjenjivanju shodnih",
-   "^Da bi bili svi"
-  ]
- ],
+ "cuts": [],
  "heads": [
   [
    1,
-   "^II?\\. DIO\\.$"
+   "^UVOD$|^II?\\. DIO\\.$"
   ],
   [
    2,
@@ -313,10 +300,6 @@
   ],
   [
    "^PE\\ aEk\\.",
-   ""
-  ],
-  [
-   "^Trident\\.\\ je",
    ""
   ],
   [
@@ -752,6 +735,126 @@
   [
    "(?<=\\w) \\.(?= [a-zčćžšđ])",
    ""
+  ],
+  [
+   "(?<![^\\W\\d_])bude iu obmane(?![^\\W\\d_])",
+   "bude tu obmane"
+  ],
+  [
+   "(?<![^\\W\\d_])ili se ne ispunja(?![^\\W\\d_])",
+   "ili se ne ispunja"
+  ],
+  [
+   "(?<![^\\W\\d_])poradaju se ideje(?![^\\W\\d_])",
+   "porađaju se ideje"
+  ],
+  [
+   "(?<![^\\W\\d_])direktivu, Kršćanstvo(?![^\\W\\d_])",
+   "direktivu. Kršćanstvo"
+  ],
+  [
+   "(?<![^\\W\\d_])rasvijetljiva i rasvijetljivati će(?![^\\W\\d_])",
+   "rasvijetljiva i rasvijetljivati će"
+  ],
+  [
+   "(?<![^\\W\\d_])zađatak svršilo(?![^\\W\\d_])",
+   "zadatak svršilo"
+  ],
+  [
+   "(?<![^\\W\\d_])permanentni, Pojavljuju(?![^\\W\\d_])",
+   "permanentni. Pojavljuju"
+  ],
+  [
+   "(?<![^\\W\\d_])naraštaji, Zadatak(?![^\\W\\d_])",
+   "naraštaji. Zadatak"
+  ],
+  [
+   "(?<![^\\W\\d_])idealu Života(?![^\\W\\d_])",
+   "idealu života"
+  ],
+  [
+   "(?<![^\\W\\d_])svoj, zadatak, Koliko(?![^\\W\\d_])",
+   "svoj zadatak. Koliko"
+  ],
+  [
+   "(?<![^\\W\\d_])Sv, Ispovijed odgovara(?![^\\W\\d_])",
+   "Sv. Ispovijed odgovara"
+  ],
+  [
+   "(?<![^\\W\\d_])sebi le potrebe(?![^\\W\\d_])",
+   "sebi te potrebe"
+  ],
+  [
+   "(?<![^\\W\\d_])osvježila, Tijelo(?![^\\W\\d_])",
+   "osvježila. Tijelo"
+  ],
+  [
+   "(?<![^\\W\\d_])treba joj pružiti,",
+   "treba joj pružiti."
+  ],
+  [
+   "(?<![^\\W\\d_])poprimila\\. A\\. povod(?![^\\W\\d_])",
+   "poprimila. A povod"
+  ],
+  [
+   "(?<![^\\W\\d_])liječe\\. uspješuo(?![^\\W\\d_])",
+   "liječe uspješno"
+  ],
+  [
+   "(?<![^\\W\\d_])a a dl ta mislioci(?![^\\W\\d_])",
+   "mislioci"
+  ],
+  [
+   "(?<![^\\W\\d_])srcu, — Čujem(?![^\\W\\d_])",
+   "srcu. — Čujem"
+  ],
+  [
+   "(?<![^\\W\\d_])trebovalo\\.\\.,",
+   "trebovalo..."
+  ],
+  [
+   "(?<![^\\W\\d_])Bit će n\\. pr\\. među(?![^\\W\\d_])",
+   "Bit će n. pr. i među"
+  ],
+  [
+   "(?<![^\\W\\d_])nesposobnih; će ih, koji(?![^\\W\\d_])",
+   "nesposobnih; bit će ih, koji"
+  ],
+  [
+   "(?<![^\\W\\d_])počinili su koju grješku(?![^\\W\\d_])",
+   "počinili su koju pogrješku"
+  ],
+  [
+   "(?<![^\\W\\d_])će i biti ovih slučajeva(?![^\\W\\d_])",
+   "će i biti takovih slučajeva"
+  ],
+  [
+   "(?<![^\\W\\d_])moguće ne bude zagrijan(?![^\\W\\d_])",
+   "moguće da ne bude zagrijan"
+  ],
+  [
+   "(?<![^\\W\\d_])Conf, IX(?![^\\W\\d_])",
+   "Conf. IX"
+  ],
+  [
+   "(?<![^\\W\\d_])mjesto njih unišao(?![^\\W\\d_])",
+   "mjesto njih unišao"
+  ],
+  [
+   "(?<![^\\W\\d_])neodlučnosti - - - - Oh(?![^\\W\\d_])",
+   "neodlučnosti - - - - Oh"
+  ],
+  [
+   "(?<![^\\W\\d_])Ve u žderanju(?![^\\W\\d_])",
+   "Ne u žderanju"
+  ],
+  [
+   "(?<![^\\W\\d_])nebesima\\.\" — Nema(?![^\\W\\d_])",
+   "nebesima.\" — Nema"
+  ],
+  [
+   "reći\\. — [iI] između",
+   "reći. — I između"
   ]
  ],
  "rename": {
@@ -769,7 +872,8 @@
   "3. Prigovori iz crkvene predaje. Protiv ispovijedi I odgovori": "3. Prigovori iz crkvene predaje protiv ispovijedi i odgovori",
   "6. Sv. Ispovijed uvod u blagi san. Vječnoga blaženstva": "6. Sv. ispovijed uvod u blagi san vječnoga blaženstva",
   "I. Dio": "I. dio",
-  "II. Dio": "II. dio"
+  "II. Dio": "II. dio",
+  "UVOD": "Uvod"
  },
  "names": [
   "rehabilitovan",
@@ -807,5 +911,28 @@
  ],
  "translator": "",
  "twin": "",
- "file": 0
+ "file": 0,
+ "text": [
+  [
+   "^svojoj\\? — To sam govorio i gorko plakao u skruše\\.\\n(?:[^\\n]*\\n)*?dića ili djevojke, gdje pjeva i ponavlja: »Uzmi, čitaj;$",
+   "svojoj? — To sam govorio i gorko plakao u skrušenomu srcu. — Čujem glas iz obližnje kuće, kao mladića ili djevojke, gdje pjeva i ponavlja: »Uzmi, čitaj;"
+  ],
+  [
+   "^6lasi štetnim\\? Toga niko pametan ne će se usuditi\\n(?:[^\\n]*\\n)*?—_ 8 —$",
+   "proglasi štetnim? Toga niko pametan ne će se usuditi\nreći. — I između ispovjednika imade razlike. Imade\nih, koji savjesno vrše svoje visoko zvanje, pošto su\nnakon duljega i intenzivnijega tečaja svojih nauka\npribavili dostatno znanje; imade ih, koji su uslijed\nduge prakse pribavili široko iskustvo u poznavanju\nzavojastih nabora ljudskoga srca, izvježbali se u pri-"
+  ],
+  [
+   "^Ne; u prirodi je nemoguće naći izvor nekim biio\\n(?:[^\\n]*\\n)*?postepenim, bilo naglim preokretima savjesti\\.$",
+   "Ne; u prirodi je nemoguće naći izvor nekim bilo postepenim, bilo naglim preokretima savjesti.\n"
+  ],
+  [
+   "^se navesti jedini razlog, da on to ne može da shvati, a NEPREDVIĐENI PREOKRETI U SAVJESTI\\.\\n(?:[^\\n]*\\n)*?ARE \\| MAR$",
+   "se navesti jedini razlog, da on to ne može da shvati.\nAli ipak unatoč njegovomu neshvaćanju, astronomijski rezultati odgovaraju objektivnoj realnosti — istini.\nOvo što je ovdje kazano o Božjoj milosti, vrijedi\ni za molitvu, koja provire pouzdanjem u Boga iz čista\nsrca.\n\n8. NEPREDVIĐENI PREOKRETI U SAVJESTI.\n\nOpažaju se i nijesu rijetki neki preokreti u mo-\nralnoj i religijoznoj savjesti, nastali oni postepeno,\nkao što su nastali u sv. Augustinu, ili samo u jednom\nčasu, kao u Ratisbone i drugim. Te preokrete racijo-\nnalizam ne će niti može nijednim prirodnim zakonom\nprotumačiti — ni sublimalnom subkosiencijom, niti\nneuropatološkim emocijama — već jedino nekom nat-\nprirodnom silom — silom, koja je tamo preko granica\nuskih, koje pašu prirodu — a to je u kršćanstvu po-\nznato pod imenom »milost Božja«.\n\nKada je sv. Augustin opisivao svoje obraćenje,\nistodobno je opisao tajanstvene pute Božje milosti.\n„Kada je — ovako piše sv. Augustin — duboko raz-\nmišljanje izvuklo nevolju moju iz najtajnijih zavojica\nduše moje i postavilo pred lice srca moga, strašna se\noluja digne, a iz nje rijeke suza. Da im pustim slobo-\ndan mah, odijelim se od Alepija, jer mi se je samoća\nčinila zgodnija da plačem. Odaljim se od njega, koliko\nmi nije mogla smetati njegova nazočnost da plačem.\nJa sam se nalazio u takovu stanju, a da se on toga ne\nsjeti, jer sam bio izustio neke riječi glasom, koji je\ndrhtao od plača... On ostane tu, gdje smo sjedili,\nsav u čudu. Ja se spustim na tle ispod jedne smokve,\nstanem plakati. Iz mojih očiju proteku dvije rijeke\nsuza, koje si ti, Bože, primio kao ugodnu tebi žrtvu.\nRečem ti mnogo stvari, ako ne ovim riječima, a ono u\novom smislu. Dokle ćeš se, Bože, srditi na mene. Ne-\nmoj se spominjati prošlih mojih grijeha. Osjećao sam\ndobro, da me oni sapinju, stoga sam jadikovao: dokle\nćeš još, dokle? — Sutra? Opet sutra? A zašto ne\nsada? Zašto ne u ovaj tren da učinim kraj pakosti\n"
+  ],
+  [
+   "^Ideje su čovjeku voditeljice u\\n(?:[^\\n]*\\n)*?bude, kroz kratki razmak vremena na ovomu svijetu,$",
+   "UVOD\n\nIdeje su čovjeku voditeljice u životu. Ovaj mu\nbude, kroz kratki razmak vremena na ovomu svijetu,"
+  ]
+ ],
+ "first": "Uvod"
 }

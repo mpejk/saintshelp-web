@@ -12,10 +12,34 @@
  "file": 0,
  "evidence": "Sveta Bernardica Subiru. Prema najboljima francuskim izvorima priredila »Dobra Štampa« u Slav. Požegi. — Dopuštenjem nadbiskupskog duhovnog stola u Zagrebu od 19 ožujka 1937 broj 2416. — Naklada »Dobra Štampa« Z. S O. J., Slav. Požega. Štamparija »Grafika« (A. Kurtnaker) Slav. Požega.",
  "rights": "Tiskano 1937.; pisac nije naveden („nikako ne želi da se objelodani njegovo ime“), prireditelj je nakladnik, zadruga „Dobra štampa“. Slučaj: bez imena pisca, tiskano do 1945.",
- "start": "^Putokaz$",
- "stop": "^Dopuštenjem duhovne oblasti",
+ "start": "^@@Izjava$",
+ "stop": "^@@KRAJ",
  "whole": true,
  "text": [
+  [
+   "^ooo ooo\\n(?:[^\\n]*\\n)*?Dopuštenjem duhovne oblasti nadbiskupije zagrebačke$",
+   "\nPisac Svetičina životopisa koji je izrađen prema brojnim, najnovijim i najboljim francuskim izvorima, prinosi ovaj svoj trud kao smjerni poklon Svetoj Lurdskoj Pastirici i nikako ne želi da se objelodani njegovo ime. A da je pisac jedna dobra i plemenita duša Božja — sve drage čitaoce ove knjige uvjerava ⏎ Dobra štampa zadruga s o. j. Slav. Požega.\n\n@@KRAJ"
+  ],
+  [
+   "^— Dođi, Lujo!$",
+   "— Dođi, Lujo! ⏎"
+  ],
+  [
+   "^— Koji\\?\\n(?:[^\\n]*\\n)*?— Bolujem\\.$",
+   "— Koji? ⏎\n\n— Bolujem. ⏎\n"
+  ],
+  [
+   "^— Ne!\\n(?:[^\\n]*\\n)*?— Da! — Ne! — Da! '$",
+   "— Ne! ⏎\n\n— Da! — Ne! — Da! ⏎\n"
+  ],
+  [
+   "^Putokaz$",
+   ""
+  ],
+  [
+   "^Izjava\\n(?:[^\\n]*\\n)*?\\.O\\. Pape Urbana VIII svete uspomene\\.$",
+   "\n@@Izjava\n\nU pogledu čudesa, objavljenja, milosti te ostalih\ndogođaja, koji se u ovome životopisu spominju, pod-\nlažemo se sudu Svete Stolice u smislu odredaba Sv.\nO. Pape Urbana VIII svete uspomene.\n\n@@Putokaz\n"
+  ],
   [
    "^SVETA BERNARDICA SUBIRU\\n+TITO[^\\n]*\\n",
    ""
@@ -237,7 +261,9 @@
   "##VIII dan: Pokora": "VIII dan: Pokora",
   "##IX dan: Unutrašnji život": "IX dan: Unutrašnji život",
   "##Molitva sv. Bernardici": "Molitva sv. Bernardici",
-  "##Molitva koju je sastavila sveta Bernardica": "Molitva koju je sastavila sveta Bernardica"
+  "##Molitva koju je sastavila sveta Bernardica": "Molitva koju je sastavila sveta Bernardica",
+  "@@Izjava": "Izjava",
+  "@@Putokaz": "Putokaz"
  },
  "names": [
   "amaurose",
@@ -374,8 +400,14 @@
   "živovanje"
  ],
  "fix": [
-  ["druge svete godine t\\. j\\. 1935 uz", "druge svete godine t. j. 1933 uz"],
-  ["istom godine 1955 okitila", "istom godine 1933 okitila"],
+  [
+   "druge svete godine t\\. j\\. 1935 uz",
+   "druge svete godine t. j. 1933 uz"
+  ],
+  [
+   "istom godine 1955 okitila",
+   "istom godine 1933 okitila"
+  ],
   [
    " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
    " "

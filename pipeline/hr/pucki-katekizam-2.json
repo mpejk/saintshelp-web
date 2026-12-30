@@ -14,9 +14,11 @@
  "order": 11,
  "file": 0,
  "evidence": "PROF. FRANJO SPIRAGO. KATOLIČKI PUČKI KATEKIZAM PEDAGOŠKI I SAVREMENO IZRAGJEN. PO ŠESTOM IZDANJU PREVEO STJEPAN BUTURA, UPRAVITELJ U BOLNICI MILOSRDNIH SESTARA. DRUGI DIO: NAUKA O ĆUDOREGJU. U ZAGREBU. TISAK „HRVATSKOG KATOLIČKOG TISKOVNOG DRUŠTVA“. 1912. Nihil Obstat: Ferdinand Brixy S. I. Imprimatur: Zagrabiae, 20. Junii 1912. Antonius.",
- "skip": "Vjerska tolerancija|Narodni odnošaj|Položaj žene|Socijalizam",
  "fix": [
-  ["kuge g\\. 1976\\. osobno", "kuge g. 1576. osobno"],
+  [
+   "kuge g\\. 1976\\. osobno",
+   "kuge g. 1576. osobno"
+  ],
   [
    "Kako se gorko osvetila nevina smrt Kristova na Judi.*?(?=Gotovo svi progonitelji)",
    " […] "

@@ -1,6 +1,6 @@
 import { $, $$, BASE, DATA, MODEL, ROOT, HR, LANG, T, home, esc, describe, asked, markSaved, resume, renew, OFFLINE } from "./app.js";
 import { icons, bin } from "./parts.js";
-import { bibleRef } from "./bible.js";
+import { bibleRef, verseSpan } from "./bible.js";
 import { topics, crisis } from "./topics.js";
 
 const form = $("#ask"), q = $("#q"), where = $("#in"), results = $("#results"), front = $("#front");
@@ -31,10 +31,10 @@ async function passage(gid) {
   let lo = 0, hi = meta.books.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (meta.books[m].o <= gid) lo = m; else hi = m - 1; }
   const b = meta.books[lo], n = gid - b.o; let k = b.pages.findIndex((x) => x > n); if (k < 0) k = b.pages.length;
   const u = `${BASE}read/${b.slug}/${k}/`, parts = $$(`[data-p="${n}"]`, await doc(u)); if (!parts.length) throw new Error("missing passage");
-  const h = parts[0].closest("section").dataset.h, bible = b.shelf === "scripture", vs = parts.map((e) => $("sup", e)?.textContent).filter(Boolean);
-  const ref = bible ? h + (vs.length ? `${HR ? ", " : ":"}${vs[0]}${vs.length > 1 ? "–" + vs.at(-1) : ""}` : "") : h, cred = b.cred;
+  const { h, by, in: within } = parts[0].closest("section").dataset, note = parts[0].dataset.note, bible = b.shelf === "scripture", vs = parts.map((e) => $("sup", e)?.textContent).filter(Boolean);
+  const ref = bible ? h + (vs.length ? `${HR ? ", " : ":"}${verseSpan(vs, HR)}` : "") : h, cred = b.cred;
   return `<article class="quote" data-b="${b.slug}" data-p="${n}"><blockquote>${parts.map((e) => `<p>${e.innerHTML}</p>`).join("")}</blockquote>
-<p class="src"><b>${esc(bible ? ref : b.author)}</b>${bible ? "" : ` <cite>${esc(b.title)}</cite>`}<span class="ref">${esc(bible ? b.short : h)}</span><span class="cred">${cred}</span></p>
+<p class="src"><b>${esc(bible ? ref : by || b.author)}</b>${bible ? "" : ` <cite>${esc(within || b.title)}</cite>`}<span class="ref">${esc(bible ? b.short : h)}</span><span class="cred">${cred}</span></p>${note ? `\n<p class="remark">${esc(note)}</p>` : ""}
 <div class="row"><a class="more" href="${u}#p${n}">${T("Read in the book", "Čitaj u knjizi")}</a>${icons}</div></article>`;
 }
 
@@ -75,14 +75,14 @@ async function search(text, scope, push, back, exact) {      // exact: take the 
   closed = crisis(text); if (closed) return none();
   try {
     await ready(); if (mine !== id) return;
-    const themes = scope ? [] : topics(text); subjects(themes);
     const ref = bibleRef(text, LANG);
     if (ref) json(DATA + "bible.json").then((b) => { const pg = b[ref.book]?.[ref.chapter]; if (pg && mine === id) $("#direct").innerHTML = `<p class="go"><a class="btn" href="${BASE}read/${pg}">${T("Open", "Otvori")}: ${esc(b.names[ref.book] || ref.book)} ${ref.chapter}</a>${ref.note ? `<small>${T(...ref.note)}</small>` : ""}</p>`; }).catch(() => {});
     if (back) { if (back.stage !== "full") waiting(1); await show(back, back.n, back.y); if (mine !== id || (last && back.stage === "full")) return; if (last) touched = true; await ready(); }
     worker.postMessage({ type: "search", id: mine, q: text, scope, hint: new URLSearchParams(location.search).has("from"), exact });
   } catch (e) { if (mine === id) fail(e.gone); }
 }
-const subjects = (l) => { $("#also").innerHTML = l.length ? `${T("Subject:", "Tema:")} ${l.map((t) => `<a href="${BASE}themes/${t}/">${esc(meta.themes[t].t)}</a>`).join(" ")}` : ""; };
+// the page of the subject the question is about, by the words of the language it is written in
+const subjects = (l) => { $("#also").innerHTML = l.length ? `${T("Subject:", "Tema:")} ${l.map((t) => `<a href="${BASE}themes/${t}/">${esc(meta.themes[t])}</a>`).join(" ")}` : ""; };
 // a question about suicide or violence (crisis() in topics.js): no passages, only this
 function none() { open = false; last = null; shown = []; $("#list").innerHTML = $("#also").innerHTML = ""; $("#more").hidden = true; status(`<b>${T("There is no answer to this question.", "Nema odgovora na ovo pitanje.")}</b>`); }
 async function fail(gone) {
@@ -107,18 +107,25 @@ function onMessage({ data: m }) {
 // "Searched for: …" with a way back to the question as it was typed
 function understood(text) {
   read = text || ""; said = read ? `<span class="read">${T("Searched for", "Traženo je")} <b>${esc(proper || read)}</b>${/[?!.]$/.test(proper || read) ? "" : "."} <button type="button" class="link" id="typed">${T("Search exactly as typed", "Traži točno kako piše")}</button></span>` : "";
-  if (read && !where.value) subjects(topics(read));
 }
 const waiting = (n) => status(`${T("Searching the books…", "Pretražujem knjige…")} <progress max="1" value="${progress}"></progress>${progress < 1 ? `<small>${T("Only the first search takes this long.", "Samo prvo pretraživanje traje ovoliko.")}</small>` : ""}`);
 
 // The list and the place in it are kept with the history entry, so Back from a book returns to exactly the same view.
 function keep() { clearTimeout(keep.t); if (last && !results.hidden) try { history.replaceState({ ...last, y: scrollY }, ""); } catch { /* Safari allows 100 in 30 seconds */ } }
 
-// m.lead: when passages were chosen by hand for this question, only those come first, be it one; the others wait behind the button
-async function show(m, count = m.lead || 3, y = null) {
-  const mine = id; say ||= m.say || ""; if (m.read && !said) { proper ||= m.title || ""; understood(m.read); } if (m.theme) subjects([m.theme]); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
+// The question names someone (people.js): whose words these are, when they are not that person's own, and where the own words can be found
+function whose(m) {
+  const w = m.who; if (!w || w.kind === "own" || w.kind === "life") return ""; const n = `<b>${esc(w.name)}</b>`;
+  const lib = T("the English library", "hrvatskoj knjižnici"), what = { about: T("These passages are from books about this person.", "Ovi su odlomci iz knjiga o toj osobi."), named: T("These passages by others only mention this person.", "Ovo su odlomci drugih pisaca koji tu osobu spominju ili navode."), none: "" }[w.kind];
+  if (w.kind === "some") return `${T(`${n}: ${lib} has only a few pages by this person. They stand here with passages by others that mention the name.`, `${n}: hrvatska knjižnica ima tek nekoliko stranica te osobe, pa su ovdje i odlomci drugih pisaca koji je spominju.`)}${elsewhereLink(w)}`;
+  return `${T(`${n}: ${lib} has no writings by this person.`, `${n}: u ${lib} nema vlastitih djela te osobe.`)} ${what}${elsewhereLink(w)}`;
+}
+const elsewhereLink = (w) => (w.other ? ` <a href="${esc(other.getAttribute("href"))}" hreflang="${OTHER}">${T("Own words can be found in the Croatian books", "Vlastite riječi ima u engleskim knjigama")}</a>.` : "");
+
+async function show(m, count = 3, y = null) {
+  const mine = id; say ||= m.say || ""; if (m.read && !said) { proper ||= m.title || ""; understood(m.read); } if (!where.value) subjects(topics(m.read || q.value, m.say || LANG)); shown = m.ids = m.ids.slice(0, 12); const list = $("#list");
   if (!m.ids.length) {
-    last = null; list.innerHTML = ""; $("#more").hidden = true;
+    last = null; list.innerHTML = ""; $("#more").hidden = true; if (m.who?.kind === "none") return status(whose(m));
     return status(`<b>${T("No passage here answers that well enough.", "Nijedan odlomak ne odgovara dovoljno dobro.")}</b> ${where.value ? `<button type="button" class="link" id="wide">${T("Search all books", "Traži u svim knjigama")}</button>` : T(`Try it in other words, or <a href="${BASE}themes/">choose a subject</a>.`, `Pokušajte drugim riječima ili <a href="${BASE}themes/">odaberite temu</a>.`)} ${HR || m.foreign ? elsewhere(m.foreign) : ""}`), $("#wide")?.addEventListener("click", () => search(q.value, "", true));
   }
   let n = 0, first = true, lost = false, gone = false;
@@ -133,12 +140,12 @@ async function show(m, count = m.lead || 3, y = null) {
     if (first && !h.length) { fail(); return false; }
     if (first) list.innerHTML = ""; first = false; list.insertAdjacentHTML("beforeend", h.join("")); markSaved(list); $("#more").hidden = n >= shown.length;
     if (!last || last.ids !== m.ids) given = $$(".quote", list).slice(0, 3).map(describe);
-    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, theme: m.theme, far: m.far, read: m.read, title: m.title, say: m.say, n }; keep(); if (m.stage === "full" && !lost) note();
+    last = { d: DATA, stage: m.stage, ids: m.ids, foreign: m.foreign, who: m.who, far: m.far, read: m.read, title: m.title, say: m.say, n }; keep(); if (m.stage === "full" && !lost) note();
     if (lost && m.stage === "full") status(T("Some passages could not be loaded. Check your connection.", "Neki se odlomci nisu mogli učitati. Provjerite vezu."));
     return true;
   };
   if (!(await add(count))) return;
-  if (m.stage === "full" && !lost) status([m.far ? T("Nothing here answers this directly. These passages come closest.", "Ništa ovdje ne odgovara izravno na to. Ovi su odlomci najbliži.") : "", m.foreign ? elsewhere(true) : ""].filter(Boolean).join(" "));
+  if (m.stage === "full" && !lost) status([whose(m), m.far ? T("Nothing here answers this directly. These passages come closest.", "Ništa ovdje ne odgovara izravno na to. Ovi su odlomci najbliži.") : "", m.foreign && !m.who?.other ? elsewhere(true) : ""].filter(Boolean).join(" "));
   if (HR && !m.foreign && n >= m.ids.length) $("#end").innerHTML = elsewhere();
   if (y !== null) { list.offsetHeight; await document.fonts?.ready; if (mine === id && shown === m.ids) scrollTo({ top: y, behavior: "instant" }); }      // measured in the real letters
   $("#more button").onclick = () => { touched = true; add(3).then(() => { if (HR && last && last.n >= last.ids.length) $("#end").innerHTML = elsewhere(); }); };
@@ -168,7 +175,7 @@ resume($("#resume"));
 // a day without a saying of its own keeps the one before it
 json(DATA + "days.json").then(({ days, feasts, book }) => {
   const d = new Date(), on = (n) => { const t = new Date(d); t.setDate(t.getDate() - n); return days[`${t.getMonth() + 1}-${t.getDate()}`]; }, x = Array.from({ length: 60 }, (_, n) => on(n)).find(Boolean), box = $("#today"); if (!x) return;
-  $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b><span class="cred">${T("in", "u knjizi")} <a href="${BASE}library/${book[0]}/">${esc(book[1])}</a></span>`;
+  $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b>${x[2] ? `<span class="remark">${esc(x[2])}</span>` : ""}<span class="cred">${T("in", "u knjizi")} <a href="${BASE}library/${book[0]}/">${esc(book[1])}</a></span>`;
   const y = d.getFullYear(), leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0), day = d.getMonth() === 1 && leap && d.getDate() > 23 ? d.getDate() - 1 : d.getDate(), feast = d.getMonth() === 1 && leap && d.getDate() === 24 ? null : feasts[`${d.getMonth() + 1}-${day}`];      // in a leap year St. Matthias is kept on the 25th
   if (feast) $(".feast", box).textContent = feast;
   $("h2", box).textContent = d.toLocaleDateString(HR ? "hr" : "en-GB", { weekday: "long", day: "numeric", month: "long" }).replace(/^./, (c) => c.toUpperCase()); box.hidden = false;

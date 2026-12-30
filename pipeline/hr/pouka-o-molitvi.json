@@ -1,7 +1,7 @@
 {
  "author": "Vinko Pulišić",
  "dates": "1853. – 1936.",
- "about": "Nadbiskup zadarski. Nekoliko rečenica i odlomaka o drugim narodima i o ratnim pobjedama izostavljeno je; mjesta izostavljenih rečenica označena su s […]. Izostavljene su i bilješke ispod teksta",
+ "about": "Nadbiskup zadarski. Bilješke ispod teksta nisu prenesene.",
  "translator": "",
  "written": "",
  "shelf": "sermons",
@@ -28,6 +28,38 @@
  "notes": "^1\\) Gen\\.",
  "fix": [
   [
+   "krstom počastile",
+   "krstom počastne"
+  ],
+  [
+   "ti si\\\\ pseto",
+   "ti si pseto"
+  ],
+  [
+   "psetom?“ r$",
+   "psetom?“"
+  ],
+  [
+   "\\(161 1- 1775\\)",
+   "(1611-1775)"
+  ],
+  [
+   "\\(\\+ 1706\\)",
+   "(† 1706)"
+  ],
+  [
+   "60 si\\.\\)",
+   "60 sl.)"
+  ],
+  [
+   "ožujka post\\. će",
+   "ožujka pošt. će"
+  ],
+  [
+   "(psetom|Kristove|svojih|tvojih|Turke|pobjediše|Italia|Suca|Oesterreichs\\.|Svizzeri|pitanjima)\"",
+   "\\1“"
+  ],
+  [
    "srpnja 153b",
    "srpnja 1535."
   ],
@@ -38,18 +70,6 @@
   [
    "\\boitara\\b",
    "oltara"
-  ],
-  [
-   "^Prelazeći od uma na srce, povijest.*$",
-   " […] "
-  ],
-  [
-   "^Ako su Rimljani god\\. 170.*$",
-   " […] "
-  ],
-  [
-   "^Junački sugradjani Vilhelma.*$",
-   " […] "
   ],
   [
    "vam m govoriti",
@@ -250,22 +270,6 @@
   [
    "\\btrjelovite",
    "strjelovite"
-  ],
-  [
-   "Mole Turci i pogani iz dalekih.*$",
-   " […] "
-  ],
-  [
-   "^Ovaj barbar imao je sto razloga.*?(?:svemira\\.|$)",
-   " […] "
-  ],
-  [
-   "Kad godine 1456 sv\\. Ivan.*?str\\. 22\\)\\. ?",
-   " […] "
-  ],
-  [
-   "(?<=što je Gospodin upravio) na tvrdokorne Židove ?[;:]",
-   " […]:"
   ],
   [
    " x \\) ",
@@ -546,7 +550,6 @@
  ],
  "start": "^•••\\|Pouka o molitvi",
  "nth": 0,
- "stop": "^•END•$",
  "heads": [
   [
    1,
@@ -564,8 +567,12 @@
  "titled": false,
  "sub": [
   [
+   "^VINKO, Nadbiskup\\.$",
+   "Zadar, 2 veljače 1919. ⏎ Vinko, Nadbiskup."
+  ],
+  [
    "^LJUBLJENIM VJERNICIM SVOJE NADBISKUPIJE$",
-   "•••|Pouka o molitvi"
+   "•••|Pouka o molitvi\n\nVinko D.r Pulišić, po milosti Božjoj i sv. Apostolske Stolice nadbiskup zadarski, prvostolnik Dalmacije, ljubljenim vjernicim svoje nadbiskupije pozdrav i mir od Gospodina."
   ],
   [
    "^POZDRAV I MIR OD GOSPODINA\\.$",
@@ -573,7 +580,7 @@
   ],
   [
    "^Zadar , 2 veljače 1919\\.$",
-   "•END•"
+   ""
   ],
   [
    "_",
@@ -624,5 +631,23 @@
    "„"
   ]
  ],
- "names": []
+ "names": [],
+ "text": [
+  [
+   "vjera ičim ova",
+   "vjernicim ova"
+  ],
+  [
+   "Iza kako bude pročitana i rastu",
+   "\n\nIza kako bude pročitana i rastu"
+  ],
+  [
+   "diecezan-kig[^\n]*",
+   "diecezanskog Lista."
+  ],
+  [
+   "psetom \\?“ ?r$",
+   "psetom ?“"
+  ]
+ ]
 }

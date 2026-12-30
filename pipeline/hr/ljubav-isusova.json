@@ -13,10 +13,442 @@
  "twin": "",
  "evidence": "Kako da uzljubimo ISUSA KRISTA. Napisao Sv. Alfonso M. de Liguori, biskup i naučitelj sv. crkve. Pohrvatio „Zbor duhovne mladeži u Senju“. Drugo ispravljeno izdanje. RIJEKA, 1912. Tiskarski umjetnički zavod „Miriam“. — Nihil obstat: Flumine, 20 decembris 1912., P. Bernardinus, censor. Imprimatur: Segniae, 20 januarii 1913., Rochus, Episcopus.",
  "rights": "Sv. Alfonso † 1787. Prijevod je zajedničko djelo Zbora duhovne mladeži u Senju, objavljeno 1912. bez imena prevoditelja; rok za bezimeno djelo teče od objave.",
- "start": "^•Poglavje",
- "stop": "^MOLITVE$",
+ "start": "^•Mili čitatelju",
+ "stop": "^gdje je što\\?",
  "notes": "^@@",
  "text": [
+  [
+   "^T\\n\\nt$[\\s\\S]*?^Mili čitatelju! \\* \\. ‘$",
+   "¤Mili čitatelju!"
+  ],
+  [
+   "^4\\. I a đavolska pokvarenost donijela je na$[\\s\\S]*?^ngi njegovu providnost\\. Ovi vele, da je Bog$",
+   "4. I a đavolska pokvarenost donijela je na svijet tolike zle knjige, koje šire luda načela tako zvanih materijalista, indiferentista, deista, naturalista. Jedni niječu bivstvo božje, drugi njegovu providnost. Ovi vele, da je Bog"
+  ],
+  [
+   "^Prijegleđ vrlina,$[\\s\\S]*?^prima rade od svake druge pobožnosti\\. Ako$",
+   "¤¤Prijegled vrlina, o kojima govorasmo u ovoj knjizi i po kojima mora živiti, tko ljubi Isusa Krista\n\n¤¤¤I.\n\nUstrpljivo moramo podnijeti sve nevolje ovoga života, bolest, nemoć, tugu, siromaštvo, gubitak dobara, smrt roditelja, prezir, progonstvo i sve protivštine. Nevolje ovoga života dokazuju nam, da nas Bog ljubi i da nas želi spasiti; trapljenje, što nam ga Bog šalje, mnogo mu je milije, nego trapljenje, što ga po svojoj volji odaberemo.\n\n¤¤¤II.\n\nNastojmo se u bolestima posve predati božjoj volji; jer takvo raspoloženje duha Bog\nprima rade od svake druge pobožnosti. Ako"
+  ],
+  [
+   "^su, vise puta zazovimo u pomoć sveto ime$[\\s\\S]*?^tko ne moli, nadvlada ga svaka napast\\.$",
+   "sli, više puta zazovimo u pomoć sveto ime Isusa i Marije. Tko moli, slavno pobjeđuje; tko ne moli, nadvlada ga svaka napast."
+  ],
+  [
+   "^Što se tiče poniznosti, ne ponosimo se bo\\-$[\\s\\S]*?^eascu i slavom\\. Uvijek imajmo pred očima$",
+   "Što se tiče poniznosti, ne ponosimo se bogatstvom, čašću, visokim rodom, duševnim darovima, ni ostalim naravskim dobrima, a jošte manje duševnima; jer svi ti darovi dolaze od Boga. S toga treba da se smatramo najvećim griješnicima, i da dobre volje primamo svaki prezir; a ne raditi kao oni, koji vele, da su najsposobniji, pa hoće da se s njima najljepše postupa. Ponizno primajmo svaki ukor, ne izgovarajmo se, pa ni onda, kad smo pravedni. Tim ćemo se posvetiti i izbjeći ćemo svakoj smutnji.\n\n¤¤¤XVII.\n\nČuvajmo se, da ne bi težili za svjetskom čašću i slavom. Uvijek imajmo pred očima"
+  ],
+  [
+   "^Bosta ti je pogledati raspetoga Isusa Kri\\-$[\\s\\S]*?^sadno' Št° SC \"e Č'n' Za Boga’ b°stanc cio\\-$",
+   "Dosta ti je pogledati raspetoga Isusa Krista, da se oduševiš za podnašanje svake nevolje.\n\nLako podnaša svaku nevolju, tko upire oči u Isusa, raspetoga na križu.\n\nSve, što se ne čini za Boga, postane dosadno."
+  ],
+  [
+   "^III\\.$",
+   "¤¤¤III"
+  ],
+  [
+   "^IV\\.$",
+   "¤¤¤IV"
+  ],
+  [
+   "^I$",
+   "¤¤¤I"
+  ],
+  [
+   "^V\\.$",
+   "¤¤¤V"
+  ],
+  [
+   "^VI\\.$",
+   "¤¤¤VI"
+  ],
+  [
+   "^VII\\.$",
+   "¤¤¤VII"
+  ],
+  [
+   "^VIII\\.$",
+   "¤¤¤VIII"
+  ],
+  [
+   "^IX\\.$",
+   "¤¤¤IX"
+  ],
+  [
+   "^X\\.$",
+   "¤¤¤X"
+  ],
+  [
+   "^XI\\.$",
+   "¤¤¤XI"
+  ],
+  [
+   "^XII\\.$",
+   "¤¤¤XII"
+  ],
+  [
+   "^XIII\\.$",
+   "¤¤¤XIII"
+  ],
+  [
+   "^XIV\\.$",
+   "¤¤¤XIV"
+  ],
+  [
+   "^XV\\.$",
+   "¤¤¤XV"
+  ],
+  [
+   "^XVI\\.$",
+   "¤¤¤XVI"
+  ],
+  [
+   "^XVIII\\.$",
+   "¤¤¤XVIII"
+  ],
+  [
+   "^XIX\\.$",
+   "¤¤¤XIX"
+  ],
+  [
+   "^XX\\.$",
+   "¤¤¤XX"
+  ],
+  [
+   "^XXI\\.$",
+   "¤¤¤XXI"
+  ],
+  [
+   "^XXII\\.$",
+   "¤¤¤XXII"
+  ],
+  [
+   "^XXIII\\.$",
+   "¤¤¤XXIII"
+  ],
+  [
+   "^XXIV\\.$",
+   "¤¤¤XXIV"
+  ],
+  [
+   "^POGLAVJE VIII\\.$[\\s\\S]*?^4\\. pričest, 5\\. molitva\\.$",
+   "¤Poglavje VIII. Kršćanska ljubav nije preuzetna. Tko ljubi Isusa Krista, izbjegava duševnu mlakost, a traži savršenstvo. Sredstva, koja vode do savršenstva, jesu: 1. želja, 2. odluka, 3. razmišljanje, 4. pričest, 5. molitva"
+  ],
+  [
+   "^uzaludnim plačem, već molimo za dušu po\\-$[\\s\\S]*?^kojnika i žrtvujmo Isusu Kristu tugu, koja$",
+   "uzaludnim plačem, već molimo za dušu pokojnika i žrtvujmo Isusu Kristu tugu, koja"
+  ],
+  [
+   "^\\- 243 \\-$[\\s\\S]*?^— 245 —$",
+   "ti Gospodar nada mnom i nad svim stvorovima. Prikazujem ti je, ne bi li izbrisala sve moje grijehe, i u znak blagodarnosti za sva dobra, kojima si me nadario. — Mili Bože, prikazujem ti ovu uzvišenu žrtvu, da izmolim od tvoje neizmjerne dobrote za sebe, za svoje roditelje i rođake, za dobročinitelje, za prijatelje i neprijatelje dragocijenu milost spasenja, koju može dobiti griješnik samo po zaslugama Onoga, koji je sama Pravednost, i koji se je žrtvovao da trpi za grijehe moje i za grijehe onih, za koje sam dužan moliti.\n\nPrikazujući ti ovu slavnu žrtvu, preporučam ti, o dragi Bože, cijelu katoličku crkvu, našega svetoga Oca Papu, našega biskupa i sve duhovne pastire, naše poglavare, kršćanske vladare i sve narode, koji u tebe vjeruju.\n\nSpomeni se, Gospode, i tvojih preminulih vjernika i podaj im radi zasluga tvoga Sina, mjesto odmora, svjetlosti i mira.\n\nNe zaboravi o Bože, tvojih i mojih neprijatelja. Pomiluj sve vjernike, sve krivovjernike i sve griješnike. Blagoslovi one, koji me progone, a meni oprosti grijehe, kao što i ja njima opraštam sva zla i koja su mi nanijeli i koja mi namjeravaju nanijeti."
+  ],
+  [
+   "^MOLITVE\\nkod Svete Mise\\.$",
+   "¤Molitve kod Svete Mise"
+  ],
+  [
+   "^Molitva prije Svete Mise\\.$",
+   "¤¤Molitva prije Svete Mise"
+  ],
+  [
+   "^U početku mise\\.$",
+   "¤¤U početku mise"
+  ],
+  [
+   "^Gospode p o m i 1 u j\\.$",
+   "¤¤Gospode pomiluj"
+  ],
+  [
+   "^Slava u v i š n j i li Bog u\\.$",
+   "¤¤Slava u višnjih Bogu"
+  ],
+  [
+   "^Molitva\\.$",
+   "¤¤Molitva"
+  ],
+  [
+   "^E p i s t o 1 a\\.$",
+   "¤¤Epistola"
+  ],
+  [
+   "^Evanđelje\\.$",
+   "¤¤Evanđelje"
+  ],
+  [
+   "^Vjerujem u jedinoga Boga\\.$",
+   "¤¤Vjerujem u jedinoga Boga"
+  ],
+  [
+   "^Prikazanje\\.$",
+   "¤¤Prikazanje"
+  ],
+  [
+   "^Priglasje\\.$",
+   "¤¤Priglasje"
+  ],
+  [
+   "^Svet\\.$",
+   "¤¤Svet"
+  ],
+  [
+   "^Kanon\\.$",
+   "¤¤Kanon"
+  ],
+  [
+   "^Podizanje\\.$",
+   "¤¤Podizanje"
+  ],
+  [
+   "^Poslije podizanja\\.$",
+   "¤¤Poslije podizanja"
+  ],
+  [
+   "^Oče naš\\.$",
+   "¤¤Oče naš"
+  ],
+  [
+   "^Jaganjče božji\\.$",
+   "¤¤Jaganjče božji"
+  ],
+  [
+   "^Pričest\\.$",
+   "¤¤Pričest"
+  ],
+  [
+   "^Zadnja molitva\\.$",
+   "¤¤Zadnja molitva"
+  ],
+  [
+   "^Blagoslov\\.$",
+   "¤¤Blagoslov"
+  ],
+  [
+   "^Zadnje evanđelje\\.$",
+   "¤¤Zadnje evanđelje"
+  ],
+  [
+   "^Molitva poslije svete mise\\.$",
+   "¤¤Molitva poslije svete mise"
+  ],
+  [
+   "^I\\. Napast i\\.$",
+   "¤¤I. Napasti"
+  ],
+  [
+   "^II\\. Duševna t u g a\\.$",
+   "¤¤II. Duševna tuga"
+  ],
+  [
+   "^Ispovijedam se Bogu svemogu\\-$[\\s\\S]*?^ćemu\\.$",
+   "¤¤Ispovijedam se Bogu svemogućemu"
+  ],
+  [
+   "^MOLITVE\\n\\nprije i poslije ispovijedi\\.$",
+   "¤Molitve prije i poslije ispovijedi"
+  ],
+  [
+   "^Prije ispovijedi\\.$",
+   "¤¤Prije ispovijedi"
+  ],
+  [
+   "^Ispovijed\\.$",
+   "¤¤Ispovijed"
+  ],
+  [
+   "^Poslije ispovijedi\\.$",
+   "¤¤Poslije ispovijedi"
+  ],
+  [
+   "^MOLITVE\\n\\n$[\\s\\S]*?^prije i poslije svete pričesti\\.$",
+   "¤Molitve prije i poslije svete pričesti"
+  ],
+  [
+   "^Prije pričesti\\.$",
+   "¤¤Prije pričesti"
+  ],
+  [
+   "^Cin vjere, ufanja i ljubavi\\.$",
+   "¤¤Čin vjere, ufanja i ljubavi"
+  ],
+  [
+   "^Poslije pričesti\\.$",
+   "¤¤Poslije pričesti"
+  ],
+  [
+   "^Križni put\\.$",
+   "¤Križni put"
+  ],
+  [
+   "^Molitva pred velikim žrtvenikom\\.$",
+   "¤¤Molitva pred velikim žrtvenikom"
+  ],
+  [
+   "^I\\. Stajalište\\.$",
+   "¤¤I. Stajalište"
+  ],
+  [
+   "^II\\. Stajalište\\.$",
+   "¤¤II. Stajalište"
+  ],
+  [
+   "^III\\. Stajalište\\.$",
+   "¤¤III. Stajalište"
+  ],
+  [
+   "^IV\\. Stajalište\\.$",
+   "¤¤IV. Stajalište"
+  ],
+  [
+   "^V\\. Stajalište\\.$",
+   "¤¤V. Stajalište"
+  ],
+  [
+   "^VI\\. Stajalište\\.$",
+   "¤¤VI. Stajalište"
+  ],
+  [
+   "^VII\\. Stajalište\\.$",
+   "¤¤VII. Stajalište"
+  ],
+  [
+   "^VIII\\. Stajalište\\.$",
+   "¤¤VIII. Stajalište"
+  ],
+  [
+   "^IX\\. Stajalište\\. r$",
+   "¤¤IX. Stajalište"
+  ],
+  [
+   "^X\\. Stajalište\\.$",
+   "¤¤X. Stajalište"
+  ],
+  [
+   "^XI\\. Stajalište\\.$",
+   "¤¤XI. Stajalište"
+  ],
+  [
+   "^XII\\. Stajalište\\.$",
+   "¤¤XII. Stajalište"
+  ],
+  [
+   "^XIII\\. Stajalište\\.$",
+   "¤¤XIII. Stajalište"
+  ],
+  [
+   "^XIV\\. Stajalište\\.$",
+   "¤¤XIV. Stajalište"
+  ],
+  [
+   "^Pjevači: Stase plačuć tužna mati$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Stase plačuć tužna mati ⏎ Polag križa, kada pati ⏎ Sin na križu viseći.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava ocu!$",
+   "Oče naš! Zdravo Marijo! Slava ocu!"
+  ],
+  [
+   "^Pjevači: Koje dušu tugujuću,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Koje dušu tugujuću, ⏎ 1 pregorko uzdišuću, ⏎ Mač je britki prošao.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava ocu!\\nSvećenik: Srniluj nam se, Gospodine!$",
+   "Oče naš! Zdravo Marijo! Slava ocu!\nSvećenik: Srniluj nam se, Gospodine!"
+  ],
+  [
+   "^Pjevači: O koliko rastužena,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: O koliko rastužena, ⏎ Biše ona preblažena, ⏎ Mati sinka jedinog.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!"
+  ],
+  [
+   "^Pjevači: Koja tužeć i cvileći\\.$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Koja tužeć i cvileći. ⏎ Drhtala je sva videci, ⏎ Muke Sina časnoga.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\nSvećenik: Smiluj nam se, Gospodine!$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\nSvećenik: Smiluj nam se, Gospodine!"
+  ],
+  [
+   "^Pjevači: Koji čovjek može biti,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Koji čovjek može biti, ⏎ Da ne plače i ne vidi, ⏎ Nju u takvoj žalosti.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\n\\nSvećenik: Smiluj nam se\\. Gospodine!$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\n\nSvećenik: Smiluj nam se. Gospodine!"
+  ],
+  [
+   "^Pjevači: Tko je da se ne rascvili,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Tko je da se ne rascvili, ⏎ Misleć, kako gorko cvili, ⏎ Majka s Sinom tugujuć.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\nSvećenik: Smiluj nam se, Gospodine!\\nPuk: Smiluj nam se!\\n\\nPjevači: Radi grijeha svoga puka,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\nSvećenik: Smiluj nam se, Gospodine!\nPuk: Smiluj nam se!\n\nPjevači: Radi grijeha svoga puka,"
+  ],
+  [
+   "^Pjevači: Radi grijeha svoga puka,$[\\s\\S]*?^Nek nam\\- budu u srcu\\.$",
+   "Pjevači: Radi grijeha svoga puka, ⏎ Vidila si ga u mukah, ⏎ Oštrim bičem podložna.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\nSvećenik: Smiluj nam se, Gospodine!\\nPuk: Smiluj nam se!\\n\\nPjevači: Vidi Sinka poljubljena,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\nSvećenik: Smiluj nam se, Gospodine!\nPuk: Smiluj nam se!\n\nPjevači: Vidi Sinka poljubljena,"
+  ],
+  [
+   "^Pjevači: Vidi Sinka poljubljena,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Vidi Sinka poljubljena, ⏎ I od Oca ostavljena, ⏎ Kad umiruć uzdiše.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\n\\nSvećenik: Smiluj nam se, Gospodine!$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\n\nSvećenik: Smiluj nam se, Gospodine!"
+  ],
+  [
+   "^Pjevači: Majko vrutak slatkosti,$[\\s\\S]*?^Nek\\^nam\\^budu u srcu\\.$",
+   "Pjevači: Majko vrutak slatkosti, ⏎ Daj da gorkost od žalosti, ⏎ Ćuteć s tobom proplačem.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Pjevači: Čini da i srce moje,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Čini da i srce moje, ⏎ Gori ljubeć kano tvoje, ⏎ Da Isusu ugodim.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\nSvećenik: Smiluj nam se, Gospodine!\\nPuk: Smiluj nam se!\\n\\nPjevači: Sveta majko Sina tvoga,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\nSvećenik: Smiluj nam se, Gospodine!\nPuk: Smiluj nam se!\n\nPjevači: Sveta majko Sina tvoga,"
+  ],
+  [
+   "^Pjevači: Sveta majko Sina tvoga,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Sveta majko Sina tvoga, ⏎ Rane za me propetoga, ⏎ U srce mi pritisni.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\n\\n$[\\s\\S]*?^\\- 280$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\n\n\n- 280"
+  ],
+  [
+   "^Pjevači: Da mi srce rana ljutih,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Da mi srce rana ljutih, ⏎ Muku Sinka tvog oćuti, ⏎ Razdijeli ju ti sa mnom.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\nSvećenik: Smiluj nam se, Gospodine!\\nPuk: Smiluj nam se!\\n\\nPjevači: Čini da ja bez prestanka,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\nSvećenik: Smiluj nam se, Gospodine!\nPuk: Smiluj nam se!\n\nPjevači: Čini da ja bez prestanka,"
+  ],
+  [
+   "^Pjevači: Čini da ja bez prestanka,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Čini da ja bez prestanka, ⏎ Do skrajnjega moga danka, ⏎ S tobom plačuć tugujem.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\n\\nSvećenik: Smiluj nam se, Gospodine!\\n\\nPuk: Smiluj nam se!\\n\\n$[\\s\\S]*?^Pjevači: Polag križa s tobom stati,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\n\nSvećenik: Smiluj nam se, Gospodine!\n\nPuk: Smiluj nam se!\n\n\nPjevači: Polag križa s tobom stati,"
+  ],
+  [
+   "^Pjevači: Polag križa s tobom stati,$[\\s\\S]*?^Nek nam budu u srcu\\.$",
+   "Pjevači: Polag križa s tobom stati, ⏎ I u društvu tugovati, ⏎ S tobom majko ja želim.\n\nPuk: Od bolesti majko sveta, ⏎ Rane Sinka tvog propeta, ⏎ Nek nam budu u srcu."
+  ],
+  [
+   "^Oče naš! Zdravo Marijo! Slava Ocu!\\n\\nSvećenik: Smiluj nam se, Gospodine!\\n\\nPuk: Smiluj nam se!\\n\\nPjevači: 15\\. O ti dijevo sviju djeva,$",
+   "Oče naš! Zdravo Marijo! Slava Ocu!\n\nSvećenik: Smiluj nam se, Gospodine!\n\nPuk: Smiluj nam se!\n\nPjevači: 15. O ti dijevo sviju djeva,"
+  ],
+  [
+   "^Pjevači: 15\\. O ti dijevo sviju djeva,$[\\s\\S]*?^Slava raja vječnoga\\.$",
+   "Pjevači: 15. O ti dijevo sviju djeva, ⏎ Pogledaj me milostiva, ⏎ Čini da s tobom cvilim.\n\n16. Da u srcu vazda nosim, ⏎ Križ i muku Sinka prosim, ⏎ Da nje budem dionik.\n\n17. Čašu gorke muke piti, ⏎ I ranjenu meni biti, ⏎ Daj za ljubav njegovu.\n\n18. Kad se svijet uplameni, ⏎ Ti na pomoć budi meni, ⏎ Na dan suda strašnoga.\n\n19. Čin da me križ obrani, ⏎ Sinka tvoga smrt sahrani, ⏎ Milost tvoja pomože.\n\n20. Kad od smrti tijelo pade, ⏎ Čini da se duši dade, ⏎ Slava raja vječnoga."
+  ],
   [
    "^[•■♦ ]+",
    ""
@@ -30,46 +462,6 @@
    "\n•Poglavje. \n"
   ],
   [
-   "^Prijegle. vrlina,\\n+o Itaj.*\\n+mora žiu.*$",
-   "\n••Pregled vrlina, o kojima govorasmo u ovoj knjizi\n"
-  ],
-  [
-   "^SakTh’(?:.*\\n)+?.*Protivstine\\.",
-   "[…]"
-  ],
-  [
-   "^\\\"T’ da \\\"aS.*$",
-   "da nas Bog ljubi i da nas želi"
-  ],
-  [
-   "^5 z\\? m,ih.*\\n+30\\] volji",
-   "[…] volji"
-  ],
-  [
-   "^žio\\?avoHB.*\\n+n \\. 0 JI; Jer",
-   "[…] jer"
-  ],
-  [
-   "^knSan‘ Ma.*$",
-   "Isusa i Marije. Tko moli, slavno pobjeđuje;"
-  ],
-  [
-   "^hzfoTR0(?:.*\\n)+?najvećim",
-   "[…] najvećim"
-  ],
-  [
-   "griješnicima, i da dobre volje p™\\n+vTV.*$",
-   "griješnicima, […]"
-  ],
-  [
-   "^manaj,\\].*\\n+ki ukor",
-   "[…]ki ukor"
-  ],
-  [
-   "^čašćn Tdn.*\\n+eascu",
-   "[…]"
-  ],
-  [
    "^nismo msta",
    "nismo ništa"
   ],
@@ -78,104 +470,72 @@
    "očima. Još"
   ],
   [
-   "^voljeda SC.*$",
-   "volje da se oduševiš za podnašanje svake ne-"
-  ],
-  [
-   "^sadno' Št°.*$",
-   "[…]"
-  ],
-  [
    "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\ radi\\ lju\\-\\n+bavi,\\ što\\ ju\\ je\\ za\\ nas\\ zasvjedočio\\ u\\ svojoj\\n+muci\\.\\n",
-   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je za nas zasvjedočio u svojoj muci\n\n"
+   "•Poglavje I. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je za nas zasvjedočio u svojoj muci\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\ radi\\n+ljubavi,\\ što\\ ju\\ je\\ zasvjedočio\\ naređenjem\\n+Presvetoga\\ Oltarskoga\\ Otajstva\\.\\n",
-   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je zasvjedočio naređenjem Presvetoga Oltarskoga Otajstva\n\n"
+   "•Poglavje II. Koliko smo dužni ljubiti Isusa Krista radi ljubavi, što ju je zasvjedočio naređenjem Presvetoga Oltarskoga Otajstva\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Ljubav\\ božja\\ potvrđena\\ mnogim\\ dobročin\\-\\n+stvima\\ mora\\ da\\ u\\ nas\\ ulije\\ veliko\\ pouzdanje\\n+u\\ božju\\ dobrotu\\.\\n",
-   "•Poglavje. Ljubav božja potvrđena mnogim dobročinstvima mora da u nas ulije veliko pouzdanje u božju dobrotu\n\n"
+   "•Poglavje III. Ljubav božja potvrđena mnogim dobročinstvima mora da u nas ulije veliko pouzdanje u božju dobrotu\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Koliko\\ smo\\ dužni\\ ljubiti\\ Isusa\\ Krista\\.\\n",
-   "•Poglavje. Koliko smo dužni ljubiti Isusa Krista\n\n"
+   "•Poglavje IV. Koliko smo dužni ljubiti Isusa Krista\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ je\\ ljubav\\ ustrpljiva\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ ljubi\\ i\\ trpljenje\\.\\n",
-   "•Poglavje. Kršćanska je ljubav ustrpljiva. Tko ljubi Isusa Krista, ljubi i trpljenje\n\n"
+   "•Poglavje V. Kršćanska je ljubav ustrpljiva. Tko ljubi Isusa Krista, ljubi i trpljenje\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ je\\ ljubav\\ dobrotvorna\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ prema\\ svakome\\ je\\ ljubezan\\.\\n",
-   "•Poglavje. Kršćanska je ljubav dobrotvorna. Tko ljubi Isusa Krista, prema svakome je ljubezan\n\n"
+   "•Poglavje VI. Kršćanska je ljubav dobrotvorna. Tko ljubi Isusa Krista, prema svakome je ljubezan\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ zavidna\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ ne\\ zaviđa\\ sreći\\ velikaša,\\ nego\\ sre\\-\\n+ći\\ onih,\\ koji\\ ljube\\ Isusa\\ Krista,\\n",
-   "•Poglavje. Kršćanska ljubav nije zavidna. Tko ljubi Isusa Krista, ne zaviđa sreći velikaša, nego sreći onih, koji ljube Isusa Krista\n\n"
-  ],
-  [
-   "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ preuzetna\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ izbjegava\\ duševnu\\ mlakost,\\ a\\ traži\\n+savršenstvo\\.\\ Sredstva,\\ koja\\ vode\\ do\\ savršen\\-\\n+stva,\\ jesu:\\ 1\\.\\ želja,\\ 2\\.\\ odluka,\\ 3,\\ razmišljanje,\\n+4\\.\\ pričest,\\ 5\\.\\ molitva\\.\\n",
-   "•Poglavje. Kršćanska ljubav nije preuzetna. Tko ljubi Isusa Krista, izbjegava duševnu mlakost, a traži savršenstvo. Sredstva, koja vode do savršenstva, jesu: 1. želja, 2. odluka, 3. razmišljanje, 4. pričest, 5. molitva\n\n"
+   "•Poglavje VII. Kršćanska ljubav nije zavidna. Tko ljubi Isusa Krista, ne zaviđa sreći velikaša, nego sreći onih, koji ljube Isusa Krista\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ ohola\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ ne\\ ponosi\\ se\\ svojini\\ dobrim\\ svojstvi\\-\\n+ma,\\ nego\\ se\\ ponizuje\\ i\\ milo\\ mu\\ je\\ biti\\ poni\\-\\n+žen\\.\\n",
-   "•Poglavje. Kršćanska ljubav nije ohola. Tko ljubi Isusa Krista, ne ponosi se svojim dobrim svojstvima, nego se ponizuje i milo mu je biti ponižen\n\n"
+   "•Poglavje IX. Kršćanska ljubav nije ohola. Tko ljubi Isusa Krista, ne ponosi se svojim dobrim svojstvima, nego se ponizuje i milo mu je biti ponižen\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ slavična\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ želi\\ samo\\ ono,\\ što\\ želi\\ Isus\\n+Krist\\.\\n",
-   "•Poglavje. Kršćanska ljubav nije slavična. Tko ljubi Isusa Krista, želi samo ono, što želi Isus Krist\n\n"
+   "•Poglavje X. Kršćanska ljubav nije slavična. Tko ljubi Isusa Krista, želi samo ono, što želi Isus Krist\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ nije\\ sebična\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ odt\\^ja\\ od\\ sebe\\ naklonost\\ k\\ zemalj\\-\\n+skim\\ stvarima\\.\\n",
-   "•Poglavje. Kršćanska ljubav nije sebična. Tko ljubi Isusa Krista, odbija od sebe naklonost k zemaljskim stvarima\n\n"
+   "•Poglavje XI. Kršćanska ljubav nije sebična. Tko ljubi Isusa Krista, odbija od sebe naklonost k zemaljskim stvarima\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ ne\\ poznaje\\ srčbe\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ nikad\\ se\\ ne\\ srdi\\ na\\ svoga\\ bliž\\-\\n+njega\\.\\n",
-   "•Poglavje. Kršćanska ljubav ne poznaje srčbe. Tko ljubi Isusa Krista, nikad se ne srdi na svoga bližnjega\n\n"
+   "•Poglavje XII. Kršćanska ljubav ne poznaje srčbe. Tko ljubi Isusa Krista, nikad se ne srdi na svoga bližnjega\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ ne\\ misli\\ zlo\\ i\\ ne\\ raduje\\ se\\n+opačini;\\ nego\\ se\\ veseli\\ istini\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ želi\\ ono,\\ što\\ želi\\ Isus\\ Krist\\.\\n",
-   "•Poglavje. Kršćanska ljubav ne misli zlo i ne raduje se opačini; nego se veseli istini. Tko ljubi Isusa Krista, želi ono, što želi Isus Krist\n\n"
+   "•Poglavje XIII. Kršćanska ljubav ne misli zlo i ne raduje se opačini; nego se veseli istini. Tko ljubi Isusa Krista, želi ono, što želi Isus Krist\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ podnosi\\.\\ Tko\\ ljubi\\ Isu\\-\\n+sa\\ Krista,\\ sve\\ trpi\\ za\\ Isusa\\ Krista,\\ osobito\\n+bolesti,\\ siromaštvo\\ i\\ prezir\\.\\n",
-   "•Poglavje. Kršćanska ljubav sve podnosi. Tko ljubi Isusa Krista, sve trpi za Isusa Krista, osobito bolesti, siromaštvo i prezir\n\n"
+   "•Poglavje XIV. Kršćanska ljubav sve podnosi. Tko ljubi Isusa Krista, sve trpi za Isusa Krista, osobito bolesti, siromaštvo i prezir\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ vjeruje\\.\\ Tko\\ ljubi\\ Isusa\\n+Krista,\\ vjeruje\\ u\\ sve\\ njegove\\ riječi\\.\\n",
-   "•Poglavje. Kršćanska ljubav sve vjeruje. Tko ljubi Isusa Krista, vjeruje u sve njegove riječi\n\n"
+   "•Poglavje XV. Kršćanska ljubav sve vjeruje. Tko ljubi Isusa Krista, vjeruje u sve njegove riječi\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ svemu\\ se\\ nada\\.\\ Tko\\ ljubi\\n+Isusa\\ Krista,\\ svu\\ nadu\\ u\\ njega\\ polaže\\.\\n",
-   "•Poglavje. Kršćanska ljubav svemu se nada. Tko ljubi Isusa Krista, svu nadu u njega polaže\n\n"
+   "•Poglavje XVI. Kršćanska ljubav svemu se nada. Tko ljubi Isusa Krista, svu nadu u njega polaže\n\n"
   ],
   [
    "^•Poglavje\\.\\ \\n+Kršćanska\\ ljubav\\ sve\\ podnosi\\.\\ Tko\\ vruće\\ lju\\-\\n+bi\\ Isusa\\ Krista,\\ ne\\ prestaje\\ ga\\ ljubiti\\ ni\\ u\\ na\\-\\n+pasti\\ ni\\ u\\ duševnoj\\ tuzi\\.\\n",
-   "•Poglavje. Kršćanska ljubav sve podnosi. Tko vruće ljubi Isusa Krista, ne prestaje ga ljubiti ni u napasti ni u duševnoj tuzi\n\n"
+   "•Poglavje XVII. Kršćanska ljubav sve podnosi. Tko vruće ljubi Isusa Krista, ne prestaje ga ljubiti ni u napasti ni u duševnoj tuzi\n\n"
   ],
   [
-   "^tako\\ zvanih\\ rnaterijalista,\\ inđiferentista,\\ doi\\-$",
-   "[…]"
-  ],
-  [
-   "^htebe'\\^\\ n\\ \\*\\ r°đ,are’\\ Z,a\\ dobročinitelje,\\ za\\ pri\\-$",
-   "[…]"
-  ],
-  [
-   "^čamnbaZnnĆi\\ •'\\ R°V\"\\ slavnu\\ žrtvu,\\ preporu\\-$",
-   "[…]"
-  ],
-  [
-   "^IX\\.\\ Stajalište\\.\\ r$",
-   "[…]"
-  ],
-  [
-   "^Krist\\ •\\ •\\ •\\ •\\ •\\ :$",
-   "[…]"
-  ],
-  [
-   "\\[…\\](?:\\s*\\n+\\s*\\[…\\])+",
-   "[…]"
+   "¤",
+   "•"
   ]
  ],
  "heads": [
@@ -192,12 +552,7 @@
    "^•••"
   ]
  ],
- "number": [
-  [
-   1,
-   "Poglavje {r}"
-  ]
- ],
+ "number": [],
  "fix": [
   [
    "(?<=\\w)[-—]+(?=[.,;:!?])",
@@ -702,6 +1057,166 @@
   [
    "prijatna ili ne: prijatna",
    "prijatna ili ne prijatna"
+  ],
+  [
+   "srcemsvojim",
+   "srcem svojim"
+  ],
+  [
+   "erkovnjaci",
+   "crkvenjaci"
+  ],
+  [
+   "knjedinjicom",
+   "kneginjicom"
+  ],
+  [
+   ",te se sa",
+   ", te se sa"
+  ],
+  [
+   "dijelil svete",
+   "dijelili svete"
+  ],
+  [
+   "povraćcno",
+   "povraćeno"
+  ],
+  [
+   "Pi\\}O IX",
+   "Pijo IX"
+  ],
+  [
+   "dragocijene",
+   "dragocijene"
+  ],
+  [
+   "đragocijene",
+   "dragocijene"
+  ],
+  [
+   "blagođarimo",
+   "blagodarimo"
+  ],
+  [
+   "Ocem apom",
+   "Ocem Papom"
+  ],
+  [
+   "do askom",
+   "dolaskom"
+  ],
+  [
+   "oozji",
+   "božji"
+  ],
+  [
+   "pormluj",
+   "pomiluj"
+  ],
+  [
+   "davolsko",
+   "đavolsko"
+  ],
+  [
+   "sabian",
+   "sabran"
+  ],
+  [
+   "giijehe",
+   "grijehe"
+  ],
+  [
+   "zamizim",
+   "zamrzim"
+  ],
+  [
+   "piežalosna",
+   "prežalosna"
+  ],
+  [
+   "od l>oga",
+   "od Boga"
+  ],
+  [
+   "lazlaze",
+   "razlaže"
+  ],
+  [
+   "lahhu",
+   "lahko"
+  ],
+  [
+   "ahđele",
+   "anđele"
+  ],
+  [
+   "porrioći",
+   "pomoći"
+  ],
+  [
+   "zpočeo",
+   "započeo"
+  ],
+  [
+   "sije\\- poću",
+   "sljepoću"
+  ],
+  [
+   "ođurnost",
+   "odurnost"
+  ],
+  [
+   "truđnim",
+   "trudnim"
+  ],
+  [
+   "neprijtelja",
+   "neprijatelja"
+  ],
+  [
+   "mlosrda",
+   "milosrđa"
+  ],
+  [
+   "ovo je prVa",
+   "ovo je prva"
+  ],
+  [
+   "Cujmo dakle",
+   "Čujmo dakle"
+  ],
+  [
+   "nadu ga u vrtu",
+   "nađu ga u vrtu"
+  ],
+  [
+   "slika bi\\. Dj\\.",
+   "slika bl. Dj."
+  ],
+  [
+   "gdje dode do",
+   "gdje dođe do"
+  ],
+  [
+   "Isuse Kri\\- Puk: Jer",
+   "Isuse Kriste, i blagoslivljamo tebe. Puk: Jer"
+  ],
+  [
+   "mojih, jei po",
+   "mojih, jer po"
+  ],
+  [
+   "našao\" pomoć",
+   "našao pomoć"
+  ],
+  [
+   "Pjomišljaj",
+   "Promišljaj"
+  ],
+  [
+   "kada dode ondi",
+   "kada dođe ondi"
   ]
  ],
  "names": [
@@ -750,5 +1265,6 @@
   "bašćom",
   "razmatrajmo"
  ],
- "titled": false
+ "titled": false,
+ "keep": "^(Puk|Svećenik|Pjevači):|^Oče naš!"
 }

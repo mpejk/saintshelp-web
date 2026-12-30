@@ -2,7 +2,7 @@
  "title": "Život Gospodina našega Isusa Krista kako ga četiri evangjelista opisuju",
  "author": "Georgije Heser",
  "dates": "1609. – poslije 1676.",
- "about": "Isusovac. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+ "about": "Isusovac. Život Isusov iz četiri evanđelja s tumačenjima svetih otaca, podijeljen na čitanja za svaki dan u godini.",
  "translator": "dr. Josip Stadler, koji je knjigu dijelom popravio i popunio",
  "edition": "Zagreb, Društvo sv. Jeronima, 1895. – 1897.",
  "written": "",
@@ -14,7 +14,7 @@
  "twin": "",
  "evidence": "ŽIVOT GOSPODINA NAŠEGA ISUSA KRISTA KAKO GA ČETIRI EVANGJELISTA OPISUJU OD GEORGIJA HESERA ISUSOVCA. Preveo iz latinskoga jezika, a dijelom popravio i popunio Dr. JOSIP STADLER METROPOLITA I NADBISKUP VRHBOSANSKI. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. Knjiga I. ZAGREB. TISAK DIONIČKE TISKARE. 1895. (Knjiga II. 1896., Knjiga III. 1897.)",
  "rights": "Georgije Heser (Georg Heser D. I.), rođen 1609., umro poslije 1676.; Josip Stadler † 1918.; tiskano 1895. – 1897.",
- "start": "^•• Dijel prvi",
+ "start": "^•• Majci Mariji",
  "stop": "^Svršetak",
  "cuts": [
   [
@@ -40,6 +40,58 @@
  "notes": "^(\\*+ ?\\)|†)",
  "run": "^\\W*Život Isusa( Krista)?\\W*\\d*\\W*\\d*\\W*$|^.{0,3}Život Isusa Krista",
  "text": [
+  [
+   "^ajet vasi,\\s*$",
+   "\n\n•• Majci Mariji, koja je blagu vijest o utjelovljenju primila\n\n"
+  ],
+  [
+   "^koja je blagu vijest o utjelovljenju primila\\.\\s*\\n(.*Biire.*\\n)?",
+   ""
+  ],
+  [
+   "^ajko Marijo, u čije",
+   "Majko Marijo, u čije"
+  ],
+  [
+   "njegova\\.\\s*\\n+Tvoj ?\\n+pravi prem nevjerni sin i sluga ?\\n+\\+ JOSIP, v\\. r\\. ?\\n+nadbiskup vrhbosanski\\.",
+   "njegova.\n\nTvoj pravi prem nevjerni sin i sluga ⏎ † Josip, v. r., ⏎ nadbiskup vrhbosanski.\n"
+  ],
+  [
+   "^PREDGOVOR\\. *$",
+   "\n\n•• Predgovor\n\n"
+  ],
+  [
+   "^tac nebeski posla",
+   "Otac nebeski posla"
+  ],
+  [
+   "presv, sakramentu",
+   "presv. sakramentu"
+  ],
+  [
+   "Gospodin Isusi svim",
+   "Gospodin Isus i svim"
+  ],
+  [
+   "slični postali, *$",
+   "slični postali."
+  ],
+  [
+   "omili, A da",
+   "omili. A da"
+  ],
+  [
+   "tvoja\\.veća",
+   "tvoja veća"
+  ],
+  [
+   "spaseš, *$",
+   "spaseš."
+  ],
+  [
+   "^U Sarajevu na Blagovijest dne 25\\. ožujka 1895\\.\\s*\\n+\\+ JOSIP, v\\. r\\. ?\\n+nadbiskup vrhbosanski\\.",
+   "U Sarajevu na Blagovijest dne 25. ožujka 1895. ⏎ † Josip, v. r., ⏎ nadbiskup vrhbosanski.\n"
+  ],
   [
    "^\\W*(?:Z?\\d*[\\dl%&]?\\W+)?\\d*[\\w%&]{0,3}\\W*(Priča|Pričai|Nauka)\\W*$",
    ""
@@ -1534,7 +1586,7 @@
   ],
   [
    "^Sest razmišljanja\\n+za ono šest sati, što preostaje svake godine a svak» četvrte godine\\n+sačinjavaju godinu prestupnu pa tada veljača ima dvadeset deveti dan,\\n+jer četiri puta Šest jest 24 sata, što iznosi jedan dan,$",
-   "\n\n•• Šest razmišljanja za ono šest sati, što preostaje svake godine\n\n"
+   "\n\n•• Šest razmišljanja za ono šest sati, što preostaje svake godine\n\na svake četvrte godine sačinjavaju godinu prestupnu, pa tada veljača ima dvadeset deveti dan, jer četiri puta šest jest 24 sata, što iznosi jedan dan.\n\n"
   ],
   [
    "^1\\. Za prvi sat\\.\\n+Četverostruki jao dovikuje Krist svijetu\\.$",
@@ -3404,36 +3456,60 @@
    "prigoda"
   ],
   [
-   "I sad dakako po evangjelju Krist govori:.*?zemaljskimi \\(Aug\\.\\)\\.",
-   "[…]"
+   "Krist govori: \\S{1,4} sam,",
+   "Krist govori: Ja sam,"
   ],
   [
-   "Priljubila se uz Židove do danas.*?dobili \\(Beda\\)\\.*",
-   "[…]"
+   "tmivami skroz",
+   "tminami skroz"
   ],
   [
-   "Baraba, koji je bunio svijet, pušten je.*?imati mira \\(Hier\\.\\)\\.",
-   "[…]"
+   "izra- ?Žavaju|izra Žavaju",
+   "izražavaju"
   ],
   [
-   "Do današnjega dana to prokletstvo leži.*?od njih \\(Hier\\.\\)\\.",
-   "[…]"
+   "reče: Iru njegova",
+   "reče: Krv njegova"
   ],
   [
-   "A timi tminami ističe se.*?smetnja izražavaju\\.",
-   "[…]"
+   "(?<=[a-z]) jednake opačite",
+   "jednake opačine"
   ],
   [
-   "(Dvor njihov da bude pust \\(ps\\. 68\\)), navlaš se kazuje.*?kupljenoj\\.",
-   "\\1. […]"
+   "jednake opačite pravom",
+   "jednake opačine pravom"
   ],
   [
-   "(Neka čude stan njihov pust \\(ps\\. 68\\)) rečeno je upravo o Židovih.*?kupljenoj\\.",
-   "\\1 […]"
+   "zbog jednake opačite",
+   "zbog jednake opačine"
   ],
   [
-   "\\(Rom\\. 10\\)\\. A kad se odbaci narod židovski,.*?poganski \\(Rem\\.\\)\\.",
-   "(Rom. 10). […]"
+   "na smrt, Ali zbog",
+   "na smrt. Ali zbog"
+  ],
+  [
+   "djecu našu\\. Do današ",
+   "djecu našu. Do današ"
+  ],
+  [
+   "postali, (?=A gle)",
+   "postali. "
+  ],
+  [
+   "=? ?Pilata strah savlada",
+   "Pilata strah savlada"
+  ],
+  [
+   "\\(Beda\\)\\.\\.",
+   "(Beda)."
+  ],
+  [
+   "\\(Theoph >\\)",
+   "(Theoph.)"
+  ],
+  [
+   "\\bangielom",
+   "angjelom"
   ]
  ],
  "names": [
@@ -3667,6 +3743,15 @@
   "odveđenja",
   "račka",
   "rasvjetljuj",
-  "odriče"
+  "odriče",
+  "Aug",
+  "Beda",
+  "Biskupsku",
+  "Hier",
+  "Hriz",
+  "Rem",
+  "Theoph",
+  "subaštinikom",
+  "uščitaju"
  ]
 }

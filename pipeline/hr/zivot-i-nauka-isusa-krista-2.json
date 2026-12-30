@@ -2,7 +2,7 @@
  "title": "Život i nauka Isusa Krista. II. svezak: Uskrsno doba",
  "author": "Matija Kulunčić",
  "dates": "1855. – 1945.",
- "about": "Isusovac, svećenik hrvatske pokrajine Družbe Isusove",
+ "about": "Isusovac, svećenik hrvatske pokrajine Družbe Isusove. U snimljenom primjerku nedostaje posljednja stranica zadnjega razmatranja (str. 458.), pa tekst završava usred rečenice",
  "translator": "",
  "edition": "Split, Hrvatska knjižara, 1927.",
  "written": "1927",
@@ -13,9 +13,13 @@
  "twin": "",
  "evidence": "ŽIVOT I NAUKA ISUSA KRISTA IZ ČETIRI SV. EVANĐELJA U RAZMATRANJIMA. NAPISAO MATIJA KULUNČIĆ D. I. II. Svezak USKRSNO DOBA (Od Sedamdesetnice do Presv. Trojstva). HRVATSKA KNJIŽARA - SPLIT 1927. Imprimatur: Split, 22. XI. 1926., Dr. Jakov Čuka, gen. vikar.",
  "rights": "Izvorno hrvatsko djelo, tiskano 1927.; o. Matija Kulunčić D. I. rođen je 15. 2. 1855. u Subotici, umro 24. 6. 1945. u Zagrebu (Jesuit Online Necrology, Boston College: „Kulunčić, Matthias”). Više od 70 godina od smrti.",
- "start": "^SEDAMDESETNICA\\.",
+ "start": "^PREDGOVOR BR 1$",
  "stop": "^GDJE JE ŠTO|^Razmatranje \\W*$",
  "text": [
+  [
+   "^Prva izvorna razmatranja u hrvatskom jeziku\\n(?:[^\\n]*\\n){199}mm$",
+   "\nPREDGOVOR BR 1\n\nPrva izvorna razmatranja u hrvatskom jeziku napisao je Fra Pijo Poljak, redovnik Reda Manje Braće, što rado priznajem i pravde radi ispravljam što sam u tom pogledu napisao u predgovoru prvoga sveska. Ova su moja razmatranja prama tomu prva u hrvatskom jeziku po metodi sv. Ignacija, osnovatelja Družbe Isusove. ⏎ PISAC.\n\nODOBRENJA I PREPORUKE\n\n»Vaše će djelo: »Život i nauka Isusa Krista« mnogo doprinijeti napredovanju u kršćanskom životu svukuda po našoj domovini.\n\nJa vam sa svoje strane obećajem, da ću vaše djelo najtoplije preporučiti svomu svećenstvu«.\n\nSt. Bar, 29. X. 1926. ⏎ † Nikola M. Dobrečić ⏎ Arcibiskup Barski, Primas Srpski.\n\nBr. 2284. Poznati hrvatski ascetični pisac O. Matija Kulunčić D. I. izdao je nedavno prvi svezak svojih razmatranja pod naslovom: »Život i nauka Isusa Krista iz četiri sv. Evandjelja u razmatranjima«. Do lipnja g. 1927. izaći će iz tiska i ostala tri sveska.\n\nTo su prva originalna razmatranja na hrvatskom jeziku. Obrađena su sa mnogo savjesnosti i truda, jezgrovito i solidno. Pisac je u njima prošao čitav život Isusov i rasporedio zgodno materijal na cijelu godinu. Kao dopuna nadodana su i razmatranja o Majci Božjoj, svecima, staleškim dužnostima duhovnih osoba, te nekim napose važnim istinama i otajstvima kršćanstva. Djelo je na taj način kao mali kompendij čitavog duhovnog života.\n\nA da je duhovna nauka i egzegeza Evanđelja razmatranjima crpana samo na prvim vrelima, za to dovoljno jamči već ime auktora.\n\nNema sumnje, da će ovo djelo puno pomoći i koristiti svećenstvu i kao priručnik za svagdanje razmatranje i kao bogata riznica za homiletičku pouku. Njime je ispunjena jedna praznina, koja se je već dugo osjećala u našoj duhovnoj književnosti.\n\nRadi toga naređuje se svima župskim uredima u Nadbiskupiji, da na račun crkvenih blagajna naruče za župske knjižnice čitavo ovo djelo. A i privatno treba da svaki svećenik nabavi sebi ova svake hvale vrijedna razmatranja. Ja ih svima najtoplije preporučujem.\n\nU Sarajevu, 8. studenoga 1926. ⏎ Ivan, nadbiskup.\n\n„Ovim ste djelom zadužili ne samo duhovništvo i svećenstvo, nego i cijeli naš narod, a mladež osobito. Dragi Bog nadoknadio vam za ovo dobročinstvo strostruko i na ovome i na drugom svijetu. Ja ću učiniti s moje strane svoju dužnost, to jest, narediti ću svim uredima župničkim i kapelanijalnim, da nabave knjigu za ured i da je plate iz prihoda fabricerije. Suviše nastojat ću, da djelo preporučim i dobrim kršćanima.”\n\nKotor, 2. XI. 1926. ⏎ † Frano Uccellini, ⏎ biskup.\n\n„U narednom službenom glasilu biskupije preporučit ću djelo svome kleru i puku.”\n\nBanja Luka, 28. X. 1926. ⏎ † Fr. Jozo, ⏎ biskup.\n\n„Ovo će djelo dobro doći nesamo svećenstvu nego i svjetovnjacima, jer će ih poučiti, kako treba da živu po načelima sv. evanđelja. Zato ću ga u diecezanskom Vjesniku rado preporučiti kleru i vjernicima.”\n\nU Senju, dne 1. XI. 1926. ⏎ Dr. I. Marušić, ⏎ biskup.\n\n„U dojdućem broju »Dijecezanskog Lista«, koji će izaći u decembru, uz recenziju, koja će samo pohvalna biti, toplo ću preporučiti svećenstvu, da nabavi vašu knjigu, koja će bez sumnje biti od velike duhovne koristi.”\n\nŠibenik, 1. XI. 1926. ⏎ Dr. Fr. Jerolim Mileta, ⏎ Biskup i Apost. Adm.\n\n„Neka vam bude najmilija zadovoljština za vaše plemenito nastojanje činjenica, da će doskoro vaše djelo doći gotovo u ruke svih naših svećenika, koji će iz njega crpiti neizmjerno blago za svoj vlastiti duhovni život, pa i za duhovni život vjernika, koji su im povjereni.\n\nOdmah sam napisao posebnu okružnicu, gdje svojim svećenicima preporučam nabavu vašeg djela. Želim vam od srca sav blagoslov Božji kod vašeg rada za promicanje duhovnog života među hrvatskim svećenstvom.”\n\nU Krku, 5. XI. 1926. ⏎ † Josip dr. Srebrnić, ⏎ biskup.\n\n„U djelu: »Život i nauka Isusa Krista« našao sam, što sam već dugo želio.”\n\n1. XI. 1926., Prizren. ⏎ Ivan Franjo Gnidovec C. M. ⏎ biskup skopljanski.\n\n„Primio sam prvi svezak vaših lijepih »Razmatranja«, kojim nastavljate vaš blagotvorni utjecaj na kršć. uzgoj svećenika i lajika onom asketskom dubinom, kojom se vaša riječ odlikuje te prodire do u dno srca. Ja sam posebnom okružnicom preporučio ovo važno vaše djelo svome svećenstvu.”\n\nHvar, 6. XI. 1926. ⏎ † Miho Pušić, ⏎ Biskup Hvarski - Brački - Viški.\n\n»Knjiga me je u velike razveselila, jer nam je bila više nego potrebna, pa mi je drago, da je naša »Hrvatska Knjižara« preuzela njezin tisak i omogućila njezino izdanje. Tako je pokazala, da služi svrsi, za koju je bila ustanovljena. Najtoplije ću knjigu preporučiti u diecezanskom listu a i knjižara sama je to već učinila. Uvjeren sam, prolistav knjigu, da će ju svećenstvo objeručke primiti i da će se ona useliti u dom ne samo svakog našeg svećenika nego i po drugim diecezama. Korist njenu i plod oćutit će u obilnoj mjeri, siguran sam, svaki, koji će se s njome poslužiti.\n\nŽelim da na vrijeme izadje drugi svezak te spremite i cijelo djelo, koje će među bogoslovnim našim knjigama zauzimati odlično mjesto.\n\nSplit, 21. novembra 1926. ⏎ † Dr. Kv. Kl. Bonefačić ⏎ biskup.\n"
+  ],
   [
    "PREDVJEŽBA\\*\\):",
    "PREDVJ.:"
@@ -134,6 +138,10 @@
   ]
  ],
  "heads": [
+  [
+   1,
+   "^PREDGOVOR BR 1$|^ODOBRENJA I PREPORUKE"
+  ],
   [
    1,
    "^\\W*[A-ZČĆŽŠĐ1 ]+ TJEDAN\\b[^a-zčćžšđ]*$|^(SEDAMDESETNICA|ŠEZDESETNICA|PEDESETNICA)\\.$|^DEVETNICA NA ČAST"
@@ -2745,6 +2753,8 @@
   "203. SUBOTA: ŠTO UČINI DUH SV. U BLAŽENOJ DJ. MARIJI?": "203. Subota: Što učini Duh Sv. u blaženoj Dj. Mariji?",
   "1. TOČKA: KAKOi JE BL. DJ. MARIJA VRŠILA EVANĐEOSKE SAVJETE?": "1. točka: Kako je Bl. Dj. Marija vršila evanđeoske savjete?",
   "2. TOČKA: KAKO SE JE BL. DJ. MARIJA BOGU MOLILA.": "2. točka: Kako se je Bl. Dj. Marija Bogu molila",
-  "3. TOČKA: REVNOST MAJKE BOŽJE.": "3. točka: Revnost Majke Božje"
+  "3. TOČKA: REVNOST MAJKE BOŽJE.": "3. točka: Revnost Majke Božje",
+  "PREDGOVOR BR 1": "Napomena pisca",
+  "ODOBRENJA I PREPORUKE": "Odobrenja i preporuke presvijetlog episkopata"
  }
 }

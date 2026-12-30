@@ -2,7 +2,7 @@
  "title": "Jeanne d’Arc, djevica orleanska",
  "author": "Mirko Marchetti",
  "dates": "",
- "about": "Hrvatski sveučilišni profesor u Zagrebu. Predavanje održano u Hrvatskom katoličkom kasinu 28. ožujka 1909., uoči proglašenja svete Ivane Arške blaženom. Izostavljen je završni dio o tadašnjim političkim strankama",
+ "about": "Hrvatski sveučilišni profesor u Zagrebu. Predavanje održano u Hrvatskom katoličkom kasinu 28. ožujka 1909., uoči proglašenja svete Ivane Arške blaženom.",
  "translator": "",
  "edition": "Zagreb, Tiskara Hrvatskog katoličkog tiskovnog društva, 1909.",
  "written": "1909.",
@@ -62,10 +62,54 @@
   [
    "(?<=\\w) [—–](\\n+)(?=\\S)",
    "\\1— "
+  ],
+  [
+   "Jest\\.\\s+natražnjaci",
+   "Jest, natražnjaci"
+  ],
+  [
+   "Jest\\.\\s+jer\\s+povijest",
+   "Jest, jer povijest"
+  ],
+  [
+   "da\\s+tamo\\.\\s+ako",
+   "da tamo, ako"
+  ],
+  [
+   "vi¬\\s*\\n?djeti\\. kako",
+   "vidjeti, kako"
+  ],
+  [
+   "nadi\\.\\s+da\\s+bi",
+   "nadi, da bi"
+  ],
+  [
+   "inim\\s+i\\s+to\\.\\s+kako",
+   "inim i to, kako"
+  ],
+  [
+   "onaj\\.\\s+tko",
+   "onaj, tko"
+  ],
+  [
+   "patriotske\\s+duše\\. ali",
+   "patriotske\nduše, ali"
+  ],
+  [
+   "moder¬\\s*\\n?nista\\. tih",
+   "modernista, tih"
+  ],
+  [
+   "^28 *\\n",
+   ""
+  ],
+  [
+   "^Literatura: *\\n[\\s\\S]*?d'Arco\\.",
+   "Literatura: ⏎ Dr. Joh. Weiss: Weltgeschichte: Die Jungfrau von Orleans. ⏎ M. Meschler: Zur Seligsprechung der Jungfrau von Orleans; Stimmen aus Maria Laach 1909. I. II. ⏎ La Civiltà Cattolica (6. Marzo 1909): Giovanna d'Arco."
   ]
  ],
  "start": "^••• Predavanje",
- "stop": "^Ponavljam: kao kat",
+ "stop": "^Ordinariatus Archidioecesis",
  "heads": [
   [
    1,
@@ -147,6 +191,37 @@
   "orleansku",
   "raskolništva",
   "tamnovanje",
-  "zvonjela"
+  "zvonjela",
+  "Arco",
+  "Cattolica",
+  "Civiltà",
+  "Die",
+  "Giovanna",
+  "Joh",
+  "Jungfrau",
+  "Laach",
+  "Maria",
+  "Marzo",
+  "Meschler",
+  "Pak",
+  "Seligsprechung",
+  "Stimmen",
+  "Weiss",
+  "Weltgeschichte",
+  "Zur",
+  "antemurale",
+  "aus",
+  "christianitatis",
+  "der",
+  "medj",
+  "modernista",
+  "naprednjaci",
+  "naprednjaka",
+  "natražnjaci",
+  "natražnjaka",
+  "natražnjaštva",
+  "natražnjaštvo",
+  "tuj",
+  "von"
  ]
 }

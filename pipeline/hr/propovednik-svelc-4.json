@@ -13,7 +13,7 @@
  "dates": "",
  "title": "Propovědnik, knjiga IV.: sveti govori na blagdane svetaca",
  "about": "Svećenik Zagrebačke nadbiskupije. Trideset i četiri starih pučkih propovijedi u izvornom pravopisu (ě = ije ili je, èr = r): kratak život sveca ili smisao blagdana i pouka za život, od svetih Filipa i Jakova u svibnju do svetoga Martina u studenom",
- "edition": "Zagreb, troškom Lavoslava Hartmána, 1863. Tiskarske pogreške stare knjige ostavljene su kako jesu; nekoliko uvredljivih rečenica o Židovima izostavljeno je i označeno s […]",
+ "edition": "Zagreb, troškom Lavoslava Hartmána, 1863. Tiskarske pogreške stare knjige ostavljene su kako jesu",
  "written": "1863.",
  "order": 67,
  "ia": "propovednik_knjiga_iv_1863-vilhelm_svelc",
@@ -21,10 +21,6 @@
  "evidence": "PROPOVĚDNIK sadèržavajući u sebi svete govore na nedělje, blagdane i razne prigode, SLOŽEN po VILHELMU ŠVELCU, SVETJENIKU NADBISKUPIJE ZAGREBAČKE. KNJIGA IV. U ZAGREBU 1863. TROŠKOM LAVOSLAVA HARTMÁNA. (Tekst: vlastito čitanje snimke, riječ po riječ uspoređeno s tekstom upisanim u snimku; ě i è kako su otisnuti.)",
  "rights": "Izvorno hrvatsko djelo, tiskano 1863. u Zagrebu, dakle prije 1915.; godina smrti pisca Vilhelma Švelca, svećenika Zagrebačke nadbiskupije, nije nađena.",
  "fix": [
-  [
-   "tražijaše, kamo su bezbožni židovi križ.*?zaboravnost dodje\\.",
-   "tražijaše. […]"
-  ],
   [
    "světom kèrvi svojom po svetio",
    "světom kèrvi svojom posvetio"

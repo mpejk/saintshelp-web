@@ -8,7 +8,7 @@
  "twin": "",
  "about": "Franjevac iz Rame u Bosni, propovjednik i vjerski pisac. Njegove propovijedi o nauku kršćanskom izdao je nanovo Josip Stadler, nadbiskup vrhbosanski",
  "titled": false,
- "start": "^PROPOVIED BR 1$",
+ "start": "^PROPOVIED BR 0$",
  "names": [
   "agneta",
   "agnete",
@@ -695,10 +695,18 @@
  "written": "1892",
  "order": 53,
  "file": 0,
- "stop": "^Opazka\\. Ovom propoviedju svr",
+ "stop": "^KRAJ KNJIGE$",
  "evidence": "PROPOVIEDI O NAUKU KRŠĆANSKOM O. Jeronima Filipovića, Franjevca iz Rame u Bosni. Knjiga VI. U Sarajevu. Tiskom „Bosanske Pošte“. Posveta: Josip, nadbiskup vrhbosanski. Propoviedi za godinu 1892.",
  "rights": "Tiskano 1892. Pisac Jeronim Filipović umro je 1765., izdavač Josip Stadler 1918.; za pojedine suradnike godina smrti nije nađena, ali je knjiga tiskana prije 1915.",
  "text": [
+  [
+   "^Opazka\\. Ovom propoviedju svršava šesti tečaj propoviedi, koje poče-\\n(?:[^\\n]*\\n){15}to bilo na$",
+   "\nPROPOVIED BR 99\n\nOvom propoviedju svršava šesti tečaj propoviedi, koje počesmo g. 1887. izdavati. Odmah će se početi izdavati sedmi i zadnji tečaj Filipovićevih propoviedi za g. 1893. te će se čim se prije mogu razaslati. Tko ih primi, neka odmah pošalje u ime predplate 1 for. 50 novč. Ima u zalihi Filipovićevih propoviedi od svih tečaja 1—6, a mogu se samo vezane i to za gotov novac dobiti svezak po 2 for. kod slavnoga uredničtva Vrhbosne u Sarajevu. Kani se početkom 1894. kano dodatak i dopunjak Filipovićevih propoviedi izdati: 1. Propoviedi o dogodjajih staroga zavjeta; imaju služiti kano uvod u novi zavjet; 2. propoviedi nedjelne, naime tumačenje nedjelnih evangjelja; 3. propoviedi liturgičke; napokon 4. propoviedi o vječnih istinah, kako se o njih razmišljava kod duhovnih vježba. Podje li to za rukom, što dobri i milostivi trojedni Bog po zagovoru bl. dj. Marije dao, imat ćemo podpuno djelo skroz jezgrovito, kakvih malo ima i u drugih naroda, koje ako se i ne iztiče ne znam kakovim besjedničtvom, a ono se svakako odlikuje obilnimi misli, koje su skladno poredane i jezgrovito razpravljane, tako te iz tih propoviedi može puno naučiti ne samo puk, nego i sami svećenici. A sve to bilo na V. S. B.\n\nKRAJ KNJIGE\n"
+  ],
+  [
+   "^BI\\. Djevici Mariji,\\n(?:[^\\n]*\\n){32}4$",
+   "\nPROPOVIED BR 0\n\nHaec est autem vita aeterna: ut cognoscant te, solum Deum verum, et quem misisti Jesum Christum. Joann. 17, 3.\n\nTebi bez grieha začetoj vazda Djevici, koja si kao sjajni oblak s neba dovela presjajni sav sviet prosvjetljujući bljesak Krista, smjerno prikazujem ove propoviedi, moleći te iz dna srca svoga, da prosvietliš svećenike, koji ih uzčitaju, te razsvjetljeni tim svjetlom i progrijani toplinom njegovom raznesu posvuda tvoj glas, koji u sebi krije rieč Božju, da se ona trajno useli u srce svih vjernika.\n\nTvoj pravi prem nevjerni sluga ⏎ † Josip, ⏎ nadbiskup vrhbosanski.\n"
+  ],
   [
    "(?m)^\\W*I\\ Za\\ mjesec\\ slečanj\\.\\s+1\\.\\ Propovied\\ za\\ mladu\\ godinu\\ \\(1\\.\\ siečnja\\)\\.\\s*$",
    "\nPROPOVIED BR 1\n"
@@ -1116,6 +1124,8 @@
   "PROPOVIED BR 79": "Propovied o jaganjcu Božjem. Što je i koju moć ima tako zvani jaganjac Božji.",
   "PROPOVIED BR 80": "Propovied za Božić (25. prosinca). (M. B.).",
   "PROPOVIED BR 81": "Propovied za blagdan sv. Stjepana Prvomučenika (26. prosinca). (Aeg. Jais).",
-  "PROPOVIED BR 82": "Propovied za staru godinu (31. prosinca). (M. Rathnor)."
+  "PROPOVIED BR 82": "Propovied za staru godinu (31. prosinca). (M. Rathnor).",
+  "PROPOVIED BR 0": "Bl. Djevici Mariji, Kraljici bez grieha začetoj.",
+  "PROPOVIED BR 99": "Opazka."
  }
 }

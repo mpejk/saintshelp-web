@@ -14,9 +14,37 @@
  "twin": "",
  "evidence": "„ISKRICE LJUBAVI SVETO OTAJSTVENOM ISUSU“ MARIJINA DJECA KONGREGACIJE GOSPOJICA. (Posveta.) Imprimatur. Datum Zagrabiae, die 10. III. 1923. Dr. Dominicus Premuš. (Predgovor:) prekrasno djelo: Die eucharistische Funken … Izvorno je djelo talijansko: scintille euharistische i izišlo je unazad dvadeset godina 1902. i 1903. u Turinu.",
  "rights": "Tiskano 1923. Hrvatsko izdanje ne navodi pisca; izvornik »Scintille eucaristiche« (njemački »Eucharistische Funken«, Herder) po knjižničnim je katalozima djelo Guglielma Reyne (1852. – 1931.). Prijevod je zajedničko djelo kongregacije, objavljen 1923.",
- "start": "^1\\. Isus i ja\\.",
- "stop": "^NAPUTAK",
+ "start": "^PREDGOVOR$",
+ "stop": "^@@KRAJ",
  "text": [
+  [
+   "^ji jf; z as l uz ujemo kano kazan grijesima našim\\. A$",
+   "koja zaslužujemo kano kazan grijesima našim. A"
+  ],
+  [
+   "^\\* PrSvJt\\? /\\?n Pr \\? Žim c al , a U ČaSU ’ kada si ustanovio\\n(?:[^\\n]*\\n)*?imslim\\^ kad o Tebi govorim i kada Te primam I$",
+   "koja Te je prožimala u času, kada si ustanovio\nPresveti Oltarski Sakramenat. Razplamti mi srce\nmoje ovom zahvalnošću svakiput, kad god na Te\nmislim, kad o Tebi govorim i kada Te primam!"
+  ],
+  [
+   "^NAPUTAK i\\n(?:[^\\n]*\\n)*?možemo njima služiti u svagdašnjoj pobožnosti\\.$",
+   "NAPUTAK\n\nSva se ova razmatranja čitaču sama po sebi preporučuju, ipak su ovdje za laglju upotrebu razvrstana prema različnim prigodama. Na taj se način možemo njima služiti u svagdašnjoj pobožnosti. ⏎\n\nRazmatranja za jutarnju pobožnost: I. Dio. 13. Božanski Sužanj. 14. Isus me ljubi. 17. Skroviti život. II. Dio. 6. Fiat: neka bude! 7. Novi život. 8. Jučer. III. Dio. 1. Budućnost. 3. Dan Isusov. 9. Milost. 16. Božanska providnost. IV. Dio. 1. Lijek. 6. Isus i vrijeme. 9. Kalež. ⏎\n\nRazmatranja za večernju pobožnost: I. Dio. 11. Spomeni se, čovječe, da si prah! 12. Bogu hvala! II. Dio. 11. Žalosno spominjanje. 16. Malovjerniče, što si tako plašljiv? 17. Suze žalosnice. 18. Smiješak smrti. III. Dio. 2. Noć Isusova. 11. Požrtvovnost. 12. Što će se sa mnom dogoditi? IV. Dio. 6. Isus i vrijeme. 8. Na grobu naših milih. 11. Isus i ostali. ⏎\n\nRazmatranja pod svetom misom: I. Dio. 6. Zdravo, sveta Hostio! 7. Zaklon Isusov. 9. Siromašni Isus. 10. Dobro mi je ovdje. II. Dio. 12. Srdačan poziv. 13. Sveta misa. 14. Sveta pričest. 15. Bogu Ocu. III. Dio. 6. Čežnja za ljubavlju. 9. Milost. 10. Posrednik. 11. Požrtvovnost. 13. Nebo. IV. Dio. 7. Misa u nebeskom dvoru. 9. Kalež. 12. Predragocjena Krv. ⏎\n\nPriprava za sv. ispovijed: I. Dio. 15. Nakon grijeha. 23. Milosrđe. II. Dio. 8. Jučer. 11. Žalosno spominjanje. III. Dio. 4. Srce. 5. Oproštaj. 8. Mjesečna obnova duševna. IV. Dio. 1. Lijek. 3. Šuti i trpi. ⏎\n\nPoslije sv. ispovijedi: I. Dio. 16. Nakon oproštenja. II. Dio. 16. Malovjerniče, što si tako plašljiv? III. Dio. 9. Milost. 12. Što će se sa mnom dogoditi? IV. Dio. 14. Tužbe Isusove. ⏎\n\nPriprava za svetu pričest: I. Dio. 4. Dođi o Isuse! 6. Zdravo, sveta Hostijo! 7. Zaklon Isusov. 13. Božanski Sužanj. 21. Gospodine, nijesam dostojan. II. Dio. 1. Čežnja za Spasiteljem. 5. Nagrada. 6. Fiat: neka bude! 8. Jučer. 9. Spasitelju ususret. 14. Sveta pričest. III. Dio. 7. Čežnja za ljubavlju. 11. Požrtvovnost. 17. Venite adoremus. IV. Dio. 2. Vigilare non cesses. 4. Gledajte Jaganjca Božjega! 13. Predragocjena Krv. ⏎\n\nZahvala poslije sv. pričesti: I. Dio. 1. Isus je moj. 5. Hvala Ti, o Isuse! 14. Isus me ljubi. 17. Skroviti život. 22. Što da vratim Gospodu? II. Dio. 2. Neka čuva dušu tvoju. 3. Za onu dušu. 4. Ostani ovdje. 7. Novi život. 10. Na gozbi kod Isusa. III. Dio. 3. Dan Isusov. 7. Čežnja za ljubavlju. 10. Posrednik. 15. Zahvalnost. IV. Dio. 5. Danas je došlo spasenje kući ovoj. 10. Isus ga pogleda i zavolje. 13. Predragocjena Krv. ⏎\n\nZa duhovnu pričest: I. Dio. 1. Isus je moj. 20. Izdaleka. II. Dio. 1. Čežnja za Spasiteljem. 9. Spasitelju ususret. IV. Dio. 4. Gledajte Jaganjca Božjeg! 5. Danas je došlo spasenje kući ovoj. ⏎\n\nZa pohađanja Presv. Sakramenta: I. Dio. 9. Siromašni Isus. 10. Dobro mi je ovdje. 11. Spomeni se, čovječe, da si prah! 12. Bogu hvala! 17. Skroviti život. 18. Moja knjižica. 19. Izbliza. II. Dio. 3. Za onu dušu. 4. Ostani ovdje. 6. Fiat: neka bude! 7. Novi život. 8. Jučer. 12. Srdačan poziv. 14. Sveta pričest. 16. Malovjerniče, što si tako plašljiv? III. Dio. 4. Srce. 5. Oproštaj. 9. Milost. 13. Nebo. 14. Raj. 16. Božanska providnost. 17. Venite adoremus. IV. Dio. 2. Budi vazda budan! 4. Gledajte Jaganjca Božjeg! 6. Isus i vrijeme. 14. Tužbe Isusove. ⏎\n\nU bolesti: I. Dio. 24. Posljednja ljubav. 8. Na bolesničkom krevetu. II. Dio. 17. Suze žalosnice. 18. Smiješak smrti. III. Dio. 1. Budućnost. 2. Noć Isusova. 5. Oproštaj. 12. Što će se sa mnom dogoditi? IV. Dio. 1. Lijek. 3. Šuti i trpi. 10. Isus ga pogleda i zavolje. 11. Isus i ostali. ⏎\n\nZa mjesečnu obnovu duševnu: III. Dio. 3. Dan Isusov. 8. Mjesečna obnova duševna. 12. Što će se sa mnom dogoditi? 1. Budućnost. 16. Božanska providnost. IV. Dio. 14. Tužbe Isusove. ⏎\n\n@@KRAJ"
+  ],
+  [
+   "^9\\. Milost\\.\\n(?:[^\\n]*\\n)*?duha euharistijske žrtve! —$",
+   "9. Milost.\n\nIsus govori:\n\nTi dolaziš često k meni mislima i osjećajima,\nkoji ti duh i srce samo smućuju. Ti se mučiš, kako da\nnađeš riječi i čuvstva, da se što bolje pripraviš na\nSvetu pričest. Kako te samo uzrujavaju tvoje svaki-\ndašnje male pogrješke!... Kako si malodušan zbog\ntvojih nedostataka, , Razmišljaš i razmišljaš, koja\nbi sve dobročinstva mogao od mene isprositi?...\nljubiš mir duše, jer si rastresen, jer nijesi pobožan...\nZnaš li, kakav će biti konac pjesme?... Ti se ko-\nnačno pitaš pun straha i brige, ne bi li ipak bolje\nbilo, da me ne pohađaš, da me ne primaš...\n\nTu moram posredovati! Ja te moram konačno\nosvjedočiti o tome, da ti razveseljuješ srce moje\nsvaki put, kadgod dođeš k meni bez teškog grijeha.\nZašto? Jer dolaziš pred mene u dragocjenom odijelu\n— milosti posvećujuće.\n\nDa znaš, kako rado moj pogled tada na tebi po-\nčiva!... da znadeš, kako si mi mio!... koju li slast\ndonosi srcu mojemu tvoj pogled!...\n\nZaodjenut milošću, ukazuješ se očima mojim u\ntako dražesnoj krasoti, da me njom upravo začara-\nvaš! Da, lijepi su moji anđeli na nebu... divna je\nljepota svetaca u mojem raju... no ni tvoja ljepota\nu milosti posvećujućoj ne zaostaje mnogo za nji-\nhovom.\n\n\n\nMoja milost resi te mojom vlastitom čistoćom...\nPoklanja ti nešto moje vlastite svetosti i postaješ\ntako — premda si već od naravi krasna slika mene\nsamoga — po milosti postaješ još znatno ljepša,\nsjajnija slika, koju ja mogu samo s ljubavlju pro-\nmatrati. I ti još hoćeš, da se ja ne veselim, kada\ndođeš?...\n\nNikad ti ne pristaju ljepše slatka imena: prija-\ntelj, dijete, zaručnik, negoli kad si kod mene!...\n\nTada sam ja tvoj prijatelj, koji s tobom pouzdano\ngovorim... zaručnik, koji ti jedini prinosi nježnu\nljubav... otac, koji pruža ruke svoje za tobom, da\nte privuče k svojemu srcu... A ti se možda podaješ\nludom strahu, koji umjesto da te privodi k meni —\nodalečuje te od mene.\n\nRazumije se, da sam ja tvoj Bog; međutim, ko-\nliko god mi je milo tvoje klanjanje, kudikamo mi je\nmilije i vrednije tvoje djetinje pouzdanje. Bez\ndvojbe zahtijevam od tebe da klečiš pred licem\nmojim u svoj poniznosti, a to jedino iz tog razloga,\njer vježbom u poniznosti rasteš u milosti... i tako\nrastući u milosti postaješ mi miliji, draži, dopadniji.\n\nTi možda i ne slutiš, da ja imam i na zemlji jedno\nnebo... To nebo si ti!... Što je milost... ti to ni-\nkako ne možeš dokučiti; ja naprotiv poznajem svu\nnjenu ljepotu... ja cijenim njenu potpunu vrijed-\nnost... A ja, Bog tvoj, ne mogu drugo, no da je\ns udivljenjem i blaženstvom promatram! Ti stojiš\novdje narešen milošću: a ja opažam u duši tvojoj\nrajsku harmoniju... ja otkrivam u njoj takova ču-\ndesa, da kod toga i sama divota mojega svemira po-\ntamnjuje ili bolje reći gubi se... ja promatram ondje Presveto Trojstvo, gdje boravi kao u svom\n\nvlastitom hramu... kano da stoluje na svom vlasti-\ntom prijestolju... Da, još više! Da se dogodi, — što\nje međutim posve nemoguće, — da bi ja jednoga\n\ndana morao ostati lišen cijelog dvora nebeskoga...\nto bi mi ti sam dostajao: tako plemenit, tako mio,\ntako vrijedan si ti!\n\nMoli, moli se, da dobiješ bolji pojam, jasniju\nspoznaju o tome, što je milost! Tek onda ćeš shva-\ntiti, zašto te ja tako jako ljubim, ma da si sam po\nsebi siromašno, slabašno stvorenje!\n\nOva nadnaravna ljepota, ovaj nebeski sjaj, da\nova božanska dražest, mogu u tebi u toliko porasti,\nda nadilaze svaku pomisao ljudsku. Pa srazmjerno s\nporastom milosti raste ujedno i ona privlačiva moć,\nkoja me privlači k tebi. Pa da budem imao s tobom\nSve veću radost, trudim se u svakoj danoj mi pri-\ngodi, da te obogatim još većim obiljem milosti. A to\nmože da bude samo onda, ako mi ne uskratiš svoje\nsaradnje i ako me ne odbijaš...\n\nMisli često na to, dušo moja! Koli neiscrpivo\nvrelo utjehe mora biti za tebe ova misao!\n\nNovu i veću ljepotu milosti primaš ponajvećma\nonda, kada primaš svetu pričest... svetoj misi kad\nprisustvuješ ili kad me pohađaš... ali i svaki put,\nkad samo na me pomisliš... kad probudiš čin lju-\nbavi... kad časovitu molitvu izmoliš... kad me iz\ndaljine ili iz bliza pozdraviš... kad se prekrižiš ili\nmi se pokloniš... da, svaki put, kad svoju ćud\nobuzdaš... kad zle sklonosti nadvladaš, šuteći pod-\nnosiš poniženje, s odanošću podneseš koju malu bol\nili ako samo na nešto pobožna i dobra pomisliš i\n\n\n\nželiš; jednom riječi vazda, kadgod ti za me nešto\ndobra učiniš, pa bilo to baš i najneznatnije. Da se\ntada na večer mogneš vidjeti u kakovom ogledalu\nduše: snebivao bi se od začuđenja, koliko si mi po-\nstao miliji, ljepši, ljupkiji u očima mojim, i kako te\nupravo radi toga veoma ljubim...\n\nAli jedno je istinito — a to ti moraš čuti za\nvlastito svoje spasenje: često puta ti sam više ili\nmanje kvariš djelo, što sam ga tebi započeo. Ti se ne\nžacaš svagdanjim svojim pogrješkama i nedostacima\npotamnjeti ovu milost, koja je tako dragocjena, uz-\nvišena, sjajna. Ali ja se nikad ne umaram... dola-\nzim uvijek ponovo sa svojim milosrđem, da sve iz-\nnova popravim i uredim. Katkada dođeš u takovom\nstanju na svetu pričest, da te moram samo duboko\nsažalijevati... Milost doduše nijesi izgubio... ali po\nkakovu si blatu vucario ovu krasnu haljinu! A ja?...\nšto radim ja? Da se mognem i dalje radovati pro-\nmatrajući ljepotu tvoje duše, ispirem sam svojom\nkrvlju sve njene mrlje... i vraćam je opet u pri-\njašnju njenu ljepotu... Moram iti svakako još jedno\nspočitnuti. Reci mi, ne vodimo li nas dvojica na\nžalost i prečesto pravi boj jedan protiv drugoga?...\ni ne traje li ta bitka često puta i po više tjedana?...\nTi zato, da blatiš odjeću milosti, — a ja, da je na-\nnovo čistim... Ti, da je na komade razdireš...a ja,\nda je opet krpam... ti... ah ti... ali dosta!\n\nPriznaj, da li nije doista tako?\n\nU dušama, koje žive u mojoj milosti, nalazim ja\nsvu radost svoju, da — ponavljam ti to — nebo svoje\nna zemlji. No jedno moraš uvažiti: ti sam nijesi mi\nu tome neophodno nuždan! Tebe lično ne trebam...\n\n\n\nJa sam Bog... dostaje mi samo jedna riječ, da stvo-\nrim cijele čete duša, koje bi bile pripravne da za-\nuzmu tvoje mjesto u srcu mojem, u slučaju da si ti\ntoga nevrijedan. Uči se zato visoko cijeniti milost,\n\njer čim je izgubiš, postao si za me predmetom od-\nvratnosti i prijezira.\n\nHoćeš li dakle vazda da sačuvaš milost i na taj\nme način razveseljuješ i napunjaš me ljubavlju k tvo-\njoj ljepoti, tada čini, što ti kažem:\n\nMoli se, bdij, radi, trpi i ljubi!\n\nMoli se! — ali ne zato, da zadovoljiš svoje\nizvjesne želje, koje se u tvom srcu rađaju prije iz\nlijenosti no iz krjeposti, već se većma moli, da se\nmilost u tvojoj duši od dana u dan sve više usa-\nvršuje i umnožava. To je glavno! Uostalom, imaš li\nti u svome životu više ili manje trpjeti, to ne znači\nmnogo! Najvažnije jest i ostaje najvažnije, da si\nvazda u mojim očima po milosti lijep, uvijek čist,\nuvijek pun milja!...\n\nBdij! — promisli dobro: kad je milost nešto\ntako dragocjeno, to će đavao voditi protiv tebe to\nogorčeniji rat, da ti je oduzme. Mora da se boriš\ns lukavim, podmuklim neprijateljem. Jedna jedina\nnajmanja neopreznost može dostajati, da te liši tvo-\njega blaga... Znaš li, što je već mnoge upropastilo?\nBio je to samo jedan pogled... jedna riječ... jedno\nčuvstvo... Neprijatelj ne će nikad od tebe unaprijed\nzahtijevati, da mu vrata širom otvoriš i da ga do-\nčekaš raskriljenih ruku... Ne, njemu dostaje mala\npukotina!... Ostalo dođe kasnije samo od sebe.\nBudi stoga na oprezu! Boj se đavla, svijeta i samoga\n\n\n\nsebe, jer blago, koje posjeduješ, nadilazi znatno više\nsvaku i samo zamišljenu žrtvu.\n\nRadi! — Milost je dakako moj dar, ali ona je\nujedno i moja nagrada za vjernu tvoju saradnju. Ne\npropusti ni jednog dana, da ne uzradiš više ili manje\noko njena umnoženja i poljepšavanja. Radi na tom,\nda obuzdavaš strasti svoje, osobito onu, koja je u\ntebi najjača. Nastoj oko toga, da nasljeduješ moje\nkrjeposti. Trsi se, da iskazuješ bližnjemu dobročin-\nstva. Radi, koliko možeš, da braniš i podupireš pred\nsvijetom moju stvar. Radi svim duhom, svim srcem,\nsvom misli i voljom svojom. Nagradu za svoj trud\nnaći ćeš u umnožavanju tvoje duhovne ljepote.\n\nTrpi! — Gorka moja smrt i muka čvrsta su\npodloga obilju mojih milosti. Ja sam onaj, koji sam\nučinio, da je po mojoj krvnoj žrtvi opet procvala\nneka izgubljena ljepota rajska... i bez žrtava se ona\nne može u dušama ni podržavati, a ni umnožavati.\nNeka ti bude zato dragocjeno ono vrijeme, koje mo-\nraš u križu sprovesti! Ti ga ne možeš nikada dosta\nprocijeniti, jer je to vrijeme — vrijeme milosti! Ža-\nlosti te pomisao, da bi suze tvoje mogle pasti na\nneplodno tlo... Ah, združi ih s mojom krvlju, tako\nće one teći u tvoju dušu i ona će pred mojim očima\npostajati uvijek sve ljepša i dragocjenija.\n\nLjubi! — Samo jedno srce imaš. Budi hrabar!\n\nIz ovog srca mora izvirati nastojanje, koje te\nmora nagoniti, da si privrijediš novih milosti. Znaš\nli ti, što moraš ponajvećma ljubiti?... Gledaj mene\nu hostiji! Tu imadeš predmet svoje ljubavi i najčišće\ni najživlje vrelo svake milosti. Obilje tvojih milosti\nbit će vazda u razmjeru tvoje ljubavi prema sakra-\n\n\n\nmentu ljubavi! Čim više je tvoj život prožet duhom\neuharistijskim, s tim će sjajnije milost moja sjati u\ntebi. Što više pripadaš Isusu, to većma će i Isus biti\ntvoj!...\n\nMilost! — Milost je svijetlo! — ali ja sam\nsunce. — Milost je toplota — ali ja sam oganj. —\nMilost je ljepota, 2\"; ja sam vječna ljepota. — Milost\nje ljupkost i dražest, ali ja sam bivstvena ljubav Oca\n\nvječnog!\n\nZato dođi, daj mi srce svoje!... Dođi, daj mi\nljubav svoju... dođi, uroni u dubinu srca moga i\nzaboravi sve drugo do moje ljubavi. Tada ćeš tek\npravo shvatiti, što znači...: u milosti Božjoj\nživjeti!\n\n10. Posrednik.\n\nSpasitelj nije dovršio veliko djelo spasa, kad\nje s Maslinske gore put neba uzašao, da se vrati\nk Ocu, već On to neprestano i stalno nastavlja u\npresvetoj Euharistiji... pomoću Svojega sakramen-\nta učinio je Sebe ovdje prijateljem pojedine duše.\nOn svaku vodi, ravna i upravlja na njenome putu\nu nebo. On se združuje s njome, kad je hrani pre-\nsvetim Tijelom Svojim, napaja Svojom Krvlju i time\nje čini dostojnom neba. Zato bez Isusa nema života\nmilosti... nema vječnoga života. Hoće li kršćanin\nprovoditi život milosti, to se mora hraniti Tijelom\ni Krvljom Isusovom... mora se poslužiti Isusom ka-\nno posrednikom,\n\nKako je utješna za nas ova istina! Koje li sre-\nće, kada smijem misliti, da sam stalan da ću doći\n\n\n\nu nebo, ako udarim putem koji me vodi preko\ntabernakula... siguran sam da ću omiljeti Gospo-\ndinu, kad sam združen s Isusom. Kada sam s Isu-\nsom združen, tada njegove zasluge postanu mojima,\ni po tim zaslugama postizavam pravo na vječno\nblaženstvo... Mene tako siromašnog, nedostojnog\ni grješnog preobražava Spasitelj tako, da postajem\nu očima božjim i Srcu Presvetome nešto drago-\ncjeno... nešto, što zaslužuje nebo.\n\nIsus je posrednik izmedju Boga i ljudi — izme-\nđu neba i zemlje. Kako se je On, Svemogući Bog,\nsnizio do čovjeka, tako On i čovjeka uzvisuje do\nBoga... Kako je Bog zemlju učinio stanom svo-\njim, tako je i nebo učinio stanom ljudima.\n\nSpasitelj je posrednik, koji me tijesno združuje\ns Bogom samim i svemu mom djelovanju daje vrhu-\nnaravnu vrijednost. Nema misli, nema riječi, nema\ndjela, pa bila to još tako neznatna, koja ne bi bila\ndostojna da se Isusovim posredovanjem prikažu\nBogu i da ih On primi s ugodnim mirisom.\n\nDa nam to vjera nije objavila i da nas to vjera\nne uči, tko bi se mogao i zamisliti u takovu lje-\npotu?... Tko bi od vas, o vi zastupnici i učitelji\nnaše kršćanske filozofije i znanosti, koji bi od vas\nikada i slutiti mogao, da se ovakove promjene\nmogu zgađati pomoću one male hostije?... A\nšto ću sada reći o sebi samome?... Ah, mada\nsu mi poznata sva čudesna djela posredovanja Isu-\nsova, ja ih ipak zaboravljam, ja ih zanemarujem ,\nnažalost, malo se njima koristim za spas siromašne\nduše svoje.\n\n\n\nKod svega, što činim, polažem odviše važnosti\nna onu vrijednost, koju ja sam pridajem djelima\nsvojim. Ali ne pazim na onu vrijednost, koju one\npostizavaju time, što prolaze rukama Isusovim. Otu-\nda onda neprestane moje tužbe i strah: da naime\nništa dobra ne činim, da ću praznih ruku doći gore\ni da ću konačno biti na sudu božjem zauvijek od-\nsuđen. O koliku li štetu nanosi duši zaboravljanje\nizvjesnih istina euharistijskih!\n\nIsus ne boravi samo poradi toga u svetoj ho-\nstiji, da mu se klanjamo, već više radi toga, da nam\ndaje dobročinstva. Prezirati Njegovu dobrotu, ne bi\nznačilo ništa drugo, negoli vrijeđati Njegovo Srce\nbezobzirnošću. Ne nastavlja li Spasitelj na zemlji\nSvoju misiju u Presvetoj Euharistiji? Kakova bi to\nbila uvreda i ludost od ljudi onog doba, kad je\nSpasitelj među njima na zemlji boravio, da nijesu\nništa od dobrote Spasiteljeve molili i očekivali!\nPosve to isto bi i danas bilo! Spasitelj boravi i danas\nuistinu bivstveno nazočan među nama, jer je On\nprisutan u Presvetom Oltarskom Sakramentu.\n\nLjubav Isusova nije isprazno čuvstvo. Da nije\nza mene ništa učinio, ne bi me ljubio. Ne dadem\nli Mu priliku, da mi iskazuje dobročinstva, tada Ga\nsam sprečavam, da mi iskaže Svoju ljubav. Grijeh\nje, ako ne ljubimo Boga, a sveti ga Pavao nazivlje\nprokletstvom! Ali ljubav Božju odbacivati, od Spa-\nsitelja se ne dati ljubiti, kako da to nazovemo? —\n\nImade li u ljudskom govoru riječi, kojom bi se\nmogla označiti ludost onoga, koji sputava Sve-\nmožnost Boga, koji ga tako strastveno ljubi?...\n\n\n\nPredobri Isuse, ne ostavljaj nikad svoje bijedno\nstvorenje bez Svoje ljubavi! Jesam li ikad počinio\nludost, da sam slabom vjerom svojom ovu darež-\nljivost Srca Tvojega uistinu priječio, a Ti mi oprosti\nte vladaj i upravljaj ljubavlju Svojom u mom srcu.\nTa ja Te tako nužno trebam!\n\nSveta hostijo, ne ću te nikada više zanemariti.\nUbuduće ću Te marljivo pohađati, vazda ću Ti svoje\ndnevne poslove posvetiti: misli duha mojega...\ndjela ruku mojih... svaki i najmanji trud i napor.\nMilostivo Te molim, o Isuse, primi sitni rad moj i\npoloži ga svetim rukama Svojim pred prijesto neiz-\nmjernog Veličanstva moleći Ga, da mi znojem oro-\nšeno čelo svaki dan osvježi rosom milosti i krje-\nposti.\n\nJednako ću Te ubuduće rado i često primati\nu presvetoj pričesti, moj Spasitelju. Pa kad budeš\nu mojem srcu, zavladaj čuvstvima, koja gajim u\nsvom srcu za sve moje misli... za rođake... za\nsve, koji mi dobro žele i čine... ali i za sve one,\nkoji mi možda nijesu po ćudi... Primi milostivo\nsvu moju privrženost, preljubežljivi Isuse, i žrtvuj\nje Bogu s ljubavlju Srca Svojega; moli Ga, da upali\nu srcu mome onaj oganj, koji će spaliti svaku sklo-\nnost Tebe nedostojnu i pretvori je u pepeo.\n\nNadalje — marljivo ću polaziti k svetoj misi.\nTo je svečani čas predragocjene Krvi i božanske\nljubavi. Pa kako da Ti u tom času rado ne prine-\nsem sve boli i suze svoje. O Isuse, pomisli, ako je\nmoj život ostao nažalost bez dobrih djela, ali je\nzato bio bogatiji križevima i trpljenjem. Združi sa\nTvojom žrtvom sve, što sam u prošlosti trpio, što\n\n\n\nimam trpjeti i ono, što će mi još budućnost donijeti\nda trpim. Upotrijebi sve to za žrtvu paljenicu pred\nlicem vječnog Oca i izmoli mi kod toga, da se mi-\nlosrdni Bog ne spomene više nedjela mojih, te da\nme učini dionikom onih milosti i oproštenja, koje\nje tako bogato prosuo zemljom, kad je na križu iz-\ndahnuo dušu Svoju.\n\n11. Požrtvovnost.\n\nIme Isusovo! Premalo pazimo na veliko zna-\nčenje tih riječi, kad ih izgovaramo. A ipak kod\ntih slatkih riječi ne smijemo misliti samo na Isusa,\n\nkramentu, tada ne smijem zaboraviti, da je ondje\nS njime istodobno združena Njegova mudrost, Nje-\ngova svemoć, Njegova ljepota, a nadasve Njegova\npožrtvovnost. Ako su u presvetoj Euharistiji sadr-\nžane sve Njegove savršenosti, to se tamo na oso-\nbiti način ističe i požrtvovnost Njegova; i tu se duh\npožrtvovnosti izlijeva u srce moje svaki put, kada\nse pričestim.\n\nŠto iz toga slijedi? Ništa drugo, nego da božan-\nski duh požrtvovnosti t. j. Isus, koji se za me Žrt-\nvuje, živi u meni. Prema tome dakle: budući da\nuvijek ostaje istina, da se po svetoj pričesti naj-\ntješnje združujem s Isusom, da smo jedno, prema\ntome morao bi biti i duh požrtvovnosti sa mnom\njedno. Da, ono raskidano, izmučeno i raspeto Tijelo...\n\nona sveta Krv, što je potocima tekla pod udar-\ncima strašnoga bičevanja i probodom čavala, ona\n\n\n\nsmrtnom borbom mučena duša... zar da ne pro-\nizvedu u mojoj duši duh, vrhunaravni osjećaj, pravi\nživot požrtvovnosti?\n\nAli kako je uistinu? Živim li ja životom po-\nžrtvovnosti? Volim li ja žrtve? Sviđa li mi se križ?\nKoji užitak nalazim u trpljenju?\n\nKako to, da sveta pričest ne proizvodi u meni\nduhovnih učinaka? Moram priznati, da imadem po-\nslije pričesti kao i prije nje jednaku odbojnost\nspram križa i trpljenja, isto nagnuće k udobnosti,\njednako zadovoljujem strasti svoje, sjetila svoja.\nKako da se to protumači? Bez sumnje je, da će Isus\nostaviti nešto od Sebe u onoj duši, koja Ga prima!\nZašto dakle ostajem uvijek isti poslije mojih pri-\nčesti kao i prije njih?... Zašto sam i zašto osta-\njem neprijateljem svake žrtve?...\n\nKolika je to sramota za mene! Već tolike go-\ndine primam svete sakramente... a unatoč toga\nčine mi se putevi na Maslinsku goru i na Kalvariju\njoš uvijek nepoznati. Za mene je Isus Bog, dakako,\nali Bog, koji nije nikad trpio! On je ljepota, ali\nljepota, koja nije bila nikad nagrđena, kojoj nijesu\npljuvali u lice, niti je udarali po obrazu. On je mu-\ndrost, ali mudrost, koja nije nikada osvanula odje-\nvena u odijelo luđaka. On je moć, ali ipak onaka\nmoć, koja nije bila nikad sputana u lance poput\nzločinca. On je dobrota, ali onaka dobrota, koja\nnije bila nikada zasićena nezahvalnošću. On je ži-\nvot, ali onaki život, koji nije morao nikada iskapiti\nki smrti. On je Isus... ali nije požrtvovni\nIsus.\n\n\n\nNe znači li to Isusa tek napola poznati? na-\npola razumjeti?... Pa kako će tu srce moje biti\ndostojno da Ga primi, a ipak bi to moralo?...\nPozivljem Ga da dođe k meni... širom Mu otva-\n\nram vrata srca svojega... da, kako želim, koliko\nGa molim, da me napuni svim Svojim savršenosti-\nma... ali da zamolim i za Njegov duh požrtvov-\nnosti, na to ne mislim, to mi ni na pamet ne do-\nlazi... Na taj način — možda i ne misleći na\nto... postavljam uske granice darežljivosti Nje-\n\ngovoj. A Isus, koji ne poznaje granica, kad nam\nželi pokloniti Svoju ljubav, prođe mojim srcem\nsasvim žalostan, ostavljajući za Sobom, samo lake\ntragove Svog posjeta.\n\nSad sam konačno našao ključ dugotrajnome\nmome duhovnom siromaštvu... sada tek razumi-\njem i znadem, zašto sam još uvijek na najnižem\nstepenu savršenosti i svetosti.\n\nIstina je, ja već mnogo godina primam svetu\npričest... ali gdje su moje žrtve?\n\nMoje je srce još toplo od žara božanske Krvi\nIsusove, koju sam primio u svetoj pričesti, a eno\nle, već se javlja u njemu sebeljublje, prijezir, sr-\nditost i oholost... A zašto? Upravo radi ničega,\nradi kakova prigovora, poradi neznatnog protiv-\nničkog mišljenja ili poniženja. Usne su moje u neku\nruku još orošene Krvlju Isusovom... a onamo se\nveć počinjem tužiti... Zašto? jer me je snašao\nkakav križić. Moje oči su još zabliještene ljepotom\ni čistoćom snježno-bijele hostije, a već s prijezirom\noholo gledam ovog i onog, jer me je malo uvrije-\ndio ili pak prosto zato, što ga ne mogu trpieti\n\n\n\nPrije nekoliko časova primio sam pod krov\ntijela svoga boga moga!... a začas već tražim\nsvakovrsne zabave, oblizavosti, osjetilne užitke ili\npomišljam na to, da se uklonim svakom traplje-\nnju, svakom poniženju... Isus je ušao u srce moje\ns duhom Svoje požrtvovnosti... a ja?... Bivam\nneustrpljiv u najneznatnijoj neugodnosti, u najne-\nznatnijoj neprilici... Nesretan sam pri pomisli,\nda bi me mogla stići bolest... već dršćem kod\nsame pomisli na smrt.\n\nKako bi sve drugačije bilo za me, kad bih\nrazmislio, da je Isus u Svom Oltarskom Sakramentu\n— Isus požrtvovnosti! Kolikim je dušama žrtva po-\nstala nekom potrebnom čašću i veseljem. Ja ih pro-\nmatram, ja im se divim, ali dalje više ništa. Zašto\nne ispitujem temelj njihova nadnaravnog nagnuća?\nZašto ne istražujem uzrok ovoj njihovoj ćudored-\nnoj ljepoti? Zašto se ne trudim da saznam, u kojoj\nsu školi tako dobro odgojeni? Da mi je zaista stalo\ndo duha požrtvovnosti, kojemu se divim kod drugih\nduša, odmah bi promijenio svoj način primanja sve-\nte pričesti... Polazio bih k Isusu veledušnim sr-\ncem... sasvim drugačije bih se pripravljao na to,\nda se krijepim Tijelom, koje je za mene mučeno i\nubijeno bilo; svoju žeđu tažio bih Krvlju, koja je\nbila prolivena rukom krvničkom; tada bih bio za-\ndovoljan da smijem primati Isusa, pa makar mi do-\npustio da osjetim oštro Njegovo trnje i čavle, da i\nsamu sulicu... tada bih Ga učinio jedinim i neo-\ngraničenim gospodarom cijeloga mojeg žića i bića;\ndao bih Mu pravo da posve raspolaže s mojim spo-\nsobnostima, a napose s onom sposobnošću, koja\n\n\n\nmi omogućuje, da trpim i žrtve doprinosim...\nMoram priznati, da sam bio uvijek hladan i tvrd\nspram Isusa. Iz toga slijedi, da je bio i požrtvovni\nIsus spram mene tako malo vele dušan staiiziFrp;\nljenja sam se plašio... A ipak nije Spasiteljev\nobičaj da duše plaši...\n\nDobri Isuse, Ti žrtveno jagnje ljubavi, Ti živa\nžrtvo, prekasno sam Te upoznao! Unatoč mojih\npričesti i pohoda u Presvetom Sakramentu dosada\njoš nijesam imao pravi pojam o Tvojem oltarskom\nSakramentu. Ne, nijesam ni slutio, kako Ti vruće\nželiš, da s presvetom Euharistijom uliješ u dušu i\nduh požrtvovnosti. Premalo sam mislio na to, da je\nhostija živi spomen Tvoje gorke muke i smrti. Ja\nsam Te rado primao, trudio sam se da Te ljubim,\nali ipak duboko u srcu čuvao sam neku tajnu od-\nbojnost spram svakoga trpljenja. Ja sam Te tražio\nu dvorani posljednje večere, a Ti si me iščekivao\nna brijegu Kalvarije!... Da, ondje si Ti bio, tamo\nsi me strpljivo iščekivao, da naš vez učiniš savr-\nšenim... Međutim, ja nikada do sada nijesam bio\ntoliko srčan, da pođem onim krvavim putem...\n\nPobijedio si me, moj Spasitetlju! Neka me se\ndoimlje moja slabost ne znam kako, otvaram Ti\nposve srce moje moleći Te: dopusti mi, da se smi-\njem za Te žrtvovati. Dođi, uvijek živo, uvijek žrt-\nvovano Jagnje!... dođi, preobrazi moj život uzvi-\nšenošću Tvojih boli. Uvjeri me o nuždi naknade za\ntolike grijehe, kojima sam okaljao svoj život. Uči\nme da trpim kao kršćanin, da trpim bez mrmljanja.\nUči me, kako da sve svoje sile i sposobnosti pod-\nvrgnem bremenu križa. Zasladi mi žrtvu, akoli se\n\n\n\nduh izgubi u tami ove tajne... ako mi srce otvrd-\nne u žalosti... ako samoljublje stenje pod udar-\ncima ponizivanja... kada tijelo oslabi u bolesti...\n\nDođi! Ah, da se već jednom mogu od Tebe\nnaučiti da si očuvam mir srca usprkos svih supro-\ntivština, da ostanem vjeran u Tvojoj službi i kraj\nsvih nepravednosti svijeta... kraj oskudice i siro-\nmaštva... kraj zapuštenosti od nemilosrdnih i ne-\nzahvalnih... među trnjem zajedničkog života... u\nprotivnosti prema poslušnosti... u žalcu klevete...\nnapokon pod udarcima sviju kušnja, koje Ti meni\nuopće možeš poslati za čišćenje duše moje.\n\nDođi, dobri Isuse, sjedini me sa Sobom što\ntješnje. Združi moj život sa Tvojim tako, da odsada\nbudu oba samo jedna jedina žrtva. Razori i uništi\nu meni svaku grješnu zemaljsku ljubav, svaku pre-\nveliku ovisnost o meni samome, kao i sve što se\nTebi ne sviđa. Ti si umro radi mojih grijeha, radi\nmojih si grijeha doprinesao žrtvu na križu, — o\nda mogu pomoću Tvoje ljubavi zauvijek živjeti od\nduha euharistijske žrtve! —\n"
+  ],
+  [
+   "^Marijina djeca kongregacije\\n(?:[^\\n]*\\n)*?gospojica\\.$",
+   "Marijina djeca kongregacije gospojica.\n\nI. DIO.\n"
+  ],
+  [
+   "^lijepom hrvatskom jeziku osvanulo pred nama\\. Isus I, DIO\\.\\n(?:[^\\n]*\\n)*?neka plati!$",
+   "lijepom hrvatskom jeziku osvanulo pred nama. Isus\nneka plati!\n"
+  ],
+  [
+   "^PRESVETOM SRCU\\n(?:[^\\n]*\\n)*?PREDGOVOR$",
+   "PREDGOVOR\n\nPresvetom Srcu euharističnoga Isusa i Bezgrješnoj Majci Božjoj u zahvalnoj ljubavi za primljene milosti 1912–1922. posvećuju „Iskrice ljubavi sveto otajstvenom Isusu“ Marijina djeca kongregacije gospojica.\n"
+  ],
   [
    "^li možda već — kako nekoć nad Lazarom — i nada JV\\. DIO\\. *$",
    "li možda već — kako nekoć nad Lazarom — i nada"
@@ -57,7 +85,7 @@
  "heads": [
   [
    1,
-   "^(II|III|IV)\\. DIO\\.?$"
+   "^(I|II|III|IV)\\. DIO\\.?$|^PREDGOVOR$|^NAPUTAK$|^POSVETA$"
   ],
   [
    2,
@@ -65,8 +93,7 @@
   ]
  ],
  "titled": false,
- "first": "I. dio",
- "skip": "> (9\\. Milost|10\\. Posrednik|11\\. Požrtvovnost)$",
+ "first": "Predgovor",
  "fix": [
   [
    "(?<=[\\w.,!?…])[\\^•}>](?=\\s|$)",
@@ -423,6 +450,162 @@
   [
    "\\btakova , ",
    " takova, "
+  ],
+  [
+   "(?<![^\\W\\d_])nedostataka, Razmišljaš(?![^\\W\\d_])",
+   "nedostataka... Razmišljaš"
+  ],
+  [
+   "(?<![^\\W\\d_])ljepota, 2\"; ja sam(?![^\\W\\d_])",
+   "ljepota, ali ja sam"
+  ],
+  [
+   "(?<![^\\W\\d_])Moram iti svakako(?![^\\W\\d_])",
+   "Moram ti svakako"
+  ],
+  [
+   "(?<![^\\W\\d_])s tobom Sve veću(?![^\\W\\d_])",
+   "s tobom sve veću"
+  ],
+  [
+   "(?<![^\\W\\d_])na Svetu pričest\\. Kako(?![^\\W\\d_])",
+   "na svetu pričest. Kako"
+  ],
+  [
+   "(?<![^\\W\\d_])često puta i po više(?![^\\W\\d_])",
+   "često puta i po više"
+  ],
+  [
+   "(?<![^\\W\\d_])misliti samo na Isusa, kramentu, tada ne smijem zaboraviti, da je ondje S njime(?![^\\W\\d_])",
+   "misliti samo na Isusa, već se moram sjetiti i Njegovih savršenosti... Vjerujem li u nazočnost Isusovu u Presvetom Sakramentu, tada ne smijem zaboraviti, da je ondje s njime"
+  ],
+  [
+   "(?<![^\\W\\d_])Ime Isusovo! Premalo(?![^\\W\\d_])",
+   "Ime Isusovo! premalo"
+  ],
+  [
+   "(?<![^\\W\\d_])za me Žrtvuje(?![^\\W\\d_])",
+   "za me žrtvuje"
+  ],
+  [
+   "(?<![^\\W\\d_])iskapiti ki smrti(?![^\\W\\d_])",
+   "iskapiti kalež smrti"
+  ],
+  [
+   "(?<![^\\W\\d_])kano posrednikom,",
+   "kano posrednikom."
+  ],
+  [
+   "(?<![^\\W\\d_])ne mogu trpjeti(?![^\\W\\d_])",
+   "ne mogu trpjeti."
+  ],
+  [
+   "(?<![^\\W\\d_])vele dušan staiiziFrp; ljenja sam(?![^\\W\\d_])",
+   "vele dušan... Trpljenja sam"
+  ],
+  [
+   "(?<![^\\W\\d_])svoga boga moga(?![^\\W\\d_])",
+   "svoga Boga moga"
+  ],
+  [
+   "(?<![^\\W\\d_])Dr\\. I\\. a r i ć(?![^\\W\\d_])",
+   "Dr. I. Šarić"
+  ],
+  [
+   "(?<![^\\W\\d_])V i 1 h e 1 m von R o s s u m(?![^\\W\\d_])",
+   "Vilhelm von Rossum"
+  ],
+  [
+   "(?<![^\\W\\d_])R i c h e 1 m y(?![^\\W\\d_])",
+   "Richelmy"
+  ],
+  [
+   "(?<![^\\W\\d_])felix von(?![^\\W\\d_])",
+   "Felix von"
+  ],
+  [
+   "(?<![^\\W\\d_])Š ar i ć a(?![^\\W\\d_])",
+   "Šarića"
+  ],
+  [
+   "(?<![^\\W\\d_])Euharističnoj, e onda(?![^\\W\\d_])",
+   "Euharističnoj, e onda"
+  ],
+  [
+   "(?<![^\\W\\d_])F e 1 i c i(?![^\\W\\d_])",
+   "Felici"
+  ],
+  [
+   "(?<![^\\W\\d_])gdje boravi kao u svom(?![^\\W\\d_])",
+   "gdje boravi kao u svom"
+  ],
+  [
+   "^.{0,4}e M P .{5,60}je potrebno, da sam Mu blizu",
+   "On je posve sam! O da, kako li Mu je potrebno, da sam Mu blizu!"
+  ],
+  [
+   "se nadam svemu\\..{5,40}, najveća sreća, da ja ostajem uz Tvoj i tabernakul",
+   "se nadam svemu. Nije li to Tebi, o Isuse, najveća sreća, da ja ostajem uz Tvoj tabernakul"
+  ],
+  [
+   "r\\*.{0,4} u tajnosti gore Tabora",
+   "u sjajnosti gore Tabora"
+  ],
+  [
+   "Nedužnu sam je od.{5,40}je iznakazio\\. Nije ona.{3,25}Tebe dostojna",
+   "Nedužnu sam je od Tebe primio.... Grijeh ju je iznakazio. Nije ona više žrtva Tebe dostojna"
+  ],
+  [
+   "Vječni Bože .{2,30}sam opterećen",
+   "Vječni Bože, grijesima sam opterećen"
+  ],
+  [
+   "^Isus govori.{1,8}QC$",
+   "Isus govori:"
+  ],
+  [
+   "je\\. tisuću imam uzroka",
+   "je... tisuću imam uzroka"
+  ],
+  [
+   "više uzroka da se .{4,14}, da mi mudrost Isusova .{1,3}tkriva .{1,4}ta od moje",
+   "više uzroka da se nadam?... Razumije se, da mi mudrost Isusova ne otkriva ništa od moje"
+  ],
+  [
+   "\\.\\.\\. ali jegova dobrota",
+   "... ali Njegova dobrota"
+  ],
+  [
+   "Zar .{3,8} dala nebrojeno",
+   "Zar mi nije dala nebrojeno"
+  ],
+  [
+   "^u .{8,30}Ce, često puno nemira i tjeskobne Brige",
+   "Tvoje je srce često puno nemira i tjeskobne brige"
+  ],
+  [
+   "onu tajanstvenu .{1,4}ja predobiva",
+   "onu tajanstvenu moć, koja predobiva"
+  ],
+  [
+   "takovo blagozvučje, da ih s vese",
+   "takovo blagozvučje, da ih Bog s vese"
+  ],
+  [
+   "izjavi se spremf.{2,12}čudnovata",
+   "izjavi se spremnim — o čudnovata"
+  ],
+  [
+   "^.{1,8}ao sam ljudima sakramenat ljubavi, a pru.{5,30}rokli",
+   "Dao sam ljudima sakramenat ljubavi, a pružaju Mi kletve i prokli"
+  ],
+  [
+   "koji čas i boli .{8,40}tuge$",
+   "koji čas kliče od ufanja i ljubavi... čas jadikuje s tuge i boli."
+  ],
+  [
+   "otpočine",
+   "otpočine"
   ]
  ],
  "sub": [],
@@ -431,7 +614,9 @@
   "12, Srdačan poziv": "12. Srdačan poziv",
   "3. Trpi i šuti)": "3. Trpi i šuti!",
   "13. Pređragocjena Krv": "13. Predragocjena Krv",
-  "2. Vigilare non cesses! — Budi vazda budan": "2. Vigilare non cesses! – Budi vazda budan!"
+  "2. Vigilare non cesses! — Budi vazda budan": "2. Vigilare non cesses! – Budi vazda budan!",
+  "PREDGOVOR": "Predgovor",
+  "NAPUTAK": "Naputak"
  },
  "names": [
   "plamečak",
@@ -532,5 +717,6 @@
   "saradnju",
   "žeslo",
   "postepence"
- ]
+ ],
+ "keep": "^Ostavljam Isusu u Presvetom"
 }

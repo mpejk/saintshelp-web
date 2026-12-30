@@ -4,7 +4,7 @@
  "dates": "",
  "about": "Knjižica Glasnika Srca Isusova: kratak život sv. Josipa po Svetom pismu i predaji, te sv. Josip kao uzor i pomoć",
  "translator": "",
- "edition": "Naklada Glasnika Srca Isusova, Zagreb 1937. Izostavljene su litanije i molitve sv. Josipu na kraju knjižice.",
+ "edition": "Naklada Glasnika Srca Isusova, Zagreb 1937.",
  "written": "",
  "shelf": "lives",
  "order": 66,
@@ -14,8 +14,8 @@
  "twin": "",
  "evidence": "SVETI JOSIP. Zagreb 1937. Unutarnji naslov: Život sv. Josipa. Naklada Glasnika Srca Isusova, Zagreb 1937. Dozvolom Nadbiskupskog Duhovnog stola u Zagrebu 2. 3. 1937. br. 1967. i Starješinstva Družbe Isusove u Zagrebu 1. 3. 1937. br. 201. Tiskara Glasnika Srca Isusova u Zagrebu. (Vlastito čitanje snimke.)",
  "rights": "Tiskano u Zagrebu 1937. Pisac nije nigdje naveden: izdanje Glasnika Srca Isusova s odobrenjem Nadbiskupskog duhovnog stola i Starješinstva Družbe Isusove 1937.",
- "start": "^••• Život",
- "stop": "^Litan[lij]je sv\\. Josipa",
+ "start": "^••• Svetome",
+ "stop": "^Sadržaj I$",
  "heads": [
   [
    1,
@@ -29,6 +29,42 @@
  "titled": false,
  "run": "^\\W*\\d{1,3}\\W*$",
  "text": [
+  [
+   "^300 dana oprosta jedamput na dan\\. Pijo IX\\.$",
+   "\\n300 dana oprosta jedamput na dan. Pijo IX. ⏎\\n"
+  ],
+  [
+   "^\" Ovo se izostavi, kad se ne moli krunica,$",
+   ""
+  ],
+  [
+   "^Moliiva sv\\. Josipu u listopadu\\.$",
+   "\n••• Molitva sv. Josipu u listopadu\n"
+  ],
+  [
+   "^Devetnica sv\\. Josipu\\.\\n(?:[^\\n]*\\n)*?U RAZNIM POTREBAMA\\.$",
+   "\n••• Devetnica sv. Josipu\n\nMoli devet dana uzastopce litanije o sv. Josipu i ovu molitvicu: ⏎\n\nU raznim potrebama. ⏎\n"
+  ],
+  [
+   "^Molitva sv\\. Josipu za sretnu\\n(?:[^\\n]*\\n)*?smrt\\.$",
+   "\n••• Molitva sv. Josipu za sretnu smrt\n"
+  ],
+  [
+   "^Spomeni se\\.$",
+   "\n••• Spomeni se\n"
+  ],
+  [
+   "^Molitva sv\\. Josipu za sv\\. čistoću\\.$",
+   "\n••• Molitva sv. Josipu za sv. čistoću\n"
+  ],
+  [
+   "^Litanlje sv\\. Josipa\\.\\n(?:[^\\n]*\\n)*?Pomolimo se\\.$",
+   "\n••• Litanije sv. Josipa\n\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče nebeski, Bože, smiluj se nama. ⏎ Sine, Otkupitelju svijeta, Bože, smiluj se nama. ⏎ Duše Sveti, Bože, smiluj se nama. ⏎ Sveto Trojstvo, jedan Bože, smiluj se nama.\n\nSveta Marijo, moli za nas! ⏎ Sveti Josipe, ⏎ Slavni porode Davidov, ⏎ Svjetlosti patrijarha, ⏎ Zaručniče Bogorodice, ⏎ Stidljivi čuvaru Djevice, ⏎ Hranitelju Sina Božjega, ⏎ Brižni branitelju Kristov, ⏎ Glavaru slavne obitelji, ⏎ Josipe pravedni, ⏎ Josipe prečisti, ⏎ Josipe premudri, ⏎ Josipe jaki, ⏎ Josipe pokorni, ⏎ Josipe vjerni, ⏎ Ogledalo strpljivosti, ⏎ Ljubitelju siromaštva, ⏎ Uzore radnika, ⏎ Uresu domaćega života, ⏎ Čuvaru Djevica, ⏎ Potporo obitelji, ⏎ Utjeho bijednih, ⏎ Ufanje bolesnih, ⏎ Zaštitniče umirućih, ⏎ Strahu zlih duhova, ⏎ Pokrovitelju svete Crkve,\n\nJaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj se nama.\n\nSveć.: Postavio ga je gospodarom doma svojega. ⏎ Puk. I poglavicom svega imanja svojega.\n\nPomolimo se. ⏎\n"
+  ],
+  [
+   "^SVETOME JOSIPU\\n(?:[^\\n]*\\n)*?U Boga posve zaroniti\\.$",
+   "\n••• Svetome Josipu\n\nUči nas moliti, uči poslovati, ⏎ S Isusom, Marijom uvijek drugovati, ⏎ Varavih sviju taština se kloniti, ⏎ U Boga posve zaroniti.\n"
+  ],
   [
    "(?m)^ŽIVOT SV\\. JOSIPA(?=\\n+\\s*1\\. Dom)$",
    "\n\n••• Život sv. Josipa\n\n"
@@ -552,7 +588,40 @@
   [
    "(?<![\\w])neugod\\.no(?![\\w])",
    "neugodno"
+  ],
+  [
+   "(?<![^\\W\\d_])viernoj skrbi bi povierena(?![^\\W\\d_])",
+   "vjernoj skrbi bi povjerena"
+  ],
+  [
+   "(?<![^\\W\\d_])presvetoj Majci svojoj(?![^\\W\\d_])",
+   "presvetoj Majci svojoj"
+  ],
+  [
+   "(?<![^\\W\\d_])častimo na zemlii(?![^\\W\\d_])",
+   "častimo na zemlji"
+  ],
+  [
+   "(?<![^\\W\\d_])neiskazanom providnosti(?![^\\W\\d_])",
+   "neiskazanom providnosti"
+  ],
+  [
+   "(?<![^\\W\\d_])u “vako doba(?![^\\W\\d_])",
+   "u svako doba"
+  ],
+  [
+   "(?<![^\\W\\d_])neoskvr« njenom(?![^\\W\\d_])",
+   "neoskvrnjenom"
+  ],
+  [
+   "(?<![^\\W\\d_])preminu« ti(?![^\\W\\d_])",
+   "preminuti"
+  ],
+  [
+   "(?<![^\\W\\d_])tvoju pomoć\\.\\*\\)",
+   "tvoju pomoć.)"
   ]
  ],
- "names": []
+ "names": [],
+ "first": "Svetome Josipu"
 }

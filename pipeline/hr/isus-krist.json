@@ -16,6 +16,450 @@
  "rights": "Tiskano 1925. u Zagrebu; pisac umro 28. listopada 1933. (više od 70 godina).",
  "text": [
   [
+   "\\A[\\s\\S]*?(?=\\n[^\\n]*SKROVNI\\s+ŽIVOT)",
+   "••• Predgovor\n\nVećina kršćana poznaje Isusa samo po nekim crticama, što su ih čuli još u školi, ili po odlomcima iz evanđelja, što se čitaju u crkvi. Kad bi pobliže znali, kako je Spasitelj živio, molio, naučavao, trpio, umro i zašto je to učinio, više bi Ga ljubili, postali bi bolji kršćani.\n\nTo me je potaklo, da napišem život Isusov, kako Ga prikazuju sva četiri evanđelista. Njihova djela odlikuju se kratkoćom, kojoj je trebalo dodati, što se čita između redaka. Tako pišu evanđelisti, da su Isusa razapeli na križ, pa je za bolje razumijevanje trebalo pobliže opisati taj način smrti. Istočni pisci imadu življu maštu, pripovijedanje je njihovo valjalo za nas više puta premostiti, nadopuniti, da se vidi, kako jedna misao teče iz druge. Ipak nijesam u svome tumačenju napisao nijedne izreke, koja nije osnovana na riječima Svetoga Pisma.\n\nEvanđelja su pisana prije devetnaest vijekova. Drugi su onda živjeli narodi, druge su prilike bile na svijetu, koje sam morao opisati. Tko ne zna iz povijesti, kakvi su ljudi bili Pilat, Herod i drugi poglavice židovski, ne bi pravo razumio, što Sv. Pismo o njima govori.\n\nŠto evanđelje pripovijeda, događalo se na istoku, gdje ljudi i danas živu po drugim običajima. I na te se običaje trebalo obazreti, jer nam lijepo tumače Sv. Pismo. Da vidim Svetu Zemlju i upoznam istočne običaje, boravio sam godinu dana u Palestini, te sam na konju i na devi obišao sva mjesta, što ih je Isus posvetio stopama Svojim. Koliki kršćani žude da vide Svetu Zemlju! Da njihovoj želji bar donekle zadovoljim, opisao sam ponajglavnija sveta mjesta, koliko je to dopuštao prostor knjige.\n\nPrva mi je briga bila, da smisao svetih riječi prikažem, kako ga razlaže Crkva i sveti Oci. Nema težega mjesta u evanđelju, kojega nijesam u ovoj knjizi razjasnio. Toliko puta morao sam u to ime zanimljiva pripovijedača žrtvovati suhome tumaču. Htio sam da prikažem ne samo život Isusov, koji će čitatelj pročitati pa odložiti, već sam ujedno želio da napišem i tumač evanđelju, za kojim će kršćanin i opet posegnuti, kad naiđe na kakvo nejasno mjesto.\n\nGlavna je svrha ovoj knjizi, da prikaže život Isusov i protumači Sveto Pismo. Ali se više puta nijesam mogao ustegnuti, da ne upozorim na lijepa mjesta evanđelja i ne istaknem kakvu pouku. Bilo mi je pišući ovu knjigu, kao da se šećem u perivoju, pa nijesam mogao da ne pokažem, kako lijepo miriše cvijeće u Božjemu vrtu.\n\nZahvaljujući Gospodinu za užitak, s kojim sam knjigu pisao, želim samo, da se i čita s istom ljubavi k Isusu Kristu, kojom je pisana. Koja sam djela upotrijebio pišući ovu knjigu, navodim na kraju trećega sveska.\n\nU Zagrebu o Uskrsu svete godine 1925.\n\nDr Rudolf Vimer.\n\n"
+  ],
+  [
+   "bolest,\\s+A\\s+ljeko-[\\s\\S]{0,100}?ribnjaka",
+   "bolest. A ljekovita voda ne pomaže samo prvome, već i mnogim drugima.\n\nU trijemu pokraj ribnjaka"
+  ],
+  [
+   "u\\s+kraljevstvo\\s+Božje\\*[\\s\\S]{0,60}?usudili\\s+Židovi\\s+više\\s+ništa[\\s\\S]{0,50}?da\\s+se\\s+s",
+   "u kraljevstvo Božje.\n\nOd tog časa nijesu se usudili Židovi više ništa pitati Isusa, jer su uvidjeli, da se s"
+  ],
+  [
+   "Treba\\s+odvojiti\\s+ZgZT0[\\s\\S]{0,50}?kako\\s+se\\s+Zemlja",
+   "Treba odvojiti njegov život od njegovih riječi, kako se zemlja"
+  ],
+  [
+   "nebu\\.\\s+Tedfai.{0,60}?ponizi[\\s\\S]{0,40}?Dijete",
+   "nebu. Jedini put, koji vodi u nebo, jest, da se ponizi i postane kao dijete. Dijete"
+  ],
+  [
+   "oskvrnuo\\s+subotu,\\s+;[\\s\\S]{0,80}?nju\\s+pohulio\\s+i\\s+na\\s+Boga[\\s\\S]{0,140}?opreznost",
+   "oskvrnuo subotu, već je po njihovu mnijenju pohulio i na Boga gradeći se jednak Bogu. Kako su istočnjaci razdražljive ćudi, samo je trijeznost i opreznost"
+  ],
+  [
+   "(?<!\\w)U[\\W_]+Galileji[\\W_]+je[\\W_]+bilo(?!\\w)[\\s\\S]{0,89}?(?<!\\w)naroaa[\\W_]+da[\\W_]+su[\\W_]+gornje(?!\\w)",
+   "U Galileji je bilo toliko tuđega naroda, da su gornje"
+  ],
+  [
+   "(?<!\\w)vratima[\\W_]+Ženske[\\W_]+su[\\W_]+bile(?!\\w)[\\s\\S]{0,131}?(?<!\\w)muškaraca[\\W_]+ogradom[\\W_]+preko[\\W_]+koje(?!\\w)",
+   "vratima. Ženske su bile odijeljene od muškaraca ogradom, preko koje"
+  ],
+  [
+   "(?<!\\w)stajao[\\W_]+je[\\W_]+otac[\\W_]+bez(?!\\w)[\\s\\S]{0,103}?(?<!\\w)eledao[\\W_]+sina[\\W_]+svoga[\\W_]+A(?!\\w)",
+   "stajao je otac bez daha i raširenim očima gledao sina svoga. A"
+  ],
+  [
+   "s[\\W_]+Isusom[\\W_]+na[\\W_]+nije[\\W_]+išlo[\\W_]+u[\\W_]+glavu[\\W_]+zašto",
+   "s Isusom na Taboru, ' nije išlo u glavu, zašto"
+  ],
+  [
+   "a[\\W_]+Isus[\\W_]+se[\\W_]+zonu[\\W_]+jednu[\\W_]+kuću[\\W_]+da[\\W_]+otpocine[\\W_]+upitaše",
+   "a Isus se sklonuo u jednu kuću, da otpočine, upitaše"
+  ],
+  [
+   "(?<!\\w)u[\\W_]+Isusovu[\\W_]+kraljevstvu[\\W_]+gospo(?!\\w)[\\s\\S]{0,98}?(?<!\\w)Hnvati[\\W_]+ne[\\W_]+će[\\W_]+nikad(?!\\w)",
+   "u Isusovu kraljevstvu gospodovati, ne će nikad"
+  ],
+  [
+   "(?<!\\w)grob[\\W_]+Lazarov[\\W_]+te[\\W_]+uskrsnuti(?!\\w)[\\s\\S]{0,85}?(?<!\\w)a[\\W_]+živa[\\W_]+ga[\\W_]+dovesti(?!\\w)",
+   "grob Lazarov te uskrsnuti Lazara i živa ga dovesti"
+  ],
+  [
+   "(?<!\\w)na[\\W_]+grobu[\\W_]+a[\\W_]+i(?!\\w)[\\s\\S]{0,118}?(?<!\\w)Isusa[\\W_]+pa[\\W_]+i[\\W_]+Njemu(?!\\w)",
+   "na grobu, a i prijatelji s njima. To je i opet ganulo Isusa, pa i Njemu"
+  ],
+  [
+   "(?<!\\w)čovjek[\\W_]+mila[\\W_]+srca[\\W_]+koje(?!\\w)[\\s\\S]{0,95}?(?<!\\w)i[\\W_]+Tako[\\W_]+je[\\W_]+i(?!\\w)",
+   "čovjek mila srca, koje ljubi, koje žali i plače. Tako je i"
+  ],
+  [
+   "da[\\W_]+ga[\\W_]+uskrsne[\\W_]+Suze[\\W_]+busove[\\W_]+pokazivale[\\W_]+kako[\\W_]+je",
+   "da ga uskrsne. Suze su Isusove pokazivale, kako je"
+  ],
+  [
+   "(?<!\\w)rastu[\\W_]+iz[\\W_]+jednoga[\\W_]+tlk(?!\\w)[\\s\\S]{0,102}?(?<!\\w)u[\\W_]+središte[\\W_]+i[\\W_]+izvor(?!\\w)",
+   "rastu iz jednoga korjenja, tako je ljubav prema Bogu središte i izvor"
+  ],
+  [
+   "jer[\\W_]+prve[\\W_]+tri[\\W_]+govore[\\W_]+S[\\W_]+1[\\W_]+poštovan[\\W_]+prema[\\W_]+Bogu",
+   "jer prve tri govore o ljubavi i poštovanju prema Bogu"
+  ],
+  [
+   "(?<!\\w)se[\\W_]+valja[\\W_]+vladati[\\W_]+prema(?!\\w)[\\s\\S]{0,117}?(?<!\\w)ga[\\W_]+izabraše[\\W_]+farizeji[\\W_]+da(?!\\w)",
+   "se valja vladati prema bližnjemu.\n\nZakonoznanac, koga izabraše farizeji, da"
+  ],
+  [
+   "(?<!\\w)osim[\\W_]+Njega[\\W_]+I[\\W_]+ljubiti(?!\\w)[\\s\\S]{0,149}?(?<!\\w)abl[\\W_]+bližnjega[\\W_]+kao[\\W_]+samoga(?!\\w)",
+   "osim Njega. I dbjubiti Ga svim srcem i svim razumom i svom dušom i svom snagom, 1 ljubiti bližnjega kao samoga"
+  ],
+  [
+   "(?<!\\w)IsUSa[\\W_]+več[\\W_]+se[\\W_]+Pokazao(?!\\w)[\\s\\S]{0,97}?(?<!\\w)1[\\W_]+neustrašiv[\\W_]+I[\\W_]+zavrijedio(?!\\w)",
+   "Isusa, već se pokazao nepristran i neustrašiv. I zavrijedio"
+  ],
+  [
+   "(?<!\\w)u[\\W_]+kraljevstvo[\\W_]+Božje[\\W_]+9(?!\\w)[\\s\\S]{0,101}?(?<!\\w)nijesu[\\W_]+se[\\W_]+usudili[\\W_]+Židovi(?!\\w)",
+   "u kraljevstvo Božje.\n\nOd tog časa nijesu se usudili Židovi"
+  ],
+  [
+   "(?<!\\w)se[\\W_]+usudili[\\W_]+Židovi[\\W_]+više(?!\\w)[\\s\\S]{0,110}?(?<!\\w)1[\\W_]+da[\\W_]+se[\\W_]+s(?!\\w)",
+   "se usudili Židovi više ništa pitati Isusa, jer su uvidjeli, da se s"
+  ],
+  [
+   "(?<!\\w)njegovih[\\W_]+Treba[\\W_]+odvojiti[\\W_]+ZgZT(?!\\w)[\\s\\S]{0,102}?(?<!\\w)nieP[\\W_]+kako[\\W_]+se[\\W_]+Zemlja(?!\\w)",
+   "njegovih. Treba odvojiti njegov život od njegovih riječi, kako se zemlja"
+  ],
+  [
+   "(?<!\\w)pod[\\W_]+njihovim[\\W_]+tovarom[\\W_]+da(?!\\w)[\\s\\S]{0,102}?(?<!\\w)Pomamo[\\W_]+ga[\\W_]+objema[\\W_]+rukama(?!\\w)",
+   "pod njihovim tovarom. Kad hoćemo da dignemo teret, primamo ga objema rukama"
+  ],
+  [
+   "(?<!\\w)njih[\\W_]+zakon[\\W_]+tražio[\\W_]+v(?!\\w)[\\s\\S]{0,87}?(?<!\\w)rade[\\W_]+za[\\W_]+Boga[\\W_]+već(?!\\w)",
+   "njih zakon tražio.\n\nFarizeji ne rade za Boga, već"
+  ],
+  [
+   "(?<!\\w)je[\\W_]+Isusa[\\W_]+da[\\W_]+fZTrK(?!\\w)[\\s\\S]{0,87}?(?<!\\w)smrti[\\W_]+Svojoj[\\W_]+koja[\\W_]+će(?!\\w)",
+   "je Isusa, da govori o skoroj smrti Svojoj, koja će"
+  ],
+  [
+   "(?<!\\w)Ako[\\W_]+li[\\W_]+se[\\W_]+raspadne(?!\\w)[\\s\\S]{0,86}?(?<!\\w)mnogi[\\W_]+To[\\W_]+zrno[\\W_]+koje(?!\\w)",
+   "Ako li se raspadne, rodit će mnogi rod.«\n\nTo zrno, koje"
+  ],
+  [
+   "(?<!\\w)djecu[\\W_]+svoju[\\W_]+Zarobljenih[\\W_]+dr(?!\\w)[\\s\\S]{0,98}?(?<!\\w)tollk[\\W_]+raspeto[\\W_]+na[\\W_]+križ(?!\\w)",
+   "djecu svoju. Zarobljenih Židova bilo je toliko raspeto na križ"
+  ],
+  [
+   "(?<!\\w)se[\\W_]+dani[\\W_]+oni[\\W_]+Bila(?!\\w)[\\s\\S]{0,79}?(?<!\\w)ija[\\W_]+da[\\W_]+se[\\W_]+spase(?!\\w)",
+   "se dani oni.« Bila je Božja volja, da se spase"
+  ],
+  [
+   "(?<!\\w)kako[\\W_]+su[\\W_]+sretna[\\W_]+u(?!\\w)[\\s\\S]{0,137}?(?<!\\w)la[\\W_]+utjeha[\\W_]+kad[\\W_]+jednom(?!\\w)",
+   "kako su sretna dobra djeca svete matere Crkve! Kako je svakomu mila utjeha: kad jednom"
+  ],
+  [
+   "(?<!\\w)i[\\W_]+za[\\W_]+nas[\\W_]+T(?!\\w)[\\s\\S]{0,124}?(?<!\\w)htio[\\W_]+je[\\W_]+Isus[\\W_]+napokon(?!\\w)",
+   "i za nas.\n\nRiječima: »Ovo činite na moju uspomenu«, htio je Isus napokon"
+  ],
+  [
+   "(?<!\\w)hranio[\\W_]+je[\\W_]+Bog[\\W_]+Židove(?!\\w)[\\s\\S]{0,101}?(?<!\\w)g[\\W_]+bolju[\\W_]+hranu[\\W_]+Mana(?!\\w)",
+   "hranio je Bog Židove manom, a nama je dao mnogo bolju hranu. Mana"
+  ],
+  [
+   "(?<!\\w)da[\\W_]+ga[\\W_]+opomene[\\W_]+jie(?!\\w)[\\s\\S]{0,160}?(?<!\\w)uposori[\\W_]+apostole[\\W_]+kako[\\W_]+i(?!\\w)",
+   "da ga opomene, neka se ne pouzdaje toliko u sebe, već u pomoć Božju. Ujedno upozori apostole, kako i"
+  ],
+  [
+   "će[\\W_]+ih[\\W_]+pretrnfet[\\W_]+K[\\W_]+svoju[\\W_]+smrtnu[\\W_]+načinom[\\W_]+prekinu[\\W_]+nit",
+   "će ih pretrpjeti, kad mu silovitim načinom prekinu nit"
+  ],
+  [
+   "je[\\W_]+bila[\\W_]+nužda[\\W_]+Poovom[\\W_]+P[\\W_]+vu[\\W_]+sad[\\W_]+Simona[\\W_]+da",
+   "je bila nužda. Po ovom pravu nagnaše sad Simona, da"
+  ],
+  [
+   "(?<!\\w)Zvao[\\W_]+se[\\W_]+Josip[\\W_]+qmrt(?!\\w)[\\s\\S]{0,124}?(?<!\\w)snašla[\\W_]+Majku[\\W_]+Božju[\\W_]+poslije(?!\\w)",
+   "Zvao se Josip.\n\nVelikoj žalosti, što je snašla Majku Božju poslije"
+  ],
+  [
+   "groba[\\W_]+Zato[\\W_]+se[\\W_]+baa[\\W_]+Sina[\\W_]+u[\\W_]+kakvu",
+   "groba. Zato se bojala, da će joj baciti Sina u kakvu"
+  ],
+  [
+   "(?<!\\w)siromaštvo[\\W_]+nego[\\W_]+danas[\\W_]+rv(?!\\w)[\\s\\S]{0,102}?(?<!\\w)ovakve[\\W_]+tužne[\\W_]+brige[\\W_]+ubijale(?!\\w)",
+   "siromaštvo, nego danas.\n\nDok su ovakve tužne brige ubijale"
+  ],
+  [
+   "(?<!\\w)Isusovo[\\W_]+po[\\W_]+križu[\\W_]+u(?!\\w)[\\s\\S]{0,92}?(?<!\\w)vijeda[\\W_]+da[\\W_]+je[\\W_]+sad(?!\\w)",
+   "Isusovo po križu.\n\nOd davnine se pripovijeda, da je sad"
+  ],
+  [
+   "(?<!\\w)Sina[\\W_]+u[\\W_]+naručju[\\W_]+pokro(?!\\w)[\\s\\S]{0,95}?(?<!\\w)kjedo[\\W_]+lice[\\W_]+Njegovo[\\W_]+vrelim(?!\\w)",
+   "Sina u naručju pokropila je blijedo lice Njegovo vrelim"
+  ],
+  [
+   "Te[\\W_]+utješiti[\\W_]+Djevice[\\W_]+Sl[\\W_]+nsvka[\\W_]+Žalost[\\W_]+je[\\W_]+Tvoja",
+   "Te utješiti, Djevice, kćeri Sionska? Žalost je Tvoja"
+  ],
+  [
+   "zapovjediše[\\W_]+da[\\W_]+ne[\\W_]+pusta[\\W_]+m(?:[-¬]\\s*)?k[\\W_]+gaVeselo[\\W_]+vratiše[\\W_]+se[\\W_]+Židovi",
+   "zapovjediše, da ne pušta nikoga do groba.\n\nVeselo vratiše se Židovi"
+  ],
+  [
+   "(?<!\\w)ne[\\W_]+trebate[\\W_]+bojati[\\W_]+Om(?!\\w)[\\s\\S]{0,93}?(?<!\\w)boj[\\W_]+koji[\\W_]+su[\\W_]+Isusa(?!\\w)",
+   "ne trebate bojati. Oni treba da se boje, koji su Isusa"
+  ],
+  [
+   "(?<!\\w)lažne[\\W_]+svjedoke[\\W_]+njime[\\W_]+podmitih(?!\\w)[\\s\\S]{0,108}?(?<!\\w)lo[\\W_]+je[\\W_]+vojnike[\\W_]+strah(?!\\w)",
+   "lažne svjedoke, njime podmitili stražu.\n\nJoš nešto uznemirivalo je vojnike: strah"
+  ],
+  [
+   "to[\\W_]+dočuo[\\W_]+Pilat[\\W_]+om[\\W_]+Naookon[\\W_]+urediti[\\W_]+stvar[\\W_]+da[\\W_]+vojnicima",
+   "to dočuo Pilat, oni će već s njime urediti stvar, da vojnicima"
+  ],
+  [
+   "(?<!\\w)dozlogrdila[\\W_]+p[\\W_]+su[\\W_]+znali(?!\\w)[\\s\\S]{0,143}?(?<!\\w)nozvao[\\W_]+tobože[\\W_]+zanemarili[\\W_]+svoju(?!\\w)",
+   "dozlogrdila, pa su znali, da ne će nikad pozvati na red vojnike, što su tobože zanemarili svoju"
+  ],
+  [
+   "(?<!\\w)sto[\\W_]+su[\\W_]+mu[\\W_]+Židov(?!\\w)[\\s\\S]{0,112}?(?<!\\w)mogao[\\W_]+A[\\W_]+veliko[\\W_]+vijeće(?!\\w)",
+   "što su mu Židovi već u subotu natucali, kao da bi Isus mogao uskrsnuti. A veliko vijeće"
+  ],
+  [
+   "(?<!\\w)straža[\\W_]+da[\\W_]+je[\\W_]+z(?!\\w)[\\s\\S]{0,123}?(?<!\\w)pnšuljah[\\W_]+ka[\\W_]+grobu[\\W_]+odva(?:[-¬]\\s*)?lili(?!\\w)",
+   "straža da je zaspala! Apostoli bi se dakle prišuljali ka grobu, odvalili"
+  ],
+  [
+   "(?<!\\w)svjedočile[\\W_]+da[\\W_]+je[\\W_]+doista(?!\\w)[\\s\\S]{0,138}?(?<!\\w)ec[\\W_]+rane[\\W_]+njihova[\\W_]+malodušja(?!\\w)",
+   "svjedočile, da je doista uskrsnuo. Njima je Isus htio da izliječi rane njihova malodušja"
+  ],
+  [
+   "(?<!\\w)Njegove[\\W_]+pobjede[\\W_]+nad[\\W_]+sm(?!\\w)[\\s\\S]{0,103}?(?<!\\w)jsus[\\W_]+stoji[\\W_]+pred[\\W_]+njima(?!\\w)",
+   "Njegove pobjede nad smrti i paklom.\n\nOd veselja, što Isus stoji pred njima"
+  ],
+  [
+   "da[\\W_]+bi[\\W_]+se[\\W_]+mo[\\W_]+gso[\\W_]+pmvSL[\\W_]+Tako[\\W_]+patrijarh[\\W_]+Jakov",
+   "da bi se mogao prevariti. Tako patrijarh Jakov"
+  ],
+  [
+   "(?<!\\w)Vino[\\W_]+ulje[\\W_]+žito[\\W_]+voće(?!\\w)[\\s\\S]{0,231}?(?<!\\w)U[\\W_]+vrijeme[\\W_]+kralja[\\W_]+Aleksandra(?!\\w)",
+   "Vino, ulje, žito, voće, svega je toga bilo napretek, pa se izvozilo u susjedne pokrajine.\n\nAli je zato narod daleko zaostao u vjeri za narodom u Judeji. U vrijeme kralja Aleksandra"
+  ],
+  [
+   "(?<!\\w)obrt[\\W_]+Uz[\\W_]+to[\\W_]+je(?!\\w)[\\s\\S]{0,210}?(?<!\\w)Sredozemno[\\W_]+more[\\W_]+U[\\W_]+Galileji(?!\\w)",
+   "obrt. Uz to je Galileja jednako bila u doticaju sa stranim narodima, jer su je presijecale ceste, kojima je prolazila roba s istoka na Sredozemno more. U Galileji"
+  ],
+  [
+   "(?<!\\w)krajeve[\\W_]+nazivali[\\W_]+neznabožačka[\\W_]+Galileja(?!\\w)[\\s\\S]{0,332}?(?<!\\w)koji[\\W_]+su[\\W_]+smetali[\\W_]+slobodno(?!\\w)",
+   "krajeve nazivali neznabožačka Galileja.\n\nDružeći se mnogo sa stranim narodima ohladnjeli su Galilejci u vršenju Mojsijeva zakona. Mnogo je tomu bilo krivo, što su se između Galileje i Judeje kao klin zabili Samarijci, koji su smetali slobodno"
+  ],
+  [
+   "(?<!\\w)sve[\\W_]+Ga[\\W_]+je[\\W_]+hvalilo(?!\\w)[\\s\\S]{0,171}?(?<!\\w)sužanjstva[\\W_]+babilonskoga[\\W_]+Kad[\\W_]+je(?!\\w)",
+   "sve Ga je hvalilo.«\n\nŽidovske zbornice, bogomolje ili sinagoge nastadoše u vrijeme sužanjstva babilonskoga. Kad je"
+  ],
+  [
+   "(?<!\\w)u[\\W_]+Jerusolimu[\\W_]+bio[\\W_]+razoren(?!\\w)[\\s\\S]{0,258}?(?<!\\w)zbornicu[\\W_]+u[\\W_]+kojoj[\\W_]+bi(?!\\w)",
+   "u Jerusolimu bio razoren, nijesu Židovi mogli žrtvovati, pa im ostade jedina utjeha, da se javno i u društvu Bogu mole. Gdjegod se našlo više Židova, podigoše zbornicu, u kojoj bi"
+  ],
+  [
+   "(?<!\\w)i[\\W_]+čitanjem[\\W_]+svetih[\\W_]+knjiga(?!\\w)[\\s\\S]{0,410}?(?<!\\w)se[\\W_]+molili[\\W_]+a[\\W_]+u(?!\\w)",
+   "i čitanjem svetih knjiga. To nedjeljno sastajanje tako je Židovima prešlo u krv, da nijesu mogli bez njega živjeti, ni kad su se vratili u domovinu te sagradili novi hram. Pokraj hrama podigoše zbornice, koje su za židovski narod bile mnogo važnije od hrama. U hramu su samo žrtvovali i Bogu se molili, a u"
+  ],
+  [
+   "(?<!\\w)propovijedali[\\W_]+raspravljali[\\W_]+o[\\W_]+budućem(?!\\w)[\\s\\S]{0,483}?(?<!\\w)dao[\\W_]+zakon[\\W_]+Mojsijev[\\W_]+Po(?:[-¬]\\s*)?kuctvo(?!\\w)",
+   "Propovijedali, raspravljali o budućem Mesiji. Zbornice su bile njihovi domovi, što sačuvaše narodnu svijest i jedinstvo u Židova, koji su bili rasijani po cijelom svijetu.\n\nZbornicu su gradili obično u produljenom četverokutu, koji je sa dva reda stupova bio razdijeljen u tri dijela. Pročelje i unutrašnjost zgrade ukrasili bi, što se ljepše dalo. U židovskim bogomoljama nije bilo žrtvenika, jer se smjelo žrtvovati samo u hramu, ali i nikakvih slika, jer toga nije dao zakon Mojsijev. Pokućtvo"
+  ],
+  [
+   "(?<!\\w)dnu[\\W_]+zbornice[\\W_]+ormar[\\W_]+za(?!\\w)[\\s\\S]{0,113}?(?<!\\w)na[\\W_]+njemu[\\W_]+štionik[\\W_]+za(?!\\w)",
+   "dnu zbornice ormar za svete knjige, u sredini povišen pod, na njemu štionik za"
+  ],
+  [
+   "(?<!\\w)je[\\W_]+dijelu[\\W_]+zbornice[\\W_]+bilo(?!\\w)[\\s\\S]{0,279}?(?<!\\w)Ženske[\\W_]+su[\\W_]+bile[\\W_]+odije(?!\\w)",
+   "je dijelu zbornice bilo nekoliko sjedala za časnije članove, koji su gledali licem prema ulazu. U donjem je dijelu bilo mjesto za druge članove, koji su leđa okrenuli vratima. Ženske su bile odijeljene"
+  ],
+  [
+   "(?<!\\w)li[\\W_]+da[\\W_]+budeš[\\W_]+zdrav(?!\\w)[\\s\\S]{0,655}?(?<!\\w)Ustani[\\W_]+uzmi[\\W_]+svoju[\\W_]+postelju(?!\\w)",
+   "li da budeš zdrav?«\n\nBolesnik nije razumio, kud Isus smjera tim pitanjem, ali mu je bilo milo, što se neznani stranac zanima za njega, pa odgovori:\n\n»Gospodine, nemam čovjeka, da me spusti u ribnjak, kad se zamuti voda, a dok se ja s mukom dovučem, već je drugi sišao prije mene.«\n\nTako se jadnik izjadao i pokazao, kako strpljivo podnosi svoju bolest. Tim je riječima izdaleka zamolio Isusa za pomoć, da ga turi u vodu, kad se uzbiba. Isusu nije toga trebalo. Ne čekajući, da se voda uzmuti, reče mu kratko i odlučno:\n\n»Ustani, uzmi svoju postelju"
+  ],
+  [
+   "(?<!\\w)pokazao[\\W_]+da[\\W_]+je[\\W_]+jednak(?!\\w)[\\s\\S]{0,333}?(?<!\\w)je[\\W_]+Isus[\\W_]+oskvrnuo[\\W_]+subotu(?!\\w)",
+   "pokazao, da je jednak Ocu nebeskomu, navodeći svjedočanstva za svoju tvrdnju. Govor Mu teče kao bujica, a riječi udaraju kao bat po zlobi židovskoj.\n\n»Otac moj,« započe Isus, »radi od početka svijeta, te izdržava i upravlja svijet i u subotu. Tako činim i ja.«\n\nKako nitko za to ne kori Oca, tako ne može ni Njemu zamjerati, što čini dobro u subotu. Osuđivati Njega, da je povrijedio subotu, znači osuđivati samoga Boga. Te riječi raspališe poglavice židovske. Ne samo da je Isus oskvrnuo subotu"
+  ],
+  [
+   "(?<!\\w)pohulio[\\W_]+i[\\W_]+na[\\W_]+Boga(?!\\w)[\\s\\S]{0,1702}?(?<!\\w)Zaista[\\W_]+zaista[\\W_]+vam[\\W_]+kažem(?!\\w)",
+   "pohulio i na Boga gradeći se jednak Bogu. Kako su istočnjaci razdražljive ćudi, samo je trijeznost i opreznost sačuvala Isusa, da nijesu navalili na Nj. Ali Isus nije porekao ni slova od onog, što je rekao. Kad su se Židovi nešto umirili, nastavi dokazivati svoje Božansko podrijetlo. Govorio je s tolikim dostojanstvom, da se protivnici nijesu više usudili prekidati Ga.\n\n»Zaista, zaista vam kažem, ne može Sin da učini ništa od svoje namisli ili proti volji Očevoj, nego što vidi, da Otac čini, to čini i Sin. Razlog je tomu, što je iste naravi s Ocem i što Ga Otac ljubi, pa Mu pokazuje, što da čini. A dat će Mu da čini mnogo veća djela, nego što je ozdraviti trideset i osam godišnjega bolesnika. Još će se Židovi više čuditi Njegovoj moći, kad vide, kako oživljuje i sudi. Kako Otac podiže duhovno i tjelesno mrtve, te ih oživljava, tako i Sin oživljava, koga hoće. Otac ne sudi nikomu mimo Sina, već sav sud dade Sinu, da sudi u ime Očevo i u ime svoje. Učinio je to, da svi poštuju Sina istim načinom, kako poštuju Oca. Tko ne poštuje Sina, ne poštuje ni Oca, koji Ga je poslao s neba. »Zaista, zaista vam kažem, tko se pokorava mojoj riječi, to jest evanđelju mome, taj je prešao od smrti zablude na život istine, tomu duša živi u posvetnoj milosti, po kojoj ima pravo na vječni život. Takav ne će biti osuđen, već prelazi iz smrti u vječni život.« Cio svijet je kao groblje, na kom leže duhovni mrtvaci bez života. Na tom groblju čut će se najednom glas Sina Božjega, i koji Mu ro se odazovu, ustat će kao preporođeni. »Zaista, zaista vam kažem"
+  ],
+  [
+   "(?<!\\w)Isus[\\W_]+primi[\\W_]+ga[\\W_]+za(?!\\w)[\\s\\S]{0,422}?(?<!\\w)Apostolima[\\W_]+koji[\\W_]+nijesu[\\W_]+bili(?!\\w)",
+   "Isus, primi ga za ruku i dječak ustane zdrav. Izašao je iz njega đavao, te je pročuo i počeo govoriti, a ostavila ga i padavica. Književnici, što navališe na apostole, posramiše se, a narod se divio, kako je silan Isus, koji je tako tvrdokorna đavla jednom riječi istjerao iz dječaka.\n\nApostolima, koji nijesu bili"
+  ],
+  [
+   "(?<!\\w)vaše[\\W_]+to[\\W_]+jest[\\W_]+upamti(?!\\w)[\\s\\S]{0,151}?(?<!\\w)jer[\\W_]+je[\\W_]+unapred[\\W_]+znao(?!\\w)",
+   "vaše« to jest, upamtite dobro ove riječi«, jer će doći dani, kad će narod drugačije misliti i govoriti o Njemu. »Sin čovječji treba da se preda u ruke čovječje«, to jest, opakim ljudima. »I ubit će ga, ali ne zauvijek, jer će treći dan uskrsnuti.« Kako dobar učitelj opetuje, što đacima ide teško u glavu, tako je Isus iznova govorio apostolima o muci Svojoj. Htio je da ih izliječi od predrasuda, što ih skovaše Židovi o Mesiji. Smrt Njegova ne će ih toliko sablazniti, kad se sjete, kako ih je Isus davno upozorio na nju. Vidjet će, da je Isus trpio od Svoje volje, jer je unapred znao"
+  ],
+  [
+   "(?<!\\w)razumjeli[\\W_]+riječi[\\W_]+Isusovih[\\W_]+Ne(?!\\w)[\\s\\S]{0,435}?(?<!\\w)stiže[\\W_]+Isus[\\W_]+na[\\W_]+ovom(?!\\w)",
+   "razumjeli riječi Isusovih. Ne zato, što im nijesu bile jasne, već što su se protivile nazoru, koji su imali o Isusu. Vidjeli su, kako se Isusu pokoravaju ljudi, priroda i đavoli, pa nijesu mogli pojmiti, kako bi Sin Božji morao trpjeti i umrijeti. Zašto bi to bilo? Zasada im je muka Isusova bila velika tajna, u kojoj je Bog pokazao Svoju duboku mudrost i veliku moć. Prvi put su slušali proroštvo Isusovo s negodovanjem, jer su držali, da je nedostojno Sina Božjega da trpi. Ali kad je Isus danas po drugi put napomenuo Svoju muku i smrt, bilo im je jasno, da nešto mora biti na stvari. I bude im silno žao Isusa, što će trpjeti.\n\nŠto čovjeku nije ugodno, o tom rado ne govori. Tako i apostoli nijesu molili Isusa, da im Svoje riječi pobliže protumači od straha, da ne čuju što gore ili neugodnije. Još im je bilo u pameti, kako je Isus ukorio svetoga Petra, kad Mu je nešto prigovorio u toj stvari. A Isus opet ne htjede dalje govoriti o Svojoj smrti, da apostole odviše ne rastuži.\n\nPorez na hram.\n\nada stiže Isus na ovom"
+  ],
+  [
+   "apostoli[\\W_]+Isusa[\\W_]+jer[\\W_]+je[\\W_]+raspru[\\W_]+Tko[\\W_]+primi[\\W_]+jedno[\\W_]+takvo",
+   "apostoli Isusa, jer je respru njihovu riješio načinom, kakvom se ni najmanje nijesu nadali. Koliko vrijede kod Boga maleni, pokaza Isus sada i po brizi, koju želi, da im posvetimo, i po grožnji, kojom se prijeti njihovim zavodnicima.\n\n»Tko primi jedno takvo"
+  ],
+  [
+   "(?<!\\w)primi[\\W_]+prima[\\W_]+Onoga[\\W_]+koji(?!\\w)[\\s\\S]{0,121}?(?<!\\w)Blaženu[\\W_]+nauka[\\W_]+koja[\\W_]+je(?!\\w)",
+   "primi, prima Onoga, koji je Mene poslao.« Dobročinstvo učinjeno malenome bit će tako naplaćeno, kao da je učinjeno samome Bogu. Blažena nauka, koja je"
+  ],
+  [
+   "od[\\W_]+ovih[\\W_]+malenih[\\W_]+koji[\\W_]+49[\\W_]+da[\\W_]+ne[\\W_]+ispliva[\\W_]+Manje",
+   "od ovih malenih, koji vjeruju u mene, bolje bi bilo, da sebi objesi mlinski kamen, što ga okreće magare, o vrat svoj i da se baci u dubinu morsku.« Prije nego bi u staro vrijeme osuđenoga na smrt utopili, objesili su mu kamen o vrat da ne ispliva. Manje"
+  ],
+  [
+   "(?<!\\w)je[\\W_]+sve[\\W_]+bilo[\\W_]+badava(?!\\w)[\\s\\S]{0,226}?(?<!\\w)Tako[\\W_]+je[\\W_]+po(?:[-¬]\\s*)?sječena[\\W_]+smokva(?!\\w)",
+   "je sve bilo badava. Židovi ustrajaše u tvrdokornosti svojoj i nađoše zasluženu kazan. Njihov je narod odbačen, a hram razoren. Tako je posječena smokva"
+  ],
+  [
+   "(?<!\\w)kako[\\W_]+je[\\W_]+u[\\W_]+Njemu(?!\\w)[\\s\\S]{0,125}?(?<!\\w)kako[\\W_]+Isus[\\W_]+plače[\\W_]+rekoše(?!\\w)",
+   "kako je u Njemu nježno srce, ali i kako je volio Lazara.\n\nKad vidješe, kako Isus plače, rekoše"
+  ],
+  [
+   "(?<!\\w)kako[\\W_]+Ga[\\W_]+je[\\W_]+ljubio(?!\\w)[\\s\\S]{0,302}?(?<!\\w)židovski[\\W_]+grobovi[\\W_]+uklesani[\\W_]+su(?!\\w)",
+   "kako Ga je ljubio!«\n\nA drugi primjetiše:\n\n»Nije li mogao ovaj, koji je otvorio oči rođenome slijepcu, učiniti, da ovaj ne umre?« Dati komu vid mnogo je teže, nego zaustaviti bolest. Pitanjem svojim kao da Mu se rugaju, što nije mogao obraniti od smrti Lazara, za kojim plače. Ako nije mogao ozdraviti Lazara, onda nije čudotvorac, a ako ga je zanemario ozdraviti, zašto plače za onim, koga je pustio da umre? Slušajući te riječi nanovo se Isus zgrozi nad njihovom tvrdokornošću.\n\nŽidovski grobovi uklesani su"
+  ],
+  [
+   "(?<!\\w)reče[\\W_]+Isus[\\W_]+kratko[\\W_]+i(?!\\w)[\\s\\S]{0,138}?(?<!\\w)i[\\W_]+na[\\W_]+samu[\\W_]+riječ(?!\\w)",
+   "reče Isus kratko i odlučno:\n\n»Odvalite kamen!« Kamen bi se maknuo bio i na samu riječ"
+  ],
+  [
+   "(?<!\\w)Lazara[\\W_]+pa[\\W_]+da[\\W_]+se(?!\\w)[\\s\\S]{0,304}?(?<!\\w)kad[\\W_]+su[\\W_]+poslanici[\\W_]+Martini(?!\\w)",
+   "Lazara, pa da se onda uvjere, da je doista uskrsnuo. Tad ne će reći jedni: »To je on«, a drugi: »To nije on« kako su govorili kod slijepca od rođenja.\n\nU taj čas zaboravila je Marta na sve i bila samo sestra pokojnoga brata svoga. Držala je, da Isus hoće Lazara još jednom vidjeti, i bude joj strašno, da ga vidi onako natrula, pa da im ostane odvratna uspomena na njega. Kad htjedoše ljudi da maknu kamen ispred groba, upade Marta riječima:\n\n»Gospodine,« moleći time za oproštenje, što se protivi zapovijedi Isusovoj, »već zaudara, jer su četiri dana, otkako je u grobu.« Lazar je umro isti dan, kad su poslanici Martini"
+  ],
+  [
+   "(?<!\\w)naroda[\\W_]+i[\\W_]+njihova[\\W_]+grada(?!\\w)[\\s\\S]{0,240}?(?<!\\w)Tada[\\W_]+reče[\\W_]+kralj[\\W_]+slugama(?!\\w)",
+   "naroda i njihova grada. Rimljani su bili samo bič srdžbe i osvete Božje. Jedne su Židove ubili, druge odveli u roblje, a Jerusolim razorili.\n\nTada reče kralj slugama"
+  ],
+  [
+   "(?<!\\w)izabraše[\\W_]+farizeji[\\W_]+da[\\W_]+Isusu(?!\\w)[\\s\\S]{0,236}?(?<!\\w)da[\\W_]+Mu[\\W_]+nitko[\\W_]+nije(?!\\w)",
+   "izabraše farizeji, da Isusu stavi pitanje, učinio je to s namjerom, da se s Isusom zakvači. Ali je odgovor Isusov bio tako jasan, lijep i odlučan, da Mu nitko nije"
+  ],
+  [
+   "(?<!\\w)primjetit[\\W_]+Uz[\\W_]+to[\\W_]+se(?!\\w)[\\s\\S]{0,383}?(?<!\\w)Dobro[\\W_]+Učitelju[\\W_]+pravo[\\W_]+si(?!\\w)",
+   "primjetiti. Uz to se zakonoznanca silno dojmila Isusova ličnost i zamjerni Njegov mir. Tako se i njemu dogodilo kao onim slugama, što ih posla veliko vijeće, da Isusa ulove, a oni se slušajući Isusa preobratiše u Njegove štovatelje. Ni on nije mogao, a da Isusa još ne pohvali riječima:\n\n»Dobro, Učitelju, pravo si"
+  ],
+  [
+   "(?<!\\w)drugoga[\\W_]+osim[\\W_]+Njega[\\W_]+I(?!\\w)[\\s\\S]{0,109}?(?<!\\w)i[\\W_]+svom[\\W_]+dušom[\\W_]+i(?!\\w)",
+   "drugoga osim Njega. I ljubiti Ga svim srcem i svim razumom i svom dušom i"
+  ],
+  [
+   "(?<!\\w)veće[\\W_]+je[\\W_]+od[\\W_]+svih(?!\\w)[\\s\\S]{0,401}?(?<!\\w)IsUSa[\\W_]+več[\\W_]+se[\\W_]+Pokazao(?!\\w)",
+   "veće je od svih žrtava paljenica, koje se pale Bogu u čast, i darova, što Mu se daruju na dar, te od svakoga vanjskoga štovanja,« koje je farizejima najviše vrijedilo.\n\nPo odgovoru vidio je Isus, da ga je zakonoznanac dobro shvatio. Njega nije zarazila silna ona mržnja, kojom su njegovi drugovi mrzili Isusa, već se pokazao"
+  ],
+  [
+   "(?<!\\w)su[\\W_]+Mu[\\W_]+četiri[\\W_]+škakljiva(?!\\w)[\\s\\S]{0,322}?(?<!\\w)su[\\W_]+Židovi[\\W_]+Isusa[\\W_]+toliko(?!\\w)",
+   "su Mu četiri škakljiva pitanja i uvijek su izvukli kraći kraj. Kad opet navale na Njega, bit će to samo silom, uz pomoć dobro oružanih vojnika, te lažima i klevetama.\n\nMesija sin Davidov.\n\nudući su Židovi Isusa toliko"
+  ],
+  [
+   "(?<!\\w)valja[\\W_]+da[\\W_]+narod[\\W_]+štuje(?!\\w)[\\s\\S]{0,129}?(?<!\\w)Sve[\\W_]+dakle[\\W_]+sto[\\W_]+vam(?!\\w)",
+   "valja da narod štuje farizeje i zakonoznance i da im se pokorava. »Sve dakle, što vam"
+  ],
+  [
+   "(?<!\\w)djelima[\\W_]+njihovima[\\W_]+nemojte[\\W_]+raditi(?!\\w)[\\s\\S]{0,207}?(?<!\\w)naviještaju[\\W_]+riječ[\\W_]+Božju[\\W_]+dužni(?!\\w)",
+   "djelima njihovima nemojte raditi.«\n\nTo vrijedi ne samo za Židove već i za kršćane. Kada dakle zakoniti propovjednici naviještaju riječ Božju, dužni"
+  ],
+  [
+   "(?<!\\w)ma[\\W_]+dolazio[\\W_]+iz[\\W_]+nevrijednih(?!\\w)[\\s\\S]{0,130}?(?<!\\w)Da[\\W_]+su[\\W_]+farizeji[\\W_]+ljudi(?!\\w)",
+   "ma dolazio iz nevrijednih usta. Štovati valja njihovu službu, a čuvati se njihovih grijeha.\n\nDa su farizeji ljudi"
+  ],
+  [
+   "(?<!\\w)da[\\W_]+je[\\W_]+Bog[\\W_]+ostavio(?!\\w)[\\s\\S]{0,193}?(?<!\\w)između[\\W_]+svih[\\W_]+naroda[\\W_]+Mnogi(?!\\w)",
+   "da je Bog ostavio židovski hram, zapustio sveti grad, odbacio narod židovski, koga je sebi nekoć izabrao između svih naroda.\n\nMnogi"
+  ],
+  [
+   "(?<!\\w)slave[\\W_]+treba[\\W_]+da[\\W_]+Isus(?!\\w)[\\s\\S]{0,118}?(?<!\\w)Ako[\\W_]+zrno[\\W_]+pšenično[\\W_]+kad(?!\\w)",
+   "slave, treba da Isus umre mučeničkom smrti. To je pokazao jednom poredbom iz prirode.\n\n»Ako zrno pšenično, kad"
+  ],
+  [
+   "(?<!\\w)nijedan[\\W_]+narod[\\W_]+nije[\\W_]+toliko(?!\\w)[\\s\\S]{0,212}?(?<!\\w)narodu[\\W_]+židovskome[\\W_]+po[\\W_]+prorocima(?!\\w)",
+   "nijedan narod nije toliko pretrpio,« piše Flavije, jer to su bili dani osvete Božje, kojim se Bog često grozio narodu židovskome po prorocima"
+  ],
+  [
+   "(?<!\\w)pokajanjem[\\W_]+na[\\W_]+svetoj[\\W_]+ispovijedi(?!\\w)[\\s\\S]{0,155}?(?<!\\w)da[\\W_]+prinudimo[\\W_]+Božju[\\W_]+do(?:[-¬]\\s*)?brotu(?!\\w)",
+   "pokajanjem na svetoj ispovijedi, ali sveta misa najbolji je put, da prinudimo Božju dobrotu"
+  ],
+  [
+   "(?<!\\w)U[\\W_]+čudu[\\W_]+pitaju[\\W_]+se(?!\\w)[\\s\\S]{0,171}?(?<!\\w)na[\\W_]+svijetu[\\W_]+Krv[\\W_]+Sina(?!\\w)",
+   "U čudu pitaju se mnogi: zašto Bog ne kazni toliku oholost, lakomstvo i raskalašenost, što se širi na svijetu? Krv Sina"
+  ],
+  [
+   "(?<!\\w)neba[\\W_]+blaži[\\W_]+i[\\W_]+sustavi(?!\\w)[\\s\\S]{0,307}?(?<!\\w)djela[\\W_]+milosrđa[\\W_]+sto[\\W_]+ih(?!\\w)",
+   "neba, blaži i sustavlja gnjev Božji.\n\nMnogi od mile naše braće i roda preseliše se već u vječnost. I za njih prikazujemo svetu misu, da im dobri Bog bude milostiv sudac. Preminulima koristi sveta misa daleko više nego molitva, post i druga djela milosrđa, što ih"
+  ],
+  [
+   "(?<!\\w)i[\\W_]+najbolje[\\W_]+sredstvo[\\W_]+da(?!\\w)[\\s\\S]{0,129}?(?<!\\w)isProsimo[\\W_]+od[\\W_]+Gospodina[\\W_]+Boga(?!\\w)",
+   "i najbolje sredstvo, da odvratimo od sebe svako zlo i isprosimo od Gospodina Boga"
+  ],
+  [
+   "(?<!\\w)branitelj[\\W_]+koji[\\W_]+je[\\W_]+svomu(?!\\w)[\\s\\S]{0,162}?(?<!\\w)sa[\\W_]+svake[\\W_]+strane[\\W_]+optuženiku(?!\\w)",
+   "branitelj, koji je svomu štićeniku stao na desno. Malo podalje sjedi sa svake strane optuženiku"
+  ],
+  [
+   "(?<!\\w)na[\\W_]+smrt[\\W_]+samoga[\\W_]+Boga(?!\\w)[\\s\\S]{0,463}?(?<!\\w)kad[\\W_]+bi[\\W_]+dijete[\\W_]+diglo(?!\\w)",
+   "na smrt samoga Boga!\n\nTo je bio sud, koji je sazvala zavist i osveta, a vodila laž i zloba. Na tom sudu izrečena je najnepravednija osuda na svijetu.\n\nI sada se dogodi nevjerojatan događaj. Neki od sudaca, koji su Ga na smrt sudili, zaboraviše se tako daleko, te počeše na Isusa pljuvati, ćuškati Ga i udarati po Njemu šakom. To je za Isusa bila mnogo veća pogrda, nego kad bi sluga pljunuo na svoga gospodara, ili kad bi dijete diglo"
+  ],
+  [
+   "(?<!\\w)da[\\W_]+će[\\W_]+se[\\W_]+oko(?!\\w)[\\s\\S]{0,559}?(?<!\\w)osudu[\\W_]+na[\\W_]+muke[\\W_]+što(?!\\w)",
+   "da će se oko pet sati opet sastati, raziđoše se vijećnici kući, da malo otpočinu, pošto su po svome mnijenju učinili dobro i zaslužno djelo.\n\nPoslije osude predade Kajfa Isusa slugama, da Ga odvedu u zatvor. Ovi Ga uzeše i povedoše iz dvorane, gdje se držao sud, niz stepenice u prizemlje, a onda po svoj prilici preko dvorišta u jednu izbu, gdje je v čekao do jutra.\n\nOnim časom, kad koga osude na smrt, počinjemo osuđenoga žaliti. Smrt, koju će pretrpjeti, jest najveća zadovoljština za sve, što je učinio. Pomislimo li na strah, koji obuzima osuđenika, kad je čuo svoju smrtnu osudu; na muke, što"
+  ],
+  [
+   "(?<!\\w)načinom[\\W_]+prekinu[\\W_]+nit[\\W_]+života(?!\\w)[\\s\\S]{0,669}?(?<!\\w)onima[\\W_]+koji[\\W_]+Me[\\W_]+ćuškahu(?!\\w)",
+   "načinom prekinu nit života: snađe nas neko čuvstvo samilosti. Odatle je običaj kod svih boljih naroda, da osuđenomu ispune svaku moguću želju u posljednjim časovima života. Nema toga, tko bi se na smrt osuđenomu podsmjehivao, vrijeđao ga ili zlostavio.\n\nKod Isusa bilo je protivno. Kad su Ga doveli u zatvor, povedoše se i zle sluge za svojim gospodarima, te nastaviše zlostavljati Isusa. Da pokažu svoju prostotu i preziranje svoje spram Isusa, počeše Mu u lice pljuvati, nanoseći Mu tako najveću pogrdu. Drugi Ga ćuškahu, kao da nije vrijedan, da stoji među poštenim ljudima, a treći udarahu šakama po Njemu, kao da su htjeli, da Ga nestane. Tako se od riječi do riječi ispunilo na Isusu, što je prorok Isaija rekao o Mesiji: »Tijelo sam svoje dao, da Me biju, i obraze svoje onima, koji Me ćuškahu"
+  ],
+  [
+   "(?<!\\w)To[\\W_]+će[\\W_]+reći[\\W_]+mi(?!\\w)[\\s\\S]{0,498}?(?<!\\w)Pošto[\\W_]+se[\\W_]+vika[\\W_]+slegla(?!\\w)",
+   "To će reći: mi zahtijevamo, a za Njegovu krv uzimamo mi svu odgovornost na sebe. Ako Njegova krv vapije za osvetom, neka ova padne na nas. I kao da im nije dosta, što izazivlju osvetu Božju na svoju glavu dodaše: »i na našu djecu«. A to znači: ako ovaj čovjek umire nevin, neka Bog kazni ne samo nas, nego i naše potomke.\n\nPošto se vika slegla"
+  ],
+  [
+   "(?<!\\w)i[\\W_]+nad[\\W_]+rimskim[\\W_]+namjesnikom(?!\\w)[\\s\\S]{0,680}?(?<!\\w)zemlje[\\W_]+Među[\\W_]+njima[\\W_]+bilo(?!\\w)",
+   "i nad rimskim namjesnikom!\n\nRijetki su primjeri u svjetskoj povijesti, da bi cio narod počinio takav zločin. Šačica krvnika ili kakova pomamna stranka znala je katkada ubiti i nevina kralja. Ali ovakovi ljudi nikad ne zastupaju vaskoliki narod. Danas je pred Pilatovom palačom bio sakupljen tako reći sav narod židovski. To su bili vijećnici velikoga vijeća, predstavnici njihova najvećega zakonodavnog tijela. Uz njih se skupio puk iz Jerusolima i židovske zemlje. Među njima bilo"
+  ],
+  [
+   "(?<!\\w)i[\\W_]+na[\\W_]+djecu[\\W_]+našu(?!\\w)[\\s\\S]{0,375}?(?<!\\w)od[\\W_]+onih[\\W_]+koji[\\W_]+su(?!\\w)",
+   "i na djecu našu.«\n\nNije dugo potrajalo, i cio narod židovski stigla je zaslužena kazan Božja. Isus je bio osuđen godine 33., a već godine 70. razorili su Rimljani njihov grad i zauvijek uništili kraljevstvo židovsko. U to doba još su živjeli neki od onih, koji su"
+  ],
+  [
+   "(?<!\\w)Raspni[\\W_]+Ga[\\W_]+raspni[\\W_]+Ga(?!\\w)[\\s\\S]{0,1311}?(?<!\\w)Krv[\\W_]+Njegova[\\W_]+na[\\W_]+nas(?!\\w)",
+   "Raspni Ga, raspni Ga!« A djeca njihova bila su u najboljoj muževnoj dobi. Za sve zlo, što su učinili Sinu Božjemu, teško je Bog kaznio Židove i djecu njihovu. Na vazam je trpio Isus. A povijest nam kaže, da je rimski vođa Tito počeo podsjedati Jerusolim upravo na vazam. U Getsemaniju uloviše Isusa, a s Maslinske gore jurišahu Rimljani na grad i hram. Isusa kupiše za trideset srebrnika, a Tito je zauzevši Jerusolim, zarobio devedeset i sedam tisuća ljudi, pa se trideset Židova prodavalo za jedan srebrnik. Veselili su se Židovi, što je Herod obukao Isusa u bijelo odijelo, da Ga ruglu izvrgne. A Tit je dao dvije tisuće zarobljenih Židova obući u smiješno odijelo, pa ih tako uveo u rimsko kazalište. Kod bičevanja i raspinjanja svukoše Isusa do gola. Kad je koji Židov za podsjedanja Jerusolima utekao iz grada, svlačili bi ga Rimljani do gola, da nađu novaca, i parali živima trbuh misleći, da su progutali zlatne novce. »Krv Njegova na nas"
+  ],
+  [
+   "(?<!\\w)kad[\\W_]+su[\\W_]+Rimljani[\\W_]+zauzeli(?!\\w)[\\s\\S]{0,733}?(?<!\\w)Raspni[\\W_]+Ga[\\W_]+raspni[\\W_]+Ga(?!\\w)",
+   "kad su Rimljani zauzeli Jerusolim, bile su ulice pune krvi; u samom hramu tekla je krv potokom niza stube. Ne jedno polje, već sva okolina Jerusolima postala je Hakel d'ama, to jest zemlja natopljena krvlju. »Mi nemamo kralja, nego cara«, prosvjedovali su Židovi Pilatu. A rimski su ih carevi prezirali i gnjavili, dok ih nijesu rasprodali po svem svijetu. Od toga doba pa do danas taj je narod razasut po cijelome svijetu bez svoga židovskoga kralja, bez narodnoga hrama, u kome bi se žrtvovalo. »Raspni Ga, raspni Ga"
+  ],
+  [
+   "(?<!\\w)Isusa[\\W_]+A[\\W_]+rimski[\\W_]+vojnici(?!\\w)[\\s\\S]{0,221}?(?<!\\w)pribiti[\\W_]+na[\\W_]+križ[\\W_]+tako(?!\\w)",
+   "Isusa. A rimski vojnici, razjareni s tvrdoglavosti Židova, znali su poslije zauzeća Jerusolima u jedan dan po pet stotina Židova pribiti na križ tako"
+  ],
+  [
+   "(?<!\\w)do(?:[-¬]\\s*)?sta[\\W_]+drva[\\W_]+za[\\W_]+križeve(?!\\w)[\\s\\S]{0,199}?(?<!\\w)Pilat[\\W_]+je[\\W_]+Isusa[\\W_]+osudio(?!\\w)",
+   "dosta drva za križeve. Veće nevolje nije dosad vidio svijet. Doista: strašno je pasti u ruke Boga živoga!\n\nPilat je Isusa osudio"
+  ],
+  [
+   "(?<!\\w)ali[\\W_]+samo[\\W_]+za[\\W_]+cas(?!\\w)[\\s\\S]{0,435}?(?<!\\w)Kako[\\W_]+je[\\W_]+slijepa[\\W_]+i(?!\\w)",
+   "ali samo za čas. Pokraj svih čudesa ustrajali su Židovi u svojoj obmani. Nad smrti Isusovom tuži nebo, dršće zemlja, grobovi se otvaraju, pogani vjeruju, a Židovi ostaju okorjeli. Srca njihova bila su tvrđa od onih stijena, što su popucale. Nijesu li Židovi slika današnjih krštenih nevjernika? Kako je slijepa i"
+  ],
+  [
+   "(?<!\\w)sredstava[\\W_]+da[\\W_]+iskupi[\\W_]+tijelo(?!\\w)[\\s\\S]{0,124}?(?<!\\w)i[\\W_]+bilo[\\W_]+kamo[\\W_]+bi(?!\\w)",
+   "sredstava, da iskupi tijelo Njegovo, ni da Ga ukopa. Kad bi toga i bilo, kamo bi"
+  ],
+  [
+   "(?<!\\w)mrtvih[\\W_]+U[\\W_]+tim[\\W_]+riječima(?!\\w)[\\s\\S]{0,131}?(?<!\\w)Pravi[\\W_]+razlog[\\W_]+zašto[\\W_]+traže(?!\\w)",
+   "mrtvih.«\n\nU tim riječima vidi se i opet židovska lukavost. Pravi razlog, zašto traže"
+  ],
+  [
+   "(?<!\\w)dužnost[\\W_]+Kad[\\W_]+bi[\\W_]+ih(?!\\w)[\\s\\S]{0,176}?(?<!\\w)to[\\W_]+prije[\\W_]+sto[\\W_]+su(?!\\w)",
+   "dužnost. Kad bi ih i pozvao, kazali bi mu vojnici istinu, da se uklone kazni, a Pilat bi im vjerovao to prije, što su"
+  ],
+  [
+   "(?<!\\w)da[\\W_]+Ga[\\W_]+straže[\\W_]+vojnici(?!\\w)[\\s\\S]{0,120}?(?<!\\w)Apostoli[\\W_]+bi[\\W_]+se[\\W_]+dakle(?!\\w)",
+   "da Ga straže vojnici?« Ali straža da je zaspala! Apostoli bi se dakle"
+  ],
+  [
+   "(?<!\\w)nije[\\W_]+do[\\W_]+današnjega[\\W_]+dana(?!\\w)[\\s\\S]{0,179}?(?<!\\w)da[\\W_]+su[\\W_]+apostoli[\\W_]+ukrali(?!\\w)",
+   "nije do današnjega dana pronašla drugo, da protumači, kako je grob ostao prazan, osim plitke laži, da su apostoli ukrali"
+  ],
+  [
+   "(?<!\\w)neprijatelji[\\W_]+Isusovi[\\W_]+nijesu[\\W_]+ni(?!\\w)[\\s\\S]{0,147}?(?<!\\w)bi[\\W_]+navaljivali[\\W_]+na[\\W_]+uskr(?:[-¬]\\s*)?snuće(?!\\w)",
+   "neprijatelji Isusovi nijesu ni korak pokročili dalje. Ne znadu, čim bi navaljivali na uskrsnuće"
+  ],
+  [
+   "(?<!\\w)koji[\\W_]+su[\\W_]+Ga[\\W_]+u(?!\\w)[\\s\\S]{0,108}?(?<!\\w)Isus[\\W_]+na[\\W_]+putu[\\W_]+u(?!\\w)",
+   "koji su Ga u Getsemaniju tako brzo ostavili živa.\n\nIsus na putu u"
+  ],
+  [
+   "(?<!\\w)vijest[\\W_]+Kad[\\W_]+je[\\W_]+napokon(?!\\w)[\\s\\S]{0,171}?(?<!\\w)željno[\\W_]+tražio[\\W_]+jer[\\W_]+se(?!\\w)",
+   "vijest. Kad je napokon našao, za čim je silno težio, ne može lako vjerovati, da ima što je željno tražio, jer se"
+  ],
+  [
    "^[^\\n]{3,90}\\n\\n\\(?(Naslikao|U đakovačkoj katedrali|U zagrebačkoj crkvi)[^\\n]*$",
    ""
   ],
@@ -1098,9 +1542,13 @@
   [
    "^v ?(?=»? ?[A-ZČĆŠŽĐ])",
    ""
+  ],
+  [
+   "\\(KONAC\\s+TREĆE\\s+I\\s+POSLJEDNJE\\s+KNJIGE",
+   "\n\n••• Pišući ovo djelo poslužio se pisac ovim djelima\n\nDr L. Belser: Die Geschichte des Leidens und Sterbens des Herrn. Freiburg, 1903.\n\nB. P. Berthe: Jesus-Christ. Paris, 1909.\n\nE. Le Camus: La vie de N. S. Jesus-Christ. Paris, 1893.\n\nDausch & Tillmann: Die heil. Schrift des Neuen Testaments. Bonn, 1916.\n\nP. Didon: Jesus Christus. Regensburg, 1895.\n\nA. Edersheim: The Life and Times od Jesus the Messiah. London, 1904.\n\nF. Q. Farrar: The Life of Christ. London.\n\nL. Fillion: La saint Bible. Paris, 1895.\n\nL. Foinck S. J.: Die Parabeln des Herrn. Innsbruck, 1904. — Die Wunder des Herrn. Innsbruck, 1903. — Streifzuge durch die biblische Flora. Freiburg, 1900.\n\nO. Fouard: La vie de N. S. Jesus-Christ. Paris, 1896.\n\nB. Geikie: Hours with the Bible. London, 1896.\n\nDr A. Gihr: Das heil. Messopfer. Freiburg, 1897.\n\nDr I. Grimm: Das Leben Jesu. Regensburg, 1905.\n\nI. Grönings: Die Leidensgeschichte Jesu Christi. Freiburg, 1907.\n\nV. Guerin: La terre sainte. Paris, 1987.\n\nA. Kahr: Jesus Christus. Graz, 1923.\n\nDr. P. Keppler: Unseres Herrn Trost. Freiburg, 1914.\n\nI. Knabenbauer: Commentarius in 4 s. evangelia. Paris, 1892.\n\nI. M. Lagrange: Evangile selon saint Marc. Paris, 1915. — Evangile selon saint Matthieu. Paris, 1923. — Evangile selon saint Luc. Paris, 1921.\n\nF. Martin: Archeologie de la Passion. Paris.\n\nM. Meschler: Das Leben U. H. Jesu Christi. Freiburg, 1898. — Die Gabe des heil. Pfingsfestes. Freiburg, 1914.\n\nA. Nestlehner: Jesus Christus. Paderborn, 1911.\n\nM. I. Ollivier: La Passion. Paris, 1895.\n\nG. Papini: Histoire du Christ. Paris, 1922.\n\nDr. F. Pölzl: Kurzgefasster Kommentar zu den vier heil. Evangelien. Graz.\n\nDr F. Pölzl: Die Leidensgeschichte Jesus Christi. Graz, 1925.\n\nRosadi: Der Process Jesu. Wien, 1926.\n\nP. Rose: Evangile selon S. Matthieu, Marc, Luc. Paris, 1907.\n\nDr P. Schanz: Commentar ueber die heil. Evangelien. Freiburg, 1879.\n\nE. Schurer: Geschichte des jüdischen Volkes. Leipzig, 1901.\n\nI. Stalker: The Life of Jesus Christ. Edinburgh, 1891.\n\nM. Thiriet: L' evangile meditè avec les Pères. Paris, 1908.\n\n(KONAC TREĆE I POSLJEDNJE KNJIGE"
   ]
  ],
- "start": "^••• Prvi dio",
+ "start": "^••• Predgovor",
  "stop": "^\\(KONAC TREĆE I POSLJEDNJE KNJIGE",
  "cuts": [
   [
@@ -3367,28 +3815,8 @@
    "puta. Što"
   ],
   [
-   "Spoek[\\s\\S]*?retck' P3 56 i2Vozil u",
-   ""
-  ],
-  [
-   "ie zat narod[\\s\\S]*?Uz to je Gali-",
-   "[…] U vrijeme kralja Aleksandra Velikoga doseliše se u Galileju silni krivobošci, što ih je dovabila plodna zemlja, trgovina i obrt."
-  ],
-  [
-   "!elaJ[\\s\\S]*?°jima je Prola\\?lla ™ba",
-   "[…]"
-  ],
-  [
-   "Sredozemno more\\.[\\s\\S]*?ega naroaa",
-   "[…] U Galileji je bilo toliko […] naroda"
-  ],
-  [
    " Galileja\\. a",
    " Galileja."
-  ],
-  [
-   "D\\[“žećl[\\s\\S]*?zablh Samanjci,",
-   "[…] Samarijanci,"
   ],
   [
    "Jeruso hmom",
@@ -3407,10 +3835,6 @@
    "djelovao"
   ],
   [
-   ", jf lU Pokrahne gotovo[\\s\\S]*?Isusovi apostoli",
-   ". […] gotovo svi Isusovi apostoli"
-  ],
-  [
    "p!m Je suvs st\\.upio",
    "Čim je Isus stupio"
   ],
@@ -3419,16 +3843,8 @@
    "Tako se i danas"
   ],
   [
-   "Židovske zbornice, bogomolje ili sina-[\\s\\S]*?naltadoSe u vriieme",
-   "[…] u vrijeme"
-  ],
-  [
    "babilonskoga Kad",
    "babilonskoga. Kad"
-  ],
-  [
-   "nijesu ff-'[\\s\\S]*?Pocilgose",
-   "[…]"
   ],
   [
    "k ijima d Si proroci, da ih pute",
@@ -3443,14 +3859,6 @@
    "i zakon Mojsijev"
   ],
   [
-   "pSe sve ko-' vati",
-   "[…]"
-  ],
-  [
-   "o ne je ino sastajanje[\\s\\S]*?mnoso",
-   "[…]"
-  ],
-  [
    "sa™",
    "samo"
   ],
@@ -3463,64 +3871,16 @@
    "Pismo, naučali"
   ],
   [
-   "Mesiii Zbornice su[\\s\\S]*?lo,i Su bili vas«“i PO",
-   "Mesiji. […]"
-  ],
-  [
-   "izr U[\\s\\S]*?zakon Mojsijev\\.",
-   "[…]"
-  ],
-  [
-   "zTčLnkTvetoeaP™ p0višen, pod'",
-   "[…]"
-  ],
-  [
-   "bilo nekoliko u azu[\\s\\S]*?5sto za druge članove,",
-   "bilo […]"
-  ],
-  [
-   "°n su leđa[\\s\\S]*?i jciie",
-   "[…] Ženske su bile odijeljene"
-  ],
-  [
-   "ie nadu V1riW>[\\s\\S]*?lešl'",
-   "[…]"
-  ],
-  [
    "Bolest ,e",
    "Bolest je"
-  ],
-  [
-   "jV n;\\.™BOr[\\s\\S]*?okazao, kako strpljivo",
-   "?« […]"
-  ],
-  [
-   "IslTLZ[\\s\\S]*? u vodu, kad se uzbiba",
-   "[…]"
   ],
   [
    "‘  kano",
    ""
   ],
   [
-   "Boga\\. Te[\\s\\S]*?a\\. v može Sin da učini",
-   "[…]"
-  ],
-  [
-   "»Zaista, zaista v\\^m[\\s\\S]*?mrtvaci bez z  koji Mu",
-   ""
-  ],
-  [
-   "Iju čut će se[\\s\\S]*?kao preporođeni\\. ",
-   "[…] "
-  ],
-  [
    "vise ne ulazi ega Sliišaiući",
    "više ne ulazi u njega. Slušajući"
-  ],
-  [
-   "bez; daha i raširenim Srna",
-   "bez daha i raširenim […]"
   ],
   [
    "te napo on nade predPnogelsusove",
@@ -3535,20 +3895,8 @@
    "i mnogi rekoše: »"
   ],
   [
-   "za ru fdjSa'k ustane[\\s\\S]*?ci istjerao iz dječak\\.",
-   "za ruku […]"
-  ],
-  [
-   "na nije išlo[\\s\\S]*?ne, upitaše Ga nasamu\\.",
-   "[…] nije išlo u glavu, zašto nijesu oni mogli da izliječe dječaka. Kad se narod razišao, […] upitaše Ga nasamu."
-  ],
-  [
    "iSsa",
    "Isusa"
-  ],
-  [
-   "pouzdaš[\\s\\S]*?sus slikovno riječima\\.",
-   "[…]"
   ],
   [
    "Tai čas gdje",
@@ -3560,18 +3908,6 @@
   ],
   [
    " Zato tm",
-   ""
-  ],
-  [
-   ": dobro gvu[\\s\\S]*? za Svoju muku i smrt\\.",
-   ". […]"
-  ],
-  [
-   "\\. Ne Zašto[\\s\\S]*?Isusa, što će trpjeti\\.",
-   ". […]"
-  ],
-  [
-   "što čovjeku[\\s\\S]*?olili Isusa, da lmS  I",
    ""
   ],
   [
@@ -3611,14 +3947,6 @@
    "bogoslužje"
   ],
   [
-   "gospo- Hnvati[\\s\\S]*?Tedfai'put koji vod\\. u",
-   "[…] ne će nikad unići u društvo odabranih u nebu. Jedini put, koji vodi u"
-  ],
-  [
-   "po- £o diie e Dijete",
-   "[…] Dijete"
-  ],
-  [
    "i -ra zlobu Tako",
    "ni za zlobu. Tako"
   ],
@@ -3655,18 +3983,6 @@
    "su skupa s njime"
   ],
   [
-   "\\?voi orPt r[\\s\\S]*?Martm- ",
-   "[…] "
-  ],
-  [
-   "On će oPP1™\\?[\\s\\S]*?d“ “ “ bi kaal°' kat \\*",
-   "[…]"
-  ],
-  [
-   "uskrsnuti a\\^a£a\\? živa",
-   "[…] živa"
-  ],
-  [
    "u se tlo",
    "u selo,"
   ],
@@ -3691,36 +4007,8 @@
    "još jače"
   ],
   [
-   "prijatelji svnlin\\^- To jeo i opet",
-   "prijatelji […] To je i opet"
-  ],
-  [
-   "koje zali i „i Tako",
-   "koje žali i […] Tako"
-  ],
-  [
-   "Suze busove pokazivale[\\s\\S]*?u nježno srce, ali kak",
-   "[…]"
-  ],
-  [
    "’C VKadIvidferše",
    "Kad vidješe"
-  ],
-  [
-   "ljubio l«[\\s\\S]*?tvrdokornošću  g židovski",
-   "ljubio!« […] Židovski"
-  ],
-  [
-   "reče Isus kratko i odlucn\\.",
-   "reče Isus kratko i odlučno: […]"
-  ],
-  [
-   "° OdvStf[\\s\\S]*? pa da_se o da «\\*»\\. £\\*",
-   ""
-  ],
-  [
-   "&S «-[\\s\\S]*?voga\\. Držala ie, da Is",
-   ""
   ],
   [
    "SSKSff SuTaza ts\\.\\. dan\\.",
@@ -3731,60 +4019,16 @@
    ". Farizeji"
   ],
   [
-   "tik ,€ ljU-bar Prema Bo«u",
-   "[…] ljubav prema Bogu"
-  ],
-  [
    "svesti „a dvije",
    "svesti na dvije"
-  ],
-  [
-   ", jer prve tri[\\s\\S]*?sldam kaft",
-   ". […]"
-  ],
-  [
-   "stavfmfe[\\s\\S]*?v bio tako jasan liien",
-   "[…]"
-  ],
-  [
-   "I odmcan[\\s\\S]*?mogao ništa primjetit\\?",
-   ""
   ],
   [
    "Uz to\\.se zakonoznanca silno dojmila Isusova “čnost\\.",
    ""
   ],
   [
-   "I namjerni[\\s\\S]*? Preobratiše u Njegove",
-   ""
-  ],
-  [
-   "Krijefim![\\s\\S]*?Upo- ",
-   ""
-  ],
-  [
    "Bog da nema",
    "Bog i da nema"
-  ],
-  [
-   "svim fffiL’33 ra“ i svom[\\s\\S]*?v\\)abl bližnjega",
-   "svim […] i svom dušom i svom snagom, i ljubiti bližnjega"
-  ],
-  [
-   "svih k,e[\\s\\S]*? pale B°S“ “ i darova,",
-   "svih […]"
-  ],
-  [
-   "S ov\\.v,[\\s\\S]*?zakonoznanac oopro shvatio\\.",
-   "[…]"
-  ],
-  [
-   "mržnia[\\s\\S]*?OVI IsUSa'",
-   "mržnja […]"
-  ],
-  [
-   "Pokazao P raiJ i",
-   "pokazao […] i"
   ],
   [
    "riječima: 8",
@@ -3803,76 +4047,20 @@
    "toga ne može"
   ],
   [
-   "\\.\\. 9d toS[\\s\\S]*?tel1' da se s",
-   "Od toga časa nijesu se usudili Židovi više ništa […] da se s"
-  ],
-  [
-   "škakljiva nitania",
-   "škakljiva pitanja […]"
-  ],
-  [
-   "NjSaC[\\s\\S]*?te lažima i klevetama\\.",
-   ""
-  ],
-  [
    "r\"-N\\]av",
    "»Na"
-  ],
-  [
-   "štuje fari-[\\s\\S]*?Pokorava- ",
-   "štuje […] "
   ],
   [
    "nemojte raditi\\.« P",
    "nemojte raditi.«"
   ],
   [
-   "I°rt7[\\s\\S]*?propovjednici naviještaju",
-   "[…] naviještaju"
-  ],
-  [
-   "Treba odvojiti",
-   "Treba odvojiti […]"
-  ],
-  [
-   "ZgZT[\\s\\S]*?nieP’ ",
-   "[…] "
-  ],
-  [
-   "toga no\\*ĆL[\\s\\S]*?vjednikove, ",
-   "toga ne će smetati pogrješke propovjednikove, "
-  ],
-  [
-   "nevrijednih[\\s\\S]*?grijeha!   3 ČUV3ti se",
-   "nevrijednih […]"
-  ],
-  [
-   "da-dignem t€Jet> Pomamo",
-   "[…] Primamo"
-  ],
-  [
-   ", Ffn\\?fJ1, ne rade",
-   ". […] ne rade"
-  ],
-  [
-   "gf' da lh ljudi Vide r hvale",
-   "[…] da ih ljudi vide i hvale"
-  ],
-  [
    "navodi sus",
    "navodi Isus"
   ],
   [
-   "fZTrK-° Sp°r°'i smrti Svojoj'",
-   "[…] smrti Svojoj,"
-  ],
-  [
    "ne is- od\\^' °Staje samo",
    "ne istrune, ostaje samo"
-  ],
-  [
-   "rodit će mnogi",
-   "rodit će mnogi […]"
   ],
   [
    "građevine i Ma",
@@ -3955,10 +4143,6 @@
    "više"
   ],
   [
-   "jjLJT[\\s\\S]*?Put> da",
-   "[…] da"
-  ],
-  [
    "za ođ s\\.rca",
    "iz srca"
   ],
@@ -3975,14 +4159,6 @@
    "sustavlja"
   ],
   [
-   "u vječnost[\\s\\S]*?koristi m°lltVa' P°St i dru«a",
-   "[…] molitva, post i druga"
-  ],
-  [
-   "u\\?kha[\\s\\S]*?mat£re",
-   "[…] matere"
-  ],
-  [
    "Kak je svako™ ™la utjeha\\. kad",
    "Kako je svakomu mila utjeha: kad"
   ],
@@ -3995,80 +4171,20 @@
    "sa žrtvenika"
   ],
   [
-   "(?<=isa i najbolje sredstvo, )da",
-   "da […]"
-  ],
-  [
-   "\\]Waa\\?m[\\s\\S]*?isProsimo",
-   "[…] isprosimo"
-  ],
-  [
-   "T kćerima: »Ovo",
-   "[…] riječima: »Ovo"
-  ],
-  [
    "sb‘ ‘ na",
    "stajati na"
-  ],
-  [
-   "u presvetoj pri- /rl nrZe- Z«rnZU\\*mo s Isus°m-",
-   "u presvetoj pričesti […] s Isusom."
   ],
   [
    "rekao: Tko",
    "rekao: »Tko"
   ],
   [
-   "J3\\?V[\\s\\S]*?mn°g bolju",
-   "[…] dao mnogo bolju"
-  ],
-  [
-   "nije bSflr ZTt °dvSmrt1' a P° bjelu",
-   "nije […] od smrti, a po tijelu"
-  ],
-  [
-   "jie ka se ne pousdaje[\\s\\S]*?P°raoć Božju",
-   "neka se ne pouzdaje toliko u sebe, […] pomoć Božju"
-  ],
-  [
    "učvrsti t će",
    "učvrstit će"
   ],
   [
-   "svomu stistrati[\\s\\S]*?siedl' sa",
-   "svomu […] sa"
-  ],
-  [
-   "Desni piše govore i",
-   "Desni piše govore […]"
-  ],
-  [
-   "r\\.0\\)1[\\s\\S]*?enomu u prilog; lijevi",
-   "[…] glasove, koji su okrivljenomu u prilog; lijevi […]"
-  ],
-  [
    "To će reći, prisvaja si",
    "To će reći, prisvaja si"
-  ],
-  [
-   "S jioba[\\s\\S]*? i h i mfJnju i gnjev\\.",
-   "[…]"
-  ],
-  [
-   "jutro\\. Uglavivši[\\s\\S]*?nili dotJo i ZSŠSodSl\\.",
-   ""
-  ],
-  [
-   "odvedu aatvort[\\s\\S]*?a V  I13\\? neko čuvstvo",
-   ""
-  ],
-  [
-   "Zatvor,[\\s\\S]*?šakam/t,Vređu poštenim",
-   ""
-  ],
-  [
-   "Tijelo Sam svo   sai,a onima, koji Me ćuškahu",
-   "Tijelo Sam svoje […] onima, koji Me ćuškahu"
   ],
   [
    "Ovdje docu",
@@ -4139,10 +4255,6 @@
    "kad bukne vatra"
   ],
   [
-   "Poovom P\\[\\|vu sad",
-   "Po ovom […] sad"
-  ],
-  [
    "A Isus Ga ,e bogato",
    "A Isus ga je bogato"
   ],
@@ -4179,10 +4291,6 @@
    "danas, jer"
   ],
   [
-   "koj je da ne će[\\s\\S]*?sto je pružim",
-   "koji […] ne će ostati dužan ni čaše vode, što je pružimo"
-  ],
-  [
    "Kako je objem rukama",
    "Kako je objema rukama"
   ],
@@ -4215,32 +4323,12 @@
    "jedan Josip, zaručnik"
   ],
   [
-   "svijeta' Zvao se Josip\\. & ’ ' qmrt\\|Vel!ikoj žalosti",
-   "svijeta, zvao se Josip. […] žalosti"
-  ],
-  [
    "a u nje niti ima",
    "a ona niti ima"
   ],
   [
-   "tijelo b;J<c°V°Ym dia \\?kopa\\. Kad bi tQga",
-   "tijelo […] Kad bi toga"
-  ],
-  [
-   "Zato se baa\\.Sina",
-   "[…] Sina"
-  ],
-  [
-   "rv D°k1I»u \\.\\.ovakve[\\s\\S]*?je vicu",
-   "Dok su ovakve tužne brige ubijale Blaženu Djevicu"
-  ],
-  [
    "Anmatejskoga",
    "Arimatejskoga"
-  ],
-  [
-   ", ad3ye[\\s\\S]*?P°«reb- ",
-   ". […] "
   ],
   [
    "n sad se",
@@ -4255,32 +4343,8 @@
    "drugi"
   ],
   [
-   "u 0dn»Mnm« se PnP°vijeda",
-   "[…] se pripovijeda"
-  ],
-  [
-   "Sfftl[\\s\\S]*?Jedin°ga",
-   "[…] jedinoga"
-  ],
-  [
-   "naručju pokro- 5'\\?  t'kjedo lice",
-   "naručju […] lice"
-  ],
-  [
    "isporediti kako",
    "isporediti, kako"
-  ],
-  [
-   "utješiti\\. Djevice,",
-   "utješiti, Djevice, […]"
-  ],
-  [
-   "Sl°nsvka Žalost",
-   "[…] Žalost"
-  ],
-  [
-   "Plač vrtv Bo2\\^\\.P°tresao ie",
-   "Plač […] potresao je"
   ],
   [
    "navrjese",
@@ -4303,10 +4367,6 @@
    "desnoj strani"
   ],
   [
-   "pusta mk°ga veselo",
-   "pušta nikoga. […] veselo"
-  ],
-  [
    "gro i pokažu",
    "grob i pokažu"
   ],
@@ -4325,10 +4385,6 @@
   [
    "reče:\\.\\. _\\., <",
    "reče:"
-  ],
-  [
-   "Om treba da se boj\\. koji su Isusa razapeti\\.[\\s\\S]*? nevjernim Židovima\\.«,",
-   "Oni treba da se boje, koji su Isusa razapeli.«"
   ],
   [
    "Kalva- arija Magdalena[\\s\\S]*?S n ma Sr°b Isusov, A",
@@ -4359,24 +4415,8 @@
    "je novac"
   ],
   [
-   "podmitih nešto u2;nemiri lo je vojnike",
-   "podmitiše […] nešto uznemirilo je vojnike"
-  ],
-  [
-   "Ako bi to dočuo Pilat, om  Naookon urediti[\\s\\S]*?poglavic AkoTom ne potuže",
-   "Ako bi to dočuo Pilat, oni će […] urediti stvar, da vojnicima ništa ne bude. Napokon su vojnici na grobu bili u službi židovskih poglavica. Ako se oni ne potuže"
-  ],
-  [
    "pitao Pilata Pilat",
    "pitao Pilata? Pilat"
-  ],
-  [
-   "dozlogrdila p\\? su[\\s\\S]*?šut jelo\\.",
-   "dozlogrdila. […]"
-  ],
-  [
-   "vojnici\\?' Ali straža da je zenaia 1 Apostoli bi se dakle pnšuljah ka",
-   "vojnici? […] Apostoli bi se dakle prišuljali ka"
   ],
   [
    "vojnfk odsmže toga čuo nije'",
@@ -4399,24 +4439,12 @@
    "mrtav?"
   ],
   [
-   "Isus ,1 Htio da zh,ec\\. rane",
-   "Isus […] htio da zaliječi rane"
-  ],
-  [
-   "nad sm i paQ eselja\\) što isus stoji",
-   "nad smrti i […] što Isus stoji"
-  ],
-  [
    "(?<=postoli vjerovali svojim )psima",
    "ušima"
   ],
   [
    "covj teško",
    "čovjek teško"
-  ],
-  [
-   "Kad je napokon nas[\\s\\S]*?gso’pmvSL Tako",
-   "Kad je napokon […] Tako"
   ],
   [
    "od vcse ,a\\? jerovao",
@@ -4475,64 +4503,8 @@
    "moradoše"
   ],
   [
-   "S pravom su dakle zaslužili, da ih Bog odbaci\\.",
-   "[…]"
-  ],
-  [
-   "Židovi ustrajaše u tvrdokornosti[\\s\\S]*?hram razoren\\.",
-   "[…]"
-  ],
-  [
-   "Rimljani su bili samo[\\s\\S]*? a Jerusolim razorili\\.",
-   "[…]"
-  ],
-  [
-   "Propast Jerusolima bit će[\\s\\S]*?ao između svih naroda\\.",
-   "[…]"
-  ],
-  [
-   ", jer to su bili dani[\\s\\S]*?razapeo Mesiju\\.",
-   ". […]"
-  ],
-  [
-   "To će reći: mi zahtijevamo[\\s\\S]*?, nego i naše potomke\\.",
-   "[…]"
-  ],
-  [
-   "Rijetki su primjeri[\\s\\S]*? nas i na djecu našu\\.«",
-   ""
-  ],
-  [
-   "Nije dugo potrajalo[\\s\\S]*?ti u ruke Boga živoga!",
-   ""
-  ],
-  [
-   "Ali kakogod je strašna[\\s\\S]*?tako je i pravedna\\.",
-   "[…]"
-  ],
-  [
-   "Kad Židovi razapinju Ne krivoga[\\s\\S]*?i Ga osudi še na smrt\\.",
-   "[…]"
-  ],
-  [
-   "Pokraj svih čudesa ustrajali[\\s\\S]*?nevjernika",
-   "[…]"
-  ],
-  [
-   "U tim riječima vidi se[\\s\\S]*?lukavost\\.",
-   "[…]"
-  ],
-  [
-   "Mržnja Židova[\\s\\S]*?ko brzo ostavili živa\\.",
-   "[…]"
-  ],
-  [
    "Bilo je majka, fef su",
    "Bilo je majka, koje su"
-  ],
-  [
-   "Zarobljenih dr[\\s\\S]*?rva za križeve",
-   "Zarobljenih […] toliko raspeto na križ, da već nije bilo drva za križeve"
   ],
   [
    "pre rpio",
@@ -4543,24 +4515,12 @@
    "I da se oni dani ne skrate, ne bi"
   ],
   [
-   "dS\\?°dl \\?‘ Jerus,oli,m Je Pao Prije",
-   "[…] Jerusolim je pao prije"
-  ],
-  [
    "vođa lit",
    "vođa Tit"
   ],
   [
    "kula sV »Ali",
    "kula?« »Ali"
-  ],
-  [
-   "(?<= skratit će se dani oni\\.«) Bila",
-   " […]"
-  ],
-  [
-   "\\?Z'-Ja v\\?ija,\\.da",
-   "[…] da"
   ],
   [
    "obra ti se",
@@ -4579,8 +4539,120 @@
    "Pristale"
   ],
   [
-   "(?:\\[…\\][ .]*){2,}",
-   "[…] "
+   "pSe sve ko-' vati",
+   "poče svetkovati"
+  ],
+  [
+   "subota pSe .*? zajedničkom",
+   "subota poče svetkovati zajedničkom"
+  ],
+  [
+   "naučali, Propovijedali,",
+   "naučali, propovijedali,"
+  ],
+  [
+   "Mu ro se odazovu",
+   "Mu se odazovu"
+  ],
+  [
+   "^ada stiže Isus",
+   "Sada stiže Isus"
+  ],
+  [
+   "respru njihovu",
+   "raspru njihovu"
+  ],
+  [
+   "o vrat da ne ispliva",
+   "o vrat, da ne ispliva"
+  ],
+  [
+   "\\bdbjubiti\\b",
+   "ljubiti"
+  ],
+  [
+   "već se pokazao P raiJ i neustrašiv",
+   "već se pokazao nepristran i neustrašiv"
+  ],
+  [
+   "^\\.\\. 9d tog časa",
+   "Od tog časa"
+  ],
+  [
+   "ništa Pitati Isusa, jer su uvidjeli1'",
+   "ništa pitati Isusa, jer su uvidjeli,"
+  ],
+  [
+   "zakon tražio, Ffn\\? fJ1, ne rade",
+   "zakon tražio. Farizeji ne rade"
+  ],
+  [
+   "Kad su Isusa osudi i h i mfJnju i gnjev jutro\\.",
+   "Kad su Isusa osudili, bilo je otprilike tri sata u jutro."
+  ],
+  [
+   "gdje je v čekao",
+   "gdje je čekao"
+  ],
+  [
+   "polazio s ovoga svijeta' Zvao se",
+   "polazio s ovoga svijeta. Zvao se"
+  ],
+  [
+   "ubijale Blaženu je vicu",
+   "ubijale Blaženu Djevicu"
+  ],
+  [
+   "židovskih poglavic AkoTom ne potuže",
+   "židovskih poglavica. Ako se oni ne potuže"
+  ],
+  [
+   "ne bude\\. Napoko su",
+   "ne bude. Napokon su"
+  ],
+  [
+   "što su mu Židov iibotu natucali, kao da U bus mogao A veliko vijeće je šut jelo\\.",
+   "što su mu Židovi već u subotu natucali, kao da bi Isus mogao uskrsnuti. A veliko vijeće je šutjelo."
+  ],
+  [
+   "pnšuljah ka grobu",
+   "prišuljali ka grobu"
+  ],
+  [
+   "nevjernim Židovima\\.«, - ",
+   "nevjernim Židovima.« "
+  ],
+  [
+   "Isusovo, Današnji",
+   "Isusovo. Današnji"
+  ],
+  [
+   "gledali licem prema koli su eđ\\..*?su leđa okrenuli",
+   "gledali licem prema ulazu. U donjem je dijelu bilo mjesto za druge članove, koji su leđa okrenuli"
+  ],
+  [
+   "veće je od svih k,e i' pale B°S.{1,9}? i darova",
+   "veće je od svih žrtava paljenica, koje se pale Bogu u čast, i darova"
+  ],
+  [
+   "najviše vrijedilo\\. S dobro 'shvatio.*?oopro shvatio\\. Njega",
+   "najviše vrijedilo. Po odgovoru vidio je Isus, da ga je zakonoznanac dobro shvatio. Njega"
+  ],
+  [
+   "silna ona mržnia neSrann.*?OVI Isusa,",
+   "silna ona mržnja, kojom su njegovi drugovi mrzili Isusa,"
+  ],
+  [
+   "Kad bi ih i p \\^,.*?lat bi im",
+   "Kad bi ih i pozvao, kazali bi mu vojnici istinu, da se uklone kazni, a Pilat bi im"
+  ],
+  [
+   "vijeće je šut jelo\\. Odlucise",
+   "vijeće je šutjelo. Odlučiše"
+  ],
+  [
+   "diglo ruku na °Ja SV°ga.*?Kad su Isusa osudili",
+   "diglo ruku na rođenog si oca. Htjeli su tim da iskale na Njemu svoju mržnju i gnjev. Kad su Isusa osudili"
   ]
  ],
  "names": [
@@ -4620,6 +4692,1616 @@
   "jerusalimskom",
   "cedronskom",
   "rođaki",
-  "krivobožačke"
+  "krivobožačke",
+  "Ako",
+  "Aleksandra",
+  "Ali",
+  "Apostoli",
+  "Apostolima",
+  "Blažena",
+  "Bog",
+  "Boga",
+  "Bogu",
+  "Bolesnik",
+  "Božansko",
+  "Božja",
+  "Božje",
+  "Božjega",
+  "Božjemu",
+  "Božji",
+  "Božju",
+  "Cio",
+  "Danas",
+  "Dati",
+  "Davidov",
+  "Dobro",
+  "Dobročinstvo",
+  "Doista",
+  "Drugi",
+  "Družeći",
+  "Držala",
+  "Flavije",
+  "Galileja",
+  "Galilejci",
+  "Galileje",
+  "Galileji",
+  "Gdjegod",
+  "Getsemaniju",
+  "Gospodina",
+  "Gospodine",
+  "Govor",
+  "Govorio",
+  "Hakel",
+  "Herod",
+  "Htio",
+  "Isaija",
+  "Isus",
+  "Isusa",
+  "Isusom",
+  "Isusov",
+  "Isusova",
+  "Isusovi",
+  "Isusovih",
+  "Isusovo",
+  "Isusovoj",
+  "Isusovom",
+  "Isusu",
+  "Izašao",
+  "Jedne",
+  "Jerusolim",
+  "Jerusolima",
+  "Jerusolimu",
+  "Još",
+  "Judeje",
+  "Judeji",
+  "Kad",
+  "Kada",
+  "Kajfa",
+  "Kako",
+  "Kamen",
+  "Književnici",
+  "Kod",
+  "Koliko",
+  "Krv",
+  "Lazar",
+  "Lazara",
+  "Malo",
+  "Manje",
+  "Marta",
+  "Martini",
+  "Maslinske",
+  "Mene",
+  "Mesija",
+  "Mesiji",
+  "Među",
+  "Mnogi",
+  "Mnogo",
+  "Mojsijev",
+  "Mojsijeva",
+  "Nad",
+  "Neki",
+  "Nema",
+  "Nije",
+  "Nijesu",
+  "Njega",
+  "Njegov",
+  "Njegova",
+  "Njegove",
+  "Njegovo",
+  "Njegovoj",
+  "Njegovu",
+  "Njemu",
+  "Njihov",
+  "Oca",
+  "Ocem",
+  "Ocu",
+  "Odatle",
+  "Odvalite",
+  "Onim",
+  "Onoga",
+  "Osuđivati",
+  "Otac",
+  "Ovi",
+  "Očevo",
+  "Očevoj",
+  "Petra",
+  "Pilat",
+  "Pilatovom",
+  "Pilatu",
+  "Pitanjem",
+  "Pokraj",
+  "Pokućtvo",
+  "Pomislimo",
+  "Porez",
+  "Poslije",
+  "Pošto",
+  "Pravi",
+  "Preminulima",
+  "Prije",
+  "Propovijedali",
+  "Pročelje",
+  "Prvi",
+  "Raspni",
+  "Razlog",
+  "Rijetki",
+  "Rimljani",
+  "Samarijci",
+  "Sin",
+  "Sina",
+  "Sinu",
+  "Slušajući",
+  "Smrt",
+  "Srca",
+  "Sredozemno",
+  "Sve",
+  "Svoje",
+  "Svojoj",
+  "Svoju",
+  "Tad",
+  "Tada",
+  "Takav",
+  "Tako",
+  "Tijelo",
+  "Tim",
+  "Tit",
+  "Tito",
+  "Tko",
+  "Ustani",
+  "Učinio",
+  "Učitelju",
+  "Veselili",
+  "Veće",
+  "Vidjeli",
+  "Vidjet",
+  "Vino",
+  "Zaista",
+  "Zasada",
+  "Zašto",
+  "Zbornice",
+  "Zbornicu",
+  "ada",
+  "ako",
+  "ali",
+  "ama",
+  "apostole",
+  "apostoli",
+  "apostolima",
+  "babilonskoga",
+  "baci",
+  "badava",
+  "bat",
+  "bez",
+  "bijelo",
+  "biju",
+  "bila",
+  "bile",
+  "bili",
+  "bilo",
+  "bio",
+  "bit",
+  "biti",
+  "bič",
+  "bičevanja",
+  "blaži",
+  "bogomoljama",
+  "bogomolje",
+  "bolesnika",
+  "bolest",
+  "bolje",
+  "boljih",
+  "branitelj",
+  "brata",
+  "braće",
+  "brizi",
+  "brzo",
+  "bude",
+  "budeš",
+  "budućem",
+  "bujica",
+  "cara",
+  "carevi",
+  "ceste",
+  "cijelom",
+  "cijelome",
+  "cio",
+  "dade",
+  "dakle",
+  "daleko",
+  "dalje",
+  "dalo",
+  "dan",
+  "dana",
+  "danas",
+  "današnjega",
+  "današnjih",
+  "dani",
+  "dao",
+  "dar",
+  "darova",
+  "daruju",
+  "dat",
+  "davno",
+  "desno",
+  "devedeset",
+  "diglo",
+  "dijela",
+  "dijelu",
+  "dijete",
+  "divio",
+  "djeca",
+  "djecu",
+  "djela",
+  "djelima",
+  "djelo",
+  "dječak",
+  "dječaka",
+  "dnu",
+  "doba",
+  "dobar",
+  "dobi",
+  "dobri",
+  "dobro",
+  "dobrotu",
+  "dodaše",
+  "događaj",
+  "dogodi",
+  "dogodilo",
+  "doista",
+  "dojmila",
+  "dok",
+  "dokazivati",
+  "dolazio",
+  "domovi",
+  "domovinu",
+  "donjem",
+  "dosad",
+  "dosta",
+  "dostojanstvom",
+  "doticaju",
+  "doveli",
+  "dovučem",
+  "doći",
+  "druga",
+  "drugačije",
+  "druge",
+  "drugi",
+  "drugo",
+  "drugoga",
+  "drugovi",
+  "društvu",
+  "drva",
+  "dršće",
+  "držali",
+  "držao",
+  "dubinu",
+  "duboku",
+  "dugo",
+  "duhovni",
+  "duhovno",
+  "duša",
+  "dušom",
+  "dužni",
+  "dužnost",
+  "dva",
+  "dvije",
+  "dvorane",
+  "dvorišta",
+  "evanđelju",
+  "farizeje",
+  "farizeji",
+  "farizejima",
+  "gdje",
+  "glas",
+  "glavu",
+  "gledali",
+  "gnjavili",
+  "gnjev",
+  "godine",
+  "godišnjega",
+  "gola",
+  "gore",
+  "gospodara",
+  "gospodarima",
+  "govori",
+  "govorili",
+  "govorio",
+  "govoriti",
+  "grad",
+  "grada",
+  "gradeći",
+  "gradili",
+  "grijeha",
+  "grob",
+  "groba",
+  "groblje",
+  "groblju",
+  "grobovi",
+  "grobu",
+  "grozio",
+  "grožnji",
+  "hoće",
+  "hram",
+  "hrama",
+  "hramu",
+  "htjede",
+  "htjedoše",
+  "htjeli",
+  "hvalilo",
+  "ide",
+  "ili",
+  "ima",
+  "imali",
+  "ime",
+  "iskupi",
+  "ispliva",
+  "ispovijedi",
+  "ispred",
+  "isprosimo",
+  "ispune",
+  "ispunilo",
+  "iste",
+  "isti",
+  "istim",
+  "istine",
+  "istinu",
+  "istjerao",
+  "istoka",
+  "istočnjaci",
+  "izabrao",
+  "izabraše",
+  "izazivlju",
+  "izbu",
+  "izdaleka",
+  "izdržava",
+  "izjadao",
+  "izliječi",
+  "između",
+  "iznova",
+  "izrečena",
+  "izvozilo",
+  "izvrgne",
+  "izvukli",
+  "jadnik",
+  "jasan",
+  "jasne",
+  "jasno",
+  "javno",
+  "jedan",
+  "jedina",
+  "jedinstvo",
+  "jednak",
+  "jednako",
+  "jedni",
+  "jedno",
+  "jednom",
+  "jednu",
+  "jer",
+  "jest",
+  "joj",
+  "još",
+  "jurišahu",
+  "jutra",
+  "kad",
+  "kako",
+  "kakova",
+  "kakvom",
+  "kamen",
+  "kamo",
+  "kao",
+  "katkada",
+  "kazali",
+  "kazalište",
+  "kazan",
+  "kazni",
+  "kaznio",
+  "kaže",
+  "kažem",
+  "klevetama",
+  "klin",
+  "knjiga",
+  "knjige",
+  "kod",
+  "koga",
+  "koja",
+  "koje",
+  "koji",
+  "kojim",
+  "kojima",
+  "kojoj",
+  "kojom",
+  "koju",
+  "kom",
+  "kome",
+  "komu",
+  "korak",
+  "kori",
+  "koristi",
+  "kraj",
+  "krajeve",
+  "kralj",
+  "kralja",
+  "kraljevstvo",
+  "kratko",
+  "kraći",
+  "krivo",
+  "križ",
+  "križeve",
+  "krv",
+  "krvi",
+  "krvlju",
+  "krvnika",
+  "krštenih",
+  "kršćane",
+  "kud",
+  "kupiše",
+  "kući",
+  "lako",
+  "lakomstvo",
+  "laž",
+  "laži",
+  "lažima",
+  "leđa",
+  "leže",
+  "lice",
+  "licem",
+  "lijep",
+  "ličnost",
+  "ljepše",
+  "ljubi",
+  "ljubio",
+  "ljubiti",
+  "ljudi",
+  "ljudima",
+  "lukavost",
+  "magare",
+  "maknu",
+  "maknuo",
+  "maleni",
+  "malenih",
+  "malenome",
+  "malo",
+  "mene",
+  "među",
+  "mile",
+  "milo",
+  "milosrđa",
+  "milosti",
+  "milostiv",
+  "mimo",
+  "mir",
+  "misa",
+  "misleći",
+  "misliti",
+  "misu",
+  "mjesto",
+  "mlinski",
+  "mnijenju",
+  "mnogi",
+  "mnogo",
+  "mogao",
+  "mogli",
+  "moguću",
+  "moj",
+  "mojoj",
+  "mole",
+  "moleći",
+  "molili",
+  "molitva",
+  "mome",
+  "mora",
+  "morao",
+  "more",
+  "morsku",
+  "moć",
+  "moći",
+  "može",
+  "mrtvaci",
+  "mrtve",
+  "mrtvih",
+  "mrzili",
+  "mržnja",
+  "muci",
+  "mudrost",
+  "muka",
+  "muke",
+  "mukom",
+  "muku",
+  "mučeničkom",
+  "muževnoj",
+  "nad",
+  "nadali",
+  "najbolje",
+  "najbolji",
+  "najboljoj",
+  "najednom",
+  "najmanje",
+  "najnepravednija",
+  "najveća",
+  "najvećega",
+  "najveću",
+  "najviše",
+  "nam",
+  "namisli",
+  "namjerom",
+  "namjesnikom",
+  "nanoseći",
+  "nanovo",
+  "naplaćeno",
+  "napokon",
+  "napomenuo",
+  "napretek",
+  "naravi",
+  "narod",
+  "naroda",
+  "narodima",
+  "narodnoga",
+  "narodnu",
+  "narodom",
+  "narodu",
+  "nas",
+  "nastadoše",
+  "nastavi",
+  "nastaviše",
+  "natopljena",
+  "natrula",
+  "nauka",
+  "navale",
+  "navalili",
+  "navališe",
+  "navaljivali",
+  "naviještaju",
+  "navodeći",
+  "nazivali",
+  "nazoru",
+  "načinom",
+  "nađoše",
+  "nađu",
+  "našao",
+  "naše",
+  "našlo",
+  "našu",
+  "neba",
+  "nebeskomu",
+  "nebo",
+  "nedjeljno",
+  "nedostojno",
+  "nego",
+  "negodovanjem",
+  "neka",
+  "neki",
+  "neko",
+  "nekoliko",
+  "nekoć",
+  "nemam",
+  "nemamo",
+  "nemojte",
+  "neprijatelji",
+  "nestane",
+  "neugodnije",
+  "nevin",
+  "nevina",
+  "nevjernika",
+  "nevjerojatan",
+  "nevolje",
+  "nevrijednih",
+  "neznabožačka",
+  "neznani",
+  "nešto",
+  "nije",
+  "nijedan",
+  "nijesu",
+  "nikad",
+  "nikakvih",
+  "nikomu",
+  "nit",
+  "nitko",
+  "niz",
+  "niza",
+  "ništa",
+  "njega",
+  "njegovi",
+  "njemu",
+  "nježno",
+  "njih",
+  "njihov",
+  "njihova",
+  "njihovi",
+  "njihovih",
+  "njihovim",
+  "njihovima",
+  "njihovom",
+  "njihovu",
+  "njima",
+  "nju",
+  "novaca",
+  "novce",
+  "novi",
+  "običaj",
+  "obično",
+  "objesi",
+  "objesili",
+  "obmani",
+  "obraniti",
+  "obraze",
+  "obrt",
+  "obukao",
+  "obuzima",
+  "obući",
+  "odazovu",
+  "odbacio",
+  "odbačen",
+  "odgovor",
+  "odgovori",
+  "odgovornost",
+  "odgovoru",
+  "odijeljene",
+  "odijelo",
+  "odlučan",
+  "odlučno",
+  "odvedu",
+  "odveli",
+  "odviše",
+  "odvratimo",
+  "odvratna",
+  "ohladnjeli",
+  "oholost",
+  "oko",
+  "okolina",
+  "okorjeli",
+  "okrenuli",
+  "okreće",
+  "ona",
+  "onako",
+  "onda",
+  "oni",
+  "onih",
+  "onim",
+  "onima",
+  "onog",
+  "opakim",
+  "opet",
+  "opetuje",
+  "opreznost",
+  "oproštenje",
+  "optuženiku",
+  "ormar",
+  "oružanih",
+  "osam",
+  "osim",
+  "oskvrnuo",
+  "ostade",
+  "ostaju",
+  "ostane",
+  "ostao",
+  "ostavila",
+  "ostavili",
+  "ostavio",
+  "osuda",
+  "osude",
+  "osudio",
+  "osudu",
+  "osuđen",
+  "osuđenika",
+  "osuđenoga",
+  "osuđenomu",
+  "osuđivati",
+  "osveta",
+  "osvete",
+  "osvetom",
+  "osvetu",
+  "otkako",
+  "otpočinu",
+  "otvaraju",
+  "otvorio",
+  "ova",
+  "ovaj",
+  "ovakovi",
+  "ove",
+  "ovih",
+  "ovom",
+  "ozdraviti",
+  "oči",
+  "oživljava",
+  "oživljuje",
+  "padavica",
+  "padne",
+  "palačom",
+  "pale",
+  "paljenica",
+  "pameti",
+  "parali",
+  "pasti",
+  "pet",
+  "pitaju",
+  "pitanja",
+  "pitanje",
+  "pitanjem",
+  "piše",
+  "plače",
+  "plitke",
+  "pljunuo",
+  "pljuvati",
+  "pobliže",
+  "pod",
+  "podalje",
+  "podigoše",
+  "podiže",
+  "podnosi",
+  "podrijetlo",
+  "podsjedanja",
+  "podsjedati",
+  "podsmjehivao",
+  "pogani",
+  "poglavice",
+  "pogrda",
+  "pogrdu",
+  "pohulio",
+  "pohvali",
+  "pojmiti",
+  "pokajanjem",
+  "pokaza",
+  "pokazao",
+  "pokazuje",
+  "pokažu",
+  "pokojnoga",
+  "pokorava",
+  "pokoravaju",
+  "pokrajine",
+  "pokročili",
+  "polje",
+  "pomamna",
+  "pomoć",
+  "popucale",
+  "poredbom",
+  "porekao",
+  "posječena",
+  "posla",
+  "poslanici",
+  "poslao",
+  "poslije",
+  "posljednjim",
+  "posramiše",
+  "post",
+  "postala",
+  "postelju",
+  "posvetimo",
+  "posvetnoj",
+  "potokom",
+  "potomke",
+  "potrajalo",
+  "povedoše",
+  "povijest",
+  "povijesti",
+  "povišen",
+  "povrijedio",
+  "pozvao",
+  "počeo",
+  "početka",
+  "počeše",
+  "počinio",
+  "počinjemo",
+  "poštenim",
+  "pošto",
+  "poštuje",
+  "poštuju",
+  "pravo",
+  "prazan",
+  "pred",
+  "preda",
+  "predade",
+  "predrasuda",
+  "predstavnici",
+  "prekidati",
+  "prekinu",
+  "preko",
+  "prelazi",
+  "prema",
+  "preobratiše",
+  "preporođeni",
+  "preseliše",
+  "presijecale",
+  "pretrpio",
+  "pretrpjeti",
+  "prezirali",
+  "preziranje",
+  "prešao",
+  "prešlo",
+  "pribiti",
+  "prigovorio",
+  "prije",
+  "prijeti",
+  "prikazujemo",
+  "prilici",
+  "prima",
+  "primi",
+  "primjeri",
+  "primjetiti",
+  "primjetiše",
+  "prinudimo",
+  "priroda",
+  "prirode",
+  "prizemlje",
+  "prodavalo",
+  "produljenom",
+  "progutali",
+  "prolazila",
+  "pronašla",
+  "propovjednici",
+  "prorocima",
+  "prorok",
+  "proroštvo",
+  "prostotu",
+  "prosvjedovali",
+  "proti",
+  "protivi",
+  "protivile",
+  "protivnici",
+  "protivno",
+  "protumači",
+  "pročuo",
+  "puk",
+  "pune",
+  "pustio",
+  "put",
+  "putu",
+  "pšenično",
+  "radi",
+  "raditi",
+  "rado",
+  "rasijani",
+  "raskalašenost",
+  "raspališe",
+  "raspinjanja",
+  "raspni",
+  "raspravljali",
+  "rasprodali",
+  "rastuži",
+  "razasut",
+  "razdijeljen",
+  "razdražljive",
+  "raziđoše",
+  "razjareni",
+  "razlog",
+  "razoren",
+  "razorili",
+  "razumio",
+  "razumjeli",
+  "razumom",
+  "reda",
+  "rekao",
+  "rekoše",
+  "respru",
+  "reći",
+  "reče",
+  "ribnjak",
+  "riječ",
+  "riječi",
+  "riječima",
+  "riješio",
+  "rimski",
+  "rimskim",
+  "rimsko",
+  "roba",
+  "roblje",
+  "roda",
+  "rođenja",
+  "rođenome",
+  "rugaju",
+  "ruglu",
+  "ruke",
+  "ruku",
+  "sablazniti",
+  "sada",
+  "sagradili",
+  "sakupljen",
+  "sam",
+  "samilosti",
+  "samo",
+  "samoga",
+  "samom",
+  "samome",
+  "samu",
+  "sastajanje",
+  "sastati",
+  "sati",
+  "sav",
+  "sazvala",
+  "sačuvala",
+  "sačuvaše",
+  "sebe",
+  "sebi",
+  "sedam",
+  "sestra",
+  "shvatio",
+  "silan",
+  "silna",
+  "silno",
+  "silom",
+  "sin",
+  "sinagoge",
+  "sišao",
+  "sjedala",
+  "sjedi",
+  "sjete",
+  "skovaše",
+  "skupio",
+  "slave",
+  "slegla",
+  "slijepa",
+  "slijepca",
+  "slijepcu",
+  "slika",
+  "slobodno",
+  "slova",
+  "sluga",
+  "slugama",
+  "sluge",
+  "slušajući",
+  "slušali",
+  "službu",
+  "smetali",
+  "smiješno",
+  "smjelo",
+  "smjera",
+  "smokva",
+  "smrt",
+  "smrti",
+  "smrtnu",
+  "snađe",
+  "spram",
+  "spusti",
+  "srce",
+  "srcem",
+  "srdžbe",
+  "srebrnik",
+  "srebrnika",
+  "sredini",
+  "sredstava",
+  "sredstvo",
+  "stao",
+  "staro",
+  "stavi",
+  "stepenice",
+  "stigla",
+  "stijena",
+  "stiže",
+  "stoji",
+  "stotina",
+  "strah",
+  "straha",
+  "stranac",
+  "strane",
+  "stranim",
+  "stranka",
+  "strašno",
+  "straža",
+  "straže",
+  "strpljivo",
+  "stube",
+  "stupova",
+  "stvari",
+  "subotu",
+  "sud",
+  "sudac",
+  "sudaca",
+  "sudi",
+  "sudili",
+  "sudu",
+  "susjedne",
+  "sustavlja",
+  "sužanjstva",
+  "sva",
+  "svake",
+  "svako",
+  "svakoga",
+  "svaku",
+  "sve",
+  "svega",
+  "svem",
+  "sveta",
+  "svete",
+  "sveti",
+  "svetih",
+  "svetoga",
+  "svetoj",
+  "svetu",
+  "svi",
+  "svih",
+  "svijest",
+  "svijet",
+  "svijeta",
+  "svijetu",
+  "svim",
+  "svjedočanstva",
+  "svjetskoj",
+  "svlačili",
+  "svoga",
+  "svoj",
+  "svoje",
+  "svojim",
+  "svojoj",
+  "svoju",
+  "svom",
+  "svome",
+  "svomu",
+  "svu",
+  "svukoše",
+  "taj",
+  "tajna",
+  "takav",
+  "tako",
+  "takvo",
+  "tekla",
+  "teče",
+  "teško",
+  "teže",
+  "težio",
+  "tijela",
+  "tijelo",
+  "tim",
+  "time",
+  "tisuća",
+  "tisuće",
+  "tjelesno",
+  "tko",
+  "toga",
+  "toj",
+  "tolikim",
+  "toliko",
+  "toliku",
+  "tom",
+  "tomu",
+  "traže",
+  "tražio",
+  "trbuh",
+  "treba",
+  "trebalo",
+  "treći",
+  "tri",
+  "trideset",
+  "trijeznost",
+  "trpi",
+  "trpio",
+  "trpjeti",
+  "turi",
+  "tuži",
+  "tvrdnju",
+  "tvrdoglavosti",
+  "tvrdokorna",
+  "tvrdokornosti",
+  "tvrdokornošću",
+  "tvrđa",
+  "ubili",
+  "ubit",
+  "ubiti",
+  "udarahu",
+  "udaraju",
+  "udarati",
+  "udući",
+  "ugodno",
+  "uklesani",
+  "uklone",
+  "ukopa",
+  "ukorio",
+  "ukrali",
+  "ukrasili",
+  "ulazu",
+  "ulice",
+  "ulje",
+  "ulove",
+  "uloviše",
+  "umire",
+  "umirili",
+  "umre",
+  "umrijeti",
+  "umro",
+  "unapred",
+  "uništili",
+  "unutrašnjost",
+  "upade",
+  "upamtite",
+  "upozorio",
+  "upravlja",
+  "upravo",
+  "uskrsnuo",
+  "uskrsnuti",
+  "uskrsnuće",
+  "uspomena",
+  "usta",
+  "ustane",
+  "ustat",
+  "ustrajali",
+  "ustrajaše",
+  "usudili",
+  "utekao",
+  "utjeha",
+  "utopili",
+  "uveo",
+  "uvijek",
+  "uvjere",
+  "uzbiba",
+  "uzeše",
+  "uzimamo",
+  "uzmi",
+  "uzmuti",
+  "učini",
+  "učinili",
+  "učinio",
+  "učiniti",
+  "učinjeno",
+  "učitelj",
+  "valja",
+  "vam",
+  "vanjskoga",
+  "vapije",
+  "vaskoliki",
+  "vazam",
+  "vaše",
+  "važnije",
+  "velika",
+  "veliko",
+  "velikoga",
+  "veliku",
+  "već",
+  "veća",
+  "veće",
+  "vid",
+  "vide",
+  "vidi",
+  "vidio",
+  "vidjeti",
+  "vidješe",
+  "vijest",
+  "vijeća",
+  "vijeće",
+  "vijećnici",
+  "vika",
+  "više",
+  "vjeri",
+  "vjerovao",
+  "vjerovati",
+  "vjeruju",
+  "vječni",
+  "vječnost",
+  "voda",
+  "vodila",
+  "vodu",
+  "vojnici",
+  "vojnika",
+  "volio",
+  "volje",
+  "volji",
+  "voće",
+  "vođa",
+  "vrat",
+  "vratili",
+  "vratima",
+  "vrijedan",
+  "vrijede",
+  "vrijedi",
+  "vrijedilo",
+  "vrijeme",
+  "vrijeđao",
+  "vršenju",
+  "zabili",
+  "zablude",
+  "zaboravila",
+  "zaboraviše",
+  "zadovoljština",
+  "zahtijevamo",
+  "zaista",
+  "zakon",
+  "zakona",
+  "zakoniti",
+  "zakonodavnog",
+  "zakonoznance",
+  "zakvači",
+  "zamjerati",
+  "zamjerni",
+  "zamolio",
+  "zamuti",
+  "zanemario",
+  "zanima",
+  "zaostao",
+  "zapovijedi",
+  "započe",
+  "zapustio",
+  "zarazila",
+  "zarobio",
+  "zarobljenih",
+  "zaslužena",
+  "zasluženu",
+  "zaslužno",
+  "zaspala",
+  "zastupaju",
+  "zato",
+  "zatvor",
+  "zaudara",
+  "zaustaviti",
+  "zauvijek",
+  "zauzeli",
+  "zauzevši",
+  "zauzeća",
+  "zavist",
+  "zavodnicima",
+  "zašto",
+  "zbornice",
+  "zbornicu",
+  "zdrav",
+  "zemlja",
+  "zemlje",
+  "zgrade",
+  "zgrozi",
+  "zlatne",
+  "zle",
+  "zlo",
+  "zloba",
+  "zlobi",
+  "zlostavio",
+  "zlostavljati",
+  "zločin",
+  "znadu",
+  "znala",
+  "znali",
+  "znao",
+  "znači",
+  "zrno",
+  "ćudi",
+  "ćuškahu",
+  "ćuškati",
+  "čas",
+  "časnije",
+  "časom",
+  "časovima",
+  "čast",
+  "čekajući",
+  "čekao",
+  "često",
+  "četiri",
+  "četverokutu",
+  "čim",
+  "čini",
+  "činim",
+  "čitanjem",
+  "članove",
+  "čovjek",
+  "čovjeka",
+  "čovjeku",
+  "čovječje",
+  "čovječji",
+  "čudesa",
+  "čuditi",
+  "čudotvorac",
+  "čudu",
+  "čuju",
+  "čuo",
+  "čut",
+  "čuvati",
+  "čuvstvo",
+  "đacima",
+  "đavao",
+  "đavla",
+  "đavoli",
+  "Šačica",
+  "Što",
+  "Štovati",
+  "šakama",
+  "šakom",
+  "širi",
+  "škakljiva",
+  "štionik",
+  "štićeniku",
+  "što",
+  "štovanja",
+  "štovatelje",
+  "štuje",
+  "Ženske",
+  "Židov",
+  "Židova",
+  "Židove",
+  "Židovi",
+  "Židovima",
+  "Židovske",
+  "Židovski",
+  "žaliti",
+  "žao",
+  "želi",
+  "željno",
+  "želju",
+  "židovska",
+  "židovske",
+  "židovski",
+  "židovskim",
+  "židovsko",
+  "židovskoga",
+  "židovskoj",
+  "židovskome",
+  "žito",
+  "živa",
+  "živi",
+  "živima",
+  "živjeli",
+  "živjeti",
+  "živoga",
+  "život",
+  "života",
+  "žrtava",
+  "žrtvenika",
+  "žrtvovali",
+  "žrtvovalo",
+  "žrtvovati",
+  "Crkve",
+  "Djevice",
+  "Isusove",
+  "Isusovu",
+  "Jakov",
+  "Josip",
+  "Lazarov",
+  "Majku",
+  "Mana",
+  "Ovo",
+  "Simona",
+  "Sionska",
+  "Suze",
+  "Taboru",
+  "Tvoja",
+  "Ujedno",
+  "Velikoj",
+  "Veselo",
+  "Zvao",
+  "baciti",
+  "blijedo",
+  "bližnjega",
+  "bližnjemu",
+  "bojala",
+  "bojati",
+  "boje",
+  "bolju",
+  "brige",
+  "daha",
+  "davnine",
+  "dbjubiti",
+  "dignemo",
+  "dobra",
+  "dovesti",
+  "dozlogrdila",
+  "dočuo",
+  "ganulo",
+  "gledao",
+  "gornje",
+  "gospodovati",
+  "govore",
+  "hoćemo",
+  "hranio",
+  "hranu",
+  "htio",
+  "izvor",
+  "išlo",
+  "jednoga",
+  "kakvu",
+  "korjenja",
+  "kraljevstvu",
+  "križu",
+  "kuću",
+  "kćeri",
+  "lažne",
+  "ljubav",
+  "ljubavi",
+  "malodušja",
+  "manom",
+  "matere",
+  "mila",
+  "moju",
+  "muškaraca",
+  "nagnaše",
+  "nama",
+  "naručju",
+  "natucali",
+  "nepristran",
+  "neustrašiv",
+  "nikoga",
+  "njegov",
+  "njegovih",
+  "njime",
+  "nužda",
+  "objema",
+  "odvalili",
+  "odvojiti",
+  "ogradom",
+  "opomene",
+  "otac",
+  "otpočine",
+  "ovakve",
+  "očima",
+  "paklom",
+  "patrijarh",
+  "pitati",
+  "pobjede",
+  "podmitili",
+  "pokazivale",
+  "pokropila",
+  "pouzdaje",
+  "pozvati",
+  "poštovanju",
+  "pravu",
+  "prevariti",
+  "prijatelji",
+  "primamo",
+  "pripovijeda",
+  "prišuljali",
+  "prve",
+  "pušta",
+  "rade",
+  "rane",
+  "raspadne",
+  "raspeto",
+  "rastu",
+  "raširenim",
+  "red",
+  "rod",
+  "rodit",
+  "rukama",
+  "sad",
+  "silovitim",
+  "sina",
+  "siromaštvo",
+  "sklonuo",
+  "skoroj",
+  "snagom",
+  "snašla",
+  "spase",
+  "srca",
+  "središte",
+  "sretna",
+  "stajao",
+  "stražu",
+  "stvar",
+  "svakomu",
+  "svjedoke",
+  "svjedočile",
+  "teret",
+  "tobože",
+  "tog",
+  "tovarom",
+  "trebate",
+  "tuđega",
+  "tužne",
+  "ubijale",
+  "upitaše",
+  "upozori",
+  "urediti",
+  "uskrsne",
+  "uspomenu",
+  "utješiti",
+  "uvidjeli",
+  "uznemirivalo",
+  "veselja",
+  "vladati",
+  "vojnicima",
+  "vojnike",
+  "volja",
+  "vratiše",
+  "vrelim",
+  "zanemarili",
+  "zapovjediše",
+  "zavrijedio",
+  "časa",
+  "činite",
+  "Žalost",
+  "žali",
+  "žalosti",
+  "Archeologie",
+  "Belser",
+  "Berthe",
+  "Bible",
+  "Bonn",
+  "Camus",
+  "Christ",
+  "Christi",
+  "Christus",
+  "Commentar",
+  "Commentarius",
+  "Das",
+  "Dausch",
+  "Der",
+  "Didon",
+  "Die",
+  "Edersheim",
+  "Edinburgh",
+  "Evangelien",
+  "Evangile",
+  "Farrar",
+  "Fillion",
+  "Flora",
+  "Foinck",
+  "Fouard",
+  "Freiburg",
+  "Gabe",
+  "Geikie",
+  "Geschichte",
+  "Gihr",
+  "Graz",
+  "Grimm",
+  "Grönings",
+  "Guerin",
+  "Herrn",
+  "Histoire",
+  "Hours",
+  "Innsbruck",
+  "Jesu",
+  "Jesus",
+  "Kahr",
+  "Keppler",
+  "Knabenbauer",
+  "Kommentar",
+  "Kurzgefasster",
+  "Lagrange",
+  "Leben",
+  "Leidens",
+  "Leidensgeschichte",
+  "Leipzig",
+  "Life",
+  "London",
+  "Luc",
+  "Marc",
+  "Martin",
+  "Matthieu",
+  "Meschler",
+  "Messiah",
+  "Messopfer",
+  "Nestlehner",
+  "Neuen",
+  "Ollivier",
+  "Paderborn",
+  "Papini",
+  "Parabeln",
+  "Paris",
+  "Passion",
+  "Pfingsfestes",
+  "Process",
+  "Pères",
+  "Pölzl",
+  "Regensburg",
+  "Rosadi",
+  "Rose",
+  "Schanz",
+  "Schrift",
+  "Schurer",
+  "Stalker",
+  "Sterbens",
+  "Streifzuge",
+  "Testaments",
+  "The",
+  "Thiriet",
+  "Tillmann",
+  "Times",
+  "Trost",
+  "Unseres",
+  "Volkes",
+  "Wien",
+  "Wunder",
+  "and",
+  "avec",
+  "biblische",
+  "den",
+  "des",
+  "die",
+  "durch",
+  "evangelia",
+  "evangile",
+  "heil",
+  "jüdischen",
+  "les",
+  "meditè",
+  "saint",
+  "sainte",
+  "selon",
+  "terre",
+  "the",
+  "ueber",
+  "und",
+  "vie",
+  "vier",
+  "with"
  ]
 }

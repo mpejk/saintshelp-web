@@ -2,7 +2,7 @@
  "title": "Život Gospodina našega Isusa Hrista, prvi svezak: od rođenja do obećanja euharistije",
  "author": "Dominik Gudek",
  "dates": "zaređen 1891.",
- "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+ "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod.",
  "translator": "",
  "edition": "Sveto pismo novoga zavjeta za narod, knjiga I., sveska I. Zagreb, Društvo sv. Jeronima, 1914. (bez slika i kazala)",
  "written": "1914.",
@@ -878,14 +878,6 @@
   [
    " ([<>=£§*]+) ",
    " "
-  ],
-  [
-   "(on će dozvati neznabošce u svoje kraljevstvo), a Židove će kao nevrijedne odbaciti\\.",
-   "\\1 […]."
-  ],
-  [
-   "A Židovi, kojima je najprije obećano.*?muče prokletnici\\.",
-   "[…]"
   ]
  ],
  "words": {

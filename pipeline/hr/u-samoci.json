@@ -66,7 +66,7 @@
   ],
   [
    "^š 3\\. Bifela o je baštinu\\. Pri-$",
-   "3. […] baštinu. Pri-"
+   "3. Bijeda. Rastepao je baštinu. Pri-"
   ],
   [
    "^(\\. )(?=(?:grješni i posve|ljevstva zem|kama a zab))",
@@ -120,7 +120,7 @@
   ],
   [
    "Nemojmo di[rv]i svojim nemarom i nehajnošću! (?:i-)? ?(?:slimo|islimo) srcem",
-   "Nemojmo […] svojim nemarom i nehajnošću! Mislimo srcem"
+   "Nemojmo Ga izazivati svojim nemarom i nehajnošću! Mislimo srcem"
   ],
   [
    "Želja jenaša,a duh",
@@ -136,7 +136,7 @@
   ],
   [
    "o čemu Šala da",
-   "o čemu […] da"
+   "o čemu valja da"
   ],
   [
    "Pravedvosti",
@@ -488,7 +488,7 @@
   ],
   [
    "u sebe aaratie utječe",
-   "u sebe […] utječe"
+   "u sebe samoga utječe"
   ],
   [
    "milost\\. \\|$",
@@ -516,7 +516,7 @@
   ],
   [
    "Boj se Bogaidržinjegove ER ku edi;",
-   "Boj se Boga i drži njegove […];"
+   "Boj se Boga i drži njegove zapovijedi;"
   ],
   [
    "^ll?\\. O ljubavi",
@@ -1032,7 +1032,7 @@
   ],
   [
    "prohtije\\. m: 3\\. \\[…\\]",
-   "prohtije.\\\\n3. […]"
+   "prohtije.\\\\n3. Bijeda. Rastepao je"
   ],
   [
    "\\),? ,i njihovo",
@@ -1041,6 +1041,14 @@
   [
    "podniosljive",
    "podnosljive"
+  ],
+  [
+   "3\\. \\[…\\] baštinu",
+   "3. Bijeda. Rastepao je baštinu"
+  ],
+  [
+   "prohtije\\. m: 3\\.",
+   "prohtije.\\\\n3."
   ]
  ],
  "names": [

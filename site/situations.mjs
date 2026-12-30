@@ -18,9 +18,6 @@ export function situations(lang = edition().lang) {
     return { id: parts(en)[0], ask, n: ask.length, say: parts(lang === "hr" ? sayHr : sayEn), theme: theme === "-" ? "" : theme, other: parts(lang === "hr" ? en : hr) };
   });
 }
-// the passages chosen by hand for a situation, as [[book, passage number, "opening words"], …] by its first English question
-export const answers = (lang) => JSON.parse(fs.readFileSync(path.join(ROOT, edition(lang).answers), "utf8"));
-export const writeAnswers = (o) => "{\n" + Object.entries(o).map(([k, v]) => ` ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(",\n") + "\n}\n";
 // one row for each text, in this order: all questions, then all wordings
 export const texts = (list) => [...list.flatMap((x) => x.ask.map((t) => ["q", t])), ...list.flatMap((x) => x.say.map((t) => ["s", t]))];
 export const keys = (list) => texts(list).map(([k, t]) => sha(k, t).slice(0, 12));

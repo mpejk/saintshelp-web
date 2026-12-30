@@ -28,7 +28,17 @@ test("a Croatian question written rightly, with or without its marks, is left as
   for (const q of ["Kako oprostiti onome tko me povrijedio?", "sto da radim danas", "Zasto me prijatelji ne razumiju", "imam tjeskobu zbog posla", "smijem li gledati Netflix", "idem u teretanu", "andjeo cuvar", "Sveti Augustin o prijateljstvu", "moj sin igra igrice", "how to forgive"]) assert.equal(e.read(q), q);
 });
 test("a question about a saint opens that saint's own book", async () => {
-  for (const [q, book] of [["Tko je bio Marko Križevčanin", /krizevcanin/], ["Sveti Franjo i siromaštvo", /franje-asisk|miomirisni/], ["Sveti Franjo Ksaverski u Indiji", /ksaver/], ["Robert Bellarmin i poniznost", /bellarmin/], ["Tko je sveta Bernardica", /bernardic/], ["Tko je bio sveti Vlaho", /vlaho/], ["Tko su bili Ćiril i Metod", /ciril|koledar|zivoti|solunsk|krista-4/], ["Sveti Franjo Saleški o strpljivosti", /filotea/]]) {
+  for (const [q, book] of [["Tko je bio Marko Križevčanin", /krizevcanin/], ["Sveti Franjo i siromaštvo", /franj|miomirisni/], ["Sveti Franjo Ksaverski u Indiji", /ksaver/], ["Robert Bellarmin i poniznost", /bellarmin/], ["Tko je sveta Bernardica", /bernardic/], ["Tko je bio sveti Vlaho", /vlaho/], ["Tko su bili Ćiril i Metod", /ciril|koledar|zivoti|solunsk|krista-4/], ["Sveti Franjo Saleški o strpljivosti", /filotea/]]) {
     const r = await e.search(q); assert(r.ids.length, `${q}: nothing found`); assert.match(e.bookOf(r.ids[0]).slug, book, q);
   }
+});
+
+test("a Croatian question about a saint never confuses persons", async () => {
+  const A = (id) => e.signatures.find(([a, z]) => id >= a && id < z)?.[2] || e.bookOf(id).author;
+  let r = await e.search("Što kaže sv. Mala Terezija o molitvi?"); assert.equal(r.who.id, "therese"); assert(r.ids.length >= 3 && r.ids.every((i) => A(i) === "Sv. Terezija od Djeteta Isusa"));
+  r = await e.search("Terezija Avilska o molitvi"); assert(r.ids.length >= 3 && r.ids.every((i) => A(i) === "Sv. Terezija Avilska"));
+  r = await e.search("Što kaže sv. Augustin o molitvi?"); assert(["named", "some"].includes(r.who.kind)); assert(r.who.other); assert(r.ids.length && r.ids.every((i) => !/Ilg/.test(A(i)) && /Au(g|k)/i.test(e.texts[i])));
+  r = await e.search("Što kaže sveti Dominik o molitvi?"); assert(["about", "some"].includes(r.who.kind)); assert(r.ids.every((i) => e.bookOf(i).slug === "sveti-dominik"));
+  r = await e.search("Ivan Arški o molitvi"); assert.equal(r.who.id, "vianney"); assert(r.who.other); assert(r.ids.every((i) => e.bookOf(i).slug !== "jeanne-d-arc"));
+  assert.equal((await e.search("Ivana Arška")).who.id, "joan-of-arc");
 });

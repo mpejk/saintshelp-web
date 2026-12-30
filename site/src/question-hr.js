@@ -16,6 +16,7 @@ ovisnost:navika zla strast|ovisan:navika strast|alkohol:pijanstvo piće|alkoholi
 ogovaranje:kleveta jezik govor|ogovarati:kleveta jezik|tračanje:ogovaranje kleveta jezik|trač:ogovaranje kleveta|psovanje:psovka kletva|psujem:psovka kletva|laž:lagati istina|lažem:laž istina
 ljubomora:zavist|ljubomoran:zavist|zavidan:zavist nenavist|ohol:oholost ponos taština|ego:samoljublje oholost|sebičan:samoljublje|sebičnost:samoljublje|taština:slava oholost|pohlepa:lakomost škrtost|škrt:škrtost lakomost|novac:bogatstvo blago|dug:siromaštvo|dugovi:siromaštvo briga
 lijen:lijenost dokolica|lijenost:nemar dokolica|odgađati:odgoda sutra vrijeme|motivacija:revnost gorljivost|volja:volja|koncentracija:sabranost pažnja|rastresen:rastresenost misli pažnja|rastresenost:misli sabranost
+susjed:bližnji|susjeda:bližnji|susjedi:bližnji|živce:strpljivost srdžba ustrpljivost|živcira:strpljivost srdžba ustrpljivost|smeta:strpljivost ustrpljivost|tvrdoglav:tvrdoglavost poslušnost|sluša:poslušnost posluh|slušati:poslušnost posluh|gledam:pogled radoznalost|spavati:san počinak
 posao:rad zvanje služba|otkaz:siromaštvo providnost nevolja|nezaposlen:siromaštvo providnost|šef:gospodar poglavar|kolega:bližnji|karijera:zvanje rad
 muž:brak supruga ženidba|žena:brak suprug ženidba|suprug:brak žena|supruga:brak muž|razvod:brak rastava|rastava:brak|dečko:čistoća mladić|cura:čistoća djevojka|vjenčanje:ženidba brak|obitelj:roditelji djeca kuća
 odgoj:odgajati djeca roditelji uzgoj|odgajati:odgoj uzgoj djeca|tinejdžer:mladić mladež|klinci:djeca|beba:dijete
@@ -61,7 +62,8 @@ export function expand(q, hint = false) {
     sure = hit.length > 1; text = [...new Set(hit)].join(", "); if (!hit.length) { text = q.trim(); }
   } else text = spell(text);
   add(text, 1);
+  const groups = [...weights.keys()].map((t) => [t, ...terms(BY_STEM.get(t) || "")]);      // each word asked, with the words that may stand for it
   for (const t of [...weights.keys()]) { const m = BY_STEM.get(t); if (m) add(m, 0.45); }
-  return { weights, text, foreign, sure };
+  return { weights, text, foreign, sure, groups };
 }
 export { terms, fold };

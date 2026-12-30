@@ -2,7 +2,7 @@
  "title": "Život Gospodina našega Isusa Hrista, treći svezak: muka, smrt i uskrsnuće",
  "author": "Dominik Gudek",
  "dates": "zaređen 1891.",
- "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+ "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod.",
  "translator": "",
  "edition": "Sveto pismo novoga zavjeta za narod, knjiga I., sveska III. Zagreb, Društvo sv. Jeronima, 1916. (bez slika i kazala)",
  "written": "1916.",
@@ -754,6 +754,42 @@
   [
    "(?<![^\\s»(])p o s(?!\\w)",
    "pos"
+  ],
+  [
+   "Im Je t0 Isus",
+   "im je to Isus"
+  ],
+  [
+   "im Je t0 Isus",
+   "im je to Isus"
+  ],
+  [
+   "bez I *\\n",
+   "bez\n"
+  ],
+  [
+   "Žido va ubila;, a",
+   "Židova ubila, a"
+  ],
+  [
+   "ubila;, a",
+   "ubila, a"
+  ],
+  [
+   "Blago- \\$ *\\n",
+   "Blago-\n"
+  ],
+  [
+   "govoreći: Krv njegova na nas\\s*: na djecu nasu\\W*Sto[\\s\\S]{100,600}?nije ipak[\\s\\S]{3,15}ao duše\\W+Ostao je krivac\\W*",
+   "govoreći: Krv njegova na nas i na djecu našu! Šta su zvali na sebe, to se i dogodilo. Mnoge od onih, koji su to vikali, a pogotovo djecu njihovu zadesila je kazan kod razorenja Jerusalema: pogibali su od gladi, od šiba, od mačeva rimskih; tisuće su udarani na križ; ostali kao roblje prodavani i razasuti po svem svijetu.\nŠto je Pilat prao ruke, nije ipak oprao duše. Ostao je krivac. "
+  ],
+  [
+   "Mučen pod Poncijem\\s+[1I]\\W*a\\W*t\\W*o\\W*m\\W",
+   "Mučen pod Poncijem Pilatom,"
+  ],
+  [
+   "nego da je Poncije Pilat\\s+muci Isusovoj, jer je od straha pred farisejima Isusove mu e[ 1]*\\s+umnožio",
+   "nego da je Poncije Pilat bio krivac muci Isusovoj, jer je od straha pred farisejima Isusove muke još umnožio"
   ]
  ],
  "sub": [
@@ -778,46 +814,6 @@
   [
    " ([<>=£§*]+) ",
    " "
-  ],
-  [
-   "Nevjera je Židova bila velik grijeh.*?nevjerstva njihova\\.",
-   "[…]"
-  ],
-  [
-   "Tako su i Židovi, koji nijesu htjeli činiti.*?opet smilovati\\.",
-   "[…]"
-  ],
-  [
-   "(Čudo na smokvi nije samo) pokazivalo na nevjeru i kazan Židova(, nego)",
-   "\\1 […]\\2"
-  ],
-  [
-   "uzovnici, što su zlostavili sluge, jesu.*?rasula po svijetu\\.",
-   "[…]"
-  ],
-  [
-   "No zato će ih stići nesreća.*?razvaljenja Jerusalema\\.",
-   "[…]"
-  ],
-  [
-   "(Te riječi označivale su Spasitelja, kojega će njegov narod odbaciti), pa će u tom.*?navijestio\\.",
-   "\\1 […]."
-  ],
-  [
-   "Židovi će ostati raspršeni do sudnjega dana.*?koji ide\\.{0,3}",
-   "[…]"
-  ],
-  [
-   "[SŠ]to su zvali na sebe, to se i dogodilo\\..*?razasuti po svijetu",
-   " […]"
-  ],
-  [
-   "; ali još veći grijeh imadu Židovi, koji osudiše Isusa iz zavisti i mržnje\\.",
-   " […]."
-  ],
-  [
-   "Nastaje tama, dla se vidi, kolika bijaše sljepota Židova\\.",
-   "[…]"
   ]
  ],
  "words": {
@@ -1907,7 +1903,10 @@
   "žeđaju",
   "židova",
   "žnje",
-  "žnjete"
+  "žnjete",
+  "razasuti",
+  "vikali",
+  "šiba"
  ],
  "stop": "^Gdje je što"
 }

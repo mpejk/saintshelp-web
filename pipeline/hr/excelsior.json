@@ -2,9 +2,9 @@
  "title": "Excelsior! Nekoliko misli katoličkoga laika",
  "author": "pisac nije naveden (katolički laik)",
  "dates": "",
- "about": "Knjiga za katoličku mladež koja se školuje, s predgovorom biskupa Antuna Mahnića. Izostavljeni su predgovor i poglavlja o javnom radu i o ljubavi prema narodu.",
+ "about": "Knjiga za katoličku mladež koja se školuje, s predgovorom biskupa Antuna Mahnića.",
  "translator": "",
- "edition": "Zagreb, Hrvatsko katoličko akademičko društvo Domagoj, 1911.; izbor poglavlja.",
+ "edition": "Zagreb, Hrvatsko katoličko akademičko društvo Domagoj, 1911.",
  "written": "",
  "shelf": "classics",
  "order": 77,
@@ -12,9 +12,13 @@
  "file": 0,
  "evidence": "EXCELSIOR! Nekoliko misli katoličkoga laika, posvećene hrvatskoj katoličkoj inteligenciji. S predgovorom presvijetloga biskupa Dra Antuna Mahnića. Nakladom »Hrv. kat. akademičkog društva Domagoj u Zagrebu«. Štampala Katol. Tiskara u Ljubljani. S dopuštenjem kn.-bisk. ordinarijata u Ljubljani (10. kolovoza 1911, br. 3297.)",
  "rights": "Tiskano 1911., bez imena pisca.",
- "start": "^@@Osnov je",
+ "start": "^@@Predgovor",
  "stop": "^@@KRAJ",
  "text": [
+  [
+   "^Predgovor\\.$",
+   "@@Predgovor"
+  ],
   [
    "^1\\. Osnov je našem radu[^\\n]*\\n+[^\\n]*podlozi\\.",
    "@@Osnov je našem radu etička samonaobrazba na religioznoj podlozi"
@@ -75,7 +79,10 @@
   "@@Ključ je svim uspjesima poniznost": "Ključ je svim uspjesima poniznost",
   "@@Beati mundo corde, quoniam ipsi Deum videbunt": "Beati mundo corde, quoniam ipsi Deum videbunt",
   "@@Ako ne budete takvi kao djeca": "Ako ne budete takvi kao djeca",
-  "@@Molitva, Sveta Euharistija i život sa Crkvom": "Molitva, Sveta Euharistija i život sa Crkvom"
+  "@@Molitva, Sveta Euharistija i život sa Crkvom": "Molitva, Sveta Euharistija i život sa Crkvom",
+  "@@Predgovor": "Predgovor",
+  "@@Odlučnost, zauzimanje za istinu i pravednost": "Odlučnost, zauzimanje za istinu i pravednost",
+  "@@Ljubav prema narodu": "Ljubav prema narodu"
  },
  "titled": false,
  "notes": "^\\*+\\)",
@@ -137,9 +144,224 @@
   [
    "(?<![^\\W\\d_])populns(?![^\\W\\d_])",
    "populus"
+  ],
+  [
+   "(^|[.!?«“”] (?:— )?|» ?)R (?=[a-zčćžšđA-ZČĆŽŠĐ])",
+   "\\1A "
+  ],
+  [
+   "ljubavi spram naroda\\?$",
+   "ljubavi spram naroda? Čujmo!"
+  ],
+  [
+   "(?<![^\\W\\d_])Vatu uzvišene(?![^\\W\\d_])",
+   "Vam uzvišene"
+  ],
+  [
+   "(?<![^\\W\\d_])Bolje iako!",
+   "Bolje tako!"
+  ],
+  [
+   "(?<![^\\W\\d_])propovijedii(?![^\\W\\d_])",
+   "propovijedi"
+  ],
+  [
+   "(?<![^\\W\\d_])zakonu\\?- Prema(?![^\\W\\d_])",
+   "zakonu? Prema"
+  ],
+  [
+   "(?<![^\\W\\d_])čovjeka', pa(?![^\\W\\d_])",
+   "čovjeka, pa"
+  ],
+  [
+   "(?<![^\\W\\d_])medu sobom(?![^\\W\\d_])",
+   "među sobom"
+  ],
+  [
+   "(?<![^\\W\\d_])ptuža(?![^\\W\\d_])",
+   "pruža"
+  ],
+  [
+   "(?<![^\\W\\d_])ozivljujući(?![^\\W\\d_])",
+   "oživljujući"
+  ],
+  [
+   "(?<![^\\W\\d_])Isusovci evanđelja(?![^\\W\\d_])",
+   "Isusova evanđelja"
+  ],
+  [
+   "(?<![^\\W\\d_])saopčuje(?![^\\W\\d_])",
+   "saopćuje"
+  ],
+  [
+   "(?<![^\\W\\d_])žalos ni(?![^\\W\\d_])",
+   "žalosni"
+  ],
+  [
+   "(?<![^\\W\\d_])šio je čovjeku(?![^\\W\\d_])",
+   "što je čovjeku"
+  ],
+  [
+   "(?<![^\\W\\d_])može uzgojili(?![^\\W\\d_])",
+   "može uzgojiti"
+  ],
+  [
+   "(?<![^\\W\\d_])taka lijepo(?![^\\W\\d_])",
+   "tako lijepo"
+  ],
+  [
+   "(?<![^\\W\\d_])neodjeljiva,\\^ kao(?![^\\W\\d_])",
+   "neodjeljiva, kao"
+  ],
+  [
+   "(?<![^\\W\\d_])Miinzer(?![^\\W\\d_])",
+   "Münzer"
+  ],
+  [
+   "(?<![^\\W\\d_])u s p 1 a mćeni(?![^\\W\\d_])",
+   "usplamćeni"
+  ],
+  [
+   "(?<![^\\W\\d_])Jei od sada(?![^\\W\\d_])",
+   "Jer od sada"
+  ],
+  [
+   "(?<![^\\W\\d_])gdje ili je pet(?![^\\W\\d_])",
+   "gdje ih je pet"
+  ],
+  [
+   "(?<![^\\W\\d_])sin piotiv oca(?![^\\W\\d_])",
+   "sin protiv oca"
+  ],
+  [
+   "(?<![^\\W\\d_])Lav ikolajević(?![^\\W\\d_])",
+   "Lav Nikolajević"
+  ],
+  [
+   "(?<![^\\W\\d_])zlu - takvi Isus(?![^\\W\\d_])",
+   "zlu — takav Isus"
+  ],
+  [
+   "(?<![^\\W\\d_])ni vi msta bolji(?![^\\W\\d_])",
+   "ni vi ništa bolji"
+  ],
+  [
+   "(?<![^\\W\\d_])za sto Abrahama(?![^\\W\\d_])",
+   "za stol Abrahama"
+  ],
+  [
+   "(?<![^\\W\\d_])onoj liji-\\.",
+   "onoj liji."
+  ],
+  [
+   "(?<![^\\W\\d_])ako ljubite one’, koji(?![^\\W\\d_])",
+   "ako ljubite one, koji"
+  ],
+  [
+   "(?<![^\\W\\d_])čovjeka ono\\. što(?![^\\W\\d_])",
+   "čovjeka ono, što"
+  ],
+  [
+   "(?<![^\\W\\d_])Zidovi su imali(?![^\\W\\d_])",
+   "Židovi su imali"
+  ],
+  [
+   "(?<![^\\W\\d_])ni jesi prijatelj ce sa rov(?![^\\W\\d_])",
+   "nijesi prijatelj cesarov"
+  ],
+  [
+   "(?<![^\\W\\d_])rijetko\\. —■ Ako(?![^\\W\\d_])",
+   "rijetko. — Ako"
+  ],
+  [
+   "(?<![^\\W\\d_])J a pripadam(?![^\\W\\d_])",
+   "Ja pripadam"
+  ],
+  [
+   "(?<![^\\W\\d_])da se\\. razvije(?![^\\W\\d_])",
+   "da se razvije"
+  ],
+  [
+   "(?<![^\\W\\d_])jer ih nema Ono(?![^\\W\\d_])",
+   "jer ih nema. Ono"
+  ],
+  [
+   "(?<![^\\W\\d_])oko zasuzi sjeti(?![^\\W\\d_])",
+   "oko zasuzi, sjeti"
+  ],
+  [
+   "(?<![^\\W\\d_])anđeo Božji' raduje(?![^\\W\\d_])",
+   "anđeo Božji, raduje"
+  ],
+  [
+   "(?<![^\\W\\d_])I dugo ce još(?![^\\W\\d_])",
+   "I dugo će još"
+  ],
+  [
+   "(?<![^\\W\\d_])ba cusko(?![^\\W\\d_])",
+   "baćuško"
+  ],
+  [
+   "(?<![^\\W\\d_])po fleksiju(?![^\\W\\d_])",
+   "po Aleksiju"
+  ],
+  [
+   "(?<![^\\W\\d_])da te vidim Govorili(?![^\\W\\d_])",
+   "da te vidim. Govorili"
+  ],
+  [
+   "(?<![^\\W\\d_])Sto nas je malo(?![^\\W\\d_])",
+   "Što nas je malo"
+  ],
+  [
+   "(?<![^\\W\\d_])djevojčica u vam naručju(?![^\\W\\d_])",
+   "djevojčica u tvom naručju"
+  ],
+  [
+   "(?<![^\\W\\d_])Lizabeta'« - »Bog(?![^\\W\\d_])",
+   "Lizabeta!« — »Bog"
+  ],
+  [
+   "(?<![^\\W\\d_])Narod vjeruje' kano(?![^\\W\\d_])",
+   "Narod vjeruje kano"
+  ],
+  [
+   "(?<![^\\W\\d_])sarnostanaca(?![^\\W\\d_])",
+   "samostanaca"
+  ],
+  [
+   "(?<![^\\W\\d_])nemilosrdna_Oci(?![^\\W\\d_])",
+   "nemilosrdna. Oci"
+  ],
+  [
+   "(?<![^\\W\\d_])živah- 11 j 9°mbaoni(?![^\\W\\d_])",
+   "živahnoj gombaoni"
+  ],
+  [
+   "(?<![^\\W\\d_])daBogblagosivlja(?![^\\W\\d_])",
+   "da Bog blagosivlja"
+  ],
+  [
+   "(?<![^\\W\\d_])časti! ii on(?![^\\W\\d_])",
+   "časti! A on"
+  ],
+  [
+   "(?<![^\\W\\d_])veseo, ii zar ni jesmo(?![^\\W\\d_])",
+   "veseo. A zar nijesmo"
+  ],
+  [
+   "(?<![^\\W\\d_])blagoslov\\. — 0, kako(?![^\\W\\d_])",
+   "blagoslov. — O, kako"
+  ],
+  [
+   "(?<![^\\W\\d_])d a(?![^\\W\\d_])",
+   "da"
+  ],
+  [
+   "^u to je pitanje teoretsko",
+   "Nu to je pitanje teoretsko"
   ]
  ],
- "skip": "^@?@?(Ljubav prema narodu|Odlučnost, zauz)",
  "names": [
   "alijance",
   "anglosaskog",
@@ -221,5 +443,11 @@
   "zatornih",
   "zlorada",
   "školaju"
+ ],
+ "cuts": [
+  [
+   "^Poglavlja\\.$",
+   "^@@Osnov"
+  ]
  ]
 }

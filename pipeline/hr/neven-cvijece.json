@@ -8,17 +8,69 @@
  "ia": "neven_cvijece_pouke_i_savjeti_krscanskim_djevojkama_1904-krscanska_skola",
  "evidence": "Neven cvijeće. Pouke i savjeti kršćanskim djevojkama. Izdala „Kršćanska škola“. Zagreb. Tisak Antuna Scholza. 1904.",
  "rights": "Pisac nije naveden; tiskano 1904.",
- "start": "^Vrijeme i vječnost\\.",
+ "start": "^PREDGOVOR$",
  "stop": "^SADRŽAJ",
  "heads": [
   [
    1,
-   "^(?:Vrijeme i vječnost|Spasi dušu svoju|Vjera|Dužnosti|Molitva|Presveti oltarski sakramenat|Blažena djevica Marija|Sveti|Roditelji|Zahvalnost|Prijateljstvo|Božji blagoslov|Neokaljana savjest|Samozataja i odricanje|Samoća|Mučanje|Istina i laž|Zabave|Korov i koprive|Poniznost|Ljiljan čistoće|Djevičanstvo|Strpljivost|U križu je spasenje|Ustrajnost)[.!]?$"
+   "^PREDGOVOR$|^(?:Vrijeme i vječnost|Spasi dušu svoju|Vjera|Dužnosti|Molitva|Presveti oltarski sakramenat|Blažena djevica Marija|Sveti|Roditelji|Zahvalnost|Prijateljstvo|Božji blagoslov|Neokaljana savjest|Samozataja i odricanje|Samoća|Mučanje|Istina i laž|Zabave|Korov i koprive|Poniznost|Ljiljan čistoće|Djevičanstvo|Strpljivost|U križu je spasenje|Ustrajnost)[.!]?$"
   ]
  ],
  "titled": false,
  "poems": 48,
  "text": [
+  [
+   "^Sv\\. Efrem\\.$",
+   "Sv. Efrem. ⏎\n"
+  ],
+  [
+   "^IV\\. Faber\\.$",
+   "W. Faber. ⏎\n"
+  ],
+  [
+   "^Sv\\. Augustin\\.$(?=\\n+Onome)",
+   "Sv. Augustin. ⏎\n"
+  ],
+  [
+   "^Sv, Pismo\\.$",
+   "Sv. Pismo. ⏎\n"
+  ],
+  [
+   "^Grillparzer » Sappho\\.«$",
+   "Grillparzer »Sappho.« ⏎\n"
+  ],
+  [
+   "^Naslj\\. Kr\\. /\\. 20\\.$",
+   "Naslj. Kr. I. 20. ⏎\n"
+  ],
+  [
+   "^Sv\\. Pismo\\.$",
+   "Sv. Pismo. ⏎\n"
+  ],
+  [
+   "^Sv\\. Augustin \\.$",
+   "Sv. Augustin. ⏎\n"
+  ],
+  [
+   "^poglavlje, uz svaku pouku vrstaju se neke po izbor-\\n(?:[^\\n]*\\n)*?misli, birane rečenice, zlatna zrnca, koja ti preporučam,$",
+   "poglavlje, uz svaku pouku vrstaju se neke po izbor-misli, birane rečenice, zlatna zrnca, koja ti preporučam,"
+  ],
+  [
+   "^Fr\\. pl\\. Fransee\\.$",
+   "Fr. pl. Fransee. ⏎"
+  ],
+  [
+   "^\\* Sv\\. Leon papa\\.$",
+   "Sv. Leon papa. ⏎"
+  ],
+  [
+   "^„Samo srce čuvaj, da mu mrazi\\n(?:[^\\n]*\\n)*?Dok nam sudba ne utrne svieće“\\.$",
+   "\n„Samo srce čuvaj, da mu mrazi ⏎ Ne uduše ljubavi nam cvieće; ⏎ Ja ću s tobom po života stazi, — ⏎ Dok nam sudba ne utrne svieće“.\n"
+  ],
+  [
+   "^Mila dje\\\\\\)ojftoi$",
+   "PREDGOVOR\n\nMila djevojko!\n"
+  ],
   [
    "^(Ako ne budete kao jedan od ovih)\\s+kraljevstvo nebesko\\.\\s+malenih, ne ćete ući u\\s+",
    "\\1\\nmalenih, ne ćete ući u\\nkraljevstvo nebesko.\\n"
@@ -263,5 +315,8 @@
  "dates": "",
  "written": "",
  "twin": "",
- "file": 0
+ "file": 0,
+ "rename": {
+  "PREDGOVOR": "Predgovor"
+ }
 }

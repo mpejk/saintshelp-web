@@ -5,12 +5,14 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { ROOT } from "./passages.mjs";
-import { library, SHELVES, sectionRef, verses, passageText } from "./library.mjs";
-import { situations, keys, answers } from "./situations.mjs";
+import { library, SHELVES, sectionRef, verses, passageText, signatures } from "./library.mjs";
+import { situations, keys } from "./situations.mjs";
 import { buildPostings, letters } from "./postings.mjs";
 import { shell, esc, T, attr, setLang } from "./html.mjs";
 import { EDITIONS } from "./editions.mjs";
 import { icons } from "./icons.mjs";
+import { verseSpan } from "./src/bible.js";
+import { engine } from "./engine.mjs";
 
 const BASE = (process.env.BASE || "/").replace(/\/*$/, "/");
 const SITE = (process.env.SITE || "https://www.saintshelp.com").replace(/\/+$/, "");
@@ -23,6 +25,7 @@ const REPO = "https://github.com/mpejk/saintshelp-web";
 fs.rmSync(OUT, { recursive: true, force: true });
 // ---- the words a misspelled question is compared with, for both editions ----
 const LISTS = { hr: read("site/words/hr.txt"), en: read("site/words/en.txt") }, WORDS = "w" + hash(LISTS.hr, LISTS.en); for (const l in LISTS) write(`m/${WORDS}/${l}.txt`, LISTS[l]);
+const THEMES = JSON.parse(read("site/themes.json"));
 // ---- search data, one set for each edition ----
 function load(E) {
   const { books, total } = library(E.lang), bySlug = new Map(books.map((b) => [b.slug, b]));
@@ -30,21 +33,17 @@ function load(E) {
   if (search.total !== total) throw new Error(`${E.data}/ holds ${search.total} passages but the library has ${total}. Run pipeline/refresh${E.dir && "_hr"}.sh.`);
   const vec = read(E.data + "/vectors.bin", null), prior = read(E.data + "/prior.bin", null), known = read(E.data + "/situations.bin", null), list = situations(E.lang), model = read(E.data + "/model.bin", null), vocab = read(E.data + "/vocab.txt", null);
   const texts = books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText))), shards = buildPostings(texts, E.lang), marks = E.lang === "hr" ? letters(texts) : "", bible = { names: {} };
-  const themes = JSON.parse(read(E.themes)), all = themes.groups.flatMap((g) => g.themes), gid = ([slug, n]) => bySlug.get(slug).o + n;
+  const themes = structuredClone(THEMES), all = themes.groups.flatMap((g) => g.themes);
   setLang(E.lang);
   const meta = {
-    ...search, bytes: model.length + vec.length, lang: E.lang, words: WORDS,
+    ...search, ...signatures(E.lang), bytes: model.length + vec.length, lang: E.lang, words: WORDS,
     books: books.map((b) => ({ slug: b.slug, title: b.title, author: b.author, cred: credit(b), shelf: b.shelf, ...(b.shelf === "scripture" && { short: b.short }), o: b.o, c: b.count, pages: b.pages.map((p) => p[0].passages[0].n) })),
-    themes: Object.fromEntries(all.map((t) => [t.id, { t: T(t.en, t.hr), p: t.passages.map(gid) }])),      // chosen passages lead the results
+    themes: Object.fromEntries(all.map((t) => [t.id, T(t.en, t.hr)])),
   };
   for (const b of books) if (b.shelf === "scripture") b.pages.forEach((pg, k) => pg.forEach((x) => { const [name, ch] = x.s.path, n = +ch.replace(/\D+/g, ""), bk = b.books?.[name] || name; if (bk !== name) bible.names[bk] = name; (bible[bk] ||= [])[n] ||= `${b.slug}/${k + 1}/#s${x.i}`; }));
   const metaJson = JSON.stringify(meta), bibleJson = JSON.stringify(bible), d = dayData(E, bySlug), daysJson = JSON.stringify(d);
   if (keys(list).join() !== JSON.parse(read(E.data + "/situations.json")).keys.join()) throw new Error(`Run ${E.dir && "EDITION=hr "}node site/situations.mjs`);
-  const picks = answers(E.lang), ids = new Set(list.map((x) => x.id)); for (const [id, l] of Object.entries(picks)) {
-    if (!ids.has(id)) throw new Error(`${E.answers}: no situation “${id}”`);
-    for (const x of l) if (!texts[gid(x)]?.startsWith(x[2])) throw new Error(`${E.answers}: “${id}” points at ${x[0]} ${x[1]}, which does not begin with “${x[2]}”`);
-  }
-  const listJson = JSON.stringify(list.map(({ id, n, say, theme, other }) => ({ n, say, theme, other, p: (picks[id] || []).map(gid) })));
+  const listJson = JSON.stringify(list.map(({ n, say, theme, other }) => ({ n, say, theme, other })));
   const v = { data: hash(known, listJson, metaJson, bibleJson, daysJson, marks, vec, prior, ...shards), model: hash(model, vocab) };
   write(`d/${v.data}/meta.json`, metaJson); write(`d/${v.data}/bible.json`, bibleJson); write(`d/${v.data}/days.json`, daysJson);
   write(`d/${v.data}/situations.bin`, known); write(`d/${v.data}/situations.json`, listJson);
@@ -65,7 +64,7 @@ function dayData(E, bySlug) {
   const days = {}, feasts = Object.fromEntries(read("site/calendar.txt").split("\n").filter((l) => /^\d/.test(l)).map((l) => { const [k, en, hr] = l.split("|"); return [k.split("-").map(Number).join("-"), T(en, hr)]; }));
   if (E.days) {                                                                 // month-day|saying|who said it; the first line names the book
     const [slug, ...lines] = read(E.days).trim().split("\n"), b = bySlug.get(slug), text = b.sections.flatMap((s) => s.passages.map(passageText)).join(" ");
-    for (const l of lines) { const [k, t, who] = l.split("|"); if (!text.includes(t)) throw new Error(`the saying for ${k} is not in ${slug}: ${t}`); days[k] = [t, who]; }
+    for (const l of lines) { const [k, t, who, note] = l.split("|"); if (!text.includes(t)) throw new Error(`the saying for ${k} is not in ${slug}: ${t}`); days[k] = note ? [t, who, note] : [t, who]; }
     return { days, feasts, book: [slug, b.title] };
   }
   const b = bySlug.get("hammer-thoughts-saints"), MONTHS = "January February March April May June July August September October November December".split(" ");
@@ -78,9 +77,12 @@ function dayData(E, bySlug) {
   return { days, feasts, book: [b.slug, b.title] };
 }
 
-const EDS = Object.values(EDITIONS).map(load), jsFiles = fs.readdirSync(path.join(ROOT, "site/src"));
+const EDS = Object.values(EDITIONS).map(load);
+// The page of a subject shows what the search finds for it. Nothing is chosen beforehand.
+for (const { E, all } of EDS) { const e = engine(E.lang); for (const t of all) t.passages = (await e.search(E.lang === "hr" ? t.hr : t.q, { exact: true, always: true })).ids.slice(0, 9).map((id) => { const b = e.bookOf(id); return [b.slug, id - b.o]; }); }
+const jsFiles = fs.readdirSync(path.join(ROOT, "site/src"));
 // The data belongs in the site version too: pages name its folder, so pages kept for offline use must change with it.
-const SITEV = hash(BASE, ...EDS.flatMap((x) => [x.v.data, x.v.model]), ...["build.mjs", "html.mjs", "icons.mjs", "editions.mjs", "themes.json", "themes.hr.json", "about.html", ...jsFiles.map((f) => "src/" + f)].map((f) => read("site/" + f)));
+const SITEV = hash(BASE, ...EDS.flatMap((x) => [x.v.data, x.v.model]), ...["build.mjs", "html.mjs", "icons.mjs", "editions.mjs", "themes.json", "about.html", ...jsFiles.map((f) => "src/" + f)].map((f) => read("site/" + f)));
 for (const x of EDS) x.v.site = SITEV;
 for (const x of EDS) for (const b of x.books) if (EDS.some((y) => y !== x && y.bySlug.has(b.slug))) throw new Error(`${b.slug} is in both editions`);
 
@@ -113,15 +115,17 @@ const number = (h) => h.replace(/^(\d{1,3}(?:\.| Q\.)) /, '<span class="no">$1</
 function passageHtml(b, p) { return p.parts.map((x) => `<p>${b.shelf === "scripture" ? verseMark(nice(x.text)) : number(nice(x.text))}</p>`).join(""); }
 const pageOf = (b, n) => { let k = b.pages.findIndex((pg) => pg[0].passages[0].n > n); return k < 0 ? b.pages.length : k; };
 function find(slug, n) { const b = bySlug.get(slug); for (const s of b.sections) for (const p of s.passages) if (p.n === n) return { b, s, p }; throw new Error(`${slug} has no passage ${n}`); }
-function reference(b, s, p) { const r = sectionRef(b, s), x = b.shelf === "scripture" && verses(p); return x ? `${r}${HR ? ", " : ":"}${x[0]}${x[1] > x[0] ? "–" + x[1] : ""}` : r; }
+function reference(b, s, p) { const r = sectionRef(b, s), x = b.shelf === "scripture" && verses(p); return x ? `${r}${HR ? ", " : ":"}${verseSpan(x, HR)}` : r; }
 
 const button = (k, en, hr) => `<button type="button" data-act="${k}">${icons[k === "save" ? "save" : k]}${k === "save" ? `<span class="off">${T(en, hr)}</span><span class="on">${T("Saved", "Spremljeno")}</span>` : T(en, hr)}</button>`, save = button("save", "Save", "Spremi"), share = button("share", "Share", "Podijeli");
 const actions = `<div class="acts">${save}${share}</div>`, allActions = `<div class="acts">${save}${button("copy", "Copy", "Kopiraj")}${share}</div>`;      // a passage in the list; one picked in the reader
 ACTIONS[E.lang] = actions;
+// A letter or note by someone else is signed with that name; the book it stands in keeps its author.
+const titleOf = (b, s) => (s.by && s.by !== b.author ? `${b.title} (${b.author})` : b.title);
 function card(slug, n) {
   const { b, s, p } = find(slug, n), url = `${HOME}read/${slug}/${pageOf(b, n)}/#p${n}`, ref = reference(b, s, p);
   return `<article class="quote" data-b="${slug}" data-p="${n}"><blockquote>${passageHtml(b, p)}</blockquote>
-<p class="src"><b>${esc(b.shelf === "scripture" ? ref : b.author)}</b>${b.shelf === "scripture" ? "" : ` <cite>${esc(b.title)}</cite>`}<span class="ref">${b.shelf === "scripture" ? esc(b.short) : esc(ref)}</span><span class="cred">${credit(b)}</span></p>
+<p class="src"><b>${esc(b.shelf === "scripture" ? ref : s.by || b.author)}</b>${b.shelf === "scripture" ? "" : ` <cite>${esc(titleOf(b, s))}</cite>`}<span class="ref">${b.shelf === "scripture" ? esc(b.short) : esc(ref)}</span><span class="cred">${credit(b)}</span></p>${p.note ? `\n<p class="remark">${esc(p.note)}</p>` : ""}
 <div class="row"><a class="more" href="${url}">${T("Read in the book", "Čitaj u knjizi")}</a>${actions}</div></article>`;
 }
 
@@ -134,8 +138,8 @@ for (const b of books) {
       const heads = h.slice(i).map((t, j) => { const lv = i + j === 0 && h.length > 1 ? 2 : 3; return `<h${lv}>${esc(t)}${x.first ? "" : ` <small>${T("continued", "nastavak")}</small>`}</h${lv}>`; }).join("");
       last = h;
       const paras = new Map();
-      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"`}>${b.shelf === "scripture" ? verseMark(t) : number(t)}</span>`); });
-      return `<section data-h="${esc(sectionRef(b, x.s))}" id="s${x.i}${x.first ? "" : "-" + (k + 1)}">${heads}${[...paras.values()].map((t) => `<p>${t}</p>`).join("\n")}</section>`;
+      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"${p.note ? ` data-note="${esc(p.note)}"` : ""}`}>${b.shelf === "scripture" ? verseMark(t) : number(t)}</span>`); });
+      return `<section data-h="${esc(sectionRef(b, x.s))}"${x.s.by ? ` data-by="${esc(x.s.by)}" data-in="${esc(titleOf(b, x.s))}"` : ""} id="s${x.i}${x.first ? "" : "-" + (k + 1)}">${heads}${[...paras.values()].map((t) => `<p>${t}</p>`).join("\n")}</section>`;
     }).join("\n");
     const nav = `<nav class="turn">${k ? `<a rel="prev" href="${HOME}read/${b.slug}/${k}/">${T("Previous page", "Prethodna stranica")}</a>` : "<span></span>"}<span>${k + 1} / ${b.pages.length}</span>${k + 1 < b.pages.length ? `<a rel="next" href="${HOME}read/${b.slug}/${k + 2}/">${T("Next page", "Sljedeća stranica")}</a>` : "<span></span>"}</nav>`;
     page(`read/${b.slug}/${k + 1}/`, {
@@ -167,7 +171,7 @@ page("library/", {
 <nav class="jump">${SHELVES.filter(([id]) => books.some((b) => b.shelf === id)).map(([id, en, hr]) => `<a href="#${id}">${T(en, hr)}</a>`).join("")}</nav>${first}${shelfHtml}`,
 });
 const gaps = new Set(books.filter((b) => b.sections.some((x) => x.passages.some((p) => passageText(p).includes("[…]")))).map((b) => b.slug));
-const rough = new Set(); { let i = 0; for (const b of books) { let all = 0, off = 0; for (const x of b.sections) for (const _ of x.passages) { all++; off += prior[i++] === 0; } if (b.source.scan && b.shelf !== "scripture" && off / all > 0.45) rough.add(b.slug); } }      // scans in which about half the passages hold a doubtful word; in the old Bibles most of those are only old words
+const rough = new Set(JSON.parse(read(E.data + "/search.json")).rough || []);      // scans in which about half the passages hold a doubtful word (pack_vectors.py)
 for (const b of books) {
   const groups = []; const seen = new Set();
   b.pages.forEach((pg, k) => pg.forEach((x) => {
@@ -186,7 +190,7 @@ for (const b of books) {
 <p class="lead"><b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about.replace(/\.$/, ""))}.</span>` : ""}</p>
 <p class="go"><a class="btn" id="start" href="${HOME}read/${b.slug}/1/">${T("Start reading", "Počni čitati")}</a></p>
 <form class="inside" action="${HOME}" method="get"><input type="hidden" name="in" value="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input name="q" type="search" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
-${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Passages with a doubtful word are left out of the search results. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] marks a place where words are unreadable in the scan or were left out." : ""}`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a>, ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Odlomci s dvojbenom riječju ne prikazuju se u rezultatima pretrage. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Znak […] označuje mjesto gdje su riječi na snimci nečitljive ili su izostavljene." : ""}`)}</p>` : ""}
+${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] marks a place where words are unreadable in the scan." : ""}`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a>, ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Znak […] označuje mjesto gdje su riječi na snimci nečitljive." : ""}`)}</p>` : ""}
 <h2>${T("Contents", "Sadržaj")}</h2>${toc}
 <h2>${T("This edition", "Ovo izdanje")}</h2><dl class="facts">${b.translator ? `<dt>${T("Translation", "Prijevod")}</dt><dd>${esc(b.translator)}</dd>` : ""}<dt>${T("Published", "Objavljeno")}</dt><dd>${esc(b.edition)}</dd>${b.written ? `<dt>${T("Written", "Napisano")}</dt><dd>${esc(b.written)}</dd>` : ""}<dt>${T("Text from", "Tekst iz")}</dt><dd><a href="${esc(b.source.url)}">${esc(b.source.name)}</a></dd><dt>${T("Length", "Duljina")}</dt><dd>${n0(b.words)} ${T("words", "riječi")}</dd></dl>`,
   });
@@ -200,7 +204,7 @@ for (const g of themes.groups) for (const t of g.themes) {
     title: T(`${t.en} – from Scripture and Catholic writers`, `${t.hr} – iz Svetoga pisma i katoličkih pisaca`), desc: T(`Passages on ${t.en.toLowerCase()} from Scripture and the saints, each with its source.`, `${t.hr}: odlomci iz Svetoga pisma i svetaca, svaki sa svojim izvorom.`), page: "themes",
     body: `<h1 class="orn">${T(t.en, t.hr)}</h1><div class="quotes">${t.passages.slice(0, 3).map(([s, n]) => card(s, n)).join("\n")}</div>
 ${t.passages.length > 3 ? `<details class="rest"><summary>${T(`${t.passages.length - 3} more`, `Još ${t.passages.length - 3}`)}</summary>${t.passages.slice(3).map(([s, n]) => card(s, n)).join("\n")}</details>` : ""}
-<p class="go c"><a href="${HOME}?q=${encodeURIComponent(HR ? t.qhr || t.hr : t.q || t.en)}">${T("Search the whole library for this", "Traži ovo u cijeloj knjižnici")}</a></p>
+<p class="go c"><a href="${HOME}?q=${encodeURIComponent(HR ? t.hr : t.q)}">${T("Search the whole library for this", "Traži ovo u cijeloj knjižnici")}</a></p>
 <nav class="near"><h2>${T(g.en, g.hr)}</h2>${near.map((x) => `<a href="${HOME}themes/${x.id}/">${T(x.en, x.hr)}</a>`).join("")}</nav>`,
   });
 }
@@ -208,8 +212,8 @@ const index = `<div class="index">${themes.groups.map((g) => `<section><h3>${T(g
 const START = ["how-to-pray", "confession", "temptation", "patience", "children", "grief"].map((id) => all.find((t) => t.id === id)).filter((t) => t?.passages.length);
 const start = `<ul class="start">${START.map((t) => `<li><a href="${HOME}themes/${t.id}/">${T(t.en, t.hr)}</a></li>`).join("")}</ul><p class="all"><a href="${HOME}themes/">${T(`All ${all.filter((t) => t.passages.length).length} subjects`, `Sve teme (${all.filter((t) => t.passages.length).length})`)}</a></p>`;
 page("themes/", {
-  title: T("Subjects – SaintsHelp", "Teme – SaintsHelp"), desc: T("Chosen passages from Scripture and the saints, by subject.", "Odabrani odlomci iz Svetoga pisma i svetaca, po temama."), page: "themes",
-  body: `<h1>${T("Subjects", "Teme")}</h1><p class="lead">${T("A few chosen passages on each, from Scripture and the saints.", "Za svaku nekoliko odabranih odlomaka iz Svetoga pisma i svetaca.")}</p>${index}`,
+  title: T("Subjects – SaintsHelp", "Teme – SaintsHelp"), desc: T("Passages from Scripture and Catholic writers, by subject.", "Odlomci iz Svetoga pisma i katoličkih pisaca, po temama."), page: "themes",
+  body: `<h1>${T("Subjects", "Teme")}</h1><p class="lead">${T("What the search finds on each in the books.", "Što pretraga o svakoj nalazi u knjigama.")}</p>${index}`,
 });
 
 const [eb, ename, ech, ev, etext] = E.epigraph, epi = bySlug.get(eb).sections.find((s) => s.path[0] === ename && s.path[1].replace(/\D+/g, "") === String(ech))?.passages.flatMap((p) => p.parts.map((y) => y.text)).find((t) => t.startsWith(`[${ev}] `));

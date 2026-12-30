@@ -3,7 +3,7 @@ import { Search } from "./search.js";
 import { Embedder } from "./embedder.js";
 import { SHARDS } from "./text.js";
 import { Speller, reading, title, tongue, likeliest } from "./spelling.js";
-import { topics, crisis } from "./topics.js";
+import { crisis } from "./topics.js";
 
 let engine, urls, model = null, prior = null, lists = null, kept = null, latest = 0;
 const get = async (u, onBytes) => {                            // a dropped connection is tried again before anyone is told
@@ -41,8 +41,7 @@ const keep = () => (kept ||= (async () => {
   const pages = await caches.open("saintshelp-__SITE__"); for (const u of urls.themes) if (!(await pages.match(u))) await pages.add(u);      // and the theme pages, about 0.3 MB
 })().catch(() => { kept = null; }));                         // tried again after the next search
 
-const answer = (id, stage, read, t, { ids, foreign, theme, lead, far }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, foreign, theme, lead, far, read, ...t }); };
-const first = (q, scope) => (scope ? [] : topics(q).flatMap((t) => engine.meta.themes[t]?.p || []));
+const answer = (id, stage, read, t, { ids, foreign, who, far }) => { if (latest === id) postMessage({ type: "results", id, stage, ids, foreign, who, far, read, ...t }); };
 
 onmessage = async ({ data: m }) => {
   if (m.type === "init") { urls = m.urls; engine = new Search(m.meta, (p) => get(urls.data + p)); getPrior().catch(() => {}); spell(); return; }
@@ -53,11 +52,11 @@ onmessage = async ({ data: m }) => {
       const r = m.exact ? { text: m.q, changed: false, others: [] } : reading(m.q, await spell(), engine.meta.lang || "en"); if (latest !== m.id) return;
       if (r.changed) { if ([r.text, ...r.others].some(crisis)) { postMessage({ type: "none", id: m.id }); return; } }
       let q = r.text, read = r.changed ? q : ""; const lists = await spell(), own = engine.meta.lang || "en", name = () => ({ title: title(q, lists, own, m.exact), say: tongue(m.q, lists, own) });
-      await getPrior().catch(getPrior);                       // it says which passages must never be shown, so nothing is answered without it
-      if (!ready) answer(m.id, "words", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint, first: first(q, m.scope) }));
+      await getPrior().catch(getPrior);
+      if (!ready) answer(m.id, "words", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint }));
       const e = await warm(); if (latest !== m.id) return;
       if (read) read = q = likeliest(r, engine, (t) => e.embed(t));
-      answer(m.id, "full", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint, first: first(q, m.scope), embed: (t) => e.embed(t) }));
+      answer(m.id, "full", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint, embed: (t) => e.embed(t) }));
       if (urls.keep) keep();
     } catch (e) { if (latest === m.id) postMessage({ type: "failed", id: m.id, gone: !!e.gone, message: String(e.message || e) }); }
   }

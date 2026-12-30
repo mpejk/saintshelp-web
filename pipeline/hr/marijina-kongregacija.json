@@ -4,7 +4,7 @@
  "dates": "19. stoljeće",
  "about": "Imena dvojice svećenika nisu navedena u knjizi",
  "translator": "",
- "edition": "Drugo, iz „Vrhbosne“ preštampano i umnoženo izdanje, Sarajevo, naklada Preč. kaptola vrhbosanskoga, 1898. Izostavljeni su oprosti, obredi, pravila, povijesni popisi, litanije, latinski dijelovi i pjesme.",
+ "edition": "Drugo, iz „Vrhbosne“ preštampano i umnoženo izdanje, Sarajevo, naklada Preč. kaptola vrhbosanskoga, 1898.",
  "written": "1898.",
  "shelf": "mary",
  "order": 60,
@@ -12,297 +12,536 @@
  "file": 0,
  "evidence": "Naslovna strana: „Marijina kongregacija. Poučna i molitvena knjižica. Priredila dva svećenika. Drugo iz „Vrhbosne“ preštampano i umnoženo izdanje. Odobrio prečasni ordinarijat vrhbosanski. Sarajevo. Naklada preč. kaptola vrhbosanskoga. 1898.“ Napomena je datirana „U Sarajevu, na Blagovijest 1898.“ Priređivači nijesu imenovani.",
  "rights": "Priređivači nepoznati; tiskano 1898.",
- "start": "^§1 Posveta Bl",
- "stop": "^PJESME",
+ "start": "^•• Posveta Bl",
+ "stop": "^£never",
  "heads": [
   [
    1,
-   "^§1 "
+   "^§1 |^•• "
   ],
   [
    2,
-   "^§2 "
+   "^§2 |^••• "
   ]
  ],
  "titled": false,
- "cuts": [
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ]
- ],
+ "cuts": [],
  "text": [
   [
-   "^\\(ŠPosveta \\$1\\. \\&/\\. Marili\\.\\n+\\(Običajna u kongregaciji\\.\\)(?=\\n+Presveta Djevice i Majko Božja Marijo!)",
-   "\n§1 Posveta Bl. Dj. Mariji\n"
+   "^\\$fg\\.ainoIjciii, da za „Vrhbosnu“ priredimo neko\\-$[\\s\\S]*?^nas poglavito vruća želja, e se i u nas Hrvata$",
+   "Zamoljeni, da za „Vrhbosnu“ priredimo nekoliko članaka o Marijinoj kongregaciji, mi se na"
   ],
   [
-   "^Tisak „Bosanske Pošte\\* u Sarajevu\\.(?=\\n+Napomena\\.)",
-   "\n§X\n"
+   "^1\\. Prije svega hoće se revan svećenik, koji$",
+   "••• 1. Uvjeti\n1. Prije svega hoće se revan svećenik, koji"
+  ],
+  [
+   "^2\\. Postupale\\.$",
+   "••• 2. Postupak"
+  ],
+  [
+   "^no izlazi u Beču, a pod naslovom: „Sođalen$[\\s\\S]*?^CorresponđenzU \"VVien 1895\\.$",
+   "no izlazi u Beču, a pod naslovom: „Sodalen-\nCorrespondenz“. Wien 1895."
+  ],
+  [
+   "^!\\) Ovakova se knjižica sada štampa u Sarajevu na\\-$[\\s\\S]*?^kladom Kaptola vrhbosanskoga pod naslovom: Marijina$",
+   ""
+  ],
+  [
+   "^Marijinu” i prijatelje Marijine kongregacije\\.$",
+   ""
+  ],
+  [
+   "^3\\. Statuta generalia\\. \\*\\)$[\\s\\S]*?^Kima drage volje i besplatno dobaviti\\.$",
+   "••• 3. Statuta generalia\n\na) De fine Congregationis.\n\nCongregationes B. Mariae Virginis id sibi imprimis proponunt, ut in sociorum animis eximiam quamdam erga B. V. Mariam devotionem excitent et foveant, quo speciali tantae Matris protectione muniti tum vitam pie christianeque instituant, tum mortem aliquando feliciter obeant. Hinc Benedictus XIV. in sua Bulla „Gloriosae Dominae“ de Congregationibus iuvenum studiosorum imprimis loquens: „Christiana, inquit, ubique iuventus SSmae Dei Genitricis obsequiis et famulatui specialiter mancipata sub illius propemodum disciplina, quae Mater est pulchrae dilectionis et timoris et agnitionis, ad christianae perfectionis fastigium eniti et ad aeternae salutis metam contendere“ docetur.\n\nb) Exercitia sodalium communia.\n\nStatuta die et hora, ut plurimum semel in hebdomada, conveniunt, ut praesidis adhortatione, lectione librorum devotorum, precibus atque canticis communibus, piis meditationibus aliisve religionis exercitiis in se devotionem erga Beatissimam Virginem ac pietatem promoveant.\n\nIn eundem finem quotannis semel exercitiis spiritualibus per aliquot dies vacent.\n\nSaepius, imprimis diebus B. Mariae Virgini sacris, universi simul sacra Communione se reficiant.\n\nSex dies Dominicos continuos more solito honori S. Aloysii consecrent.\n\nc) Opera bona sodalibus commendanda; eo etiam, quod pleraque eorum indulgentiis sint ditata.\n\nUt singulis diebus Patronam suam particularibus precibus salutent — in Prima Primaria sodales mane et vespere ter „Ave Maria“ recitare jubentur.\n\nSi commode possunt, quotidie Rosarium B. Virginis, vel eius officium, vel aliquam saltem eorum partem persolvant.\n\nVespere conscientiae examen instituant\n\nAliquid temporis meditandis rebus divinis vel libris piis legendis tribuant.\n\nQuotidie, si possunt, sanctissimo Missae sacrificio intersint.\n\nSemel saltem in mense ad Poenitentiae et Eucharistiae sacramenta accedant.\n\nSemel vel bis in anno Confessionem generalem instituant.\n\nOmnia, quae ad Ecclesiae et religionis incrementum atque defensionem faciunt, sedulo promoveant.\n\nA fide vel a virtutis christianae tramite aberratos exemplo et institutione ad salutis viam reducere satagant.\n\nMisericordiae operibus idque maxime erga sodales infirmos diligenter vacent; mortuos vero sodales ad sepulcrum deducant et peculiaribus precibus Deo commendent.\n\nDenique non iis solum virtutibus acquirendis insistant, quibus nemo christianus carere potest, sed etiam socios suos pietate, puritate, humilitate, modestia, diligentia atque industria in status sui officiis obeundis antecellere studeant.\n\nDe iis, quae Congregationis magistratum, eius eligendi modum, officia etc. spectant, consulantur precum libri, qui in usum sodalium vulgati sunt plurimi.\n\n••• 4. De erectione atque aggregatione\n\n1. Praeposito seu Vicario Generali Societatis Jesu a Summis Pontificibus Gregorio XIII, Sixto V, Clemente VIII, Gregorio XV, Benedicto XIV, Leone XII. et SS. D. N. Leone XIII. collata est potestas erigendi et aggregandi Congregationes B. Mariae V. tum intra tum extra domos et ecclesias ipsius Societatis; idque ita, ut in ea re statutis in Bulla Clementis VIII. „Quaecunque“ et in Decreto S. Congregationis Indulgentiarum d. d. 8. Januarii 1861. minime adstringatur.\n\n2. Eae Sodalitates in omnibus ecclesiis, oratoriis, collegiis, seminariis aliisve locis possunt erigi „pro scholaribus aliisque Christifidelibus“; atque in singulis ecclesiis, oratoriis etc non una tantum, sed etiam plures „pro personarum frequentia vel qualitate“.\n\n3. Omnes Sodalitates sive Congregationes, quae Primae Primariae Romanae aggregari atque indulgentiarum ei concessarum participes fieri desiderant, aliquod B. Mariae V. festum vel mysterium in titulum suum assumant, eamque in Patronam peculiarem sibi eligant; nihilominus etiam alius titulus secundarius sive Patronus adiungi sive retineri potest.\n\n4. Singulis Congregationibus praesit sacerdos ab Ordinario loci rite constitutus, qui in officio suo exequendo ut plurimum a magistratu quodam a sodalibus electo adiuvatur.\n\n5. Sodalitatum, quae per diversas orbis partes eriguntur, statuta peculiaria originalibus statutis supra recensitis sunt conformanda, quantum temporum locorumque conditiones suadebunt. Quae quidem statuta peculiaria sive localia Ordinario loci, i. e. Episcopo ipsi vel Vicario generali speciatim ad id delegato, sunt proponenda, ut ea approbet, erectionem Sodalitatis atque aggregationem ad Primariam Romanam permittat et praesidem Sodalitati erigendae assignare dignetur.\n\nAtque haec omnia huiusmodi literis ab Episcopo peti possunt:\n\nReverendissime et Illustrissime Domine!\n\nN. N. motus desiderio promovendi et dilatandi devotionem erga B. Mariam Virginem humiliter petit a Te, Revme et Illme Dne: 1) ut Congregationem (iuvenum, virorum ...) sub titulo B. Mariae Virginis Annuntiatae (vel Immaculate Conceptae...) et S. Aloysii (vel S. Stanislai, Josephi ...) in ... erigi, et ad Primariam Congregationem Romanam aggregari concedas; 2) ut statuta eiusdem hisce literis inclusa approbes; 3) ut Rev. Dom. N. N. parochum, capellanum... (eiusque successores) constituas Congregationis praesidem.\n\n6. Approbatione et consensu ab Episcopo (in scriptis, in quantum fieri potest) obtentis, impetrandum est a Praeposito Generali Societatis Jesu, ut Congregationem erigat, atque Primariae Romanae aggreget. Quod quidem in hunc fere modum fieri potest:\n\nAdmodum Reverende Pater!\n\nQuum infrascriptus orator N. N. Congregationem iuvenum studiosorum (virorum, vel...) sub titulo B. Mariae Virginis Annuntiatae (vel Immaculate Conceptae, vel...) et S. Aloysii (vel S. Stanislai, S. Josephi...) in ecclesia S. (vel capella S ... seminario .. . etc.) loci.. dioecesis ... constituere desideret: Rmo et Illmo Dno N. N. Episcopo N. statuta eiusdem Congregationis jam proposuit atque ob eo approbationem et consensum pro eius erectione et aggregatione obtinuit. Quare praedictus orator Paternitatem tuam humiliter rogat, ut dictam Congregationem in hac ecclesia (oratorio, seminario ...) erigere, eandem Primariae Collegii Romani Congregationi aggregare, atque praesidi a Rmo Episcopo assignato facultates necessarias et opportunas communicare velis. N. N.\n\n••• 5. De sodalium cooptatione\n\n1. Literis demum erectionis et aggregationis a Praeposito Generali Societatis Jesu acceptis sodales cooptari possunt. In Congregationem cooptati censentur omnes fideles, qui, cum se supradictis bonis operibus exercere desiderent, procurant, ut in numerum sodalium recipiantur atque adscribantur.\n\n2. Qui in Sodalitatem cooptari desiderant, ut plurimum nisi peracto aliquo probationis tempore non recipiantur. In eo quidem temporis spatio, si per Congregationis statuta localia ita provisum sit, iam ad officia sodalium communia admitti possunt; in Sodalitatis vero magistratum non eligantur.\n\n3. Sodales, si commode fieri potest, recipiantur die aliquo B. Mariae Virgini sacro, et eo quidem ritu et pompa, quae in libris in sodalium usum vulgatis describuntur. Probe vero advertendum, formulam: Ad maiorem Dei gloriam ... (vel aliam similem), qua ipsa in Sodalitatem receptio pronuntiatur, non a sodali, qui praefecti munere fungitur, sed a praeside ipso per Ordinarium constituto vel ab eius delegato legitimo esse proferendam.\n\nRomae in Congregatione Prima-Primaria praeses fideles, postquam se formula consueta Beatissimae Virgini consecrarunt, his verbis recipit: „Ego ex auctoritate Adm. Rev. P. Praepositi Generalis Societatis Jesu vos in Beatissimae Virginis Mariae ab Angelo salutatae Congregationem Primam-Primariam recipio, atque omnium indulgentiarum participes efficio; et nunc quidem nomina vestra referantur in album Congregationis, in aeternum vero scripta sint in coelis.“ Quibus dictis praeses, receptis candelis a sodalibus ante se genuflexis, receptionis testimonia singulis tradit haec dicens: „Accipe has patentes literas, quibus assertus es B. Mariae Virginis filius; sed tu melius moribus ac pietate te eiusdem filium exhibe! Interim te cum prole pia benedicat Virgo Maria.“ Tum eis bene precatur; quo facto a secretario eis libelli distribuuntur, quibus Sodalitatis preces et regulae continentur.\n\nAd tollendam omnem dubitationem monemus, in solemni receptionis ritu non omnia esse plane necessaria, immo stricte loquendo sufficere, ut certa voluntas tum eius, qui est recipiendus, tum eius, qui recipiendi potestatem habet, signo aliquo externo sit manifestata. Praeterea ne inscriptio nominis novi sodalis in librum Congregationis umquam omittatur.\n\n4. Sodales ut plurimum a praeside ipso per Episcopum constituto recipiantur. Attamen SS. D. N. Leo PP. XIII. Rescripto S. Congregationis Indulg. d. d. 23. junii 1885. praemissa sanatione omnium adscriptionum ad singula haec Sodalitia hucusque cum quolibet defectu peractarum, omnibus Congregationum B. Mariae Virginis praesidibus benigne permissit, ut ex rationabili causa alium sibi sacerdotem (qui v. g. maioris solemnitatis causa invitetur) substituere possint ad recipiendos fideles, qui adscribi desiderant, ad benedicenda numismata et alia praesidum munia exercenda. Quodsi receptio novorum sodalium per alium huiusmodi sacerdotem facta sit, recepti nihilominus accurate in catalogum sociorum adscribantur.\n\nQuominus absentes in Sodalitatem cooptentur, Decretis S. Congregationis Indulg. d. d. 13. aprilis 1878. et 26. novembris 1880. generatim prohibetur; conceditur tamen Congregationum moderatoribus eorumque delegatis, ut in casibus singularibus dispensare possint a statuta forma inter praesentes, ac absentes, etiam per singularem seu extraordinariam exceptionem rite adscribere.\n\n5. Ut erectio et aggregatio gratis omnino nulla mercede exacta praestantur, ita pro inscribendis quoque sodalibus per se nihil exigi potest praeter ea, quae secundum statuta illius loci approbante Episcopo in expensas pro foliis vel libellis inscriptionis, ornamentis oratorii etc. deputantur.\n\n6. Praesidibus singularum Congregationum plurimum commendatur:\n\na) Ut testimonia receptionis typis imprimi curent, quibus in altera folii parte brevis indulgentiarum elenchus, statuta Congregationis et ordo officiorum adiungantur, ad quae sodales singulis hebdomadis conveniunt.\n\nb) Ut librum, qui „Congregationis liber“ dicatur, provideant, in eoque describantur: 1. primo loeo literae approbationis ac consensus Episcopi; 2. diploma erectionis et aggregationis seu eius breve compendium; 3. statuta Congregationis; 4. nomina singulorum sodalium addito die, quo quisque in Congregationem est cooptatus (quod ne umquam omittatur); 5. decisiones graviores ipsius magistratus atque insigniores Sodalitatis eventus. (Cfr. „Instructiones R. P. Ant. M. Anderledj"
+  ],
+  [
+   "^X\\. Proslava\\.$",
+   "•• Pouka o kongregaciji. X. Proslava"
+  ],
+  [
+   "^1 \\) Ispor\\. Sv\\. AlfonsLig\\. „Slava Marijina 11 \\. Str\\. 541\\. ss\\. „$",
+   ""
+  ],
+  [
+   "^— 96 \\-$[\\s\\S]*?^dakle po imenik te kongregacije, i uoči Svjetla$",
+   "Car Karlo VI. 1712. — Nadvojvotkinja Marija Ana, kći vojvode Vilima Bavarskoga i supruga Ferdinanda II. 1600. — Don Matija Austrijski, markgrof 1613., prefekt kongregacije. — Don Karlo Austrijski, markgrof. 1617.\n\nFerdinand II., budući još kraljem Ugarske, vlastoručno upisa si ime u imenik zbornika Marijinih ovim riječima: „Godine 1618. 7. studenoga. Ferdinand, kralj ugarski i češki, nadvojvoda austrijski, zbornik Blažene Djevice Marije, čijoj se zaštiti izruča, pisa ovo svojom rukom“.\n\nA kada postade carem rimskim, dade si ime upisati u imenik sviju kongregacija austrijskih našljednih zemalja, Ugarske, Štajerske, Koruške i Kranjske. On sam htjede regbi razmnožiti se štujući Blaženu Gospu, i time zbornicima podati očiti dokaz carske milosti i ljubavi svoje. Često bi se on potpisao: „Ferdinandus II., Virgineus cliens.“ (Ferdinand II., štićenik Bl. Djevice.)\n\nSin mu, Ferdinand III., kako je baštinio carstvo, tako se i u svetosti poveo za ocem svojim, a gotovo ga i natkrilio ljubeći i štujući Marijinu kongregaciju. On ne bje time zadovoljan, što si je dao upisati ime carsko u imenike sviju kongregacija, što ih je god bilo u ogromnome carstvu njegovu, već on htjede da to učini svojom rukom. On odabra za to kongregaciju u Luveni. Poruči\ndakle po imenik te kongregacije, i uoči Svjetla"
+  ],
+  [
+   "^Illius Ego'Coetus Sub Invocatione Tua Congregati$[\\s\\S]*?^_ 98$",
+   "Illius Ego Coetus Sub Invocatione Tua Congregati ⏎ Augustissima Maria ⏎ Me Libens Et Merito Unum Profiteor: ⏎ Tibi Ego Me Meosque, Coniugem ac Liberos, ⏎ Tibi Romanum Imperium, Cui Deus Me Praefecit, ⏎ Tibi Regna A Maioribus Accepta, ⏎ Tibi Tutelaeque Tuae Populum Et Exercitus Meos ⏎ Tibi Tuoque Filio Militantes ⏎ Committo. ⏎ Tu Me In Tuum Admitte, ⏎ Qui Filio Tuo, Qui Tibi, Qui Utriusque Honori ⏎ Vivo, Regno, Pugno. ⏎ Tuus Igitur Ego Ero, ⏎ Maria, ⏎ Tui Erunt Quicunque Mei, ⏎ Tua Erunt Ditiones Et Regna Mea Et Imperium, ⏎ Tui Populi Et Exercitus: ⏎ Tu Eos Protege, Tu Eis Vince, ⏎ Tu In Eis Regna Et Impera. ⏎ Ita Voveo. ⏎ MDCXL. ⏎ Tuus Pietate Et Iustitia ⏎ Ferdinandus."
+  ],
+  [
+   "^Careva bogoljubnost pošla je i dalje\\. 27\\. lipnja$[\\s\\S]*?^— 99 —$",
+   "Careva bogoljubnost pošla je i dalje. 27. lipnja 1641. preuze on i službu „prefekta“ u kongregaciji. Sjajan dokaz, koliko je on volio Marijinu kongregaciju!\n\nTo je doista molitva i zakletva carska; nu to je podjedno i najljepša „plemićka povelja“, što ju ikad na zemlji napisala ruka carska. Ona je darovana Marijinoj kongregaciji.\n\nAli neka nitko ne misli, da su to tek puke riječi; da su okrunjene glave tek ime si upisale u imenik zbornika Marijinih, i to da je bilo sve. I vladari, kao što i podložnici njihovi lijepo su odr-"
+  ],
+  [
+   "^Njemačkom Gracu stupio ujedno sa petoricom$[\\s\\S]*?^— 103$",
+   "Njemačkom Gracu stupio ujedno sa petoricom biskupa u zbor Marijin. U opće zvala se Bečka kongregacija „sjajnom i časnom“ („illustris ac venerabilis“.) Evo nekoliko imena te kongregacije: Kardinal Franjo Dietrichstein. Neko doba bio je on u Brnu (Moravska) prefekt kongregacije. Zatim više nadbiskupa ostrogonskih, kanoti: kardinal Franjo Forgách, koji si je ime vlastitom rukom upisao u imenik zborni; nadbiskup Ivan Kutassi, nekadanji „prefekt“ Bečke kongregacije; i Juraj Lippai. Napokon biskupi, odnosno nadbiskupi Jegarski: Stjepan Suhai i Linard Szegedy; Kaločki: Ivan Telegdi; Vacki: Josip Pongrácz, i Erdeljski: Dimitar Napragy.\n\nIza Bečke kongregacije osobito je lijepo uspijevala kongregacija u Olomucu (Moravska). Od god. 1580.—1668., dakle u razdoblju od 88 godina, bilo je u tamošnjoj kongregaciji 8 vladara, 8 knezova, 22 kardinala, nadbiskupa i biskupa, preko 100 baruna, 50 opata, 400 plemića, 4000 zbornika, koji su na sveučilištu polučili „doktorsku“ čast.\n\nMimo Beč i Olomuc još je i u Njemačkom Gracu divno cvala kongregacija, te si je nekom neodoljivom silom privlačila slavne muževe i iz susjedne Hrvatske i Ugarske. Da o zadnjima ni ne govorimo, spomenut ćemo samo dvojicu iz hrvatskih"
+  ],
+  [
+   "^XI\\. Marij ina kongr egacij a i srednje$[\\s\\S]*?^\\*» škole\\.$",
+   "•• Pouka o kongregaciji. XI. Marijina kongregacija i srednje škole"
+  ],
+  [
+   "^XII\\. Zaglavak\\.$",
+   "•• Pouka o kongregaciji. XII. Zaglavak"
+  ],
+  [
+   "^\\* \\*$[\\s\\S]*?^\\*$",
+   "* * *"
+  ],
+  [
+   "^Na hrvatskom jeziku lijepo je pisao Dr\\. J\\. Pazman$[\\s\\S]*?^hcholz\\. 1898\\.\\-$",
+   "Na hrvatskom jeziku lijepo je pisao Dr. J. Pazman o Marijinoj kongregaciji u „Kršćanskoj Školi“. Zagreb, Scholz. 1898."
+  ],
+  [
+   "^II\\. DIO\\.\\n\\n\\nA\\.$[\\s\\S]*?^PRAVILA I VJEŽBE\\.$",
+   ""
+  ],
+  [
+   "^Poglavlje prvo\\.\\n$[\\s\\S]*?^Što je Marijina kongregacija\\?$",
+   "•• Pravila. Poglavlje prvo. Što je Marijina kongregacija?"
+  ],
+  [
+   "^Poglavlje drugo\\.\\n\\nZa čim ide Marijina kongregacija\\?$",
+   "•• Pravila. Poglavlje drugo. Za čim ide Marijina kongregacija?"
+  ],
+  [
+   "^Poglavlje treće\\.\\n\\nTko upravlja Marijinom kongregacijom\\?$",
+   "•• Pravila. Poglavlje treće. Tko upravlja Marijinom kongregacijom?"
+  ],
+  [
+   "^Poglavlje četvrto\\.\\n\\nTko sačinjava Marijinu kongregaciju\\?$",
+   "•• Pravila. Poglavlje četvrto. Tko sačinjava Marijinu kongregaciju?"
+  ],
+  [
+   "^Poglavlje peto\\.\\n\\nOpćenita pravila Marijine kongregacije\\.$",
+   "•• Pravila. Poglavlje peto. Općenita pravila Marijine kongregacije"
+  ],
+  [
+   "^Poglavlje šesto\\.\\n\\nPosebna pravila\\.$",
+   "•• Pravila. Poglavlje šesto. Posebna pravila"
+  ],
+  [
+   "^Poglavlje sedmo\\.\\n\\nPoglavarstvo u Marijinoj kongregaciji\\.$",
+   "•• Pravila. Poglavlje sedmo. Poglavarstvo u Marijinoj kongregaciji"
+  ],
+  [
+   "^Poglavlje osmo\\.\\n\\nPravila poglavarstva\\.$",
+   "•• Pravila. Poglavlje osmo. Pravila poglavarstva"
+  ],
+  [
+   "^Poglavlje deveto\\.\\n\\nVijećanja u Marijinoj kongregaciji\\.$",
+   "•• Pravila. Poglavlje deveto. Vijećanja u Marijinoj kongregaciji"
+  ],
+  [
+   "^Poglavlje deseto\\.$[\\s\\S]*?^Ostale službe i časti u Marijinoj kongregaciji\\.$",
+   "•• Pravila. Poglavlje deseto. Ostale službe i časti u Marijinoj kongregaciji"
+  ],
+  [
+   "^Poglavlje jedanaesto\\.$[\\s\\S]*?^Pravila o primanju članova u kongregaciju\\.$",
+   "•• Pravila. Poglavlje jedanaesto. Pravila o primanju članova u kongregaciju"
+  ],
+  [
+   "^Poglavlje dvanaesto\\.$[\\s\\S]*?^Pravila o isključenju iz kongregacije\\.$",
+   "•• Pravila. Poglavlje dvanaesto. Pravila o isključenju iz kongregacije"
+  ],
+  [
+   "^§ 1\\. Kako je sastavljeno poglavarstvo$[\\s\\S]*?^zborno\\?$",
+   "••• § 1. Kako je sastavljeno poglavarstvo zborno?"
+  ],
+  [
+   "^§ 2\\. Kako se sastavlja poglavarstvo\\?$",
+   "••• § 2. Kako se sastavlja poglavarstvo?"
+  ],
+  [
+   "^§ 3\\. Priprava za izbor\\.$",
+   "••• § 3. Priprava za izbor"
+  ],
+  [
+   "^§ 4\\. Izbor nadstojnika i pobočnika,$",
+   "••• § 4. Izbor nadstojnika i pobočnika"
+  ],
+  [
+   "^§ 5, Imenovanje tajnika i konzultora\\.$",
+   "••• § 5. Imenovanje tajnika i konzultora"
+  ],
+  [
+   "^“b 6\\. Proglašenje i ustoličenje novog \\- a$[\\s\\S]*?^poglavarstva\\.$",
+   "••• § 6. Proglašenje i ustoličenje novog poglavarstva"
+  ],
+  [
+   "^§ 1\\. Pravila za nadstojnika\\.$",
+   "••• § 1. Pravila za nadstojnika"
+  ],
+  [
+   "^§ 2\\. Pravila za pobočnike\\.$",
+   "••• § 2. Pravila za pobočnike"
+  ],
+  [
+   "^§ 3\\. Pravila za tajnika\\.$",
+   "••• § 3. Pravila za tajnika"
+  ],
+  [
+   "^§ 4\\. Pravila za konzultore\\.$",
+   "••• § 4. Pravila za konzultore"
+  ],
+  [
+   "^§ 1\\. Pravila za t aj niko va zam j enika\\.$",
+   "••• § 1. Pravila za tajnikova zamjenika"
+  ],
+  [
+   "^§ 2\\. Pravila za instruktora kandidata\\.$",
+   "••• § 2. Pravila za instruktora kandidata"
+  ],
+  [
+   "^§ 3\\. Pravila za blagajnika\\.$",
+   "••• § 3. Pravila za blagajnika"
+  ],
+  [
+   "^S 4\\. Pravila za knjižničara,$",
+   "••• § 4. Pravila za knjižničara"
+  ],
+  [
+   "^§ 5\\. Pravila za bolničara\\.$",
+   "••• § 5. Pravila za bolničara"
+  ],
+  [
+   "^§ 6\\. Pravila za sakristana\\.$",
+   "••• § 6. Pravila za sakristana"
+  ],
+  [
+   "^§ 7\\. Pravila za lektora,$",
+   "••• § 7. Pravila za lektora"
+  ],
+  [
+   "^§ 8\\. Pravila za vratara\\.$",
+   "••• § 8. Pravila za vratara"
+  ],
+  [
+   "^§ 1\\. Primanje megju kandidate\\.$",
+   "••• § 1. Primanje megju kandidate"
+  ],
+  [
+   "^§ 2\\. Primanje megju članove\\.$",
+   "••• § 2. Primanje megju članove"
+  ],
+  [
+   "^§ 3\\. Prijelaz iz jedne kongregacije udrugu\\.$",
+   "••• § 3. Prijelaz iz jedne kongregacije u drugu"
+  ],
+  [
+   "^§ 4\\. Počasni članovi\\.$",
+   "••• § 4. Počasni članovi"
+  ],
+  [
+   "^\\- ■'\"nin i razlog navedu, koji im je bio zapreka,$[\\s\\S]*?^\\. i kroz dan probode katkada dobr« uakanu,$",
+   "ispričaju i razlog navedu, koji im je bio zapreka, ako nijesu mogli doći na sastanak. Osim toga općenito je pravilo, da se bilježi, tko dolazi a tko manjka; da se nemarni polaznici opomenu na njihovu dužnost; a tko ne mari za opomene, da se već sámo izostajanje smatra kao znak, da dotičnik ne kani više pripadati kongregaciji kao član.\n\nV. Što se izdataka tiče, koji su nužni, da se nabave n. pr. svijeće i drugi nakit za oltar; zatim da se pribave diplome, medalje, vrpce, knjige za duhovno čitanje i t. d.; o tom neka svaka kongregacija za sebe izdade posebno pravilo.\n\nVI. Nadalje dužni su članovi Marijinih kongregacijâ veće svetkovine Gospodina našega Isusa Krista i Bl. Dj. Marije s osobitom pobožnošću svetkovati, kako to sv. majka Crkva čini; naročito, ako je moguće, da se pred svetkovinom jedan ili više dana pripravljaju i prime svete sakramente.\n\nVII. Članovi treba da svaki pojedini dan započnu zaprosivši blagoslov Marijin. U tu svrhu treba da izmole svako jutro 3 Zdrave Marije po običaju kongregacije matice u Rimu, da bogoljubno obave svoje jutarnje molitve, i, ako im je moguće, da svaki dan, ili barem katkada, obave kratko razmišljanje i slušaju sv. misu.\n\nVIII. Članovi Marijine kongregacije treba da i kroz dan probude katkada dobru nakanu, i na-"
+  ],
+  [
+   "^I\\. „Li b r u m congregationis, t\\. j\\. kn jigu$[\\s\\S]*?^u kojoj se nalaze: \\-$",
+   "I. „Librum congregationis“, t. j. knjigu, u kojoj se nalaze:"
+  ],
+  [
+   "^cl\\) važniji \\- zaključci vijeća; koji se imađu obdr\\-$[\\s\\S]*?^c\\) ine isprave, što ih posjeduje kongregacija\\.$",
+   "d) važniji zaključci vijeća; koji se imadu obdržavati, kao i pravila kongregacije; napokon\n\ne) ine isprave, što ih posjeduje kongregacija."
+  ],
+  [
+   "^II\\. „Album t\\. j\\. popis pravih članova ili$",
+   "II. „Album“ t. j. popis pravih članova ili"
+  ],
+  [
+   "^e \\) da M J' e koji prešao u drugu koju kongre\\-$",
+   "e) da li je koji prešao u drugu koju kongre¬"
+  ],
+  [
+   "^B\\.\\n\\nVJEŽBE\\.$[\\s\\S]*?^MOLITVE\\.$",
+   "•• Vježbe. Poglavlje prvo. Vježbe za svaki dan\n\n••• I. U jutro\n\nTer „Ave Maria“. ⏎ Salve, Regina, Mater misericordiae, vita, dulcedo et spes nostra, salve! Ad te clamamus exsules filii Hevae, ad te suspiramus gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte; et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens! o pia! o dulcis Virgo Maria!\n\nTri puta „Zdravo, Marijo“.\n\nZdravo, kraljice, majko milosrgja, živote, slasti i ufanje naše, zdravo!\n\nK tebi vapimo prognani sinovi Evini, k tebi uzdišemo tugujući i plačući u ovoj suznoj dolini.\n\nSvrni dakle, odvjetnice naša, one svoje milostive oči na nas, te nam poslije ovoga progona pokaži Isusa, blagoslovljeni plod utrobe tvoje.\n\nO blaga, o mila, o slatka Djevice Marijo!\n\n••• II. U jutro, o podne i na večer\n\nMaria! „Eligo te hodie in Dominam, Advocatam et Matrem.“ Tuere me servum, clientem, filium tuum!\n\nMarijo! izabirem te danas za svoju gospodaricu, odvjetnicu i majku.\n\nČuvaj me, slugu, štićenika i sina svoga.\n\n••• Pozdrav angjeoski\n\n(Moli se u subotu na večer i u nedjelju stojećke a inače klečeći.)\n\nAngelus Domini nuntiavit Mariae.\n\nEt concepit de Spiritu Sancto. ⏎ Ave Maria etc. ⏎ Ecce ancilla Domini.\n\nFiat mihi secundum verbum tuum. ⏎ Ave Maria, etc.\n\nEt Verbum caro factum est. ⏎ Et habitavit in nobis. ⏎ Ave Maria, etc.\n\nOra pro nobis, sancta Dei Genitrix!\n\nUt digni efficiamur promissionibus Christi.\n\nOremus. Gratiam tuam, quaesumus Domine, mentibus nostris infunde, ut qui Angelo nuntiante Christi Filii tui incarnationem cognovimus, per passionem eius et crucem ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum. Amen.\n\nAngjeo Gospodnji navijestio Mariji.\n\nI ona začela po Duhu Svetom. ⏎ Zdravo, Marijo i t. d.\n\nEvo službenice Gospodinove.\n\nNeka mi bude po riječi tvojoj. ⏎ Zdravo, Marijo i t. d. ⏎ I Riječ tijelom postala. ⏎ I prebivala megju nama. ⏎ Zdravo, Marijo i t. d.\n\nMoli za nas, sveta Bogorodice.\n\nDa postanemo vrijedni Kristovih obećanja.\n\nPomolimo se. Molimo te, Gospodine, milost svoju ulij u duše naše: da mi, koji smo po Angjelu glasniku doznali za utjelovljenje Krista, Sina tvoga; po njegovoj muci i križu zavrijedimo slavno uskrsnuti. Po istom Kristu Gospodinu našemu. Amen.\n\nOd velike subote do subote poslije Duhova mjesto pozdrava angjeoskoga moli se, i to uvijek stojećke, ova molitva.\n\nRegina coeli laetare, Alleluia!\n\nQuia, quem meruisti portare, Alleluia!\n\nResurrexit sicut dixit, Alleluia!\n\nOra pro nobis Deum, Alleluia!\n\nGaude et laetare, Virgo Maria, Alleluia!\n\nQuia surrexit Dominus vere, Alleluia!\n\nOremus. Deus, qui per resurrectionem Filii tui Domini nostri Iesu Christi mundum laetificare dignatus es: praesta, quaesumus, ut per eius genitricem Virginem Mariam perpetuae capiamus gaudia vitae. Per eundem Christum Dominum nostrum. Amen.\n\nKraljice neba, raduj se, Aleluja.\n\nJer, koga si dostojna bila nosit, Aleluja.\n\nUskrsnuo je, kako je rekao, Aleluja.\n\nMoli za nas Boga, Aleluja.\n\nVeseli se i raduj se, Djevice Marijo, Aleluja.\n\nJer je uskrsnuo Gospodin doisto, Aleluja.\n\nPomolimo se. Bože, koji si uskrsnućem Sina tvoga, Gospodina našega Isusa Krista, udostojao se svijet razveseliti: daj, molimo te, da po Majci njegovoj, Djevici Mariji, radosti vječnoga života zadobijemo. Po istom Kristu Gospodinu našemu. Amen.\n\n••• III. U večer\n\nTer „Ave Maria“. ⏎ Sub tuum praesidium confugimus, sancta Dei Genitrix; nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta! Domina nostra, Mediatrix nostra, Advocata nostra! tuo Filio nos reconcilia, tuo Filio nos commenda, tuo Filio nos repraesenta! Amen.\n\nNos cum prole pia Benedicat Virgo Maria!\n\nTri puta „Zdravo, Marijo.“\n\nPod obrambu se tvoju utičemo, sveta Bogorodice, ne odbij nam molbe u potrebama našim, nego nas od svih pogibelji uvijek oslobodi, Djevice slavna i blagoslovljena! Gospogjo naša, posrednice naša, zagovornice naša! Sa svojim nas Sinom pomiri, svojemu nas Sinu preporuči, svojemu nas Sinu izruči. Amen.\n\nSa svetim Djetetom svojim Neka nas blagoslovi Djevica Marija.\n\n•• Vježbe. Poglavlje drugo. Vježbe na nedjeljnim zborovima\n\n1. Nešto prije urečene ure za zbor neka „lektor“ čita na glas iz koje pobožne knjige, dok se u to kongreganisti sakupljaju.\n\n2. Na zboru neka na posebnom mjestu budu pravi članovi, a na posebnom kandidati. Nadstojnik i pobočnici, a i ostali članovi vijeća neka imadu opet posebno počasno mjesto.\n\n3. Točno u odregjenu uru neka se otpočne zbor kakovom Marijinom pjesmom ili, ako to nije običaj, molitvom.\n\n••• I. Prije poduke\n\nPraefectus. In nomine Patris †, et Filii et Spiritus Sancti. ⏎ Sodales. Amen.\n\nPraef. Veni, Sancte Spiritus, reple tuorum corda fidelium, et tui amoris in eis ignem accende.\n\nV. Emitte Spiritum tuum, et creabuntur.\n\nSod. Et renovabis faciem terrae.\n\nPraef. Oremus. Deus, qui corda fidelium Sancti Spiritus illustratione docuisti, da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere. Per Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Ave Maria. etc.\n\nNos cum prole pia Benedicat Virgo Maria.\n\nNadstojnik. U ime Oca † i Sina i Duha Svetoga. ⏎ Svi. Amen.\n\nN. Dogji, Duše Sveti, napuni srca tvojih vjernih i užezi u njima oganj ljubavi tvoje.\n\nPošlji Duha svojega, i stvorit će se.\n\nSvi. I obnovit ćeš lice zemlje.\n\nN. Pomolimo se. Bože, koji si srca vjernika poučio rasvjetljenjem Duha Svetoga, daj nam po istom Duhu što je pravo spoznati, i od njegove se utjehe vazda veseliti. Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ Zdravo, Marijo, i t. d.\n\nSa svetim Djetetom svojim Neka nas blagoslovi Djevica Marija.\n\nSada slijedi poduka. Upravitelj u roketi i stoli ide k oltaru ili na propovjedaonicu, da drži govor. Tim govorom imade se postići troje:\n\n1. Da članovi kongregacije što dublje shvate, što je to: kongregacija, čemu ta pravila i propisi, i tako usišu pravi duh te divne crkvene uredbe i taj duh sačuvaju; pa da ne samo do pravila mnogo drže, već da ih i točno ovršuju.\n\n2. Da članovi kongregacije što bolje upoznadu Isusa i Mariju, i da ih što nježnije ljube, ne bi li tako radosno i ustrajno za tim išli, kako bi svaki dan kanoti na krilu svoje nebeske majke živjeli, kanoti s njom zajedno molili se, radili i trpjeli, i tako Isusu i Mariji što sličniji postali.\n\n3. Da se članovi kongregacije učvrste u svojem kršćanskom katoličkom mišljenju, i prema tomu svojemu osvjedočenju rade tvoreći dobra djela, koja odgovaraju njihovoj dobi, zvanju i položaju.\n\n••• II. Poslije poduke\n\nPoslije poduke pjeva se koja pjesma, a za tim slijede molitve, kakove su u kojoj kongregaciji posebnim pravilom propisane. Može se n. pr. moliti:\n\nOfficium parvum B. Mariae Virginis,\n\nMala služba Bl. Dj. Marije; ⏎ ili ⏎ Rosarium Marianum, ⏎ Čislo, krunica Gospina;\n\n(To vrijedi osobito za mjesec listopad.)\n\nili se pjeva koja pjesma, ili se napokon mole ili pjevaju:\n\n••• Litanije lauretske\n\nKyrie, eleison. ⏎ Christe, eleison. ⏎ Kyrie, eleison. ⏎ Christe, audi nos. ⏎ Christe, exaudi nos. ⏎ Pater de coelis Deus, miserere nobis. ⏎ Fili, Redemptor mundi Deus, miserere nobis. ⏎ Spiritus Sancte Deus, miserere nobis. ⏎ Sancta Trinitas, unus Deus, miserere nobis. ⏎ Sancta Maria, ora pro nobis. ⏎ Sancta Dei Genitrix. ⏎ Sancta Virgo Virginum. ⏎ Mater Christi. ⏎ Mater divinae gratiae. ⏎ Mater purissima. ⏎ Mater castissima. ⏎ Mater inviolata. ⏎ Mater intemerata. ⏎ Mater amabilis. ⏎ Mater admirabilis. ⏎ Mater Creatoris. ⏎ Mater Salvatoris. ⏎ Virgo prudentissima. ⏎ Virgo veneranda. ⏎ Virgo praedicanda. ⏎ Virgo potens. ⏎ Virgo clemens. ⏎ Virgo fidelis. ⏎ Speculum iustitiae. ⏎ Sedes sapientiae. ⏎ Causa nostrae laetitiae. ⏎ Vas spirituale. ⏎ Vas honorabile. ⏎ Vas insigne devotionis. ⏎ Rosa mystica. ⏎ Turris Davidica. ⏎ Turris eburnea. ⏎ Domus aurea. ⏎ Foederis arca. ⏎ Ianua coeli. ⏎ Stella matutina. ⏎ Salus infirmorum. ⏎ Refugium peccatorum. ⏎ Consolatrix afflictorum. ⏎ Auxilium Christianorum. ⏎ Regina Angelorum. ⏎ Regina Patriarcharum. ⏎ Regina Prophetarum. ⏎ Regina Apostolorum. ⏎ Regina Martyrum. ⏎ Regina Confessorum. ⏎ Regina Virginum. ⏎ Regina Sanctorum omnium. ⏎ Regina sine labe originali concepta. ⏎ Regina sacratissimi Rosarii.\n\nAgnus Dei, qui tollis peccata mundi, parce nobis Domine. ⏎ Agnus Dei, qui tollis peccata mundi, exaudi nos Domine. ⏎ Agnus Dei, qui tollis peccata mundi, miserere nobis. ⏎ Christe, audi nos. ⏎ Christe, exaudi nos. ⏎ Kyrie, eleison. ⏎ Christe, eleison. ⏎ Kyrie, eleison.\n\nPater noster... Ave Maria....\n\nSub tuum praesidium confugimus, sancta Dei Genitrix; nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta! Domina nostra, Mediatrix nostra, Advocata nostra! tuo Filio nos reconcilia, tuo Filio nos commenda, tuo Filio nos repraesenta!\n\nPraef. Memento congregationis tuae.\n\nSod. Quam possedisti ab initio.\n\nPraef. Oremus pro benefactoribus nostris.\n\nSod. Retribuere dignare, Domine, omnibus nobis bona facientibus propter nomen tuum vitam aeternam.\n\nPraef. Oremus pro sodalibus defunctis.\n\nSod. Requiem aeternam dona eis, Domine, et lux perpetua luceat eis.\n\nPraef. Requiescant in pace. ⏎ Sod. Amen.\n\nPraef. Oremus pro fratribus nostris absentibus.\n\nSod. Salvos fac servos tuos, Deus meus, sperantes in te.\n\nPraef. Mitte eis, Domine, auxilium de sancto.\n\nSod. Et de Sion tuere eos.\n\nPraef. Domine, exaudi orationem meam.\n\nSod. Et clamor meus ad te veniat.\n\nPraef. Oremus. Defende, quaesumus, Domine, Beata Maria semper Virgine intercedente, istam ab omni adversitate familiam, et toto corde tibi prostratam ab hostium propitius tuere clementer insidiis. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče, nebeski Bože, smiluj nam se. ⏎ Sine, otkupitelju svijeta Bože, smiluj nam se. ⏎ Duše Sveti Bože, smiluj nam se. ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se. ⏎ Sveta Marijo, moli za nas. ⏎ Sveta Bogorodice. ⏎ Sveta Djevo Djevica, ⏎ Majko Kristova, ⏎ Majko Božje milosti. ⏎ Majko prebistra. ⏎ Majko prečista. ⏎ Majko neoskvrnuta. ⏎ Majko netaknuta. ⏎ Majko ljubezna. ⏎ Majko divna. ⏎ Majko Stvoriteljeva. ⏎ Majko Spasiteljeva. ⏎ Djevice premudra ⏎ Djevice časna. ⏎ Djevice hvale dostojna. ⏎ Djevice moguća. ⏎ Djevice milostiva. ⏎ Djevice vjerna. ⏎ Ogledalo pravde. ⏎ Prijestolje mudrosti ⏎ Uzroče naše radosti. ⏎ Posudo duhovna. ⏎ Posudo poštovana. ⏎ Posudo uzorna pobožnosti ⏎ Ružica tajinstvena. ⏎ Tornju Davidov. ⏎ Tornju bjelokosni. ⏎ Kućo zlatna. ⏎ Škrinjo zavjetna. ⏎ Vrata nebeska. ⏎ Zvijezdo jutarnja. ⏎ Zdravlje bolesnih. ⏎ Utočišće griješnih. ⏎ Utjeho žalosnih. ⏎ Pomoćnice kršćana. ⏎ Kraljice angjela. ⏎ Kraljice patriarka. ⏎ Kraljice proroka. ⏎ Kraljice apostola. ⏎ Kraljice mučenika. ⏎ Kraljica ispovjedalaca. ⏎ Kraljice Djevica. ⏎ Kraljice svih Svetih. ⏎ Kraljice bez grijeha začeta. ⏎ Kraljice svete krunice.\n\nJaganjče Božji, koji oduzimaš grijehe svijeta, oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, smiluj nam se, Gospodine. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Gospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se.\n\nOče naš.... Zdravo, Marijo.\n\nPod obrambu se tvoju utječemo, sveta Bogorodice, ne odbij nam molbe u potrebama našim, nego nas od svih pogibelji uvijek oslobodi, Djevice slavna i blagoslovljena! Gospogjo naša, posrednice naša, zagovornice naša! Sa svojim nas Sinom pomiri, svojemu nas Sinu preporuči, svojemu nas Sinu izruči.\n\nN. Spomeni se tvoje kongregacije.\n\nSvi. Koju si posjedovala od početka njezina.\n\nN. Pomolimo se za dobročinitelje svoje.\n\nSvi. Dostoj se, Gospodine, naplatiti svima, koji nam dobro čine, porad imena tvoga životom vječnim.\n\nN. Pomolimo se za pokojne drugove.\n\nSvi. Pokoj vječni daruj im, Gospodine, i svijetlila im svjetlost vječna. ⏎ N. Počivali u miru. ⏎ Svi. Amen.\n\nN. Pomolimo se za braću svoju nenazočnu.\n\nSvi. Spasi slugo svoje, koji ufaju u tebe, Bože moj.\n\nN. Pošalji im, Gospodine, pomoć sa svetišta. ⏎ Svi. I brani ih sa Siona.\n\nN. Gospodine, usliši molitvu moju.\n\nSvi. I vapaj moj k tebi dogji.\n\nPomolimo se. Brani, molimo, Gospodine, posredovanjem Blažene Marije vazda Djevice, ovu obitelj od svake nevolje, i svim srcem tebi odanu čuvaj ju milostivo od zasjeda neprijateljskih. Po Kristu Gospodinu našem. Amen.\n\n••• Molitva sv. zaštitniku kongregacije\n\nAko je sv. Josip: ⏎ Praef. Constituit eum dominum domus suae, et principem omnis possessionis suae.\n\nOra pro nobis, beatissime Ioseph!\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Sanctissimae Genitricis tuae sponsi quaesumus, Domine, meritis adiuvemur, ut quod possibilitas nostra non obtinet, eius nobis intercessione donetur. Qui vivis et regnas in saecula saeculorum. ⏎ Sod. Amen.\n\nN. Postavio je njega gospodarom svoje kuće, i vladarom cijelog posjedovanja svojeg.\n\nMoli za nas, sveti Josipe.\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nPomolimo se. Molimo te, Gospodine, da nam budu na pomoć zasluge zaručnika presvete Majke tvoje, da zadobijemo njegovim zagovorom, što svojom slaboćom postići ne možemo; koji živiš i kraljuješ na sve vijeke vjekova! Amen. ⏎ Ako je sv. Alojzije: ⏎ Praef. O quam pulchra est casta generatio cum claritate; quoniam nota est apud Deum et apud homines.\n\nOra pro nobis, sancte Aloysi!\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Coelestium donorum distributor Deus, qui in angelico iuvene Aloysio miram vitae innocentiam pari cum poenitentia sociasti, eius meritis et precibus concede ut innocentem non secuti poenitentem imitemur. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nN. O kako je lijep čisti naraštaj u sjajnosti svojoj; jer je poznat i kod Boga i kod ljudi.\n\nMoli za nas, sveti Alojzije!\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nN. Pomolimo se. Nebeskih darova djelitelju Bože, koji si u angjeoskom mladiću Alojziju divnu nedužnost života sdružio s jednakom pokorom, po njegovim zaslugama i molitvi dopusti: da mi, koji ga nijesmo slijedili u nedužnosti, povedemo se za njim u pokori. Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ Ako je sv. Stanislav: ⏎ Praef. Consummatus in brevi explevit tempora multa; placita enim erat Deo anima illius. Propter hoc properavit educere illum de medio iniquitatum.\n\nOra pro nobis, sancte Stanislae!\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Deus, qui inter cetera sapientiae tuae miracula etiam in tenera aetate maturae sanctitatis gratiam contulisti, da, quaesumus: ut beati Stanislai exemplo tempus instanter operando redimentes in aeternam ingredi requiem festinemus. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nN. Prove davši vijek rano navrši mnogo godina; jer mila bješe Bogu duša njegova. Za to se popašti, da ga izvede izsred opačina.\n\nMoli za nas, sv. Stanislave!\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nN. Pomolimo se. Bože, koji si megju ostalim čudesima mudrosti tvoje i u nejakoj dobi podijelio milost zrele svetosti, daj, molimo; da po primjeru blaženoga Stanislava revno radeći vrijeme otkupimo, te se požurimo ući u vječni pokoj. Po Kristu Gospodinu našem. ⏎ Svi. Amen.\n\nAko su sv. Angjeli čuvari:\n\nPraef. Angelis suis Deus mandavit de te.\n\nSod. Ut custodiant te in omnibus viis tuis.\n\nPraef. Oremus. Deus, qui ineffabili providentia sanctos Angelos tuos ad nostram custodiam mittere dignaris: largire supplicibus tuis, et eorum semper protectione defendi et aeterna societate gaudere. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nN. Bog je naložio Angjelima svojim za tebe.\n\nSvi. Da te čuvaju na svim putevima tvojim.\n\nN. Pomolimo se. Bože, koji si u neiskazanoj providnosti tvojoj svete Angjele tvoje udostojao se poslati, da nas čuvaju: udijeli slugama svojim, da njihovom zaštitom budu uvijek obranjeni, i da se u društvu njihovom na vijeke raduju. Po Kristu Gospodinu našem. ⏎ Svi. Amen.\n\nAko je koji od članova teško bolestan, ili blaženo u Gospodinu usnuo, onda se sada mole molitve, koje slijede; inače se ispuste.\n\n••• Molitva za bolesne drugove\n\nPraef. Oremus pro sodali nostro infirmo N. (pro sodalibus nostris infirmis N. et N.)\n\nOmnipotens sempiterne Deus, salus aeterna credentium, exaudi nos pro famulo tuo infirmo (pro famulis tuis infirmis) pro quo (quibus) misericordiae tuae imploramus auxilium, ut reddita sibi sanitate gratiarum tibi in ecclesia tua referat (referant) actiones. Per Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Ave Maria.\n\nN. Pomolimo se za našega bolesnoga druga N. (za naše bolesne drugove N. i N.)\n\nSvemogući vječni Bože, vječno spasenje onih, koji u te vjeruju, usliši nas za slugu tvoga bolesnoga (za sluge tvoje bolesne), za kojega (za koje) pomoć milosrgja tvoga zazivamo, da mu (da im) povratiš zdravlje, a on (a oni) ti u crkvi tvojoj svoju zahvalu prinese (prinesu). Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ Zdravo, Marijo.\n\n••• Molitva za pokojnog druga\n\nPraef. Oremus pro sodali nostro defuncto N.\n\nInclina, Domine, aurem tuam ad preces nostras, quibus misericordiam tuam supplices deprecamur: ut animam famuli tui N., quam de hoc saeculo migrare iussisti, in pacis ac lucis regione constituas, et Sanctorum tuorum iubeas esse consortem. Per Christum Dominum nostrum. ⏎ Svi. Amen. ⏎ Ave Maria.\n\nN. Pomolimo se za našega pokojnoga druga N.\n\nPrikloni, Gospodine, uho svoje molbama našim, kojima milosrgje tvoje priklonito molimo: da dušu sluge svoga N., kojoj si zapovjedio s ovoga svijeta preminuti, u okolinu mira i svjetla postaviš i zapovjediš, da bude zajedničar sreće Svetih tvojih. Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ Zdravo, Marijo.\n\n••• Za pokojne u opće\n\nPs. 129. ⏎ Praef. De profundis clamavi ad te, Domine: Domine, exaudi vocem meam.\n\nSod. Fiant aures tuae intendentes: in vocem deprecationis meae.\n\nPraef. Si iniquitates observaveris, Domine: Domine, quis sustinebit?\n\nSod. Quia apud te propitiatio est: et propter legem tuam sustinui te, Domine.\n\nPraef. Sustinuit anima mea in verbo eius: speravit anima mea in Domino.\n\nSod. A custodia matutina usque ad noctem: speret Israel in Domino.\n\nPraef. Quia apud Dominum misericordia: et copiosa apud eum redemptio.\n\nSod. Et ipse redimet Israel: ex omnibus iniquitatibus eius.\n\nPraef. Requiem aeternam dona eis, Domine.\n\nSod. Et lux perpetua luceat eis.\n\nPraef. Requiescant in pace. ⏎ Sod. Amen.\n\nPraef. Domine, exaudi orationem meam.\n\nSod. Et clamor meus ad te veniat.\n\nPraef. Oremus. Deus, veniae largitor et humanae salutis amator, quaesumus clementiam tuam, ut nostrae congregationis fratres, propinquos et benefactores, qui ex hoc saeculo transierunt, beata Maria semper Virgine intercedente cum omnibus Sanctis tuis, ad perpetuae beatitudinis consortium pervenire concedas. Per Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Ps. 129.\n\nN. Iz dubine vapijem k tebi, Gospodine: Gospodine, usliši glas moj.\n\nSvi. Neka paze uši tvoje na glas moljenja mojega.\n\nN. Ako na bezakonja uzgledaš, Gospodine, tko će opstati?\n\nSvi. Ali je u tebe praštanje, i radi zakona tvojega čekam te, Gospodine.\n\nN. Čeka duša moja riječ njegovu: ufa se duša moja u Gospodina.\n\nSvi. Od straže jutarnje do noći neka se ufa Israel u Gospodina.\n\nN. Jer je u Gospodina milosrgje, i obilato je u njega otkupljenje.\n\nSvi. I on će otkupiti Israela od sviju bezakonja njegovih.\n\nN. Pokoj vječni daruj im, Gospodine.\n\nSvi. I svijetlila im svjetlost vječna. ⏎ N. Počivali u miru. ⏎ Svi. Amen.\n\nN. Gospodine, usliši molitvu moju.\n\nSvi. I vapaj moj k tebi dogji.\n\nN. Pomolimo se. Bože, oproštenja djelitelju i spasenja ljudi ljubitelju, molimo blagost tvoju, da naše kongregacije braći, rogjacima i dobročiniteljima, koji su s ovoga svijeta preminuli, po zagovoru Blažene Marije vazda Djevice i svih Svetih tvojih, u zajednicu vječnoga blaženstva doći dozvoliš. Po Kristu Gospodinu našem. ⏎ Svi. Amen.\n\nNakon ovih molitava može se izmoliti još jedna od ovih, koje slijede. ⏎ Memorare. ⏎ (Indulg. 300 dierum).\n\nPraef. Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia a te esse derelictum. Ego tali animatus confidentia ad te, Virgo Virginum, Mater curro, ad te venio, coram te gemens peccator assisto. Noli, Mater Verbi, verba mea despicere, sed audi propitia et exaudi. ⏎ Sod. Amen. ⏎ Salve Regina.\n\nPraef. Salve, Regina, Mater misericordiae, vita, dulcedo et spes nostra, salve! Ad te clamamus exsules filii Hevae, ad te suspiramus gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte; et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens! o pia! o dulcis Virgo Maria!\n\nOra pro nobis, sancta Dei Genitrix.\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Omnipotens sempiterne Deus, qui gloriosae Virginis et Matris Mariae corpus et animam, ut dignum Filii tui habitaculum effici mereretur, Spiritu Sancto cooperante praeparasti: da, ut cuius commemoratione laetamur, eius pia intercessione ab instantibus malis et a morte perpetua liberemur. Per eundem Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Praef. Nos cum prole pia,\n\nSod. Benedicat Virgo Maria. ⏎ Molitva sv. Bernarda. ⏎ (300 dana oprosta).\n\nN. Spomeni se, o predobrostiva Djevice Marijo, kako se nije nikad čulo, da si ikoga zapustila, koji se k tebi u zaštitu utekao, tvoju pomoć zatražio i tvoj zagovor zaprosio. Tim pouzdanjem obodren utječem se i ja k tebi, Djevice Djevica, k tebi, Majko dolazim, pred tobom eto stojim ja grješnik i uzdišem. Nemoj, Majko Riječi Božje, prezrijeti riječi mojih, nego me čuj milostivo i usliši. ⏎ Svi. Amen. ⏎ Zdravo Kraljice.\n\nN. Zdravo, kraljice, majko milosrgja, živote, slasti i ufanje naše, zdravo! K tebi vapimo prognani sinovi Evini, k tebi uzdišemo tugujući i plačući u ovoj suznoj dolini. Svrni dakle, odvjetnice naša, one svoje milostive oči na nas, te nam poslije ovoga progona pokaži Isusa, blagoslovljeni plod utrobe tvoje. O blaga, o mila, o slatka Djevice Marijo!\n\nMoli za nas, sveta Bogorodice.\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nN. Pomolimo se. Svemogući vječni Bože, koji si sudjelovanjem Duha Svetoga pripravio tijelo i dušu prečiste Djevice i Majke Marije, da bude dostojno prebivalište Sinu tvomu: daj, da nas ona, koje se ovdje s radošću spominjemo, milostivim zagovorom izbavi od sadašnjih zala i vječne smrti. Po istom Kristu Gospodinu našem. ⏎ Svi. Amen.\n\nN. Sa svetim Djetetom svojim\n\nSvi. Neka nas blagoslovi Djevica Marija.\n\nSada se pjeva koja pjesma u čast Mariji, ako se nije prije pouke ili poslije poduke pjevala: inače, ako je gdje običaj, da se daje blagoslov sa Presvetim, može se pjevati „Svet, svet, svet,“ ili latinski „Tantum ergo.“\n\nAko to nije običaj kod svakog nedjeljnog sastanka, upravitelj blagoslovi zbor rukom i veli:\n\nBenedictio Dei omnipotentis, Patris † et Filii et Spiritus Sancti, descendat super vos et maneat semper. Amen.\n\nAko li je pak gdje običaj, da se na prvom ili zadnjem zboru svakoga mjeseca blagoslivlja i dijele sličice svetih zaštitnika ovoga mjeseca, o tom vidi str. 189.\n\n••• Čislo ili krunica Gospina\n\nKrunica se moli ovako: najprije se prekrstiš (prekrižiš) i izmoliš Vjerovanje apostolsko (držeć križić krunice); zatim jedan Oče naš (na veće zrno) i tri Zdravo, Marijo (na tri manja zrna). Po tom ide pet desetaka, a svaka desetka sastoji se od jednoga Oče naša i deset Zdravo, Marijo, od kojih se svakoj dodaje za riječju Isus otajstvo, što prilikuje. ⏎ Evo ovako: ⏎ Kod krunice radosne, koja se moli od prve nedjelje Došašća Gospodnjega do čiste srijede (pepelnice), za riječju Isus valja dodati slijedeće uzdahe: ⏎ Na tri manja zrna: ⏎ 1. Jesus, qui adaugeat in nobis fidem.\n\n2. Jesus, qui corroboret in nobis spem.\n\n3. Jesus, qui perficiat in nobis caritatem.\n\n1. Isus, koji nam umnožio pravu vjeru.\n\n2. Isus, koji nam umnožio ufanje.\n\n3. Isus, koji nam umnožio ljubav. ⏎ Na desetke: ⏎ 1. Jesus, quem, Virgo, de Spiritu Sancto concepisti.\n\n2. Jesus, quem, Virgo, Elisabeth visitando portasti.\n\n3. Jesus, quem, Virgo, genuisti.\n\n4. Jesus, quem, Virgo, in templo praesentasti.\n\n5. Jesus, quem, Virgo, in templo invenisti.\n\n1. Isus, kojega si, Djevice, po Duhu Svetom začela.\n\n2. Isus, kojega si, Djevice, Elisabetu pohodeći nosila.\n\n3. Isus, kojega si, Djevice, rodila.\n\n4. Isus, kojega si, Djevice, u hramu prikazala.\n\n5. Isus, kojega si, Djevice, u hramu našla.\n\nKrunica žalosna moli se od čiste srijede do Uskrsa, pak se u njoj za riječju Isus nadodaju ovi uzdasi: ⏎ Na desetke: ⏎ 1. Jesus, qui pro nobis sanguinem sudavit.\n\n2. Jesus, qui pro nobis flagellatus est.\n\n3. Jesus, qui pro nobis spinis coronatus est.\n\n4. Jesus, qui pro nobis crucem baiulavit.\n\n5. Jesus, qui pro nobis crucifixus est.\n\n1. Isus, koji se je za nas krvavim znojem znojio.\n\n2. Isus, koji je za nas bičevan.\n\n3. Isus, koji je za nas trnjem okrunjen.\n\n4. Isus, koji je za nas križ nosio.\n\n5. Isus, koji je za nas na križu raspet.\n\nMoleći krunicu slavnu — a moli se od Uskrsa do Došašća Gospodnjega — nadodaju se za riječju Isus slijedeći uzdasi: ⏎ Na desetke: ⏎ 1. Jesus, qui resurrexit a mortuis.\n\n2. Jesus, qui in coelum ascendit.\n\n3. Jesus, qui Spiritum Sanctum misit.\n\n4. Jesus, qui te, Virgo, in coelum assumpsit.\n\n5. Jesus, qui te, Virgo, in coelis coronavit.\n\n1. Isus, koji je uskrsnuo od mrtvih.\n\n2. Isus, koji je uzašao na nebo.\n\n3. Isus, koji nam je poslao Duha Svetoga.\n\n4. Isus, koji te je, Djevice, uznesao na nebo.\n\n5. Isus, koji te je, Djevice, okrunio na nebu.\n\nOpaska. Tko želi moliti svaki dan krunicu — a to se preporuča svakomu kršćaninu, napose kongreganistu — može u nedjelju, ponedjeljak i u četvrtak moliti krunicu slavnu; u utorak i u petak žalosnu, a u srijedu i u subotu krunicu radosnu.\n\nPoslije krunice može se nadodati ova molitva:\n\nOremus. Deus, cuius Unigenitus per vitam, mortem et resurrectionem suam nobis salutis aeternae praemia comparavit: concede quaesumus: ut haec mysteria sanctissimo Beatae Mariae Virginis Rosario recolentes et imitemur, quod continent, et quod promittunt assequamur. Per eundem Christum Dominum nostrum. Amen.\n\nPomolimo se. Bože čiji je Jedinorogjeni životom, smrću i uskrsnućem svojim stekao nama plaću života vječnoga, dopusti, molimo, da ova otajstva svetom Blažene Marije Djevice krunicom spominjući, i nasljedujemo što je u njima, i postignemo što obećavaju. Po istom Kristu Gospodinu našem. Amen.\n\nU mjesecu listopadu može se nadodati i ova molitva na čast sv. Josipu, za koju se dobiva oprost sedam godina i sedam četrdesetnica (7 X 40 dana).\n\nPomolimo se. K tebi o sv. Josipe, utječemo se u svojoj nuždi. (Pošto smo tvoju presv. zaručnicu za pomoć zamolili, molimo pouzdano i za tvoju pomoć). Za ljubav, koja te je sa neokaljanom Djevicom i Bogorodicom vezala, i za očinsku ljubav, kojom si dijete Isusa grlio, smjerno te molimo, da baštinu, koju je Isus Krist svojom krvlju otkupio, milostivo pogledaš, ter našoj nevolji svojom moću u pomoć pritečeš. — O brižni čuvaru božanske obitelji, brani odabrano potomstvo Isusa Krista; ne daj, predragi oče, da nas okuže bludnja i pokvarenost. Budi nam s neba milostivo u pomoć, o naš jaki zaštitnice, u borbi sa moćima tame; pa kao što si nekoć dijete Isusa iz najveće pogibelji života izbavio, tako i sada brani sv. Crkvu Božju od svih zasjeda neprijatelja, te nas svakoga pojedinoga trajno uzmi pod svoje okrilje, da možemo po tvojem primjeru i tvojom pomoću sveto živjeti, blaženo umrijeti, ter u nebu vječno blaženstvo zadobiti. Amen.\n\nOpaska: Sv. Otac papa Leon XIII. naredio je, da se mjeseca listopada, kada se svaki dan po crkvama svega svijeta moli sv. krunica, iza krunice moli gornja molitva k sv. Josipu. I to je naredio za svaku godinu u buduće. Tko pobožno tu molitvu izmoli, daje mu sv. Otac oprost od sedam godina i sedam četrdesetnica.\n\nBlagoslovljen budi Bog. ⏎ Blagoslovljeno njegovo sveto Ime. ⏎ Blagoslovljen Isus Krist, pravi Bog i pravi čovjek. ⏎ Blagoslovljeno Ime Isusovo. ⏎ Blagoslovljeno presv. Srce Isusovo. ⏎ Blagoslovljen Isus u presv. oltarskom sakramentu. ⏎ Blagoslovljena velika Bogorodica, presveta Marija. ⏎ Blagoslovljeno sveto i bezgrješno njezino začeće. ⏎ Blagoslovljeno Ime Marije, Djevice i Majke. ⏎ Blagoslovljen Bog u svojim Angjelima i u svojim Svecima. Amen.\n\n•• Vježbe. Poglavlje treće. Neke osobite vježbe u Marijinoj kongregaciji\n\nNapominjemo neke osobite vježbe, koje se u mnogim kongregacijama od vajkada obdržavaju, koje su u potpunom skladu sa duhom kongregacije i mnogo koriste, da se unaprijedi revnost i bogoljubnost u članovima kongregacije.\n\n••• I. Blagoslov i dijeljenje sličica\n\nOsim Svetaca glavnih zaštitnika kongregacije, običaj je odabirati i posebne, za svaki mjesec druge, kako za kongregaciju tako i za pojedine kongreganiste. To se obavlja na ovaj način:\n\n1. Sličice Svetaca, kojih se svetkovina slavi u jednom istom mjesecu, na svom naličju — koliko je moguće takovih sličica nabaviti — imadu natiskan kratak životopis onoga Sveca, i njegove krjeposti istaknute, u kojima se osobito odlikovao.\n\n2. Te se sličice postave na plitku posudu, nalik na zdjelicu ili pladanj, ili u košaricu istoga oblika. Na prvom ili zadnjem zboru u mjesecu upravitelj na koncu pobožnosti blagoslovi sličice ovom molitvom:\n\nAdjutorium nostrum in nomine Domini.\n\nR. Qui fecit coelum et terram.\n\nV. Domine exaudi orationem meam.\n\nR. Et clamor meus ad te veniat. ⏎ V. Dominus vobiscum ⏎ R. Et cum spiritu tuo.\n\nOremus. Omnipotens sempiterne Deus, qui Sanctorum tuorum imagines pingi non reprobas, ut quoties illas oculis corporeis intuemur, toties eorum actus et sanctitatem ad imitandum, memoriae oculis meditemur: has quaeso imagines in honorem et memoriam unigeniti Filii tui, Domini nostri Jesu Christi, beatissimae Virginis Mariae, Matris Domini nostri Jesu Christi, et Sanctorum tuorum adaptatas bene†dicere et sancti†ficare digneris: et praesta, ut quicunque coram illis unigenitum Filium tuum, beatissimam Virginem, Sanctos tuos suppliciter colere et honorare studuerit, illorum meritis et obtentu a te gratiam in praesenti et aeternam gloriam obtineat in futurum. Per Christum Dominum nostrum. ⏎ R. Amen.\n\nUltimo aspergat aqua benedicta.\n\n3. Pošto je upravitelj tako blagoslovio sličice, izvuče jednu u ime cijele kongregacije, pročita na glas ime Sveca, kojega je sličicu izvukao, klekne zatim pred oltar i izmoli ovu molitvu:\n\nPraeses. Ora pro nobis sancte (sancta) N.\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraeses. Oremus. Deus, qui nobis per singulos menses aliquem e coelitibus patronum assignas, concede propitius, ut intercessione beati N. (beatae), quem patronum (patronam) hoc mense de tua benignitate suscepimus, nos et omnes parentes, amici et inimici nostri, praesens gratiae auxilium sentiamus, et eiusdem muniti auxilio, virtutem, quam suo docuit exemplo, exercere valeamus. Per Christum Dominum nostrum. ⏎ Svi. Amen.\n\nU. Moli za nas, sveti (sveta) N.\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nU. Pomolimo se. Bože, koji nam svaki mjesec jednoga izmegju nebesnika kao zaštitnika naznačuješ, podaj milostivo, da po zagovoru blaženoga (blažene)..., kojega (koju) smo ovaj mjesec od tvoje dobrote za zaštitnika (zaštitnicu) dobili, mi i sav rod naš, prijatelji i neprijatelji naši, snažnu pomoć milosti oćutimo i njegovom (njezinom) pomoći ojačani uzmognemo vježbati se u onoj krjeposti, koju nas je svojim primjerom učio (učila). Po Kristu Gospodinu našemu. ⏎ Svi. Amen.\n\n4. Tada ustane upravitelj, uzme ostale sličice i podijeli ih megju kongreganiste, ili pusti, da si svaki sam izvuče.\n\n5. Kongreganiste dužni su onoga Sveca, kojega su sličicu izvukli, poštovati, n. pr. čitati njegov životopis, svaki dan ga zazvati u pomoć, ili vježbati se u onoj krjeposti, u kojoj se onaj Svetac odlikovao.\n\n••• II. Popis dobrih djela\n\nGdje je običaj popisivati dobra djela, što ih članovi obavljaju, biva ovako:\n\n1. Kad se otpočinje mjesec svibanj, ili devetdnevna, trodnevna pobožnost priprave za kakovu svetkovinu, — u gdjekojim kongregacijama biva to na početku svakoga mjeseca — porazdijele se ceduljice s natpisom: „Dobra djela u čast Bl. Dj. Marije,“ ili tomu slično, i cijelim nizom dobrih djela, što se kongreganistima preporučuju, i koja svi lako mogu obaviti.\n\n2. Ta dobra djela moraju biti takova, da ih članovi prema prilikama, u kojima živu, nijesu dužni obaviti, nego, ako ih obave, čine to od ljubavi napram Bl. Dj. Mariji. Tako n. pr. na onoj ceduljici moglo bi biti navedeno za učenike:\n\na) Obavit ću kratko duhovno razmišljanje;\n\nb) Slušat ću u radnji dan sv. misu; ⏎ c) Molit ću cijelo čislo;\n\nd) Čitat ću iz života kojega Sveca — duhovno štivo;\n\ne) Ispovjedit ću se i primit ću sv. pričest;\n\nf) Posjetit ću Gospodina u presv. olt. sakramentu;\n\ng) Strpljivo ću podnosit neprilike, koje me snagju;\n\nh) Ne ću mariti za obzir ljudski;\n\ni) Udijelit ću milostinju siromahu, utješit ću žalosnoga;\n\nj) Posjetit ću bolesnoga druga;\n\nk) Pokazat ću se prijaznim napram onomu, koji me je uvrijedio;\n\nl) Zapriječit ću nepristojne razgovore;\n\nm) Nastojat ću pomiriti posvagjene;\n\nn) Svjetovat ću druga, da primi sv. sakramente; i t. d.\n\n3. Kad se koje od navedenih dobrih djela obavi, zabilježi se na cedulji utanačenim znakom, n. pr. znakom # ili jednostavnom crtom. Ako li se pako obavi koje djelo, koje nije navedeno na ceduljici, pripiše se k ostalima.\n\n4. Ovakove cedulje, na kojima ne smije biti imena,\n\ntko je ta djela obavio: metnu se u posebnu za to košaricu ili urnu. Odatle ih uzme upravitelj i zabilježi obavljena dobra djela u posebnu knjigu.\n\n5. U slijedećem zboru pročita upravitelj pred svima „resultat“\n\nna znanje i ravnanje. N. pr. Prošloga mjeseca\n\nsvibnja obavljeno je 100 razmatranja, slušalo se je 500 sv. misa, primljeno je 200 sv. pričesti, izmoljeno je 1000 Gospinih krunica i t. d. — i to sve na čast Bl. Dj. Marije. Takova dobra djela od ljubavi, a ne pod moraš, obavljena naliče na izabrano cvijeće, od kojega se splete cio vijenac i prikaže na dar nebeskoj kraljici.\n\n••• III. Marijino cvijeće\n\nU drugim opet kongregacijama, osobito u onima, koje su uvedene u sjemeništa, sirotišta i slične zavode, tako te članovi mogu svaki čas u kapelu, vlada ovaj običaj: Na oltaru kongregacije, ili na drugom mjestu u kapelici, ima košara sa ceduljama. Na cedulji napisano je jedno dobro djelo, i to na svakoj drugo. Razumijeva se samo po sebi, da sam upravitelj odlučuje, što će se na kojoj cedulji napisati; jer on imade prosuditi, što je za koju kongregaciju primjereno. U mjesecu svibnju, posvećenom štovanju Bl. Dj. Marije, ili za vrijeme priprave pred kojom svetkovinom, izvuče si svaki kongreganist iz one košare jednu cedulju, razmota je i pročita, što je napisano. N. pr.: Pazi na jezik. Budi marljiv i t. d. Cedulju na to savije na novo, i ostavi je u košarici; a što je bilo napisano, nastoji u ono vrijeme obaviti od ljubavi naprama Bl. Dj. Mariji.\n\nOsim toga bilo je i imade mnogo drugih lijepih običaja, koji se ne mogu svi navesti u ovoj knjižici. Imade n. pr. običaj, da se hodočasti u koje Marijino svetište, da se obavlja klanjanje pred izloženim presv. Otajstvom i t. d.\n\n•• Vježbe. Poglavlje četvrto. Vježbe, kad se kongregacija u jutro sastaje\n\nPrije sv. mise moli nadstojnik ove molitve:\n\nPraef. In nomine Patris † et Filii et Spiritus sancti. ⏎ Sod. Amen.\n\nPraef. Veni, sancte Spiritus, reple tuorum corda fidelium et tui amoris in eis ignem accende.\n\nEmitte Spiritum tuum et creabuntur.\n\nSod. Et renovabis faciem terrae.\n\nPraef. Oremus. Deus, qui corda fidelium sancti Spiritus illustratione docuisti, da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere. Per Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Hymnus.\n\nPraef. Ave maris stella, ⏎ Dei Mater Alma, ⏎ Atque semper Virgo, ⏎ Felix coeli porta.\n\nSod. Sumens illud Ave ⏎ Gabrielis ore, ⏎ Funda nos in pace, ⏎ Mutans Evae nomen.\n\nPraef. Solve vincla reis, ⏎ Profer lumen caecis, ⏎ Mala nostra pelle, ⏎ Bona cuncta posce.\n\nSod. Monstra te esse matrem, ⏎ Sumat per te preces, ⏎ Qui pro nobis natus ⏎ Tulit esse tuus.\n\nPraef. Virgo singularis, ⏎ Inter omnes mitis, ⏎ Nos culpis solutos, ⏎ Mites fac et castos.\n\nSod. Vitam praesta puram, ⏎ Iter para tutum, ⏎ Ut videntes Iesum ⏎ Semper collaetemur.\n\nPraef. Sit laus Deo Patri, ⏎ Summo Christo decus, ⏎ Spiritui Sancto, ⏎ Tribus honor unus. ⏎ Sod. Amen.\n\nPraef. Ora pro nobis, sancta Dei Genitrix.\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Concede nos famulos tuos, quaesumus Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatae Mariae semper Virginis intercessione a praesenti liberari tristitia et aeterna perfrui laetitia. Per Christum Dominum nostrum.\n\nN. U ime Oca † i Sina i Duha Svetoga. ⏎ Svi. Amen.\n\nN. Dogji, Duše Sveti, napuni srca tvojih vjernih i užezi u njima oganj ljubavi tvoje.\n\nPošlji Duha svojega, i stvorit će se.\n\nSvi. I obnovit ćeš lice zemlje.\n\nN. Pomolimo se. Bože, koji si srca vjernika poučio rasvijetljenjem Duha Svetoga, daj nam po istom Duhu što je pravo spoznati, i od njegove se utjehe vazda veseliti. Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ Pjesma.\n\nN. Zdravo, od mora zvijezdo, ⏎ Majko Božja netaknuta, ⏎ Svegjer djevica si bila, ⏎ Čestit otvor rajskih puta.\n\nSvi. Kada primi pozdrav lijepi ⏎ Poslanikom nebeskime, ⏎ Nas u miru ti ukrijepi, ⏎ Promijenivši Eve ime.\n\nN. Slijepim daruj vid žugjeni, ⏎ Uze otvori grješnicima, ⏎ Svako naše zlo odreni, ⏎ A daruj nas svim dobrima.\n\nSvi. Pokaži nam, majka da si, ⏎ Daj, da on molbe primi moje, ⏎ Koga za nas rodila si, ⏎ Rajsko čedo, dijete svoje.\n\nN. O, djevice, vrh svih tiha, ⏎ Koje ures sja jedini, ⏎ Odrješene nas od grijeha, ⏎ Tihe i čiste nas učini.\n\nSvi. Življenje nam čisto udijeli, ⏎ Naše pute mirne upravi, ⏎ Da Isusa svegj veseli ⏎ Zagledamo gori u slavi.\n\nN. Slava Ocu nebeskomu, ⏎ Ista i Sinu slava i dika, ⏎ Slava Duhu presvetomu, ⏎ Trojici sva, bez razlika. ⏎ Svi. Amen.\n\nN. Moli za nas, sveta Bogorodice.\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nN. Pomolimo se. Dopusti nam slugama tvojim, molimo Gospodine Bože, vazdašnjim uma i tijela zdravljem veseliti se, i po slavnom odvjetovanju Blažene Marije vazda Djevice osloboditi se od sadašnje žalosti i uživati vječne radosti. Po Kristu Gospodinu našem.\n\nDok se služi sv. misa, pjevaju se Marijine pjesme, ili se moli čislo (krunica Gospina), ili dio službe Bl. Dj. Marije, ili moli svaki za sebe. Ako se imađe obaviti svečano primanje u kongregaciju, onda se to obavi poslije evangjelja po obredu, koji je naznačen na str. 222.\n\nPoslije pričesti svećenikove mole svi zajedno:\n\nPoslije pričesti svećenikove mole svi zajedno:\n\nConfiteor Deo omnipotenti, beatae Mariae semper Virgini, beato Michaeli Archangelo, beato Joanni Baptistae, sanctis Apostolis Petro et Paulo, omnibus Sanctis et tibi Pater, quia peccavi nimis cogitatione, verbo et opere: mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper Virginem, beatum Michaelem Archangelum, beatum Joannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos et te Pater, orare pro me ad Dominum Deum nostrum.\n\nIspovijedam se Bogu svemogućemu, blaženoj Mariji vazda Djevici, blaženomu Mihovilu Arhangjelu, blaženomu Ivanu Krstitelju, svetim apostolima Petru i Pavlu, svim Svetima i tebi Oče duhovni, da sam mnogo sagriješio mišlju, riječju i djelom: moj grijeh, moj grijeh, moj preveliki grijeh. Zato molim blaženu Mariju vazda Djevicu, blaženoga Mihovila Arhangjela, blaženoga Ivana Krstitelja, svete apostole Petra i Pavla, sve Svete i tebe Oče duhovni, da se molite za me Gospodinu Bogu našemu.\n\nPoslije sv. pričesti valja da pričesnici ustraju jedno četvrt ure u molitvi, zahvaljujući se Gospodinu na tolikoj milosti. A za tim moli nadstojnik naprijed, a kongreganiste za njim ovu molitvu:\n\nAnima Christi, sanctifica me. ⏎ Corpus Christi, salva me. ⏎ Sanguis Christi, inebria me. ⏎ Aqua lateris Christi, lava me. ⏎ Passio Christi, conforta me. ⏎ O bone Iesu, exaudi me. ⏎ Intra vulnera tua absconde me. ⏎ Ne permittas me separari a te. ⏎ Ab hoste maligno defende me. ⏎ In hora mortis meae voca me. ⏎ Et iube me venire ad te. ⏎ Ut cum Sanctis tuis laudem te. ⏎ In saecula saeculorum. ⏎ Amen.\n\nDušo Kristova, posveti me. ⏎ Tijelo Kristovo, spasi me. ⏎ Krvi Kristova, napoji me. ⏎ Vodo iz boka Kristova, operi me. ⏎ Muko Kristova, okrijepi me. ⏎ O dobri Isuse, usliši me. ⏎ U rane svoje sakrij me. ⏎ Ne daj mi, da se od tebe rastanem. ⏎ Od neprijatelja zloga brani me ⏎ Na čas smrti moje zovni me. ⏎ I zapovjedi mi da dogjem k tebi ⏎ Da sa tvojim Svecima slavim te. ⏎ U vijeke vijekova. Amen.\n\nNa to mole kongreganisti zajedno 5 Oče naš, 5 Zdravo, Marijo i Vjerovanje po namjeni sv. Oca, da zadobiju potpuni oprost.\n\nNapokon moli nadstojnik izmjenice sa ostalima Marijinu pjesmu:\n\nPraef. Magnificat anima mea Dominum.\n\nSod. Et exultavit spiritus meus in Deo salutari meo.\n\nPraef. Quia respexit humilitatem ancillae suae; ecce enim ex hoc beatam me dicent omnes generationes.\n\nSod. Quia fecit mihi magna qui potens est, et sanctum nomen eius.\n\nPraef. Et misericordia eius a progenie in progenies timentibus eum.\n\nSod. Fecit potentiam in brachio suo: dispersit superbos mente cordis sui.\n\nPraef. Deposuit potentes de sede: et exaltavit humiles.\n\nSod. Esurientes implevit bonis, et divites dimisit inanes.\n\nPraef. Suscepit Israel puerum suum: recordatus misericordiae suae.\n\nSod. Sicut locutus est ad patres nostros, Abraham et semini eius in saecula.\n\nPraef. Gloria Patri et Filio et Spiritui Sancto.\n\nSod. Sicut erat in principio, et nunc et semper, et in saecula saeculorum. Amen.\n\nPraef. Ora pro nobis, sancta Dei Genitrix.\n\nSod. Ut digni efficiamur promissionibus Christi.\n\nPraef. Oremus. Defende, quaesumus, Domine, beata Maria semper Virgine intercedente, istam ab omni adversitate familiam, et toto corde tibi prostratam ab hostium propitius tuere clementer insidiis. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nNos cum prole pia Benedicat Virgo Maria.\n\nN. Veliča duša moja Gospoda.\n\nSvi. I obradova se duh moj u Bogu spasenju mojem.\n\nN. Jer pogleda na poniznost službenice svoje; jer gle od sada će me zvati blaženom svi naraštaji.\n\nSvi. Jer učini meni velike stvari onaj, koji je silan, i čije je ime sveto.\n\nN. I milosrgje njegovo od koljena do koljena onima, koji ga se boje.\n\nSvi. Učini silu mišicom svojom, razasu ohole u misli srca njihova.\n\nN. Zbaci silne sa prijestolja: i podiže ponizne.\n\nSvi. Gladne napuni dobara, i bogate otpusti prazne.\n\nN. Primi Izraela, slugu svojega: opomenuv se milosrgja svojega.\n\nSvi. Kao što reče očima našim, Abrahamu i sjemenu njegovu do vijeka.\n\nN. Slava Ocu i Sinu i Duhu Svetomu.\n\nSvi. Kako bijaše na početku, tako sada i vazda, i u vijeke vijeka. Amen.\n\nN. Moli za nas, sv. Bogorodice.\n\nSvi. Da postanemo vrijedni Kristovih obećanja.\n\nN. Pomolimo se. Brani, molimo, Gospodine, posredovanjem Blažene Marije vazda Djevice, ovu obitelj od svake nevolje, i svim srcem tebi odanu čuvaj ju milostivo od zasjeda neprijateljskih. Po Kristu Gospodinu našem. ⏎ Svi. Amen.\n\nSa svetim Djetetom svojim Neka nas blagoslovi Djevica Marija.\n\n•• Vježbe. Poglavlje peto. Vježbe na svečanim zborovima\n\nSvečani se zborovi obavljaju n. pr. na glavnu svetkovinu kongregacije, na svetkovinu sv. zaštitnika, kad se proglašuje i ustoličuje novo poglavarstvo zborno, kad se primaju novi članovi, kad se obnavlja svečana posveta i t. d.\n\n••• I.\n\nKad su se već svi sabrali u crkvi ili kapelici, otpočinje se svečanost sa „Veni sancte“. Ta se pjesma pjeva, ako imade pjevača, inače se moli izmjenice, kako slijedi:\n\nPraef. In nomine Patris † et Filii et Spiritus Sancti. ⏎ Sod. Amen.\n\nPraef. Veni, Sancte Spiritus, ⏎ Et emitte coelitus ⏎ Lucis tuae radium.\n\nSod. Veni Pater pauperum, ⏎ Veni dator munerum, ⏎ Veni lumen cordium.\n\nPraef. Consolator optime, ⏎ Dulcis hospes animae, ⏎ Dulce refrigerium.\n\nSod. In labore requies, ⏎ In aestu temperies, ⏎ In fletu solatium.\n\nPraef. O lux beatissima, ⏎ Reple cordis intima, ⏎ Tuorum fidelium.\n\nSod. Sine tuo numine, ⏎ Nihil est in homine, ⏎ Nihil est innoxium.\n\nPraef. Lava quod est sordidum, ⏎ Riga quod est aridum, ⏎ Sana quod est saucium.\n\nSod. Flecte quod est rigidum, ⏎ Fove quod est frigidum, ⏎ Rege quod est devium.\n\nPraef. Da tuis fidelibus, ⏎ In te confidentibus, ⏎ Sacrum septenarium.\n\nSod. Da virtutis meritum, ⏎ Da salutis exitum, ⏎ Da perenne gaudium. Amen.\n\nPraef. Emitte Spiritum tuum et creabuntur.\n\nSod. Et renovabis faciem terrae.\n\nPraef. Oremus. Deus, qui corda fidelium Sancti Spiritus illustratione docuisti, da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nN. U ime Oca † i Sina i Duha Svetoga. ⏎ Svi. Amen.\n\nN. Dojdi k nama, Duše Sveti, ⏎ Pamet našu prosvijetli, ⏎ Zrakom višnje svjetlosti.\n\nSvi. Oče ubogih, hodi, ⏎ Rajsko sunce ishodi, ⏎ Darovnice žugjeni.\n\nN. Tješitelju premili, ⏎ Pomoćnice u sili, ⏎ Slatka naša naslado.\n\nSvi. Pokoju utrugjenih, ⏎ Rashlado upaljenih, ⏎ Tješitelju žalosnih.\n\nN. Svjetlosti preblažena, ⏎ Puni srca skrušena, ⏎ Svojih pravovjernika.\n\nSvi. Bez tebe je sve u tmini, ⏎ Nitko nije nevini, ⏎ Bez tve Božje pomoći.\n\nN. Nečisto sve odnosi, ⏎ Što je suho narosi, ⏎ Liječi, što je ranjeno.\n\nSvi. Ugrij, što je studeno, ⏎ Blaži, što okoreno, ⏎ Ravnaj, što zabludilo.\n\nN. Vjernim svojim dopusti, ⏎ Sedam dara milosti, ⏎ Koji u te ufaju.\n\nSvi. Daj nam putem krjeposti, ⏎ Steć u neumrlosti ⏎ Radosti vjekovite. Amen.\n\nN. Pošlji Duha svojega i stvorit će se.\n\nSvi. I obnovit ćeš lice zemlji.\n\nN. Pomolimo se. Bože, koji si srca vjernika poučio rasvijetljenjem Duha Svetoga, daj nam po istom Duhu što je pravo spoznati, i od njegove se utjehe vazda veseliti. Po Kristu Gospodinu našem.\n\n••• II.\n\nIza toga se pjeva pjesma u čast Bl. Dj. Mariji, ako se nije pjevao „Veni Sancte“. Upravitelj ili propovjednik u roketi i stoli ide k oltaru ili na propovjedaonicu, izmoli „Ave Maria“ ili „Zdravo, Marijo“ i drži svečani govor. Iza toga pjeva se pjesma u čast Bl. Dj. Mariji.\n\n••• III.\n\nIza toga slijedi ili: ⏎ 1. proglašenje i ustoličenje novoga poglavarstva: ili\n\n2. svečano primanje novih članova u kongregaciju: ili\n\n3. svečana obnova posvete Mariji, što se svake godine obavlja na glavnu svetkovinu kongregacije, na tako zvani „titulare“.\n\n••• IV.\n\nNakon toga slijedi svečani blagoslov sa Presvetim.\n\n1. Najprije se zapali što je više moguće svijeća na oltaru — do sada moglo je gorjeti običnih šest i dvije pred kipom Marijinim — i izloži Presveto.\n\n2. Pjevaju se, ili, da ne bude predugo, mole se Litanije lauretske i obične molitve, što se mole na nedjeljnim zborovima. Vidi str. 168 ss.\n\n3. Za tim slijedi „Te Deum“, što se ili na izmjence moli, ili se pjeva „Tebe Boga hvalimo“.\n\nPraef. Te Deum laudamus, Te Dominum confitemur.\n\nSod. Te aeternum Patrem omnis terra veneratur.\n\nPraef. Tibi omnes Angeli, tibi coeli et universae potestates:\n\nSod. Tibi Cherubim et Seraphim, incessabili voce proclamant:\n\nPraef. Sanctus, sanctus, sanctus Dominus Deus Sabaoth.\n\nSod. Pleni sunt coeli et terra maiestatis gloriae tuae.\n\nPraef. Te gloriosus Apostolorum chorus,\n\nSod. Te Prophetarum laudabilis numerus,\n\nPraef. Te Martyrum candidatus laudat exercitus.\n\nSod. Te per orbem terrarum sancta confitetur Ecclesia,\n\nPraef. Patrem immensae maiestatis,\n\nSod. Venerandum tuum verum et unicum Filium,\n\nPraef. Sanctum quoque Paraclitum Spiritum.\n\nSod. Tu Rex gloriae, Christe.\n\nPraef. Tu Patris sempiternus es Filius.\n\nSod. Tu ad liberandum suscepturus hominem: non horruisti Virginis uterum.\n\nPraef. Tu devicto mortis aculeo: aperuisti credentibus regna coelorum.\n\nSod. Tu ad dexteram Dei sedes, in gloria Patris.\n\nPraef. Iudex crederis esse venturus.\n\n(Na slijedeći se redak klekne)\n\nSod. Te ergo quaesumus, tuis famulis subveni: quos pretioso sanguine redemisti.\n\nPraef. Aeterna fac cum Sanctis tuis in gloria numerari.\n\nSod. Salvum fac populum tuum, Domine: et benedic haereditati tuae.\n\nPraef. Et rege eos, et extolle illos usque in aeternum.\n\nSod. Per singulos dies benedicimus te.\n\nPraef. Et laudamus nomen tuum in saeculum: et in saeculum saeculi.\n\nSod. Dignare, Domine, die isto sine peccato nos custodire.\n\nPraef. Miserere nostri, Domine, miserere nostri.\n\nSod. Fiat misericordia tua, Domine, super nos: quemadmodum speravimus in te.\n\nPraef. In te, Domine, speravi: non confundar in aeternum.\n\nSacerdos. Benedicamus Patrem et Filium cum Sancto Spiritu;\n\nSod. Laudemus et superexaltemus eum in saecula.\n\nSac. Oremus. Deus, cuius misericordiae non est numerus, et bonitatis infinitus est thesaurus: piissimae maiestati tuae pro collatis donis gratias agimus, tuam semper clementiam exorantes; ut, qui petentibus postulata concedis, eosdem non deserens ad praemia futura disponas. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nN. Tebe Boga hvalimo, tebe Gospodina ispovijedamo.\n\nSvi. Tebe vječnoga Oca sva zemlja štuje.\n\nN. Tebe svi Angjeli, tebe nebesa i sve vlasti;\n\nSvi. Tebe Kerubi i Serafi slave neprestanim hvalopjevom:\n\nN. Svet, svet, svet Gospodin Bog Sabaot.\n\nSvi. Puna su nebesa i zemlja veličanstva slave tvoje.\n\nN. Tebe hvali slavni zbor apostola,\n\nSvi. Tebe glasovita četa proroka,\n\nN. Tebe bijela vojska mučenika.\n\nSvi. Tebe širom svijeta ispovijeda sveta crkva,\n\nN. Oca neizmjernoga veličanstva,\n\nSvi. Tvoga, poklonstva dostojnoga pravoga i jedinoga Sina,\n\nN. I svetoga tješitelja Duha.\n\nSvi. Ti, kralju slave, Kriste. ⏎ N. Ti Očev vječni si Sin.\n\nSvi. Ti, da oslobodiš čovječanstvo, nisi se žacao od utrobe Djevice.\n\nN. Ti, predobivši oštrinu smrti, otvorio si vjernicima kraljevstva nebeska.\n\nSvi. Ti sjediš ob desnu Boga u slavi Oca.\n\nN. Kano sudac vjerujemo da ćeš doći. ⏎ redak klekne)\n\nSvi. Tebe dakle molimo, pomozi slugama svojim, koje si otkupio dragocjenom krvlju.\n\nN. Daj da se u vječnoj slavi pribroje k Svetima tvojim.\n\nSvi. Spasi puk svoj, Gospodine, i blagoslovi baštinu svoju.\n\nN. I vladaj njima, i uzvisi ih sve do vijeka.\n\nSvi. Po sve dneve blagoslivljamo tebe.\n\nN. I hvalimo ime tvoje uvijek: i od pokoljenja do pokoljenja.\n\nSvi. Dostoj se, Gospodine, ovaj dan bez grijeha nas čuvati.\n\nN. Smiluj nam se, Gospodine, smiluj nam se.\n\nSvi. Budi milosrgje tvoje, Gospodine, vrhu nas: kako smo ufali u tebe.\n\nN. U tebe sam ufao, Gospodine: daj da se ne zasramim u vijeke. Amen.\n\nSveć. Blagoslivajmo Oca i Sina s Duhom Svetim.\n\nSvi. Hvalimo ga i uzvisujmo na vijeke.\n\nSveć. Pomolimo se. Bože, komu je milosrgje bez kraja, a u dobroti neizmjerno blago: premilostivomu se veličanstvu tvojemu zahvaljujemo za podijeljene nam dare: moleći neiscrpivu dobrostivost tvoju; da ne ostaviš onih, kojim na prošnju ispunjuješ želje, nego da ili na vječne pripraviš plaće. Po Kristu Gospodinu našem. ⏎ Svi. Amen.\n\n4. „Tantum ergo“ i „Genitori,“ Presveto se pokadi megjutim i pjeva se:\n\nSac. Panem de coelo praestitisti eis. (Alleluia).\n\nSod. Omne delectamentum in se habentem. (Alleluia).\n\nSac. Oremus. Deus, qui nobis sub sacramento mirabili passionis tuae memoriam reliquisti; tribue, quaesumus; ita nos corporis et sanguinis tui sacra mysteria venerari, ut redemptionis tuae fructum in nobis iugiter sentiamus. Qui vivis et regnas in saecula saeculorum. ⏎ Sod. Amen.\n\nSveć. Kruh s neba podao si im Gospodine. (Aleluja).\n\nSvi. Svaku nasladu u sebi imajući. (Aleluja).\n\nSveć. Pomolimo se. Bože, koji si nam pod sakramentom čudesnim ostavio uspomenu muke svoje; daj nam, molimo te, da sveta otajstva tijela i krvi tvoje tako štujemo, da plod otkupljenja tvojega vazda u sebi osjećamo. Koji živiš i kraljuješ Bog po sve vijeke vijekova. ⏎ Svi. Amen.\n\nDaje se blagoslov, pokadi se Presveto i mole ove:\n\n••• Pohvale presv. Imenu Božjemu\n\nkojima nastoje pobožni kršćani da zadovolje za uvrede, koje se psovkama danomice nanose presv. Imenu Božjemu.\n\nBlagoslovljen budi Bog! ⏎ Blagoslovljeno njegovo sv. Ime! ⏎ Blagoslovljen Isus Krist, pravi Bog i pravi čovjek! ⏎ Blagoslovljeno Ime Isusovo! ⏎ Blagoslovljeno presveto Srce Isusovo! ⏎ Blagoslovljen Isus u presv. oltarskom Sakramentu! ⏎ Blagoslovljena velika Bogorodica, presveta Marija! ⏎ Blagoslovljeno sveto i bezgrješno njezino začeće! ⏎ Blagoslovljeno Ime Marije, Djevice i Majke! ⏎ Blagoslovljen Bog u svojim Angjelima i u svojim Svecima. Amen!\n\nOpaska. Sv. Otac Papa Leon XIII. preporučio je breveom od 2. veljače 1897. ove „Pohvale“ i podijelio oprost od dvije godine za svaki put, kadgod se javno poslije sv. mise ili poslije blagoslova sa presv. sakramentom izmole. Ovaj oprost može se namijeniti dušama u čistilištu.\n\n•• Vježbe. Poglavlje šesto. Obnova posvete Mariji\n\nŠto su kongreganiste učinili na dan svojega primanja u kongregaciju — svečano se posvetili Mariji kao svojoj gospodarici, zaštitnici i majci — to se imade obnoviti svake godine jedanput. Ta svečana, zajednička obnova posvete kongreganista Bl. Dj. Mariji obavlja se na svečanom zboru na glavnu svetkovinu kongregacije ovim obredom:\n\nNadstojnik, a s njim oba pobočnika stupe k oltaru i kleknu. Klečeći pred oltarom moli na glas, jasno i razgovjetno, polako i sa stankama posvetnu molitvu unaprijed, a kongreganiste za njim. Iza riječi „ja“ izgovori svaki svoje ime. ⏎ Renovatio.\n\nSanctissima Virgo — et Mater Dei Maria — ego.... licet qui tibi serviam indignissimus — fretus tamen pietate — ac clementia tua admirabili — et impulsus tibi serviendi desiderio, — eligo te hodie coram Angelo meo tutelari — et curia coelesti universa — in Dominam — Advocatam et Matrem — firmiterque propono — me tibi semper in posterum famulaturum — et quantum in me erit curaturum — ut ab omnibus tibi fideliter serviatur. — Te igitur piissima mater — per Jesu Christi sanguinem — pro me sparsum oro atque obsecro — ut me in clientum tuorum numerum — atque in servum perpetuum recipere digneris. — Adsis mihi in omnibus actionibus meis — gratiamque impetres — ut ita me verbo, opere et cogitatione geram — ut nunquam nec tuos — nec sanctissimi Filii tui oculos offendam. — Recorderis mei — nec me deseras — in hora mortis. Amen. ⏎ Posveta.\n\nPresveta Djevice — i Majko Božja Marijo — ja — premda sasvim nevrijedan da tebi služim — no ipak uzdajući se u ljubav — i divnu blagost tvoju — te potaknut željom da ti služim — odabirem te danas pred svojim Angjelom čuvarom — i pred cijelim dvorom nebeskim — za Gospoju, Odvjetnicu i Majku — te čvrsto odlučujem — da ću odsele uvijek tebi služiti — i koliko uzmognem, nastojati — da ti svi vjerno služe. — Tebe dakle, preljubezna majko — za krv Isusa Krista — poradi mene prolivenu molim i prosim — da se udostojiš — primiti mene megju štićenike svoje — i za vječita slugu. — Budi mi u pomoći u svim djelima mojim — i milost mi isprosi — da se tako ponesem riječju, djelom i mišlju — te nikada ne uvrijedim ni tvojih — ni presvetoga Sina tvoga očiju. — Misli na me — i ne ostavi me u čas smrti. Amen.\n\nAko je običaj, položi nadstojnik i pobočnici malen darak na oltar, kano pred noge nebeskoj kraljici. Za njima čine to u lijepom redu, sve dva i dva, najprije konzultori, a onda ostali kongreganiste.\n\n•• Vježbe. Poglavlje sedmo. Molitve prije i poslije vijećanja\n\n••• I. Prije vijećanja\n\nVijećanje se otpočinje zazivom Duha Svetoga.\n\nPraef. In nomine Patris † et Filii et Spiritus Sancti. ⏎ Sod. Amen.\n\nPraef. Veni, Sancte Spiritus, reple tuorum corda fidelium, et tui amoris in eis ignem accende.\n\nEmitte spiritum tuum et creabuntur.\n\nSod. Et renovabis faciem terrae.\n\nPraef. Oremus. Deus, qui corda fidelium Sancti Spiritus illustratione docuisti, da nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere. Per Christum Dominum nostrum. ⏎ Sod. Amen. ⏎ Praef. Ave Maria... ⏎ Sod. Sancta Maria... ⏎ Praef. Nos cum prole pia\n\nSod. Benedicat Virgo Maria.\n\nN. U ime Oca † i Sina i Duha Svetoga. ⏎ Svi. Amen.\n\nN. Dogji, Duše Sveti, napuni srca tvojih vjernih i užezi u njima oganj ljubavi tvoje.\n\nPošlji Duha svojega i stvorit će se.\n\nSvi. I obnovit ćeš lice zemlje.\n\nN. Pomolimo se. Bože, koji si srca vjernika poučio rasvijetljenjem Duha Svetoga, daj nam po istom Duhu, što je pravo spoznati, i od njegove se utjehe vazda veseliti. Po Kristu Gospodinu našem. ⏎ Svi. Amen. ⏎ N. Zdravo, Marijo... ⏎ Svi. Sveta Marijo...\n\nN. Sa svetim Djetetom svojim\n\nSvi. Neka nas blagoslovi Djevica Marija.\n\n••• II. Poslije vijećanja\n\nPraef. Agimus tibi gratias, omnipotens Deus, pro universis beneficiis tuis. Qui vivis et regnas in saecula saeculorum. ⏎ Sod. Amen. ⏎ Praef. Ave Maria... ⏎ Sod. Sancta Maria... ⏎ Praef. Nos cum prole pia\n\nSod. Benedicat Virgo Maria.\n\nN. Hvalu ti uzdajemo, svemogući Bože, na svim kolikim dobročinstvima tvojim. Koji živiš i kraljuješ u vijeke vijekova. ⏎ Svi. Amen. ⏎ N. Zdravo, Marijo... ⏎ Svi. Sveta Marijo...\n\nN. Sa svetim Djetetom svojim\n\nSvi. Neka nas blagoslovi Djevica Marija.\n\nAko se radi o važnijoj stvari n. pr. o kandidatima, za izbor prefekta i t. d., onda se moli „Veni Sancte Spiritus“ („Dogji Duše Sveti“), verzikul i molitva kao na str. 212. A poslije može se moliti „Te Deum laudamus“ („Tebe Boga hvalimo“) i „Ave Maria.“\n\n•• Vježbe. Poglavlje osmo. Obred kad se proglašuje i ustoličuje novo izabrano poglavarstvo\n\n••• I. Svečani obred\n\nPoslije svečanoga govora (ako se taj obred obavlja na glavnu svetkovinu kongregacije, kako je to običaj) stupi upravitelj k oltaru (ako nije on sam držao govor od oltara), na kojem već leže knjige, što su pripravljene za predaju. Prijašnje poglavarstvo ukloni se sa dosadanjeg svog mjesta, samo tajnik pogje k oltaru i stane s lijeve strane gledajući odozgor, gdje se čita epistola, i počima glasno čitati ovo:\n\nQuod in maiorem Dei laudem cedat, in honorem gloriosissimae Dei Genitricis Mariae, et in bonum congregationis nostrae, sub titulo B. Mariae V. in.... canonice erectae, et congregationi Primae Primariae rite aggregatae: publicantur nomina eorum, qui in conventu sodalium nuper habito, et in consultationibus deinde rite institutis, dignitatibus honoribusque in congregatione honestati sunt.\n\nPraefectus congregationis nostrae pluribus medietate suffragiis a sodalibus electus est: N. N. ⏎ Accedat.\n\nNa veću slavu Božju, na čast preblažene Bogorodice Marije, i na boljak naše kongregacije kanonički utemeljene, pod imenom Bl. Dj. Marije.... u.... i kako treba pripojene kongregaciji „Primae-Primariae“: proglašuju se imena onih, koji su na zadnjem zboru članova i poslije u vijeću, kako treba obdržavanim, službama i častima u kongregaciji odlikovani.\n\nZa nadstojnika našoj je kongregaciji većinom glasova izabran: N. N. ⏎ Neka pristupi.\n\nNovi nadstojnik pristupi k oltaru i klekne pred upravitelja, koji mu predade knjigu, — „librum congregationis“ — u kojoj se nalaze isprave, što se tiču kongregacije (Vidi str. 145.) i veli:\n\nAccipe pignus benedictionis, constitutiones et statuta congregationis nostrae, iam tuae curae commissae. In omnibus te ipsum praebe exemplum bonorum operum, et fortem et suavem in spiritu congregationis ducem sodalium. Interim te cum prole pia benedicat † Virgo Maria.\n\nPrimi zalog blagoslova, pravila naime naše kongregacije, koja je od danas tvojoj brizi povjerena. Pokaži se u svemu uzorom dobrih djela, odvažnim i blagim u duhu kongregacije vogjom tvojih drugova. Megjutim sa svetim Djetetom svojim † neka te blagoslovi Djevica Marija.\n\nNadstojnik za tim ustane, ali ne ide na svoje mjesto, nego stane podalje od oltara napram sredini.\n\nTajnik megjutim nastavi dalje čitati isto tako glasno:\n\nAssistentes praefecti congregationis sodalium suffragiis designati sunt: ⏎ Assistens primus: N. N. ⏎ Assistens secundus N. N. ⏎ Accedant\n\nZa pobočnike nadstojniku glasovanjem članova odregjeni su: ⏎ Kao prvi pobočnik N. N. ⏎ Kao drugi pobočnik N. N. ⏎ Neka pristupe.\n\nKad oni pristupe, kleknu pred upraviteljem oba zajedno, kao što je to prije nadstojnik učinio. Upravitelj pruži obojici knjigu o kongregaciji (n. pr. ovu knjižicu, ili sličnu) i veli:\n\nAccipite librum exercitiorum virtutis ac pietatis, ad promovendum et fovendum solidum congregationis spiritum, atque estote in adiutorium capiti vestro unanimi consensu, vigilantes, laborantes et orantes. Interim cum prole pia benedicat † vos Virgo Maria.\n\nPrimite knjigu, u kojoj se nalaze vježbanja u krjeposti i bogoljubnosti, da se tim unaprijedi i njeti dobar duh kongregacije; pa budite na pomoć vašemu glavaru, jednodušno i složno bdijte, radite i molite. Megjutim sa svetim Djetetom svojim † neka vas blagoslovi Djevica Marija.\n\nOni se na to pridignu, i postave se prvi s desne strane nadstojniku, a drugi s lijeve. ⏎ Tajnik čita dalje: ⏎ In consultatione praefecti et assistentium, ex mente constitutionum congregationis habita, cum consensu Praesidis nominatus est:\n\nSecretarius et congregationis consultor: N. N. ⏎ Accedat.\n\nU vijeću nadstojnika i njegovih pobočnika, obdržavanom u smislu pravila kongregacije, uz privolu upravitelja imenovan je:\n\nZa tajnika kongregacije i konzultora N. N. ⏎ Neka pristupi.\n\nOn pristupi k oltaru i klekne isto tako kao i prijašnji. Upravitelj mu pruži „Album“, t. j. popis pravih članova (Vidi str. 146.) i veli:\n\nSume tibi librum, in quem relata sunt nomina sodalium congregationis nostrae; fideliterque sincero ductus amore cooperare, ut nomina illa in aeternum scripta maneant in coelis. Interim cum prole pia benedicat † te Virgo Maria.\n\nUzmi tu knjigu, u kojoj su upisana imena pravih članova naše kongregacije; i nastoj vjerno i od iskrene ljubavi potaknut, da ta imena budu na vijeke zapisana u nebu. Megjutim sa svetim Djetetom svojim † neka te blagoslovi Djevica Marija.\n\nTajnik na to ustane i postavi si s desne strane prvoga pobočnika, ako li je isti tajnik imenovan na novo tajnikom, vrati se odmah na svoje prijašnje mjesto kraj oltara i nastavi dalje čitati:\n\nEodem modo nominati sunt ex ordine Consultores congregationis: N. N. N. N. ⏎ Accedant.\n\nNa isti način imenovani su redom za konzultore kongregacije N. N. N. N. ⏎ Neka pristupe.\n\nOni pristupe k oltaru; prva dvojica kleknu pred upraviteljem, a ostali pokraj njih s jedne i s druge strane. Upravitelj pruži ovoj prvoj dvojici „librum consultationum“ (Vidi str. 146) i veli im:\n\nAccipite librum, qui vestram pro gloria Virginis Mariae et bono congregationis nostrae excipiat operam. A Maria, sede sapientiae, consilium semper perquirite, atque zelo vestro vestraque fidelitate forti congregationi nostrae estote praesidio. Interim cum prole pia benedicat † vos Virgo Maria.\n\nPrimite knjigu, koja ima zabilježiti vaš rad na slavu Bl. Dj. Marije, i za boljak naše kongregacije. Od Marije, od Prijestolja mudrosti, tražite vazda savjeta, i budite svojom revnosti i svojom vjernosti našoj kongregaciji čvrsta obrana. Megjutim sa svetim Djetetom svojim † neka vas blagoslovi Djevica Marija.\n\nNa to ustanu i oni, te se postave jedni s desne strane tajnika, a drugi s lijeve strane drugomu pobočniku u isti red pred oltarom. Upravitelj prozbori na to nekoliko riječi pouke novomu vijeću, a ovo se onda uputi na svoje počasno mjesto.\n\nNa koncu poslije litanija i molitava pjeva se ovakovom zgodom „Te Deum“, ili hrvatska pjesma „Tebe Boga hvalimo“ (Vidi na str. 204.)\n\nŠto se tiče ostalih služaba i časti, koje se popunjuju u prvom vijećanju iza pomenutoga proglašenja i ustoličenja novoga poglavarstva, proglašuju se na slijedećem zboru ovom formulom:\n\nQuod in maiorem Dei laudem cedat, in honorem beatissimae Virginis Mariae, et in bonum congregationis nostrae, publicantur nomina eorum, qui in consultatione habita die.., cum consensu Praesidis, muneribus in congregatione honestati sunt:\n\nSocius et substitutus secretarii: N. N. ⏎ Instructor candidatorum: N. N. ⏎ Procurator congregationis: N. N. ⏎ Bibliothecarius: N. N. ⏎ Visitator infirmorum: N. N. ⏎ Sacristanus: N. N. ⏎ Lector: N. N. ⏎ Ianitor: N. N.\n\nNa veću slavu Božju, na čast preblažene Djevice Marije, i na boljak naše kongregacije proglašuju se imena ovih, koji su na vijeću obdržavanom dne...., uz privolu upravitelja, ovim službama u kongregaciji počašćeni:\n\nTajnikov zamjenik N. N. ⏎ Učitelj za kandidate N. N. ⏎ Blagajnik N. N. ⏎ Knjižničar N. N. ⏎ Bolničar N. N. ⏎ Sakristan N. N. ⏎ Lektor N. N. ⏎ Vratar N. N.\n\nAko se s važnih razloga ne može obaviti svečano proglašenje i ustoličenje novoga poglavarstva, onda se u istom zboru, u kojem se birao nadstojnik, odmah poslije zbora obavi slijedeći\n\n••• II. Manje svečani obred\n\nPonajprije isprazni se klupa, u kojoj sjede nadstojnik i pobočnici.\n\nZa tim se čita kako slijedi:\n\nQuod in maiorem Dei laudem cedat, in honorem gloriosissimae Dei Genitricis Mariae, et in bonum congregationis nostrae, pluribus medietate suffragiis electus est Praefectus congregationis nostrae: N. N.\n\nReliquis vero suffragiis sodalium designatus est Assistens primus: N. N. ⏎ Assistens secundus: N. N.\n\nNa veću slavu Božju, na čast blažene Bogorodice Marije, i na boljak naše kongregacije, nadpolovičnom većinom glasova izabran je za nadstojnika naše kongregacije: N. N.\n\nOstalim glasovima članova kongregacije odregjeni su za prvoga pobočnika: N. N...;\n\nZa drugoga pobočnika: N. N.\n\nNa to posjedaju izabrani svoja počasna mjesta, a za tim slijedi „Te Deum“, ili hrvatska pjesma „Tebe Boga hvalimo“ (Vidi str. 204.)\n\nU slijedećem vijećanju imenuje se tajnik i konzultori; a u zboru, koji se iza toga vijećanja obdržaje, proglase se imena njihova na ovaj jednostavni način:\n\nQuod in maiorem Dei laudem cedat, in honorem beatissimae Virginis Mariae, et in bonum congregationis nostrae, publicantur nomina eorum, qui in consultatione praefecti congregationis et suorum assistentium die.. habita, cum consensu Praesidis in magistratum congregationis nostrae electi sunt:\n\nSecretarius congregationis et consultor: N. N.\n\nConsultores ex ordine: N. N. N. N. etc.\n\nNa veću slavu Božju, na čast preblažene Djevice Marije, i na boljak naše kongregacije, proglašuju se imena onih, koji su u vijeću nadstojnika sa svojima pobočnicima dne... obdržavanom, uz privolu upravitelja izabrani u poglavarstvo naše kongregacije:\n\nTajnik naše kongregacije i konzultor N. N.\n\nKonzultori po redu N. N. N. N. i t. d.\n\n•• Vježbe. Poglavlje deveto. Obred i vježbe kod svečanoga primanja u kongregaciju\n\nPoslije svečanoga govora razdijele se megju kandidate svijeće. Svaki svoju zapali i čeka, dok se ne započne obred. Na oltaru treba da je sve priregjeno: medalje na vrpcama, sv. voda za blagoslov medalja, diplome ili upisnice, stolac i t. d. Upravitelj, ili drugi koji svećenik od njega opunovlašten, stupi k oltaru, odjeven u roketu, stolu i plašt ili pluvijal (može imati i asistenciju, da bude svečanost veća), i sjedne na priregjeni stolac malo prema desnoj strani oltara, na kojoj se čita evangjelje. Odozdo na istoj strani pokraj oltara postavi se nadstojnik, a s protivne strane tajnik. ⏎ Onda će tajnik ovako: ⏎ Secr. Accedant qui in congregationem B. V. Mariae admitti desiderant: N. N. N. N. etc.\n\nTajnik. Neka pristupe, koji žele da budu pripušteni u Marijinu kongregaciju: N. N. N. N. i t. d.\n\nProzvanici pristupaju k oltaru, pokleknu u sredini pred oltarom, a za tim se postave s desna na lijevo jedan do drugoga, tako da svi u jednom redu stoje licem obrnuti k oltaru, a jedan korak od oltara udaljeni. Svaki od njih imade u desnoj ruci zapaljenu svijeću, a u lijevoj „posvetnu molitvu“ napisanu na arak papira i smotanu. Kad su se već svi poredali pred oltarom, tajnik obrnuvši se napram upravitelju, koji sjedi na stolcu, veli:\n\nSecr. Reverende Pater! Praesentes desiderio ducti augendi in se et in aliis devotionem erga B. V. Mariam a te enixe petunt, ut congregationi nostrae adscribantur. ⏎ Tajnik. Velečasni go- ⏎ spodine! Evo ove želja\n\nvuče, da u sebi i u drugima uzbude bogoljubnost napram Bl. Dj. Mariji; i Vas goruće mole, da budu upisani u našu kongregaciju.\n\nUpravitelj ovako po prilici odgovara:\n\nPraeses. Summo gaudio percipio hoc desiderium vestrum. Ut tamen illud plenius perfectiusque nobis innotescat, clara et distincta voce respondete ad ea, quae huius congregationis praefectus vobis propositurus est.\n\nPraef. An revera in hanc congregationem B. V. Mariae suscipi desideratis, ut in eadem vos totos obsequio et famulatui gloriosissimae Virginis et Matris Dei Mariae specialiter mancipetis, et sub illius propemodum disciplina ad christianae perfectionis fastigium enitamini, et ad aeternae salutis metam contendatis?\n\nCand. Desideramus ex toto corde.\n\nPraef. An promittitis exactam legum congregationis observantiam, moderatoribus filialem amorem, et in iis, quae ad congregationem spectant, promptam oboedientiam? ⏎ Cand. Promittimus.\n\nPraef. An sincere eniti vultis, ut in hac congregatione, vestro erga beatissimam Virginem Mariam amore virtutis studium, morum mansuetudine caritatem fraternam, et bonis exemplis proximorum aedificationem promoveatis? ⏎ Cand. Volumus.\n\nPraef. Et quae in conspectu totius congregationis promisistis, quamdiu servare vultis?\n\nCand. Servabimus in perpetuum\n\nPraeses. Ergo respicientes desiderium vestrum, quo beatissimae Virgini Mariae in hac congregatione sub titulo (Annuntiationis) B. M. Virginis et (S. Stanislai) hic canonice erecta vos totos dedicare, eique perpetuo servire desideratis, lubenti animo vos in numerum sodalium admittimus.\n\nUpravitelj. Na veliku radost svoju razabirem tu vašu želju. No ipak da se o njoj bolje i potpunije uvjerim, odgovorite glasno i jasno na pitanja, što će ih nadstojnik ove kongregacije na vas staviti.\n\nNadstojnik. Da li u istinu želite biti primljeni u ovu kongregaciju, da se u njoj sa svijem štovanju i službi preslavne Djevice i Majke Božje Marije na osobit način posvetite, i da pod njezinim kanoti rukovodstvom postignete vrhunac kršćanske savršenosti, i dospijete do praga vječnoga života?\n\nKandidati. Želimo od sveg srca.\n\nNadstojnik. Da li obećajete, da ćete točno vršiti pravila kongregacije; da ćete one, koji njome ravnaju, sinovski ljubiti, i voljno ih slušati u onom, što spada na kongregaciju? ⏎ Kandidati. Obećajemo.\n\nNadstojnik. Hoćete li se iskreno trsiti, da u ovoj kongregaciji, vašom ljubavi napram Bl. Dj. Mariji promičete volju za vrlinom, vašom krotkošću bratsku ljubav, a dobrim primjerima dobrobit bližnjega? ⏎ Kandidati. Hoćemo.\n\nNadstojnik. A kako ćete dugo to obdržavati, što ste pred cijelom kongregacijom obećali?\n\nKandidati. Obdržavat ćemo uvijek.\n\nUpravitelj. Videći dakle vašu želju, kojom želite Bl. Dj. Mariji u ovoj kongregaciji, pod imenom (Navješćenja) Bl. Dj. Marije i (sv. Stanislava) ovdje kanonički utemeljenoj, sa svijem se posvetiti i njoj uvijek služiti, primamo vas drage volje megju prave članove kongregacije.\n\nSada slijedi, gdje je običaj, da kandidati mole ispovijest vjere. To se može tako obaviti, da izmole svi zajedno na glas vjerovanje apostolsko, kako to biva kod krštenja; a može se to obaviti i po obrascu sabora tridentskoga. Ako se ispovijest vjere čini, onda upravitelj odmah iza gore pomenutih riječi ovako nastavlja:\n\nPraeses: Ut autem haec vestrum oblatio magis etiam acceptabilis fiat Beatissimae Virgini Mariae, ex toto corde profitemini vestram cum Christo eiusque sponsa, sancta Ecclesia, coniunctionem, renovando illam fidei professionem, quae nos eius filios efficit, memores verborum s. Pauli Apostoli: (Rom. X, 10.) „Corde enim creditur ad iustitiam; ore autem confessio fit ad salutem.“\n\nUpravitelj. Da pako vaša posveta bude veoma prijetna Bl. Dj. Mariji, iz svega srca izjavite, da ste u zajednici sa Kristom i s njegovom zaručnicom, svetom Crkvom; i ponovite ispovijest one vjere, koja vas čini djecom njezinom, imajući na pameti riječi svetoga Pavla: (Rim. X, 10.) „Srcem se vjeruje na opravdanje, a ustima se čini ispovijest na spasenje.“\n\nNa to kleknu svi kandidati, i držeći svijeću u ruci mole ispovijest vjere ili svi zajedno, ili jedan samo moli na glas, a drugi za njim ponavljaju bilo ustima, bilo samo srcem. Obrazac tridentski glasi ovako:\n\nEgo.... firma fide credo et profiteor omnia et singula, quae continentur in symbolo fidei, quo sancta Romana Ecclesia utitur, videlicet:\n\nCredo in unum Deum, Patrem omnipotentem, factorem coeli et terrae, visibilium omnium et invisibilium.\n\nEt in unum Dominum Jesum Christum, Filium Dei unigenitum, et ex Patre natum ante omnia saecula; Deum de Deo, lumen de lumine, Deum verum de Deo vero; genitum, non factum, consubstantialem Patri, per quem omnia facta sunt. Qui propter nos homines, et propter nostram salutem descendit de coelis. Et incarnatus est de Spiritu sancto ex Maria Virgine, et homo factus est. Crucifixus etiam pro nobis sub Pontio Pilato, passus et sepultus est. Et resurrexit tertia die secundum Scripturas; et ascendit in coelum, sedet ad dexteram Patris. Et iterum venturus est cum gloria judicare vivos et mortuos; cuius regni non erit finis.\n\nEt in Spiritum Sanctum, Dominum et vivificantem, qui ex Patre Filioque procedit, qui cum Patre et Filio simul adoratur et conglorificatur, qui locutus est per Prophetas.\n\nEt unam, sanctam, catholicam et apostolicam Ecclesiam. Confiteor unum baptisma in remissionem peccatorum, et exspecto resurrectionem mortuorum, et vitam venturi saeculi. Amen.\n\nApostolicas et ecclesiasticas traditiones, reliquasque eiusdem Ecclesiae observationes et constitutiones firmissime admitto et amplector.\n\nItem sacram Scripturam juxta eum sensum, quem tenuit et tenet sancta mater Ecclesia, cujus est judicare de vero sensu et interpretatione sacrarum Scripturarum, admitto; nec eam unquam, nisi juxta unanimem consensum Patrum accipiam et interpretabor.\n\nProfiteor quoque, septem esse vere et proprie Sacramenta novae legis, a Jesu Christo Domino nostro instituta, atque ad salutem humani generis, licet non omnia singulis, necessaria: scilicet Baptismum, Confirmationem, Eucharistiam, Poenitentiam, extremam Unctionem, Ordinem, et Matrimonium: illaque gratiam conferre, et ex his Baptismum, Confirmationem et Ordinem sine sacrilegio iterari non posse. — Receptas quoque et approbatos Ecclesiae catholicae ritus in supradictorum omnium Sacramentorum solemni administratione recipio et admitto.\n\nOmnia et singula, quae de peccato originali et de justificatione in sacrosancta Tridentina Synodo definita et declarata fuerunt, amplector et recipio.\n\nProfiteor pariter, in Missa offerri Deo verum, proprium et propitiatorium sacrificium pro vivis et defunctis; atque in sanctissimo Eucharistiae Sacramento esse vere, realiter et substantialiter Corpus et Sanguinem, una cum anima et divinitate Domini nostri Jesu Christi, fierique conversionem totius substantiae panis in Corpus, et totius substantiae vini in Sanguinem, quam conversionem catholica Ecclesia transsubstantiationem appellat. Fateor etiam, sub altera tantum specie totum, atque integrum Christum, verumque Sacramentum sumi.\n\nConstanter teneo, purgatorium esse, animasque ibi detentas fidelium suffragiis juvari. Similiter et Sanctos, una cum Christo regnantes, venerandos atque invocandos esse; eosque orationes Deo pro nobis offerre, atque eorum reliquias esse venerandas.\n\nFirmissime assero, imagines Christi ac Deiparae semper Virginis, nec non aliorum Sanctorum habendas et retinendas esse, atque eis debitum honorem ac venerationem impertiendam.\n\nIndulgentiarum etiam potestatem a Christo in Ecclesia relictam fuisse, illarumque usum Christiano populo maxime salutarem esse affirmo.\n\nSanctam, catholicam et apostolicam Romanam Ecclesiam omnium Ecclesiarum matrem et magistram agnosco; Romanoque Pontifici, beati Petri, Apostolorum principis, successori ac Jesu Christi vicario, veram oboedientiam spondeo ac juro.\n\nCaetera item omnia a sacris canonibus et oecumenicis conciliis, ac praecipue a sacrosancta Tridentina Synodo et ab oecumenico concilio Vaticano tradita, definita ac declarata, praesertim de Romani Pontificis primatu et infallibili magisterio, indubitanter recipio atque profiteor; simulque contraria omnia, atque haereses quascumque ab Ecclesia damnatas et reiectas et anathematizatas ego pariter damno, reiicio et anathematizo.\n\nHanc veram catholicam fidem, extra quam nemo salvus esse potest, quam in praesenti sponte profiteor et veraciter teneo: eamdem integram et inviolatam usque ad extremum vitae spiritum constantissime Deo adiuvante retinere et confiteri, atque a meis subditis vel illis, quorum cura ad me in munere meo spectabit, teneri, doceri et praedicari, quantum in me erit, curaturum.\n\nVjerujem u jednoga Boga, Oca svemogućega, stvoritelja neba i zemlje, svega što je vidljivo i nevidljivo. I u jednoga Gospodina Isusa Krista, Sina Božjega jedinorogjenoga. I od Oca rogjenoga prije svih vijekova; Boga od Boga, svjetlo od svjetlosti, Boga pravoga od Boga pravoga, rogjenoga, ne stvorenoga, koji je jednoga bivstva s Ocem, po kom je sve učinjeno. Koji je poradi nas ljudi i poradi našega spasenja sišao s nebesa. I utjelovljen bi po Duhu Svetomu od Marije Djevice i čovjekom postao. Propet takogjer za nas pod Poncijem Pilatom, mučen i pokopan. I uskrsnuo treći dan po svetom Pismu. I uzašao na nebesa, sjedi ob desnu Oca. I opet će doći sa slavom suditi žive i mrtve; i njegovu kraljevstvu ne će biti konca. I u Duha Svetoga, Gospodina i koji oživljuje, koji od Oca i Sina izlazi, komu se s Ocem i Sinom zajedno klanjaju i slave ga, koji je govorio kroz proroke. I jednu, svetu, katoličku i apostolsku Crkvu. Ispovijedam jedno kršćenje na otpušćenje grijeha. I čekam uskrsnuće mrtvih, i život vječni. Amen.\n\nApoštolsku i crkvenu predaju, i ostale iste Crkve običaje i naredbe sasvijem tvrdo prihvaćam i prigrljujem.\n\nIsto tako prihvaćam sveto Pismo polag onoga smisla, kojega se držala i drži sveta mati Crkva, jer njezina je zadaća suditi o pravom smislu i tumačenju sv. Pisma; i ne ću ga ja nikada van po jednodušnom suglasju sv. Otaca prihvatiti i tumačiti.\n\nIspovijedam takogjer, da imađe u istinu i upravo sedam sakramenata novoga zakona od Isusa Krista Gospodina našega naregjenih, i za spasenje ljudskoga roda, premda ne svi svakomu, nužnih; naime: kršćenje, potvrda, Euharistija, pokora, zadnje pomazanje, sveti red i ženidba; i da oni milost podjeljuju, i da se od njih kršćenje, potvrda i sveti red bez svetogrgja opetovati ne mogu.\n\nPoprimljene takogjer i odobrene obrede Crkve katoličke, kad se prije pomenuti sakramenti svečano podjeljuju, primam i prihvaćam.\n\nSveukupno i pojedince, što je o grijehu istočnom i o opravdanju u sv. Tridentskom saboru dokončano i izrečeno, prigrljujem i primam.\n\nIspovijedam isto tako, da se u misi prikazuje Bogu istinita, prava i pomirna žrtva za žive i mrtve; i da je u presvetom sakramentu Euharistije u istinu, stvarno i bitno tijelo i krv zajedno sa dušom i božanstvom Gospodina našega Isusa Krista, i da se dogagja pretvaranje cijeloga bivstva kruha u tijelo i cijeloga bivstva vina u krv, koje pretvaranje Crkva katolička zove transsubstantiatio. Priznajem takogjer, da se pod jednom samo prilikom cio i potpun Krist i pravi sakramenat prima.\n\nStalno držim, da imađe čistilište, i da se dušama, koje se ondje zadržavaju, molitvama vjerniku pomaže. Isto tako da se Sveci, koji s Kristom zajedno kraljuju, imadu poštivati i zazivati; i da oni molitve za nas Bogu prikazuju, i da se njihove moći imađu štovati.\n\nTvrdim čvrsto i stalno, da se slike Krista i Bogorodice vazda Djevice, i drugih Svetaca smiju imati i zadržati, i da im se dužno štovanje i čast ima davati.\n\nTvrdim takogjer, da je Krist u Crkvi ostavio vlast oproste davati, i da je njihova poraba po kršćanski puk veoma spasonosna.\n\nSvetu, katoličku i apostolsku rimsku Crkvu priznajem za majku i učiteljicu sviju crkava; a rimskomu Papi, nasljedniku blaženoga Petra, apostolskoga poglavice, i namjesniku Isusa Krista, obećajem i prisižem pravu pokornost.\n\nIsto tako sve ostalo, štogod je u svetim crkvenim kanonima i na obćenitim saborima, a osobito na svetom Tridentskom saboru i na općenitom saboru Vatikanskom predano, dokončano i izrečeno, naročito o primatu rimskoga Pape i nepogrješivom učiteljstvu njegovom, nedvojbeno primam i ispovijedam; i ujedno sve tomu protivno i sve krivovjerje, što je god Crkva odsudila, zabacila i proklela, i ja takogjer odsugjujem, zabacujem i proklinjem.\n\nOvu pravu katoličku vjeru, bez koje se nitko ne može spasti, koju sada svojevoljno ispovijedam i u istinu držim: tu istu vjeru ću ja cijelu i nepovrijegjenu sve do zadnjega daha svog života nastojati da zadržim uz Božju pomoć sasvijem stalno, i da ju ispovijedam, i, koliko budem mogao, nastojat ću, da i moji podložnici ili oni, za koje ću se ja po svojoj službi skrbiti, nju drže, naučaju i propovijedaju.\n\nNa to položi svaki i pose tri prsta na sv. evangjelje i govori glasno:\n\nEgo idem... ita spondeo, voveo ac iuro; sic me Deus adiuvet et haec sancta Dei evangelia.\n\nJa isti... tako obećajem, zavjetujem se i prisižem. Tako mi Bog pomogao i ovo sveto Božje evangjelje.\n\nSada poziva upravitelj kandidate, da se posvete Bl. Dj. Mariji, ovim riječima:\n\nAgite, dilectissimi, cum finis congregationis B. Mariae V. maxime singularis is sit, ut sodales firmissimo amoris vinculo cum Virgine Matre Maria in perpetuum conjuncti sint et maneant, atque per hoc ad vitam eximie christianam, imo et, pro sua conditione, apostolicam, adducantur, iamiam solemniter in conspectu totius congregationis consecrate vos totos beatissimae Virgini Mariae tamquam Dominae, Advocatae et Matri vestrae, atque vota vestra ad pedes eius deponite.\n\nDed dakle, predraga braćo, budući da je to svrha kongregaciji Bl. Dj. Marije posebna i naročita, da članovi čvrstim vezom ljubavi s Djevicom Majkom Marijom spojeni budu, i tako ostanu; i da se po tom privedu na osobito kršćansko življenje, dapače i, svaki prema svojim prilikama, na življenje apostolsko; sada se svečano pred cijelom kongregacijom sasvijem posvetite Bl. Dj. Mariji, kao svojoj gospodarici, zaštitnici i majci, te njoj pred noge svoje obećanje položite.\n\nSad će blagosloviti upravitelj medalje: megjutim može se otpjevati jedna kitica Marijine pjesme. Formula za blagoslov medalja glasi ovako:\n\nAdiutorium nostrum in nomine Domini.\n\nR. Qui fecit coelum et terram.\n\nDomine, exaudi orationem meam.\n\nR. Et clamor meus ad te veniat. ⏎ V. Dominus vobiscum ⏎ R. Et cum spiritu tuo.\n\nOremus. Omnipotens sempiterne Deus, qui Sanctorum tuorum effigies sculpi non reprobas, ut quoties illas oculis corporis intuemur, toties eorum actus et sanctitatem ad imitandum memoriae oculis meditemur: haec quaeso numismata in honorem et memoriam beatissimae Virginis Mariae, Matris Domini nostri Iesu Christi et... (tude se napomene ime zaštitnika kongregacije) adaptata benedicere † et sanctificare † digneris et praesta; ut quicunque coram illis beatissimam Virginem et.... suppliciter colere et honorare studuerit, illorum meritis et obtentu a te gratiam in praesenti, et aeternam gloriam obtineat in futuro. Per Christum Dominum nostrum. ⏎ R. Amen.\n\nDeinde aspergat aqua benedicta.\n\nIza toga kleknu kandidati pred oltar i držeći zapaljenu svijeću u ruci mole svi zajedno glasno i svečano ovu posvetnu molitvu, koju treba da je svatko vlastoručno potpisao. Ako se primi jedan ili dvojica, neka ju svaki napose izmoli.\n\nSanctissima Virgo — et Mater Dei Maria — ego.... licet qui tibi serviam indignissimus — fretus tamen pietate — ac clementia tua admirabili — et impulsus tibi serviendi desiderio, — eligo te hodie coram Angelo meo tutelari — et curia coelesti universa — in Dominam — Advocatam et Matrem — firmiterque propono — me tibi semper in posterum famulaturum — et quantum in me erit curaturum — ut ab omnibus tibi fideliter serviatur. — Te igitur, piissima mater — per Iesu Christi sanguinem — pro me sparsum — oro atque obsecro — ut me in clientum tuorum numerum — atque in servum perpetuum — recipere digneris. — Adsis mihi — in omnibus actionibus meis — gratiamque impetres — ut ita me verbo, opere et cogitatione geram, ut nunquam nec tuos — nec sanctissimi Filii tui oculos offendam. — Recorderis mei — nec me deseras — in hora mortis. Amen.\n\nPresveta Djevice — i Majko Božja Marijo — ja... premda sasvim nevrijedan da tebi služim — no ipak uzdajući se u ljubav — i divnu blagost tvoju — te potaknut željom da ti služim — odabirem te danas pred svojim Angjelom čuvarom — i pred cijelim dvorom nebeskim — za Gospoju, Odvjetnicu i Majku — te čvrsto odlučujem — da ću odsele uvijek tebi služiti — i koliko uzmognem, nastojati — da ti svi vjerno služe. — Tebe dakle, preljubezna majko — za krv Isusa Krista — poradi mene prolivenu — molim i prosim — da se udostojiš primiti mene megju štićenike svoje — i za vječita slugu. — Budi mi u pomoći u svim djelima mojim — i milost mi isprosi da se tako ponesem — riječju, djelom i mišlju — te nikada ne uvrijedim ni tvojih — ni presvetoga Sina tvoga očiju. — Misli na me — i ne ostavi me u čas smrti. Amen.\n\nTek sada slijedi pravo primanje u kongregaciju. Upravitelj veli:\n\nAd maiorem Dei gloriam, in laudem beatissimae Virginis Mariae, in spirituale huius congregationis bonum, secundum potestatem a summo Pontifice mihi delatam, ego.. vos: N. N., NN., NN. etc. in numerum sodalium nostrae congregationis, sub titulo.... B. Mariae Virginis et S.... in hac ecclesia (in hoc sacello) canonice erectae, suscipio, et participes vos facio omnium gratiarum et fructuum, omnium privilegiorum et indulgentiarum, quae sancta Romana Ecclesia ipsi Primae Primariae congregationi Romanae concessit. Et nunc quidem nomina vestra referantur in Album congregationis, in aeternum vero scripta sint in coelis. In nomine Patris † et Filii et Spiritus Sancti. Amen.\n\nNa veću slavu Božju, na čast Bl. Dj. Marije, na duhovno dobro ove kongregacije, po vlasti podijeljenoj mi od sv. Oca Pape.... ja.... za sada upravitelj ove kongregacije, primam vas: NN., NN., NN. i t. d. u članove naše kongregacije, koja je pod imenom.... Bl. Dj. Marije i sv.... u ovoj crkvi (kapeli) kanonički utemeljena; i činim vas dionicima sviju milosti i plodova, sviju povlastica i oprosta, što ih je sv. Rimska Crkva glavnoj rimskoj kongregaciji — Primae primariae — podijelila. I sada će se doduše vaša imena upisati u Album kongregacije, ali za uvijek neka budu zapisana u nebu. U ime Oca † i Sina i Duha Svetoga. Amen.\n\nKandidati jedan za drugim pristupe pred upravitelja i kleknu; najprije predadu mu svijeću, koju odmah prihvati tajnik ili ministrant, a onda predade upravitelju posvetnicu, koju onda prihvati nadstojnik i metne na oltar. Tajnik pruži upravitelju medalju, koju on dade kandidatu najprije da poljubi, a onda mu je objesi oko vrata veleći:\n\nAccipe signum congregationis ad corporis et animae defensionem, ut divinae bonitatis gratia et ope Mariae, matris tuae, aeternam beatitudinem consequi merearis. In nomine † Patris et Filii et Spiritus Sancti. Amen.\n\nPrimi znak kongregacije za obranu duše i tijela, da po milosti Božanske dobrote i pomoću Marije, majke tvoje, zavrijediš postići vječno blaženstvo. U ime Oca † i Sina i Duha Svetoga. Amen.\n\nNadstojnik dohvati diplomu upravitelju, a ovaj ju predade kandidatu i veli:\n\nAccipe has patentes litteras congregationis nostrae, quibus assertus es B. Mariae Virginis filius; sed tu melius moribus ac pietate te eiusdem filium exhibe. Interim te cum prole pia benedicat † Virgo Maria.\n\nPrimi diplomu naše kongregacije, kojom si proglašen kao sin Bl. Dj. Marije; nego ti bolje pokaži vladanjem i bogoljubnošću, da si sin iste majke. Megjutim sa svetim Djetetom svojim neka te blagoslovi † Djevica Marija.\n\nNapokon moli upravitelj nad novim članovima ovu molitvu:\n\nSuscipiat vos Christus in numerum sodalium nostrorum. Concedat vobis tempus bene vivendi, locum bene agendi, constantiam bene perseverandi, et ad aeternae vitae hereditatem feliciter perveniendi: et sicut nos hodie fraterna charitas spiritualiter iungit in terris, ita divina pietas, quae dilectionis est auctrix et amatrix, nos cum fidelibus coniungere dignetur in coelis. Amen.\n\nPrimio vas Krist u naše članove. Udijelio vam vremena za dobar život, zgode za dobra djela, stalnosti da u dolini ustrajete, i da sretno dospijete do baštine vječnoga života. Pa kao što nas danas spaja bratinska ljubav duhom ovdje na zemlji, tako neka nas Božanska ljubav, koja ovu ljubav i umnožaje i voli, udostoji spojiti s blaženicima na nebu. Amen.\n\nSada neka se pjeva ili izmjenice moli Marijina pjesma „Magnificat“.\n\nPraeses. Magnificat * anima mea Dominum.\n\nSodales. Et exultavit spiritus meus * in Deo salutari meo.\n\nPr. Quia respexit humilitatem ancillae suae: * ecce enim ex hoc beatam me dicent omnes generationes.\n\nSod. Quia fecit mihi magna, qui potens est: * et sanctum nomen eius.\n\nPr. Et misericordia eius a progenie in progenies * timentibus eum.\n\nSod. Fecit potentiam in brachio suo: * dispersit superbos mente cordis sui.\n\nPr. Deposuit potentes de sede: * et exaltavit humiles.\n\nSod. Esurientes implevit bonis, * et divites dimisit inanes.\n\nPr. Suscepit Israel puerum suum * recordatus misericordiae suae.\n\nSod. Sicut locutus est ad patres nostros, * Abraham et semini eius in saecula.\n\nPr. Gloria Patri et Filio * et Spiritui Sancto.\n\nSod. Sicut erat in principio et nunc et semper * et in saecula saeculorum. Amen.\n\nU. Veliča * duša moja Gospodina.\n\nSvi. I obradovao se duh moj * u Bogu, spasitelju mojem.\n\nU. Što pogleda na poniznost službenice svoje: * jer gle, od sad će me zvati blaženom svi naraštaji.\n\nSvi. Jer učini meni velike stvari onaj, koji je silan * i čije je ime sveto.\n\nU. I milosrgje njegovo od koljena do koljena * onima, koji ga se boje.\n\nSvi. Učini silu mišicom svojom: * razasu ohole mišlju srca svojega.\n\nU. Zbaci silne sa prijestolja * i podiže ponizne.\n\nSvi. Gladne napuni dobara * i bogate otpusti prazne.\n\nU. Primi Izraela, slugu svojega, * opomenuo se milosrgja svojega.\n\nSvi. Kao što reče očima našim, * Abrahamu i sjemenu njegovu do vijeka.\n\nU. Slava Ocu i Sinu * i Duhu svetomu.\n\nSvi. Kako bijaše na početku, tako sada i vazda * i u vijeke vijekova. Amen.\n\nV. Confirma hoc Deus, quod operatus es in nobis.\n\nR. A templo sancto tuo, quod est in Jerusalem.\n\nV. Salvos fac servos tuos.\n\nR. Deus meus sperantes in te.\n\nV. Mitte eis, Domine, auxilium de Sancto. ⏎ R. Et de Sion tuere eos.\n\nV. Domine exaudi orationem meam.\n\nR. Et clamor meus ad te veniat.\n\nPraes. (Obrnuvši se naprama novim članovima)\n\nOremus. Adesto Domine supplicationibus nostris, et hos famulos tuos, quos Congregationi B. V. Mariae aggregavimus, benedicere † dignare et praesta, ut statuta nostra per auxilium gratiae tuae sancte, pie et religiose vivendo valeant observare, et observando vitam promereri sempiternam. Per Christum Dominum nostrum. ⏎ Sod. Amen.\n\nNapokon slijede ostale bogoljubne vježbe, koje se običavaju držati na svečanim sastancima.\n\n•• Dodatak\n\nDa kongreganistima što dublje u pameti ostane uspomena na njihovu crkvu ili kapelu, u kojoj su se posvetili Bl. Dj. Mariji, gdje su nebrojene milosti dobili, običaj je u mnogim kongregacijama:\n\n1. Crkvu ili kapelu, a osobito oltar, što ljepše uresiti, da im to sveto mjesto što većina omili;\n\n2. Imena sveukupnih članova na lijepo izragjenim pločama napisati, i to na posebnoj ploči.\n\na) imena sviju, koji su se u onu kongregaciju upisali;\n\nb) imena odsutnih članova;\n\nc) imena pokojnih članova;\n\nd) imena onih, koji su u kongregaciji časti obnašali: svi nadstojnici i pobočnici;\n\ne) imena onih, koji upravo u ono vrijeme pripadaju kongregaciji, i to ovim redom: na prvom mjestu nadstojnik, pobočnici, konsultori, ostali službenici, članovi i napokon kandidati;\n\n3. Da se svake godine jedan put, obično na glavnu svetkovinu, članovima uspomena na kongregaciju dade, n. pr. lijepa sličica a na hrptu joj popis sviju članova, koji pripadaju kongregaciji; odsutnih, koji su se one godine javili; i pokojnih, koji su one godine umrli."
+  ],
+  [
+   "^P r i k a z b a\\.$",
+   "••• Prikazba"
+  ],
+  [
+   "^Kriste, smilui se!$[\\s\\S]*?^Pomolimo se\\. Dopusti molimo te, svemo\\-$",
+   "Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski Bože, ⏎ Sine Otkupitelju svijeta Bože, smiluj nam se! ⏎ Duše Sveti Bože, ⏎ Sveto Trojstvo jedan Bože, ⏎ Srce Isusovo, s Riječju Božjom bitno sjedinjeno, ⏎ Srce Isusovo, svetište Božanstva, ⏎ Srce Isusovo, hrame svetoga Trojstva, ⏎ Srce Isusovo, dubljino mudrosti, ⏎ Srce Isusovo, more dobrote, ⏎ Srce Isusovo, prijestolje milosrgja, ⏎ Srce Isusovo, neiscrpivo blago, ⏎ Srce Isusovo, od čijega smo obilja mi svi dobili, ⏎ Srce Isusovo, pokoju i pomirbo naša, ⏎ Srce Isusovo, uzore svih krjeposti, ⏎ Srce Isusovo, neizmjerno ljubeće i neizmjerno ljubit se imajuće, ⏎ Srce Isusovo, izvore vode uzlazeće u život vječni, ⏎ Srce Isusovo, što je Ocu jako omiljelo, ⏎ Srce Isusovo, porađ nas gorkošću napunjeno, ⏎ Srce Isusovo, što je u vrtu do smrti prežalosno bilo, ⏎ Srce Isusovo, uvredama nasićeno, ⏎ Srce Isusovo, od ljubavi ranjeno, ⏎ Srce Isusovo, sulicom probodeno, ⏎ Srce Isusovo, što je na križu krv istočilo, ⏎ Srce Isusovo, zbog grijeha naših slomljeno, ⏎ Srce Isusovo, što i sad nezahvalni ljudi u presvetom ljubavi sakramentu razđiru, ⏎ Srce Isusovo, utočište grješnika, ⏎ Srce Isusovo, okrepo slabih, ⏎ Srce Isusovo, utjeho žalosnih, ⏎ Srce Isusovo, ustrajnosti pravednika, ⏎ Srce Isusovo, spase u tebe vjerujućih, ⏎ Srce Isusovo, ufanje u tebi umirućih, ⏎ Srce Isusovo, slatka obrano tvojih vjernika, ⏎ Srce Isusovo, milino svih Svetaca, ⏎ Srce Isusovo, pomoćnice naš u nevoljama, koje su nas jako snašle, ⏎ Jaganjče Božji, koji ođnimaš grijehe svijeta: oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta: usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta: smiluj nam se, Gospodine. ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se!\n\nSveć. Isuse blaga i ponizna Srca,\n\nPuk. Učini srce naše po Srcu tvojem.\n\nPomolimo se. Dopusti molimo te, svemo¬"
+  ],
+  [
+   "^IX\\. Trodnevnica ili Devetnica\\.$",
+   "•• Trodnevnica ili Devetnica"
+  ],
+  [
+   "^X\\. Litanije o sv\\. Josipu\\.$[\\s\\S]*?^t\\. Moli za nas, sv\\. Josipe i t\\. d\\.$",
+   "•• Litanije o sv. Josipu\n\nGospodine pomiluj. ⏎ Kriste pomiluj. ⏎ Gospodine pomiluj. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče nebeski, Bože, pomiluj nas. ⏎ Sine, Otkupitelju svijeta, Bože, pomiluj nas! ⏎ Duše sveti, Bože, ⏎ Sveta Trojice, jedini Bože, ⏎ Sveta Marijo, zaručnice sv. Josipa, moli za nas! ⏎ Sveti Josipe, zaručniče djevice Marije, ⏎ Sveti Josipe, mužu po srcu Božjem, ⏎ Sveti Josipe neizrecivim milostima obilno obdareni, ⏎ Sveti Josipe, djevičanski zaručniče djevičanske Marije, ⏎ Sveti Josipe, koji si prvi u ženiđbenom staležu đjevičanstvo uščuvao, ⏎ Sveti Josipe, čuvaru djevičanstva Marijina. ⏎ Sveti Josipe, koji si stekao milost, da se prvi uz Mariju djetetu Isusu pokloniš, ⏎ Sveti Josipe, ocem Kristovim nazvani, ⏎ Sveti Josipe, ljubazni čuvaru Gospodinov, ⏎ Sveti Josipe, vjerni othranitelju Kristov, ⏎ Sveti Josipe, izbavitelju Spasitelja svijeta, ⏎ Sveti Josipe, štititelju našega Spasitelja, ⏎ Sveti Josipe, vogjo utjelovljene mudrosti, ⏎ Sveti Josipe, pomoćniče Božjih odluka, ⏎ Sveti Josipe, pohranitelju živoga kruha nebeskoga, ⏎ Sveti Josipe, zaštitniče svete crkve, ⏎ Sveti Josipe, skrbniče Onoga, koji skrbi za sve ljude, ⏎ Sveti Josipe, zaklonitelju Boga svoga. ⏎ Sveti Josipe, od Isusa i Marije osobito ljubljeni, ⏎ Sveti Josipe, od kralja i kraljice neba posluživani, ⏎ Sveti Josipe, pravedni mužu, ⏎ Sveti Josipe, u siromaštvu najstrpljiviji, ⏎ Sveti Josipe, u djevičanstvu najčistiji, ⏎ Sveti Josipe, u poniznosti najstalniji, ⏎ Sveti Josipe, u poslušnosti najrevniji, ⏎ Sveti Josipe, u promatranju nebeskih stvari najuzvišeniji, ⏎ Sveti Josipe, u svetoj ljubavi najgorljiviji, ⏎ Sveti Josipe, u naručju Krista i Marije preminuli, ⏎ Sveti Josipe, koji sada na nebu uz djevičansku Majku i njezina Božanskoga Sina kraljuješ, ⏎ Sveti Josipe, štititelju umirućih, ⏎ Sveti Josipe, ljubazni naš zagovorniče i zaštitniče, ⏎ Jaganjče Božji, koji uzimaš grijehe svijeta, oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji uzimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji uzimaš grijehe svijeta, pomiluj nas, Gospodine. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Gospodine, pomiluj. ⏎ Kriste, pomiluj. ⏎ Gospodine, pomiluj.\n\nMoli za nas, sv. Josipe i t. d."
+  ],
+  [
+   "^XI\\. Štovanje sv\\. Alojzija\\.$[\\s\\S]*?^šest nedjelja na čast sv\\. Alojzija\\.$",
+   "•• Štovanje sv. Alojzija. Šest nedjelja na čast sv. Alojzija"
+  ],
+  [
+   "^Litanije o sv\\. Alojziju\\.$[\\s\\S]*?^Amen\\.$",
+   "•• Litanije o sv. Alojziju\n\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Otče nebeski Bože, smiluj nam se! ⏎ Sine otkupitelju svijeta, Bože, ⏎ Duše sveti Bože, ⏎ Sveto Trojstvo jedan Bože, ⏎ Sveta Marijo, moli za nas! ⏎ Sveta Bogorodice, ⏎ Sveta djevo djevica, ⏎ Sveti Alojziju, ⏎ Ti angjeoski mladiću, ⏎ Ti prečisti gojeniče Marijin. ⏎ Ti preziratelju svjetskih taština, ⏎ Ti ljiljane nevinosti, ⏎ Ti primjeru skrušena srca, ⏎ Ti nedužni pokorniče, ⏎ Ti nekrvni mučeniče Božje ljubavi, ⏎ Ti miljeniče Raspetoga, ⏎ Ti gorljivi štovatelju presv. sakramenta, ⏎ Ti nježni štovatelju božanskog Srca Isusova, ⏎ Ti vjerni štovatelju djevičanske majke, ⏎ Ti žrtvo ljubavi bližnjega, ⏎ Ti Angjele u obliku čovjeka, ⏎ Ti zaštitniče nedužnosti, ⏎ Ti ljubimče čistih i djevičanskih duša, ⏎ Ti diko družbe Isusove, ⏎ Ti zaštitniče kršćanske mladeži, ⏎ Ti sigurni vodjo u izboru staleža, ⏎ Ti utočište skrušenih grješnika, ⏎ Ti mogući zagovorniče svih, koji te zazivlju, ⏎ Po tvom svetom i nedužnom životu, pomozi nam sv. Alojzija! ⏎ Po tvom postu i molitvi, ⏎ Po tvojoj nebeskoj slavi, ⏎ Po zagovoru i zaslugama Tvojim, ⏎ U našoj slaboći, ⏎ U pogibeljima za nedužnost, ⏎ Za vrijeme napasti, ⏎ U bolesti i suprotivštinama, ⏎ U posljednjoj borbi, ⏎ Jaganjče Božji i t. d., oprosti nam Gospodine! ⏎ Jaganjče Božji i t. d., usliši nas Gospodine! ⏎ Jaganjče Božji i t. d., smiluj nam se Gospodine! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se!\n\nV. Moli za nas, sv. Alojziju!\n\nR. Da postanemo vrijedni Kristovih obećanja.\n\nPomolimo se! Nebeskih darova djelitelju, Bože, koji si u angjeoskom mladiću, Alojziju, divnu nevinost života združio s jednakom pokorom; daj nam po njegovim zaslugama i molitvama, da da njega pokornika slijedimo, koji ne pogjosmo za njim nevinim. Po Kristu Gospodinu našem. Amen."
+  ],
+  [
+   "^ZDođ\\.a/tsufe\\.$[\\s\\S]*?^Amen\\.$",
+   "•• Dodatak. Latinski i hrvatski Oče naš, Zdr. Mar. i Vjerovanje\nPater noster, qui es in coelis: sanctificetur nomen tuum: adveniat regnum tuum: fiat voluntas tua, sicut in coelo et in terra.\n\nPanem nostrum quotidianum da nobis hodie: et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris: et ne nos inducas in tentationem: sed libera nos a malo. Amen.\n\nAve, Maria, gratia plena: Dominus tecum: benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus.\n\nSancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.\n\nCredo in Deum, Patrem omnipotentem, Creatorem coeli et terrae.\n\nEt in Iesum Christum, Filium eius unicum, Dominum nostrum: qui conceptus est de Spiritu Sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus et sepultus: descendit ad inferos: tertia die resurrexit a mortuis: ascendit ad coelos, sedet ad dexteram Dei Patris omnipotentis: inde venturus est iudicare vivos et mortuos.\n\nCredo in Spiritum Sanctum: sanctam Ecclesiam catholicam; Sanctorum communionem: remissionem peccatorum: carnis resurrectionem: vitam aeternam. Amen.\n\nGloria Patri, et Filio, et Spiritui Sancto.\n\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.\n\nOče naš, koji si na nebesih: sveti se ime tvoje; dogji kraljevstvo tvoje; budi volja tvoja, kako na nebu, tako i na zemlji.\n\nKruh naš svagdanji daj nam danas; i otpusti nam duge naše, kako i mi otpušćamo dužnikom našim; i ne uvedi nas u napast; nego oslobodi nas od zla. Amen.\n\nZdravo, Marijo, milosti puna, Gospodin s tobom; blagoslovljena ti megju ženami, i blagoslovljen plod utrobe tvoje, Isus.\n\nSveta Marijo, majko Božja, moli za nas grješnike, sada i na čas smrti naše. Amen.\n\nVjerujem u Boga, Oca svemogućega. Stvoritelja neba i zemlje. I u Isusa Krista, Sina njegova jedinoga, Gospodina našega; koji je začet po Duhu Svetom, rogjen od Marije Djevice, mučen pod Poncijem Pilatom, raspet, umro i pokopan; sašao nad pakao, treći dan uskrsnuo od mrtvih; uzašao na nebesa, sjedi ob desnu Boga Oca svemogućega; odonud će doći sudit žive i mrtve.\n\nVjerujem u Duha Svetoga, svetu Crkvu katoličku, općinstvo Svetih, oprošćenje grijeha, uskrsnuće tijela, život vječni. Amen.\n\nSlava Ocu, i Sinu, i Duhu Svetomu.\n\nKako bijaše u početku, i sada, i vazda, i u vijeke vijekova. Amen."
+  ],
+  [
+   "^B\\.\\n\\nPJESME\\.$[\\s\\S]*?^sa štitnik j osnutak I upravitelj$",
+   "•• Pjesme\n\n••• I\n\n1. Marijo, o mili glas ⏎ Slatko ime za sve nas — Marijo ⏎ Ime tvoje kad čujem ⏎ U srcu se radujem — Marijo ⏎ O Marijo! tebe vazda ⏎ Želim smjerno hvaliti ⏎ I pred svakim slaviti — Marijo!\n\n2. Od sunca si svjetlija ⏎ A od zv’jezda sjajnija — Marijo ⏎ Ponizno te hvalimo ⏎ Od sveg srca slavimo — Marijo ⏎ O Marijo! jer po tebi ⏎ Milost nama daje se ⏎ Od tvog Sinka šalje se — Marijo!\n\n3. Koji tebe poštuje ⏎ Koj’ se tebi raduje — Marijo ⏎ Čuvaj od zla onoga ⏎ I od grijeha svakoga — Marijo ⏎ O Marijo! moli Sinka ⏎ Da nam gr’jehe oprosti ⏎ Duše naše očisti — Marijo!\n\n4. O nebeska ružice ⏎ Angjeoska kraljice! — Marijo ⏎ Utočište grješnika ⏎ Pomoći nevoljnika! — Marijo ⏎ O Marijo! rajska vrata ⏎ Moli Sinka za sve nas ⏎ Sada i na smrtni čas! — Marijo!\n\n••• II\n\n1. Danak svaki Božjoj Majci ⏎ Dajmo hvalu, dajmo čast ⏎ Ufajmo se u nju moćnu ⏎ Svojom će nas molbom spast ⏎ Svete njene sve vrline ⏎ Koje su joj rajski kras ⏎ Neka k Bogu u visine ⏎ Kao uzor vode nas!\n\n2. U životu kad nas stigne ⏎ Napast, bijeda, tuga, jad ⏎ S pouzdanjem, živom vjerom ⏎ Brzo k Majci Božjoj tad ⏎ Jer je slatka majka nama ⏎ Pomoći će rado nas ⏎ Jer je Otcu kćerka mila ⏎ Čut će njene molbe glas.\n\n3. Kraljica je, djevica je ⏎ Majka Božja, uzor svet ⏎ Svih vrlina i milina ⏎ Što ih čitav nema sv’jet ⏎ Žarku ljubav k ljudskom rodu ⏎ U svom srcu nosi v’jek ⏎ Okrilje je svakom stvoru ⏎ Pomoć, zdravlje, štit i l’jek.\n\n4. Majko draga, majko blaga ⏎ Padamo pred prijesto tvoj ⏎ Čuvaj od svih grješnih ljaga ⏎ Skrušen, bijedan narod svoj ⏎ Teški njega jadi tište ⏎ Majko, budi njemu spas ⏎ Budi njemu utočište ⏎ Sada i u smrtni čas!\n\n••• III\n\n1. Majko, Djevo, ti jedina ⏎ Prava Majka Božjeg Sina ⏎ Ti jedina djevice ⏎ Bez istočne krivice ⏎ Tebe moli sv’jet taj c’jeli ⏎ Blagoslov nam svoj ud’jeli ⏎ O Marijo dan i noć ⏎ Budi nama u pomoć!\n\n2. Majko Božja, koja zvati ⏎ Dostojiš se naša mati ⏎ Za nas brigu nositi ⏎ Sina za nas prositi.\n\nTebe moli i t. d.\n\n3. Pogledaj nas sa visine ⏎ Tužne kćeri, tužne sine ⏎ Vidiš i znaš najbolje ⏎ Naše, majko, nevolje.\n\nTebe moli i t. d.\n\n4. Majko, nam se ne ogluši ⏎ Pomoć t’jelu daj i duši ⏎ Tko će za nas moliti ⏎ Ako nas odbaciš ti ?\n\nTebe moli i t. d.\n\n5. Srdžbu Sinka svog odvrni ⏎ Milosrdno zaogrni ⏎ Sve nas jadne sirote ⏎ Plaštem svoje dobrote.\n\nTebe moli i t. d.\n\n6. Ah, za Sinka svoga ime ⏎ Nas pomiri, Majko, s njime ⏎ Da po zagovoru tvom ⏎ On oprosti puku svom.\n\nTebe moli i t. d.\n\n••• IV\n\n1. O najsvetija, o najmilija, ⏎ Slatka Djevo Marijo ⏎ Majko ljubljena, neoskvrnjena ⏎ Moli, moli ti za nas!\n\n2. Tvoje krjeposti, tvoje milosti ⏎ Slast su naša, Marijo ⏎ Štogod trebamo, tobom primamo ⏎ Moli, moli ti za nas!\n\n3. U svih potrebah i svih nezgodah ⏎ Tješi nas, o Marijo ⏎ Svih nas oprosti teških žalosti ⏎ Moli, moli ti za nas!\n\n4. Čista Djevice, možna kraljice ⏎ Miluj nas, o Marijo ⏎ Tužne kr’jepi nas, bolne l’ječi nas ⏎ Moli, moli ti za nas!\n\n••• V\n\n1. Spomeni se, Djevo mila, ⏎ Da još nije eno sv’jet ⏎ Da si koga zabacila ⏎ Koj ti pošlo uzdah svet ⏎ Jest, o majko, svuda glas ⏎ Dižu tvoja djeca mila ⏎ Da si koga zabacila ⏎ Nikad nije čuo sv’jet ⏎ Nije čuo kroz sav v’jek.\n\n2. Tko se tebi utekao ⏎ I tvoj, majko, slušo glas ⏎ Taj će klicat: Ni pakao ⏎ Nije mogo svladat nas!\n\nJest, o majko, i t. d.\n\n3. Kad si, majko, vjernom sinu ⏎ Uskratila pogled svoj ⏎ Zar mu suza ne uminu ⏎ Kad oćuti pogled tvoj ?\n\nJest, o majko i t. d.\n\n4. Majko, Djevo svih djevica ⏎ Ti si moja nada sva ⏎ O kraljice svih kraljica ⏎ Nek me štiti ruka tva!\n\nJest, o majko i t. d.\n\n5. Pogled baci na grješnika ⏎ Koj pred tobom klečim tuj ⏎ Zagrli me nevoljnika ⏎ O Marijo, ti me čuj!\n\nJest, o majko i t. d.\n\n6. O Marijo, pruži ruke ⏎ Mojoj molbi, glasu mom ⏎ Majko Božja, čuj mi muke ⏎ Pa ih nosi Sinu svom!\n\nJest, o majko i t. d.\n\n7. Ah, usliši moje r’ječi ⏎ I vodi me k Sinu ⏎ Otvori mi vrata sreći ⏎ Otvori mi rajski dom !\n\nJest, o majko i t. d.\n\n••• VI\n\n1. O pruži mile ruke ⏎ Kad žica tone brod ⏎ Kroz slape teške muke ⏎ Olakšaj brodu hod ⏎ Što zv’jezda je mornaru ⏎ Tvoj budi kip kršćanu ⏎ Marijo, Marijo, o Marijo čuj !\n\n2. Ti mila golubice ⏎ Daj sreću zemlji svud ⏎ Daj njive i gorice ⏎ Da plodom plate trud ⏎ A ne daj da tko strada ⏎ Od uboštva i glada ⏎ Marijo, Marijo, o Marijo, čuj!\n\n3. Kad cvili i jauče ⏎ A ne zna pomoć nać ⏎ Sirote kad se muče ⏎ I gorki plaču plač ⏎ Kad bolan nema l’jeka ⏎ Bez nade još čovjeka ⏎ Marijo, Marijo, o Marijo čuj!\n\n4. Od Boga milost prosi ⏎ Da nam mir dade svoj ⏎ Koj ljubav, slogu nosi ⏎ A tare svagju, boj ⏎ Pred tobom, majko blaga ⏎ Nek smo svi braća draga ⏎ Marijo, Marijo, o Marijo čuj!\n\n••• VII\n\n1. Marijo, svibnja kraljice ⏎ Ti Majko rajskog slavlja ⏎ Pred sliku tvoju ružice ⏎ Na pozdrav svibanj stavlja.\n\n2. O daj ga daj blagoslovi ⏎ I sve nas, Majko, s njime ⏎ Te srca naša prizovi ⏎ Da tvoje slave ime.\n\n3. Mi tebi sve izručamo ⏎ Svu zelen, cv’jeće tude ⏎ Učini, što se ufamo ⏎ Da tebi ures bude.\n\n4. O Majko Božje milosti ⏎ V’jek pomoć nama budi ⏎ Da v’jenac sviju krjeposti ⏎ Nam svima resi grudi.\n\n5. Napose štiti cvjeta tri ⏎ Jer svak je divan, ubav ⏎ U burah brani, Majko, svih ⏎ Ti vjeru, nadu, ljubav.\n\n6. A srca hladna, ledena ⏎ Uspali svetim žarom ⏎ Ti daj ih, Majko ljubljena ⏎ Nadari krasnim darom.\n\n7. Da pjesma nam se izvine ⏎ Ko uzdah k nebu gore ⏎ Iz ove suzne doline ⏎ U rajske k tebi dvore.\n\n8. Da pozdrav bude sviju nas ⏎ Kod pr’jestolja nam tvoga ⏎ Da bude molbe smjeran glas ⏎ — Oj, moli za nas Boga!\n\n••• VIII\n\n1. Marijina smo djeca mi, ⏎ O čujte nas, o čujte svi ⏎ Nek p’jev taj javlja zore trak ⏎ Nek glasi još u noćni mrak ⏎ Nek ore skladno živi svi ⏎ Da Marije smo djeca mi!\n\n2. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ Naudit ne će dušman klet ⏎ Gdje cvate v’jek Marijin cv’jet ⏎ Nek mirno, slatko duša sni ⏎ Dok Marije smo djeca mi!\n\n3. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ No imenom ne budimo tek ⏎ Nek nije pustog slova r’jek ⏎ Već djelima pokažmo svi ⏎ Da Marije smo djeca mi!\n\n4. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ Da, duša naša drag je kam ⏎ A srce Duha Svetog hram ⏎ I odsjev rajske ljubavi ⏎ Jer Marije smo djeca mi.\n\n5. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ Kad na grud Ona vine nas ⏎ Uzbjesni pakla kleti jaz ⏎ Uzdršću tmine dusi zli ⏎ Jer Marije smo djeca mi!\n\n6. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ Oj vjerimo se, život vas ⏎ Bit djeca njena, raja kras ⏎ O čuj nas, Oče nebeski ⏎ Čuj Marije smo djeca mi!\n\n7. Marijina smo djeca mi ⏎ O čujte nas, o čujte svi ⏎ Ah, bdij nad nama, čuvaj nas ⏎ 0 Majko naša, bud naš spas ⏎ Da pjevamo v’jek s Angjeli ⏎ Oj Marije smo djeca mi!\n\n••• IX\n\n1. Tebe Boga hvalimo ⏎ Vjerno ispov’jedajuć ⏎ Vječnog Oca slavimo ⏎ Složnim glasom pjevajuć ⏎ Na nebu te Angjeli ⏎ V’jek štuju s Arkangjeli.\n\n2. Kerubini svi složno ⏎ Duboko se klanjaju ⏎ Serafini pobožno ⏎ Jednim glasom pjevaju ⏎ Svet, svet, svet je Gospod Bog ⏎ Kralj preslavni puka svog.\n\n3. Sv’jet i nebo je puno ⏎ Veličanstva tvojega ⏎ Apostoli potpuno ⏎ Hvale Boga svojega ⏎ I prorokâ sjajni broj ⏎ Slavi klanja se tvojoj.\n\n4. Mučenici hvale te ⏎ S Crkvom Boga pravoga ⏎ Neprestano slave te ⏎ Oca svoga dobroga ⏎ Sina, Duha Svetoga ⏎ Trojstvo, Boga jednoga.\n\n•• Hrvatske do sad Marijine kongregacije\n\nMjesto, naslov, zaštitnik, osnutak, upravitelj.\n\n1. Djakovo, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 18./IV. 1865., Dr. Jakob Pliverić\n\n2. Osijek, Bezgrješno Začeće Bl. Dj. M., Sv. Josip, 25./III. 1895., Josip Horvat\n\n3. Sarajevo, Prečisto Srce Marijino, Sv. Alojzij, 7/XI. 1895., Maksimilijan Limbourg D. I.\n\n4. Sarajevo, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 25/XII. 1896., Franjo Hammerl D. I.\n\n5. Sarajevo, Navješćenje Bl. Dj. M., Bl. Ivan Lasalle, 27./II. 1897., Josip Celinšćak D. I.\n\n6. Sarajevo, Očišćenje Bl. Dj. M., Sv. Ivan Berchmans, 8/XII. 1897., Josip Herzog D. I.\n\n7. Sarajevo, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 14./XII. 1884., Stjepan Hadrović\n\n8. Sarajevo, Navješćenje Bl. Dj. M., Sv. Stanislav, 23./X. 1897., Stjepan Hadrović\n\n9. Sarajevo, Kraljica sv. Krunice, Sv. Alojzij, 23./X. 1897., Stjepan Hadrović\n\n10. Sarajevo, Bezgrješno Začeće Bl. Dj M., Sv. Alojzij, 23./X. 1897., Stjepan Hadrović\n\n11. Sarajevo, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 8./XII. 1898., Dr. Ivan Šarić\n\n12. Sarajevo, Očišćenje Bl. Dj. M., Sv. Elizabeta, 8./XII 1898., Antun Haitzmann D. I.\n\n13. Sinj, Bezgrješno Začeće Bl. Dj. M., Sv. Antun Paduanski, 23./II. 1897., O. Petar Bačić\n\n14. Travnik, Bezgrješno Začeće Bl. Dj. M., Sv. Stanislav, 25./II 1889., Matija Kulunčić D. I.\n\n15. Travnik, Kraljica Angjelâ, Sv. Alojzij i sv. Ivan Berchmans, 28/XI. 1896., Antun Puntigam D. I.\n\n16. Tuzla, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 17./XI. 1896., Fra Rafo Babić\n\n17. Zagreb, Navješćenje Bl. Dj. M., Sv. Stanislav, 25./III. 1898., Dr. Josip Pazman\n\n18. Zemun, Bezgrješno Začeće Bl. Dj. M., Sv. Alojzij, 8/XII. 1898., Franjo Posavac\n\n£never"
+  ],
+  [
+   "^\\(ŠPosveta \\$1\\. \\&/\\. Marili\\.\\n+\\(Običajna u kongregaciji\\.\\)(?=\\n+Presveta Djevice i Majko Božja Marijo!)",
+   "\n•• Posveta Bl. Dj. Mariji\n\n(Običajna u kongregaciji.)\n"
+  ],
+  [
+   "^Tisak „Bosanske Pošte\\* u Sarajevu\\.\\n+Napomena\\.",
+   "\n•• Napomena\n"
   ],
   [
    "^I\\. Osnutak i razvitak\\.(?=\\n+God\\. 1563\\. živio je u Rimu mlad redovnik)",
-   "\n§1 Pouka o kongregaciji. I. Osnutak i razvitak\n"
+   "\n•• Pouka o kongregaciji. I. Osnutak i razvitak\n"
   ],
   [
    "^III\\. Svrha\\.(?=\\n+Svakoj se stvari može označiti dvostruka)",
-   "\n§1 Pouka o kongregaciji. III. Svrha\n"
+   "\n•• Pouka o kongregaciji. III. Svrha\n"
   ],
   [
    "^IV\\. Štovanje Majke Božje\\.(?=\\n+Ići za kršćanskom savršenošđu i za apostolskom)",
-   "\n§1 Pouka o kongregaciji. IV. Štovanje Majke Božje\n"
+   "\n•• Pouka o kongregaciji. IV. Štovanje Majke Božje\n"
   ],
   [
    "^V\\. Sredstva\\.(?=\\n+Kad je tako uzvišena svrha kongregaciji)",
-   "\n§1 Pouka o kongregaciji. V. Sredstva\n"
+   "\n•• Pouka o kongregaciji. V. Sredstva\n"
   ],
   [
    "^VI\\. Plodovi\\.(?=\\n+Cujmo o tome jednoga od najvjerodostojnijih)",
-   "\n§1 Pouka o kongregaciji. VI. Plodovi\n"
+   "\n•• Pouka o kongregaciji. VI. Plodovi\n"
   ],
   [
    "^VIII\\. Dužnosti\\.(?=\\n+Svako društvo, kako podaj e razne pogodnosti)",
-   "\n§1 Pouka o kongregaciji. VIII. Dužnosti\n"
+   "\n•• Pouka o kongregaciji. VIII. Dužnosti\n"
   ],
   [
    "^II\\. U r e d b a\\.(?=\\n+Sto je kongregacija \\? Je li ona možda jedna)",
-   "\n§1 Pouka o kongregaciji. II. Uredba\n"
+   "\n•• Pouka o kongregaciji. II. Uredba\n"
   ],
   [
    "^VII\\. Oprosti i povlastice\\.(?=\\n+U plodove Zbora Marijina moramo ubrojiti)",
-   "\n§X\n"
+   "\n•• Pouka o kongregaciji. VII. Oprosti i povlastice\n"
   ],
   [
    "^IX\\. Uveden je kongregacije\\.(?=\\n+Za veleč\\. gg\\. svećenike, koji su radi uvesti)",
-   "\n§X\n"
+   "\n•• Pouka o kongregaciji. IX. Uvedenje kongregacije\n"
   ],
   [
    "^U čistoći duše i tijela\\.(?=\\n+BI\\. Dj\\. Marija, majka i kraljica zbornikova,)",
-   "\n§2 U čistoći duše i tijela\n"
+   "\n••• U čistoći duše i tijela\n"
   ],
   [
    "^U bogoljubnosti\\.(?=\\n+Prava bogoljubnost ne sastoji se u tome, da)",
-   "\n§2 U bogoljubnosti\n"
+   "\n••• U bogoljubnosti\n"
   ],
   [
    "^I\\. Jutarnje molitve\\.(?=\\n+U ime Oca f i Sina f i Duha Svetoga f)",
-   "\n§1 Jutarnje molitve\n"
+   "\n•• Jutarnje molitve\n"
   ],
   [
    "^Molitva za umiruće\\.(?=\\n+0 preblagi Isuse, ljubitelju duša, molim te za)",
-   "\n§2 Molitva za umiruće\n"
+   "\n••• Molitva za umiruće\n"
   ],
   [
    "^II\\. Večernja molitva\\.(?=\\n+Prostirem se pred tobom i klanjam se tebi,)",
-   "\n§1 Večernja molitva\n"
+   "\n•• Večernja molitva\n"
   ],
   [
    "^III\\. Misne molitve\\.\\n+Pripravna molitva\\.(?=\\n+Pred tobom padam u duhu poniznosti i u)",
-   "\n§1 Misne molitve\n\n§2 Pripravna molitva\n"
+   "\n•• Misne molitve\n\n••• Pripravna molitva\n"
   ],
   [
    "^\\(Ili moli ovu kraću prikaznu molitvu\\)\\.(?=\\n+Vječni Oče, dopusti, da ti presveto Srce Isusa)",
-   "\n§2 Kraća prikazna molitva\n"
+   "\n••• Kraća prikazna molitva\n"
   ],
   [
    "^Pristupna molitva\\.(?=\\n+U poniznosti padam pred tobom, o Gospodine,,)",
-   "\n§2 Pristupna molitva\n"
+   "\n••• Pristupna molitva\n"
   ],
   [
    "^Slava\\.(?=\\n+Slava Bogu na visini, a mir ljudima na zemlji)",
-   "\n§2 Slava\n"
+   "\n••• Slava\n"
   ],
   [
    "^Molitva\\.(?=\\n+Čuvaj nas i brani, Gospodine, na molbu bla\\-)",
-   "\n§2 Molitva\n"
+   "\n••• Molitva\n"
   ],
   [
    "^Vjerovanje\\.(?=\\n+Vjerujem u Boga, Oca svemogućega, stvoritelja)",
-   "\n§2 Vjerovanje\n"
+   "\n••• Vjerovanje\n"
   ],
   [
    "^Predslavlje\\.(?=\\n+U istinu je vrijedno i pravo, a naša dužnost)",
-   "\n§2 Predslavlje\n"
+   "\n••• Predslavlje\n"
   ],
   [
    "^Skrovna misa\\.(?=\\n+Molimo te dakle ponizno, preblagi Oče, po)",
-   "\n§2 Skrovna misa\n"
+   "\n••• Skrovna misa\n"
   ],
   [
    "^Poslije pretvorbe\\.(?=\\n+Po opomeni ljubeznoga Sina tvoga, Otkupi\\-)",
-   "\n§2 Poslije pretvorbe\n"
+   "\n••• Poslije pretvorbe\n"
   ],
   [
    "^Pričest\\.(?=\\n+Jaganjče Božji, koji odnimaš grijehe svijeta:)",
-   "\n§2 Pričest\n"
+   "\n••• Pričest\n"
   ],
   [
    "^Posljednji blagoslov\\.(?=\\n+Primi, o presveto 'Trojstvo, milostivo žrtvu)",
-   "\n§2 Posljednji blagoslov\n"
+   "\n••• Posljednji blagoslov\n"
   ],
   [
    "^Posljednje evangjelje\\.(?=\\n+Isuse, vječna Riječi Očeva, ti si postao čovjek)",
-   "\n§2 Posljednje evangjelje\n"
+   "\n••• Posljednje evangjelje\n"
   ],
   [
    "^Poslij e svete mise\\.(?=\\n+Predobri Bože! Hvala ti, što si mi dao milost,)",
-   "\n§2 Poslije svete mise\n"
+   "\n••• Poslije svete mise\n"
   ],
   [
    "^IV\\. Pohod presvetoga oltarskog sakramenta\\.\\n+\\(Od sv\\. Alfonza Liguorija\\)(?=\\n+Gospodine moj Isuse Kriste, koji od ljubavi)",
-   "\n§1 Pohod presvetoga oltarskog sakramenta (od sv. Alfonza Liguorija)\n"
+   "\n•• Pohod presvetoga oltarskog sakramenta (od sv. Alfonza Liguorija)\n"
   ],
   [
    "^Duhovna sv\\. pričest\\.(?=\\n+Isuse moj! Ja vjerujem, da si prisutan u)",
-   "\n§2 Duhovna sv. pričest\n"
+   "\n••• Duhovna sv. pričest\n"
   ],
   [
    "^Preporuka BI\\. Djevici Mariji\\.\\n+\\(Od sv\\. Alfonza Liguorija\\.\\)(?=\\n+Blažena Djevice, bez grijeha začeta, i majko)",
-   "\n§2 Preporuka Bl. Djevici Mariji (od sv. Alfonza Liguorija)\n"
+   "\n••• Preporuka Bl. Djevici Mariji (od sv. Alfonza Liguorija)\n"
   ],
   [
    "^V\\. Pobožnost k Presv\\. Srcu Isusovu\\.\\n+Litanije o Presv\\. Srcu Isusovu\\.(?=\\n+Gospodine, smiluj se!)",
-   "\n§X\n"
+   "\n•• Pobožnost k Presv. Srcu Isusovu. Litanije o Presv. Srcu Isusovu\n"
   ],
   [
    "^Posveta Presv\\. Srcu Isusovu\\.(?=\\n+Preslatki Isuse, izvore ljubavi, Oče smilovanja,)",
-   "\n§1 Posveta Presv. Srcu Isusovu\n"
+   "\n•• Posveta Presv. Srcu Isusovu\n"
   ],
   [
    "^Otprošnja k Presvetomu Srcu Isusa Krista\\.\\n+Ova se otprošnja može moliti svaki prvi petak \\(ili\\n+svaku prvu nedjelju\\) pred presvetim sakramentom\\.(?=\\n+Predragi Isuse, vrijedan svakoga klanjanja,)",
-   "\n§1 Otprošnja k Presvetomu Srcu Isusa Krista\n"
+   "\n•• Otprošnja k Presvetomu Srcu Isusa Krista\n\nOva se otprošnja može moliti svaki prvi petak (ili svaku prvu nedjelju) pred presvetim sakramentom.\n"
   ],
   [
    "^VI\\. Ispovjedne molitve\\.\\n+Prije ispovijedi\\.(?=\\n+Predragi moj Bože i Oče, kolike si mi već)",
-   "\n§1 Ispovjedne molitve\n\n§2 Prije ispovijedi\n"
+   "\n•• Ispovjedne molitve\n\n••• Prije ispovijedi\n"
   ],
   [
    "^P o s lij e ispovijedi\\.(?=\\n+Hvala ti, predobri Bože, iz svega srca, što si)",
-   "\n§2 Poslije ispovijedi\n"
+   "\n••• Poslije ispovijedi\n"
   ],
   [
    "^VII\\. Pričesne molitve\\.\\n+Djelo čugjenja\\.(?=\\n+0 čudesa ljubavi tvoje, premilostivi Gospodine)",
-   "\n§1 Pričesne molitve\n\n§2 Djelo čugjenja\n"
+   "\n•• Pričesne molitve\n\n••• Djelo čugjenja\n"
   ],
   [
    "^Djelo poniženja\\.(?=\\n+Veliki, svemogući i strahoviti Bože, veličanstvo)",
-   "\n§2 Djelo poniženja\n"
+   "\n••• Djelo poniženja\n"
   ],
   [
    "^Djelo vjere\\.(?=\\n+0 tko će mi dati, preslatki Isuse, da pod)",
-   "\n§2 Djelo vjere\n"
+   "\n••• Djelo vjere\n"
   ],
   [
    "^Djelo ufanja,(?=\\n+Preslatki Isuse, premogući i premilostivi po\\-)",
-   "\n§2 Djelo ufanja\n"
+   "\n••• Djelo ufanja\n"
   ],
   [
    "^Uz disanj e\\.(?=\\n+0 sveta gozbo, na kojoj se Krist prima, čini)",
-   "\n§2 Uzdisanje\n"
+   "\n••• Uzdisanje\n"
   ],
   [
    "^Djelo za li vale\\. \\((?=\\n+Gospodine, Gospodine naš, šta je čovjek, da)",
-   "\n§2 Djelo zahvale\n"
+   "\n••• Djelo zahvale\n"
   ],
   [
    "^Djelo prinošenja\\.(?=\\n+Gospodine moj, Bože svemogući, Oče sina)",
-   "\n§2 Djelo prinošenja\n"
+   "\n••• Djelo prinošenja\n"
   ],
   [
    "^Djelo prošnje\\.(?=\\n+Predobrostivi Gospodine Isukrste, stuđenče)",
-   "\n§2 Djelo prošnje\n"
+   "\n••• Djelo prošnje\n"
   ],
   [
    "^VIII\\. Molitva pobožna mladića\\.(?=\\n+Isuse, Spasitelju moj, koji ljubiš čiste duše,)",
-   "\n§1 Molitva pobožna mladića\n"
+   "\n•• Molitva pobožna mladića\n"
   ],
   [
    "^IX\\. Trodnevnica ili Devetnica\\.(?=\\n+Kanoti priprava većim svetkovinama, ili, da)",
-   "\n§X\n"
+   "\n•• Trodnevnica ili Devetnica\n"
   ],
   [
    "^Razmišljanja o krjepostima sv\\. Alojzija\\.\\n+Prva nedjelja\\.\\n+Čuvanje nevinosti\\.(?=\\n+Prvo\\. Tko će izaći na goru Go\\-)",
-   "\n§1 Razmišljanja o krjepostima sv. Alojzija\n\n§2 Prva nedjelja. Čuvanje nevinosti\n"
+   "\n•• Razmišljanja o krjepostima sv. Alojzija\n\n••• Prva nedjelja. Čuvanje nevinosti\n"
   ],
   [
    "^Druga nedjelja\\.\\n+Pobožnost spram presv\\. olt\\. sakramenta\\.(?=\\n+Prvo\\. Uspomenu na čudesa svoja)",
-   "\n§2 Druga nedjelja. Pobožnost spram presvetoga oltarskog sakramenta\n"
+   "\n••• Druga nedjelja. Pobožnost spram presvetoga oltarskog sakramenta\n"
   ],
   [
    "^Treća nedjelja\\.\\n+Štovanje blažene Djevice Marije\\.(?=\\n+Prvo\\. „Tko me nadje naći će život)",
-   "\n§2 Treća nedjelja. Štovanje blažene Djevice Marije\n"
+   "\n••• Treća nedjelja. Štovanje blažene Djevice Marije\n"
   ],
   [
    "^Četvrta nedjelja\\.\\n+Čednost\\.(?=\\n+Prvo\\. Čednost vaša bila poznata)",
-   "\n§2 Četvrta nedjelja. Čednost\n"
+   "\n••• Četvrta nedjelja. Čednost\n"
   ],
   [
    "^Peta nedjelja\\.\\n+Ljubav bližnjega\\.(?=\\n+Prvo\\. ,,To je moja zapovijed, da se)",
-   "\n§2 Peta nedjelja. Ljubav bližnjega\n"
+   "\n••• Peta nedjelja. Ljubav bližnjega\n"
   ],
   [
    "^Šesta nedjelja\\.\\n+Ljubav Boga\\.(?=\\n+Prvo\\. „Ljubi Gospodina Boga svoga)",
-   "\n§2 Šesta nedjelja. Ljubav Boga\n"
+   "\n••• Šesta nedjelja. Ljubav Boga\n"
   ],
   [
    "^Molitve na pojedine od ovih šest nedjelja\\.\\n+Ove molitve dovoljne su i bez posebnog\\n+razmišljanja, da uz ispovijed i pričest zađobijemo\\n+potpuni oprost\\.\\n+Prva nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, koji si u nevinosti)",
-   "\n§1 Molitve sv. Alojziju za šest nedjelja\n\n§2 Prva nedjelja\n"
+   "\n•• Molitve na pojedine od ovih šest nedjelja\n\nOve molitve dovoljne su i bez posebnog razmišljanja, da uz ispovijed i pričest zadobijemo potpuni oprost.\n\n••• Prva nedjelja\n"
   ],
   [
    "^Druga nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti uzore u skrušenom)",
-   "\n§2 Druga nedjelja\n"
+   "\n••• Druga nedjelja\n"
   ],
   [
    "^Treća nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti savršeni nasljedova\\-)",
-   "\n§2 Treća nedjelja\n"
+   "\n••• Treća nedjelja\n"
   ],
   [
    "^Četvrta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti ljubavlju spram)",
-   "\n§2 Četvrta nedjelja\n"
+   "\n••• Četvrta nedjelja\n"
   ],
   [
    "^Peta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, premili moj zaštitniče,)",
-   "\n§2 Peta nedjelja\n"
+   "\n••• Peta nedjelja\n"
   ],
   [
    "^Šesta nedjelja\\.(?=\\n+Preslavni sv\\. Alojziju, ti odabrani prijatelju)",
-   "\n§2 Šesta nedjelja\n"
+   "\n••• Šesta nedjelja\n"
   ],
   [
    "^Molitvica sv\\. Alojziju za sv\\. čistoću\\.(?=\\n+Sveti, angjeoskom čistoćom urešeni Alojziju!)",
-   "\n§1 Molitvica sv. Alojziju za sv. čistoću\n"
+   "\n•• Molitvica sv. Alojziju za sv. čistoću\n"
   ],
   [
    "^Molitva sv\\. Alojziju\\n+za sreoan izbor staleža\\.(?=\\n+Angjeoski mladiću, nevini sv\\. Alojziju! Ti si)",
-   "\n§1 Molitva sv. Alojziju za sretan izbor staleža\n"
+   "\n•• Molitva sv. Alojziju za sretan izbor staleža\n"
   ],
   [
    "^Litanije o sv\\. Alojziju\\.(?=\\n+Gospodine, smiluj se!)",
-   "\n§X\n"
+   "\n•• Litanije o sv. Alojziju\n"
   ],
   [
    "^Djelo želje onoga, koji pristupa k\\n+nebeskomu stolu\\.(?=\\n+0 moj Isuse, moj preslatki Isuse, ljudskih)",
-   "\n§2 Djelo želje onoga, koji pristupa k nebeskomu stolu\n"
+   "\n••• Djelo želje onoga, koji pristupa k nebeskomu stolu\n"
   ]
  ],
  "sub": [
@@ -337,14 +576,6 @@
   [
    "(?<![\\w.,])0 (?=[a-zčćžšđA-ZČĆŽŠĐ])",
    "O "
-  ],
-  [
-   "^\\(?(Svaki put )?(Oprost|\\d+ dana opro)[^)]*\\)?\\.?$",
-   ""
-  ],
-  [
-   "^Šest puta .*$",
-   ""
   ],
   [
    "(?<=\\w)[*■•]+(?=\\W|$)",
@@ -851,140 +1082,503 @@
   [
    "(?<=\\w!) “",
    "“"
+  ],
+  [
+   "\\[btijno\\]",
+   "bujno"
+  ],
+  [
+   "„vladalaekih kuća",
+   "„vladalačkih kuća"
+  ],
+  [
+   "„privilegovanomk",
+   "„privilegovanom.“"
+  ],
+  [
+   "marljivo poliagjaju",
+   "marljivo pohagjaju"
+  ],
+  [
+   "maticikougregacij i pripoj i:",
+   "matici-kongregaciji pripoji:"
+  ],
+  [
+   "ili s\\&m",
+   "ili sâm"
+  ],
+  [
+   "prefekt 44",
+   "prefekt“"
+  ],
+  [
+   "rektora 44",
+   "rektora“"
+  ],
+  [
+   "švedski ' 4",
+   "švedski“"
+  ],
+  [
+   "vježba 11 \\)",
+   "vježba“)"
+  ],
+  [
+   "čisto\\. 11 Ps\\. 23",
+   "čisto.“ Ps. 23"
+  ],
+  [
+   "Qn sam",
+   "On sam"
+  ],
+  [
+   "izboi'ni",
+   "izborni"
+  ],
+  [
+   "kako se talune",
+   "kako se takme"
+  ],
+  [
+   "našljednoga",
+   "nasljednoga"
+  ],
+  [
+   "našljednih",
+   "nasljednih"
+  ],
+  [
+   "pnposlali",
+   "priposlali"
+  ],
+  [
+   "dosta\\-,",
+   "dosta;"
+  ],
+  [
+   "TiH\\.y; taio",
+   "Tilly; tamo"
+  ],
+  [
+   "Maksimihjana L",
+   "Maksimilijana I."
+  ],
+  [
+   "dostojansvenika",
+   "dostojanstvenika"
+  ],
+  [
+   "konkregaeije",
+   "kongregacije"
+  ],
+  [
+   "kongregamste",
+   "kongreganiste"
+  ],
+  [
+   "jer llago onima",
+   "jer blago onima"
+  ],
+  [
+   "stražeči",
+   "stražeći"
+  ],
+  [
+   "uzgajuik",
+   "uzgajanik"
+  ],
+  [
+   "u dodint",
+   "u dodir"
+  ],
+  [
+   "uzg'ojitelj",
+   "uzgojitelj"
+  ],
+  [
+   "bogolj ubnosti",
+   "bogoljubnosti"
+  ],
+  [
+   "kongegacija",
+   "kongregacija"
+  ],
+  [
+   "viijednost",
+   "vrijednost"
+  ],
+  [
+   "imentl",
+   "imenâ"
+  ],
+  [
+   "moi’alno",
+   "moralno"
+  ],
+  [
+   "pontitikalnu",
+   "pontifikalnu"
+  ],
+  [
+   "Corpus juriš",
+   "Corpus juris"
+  ],
+  [
+   "slnžavke",
+   "služavke"
+  ],
+  [
+   "fiongregatio",
+   "Congregatio"
+  ],
+  [
+   "poshih",
+   "poslih"
+  ],
+  [
+   "litteiae",
+   "litterae"
+  ],
+  [
+   "defunetorum",
+   "defunctorum"
+  ],
+  [
+   "jorivilegiatum 1 '",
+   "privilegiatum“."
+  ],
+  [
+   "Altareprivi\\.legiatum\\. a",
+   "Altare privilegiatum“"
+  ],
+  [
+   "kakobisemogla",
+   "kako bi se mogla"
+  ],
+  [
+   "posebnapravila\\?",
+   "posebna pravila“?"
+  ],
+  [
+   "rnedaljica",
+   "medaljica"
+  ],
+  [
+   "<O Na to",
+   "c) Na to"
+  ],
+  [
+   "„Agimits tibP",
+   "„Agimus tibi“"
+  ],
+  [
+   "podnku,",
+   "pouku,"
+  ],
+  [
+   "Špiritu \\*“",
+   "Spiritu“"
+  ],
+  [
+   "Creator Špiritu",
+   "Creator Spiritu"
+  ],
+  [
+   "versieulo",
+   "versiculo"
+  ],
+  [
+   "zboiori",
+   "zborovi"
+  ],
+  [
+   "kongregacijed\\)",
+   "kongregacije; d)"
+  ],
+  [
+   "kongre¬ gaciju",
+   "kongregaciju"
+  ],
+  [
+   "iziekli",
+   "izrekli"
+  ],
+  [
+   "škrabicn",
+   "škrabicu"
+  ],
+  [
+   "I eka imade",
+   "Neka imade"
+  ],
+  [
+   "svemo¬ gući",
+   "svemogući"
+  ],
+  [
+   "biul načinom",
+   "bilo načinom"
+  ],
+  [
+   "brid drugim",
+   "bilo drugim"
+  ],
+  [
+   "saeuvanje",
+   "sačuvanje"
+  ],
+  [
+   "da što Tiše",
+   "da što više"
+  ],
+  [
+   "poliadjanje",
+   "pohadjanje"
+  ],
+  [
+   "šestnecljeljnu",
+   "šestnedjeljnu"
+  ],
+  [
+   "p'jer taj",
+   "p'jev taj"
+  ],
+  [
+   "p’jer taj",
+   "p’jev taj"
+  ],
+  [
+   "hvalopjevom",
+   "hvalospjevom"
+  ],
+  [
+   "Ronstancija",
+   "Konstancija"
+  ],
+  [
+   "Pdzmdny",
+   "Pázmány"
+  ],
+  [
+   "lie može",
+   "ne može"
+  ],
+  [
+   "svojo m\\.",
+   "svojom."
+  ],
+  [
+   "Tada da postigne",
+   "rada da postigne"
+  ],
+  [
+   "Kas toj",
+   "Nastoj"
+  ],
+  [
+   " bi\\.",
+   "bl."
+  ],
+  [
+   "priče štiti\\.;",
+   "pričestiti;"
+  ],
+  [
+   "priče štiti",
+   "pričestiti"
+  ],
+  [
+   "De\\.i\\.",
+   "Dei"
+  ],
+  [
+   "deću\\. nedj",
+   "deću nedj"
+  ],
+  [
+   "a\\) ii tom",
+   "a) u tom"
+  ],
+  [
+   "Isusove n Zagrebu",
+   "Isusove u Zagrebu"
+  ],
+  [
+   "n njih",
+   "u njih"
+  ],
+  [
+   "n nijemoj",
+   "u nijemoj"
+  ],
+  [
+   "n zbornim",
+   "u zbornim"
+  ],
+  [
+   "n cvijet",
+   "u cvijet"
+  ],
+  [
+   "m nikada",
+   "mu nikada"
   ]
  ],
  "names": [
+  "Alleluia",
+  "Ave",
+  "Ora",
+  "admiranda",
+  "angelificata",
+  "atlanskog",
+  "bdijemo",
+  "bistvuje",
+  "brašnjenica",
+  "bullama",
+  "bullom",
+  "cariničkomu",
+  "clara",
+  "crvku",
+  "dioništvo",
+  "dispenze",
+  "dispositione",
+  "djetićka",
+  "docnije",
+  "doprinesoše",
+  "dotaknućem",
+  "drhtom",
+  "drhtu",
+  "eksekutivnu",
+  "filialkama",
+  "filialke",
+  "glavničare",
+  "glednuti",
+  "hotijući",
+  "hudobnoga",
+  "imađe",
+  "imađu",
+  "ingolstadtski",
+  "ispunjanju",
+  "istam",
+  "iščuditi",
+  "jezbinom",
+  "ključanom",
+  "kongreganist",
   "kongreganista",
   "kongreganiste",
   "kongreganisti",
-  "kongreganist",
-  "docnije",
-  "bullama",
-  "bullom",
-  "pokrštenika",
-  "užljube",
-  "bdijemo",
-  "vrutki",
-  "pietate",
-  "literisque",
-  "progressus",
-  "tiare",
-  "praeses",
-  "sačinja",
-  "eksekutivnu",
-  "svjetovanja",
-  "dioništvo",
-  "ovčas",
-  "privedenje",
-  "povedavši",
-  "nepredobitnim",
-  "pramati",
-  "željkuje",
-  "ustolidba",
-  "sugragjana",
-  "tajinstvenoj",
-  "tridentsko",
-  "prisizanje",
-  "mejdanu",
-  "bistvuje",
-  "predusreta",
-  "žaca",
-  "angelificata",
-  "samaritskoga",
-  "ključanom",
-  "uzajemni",
-  "pošav",
-  "žalnom",
-  "zlostavljenom",
-  "odnemarile",
-  "dispenze",
-  "ingolstadtski",
-  "penzionata",
-  "pitomac",
-  "najbogoljubnijim",
-  "djetićka",
-  "atlanskog",
-  "škapularsku",
-  "škapularska",
-  "paraguayskim",
-  "paraguayska",
-  "admiranda",
-  "magnitudine",
-  "glavničare",
-  "naučnjake",
-  "naučnjaci",
-  "naučnjaka",
-  "naučnjacima",
-  "naučnjaku",
-  "opificum",
-  "vrelce",
-  "filialke",
-  "filialkama",
   "kryptama",
-  "oposljedno",
-  "oposljeduje",
-  "oposljedovanja",
-  "neustrpljivim",
-  "glednuti",
-  "zbornikova",
-  "zbornikovu",
-  "mudroznancu",
-  "potmušica",
-  "sjetnik",
-  "ispunjanju",
-  "propušćanjem",
-  "proslavljivano",
-  "najtrnovitiji",
-  "najcrnija",
-  "snizujem",
-  "zasramljuje",
-  "otprošnju",
-  "razmišjao",
-  "obramba",
-  "iščuditi",
-  "ondještvu",
-  "snizujući",
-  "ništoće",
-  "drhtu",
-  "drhtom",
-  "očišćavanje",
-  "obodvojice",
-  "cariničkomu",
-  "hotijući",
-  "jezbinom",
-  "sažezi",
-  "užganjem",
-  "rascvijeljena",
-  "hudobnoga",
-  "crvku",
-  "obuimam",
-  "raščinja",
-  "dotaknućem",
-  "brašnjenica",
-  "svesrdnije",
-  "rveni",
-  "najlagljega",
   "lagljega",
-  "uzamance",
-  "praštajućom",
-  "razvagjao",
-  "zadušljive",
+  "literisque",
+  "magnitudine",
+  "mejdanu",
+  "mudroznancu",
+  "najbogoljubnijim",
+  "najcrnija",
+  "najlagljega",
+  "najtrnovitiji",
+  "naučnjaci",
+  "naučnjacima",
+  "naučnjaka",
+  "naučnjake",
+  "naučnjaku",
+  "nać",
   "neljubeznim",
+  "nemo",
+  "nepredobitnim",
+  "neustrpljivim",
+  "ništoće",
+  "nos",
+  "novae",
+  "obodvojice",
+  "obramba",
+  "obuimam",
+  "odnemarile",
+  "ondještvu",
+  "opificum",
+  "oposljedno",
+  "oposljedovanja",
+  "oposljeduje",
   "opsipavati",
-  "privadjaš",
+  "ora",
+  "oro",
+  "otprošnju",
+  "ova",
+  "ovčas",
+  "očišćavanje",
   "ožuj",
-  "uščuva",
-  "sveudiljno",
-  "dispositione",
-  "tartarosinica",
-  "staležnu",
-  "vježaba",
-  "tavnu",
+  "paraguayska",
+  "paraguayskim",
+  "penzionata",
+  "pietate",
+  "pitomac",
+  "pokrštenika",
+  "potmušica",
+  "potuerunt",
+  "povedavši",
+  "pošav",
+  "praeses",
+  "pramati",
+  "praštajućom",
+  "predusreta",
   "preljubežljiva",
   "primae",
   "primariae",
-  "doprinesoše",
-  "potuerunt"
+  "prisizanje",
+  "privadjaš",
+  "privedenje",
+  "progressus",
+  "propušćanjem",
+  "proslavljivano",
+  "p’jev",
+  "rascvijeljena",
+  "razmišjao",
+  "razvagjao",
+  "raščinja",
+  "rveni",
+  "samaritskoga",
+  "sačinja",
+  "sažezi",
+  "sjetnik",
+  "slušo",
+  "snizujem",
+  "snizujući",
+  "spes",
+  "staležnu",
+  "sugragjana",
+  "svesrdnije",
+  "sveudiljno",
+  "svjetovanja",
+  "tajinstvenoj",
+  "tartarosinica",
+  "tavnu",
+  "tiare",
+  "tridentsko",
+  "ustolidba",
+  "uzajemni",
+  "uzamance",
+  "uščuva",
+  "užganjem",
+  "užljube",
+  "većina",
+  "vježaba",
+  "vobis",
+  "voca",
+  "vos",
+  "vrelce",
+  "vrutki",
+  "zadušljive",
+  "zasramljuje",
+  "zbornikova",
+  "zbornikovu",
+  "zlostavljenom",
+  "Čislo",
+  "čislo",
+  "škapularska",
+  "škapularsku",
+  "žaca",
+  "žalnom",
+  "željkuje"
  ],
  "rename": {
   "§1 Posveta Bl. Dj. Mariji": "Posveta Bl. Dj. Mariji",
@@ -1050,5 +1644,7 @@
   "§1 Molitvica sv. Alojziju za sv. čistoću": "Molitvica sv. Alojziju za sv. čistoću",
   "§1 Molitva sv. Alojziju za sretan izbor staleža": "Molitva sv. Alojziju za sretan izbor staleža"
  },
- "notes": "^\\*+ ?\\)"
+ "notes": "^\\*+ ?\\)|^£n",
+ "foreign": 2,
+ "keep": "^(?:\\d+\\.|[a-g]\\)) |^(?:Praef|Sod|Svi|N|U|V|R|Pr)\\. "
 }

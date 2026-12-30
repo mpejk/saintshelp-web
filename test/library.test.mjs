@@ -3,7 +3,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { loadText, loadCatalog } from "../site/passages.mjs";
 import { library, SHELVES, passageText } from "../site/library.mjs";
-import { situations, answers } from "../site/situations.mjs";
+import { SIGNED } from "../site/library.mjs";
+import { situations } from "../site/situations.mjs";
 import fs from "node:fs";
 const THEMES = JSON.parse(fs.readFileSync(new URL("../site/themes.json", import.meta.url), "utf8")).groups.flatMap((g) => g.themes.map((t) => t.id));
 
@@ -48,11 +49,14 @@ test(lang + ": passages are a readable size", () => {
 });
 }
 
-// Everyday situations (site/situations*.txt) and the passages chosen for them by hand.
-for (const lang of ["en", "hr"]) test(lang + ": every everyday situation is complete, and its chosen passages are in the books", () => {
-  const list = situations(lang), ids = new Set(list.map((x) => x.id)), themes = new Set(THEMES), by = new Map(library(lang).books.map((b) => [b.slug, b.sections.flatMap((s) => s.passages)]));
+// Everyday situations (site/situations*.txt).
+for (const lang of ["en", "hr"]) test(lang + ": every everyday situation is complete", () => {
+  const list = situations(lang), ids = new Set(list.map((x) => x.id)), themes = new Set(THEMES);
   assert(list.length >= 1000); assert.equal(ids.size, list.length, "each situation has a first question of its own");
   for (const x of list) { assert(x.ask.length && x.other.length && x.say.length, x.id); assert(x.theme === "" || x.theme === "off" || themes.has(x.theme), `${x.id}: ${x.theme}`); }
-  const all = Object.entries(answers(lang)); assert(all.length > 800, `${all.length} situations have passages`);
-  for (const [id, l] of all) { assert(ids.has(id), id); assert(l.length <= 4, id); for (const [b, n, open] of l) { const p = by.get(b)?.[n]; assert(p, `${id}: ${b} ${n}`); assert(passageText(p).startsWith(open), `${id}: ${b} ${n}`); } }
+});
+
+test("every rule of library/signed.txt signs something", () => {
+  const all = ["en", "hr"].flatMap((l) => library(l).books); assert(SIGNED.length >= 20);
+  for (const [slug, head, who] of SIGNED) { const b = all.find((x) => x.slug === slug); assert(b, slug); assert(b.sections.some((s) => s.path.join(" > ").startsWith(head)), `${slug}: ${head}`); assert(who.length > 2 && who.length < 90, who); }
 });

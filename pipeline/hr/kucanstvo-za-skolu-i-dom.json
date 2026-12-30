@@ -2,9 +2,9 @@
  "title": "Kućanstvo za školu i dom",
  "author": "Klotilda Cvetišić",
  "dates": "",
- "about": "Ravnateljica Kraljevske zemaljske ženske stručne škole u Zagrebu. Iz knjige su uzeta poglavlja o svojstvima dobre kućanice, o služinčadi i o duševnom odgoju djece; izostavljena su poglavlja o živežu, tkaninama, stanu, pranju i liječenju.",
+ "about": "Ravnateljica Kraljevske zemaljske ženske stručne škole u Zagrebu. Školska knjiga o kućanstvu, od svojstava dobre kućanice do uzgoja djece. Slikovna tablica o hranivim tvarima u živežu nije prenesena.",
  "translator": "",
- "edition": "Zagreb, L. Hartman (Stj. Kugli), treće izdanje, propisano 1893.; izbor poglavlja.",
+ "edition": "Zagreb, L. Hartman (Stj. Kugli), treće izdanje, propisano 1893.",
  "written": "",
  "shelf": "classics",
  "order": 67,
@@ -12,69 +12,742 @@
  "file": 0,
  "evidence": "KUĆANSTVO ZA ŠKOLU I DOM. SASTAVILA KLOTILDA CVETIŠIĆEVA, RAVNATELJICA KR. ZEMALJSKE ŽENSKE STRUČNE ŠKOLE U ZAGREBU. NAREDBOM VIS. KR. ZEMALJSKE VLADE, ODJELA ZA BOGOŠTOVLJE I NASTAVU OD 26. SVIBNJA 1893. PROPISANO KAO UČEVNA KNJIGA. TREĆE IZDANJE. Tisak i naklada knjižare L. Hartmana (Stj. Kugli), Zagreb, Ilica br. 30.",
  "rights": "Tiskano oko 1893. (naredba o uvođenju od 26. svibnja 1893.), treće izdanje; godina smrti Klotilde Cvetišić nije nađena.",
- "start": "^@@Nabožnost",
+ "start": "^• Svojstva dobre",
  "stop": "^S A P RH",
  "text": [
   [
+   "^Svojstva dobre kućanice$",
+   "\n• Svojstva dobre kućanice\n"
+  ],
+  [
    "^I\\. Nabožnost\\.$",
-   "@@Nabožnost"
+   "\n•• I. Nabožnost\n"
   ],
   [
    "^II\\. Radi j ivo st\\.$",
-   "@@Radljivost"
+   "\n•• II. Radljivost\n"
   ],
   [
    "^III\\. Red i čistoća\\.$",
-   "@@Red i čistoća"
+   "\n•• III. Red i čistoća\n"
   ],
   [
    "^IV\\. Štedljivost\\.$",
-   "@@Štedljivost"
+   "\n•• IV. Štedljivost\n"
   ],
   [
-   "^(Kako valja postupati sa služinčadi|Dužnosti služinčadi|Obrazovanje (?:govora|mašte|estetičkih čuvstava)|Dijete valja priučiti, da govori istinu|Poslušnost)\\.$",
-   "@@\\1"
+   "^0 zraku\\.$",
+   "\n• O zraku\n"
+  ],
+  [
+   "^a\\) Kisik\\.$",
+   "\n•• a) Kisik\n"
+  ],
+  [
+   "^b\\) Dušik\\.$",
+   "\n•• b) Dušik\n"
+  ],
+  [
+   "^c \\) Ugljična kiselina\\.$",
+   "\n•• c) Ugljična kiselina\n"
+  ],
+  [
+   "^d\\) Vodena para\\.$",
+   "\n•• d) Vodena para\n"
+  ],
+  [
+   "^0 vodi$",
+   "\n• O vodi\n"
+  ],
+  [
+   "^0 brani\\.$",
+   "\n• O hrani\n"
+  ],
+  [
+   "^S i r\\.$",
+   "\n• Sir\n"
+  ],
+  [
+   "^S o č i v a\\.$",
+   "\n• Sočiva\n"
+  ],
+  [
+   "^K o r u n\\.$",
+   "\n• Korun\n"
+  ],
+  [
+   "^Č o k o 1 a d a\\.$",
+   "\n• Čokolada\n"
+  ],
+  [
+   "^Tovljenje živad i\\.$",
+   "\n• Tovljenje živadi\n"
+  ],
+  [
+   "^Njegovanje krmad i\\.$",
+   "\n• Njegovanje krmadi\n"
+  ],
+  [
+   "^\\-j— Njegovanje peradi\\.$",
+   "\n• Njegovanje peradi\n"
+  ],
+  [
+   "^► Hrana\\.$",
+   "\n• Hrana\n"
+  ],
+  [
+   "^Đ u m b i r\\.$",
+   "\n• Đumbir\n"
+  ],
+  [
+   "^K a p r e\\.$",
+   "\n• Kapre\n"
+  ],
+  [
+   "^S 1 a d o r\\.$",
+   "\n• Slador\n"
+  ],
+  [
+   "^Špinat i slično povrće\\.$",
+   "\n• Špinat i slično povrće\n"
+  ],
+  [
+   "^Zeljnato povrće\\.$",
+   "\n• Zeljnato povrće\n"
+  ],
+  [
+   "^Socivice\\.$",
+   "\n• Sočivice\n"
+  ],
+  [
+   "^Lukovice\\.$",
+   "\n• Lukovice\n"
+  ],
+  [
+   "^Salata\\.$",
+   "\n• Salata\n"
+  ],
+  [
+   "^Korjenasto bilje\\.$",
+   "\n• Korjenasto bilje\n"
+  ],
+  [
+   "^Tikvasto povrće\\.$",
+   "\n• Tikvasto povrće\n"
+  ],
+  [
+   "^JAirodijsko povrće\\.$",
+   "\n• Mirodijsko povrće\n"
+  ],
+  [
+   "^0 stapu\\.$",
+   "\n• O stanu\n"
+  ],
+  [
+   "^Nešto o uzgoju njale djece\\.$",
+   "\n• Nešto o uzgoju male djece\n"
+  ],
+  [
+   "^D u ševn i u zgo j\\.$",
+   "\n• Duševni uzgoj\n"
+  ],
+  [
+   "^Ludžbeno čišćenje\\.$",
+   "\n• Ludžbeno čišćenje\n"
+  ],
+  [
+   "^1 \\. Špinat\\.$",
+   "\n•• 1. Špinat\n"
+  ],
+  [
+   "^2\\. Kiselica\\.$",
+   "\n•• 2. Kiselica\n"
+  ],
+  [
+   "^1\\. Cvjetača ili karfiol\\.$",
+   "\n•• 1. Cvjetača ili karfiol\n"
+  ],
+  [
+   "^2\\. V r z i n a \\(k e 1 j\\)\\.$",
+   "\n•• 2. Vrzina (kelj)\n"
+  ],
+  [
+   "^3\\. Kupus ili zelje\\.$",
+   "\n•• 3. Kupus ili zelje\n"
+  ],
+  [
+   "^4\\. Koraba\\.$",
+   "\n•• 4. Koraba\n"
+  ],
+  [
+   "^1\\. Grah ili p a s u 1 j\\.$",
+   "\n•• 1. Grah ili pasulj\n"
+  ],
+  [
+   "^2\\. Grašak\\.$",
+   "\n•• 2. Grašak\n"
+  ],
+  [
+   "^3\\. Bob\\.$",
+   "\n•• 3. Bob\n"
+  ],
+  [
+   "^1\\. Luk c r 1 j e n a c\\.$",
+   "\n•• 1. Luk crljenac\n"
+  ],
+  [
+   "^2\\. Kozjak\\.$",
+   "\n•• 2. Kozjak\n"
+  ],
+  [
+   "^3\\. Češnjak ili bijeli luk\\.$",
+   "\n•• 3. Češnjak ili bijeli luk\n"
+  ],
+  [
+   "^4\\. Vlasac \\(Schnittlauch\\)\\.$",
+   "\n•• 4. Vlasac (Schnittlauch)\n"
+  ],
+  [
+   "^5\\. P o r a c ili poriluk\\.$",
+   "\n•• 5. Porac ili poriluk\n"
+  ],
+  [
+   "^1\\. Glavata salata\\.$",
+   "\n•• 1. Glavata salata\n"
+  ],
+  [
+   "^2\\. Š t r p k a \\(Endiwie\\)\\.$",
+   "\n•• 2. Štrpka (Endiwie)\n"
+  ],
+  [
+   "^3\\. Matovilac ili poljska salata\\.$",
+   "\n•• 3. Matovilac ili poljska salata\n"
+  ],
+  [
+   "^4\\. Radić ili cikorija\\.$",
+   "\n•• 4. Radić ili cikorija\n"
+  ],
+  [
+   "^1\\. K o r u n\\.$",
+   "\n•• 1. Korun\n"
+  ],
+  [
+   "^2\\. Mrkva\\.$",
+   "\n•• 2. Mrkva\n"
+  ],
+  [
+   "^3\\. Cikla\\.$",
+   "\n•• 3. Cikla\n"
+  ],
+  [
+   "^4\\. Rotkva ili p o v r t n i c a\\.$",
+   "\n•• 4. Rotkva ili povrtnica\n"
+  ],
+  [
+   "^5\\. Hren\\.$",
+   "\n•• 5. Hren\n"
+  ],
+  [
+   "^6\\. Peršin\\.$",
+   "\n•• 6. Peršin\n"
+  ],
+  [
+   "^7\\. Celer\\.$",
+   "\n•• 7. Celer\n"
+  ],
+  [
+   "^8\\. Pastrnjak\\.$",
+   "\n•• 8. Pastrnjak\n"
+  ],
+  [
+   "^1\\. Krastavci\\.$",
+   "\n•• 1. Krastavci\n"
+  ],
+  [
+   "^2\\. Dinje\\.$",
+   "\n•• 2. Dinje\n"
+  ],
+  [
+   "^3\\. Lubenice\\.$",
+   "\n•• 3. Lubenice\n"
+  ],
+  [
+   "^4\\. B u č e\\.$",
+   "\n•• 4. Buče\n"
+  ],
+  [
+   "^1 \\. Kopar\\.$",
+   "\n•• 1. Kopar\n"
+  ],
+  [
+   "^2\\. Kumin\\.$",
+   "\n•• 2. Kumin\n"
+  ],
+  [
+   "^3\\. Slatki januš ili komorač\\.$",
+   "\n•• 3. Slatki januš ili komorač\n"
+  ],
+  [
+   "^4\\. Pelin\\.$",
+   "\n•• 4. Pelin\n"
+  ],
+  [
+   "^1\\. Rane\\.$",
+   "\n•• 1. Rane\n"
+  ],
+  [
+   "^2\\. Opekline\\.$",
+   "\n•• 2. Opekline\n"
+  ],
+  [
+   "^3\\. Prelom kosti\\.$",
+   "\n•• 3. Prelom kosti\n"
+  ],
+  [
+   "^4\\. Kad se tko onesvijesti\\.$",
+   "\n•• 4. Kad se tko onesvijesti\n"
+  ],
+  [
+   "^5\\. Kad se tko otrovao\\.$",
+   "\n•• 5. Kad se tko otrovao\n"
+  ],
+  [
+   "^6\\. Nesvjestica od gladi\\.$",
+   "\n•• 6. Nesvjestica od gladi\n"
+  ],
+  [
+   "^a\\) Dihanje\\.$",
+   "\n•• a) Dihanje\n"
+  ],
+  [
+   "^b\\) Hrana\\.$",
+   "\n•• b) Hrana\n"
+  ],
+  [
+   "^c\\) Čistoća\\.$",
+   "\n•• c) Čistoća\n"
+  ],
+  [
+   "^d\\) Odijelo\\.$",
+   "\n•• d) Odijelo\n"
+  ],
+  [
+   "^e\\) Gibanje\\.$",
+   "\n•• e) Gibanje\n"
+  ],
+  [
+   "^f\\) Odmor\\.$",
+   "\n•• f) Odmor\n"
+  ],
+  [
+   "^Vatra\\.$",
+   "\n• Vatra\n"
+  ],
+  [
+   "^Rasvjetni plin\\.$",
+   "\n• Rasvjetni plin\n"
+  ],
+  [
+   "^Ogrjev\\.$",
+   "\n• Ogrjev\n"
+  ],
+  [
+   "^Mlijeko\\.$",
+   "\n• Mlijeko\n"
+  ],
+  [
+   "^Jaja$",
+   "\n• Jaja\n"
+  ],
+  [
+   "^Meso\\.$",
+   "\n• Meso\n"
+  ],
+  [
+   "^Varenje mesa\\.$",
+   "\n• Varenje mesa\n"
+  ],
+  [
+   "^Pečenje mesa\\.$",
+   "\n• Pečenje mesa\n"
+  ],
+  [
+   "^Brašno\\.$",
+   "\n• Brašno\n"
+  ],
+  [
+   "^Varivo\\.$",
+   "\n• Varivo\n"
+  ],
+  [
+   "^Voće\\.$",
+   "\n• Voće\n"
+  ],
+  [
+   "^Dražila\\.$",
+   "\n• Dražila\n"
+  ],
+  [
+   "^Kava\\.$",
+   "\n• Kava\n"
+  ],
+  [
+   "^Čaj\\.$",
+   "\n• Čaj\n"
+  ],
+  [
+   "^Pohranjivanje živeža\\.$",
+   "\n• Pohranjivanje živeža\n"
+  ],
+  [
+   "^Pohranjivanje mesa\\.$",
+   "\n• Pohranjivanje mesa\n"
+  ],
+  [
+   "^Pohranjivanje povrća\\.$",
+   "\n• Pohranjivanje povrća\n"
+  ],
+  [
+   "^Pohranjivanje voća\\.$",
+   "\n• Pohranjivanje voća\n"
+  ],
+  [
+   "^Hrana starije peradi\\.$",
+   "\n• Hrana starije peradi\n"
+  ],
+  [
+   "^Pasmine svinja\\.$",
+   "\n• Pasmine svinja\n"
+  ],
+  [
+   "^Sastavine bilja\\.$",
+   "\n• Sastavine bilja\n"
+  ],
+  [
+   "^Mirodije\\.$",
+   "\n• Mirodije\n"
+  ],
+  [
+   "^Korica\\.$",
+   "\n• Korica\n"
+  ],
+  [
+   "^Papar\\.$",
+   "\n• Papar\n"
+  ],
+  [
+   "^Lovorovo lišće\\.$",
+   "\n• Lovorovo lišće\n"
+  ],
+  [
+   "^Klinčići\\.$",
+   "\n• Klinčići\n"
+  ],
+  [
+   "^Glavičice\\.$",
+   "\n• Glavičice\n"
+  ],
+  [
+   "^Orašak\\.$",
+   "\n• Orašak\n"
+  ],
+  [
+   "^Vanilija\\.$",
+   "\n• Vanilija\n"
+  ],
+  [
+   "^Šafran\\.$",
+   "\n• Šafran\n"
+  ],
+  [
+   "^Ocat\\.$",
+   "\n• Ocat\n"
+  ],
+  [
+   "^Odjeća\\.$",
+   "\n• Odjeća\n"
+  ],
+  [
+   "^Svojstva tvari, koje služe za odjeću\\.$",
+   "\n• Svojstva tvari, koje služe za odjeću\n"
+  ],
+  [
+   "^Lan\\.$",
+   "\n• Lan\n"
+  ],
+  [
+   "^Konoplje\\.$",
+   "\n• Konoplje\n"
+  ],
+  [
+   "^Juta\\.$",
+   "\n• Juta\n"
+  ],
+  [
+   "^Priređivanje predivnih vlakana\\.$",
+   "\n• Priređivanje predivnih vlakana\n"
+  ],
+  [
+   "^Pamuk\\.$",
+   "\n• Pamuk\n"
+  ],
+  [
+   "^Razlika između lanenih i pamučnih tkanina\\.$",
+   "\n• Razlika između lanenih i pamučnih tkanina\n"
+  ],
+  [
+   "^Vuna\\.$",
+   "\n• Vuna\n"
+  ],
+  [
+   "^Svila\\.$",
+   "\n• Svila\n"
+  ],
+  [
+   "^Krzno\\.$",
+   "\n• Krzno\n"
+  ],
+  [
+   "^Koža\\.$",
+   "\n• Koža\n"
+  ],
+  [
+   "^Perje\\.$",
+   "\n• Perje\n"
+  ],
+  [
+   "^Kroj haljina\\.$",
+   "\n• Kroj haljina\n"
+  ],
+  [
+   "^Gojidba povrća\\.$",
+   "\n• Gojidba povrća\n"
+  ],
+  [
+   "^Obrađivanje vrta\\.$",
+   "\n• Obrađivanje vrta\n"
+  ],
+  [
+   "^Obrađivanje povrća napose\\.$",
+   "\n• Obrađivanje povrća napose\n"
+  ],
+  [
+   "^Peći\\.$",
+   "\n• Peći\n"
+  ],
+  [
+   "^Raspored prostorija\\.$",
+   "\n• Raspored prostorija\n"
+  ],
+  [
+   "^Kuhinja\\.$",
+   "\n• Kuhinja\n"
+  ],
+  [
+   "^Čišćenje kuhinjskoga posuđa\\.$",
+   "\n• Čišćenje kuhinjskoga posuđa\n"
+  ],
+  [
+   "^Čišćenje stana od gamadi\\.$",
+   "\n• Čišćenje stana od gamadi\n"
+  ],
+  [
+   "^Pranje rublja\\.$",
+   "\n• Pranje rublja\n"
+  ],
+  [
+   "^Glađenje rublja\\.$",
+   "\n• Glađenje rublja\n"
+  ],
+  [
+   "^Škrobno rublje\\.$",
+   "\n• Škrobno rublje\n"
+  ],
+  [
+   "^Kora od paname ili guillaya\\.$",
+   "\n• Kora od paname ili guillaya\n"
+  ],
+  [
+   "^Kako valja postupati sa služinčadi\\.$",
+   "\n• Kako valja postupati sa služinčadi\n"
+  ],
+  [
+   "^Dužnosti služinčadi\\.$",
+   "\n• Dužnosti služinčadi\n"
   ],
   [
    "^Njega bolesnika\\.$",
-   "@@KRAJ"
-  ]
- ],
- "cuts": [
-  [
-   "zraku\\.\\W*$",
-   "^@@Kako valja"
+   "\n• Njega bolesnika\n"
   ],
   [
-   "^@@KRAJ",
-   "^@@Obrazovanje govora"
+   "^Prva pomoć nastradalima\\.$",
+   "\n• Prva pomoć nastradalima\n"
+  ],
+  [
+   "^Njega moždana i osjetila\\.$",
+   "\n• Njega moždana i osjetila\n"
+  ],
+  [
+   "^Osjetila\\.$",
+   "\n• Osjetila\n"
+  ],
+  [
+   "^Maslinovo\\n+ulje\\.$",
+   "\n• Maslinovo ulje\n"
+  ],
+  [
+   "^Obrazovanje govora\\.$",
+   "\n•• Obrazovanje govora\n"
+  ],
+  [
+   "^Obrazovanje mašte\\.$",
+   "\n•• Obrazovanje mašte\n"
+  ],
+  [
+   "^Obrazovanje estetičkih čuvstava\\.$",
+   "\n•• Obrazovanje estetičkih čuvstava\n"
+  ],
+  [
+   "^Dijete valja priučiti, da govori istinu\\.$",
+   "\n•• Dijete valja priučiti, da govori istinu\n"
+  ],
+  [
+   "^Poslušnost\\.$",
+   "\n•• Poslušnost\n"
+  ],
+  [
+   "^Sadržaj hranivih tvari u živežu\\n+/0 /•\\* 20 25 30 35 ',0 V5 JO 55 đO 65 70 75 80 85 90 95 JOO$",
+   ""
+  ],
+  [
+   "^Gnjila jaja\\. Svijetli dio ostaje u svakom položaju gore\\.$",
+   ""
+  ],
+  [
+   "^\\\\j\\n+\\\\ \\- ' \\. /\\n+Svježe i dobro jaje za nasad\\.$",
+   ""
+  ],
+  [
+   "^Iztraživanje jaja za nasad s Grunhaldtovim zrcalom\\.$",
+   ""
+  ],
+  [
+   "^Stroj za kljukanje\\.$",
+   ""
+  ],
+  [
+   "^Stari Egipćanin kljuka guske\\.$",
+   ""
+  ],
+  [
+   "^Jetra u zdrave žene, koja ne nosi steznik\\.$",
+   ""
+  ],
+  [
+   "^Jetra u žene, koja nosi steznik\\.$",
+   ""
+  ],
+  [
+   "^nalazak vrata\\.\\n+1\\. stupanj difterije \\(zapala i oteklina\\)\\.\\n+II\\. stupanj difterije\\.\\n+III\\. stupanj difterije\\.$",
+   ""
+  ],
+  [
+   "^Prelom kosti\\.$",
+   ""
+  ],
+  [
+   "^Pruži vim remenom\\nstegnut ud nad\\notrovanom ranom\\.\\n+Kako valja položiti utopljenika\\.$",
+   ""
+  ],
+  [
+   "^Postupak Silvestrov za umjetno disanje$",
+   ""
+  ],
+  [
+   "^Polaganje povezica\\.$",
+   ""
+  ],
+  [
+   "^Spiralna povezica\\.$",
+   ""
+  ],
+  [
+   "^Osmica\\.$",
+   ""
+  ],
+  [
+   "^Veliki rubac za podupiranje\\.$",
+   ""
+  ],
+  [
+   "^\\. v \\. \\. • •$",
+   ""
+  ],
+  [
+   "^Nevaijalo jaje za nasad\\. mance\\. Varimo li jaje 3 minute, to će\\n+biti bjelance slabo zgrušeno, dok je žumance jošte gusta tekućina \\(jaja na$",
+   "mance. Varimo li jaje 3 minute, to će\nbiti bjelance slabo zgrušeno, dok je žumance jošte gusta tekućina (jaja na"
+  ],
+  [
+   "^Jaja sa razvitom klicom poslije šesto\\ndnevnoga nasada\\.$",
+   ""
+  ],
+  [
+   "^\\. Kuk, varka \\(Schvvanzstiick\\)\\.\\n+2\\. Donji kuk, but \\(Unteres\\nSehvvanzsttick\\)\\.\\n+3\\. Kukni ugao \\(Ecke đes\\nSchwanzsttlckes\\) \\.\\n+4\\. Hrbat \\(Rindenbraten, Riicken\\nstiick\\)\\.\\n+a, b, c, pisana pečenica\\n\\(Lungenbraten\\)\\.\\n+a, je glava pisane pečenice;\\n+b, je najbolji dio pisane pe\\-\\nčenice\\.\\n+c, je kraj pisane pečenice\\.\\n+5\\. Rebrenica\\. \\(Rippenstdck\\)\\.\\n+6\\. Šija \\(Der Kanim\\)\\.\\n+7\\. Koljena \\(Die Hessen\\)\\.\\n+8\\. Lopatice \\(Schulterblatt\\)\\.\\n+9\\. Prsa \\(Brust\\)\\.\\n+10\\. Trbušnica \\(Bauchfleck\\)\\.\\n+11\\. Noge \\(Fasse\\)\\.$",
+   "1. Kuk, varka (Schwanzstück). 2. Donji kuk, but (Unteres Schwanzstück). 3. Kukni ugao (Ecke des Schwanzstückes). 4. Hrbat (Rindenbraten, Rückenstück). a, b, c, pisana pečenica (Lungenbraten). a, je glava pisane pečenice; b, je najbolji dio pisane pečenice. c, je kraj pisane pečenice. 5. Rebrenica. (Rippenstück). 6. Šija (Der Kamm). 7. Koljena (Die Hessen). 8. Lopatice (Schulterblatt). 9. Prsa (Brust). 10. Trbušnica (Bauchfleck). 11. Noge (Füsse)."
+  ],
+  [
+   "^Zrelo zrnje graha imade 22°/ 0 bjelančevine\\.\\n+55°/ 0 škrobi\\.\\n+2% masti\\.\\n+» » graška » 23°/ 0 bjelančevine\\.\\n+56°/ 0 škrobi\\.\\n+2°/ 0 masti\\.\\n+» » leće » 25% bjelančevine\\.\\n+55% škrobi\\.\\n+2% masti\\.$",
+   "Zrelo zrnje graha imade 22% bjelančevine. 55% škrobi. 2% masti. » » graška » 23% bjelančevine. 56% škrobi. 2% masti. » » leće » 25% bjelančevine. 55% škrobi. 2% masti."
+  ],
+  [
+   "^vanje glave\\.\\n+na obuću\\. Obuća neka čuva nogu od vlage\\nprije svega pak neka oblik obuće bude prema\\nobliku noge Dok još nije noga$",
+   "vanje glave.\n\nOsobito treba paziti na obuću. Obuća neka čuva nogu od vlage\nzime; ne smije da tišti; prije svega pak neka oblik obuće bude prema\nobliku noge. Dok još nije noga"
+  ],
+  [
+   "^Osobito treba paziti\\nzime; ne smije da tišti;$",
+   ""
+  ],
+  [
+   "^Krvarenje žile prilijepio uz kožu, treba ga ostaviti\\nzaustavljeno pru\\- rubove okolo odrezati nožicama\\. Krvarenje žile zaustav\\n+Živim omotom\\. 1 ocll,lv \\-' 1 uuwv lipnn nrii7ivim nmntnm\\n+Krvarenje žile zaustavljeno naramnicom\\.$",
+   "prilijepio uz kožu, treba ga ostaviti\ni samo rubove okolo odrezati nožicama.\n\nDok ne dođe liječnik, valja nastojati, da se nastradalomu ublaže"
+  ],
+  [
+   "^spasemo\\. Utopljen i ka\\n+valja položiti na po\\-$",
+   "spasemo. Utopljenika\nvalja položiti na po-"
+  ],
+  [
+   "^pritiskuju leđa, da se\\nPovezivanje ruke\\. istjsne progutnuta voda \\.$",
+   "pritiskuju leđa, da se\nistisne progutnuta voda."
+  ],
+  [
+   "^povratio, izbaci utopljenik Povezivanje kruženjem,\\n+progutnutu vodu\\. Poslije toga$",
+   "povratio, izbaci utopljenik\nprogutnutu vodu. Poslije toga"
+  ],
+  [
+   "^i si\\. — — Proti arsenu upotrebljava se$",
+   "i sl. — Proti arsenu upotrebljava se"
+  ],
+  [
+   "^moguće, neka se uzme tvrd novac, pluto i si\\., čime se živo pritisne na$",
+   "moguće, neka se uzme tvrd novac, pluto i sl., čime se živo pritisne na"
   ]
  ],
  "heads": [
   [
    1,
-   "^@@"
+   "^• "
+  ],
+  [
+   2,
+   "^•• "
   ]
  ],
- "rename": {
-  "@@Nabožnost": "Nabožnost",
-  "@@Radljivost": "Radljivost",
-  "@@Red i čistoća": "Red i čistoća",
-  "@@Štedljivost": "Štedljivost",
-  "@@Kako valja postupati sa služinčadi": "Kako valja postupati sa služinčadi",
-  "@@Dužnosti služinčadi": "Dužnosti služinčadi",
-  "@@Obrazovanje govora": "Obrazovanje govora",
-  "@@Obrazovanje mašte": "Obrazovanje mašte",
-  "@@Obrazovanje estetičkih čuvstava": "Obrazovanje estetičkih čuvstava",
-  "@@Dijete valja priučiti, da govori istinu": "Dijete valja priučiti, da govori istinu",
-  "@@Poslušnost": "Poslušnost"
- },
  "titled": false,
  "run": "^Cvetišić.{0,3} Kućanstvo",
  "notes": "^\\*+\\)",
  "sub": [
   [
-   "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
+   "^(?!•+ )[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
    ""
   ],
   [
@@ -106,6 +779,570 @@
   [
    "(?<![^\\W\\d_])vremenonf(?![^\\W\\d_])",
    "vremenom"
+  ],
+  [
+   "(\\d|\\bl) / (\\d)",
+   "\\1/\\2"
+  ],
+  [
+   "\\bl/5",
+   "1/5"
+  ],
+  [
+   "pašama i? ?(?=motovilo)",
+   "pasama = 1 "
+  ],
+  [
+   "pašama",
+   "pasama"
+  ],
+  [
+   "koje su i ili",
+   "koje su 1 ili"
+  ],
+  [
+   "prilici i sat",
+   "prilici 1 sat"
+  ],
+  [
+   "na i dio",
+   "na 1 dio"
+  ],
+  [
+   "mlijeka i dio",
+   "mlijeka 1 dio"
+  ],
+  [
+   "Tu valja pomagali",
+   "Tu valja pomagati"
+  ],
+  [
+   "opet na vise",
+   "opet na više"
+  ],
+  [
+   "(?<!\\w)i (?=kg\\b|hektolitar)",
+   "1 "
+  ],
+  [
+   "\\((?:i|I) (?=dio (?:žeste|salm)|motovil|sat\\))",
+   "(1 "
+  ],
+  [
+   "kelja\\), i velika",
+   "kelja), 1 velika"
+  ],
+  [
+   "i ili 1 1/2 m",
+   "1 ili 1 1/2 m"
+  ],
+  [
+   "(svežanja|svežnj\\w+|motovila) i (?=svežnju|šoku)",
+   "\\1 = 1 "
+  ],
+  [
+   "(?<![\\d/] )(?<!\\d)(\\d) / (\\d)(?!\\d)",
+   "\\1/\\2"
+  ],
+  [
+   "(\\d) ?°/ ?[0Oo](?!\\w)",
+   "\\1%"
+  ],
+  [
+   "(?<= )[lI1] 1/2 (?=metra|m\\.)",
+   "1 1/2 "
+  ],
+  [
+   "\\b(na|=|pašama|\\() ?i (?=engl|motovil)",
+   "\\1 1 "
+  ],
+  [
+   "453 ?gr\\. I motovilo",
+   "453 gr. 1 motovilo"
+  ],
+  [
+   "(?<!\\w)ili za ozdrav(?!\\w)",
+   "ili za ozdrav"
+  ],
+  [
+   "(?<!\\w)smeiišta(?!\\w)",
+   "smetišta"
+  ],
+  [
+   "(?<!\\w)naipie(?!\\w)",
+   "najprije"
+  ],
+  [
+   "(?<!\\w)vapnenaču(?!\\w)",
+   "vapnenjaču"
+  ],
+  [
+   "(?<!\\w)ljepiia(?!\\w)",
+   "ljepila"
+  ],
+  [
+   "(?<!\\w)probavljaćem(?!\\w)",
+   "probavljačem"
+  ],
+  [
+   "\\$očivo(?!\\w)",
+   "sočivo"
+  ],
+  [
+   "(?<!\\w)Bil\\}e(?!\\w)",
+   "Bilje"
+  ],
+  [
+   "(?<!\\w)os\\^m(?!\\w)",
+   "osam"
+  ],
+  [
+   "(?<!\\w)jako ' razrijeđen(?!\\w)",
+   "jako razrijeđen"
+  ],
+  [
+   "\\(slbtle, dok(?!\\w)",
+   "dotle, dok"
+  ],
+  [
+   "(?<!\\w)jesu tem\\.",
+   "jesu tein."
+  ],
+  [
+   "(?<!\\w)Teobrojmin(?!\\w)",
+   "Teobromin"
+  ],
+  [
+   "(?<!\\w)treslovine(?!\\w)",
+   "trijeslovine"
+  ],
+  [
+   "(?<!\\w)koje\\. su(?!\\w)",
+   "koje su"
+  ],
+  [
+   ", aio vremenu(?!\\w)",
+   ", a i o vremenu"
+  ],
+  [
+   "(?<!\\w)5°/o s l> \\( n a(?!\\w)",
+   "5% soli (na"
+  ],
+  [
+   "(?<!\\w)čbiogorice(?!\\w)",
+   "crnogorice"
+  ],
+  [
+   "(?<!\\w)obljžiti(?!\\w)",
+   "obložiti"
+  ],
+  [
+   "(?<!\\w)daljć(?!\\w)",
+   "dalje"
+  ],
+  [
+   "(?<!\\w)soli J e(?!\\w)",
+   "soli je"
+  ],
+  [
+   "\\( l j 2 kg\\.",
+   "(1/2 kg."
+  ],
+  [
+   "(?<!\\w)kokinkinai lafleche(?!\\w)",
+   "kokinkina i lafleche"
+  ],
+  [
+   "(?<!\\w)pobije’e(?!\\w)",
+   "pobijele"
+  ],
+  [
+   "(?<!\\w)Kokoš i n jak(?!\\w)",
+   "Kokošinjak"
+  ],
+  [
+   "-j- 37(?!\\w)",
+   "+ 37"
+  ],
+  [
+   "(?<!\\w)Stan i čina(?!\\w)",
+   "Staničina"
+  ],
+  [
+   "(?<!\\w)ujje(?!\\w)",
+   "ulje"
+  ],
+  [
+   "(?<!\\w)proven galsko(?!\\w)",
+   "provensalsko"
+  ],
+  [
+   "(?<!\\w)začirič(?!\\w)",
+   "začine"
+  ],
+  [
+   "(?<!\\w)mijodije(?!\\w)",
+   "mirodije"
+  ],
+  [
+   "(?<!\\w)sladcra(?!\\w)",
+   "sladora"
+  ],
+  [
+   "(?<!\\w)žgrušenom(?!\\w)",
+   "zgrušenom"
+  ],
+  [
+   "(?<!\\w)pomoći\\} vapna(?!\\w)",
+   "pomoći vapna"
+  ],
+  [
+   "(?<!\\w)škrobovi na(?!\\w)",
+   "škrobovina"
+  ],
+  [
+   "(?<!\\w)seocat(?!\\w)",
+   "se ocat"
+  ],
+  [
+   "(?<!\\w)na j poslije(?!\\w)",
+   "najposlije"
+  ],
+  [
+   "(?<!\\w)na j znatniji(?!\\w)",
+   "najznatniji"
+  ],
+  [
+   "(?<!\\w)čah urica(?!\\w)",
+   "čahurica"
+  ],
+  [
+   "(?<!\\w)muči ke(?!\\w)",
+   "mučike"
+  ],
+  [
+   "(?<!\\w)raznotnanjastih(?!\\w)",
+   "raznomanjastih"
+  ],
+  [
+   "\\(calicot indien\\)",
+   "(calicot, indien)"
+  ],
+  [
+   "(?<!\\w)Gerberili(?!\\w)",
+   "Gerber- ili"
+  ],
+  [
+   "(?<!\\w)peVuvienne(?!\\w)",
+   "peruvienne"
+  ],
+  [
+   "(?<!\\w)osnova G d svile(?!\\w)",
+   "osnova od svile"
+  ],
+  [
+   "\\(25 — 60m\\)",
+   "(25 — 60 m)"
+  ],
+  [
+   "(?<!\\w)453#r\\.",
+   "453 gr."
+  ],
+  [
+   "(?<!\\w)768 w\\?\\.",
+   "768 m."
+  ],
+  [
+   "(?<!\\w)G n o j e n j e j e v r t a od(?!\\w)",
+   "Gnojenje je vrta od"
+  ],
+  [
+   "(?<!\\w)r a d 1 j i v o s t(?!\\w)",
+   "radljivost"
+  ],
+  [
+   "(?<!\\w)š i j e n j u h a 1 j i n a i r u b 1 j a(?!\\w)",
+   "šijenju haljina i rublja"
+  ],
+  [
+   "(?<!\\w)o t r o v a n(?!\\w)",
+   "otrovan"
+  ],
+  [
+   "(?<!\\w)K 1 i j e v i n e ima(?!\\w)",
+   "Klijevine ima"
+  ],
+  [
+   "(?<!\\w)I r u d n i h(?!\\w)",
+   "I rudnih"
+  ],
+  [
+   "(?<!\\w)b j e 1 a n c a(?!\\w)",
+   "bjelanca"
+  ],
+  [
+   "(?<!\\w)p r o r a h 1 i(?!\\w)",
+   "prorahli"
+  ],
+  [
+   "(?<!\\w)p a s u 1 j(?!\\w)",
+   "pasulj"
+  ],
+  [
+   "(?<!\\w)Za s j e d(?!\\w)",
+   "Za sjed"
+  ],
+  [
+   "(?<!\\w)B i 1 j e v n e(?!\\w)",
+   "Biljevne"
+  ],
+  [
+   "(?<!\\w)N a n k i n g je(?!\\w)",
+   "Nanking je"
+  ],
+  [
+   "(?<!\\w)d a m a s t(?!\\w)",
+   "damast"
+  ],
+  [
+   "(?<!\\w)m a r c e 1 1 i n(?!\\w)",
+   "marcellin"
+  ],
+  [
+   "(?<!\\w)p 1 i j e v i t i(?!\\w)",
+   "plijeviti"
+  ],
+  [
+   "(?<!\\w)N i k e i je(?!\\w)",
+   "Nikel je"
+  ],
+  [
+   "(?<!\\w)S t j e n i c e se(?!\\w)",
+   "Stjenice se"
+  ],
+  [
+   "(?<!\\w)L u g se(?!\\w)",
+   "Lug se"
+  ],
+  [
+   "(?<!\\w)č i s t i s v j e ž z r a k(?!\\w)",
+   "čist i svjež zrak"
+  ],
+  [
+   "(?<!\\w)b i 1 j e v n o m(?!\\w)",
+   "biljevnom"
+  ],
+  [
+   "(?<!\\w)z a m j e d b a(?!\\w)",
+   "zamjedba"
+  ],
+  [
+   "(?<!\\w)z a m j e ć i v a n j e m(?!\\w)",
+   "zamjećivanjem"
+  ],
+  [
+   "(?<!\\w)d u b o k s a n(?!\\w)",
+   "dubok san"
+  ],
+  [
+   "(?<!\\w)U h o se(?!\\w)",
+   "Uho se"
+  ],
+  [
+   "(?<!\\w)p r a v a j e b 1 a g o d a t u k u ć i(?!\\w)",
+   "prava je blagodat u kući"
+  ],
+  [
+   "(?<!\\w)za Vio(?!\\w)",
+   "za 1/10"
+  ],
+  [
+   "(?<!\\w)1 / B svoga(?!\\w)",
+   "1/3 svoga"
+  ],
+  [
+   "(?<!\\w)1 / 1G lit(?!\\w)",
+   "1/16 lit"
+  ],
+  [
+   "(?<!\\w)7 x / 2 kg(?!\\w)",
+   "7 1/2 kg"
+  ],
+  [
+   "= x / 2 funte(?!\\w)",
+   "= 1/2 funte"
+  ],
+  [
+   "(?<!\\w)kuha se Y 2 kg(?!\\w)",
+   "kuha se 1/2 kg"
+  ],
+  [
+   "(?<!\\w)kuha x / 4 —",
+   "kuha 1/4 —"
+  ],
+  [
+   "(?<!\\w)po prilici y 4 sata(?!\\w)",
+   "po prilici 3/4 sata"
+  ],
+  [
+   "\\(500 grama\\) y 2 funte(?!\\w)",
+   "(500 grama) 1/2 funte"
+  ],
+  [
+   "(?<!\\w)kalj užine(?!\\w)",
+   "kaljužine"
+  ],
+  [
+   "(?<!\\w)neprijatelj ica(?!\\w)",
+   "neprijateljica"
+  ],
+  [
+   "(?<!\\w)dimjak S tim(?!\\w)",
+   "dimnjak. S tim"
+  ],
+  [
+   "(?<!\\w)nečiso(?!\\w)",
+   "nečisto"
+  ],
+  [
+   "(?<!\\w)č istoga(?!\\w)",
+   "čistoga"
+  ],
+  [
+   "(?<!\\w)žel jezo(?!\\w)",
+   "željezo"
+  ],
+  [
+   "(?<!\\w)Peruvienne(?!\\w)",
+   "peruvienne"
+  ],
+  [
+   "(?<!\\w)x / 2 funte(?!\\w)",
+   "1/2 funte"
+  ],
+  [
+   "(?<!\\w)Akogje(?!\\w)",
+   "Ako je"
+  ],
+  [
+   "(?<!\\w)gutnbašnicom(?!\\w)",
+   "gumbašnicom"
+  ],
+  [
+   "(?<!\\w)sđbe(?!\\w)",
+   "sobe"
+  ],
+  [
+   "(?<!\\w)kao\\|brašno(?!\\w)",
+   "kao brašno"
+  ],
+  [
+   "(?<!\\w)kod ■drugih(?!\\w)",
+   "kod drugih"
+  ],
+  [
+   "(?<!\\w)biti posve ■čista(?!\\w)",
+   "biti posve čista"
+  ],
+  [
+   "(?<!\\w)za’rđalo(?!\\w)",
+   "zarđalo"
+  ],
+  [
+   "(?<!\\w)želježa(?!\\w)",
+   "željeza"
+  ],
+  [
+   "(?<!\\w)đogladiti(?!\\w)",
+   "dogladiti"
+  ],
+  [
+   "(?<!\\w)c mo okolo(?!\\w)",
+   "samo okolo"
+  ],
+  [
+   "(?<!\\w)tj elesn i uzgoj(?!\\w)",
+   "tjelesni uzgoj"
+  ],
+  [
+   "(?<!\\w)svježazraka(?!\\w)",
+   "svježa zraka"
+  ],
+  [
+   "(?<!\\w)sedijete\\^odnese(?!\\w)",
+   "se dijete odnese"
+  ],
+  [
+   "(?<!\\w)Nestl e-a(?!\\w)",
+   "Nestle-a"
+  ],
+  [
+   "(?<!\\w)n\\^oso(?!\\w)",
+   "meso"
+  ],
+  [
+   "(?<!\\w)dugo,\\^ dok(?!\\w)",
+   "dugo, dok"
+  ],
+  [
+   "(?<!\\w)pospješ-uje(?!\\w)",
+   "pospješuje"
+  ],
+  [
+   "(?<!\\w)jedjelo(?!\\w)",
+   "i jelo"
+  ],
+  [
+   "(?<!\\w)itakoudešene(?!\\w)",
+   "i tako udešene"
+  ],
+  [
+   "(?<!\\w)1 0°/",
+   "10°/"
+  ],
+  [
+   "(?<!\\w)Ijepiva(?!\\w)",
+   "ljepiva"
+  ],
+  [
+   "(?<!\\w)kojih e sastoji(?!\\w)",
+   "kojih se sastoji"
+  ],
+  [
+   "(?<!\\w)hlapi vo(?!\\w)",
+   "hlapivo"
+  ],
+  [
+   "(?<!\\w)Kl i je vi na(?!\\w)",
+   "Klijevina"
+  ],
+  [
+   "(?<!\\w)M nož i na sol i o vis i o vrsti(?!\\w)",
+   "Množina soli ovisi o vrsti"
+  ],
+  [
+   "(?<!\\w)Skrobovinu dob(?!\\w)",
+   "Škrobovinu dob"
+  ],
+  [
+   "(?<!\\w)žderu\\.,",
+   "žderu."
+  ],
+  [
+   "(?<!\\w)živce\\.,",
+   "živce."
+  ],
+  [
+   "(?<!\\w)sladom u trsku(?!\\w)",
+   "sladornu trsku"
+  ],
+  [
+   "(?<!\\w)hrani ve(?!\\w)",
+   "hranive"
+  ],
+  [
+   "(?<!\\w)jestvi ici ma(?!\\w)",
+   "jestvi ici ma"
   ]
  ],
  "names": [

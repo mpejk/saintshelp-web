@@ -2,7 +2,7 @@
  "title": "Biserje svetog Ante",
  "author": "Pisac nije naveden",
  "dates": "",
- "about": "Iz molitvenika su uzeti život svetog Ante Padovanskoga te molitve i pobožnosti u njegovu čast; obične molitve, litanije, latinski obredi i pravila društava nisu uzeti",
+ "about": "Molitvenik u čast svetog Ante Padovanskoga: njegov život, pobožnosti i molitve te najpotrebnije obične pobožnosti, kršćanski nauk i pjesme. Nedostaju upisnica i kalendar s početka knjige, kojih se tablice u snimci ne mogu pročitati.",
  "translator": "",
  "edition": "Šesto izdanje, uredništvo »Glasnika sv. Ante«, Visoko, 1915.",
  "written": "do 1915.",
@@ -11,48 +11,504 @@
  "ia": "biserje_sv_ante_molitvenik_1915",
  "evidence": "Predgovor »Štovatelju sv. Ante« potpisan je samo: Visoko (Bosna) na Svijećnicu 1915., i kaže da knjiga izlazi po šesti put. Nihil obstat P. Velimir Martinčević; Imprimatur Sarajevo, 11. veljače 1915. Pisac se nigdje ne navodi.",
  "rights": "Tiskano 1915., pisac nije naveden: javno dobro (nepotpisano djelo, više od 70 godina od izdanja).",
- "start": "^@@Štovatelju",
- "stop": "^@@KRAJ",
+ "start": "^•• Štovatelju",
+ "stop": "^Šta se nalazi u knjizi\\.$",
  "text": [
   [
+   "^Pravila Zadruge sv\\. Ante$[\\s\\S]*?^Padovanskoga\\. >$",
+   "••• Pravila Zadruge svetog Ante Padovanskoga"
+  ],
+  [
+   "^Pogiavlje I\\.$[\\s\\S]*?^Svrha Zadruge\\.$",
+   "Poglavlje I. Svrha Zadruge."
+  ],
+  [
+   "^Poglavlje II\\.$[\\s\\S]*?^Dužnosti\\. DE$",
+   "Poglavlje II. Dužnosti."
+  ],
+  [
+   "^Poglavlje III\\.$[\\s\\S]*?^Uvjeti primanja u Zadrugu\\.$",
+   "Poglavlje III. Uvjeti primanja u Zadrugu."
+  ],
+  [
+   "^Poglavlje IV\\.$[\\s\\S]*?^Plodovi\\.$",
+   "Poglavlje IV. Plodovi."
+  ],
+  [
+   "^Oprosti,$[\\s\\S]*?^Zadruzi\\.$",
+   "••• Oprosti, koji su 4. svibnja 1894. od svete Stolice dozvoljeni ovoj Pobožnoj Zadruzi"
+  ],
+  [
+   "^Svrha Vojske\\.$",
+   "••• Svrha Vojske"
+  ],
+  [
+   "^Sredstva\\.$",
+   "••• Sredstva"
+  ],
+  [
+   "^Članovi\\.$",
+   "••• Članovi"
+  ],
+  [
+   "^Uredba Vojske\\.$",
+   "••• Uredba Vojske"
+  ],
+  [
+   "^Izbor upravnog vijeća\\.$",
+   "••• Izbor upravnog vijeća"
+  ],
+  [
+   "^Imovina podružnice\\.$",
+   "••• Imovina podružnice"
+  ],
+  [
+   "^Upravno vijeće mjesne po\\-$[\\s\\S]*?^družnice\\.$",
+   "••• Upravno vijeće mjesne podružnice"
+  ],
+  [
+   "^Jutarnja molitva\\.$",
+   "••• Jutarnja molitva"
+  ],
+  [
+   "^Večernja molitva\\.$",
+   "••• Večernja molitva"
+  ],
+  [
+   "^Sakramenat ispovijedi\\.$",
+   "••• Sakramenat ispovijedi"
+  ],
+  [
+   "^Prije ispovijedi\\.$",
+   "••• Prije ispovijedi"
+  ],
+  [
+   "^Ispitivanje savjesti\\.$",
+   "••• Ispitivanje savjesti"
+  ],
+  [
+   "^Poslije ispovijedi\\.$",
+   "••• Poslije ispovijedi"
+  ],
+  [
+   "^Pričest\\.$",
+   "••• Pričest"
+  ],
+  [
+   "^Prije pričesti\\.$",
+   "••• Prije pričesti"
+  ],
+  [
+   "^Uzdasi prije sv\\. pričesti\\.$",
+   "••• Uzdasi prije sv. pričesti"
+  ],
+  [
+   "^Poslije pričesti\\.$",
+   "••• Poslije pričesti"
+  ],
+  [
+   "^Molitva sv\\. Hugustina\\.$",
+   "••• Molitva sv. Augustina"
+  ],
+  [
+   "^Put križa,$",
+   "••• Put križa"
+  ],
+  [
+   "^Priprava\\.$",
+   "••• Priprava"
+  ],
+  [
+   "^Dočetna molitva\\.$",
+   "••• Dočetna molitva"
+  ],
+  [
+   "^Posveta presv\\. Srcu Isusovu\\.$",
+   "••• Posveta presv. Srcu Isusovu"
+  ],
+  [
+   "^Spomeni se\\.$",
+   "••• Spomeni se"
+  ],
+  [
+   "^Molitva Mariji za sretnu smrt\\.$",
+   "••• Molitva Mariji za sretnu smrt"
+  ],
+  [
+   "^Molitva pred slikom Majke Božje\\.$",
+   "••• Molitva pred slikom Majke Božje"
+  ],
+  [
+   "^Sva si lijepa\\.$",
+   "••• Sva si lijepa"
+  ],
+  [
+   "^Pobožnost Mlade nedjelje\\.$",
+   "••• Pobožnost Mlade nedjelje"
+  ],
+  [
+   "^Pozdrav sv\\. ocu Frani\\.$",
+   "••• Pozdrav sv. ocu Frani"
+  ],
+  [
+   "^Treći red sv\\. Frane\\.$",
+   "••• Treći red sv. Frane"
+  ],
+  [
+   "^Sv\\. angjelu čuvaru\\.$",
+   "••• Sv. angjelu čuvaru"
+  ],
+  [
+   "^Svetom imenjaku\\.$",
+   "••• Svetom imenjaku"
+  ],
+  [
+   "^Sv\\. Mihovilu\\.$",
+   "••• Sv. Mihovilu"
+  ],
+  [
+   "^Sv\\. Blažu\\.$",
+   "••• Sv. Blažu"
+  ],
+  [
+   "^Sv\\. Juraju\\.$",
+   "••• Sv. Juraju"
+  ],
+  [
+   "^Sv\\. Ivanu Krstitelju\\.$",
+   "••• Sv. Ivanu Krstitelju"
+  ],
+  [
+   "^Sv\\. apoštolim Petru i Pavlu\\.$",
+   "••• Sv. apoštolim Petru i Pavlu"
+  ],
+  [
+   "^Sv\\. Barbari\\.$",
+   "••• Sv. Barbari"
+  ],
+  [
+   "^Litanije sviju svetih\\.$",
+   "••• Litanije sviju svetih"
+  ],
+  [
+   "^Djelo vjere\\.$",
+   "••• Djelo vjere"
+  ],
+  [
+   "^Djelo ufanja\\.$",
+   "••• Djelo ufanja"
+  ],
+  [
+   "^Djelo ljubavi\\.$",
+   "••• Djelo ljubavi"
+  ],
+  [
+   "^Opća ispovjed\\.$",
+   "••• Opća ispovjed"
+  ],
+  [
+   "^Kršćanski nauk\\.$",
+   "••• Kršćanski nauk"
+  ],
+  [
+   "^Misni odgovor\\.$",
+   "••• Misni odgovor"
+  ],
+  [
+   "^Na sprovodu\\.$",
+   "••• Na sprovodu"
+  ],
+  [
+   "^Molitva s potpunim$[\\s\\S]*?^oprostom\\.$",
+   "••• Molitva s potpunim oprostom"
+  ],
+  [
+   "^Strijeljavice skopčane s$[\\s\\S]*?^oprostima\\.$",
+   "••• Strijeljavice skopčane s oprostima"
+  ],
+  [
+   "^Misna pobožnost na čast$[\\s\\S]*?^sv\\. Anti\\.$",
+   "••• Misna pobožnost na čast sv. Anti"
+  ],
+  [
+   "^Pobožnost presv\\. Srcu$[\\s\\S]*?^Isusovu\\.$",
+   "••• Pobožnost presv. Srcu Isusovu"
+  ],
+  [
+   "^Pobožnost bl\\. Djevici$[\\s\\S]*?^Mariji\\.$",
+   "••• Pobožnost bl. Djevici Mariji"
+  ],
+  [
+   "^Neke molitve bl\\. Djevici$[\\s\\S]*?^Mariji\\.$",
+   "••• Neke molitve bl. Djevici Mariji"
+  ],
+  [
+   "^Molitva Bezgrješno —začetoj$[\\s\\S]*?^prije nauka\\.$",
+   "••• Molitva Bezgrješno začetoj prije nauka"
+  ],
+  [
+   "^Krunica \\(rožarje\\) bl\\. Djevice$[\\s\\S]*?^Marije\\.\\*$",
+   "••• Krunica (rožarje) bl. Djevice Marije"
+  ],
+  [
+   "^Pobožnost sv\\. Josipu\\.$[\\s\\S]*?^Litanije o sv\\. Josipu\\.$",
+   "••• Pobožnost sv. Josipu. Litanije o sv. Josipu"
+  ],
+  [
+   "^Molitva sv\\. Josipu za sretnu$[\\s\\S]*?^smrt\\.$",
+   "••• Molitva sv. Josipu za sretnu smrt"
+  ],
+  [
+   "^Molitva sv\\. Josipu za$[\\s\\S]*?^kršćansivo\\.$",
+   "••• Molitva sv. Josipu za kršćanstvo"
+  ],
+  [
+   "^Pravila$[\\s\\S]*?^svjetovnjake\\.$",
+   "••• Pravila Trećega reda sv. oca Frane za svjetovnjake"
+  ],
+  [
+   "^Sv\\. Trifunu, zaštitniku$[\\s\\S]*?^Kotorskom\\.$",
+   "••• Sv. Trifunu, zaštitniku Kotorskom"
+  ],
+  [
+   "^Poglavlje prvo\\.$[\\s\\S]*?^O primanju, novaštvu i zavjetovanju\\.$",
+   "\nPoglavlje prvo. O primanju, novaštvu i zavjetovanju.\n"
+  ],
+  [
+   "^Poglavlje drugo\\.$[\\s\\S]*?^O načinu življenja\\.$",
+   "\nPoglavlje drugo. O načinu življenja.\n"
+  ],
+  [
+   "^Poglavlje treće\\.$[\\s\\S]*?^pravilu\\.$",
+   "\nPoglavlje treće. O službama, pohodu i samome pravilu.\n"
+  ],
+  [
+   "^Pjesme\\.$",
+   "•• Pjesme"
+  ],
+  [
+   "^I\\. Misne pjesme\\.$",
+   "••• I. Misne pjesme"
+  ],
+  [
+   "^II\\. Za svako vrijeme\\.$",
+   "••• II. Za svako vrijeme"
+  ],
+  [
+   "^III\\. Presvetom oltarskom$[\\s\\S]*?^sakramentu\\.$",
+   "••• III. Presvetom oltarskom sakramentu"
+  ],
+  [
+   "^IV\\. ZAdventske pjesme\\.$",
+   "••• IV. Adventske pjesme"
+  ],
+  [
+   "^V\\. Božićne pjesme\\.$",
+   "••• V. Božićne pjesme"
+  ],
+  [
+   "^VI\\. Korizmene pjesme\\.$",
+   "••• VI. Korizmene pjesme"
+  ],
+  [
+   "^VII\\. Uskrsne pjesme\\.$",
+   "••• VII. Uskrsne pjesme"
+  ],
+  [
+   "^VIII\\. Duhovske pjesme\\.$",
+   "••• VIII. Duhovske pjesme"
+  ],
+  [
+   "^XI\\. Pjesme Gospi\\.$",
+   "••• IX. Pjesme Gospi"
+  ],
+  [
+   "^X\\. Sv\\. Ocu Franji Asiškom\\.$",
+   "••• X. Sv. Ocu Franji Asiškom"
+  ],
+  [
+   "^XI\\. Sv\\. Antonu čudotvorcu\\.$",
+   "••• XI. Sv. Antonu čudotvorcu"
+  ],
+  [
+   "^Si kveris mirakula:$[\\s\\S]*?^Egri surgunt sani\\.$",
+   "\nSi kveris mirakula: ⏎ Mors, eror, kalamitas, ⏎ Demon, lepra fugiunt, ⏎ Egri surgunt sani.\n"
+  ],
+  [
+   "^Cedunt mare, vinkula,$[\\s\\S]*?^Juvenes et kani\\.$",
+   "\nCedunt mare, vinkula, ⏎ Membra reskve perditas ⏎ Petunt et akcipiunt ⏎ Juvenes et kani.\n"
+  ],
+  [
+   "^Slava Ocu, slava Sinu,$[\\s\\S]*?^Tako u sve vjekove\\.$",
+   "\nSlava Ocu, slava Sinu, ⏎ Slava Duhu Svetome; ⏎ Kako bješe kroz davninu, ⏎ Tako u sve vjekove.\n"
+  ],
+  [
+   "^Pange, lingva, gloriosi$[\\s\\S]*?^Reks efudit gencium\\.$",
+   "\nPange, lingva, gloriosi ⏎ Korporis misterium, ⏎ Sangviniskve preciosi, ⏎ Kvem in mundi precium ⏎ Fruktus ventri generosi ⏎ Reks efudit gencium.\n"
+  ],
+  [
+   "^“Nobis datus, nobis natus$[\\s\\S]*?^Miro klavsit ordine\\.$",
+   "\nNobis datus, nobis natus ⏎ Eks intakta Virgine, ⏎ Et in mundo konversatus ⏎ Sparso verbi. semine, ⏎ Sui moras. inkolatus ⏎ Miro klavsit ordine.\n"
+  ],
+  [
+   "^In supreme nokte cene \\.$[\\s\\S]*?^Se dat suis manibus\\.$",
+   "\nIn supreme nokte cene . ⏎ Rekumbens kum fratribus ⏎ Observata lege plene ⏎ Cibis in legalibus,\n\nCibum turbe duodene ⏎ Se dat suis manibus.\n"
+  ],
+  [
+   "^Verbum karo, panem verum$[\\s\\S]*?^Sola fides suficit\\.$",
+   "\nVerbum karo, panem verum ⏎ Verbo karnem eficit; ⏎ Fitkve sangvis Kristi merum, ⏎ Etsi sensus deficit, ⏎ Ad firmandum kor sincerum, ⏎ Sola fides suficit.\n"
+  ],
+  [
+   "^Tantum ergo Sakramentum$[\\s\\S]*?^Kompar sit lavdacio\\. Amen\\.$",
+   "\nTantum ergo Sakramentum ⏎ Veneremur cernni,\n\nEt antikvum dokumentum ⏎ Novo cedat ritui ;\n\nPrestet fides suplementum ⏎ Sensuum defektui,\n\nGenitori genitokve ⏎ Lavs et jubilacio, ⏎ Salus, honor, virtus kvokve ⏎ Sit et benedikcio ⏎ Procedenti ab utrokve ⏎ Kompar sit lavdacio. Amen.\n"
+  ],
+  [
+   "^Ponižno se teb' klanjamo,$[\\s\\S]*?^Slatka hrano naše duše!$",
+   "\nPonižno se teb' klanjamo, ⏎ Lice zemlji prigibamo;\n\nO nebeski živi kruše,\n\nSlatka hrano naše duše.\n\nBez prestanka mi hvalimo, ⏎ Ime sveto svi slavimo ⏎ Isukrsta, Božjeg Sina,\n\nUpućena iz visina.\n\nI Djevice okrunjene,\n\nU začeću neoskvrnjene, ⏎ Koja no je Božja mati, ⏎ Da nam bude pomoć dati.\n\nI svetoga Oca Frane, ⏎ Koji nosi svete rane ⏎ Isukrsta propetoga\n\nRad ljubavi umrloga.\n\nI opet se Teb' klanjamo, ⏎ Lice zemlji prigibamo, ⏎ O nebeski živi kruše, ⏎ Slatka hrano naše duše!\n"
+  ],
+  [
+   "^Svet, svet, svet\\.\\n\\nSvet i presvet$[\\s\\S]*?^Slavno ime Marija!$",
+   "\nSvet, svet, svet.\n\nSvet i presvet\n\nIsus u oltarskomu ⏎ Sakramentu svetomu. ⏎ Ne ostavi nas nigdar, ⏎ Blagoslovi nas svigdar, ⏎ Budi s nami svaki čas, ⏎ Isus, Spasitelju naš! ⏎ Slavno budi Ime Isus, ⏎ Slavno ime Marija!\n"
+  ],
+  [
+   "^O pastiri, čudo novo, niste nigda$[\\s\\S]*?^Rodi se u štali radi čovjeka\\.$",
+   "\nO pastiri, čudo novo, niste nigda vidjeli ovo:\n\nU jaslice prigje roditi se Bog,\n\nKoji s neba sigje radi puka svog.\n\nBetlem evo, nij' daleko, znajte, da vam istinu rekoh.\n\nU štalici prostoj. leži djetešce:\n\nNa slamici oštroj kano janješce.\n\nLjub&ev Božja prevelika, primi pravu put čovjeka,\n\nS neba sigje doli radi grješnika,\n\nRodi se u štali radi čovjeka.\n"
+  ],
+  [
+   "^Marija Djeva gledeć uživa — otajstvo,$[\\s\\S]*?^Hl suze roni, kada promotri — ubošivo\\.$",
+   "\nMarija Djeva gledeć uživa — otajstvo, ⏎ Hl suze roni, kada promotri — ubošivo.\n"
+  ],
+  [
+   "^Kakve s' to jasnosti u Betlemu \\?$[\\s\\S]*?^I grjena proštenje nam prosimo\\.'$",
+   "\nKakve s' to jasnosti u Betlemu ? ⏎ Kakvo I' to sad čudo sja u njemu?\n\nO braćo pastiri, ustanite ⏎ I svjetlost. Betlemsku sad vidite.\n\nNebo se veoma prosvjetlilo, ⏎ To mora božansko biti djelo.\n\nPjesmice nebeske sad sam čuo, ⏎ Nijel' se zbilja Mesija rodio ?\n\nGlase sam angjelske razumio, ⏎ Nebesa usjana opazio.\n\nHngjeli ako su i pjevali, ⏎ Takovu pjesmu još nisu odali.\n\nSvi dakle k Betlemu potecimo\n\nI dare Mesiji ponesimo!\n\nNjemu se duboko poklonimo ⏎ I grjena proštenje nam prosimo.'\n"
+  ],
+  [
+   "^Veselje ti navješćujem, puče kr\\-$[\\s\\S]*?^Uvjeke, Amen! Uvjeke, Amen\\.$",
+   "\nVeselje ti navješćujem, puče kršćanski,\n\nJerbo se kralj u Betlemu rodi nebeski.\n\nJoš mali u štali; * Kog stvorenje svako slavi, sE\n\nŠtuje, diči, jer je pravi\n\nOn naš Spasitelj i Otkupitelj.\n\nPored njega stoji majka, Djeva Marija, ⏎ Ter sveg svjeta Spasitelja ljepo povija; ⏎ Njeg goji i doji * Uspavkuje i njeguje, ⏎ Spavkaj, spavkaj popjevuje\n\nU koljevčici i na slamici.\n\nTad govore njem pastiri stojeć na vrati:\n\nO pastiru svih pastira, k nam se obrati,\n\nDogjosmo, donjesmo * Darove ti prikazati,\n\nJanje mljeko i sir dati.\n\nSlatki Isuse, k nam obrati se!\n\nMajko Božja i Josipe, molite za nas!\n\nKoji smo se kod Betlema skupili danas.\n\nDa naše srdašce * Pokoj bude Božjem ⏎ Sinu\n\nIsukrstu, Gospodinu:\n\nUvjeke, Amen! Uvjeke, Amen.\n"
+  ],
+  [
+   "^Porodi nam se kralj nebeski$[\\s\\S]*?^I na mladom ljetu svega obilje!$",
+   "\nPorodi nam se kralj nebeski ⏎ Od Marije, čiste Djevice.\n\nNa tom mladom ljetu veselimo se, ⏎ Mladoga kralja mi molimo.\n\nPo njemu. sl'jedi sveti Stjepan, ⏎ Prvi mučenik Gospoda Boga.\n\nSveti Ivan preljubljeni, ⏎ Megj apoštoli preodabrani.\n\nMalu dječicu pomoriše, ⏎ Za ime Božje kano ovčice.\n\nToma, biskup skupa mučenik, ⏎ A Tomino ime to je blaženo.\n\nSilvestar papa k njim se pridruži, ⏎ Koga na nebesi okruniše.\n\nObrezovanje, što se govori, ⏎ Nam za spasenje imenuje se.\n\nSveta tri kralja dare nose: ⏎ Tamjan i zlato, plemenitu mast.\n\nO mi svi Božji kršćenici ⏎ Mladomu kralju dare nosimo!\n\nHvaljeno budi sveto Trojstvo, ⏎ Hvalu svi dajmo Gospodu Bogu.\n\nDaj nam, Bože, zdravlje i veselje, ⏎ I na mladom ljetu svega obilje!\n"
+  ],
+  [
+   "^Kraljice neba, raduj se\\. Hlleluja!$[\\s\\S]*?^Jer kog si dostojna bila nosit\\. Alleluja!$",
+   "\nKraljice neba, raduj se. Hlleluja! ⏎ Jer kog si dostojna bila nosit. Alleluja!\n"
+  ],
+  [
+   "^Uskrsnu, kako je rekao\\. Alleluja!$[\\s\\S]*?^Moli Boga za nas\\. Alleluja!$",
+   "\nUskrsnu, kako je rekao. Alleluja! ⏎ Moli Boga za nas. Alleluja!\n"
+  ],
+  [
+   "^i\\. Na Uskrsa dan toga,$[\\s\\S]*?^Pomiluj nas, naš Spasu!$",
+   "\ni. Na Uskrsa dan toga, ⏎ Sina Boga vječnoga,\n\nPripjev. Veseo glas uzdignimo, ⏎ Ter Isusa dičimo. Alleluja!\n\n2. Uskrsnuvši povoljno, ⏎ Spasi ljudstvo nevoljno.\n\n3. Slava pobjeditelju, ⏎ Našemu Spasitelju!\n\n4. Njegovom bo pobjedom ⏎ Rastasmo se jur s bjedom.\n\n5. Radujte se, kršćani, ⏎ Jer nas Isus obrani!\n\n6. Satre kletvu žalosti, ⏎ Pribaviv nam milosti.\n\n7. Grjeha se okanimo, ⏎ I život promijenimo !\n\n8. Gorke smrti u času, ⏎ Pomiluj nas, naš Spasu!\n"
+  ],
+  [
+   "^Prejasna kraljice, raja sveg čar!$[\\s\\S]*?^Ah, ne uskrati nam svoju pomoć!$",
+   "\nPrejasna kraljice, raja sveg čar!\n\nČista si, Djevice, Višnjega dar. ⏎ Svrati, ah, svrati k nam milosni gled, ⏎ Djevo preslatka, ti nebeski cvjet!\n\nZvjezda nam ufanja, obzorja kras,\n\nNebom uzvišena, sjećaj se nas! ⏎ Svrni, o vogjice, premila ti, ⏎ Milosne na nas sad svoje oči!\n\nLjubezna Djevo, sad bjednima svud\n\nGorki gle steže jad svima nam grud. ⏎ Pogled, moguća, ah, svrni k nam daj, ⏎ Lječi, ublaži pregorke nas daj!\n\nSmrtni kad dogje čas, bit valja boj! ⏎ Majko, kod sviju nas ljubezno stoj! ⏎ Radost prosinut će crnu tad noć; ⏎ Ah, ne uskrati nam svoju pomoć!\n"
+  ],
+  [
+   "^O Franjo, ti sveti i slavni oče,$[\\s\\S]*?^I vazda svi skupa sveca slaviti\\.$",
+   "\nO Franjo, ti sveti i slavni oče, ⏎ Na tvoju slavu ja pjevat poče.\n\nPuk. Pokaži, o Franjo, Isusa rane ⏎ I moli za grješne sve nas kršćane.\n\nVinograd vele drag ti jesi rodni, ⏎ Iz koga izlaze sinovi plodni:\n\nKao što sunašce ti svim isteče. ⏎ Preželjno nam blago nebesko steče.\n\nZato smo mi dužni tebe hvaliti ⏎ I vazda svi skupa sveca slaviti.\n"
+  ],
+  [
+   "^Zdrav, Hntune čudotvorče!$[\\s\\S]*?^Budi uvjek štit naš jak!$",
+   "\nZdrav, Hntune čudotvorče! ⏎ Ti Isusa grlit poče ⏎ Za života jošte svog:\n\nTi stvorenje, a On Bog. ⏎ Sad si zato svetac svjeta ⏎ I zavjetna škrinja sveta.\n\nMi pružamo ruke svi:\n\nDa nas braniš, čuvaš ti!\n\nZa zdravlje te bolni mole, ⏎ Pogledaj im teške bole; ⏎ Čudotvorno uslišaj ⏎ Njima molbe i vapaj! ⏎ Ne odbaci svete dare, ⏎ Što ti nosi pred oltare: ⏎ Gorkih suza gorak boj ⏎ I raskajan život svoj.\n\nA mi drugi slabi ljudi ⏎ Grješne volje, grješne ćudi: ⏎ Utišaj nam strasti vir,\n\nNek nas prate Bog i mir! ⏎ I kad na nas kušnja pane, ⏎ Rasvjetli nam mračne dane;\n\nTi, božanske moći znak,\n\nBudi uvjek štit naš jak!\n"
+  ],
+  [
+   "^Iz zemaljske suzne doli$[\\s\\S]*?^Ti nam čuvaj sav naš rod!$",
+   "\nIz zemaljske suzne doli ⏎ Uzdižemo k tebi glas: ⏎ Sveti Anto, moli za nas ⏎ Sada i na smrtni čas!\n\nNevolja nas teška tišti, ⏎ Utjehe nam s neba daj, ⏎ Oproštenje svim nam išti ⏎ I nebeski sjajni. raj.\n\nSpasitelja za nas prosi, ⏎ Kog na rukam nevinim ⏎ Već na zemlji držao si, ⏎ Da nam pokoj dade svim.\n\nTi se njemu za nas moli ⏎ Bio danak ili noć,\n\nEda nakon patnja, boli,\n\nZavrjedimo k tebi doć.\n\nDaj se sjeti, Anto sveti, ⏎ Potištenog puka svog, ⏎ Koji trudno cilju stupa, ⏎ Nek mu sreću dade Bog.\n\nOd ljutoga dugog boja ⏎ Već nam slabe sile sve, ⏎ Al je moćna pomoć tvoja, ⏎ Svladat ćemo dušmane.\n\nTi nas vodi, čuvaj, štiti,\n\nS vragom lak će bit nam boj; ⏎ Pobjeda će naša biti:\n\nTi iza nas vazda stoj.\n\nTi nam spasi sve Hrvate, ⏎ Što ih svjetom ima god, ⏎ Da na pravi put se vrate, ⏎ Ti nam čuvaj sav naš rod!\n"
+  ],
+  [
+   "^Gospodine, smiluj se!\\nKriste, smiluj se!\\nGospodine, smiluj se!\\nKriste, čuj nas!\\n$[\\s\\S]*?^lite za nas!$",
+   "\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Duše Sveti, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Sveta Marijo, ⏎ Sveta Bogorodice, ⏎ Sveta Dijevo djevica, ⏎ Sveti Mihovile, ⏎ Sveti Gabrijele, ⏎ Sveti Rafajele, ⏎ Svi sveti angjeli i arkangjeli, molite za nas! ⏎ Svi sveti zborovi blaženih duhova, molite za nas! ⏎ Sveti Ivane Krstitelju, moli za nas! ⏎ Sveti Josipe, moli za nas! ⏎ Svi sveti patrijarke i proroci, molite za nas! ⏎ Sveti Petre, ⏎ Sveti Pavle, ⏎ Sveti Andrija, ⏎ Sveti Jakove, ⏎ Sveti Ivane, ⏎ Sveti Toma, ⏎ Sveti Jakove, ⏎ Sveti Filipe, ⏎ Sveti Baritole, ⏎ Sveti Mateju, ⏎ Sveti Šimune, ⏎ Sveti Tadija, ⏎ Sveti Maiija, ⏎ Sveti Barnaba, ⏎ Sveti Luka, ' ⏎ Sveti Marko, ⏎ Svi sveti apostoli i evangelisti, molite za nas! ⏎ [SBU PZ IJOI ⏎ Svi sveti učenici Gospodinovi, ⏎ Svi sveti mladenci, ⏎ Sveti Stjepane, ⏎ Sveti Lovro, ⏎ Sveti Vinko, ⏎ Sveti Fabijane i Sebastijane, ⏎ Sveti Ivane i Pavle, ⏎ Sveti Kuzma i Damjane, ⏎ Sveti Gervaziju i Protaziju, ⏎ Svi sveti mučenici Gospodinovi, ⏎ Sveti Silvestre, ⏎ Sveti Grgure, ⏎ Sveti Ambroža, ⏎ Sveti Augustine, ⏎ Sveti Jeronime, ⏎ Sveti Martine, ⏎ Sveti Nikola, ⏎ Svi sveti biskupi i ispovjedaoci, molite za nas! ⏎ Svi sveti učitelji, molite za nas! ⏎ ISEU PZ |SBU BZ ⏎ \"lotu ⏎ SBU BZ IJIJOUI iSEU PBZ IJOLU o11[om ⏎ Sveti Antune, ⏎ Sveti Benedikte, ⏎ Sveti Bernarde, ⏎ Sveti Dominiče, ⏎ Sveti Franjo, ⏎ Svi sveti misnici i dijaci, ⏎ Svi sveti redovnici i pustinjaci, ⏎ Sveta Marijo Magdaleno, ⏎ Sveta Agato, ⏎ Sveta Lucijo, ⏎ Sveta Janjo,. ⏎ Sveta Cecilijo, ⏎ Sveta Katarino, ⏎ Sveta Anastazijo, ⏎ Sve svete djevice i udovice, molite za nas! ⏎ Svi sveci i svetice Božje, molite za nas!\n"
+  ],
+  [
+   "^Pereunt perikula,$[\\s\\S]*?^Dikant Paduani\\.$",
+   "\nPereunt perikula, ⏎ Cesat et necesitas. ⏎ Narent hi, kvi senciunt, ⏎ Dikant Paduani.\n"
+  ],
+  [
+   "^Gospodine, smiluj se!\\nKriste, smiluj se!\\nGospodine, smiluj se!\\nKriste, čuj nas!\\nKriste, usliši nas!\\nOče nebeski, Bože, smiluj nam se!$[\\s\\S]*?^Kriste, smiluj se!\\n\\nGospodine, smiluj se!$",
+   "\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Duše sveti, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Sveta Marijo, moli za nas! ⏎ Sveta Bogorodice, moli za nas! ⏎ Sveta Dijevo djevica, moli za nas! ⏎ Sveti Anto, gorljivi apoštole, ⏎ Sveti Anto, urese svoga svetoga reda, ⏎ Sveti Anto, diko sv. Frane, ⏎ Sveti Anto, ljubitelju siromaštva, ⏎ Sveti Anto, izglede poslušnosti, ⏎ Sveti Anto, ogledalo odricanja i mrtvenja, ⏎ Sveti Anto, ljiljane djevičanstva,. ⏎ Sveti Anto, miomirisna posudo čistoće, ⏎ Sveti Anto, uzore ćudorednosti, ⏎ Sveti Anto, vatro ljubavi, ⏎ Sveti Anto, krasoto nebeska, ⏎ Sveti Anto, škrinjo zavjetna, ⏎ Sveti Anto, čuvaoče božanskoga znanja, ⏎ Sveti Anto, trubljo evangjeoska, ⏎ Sveti Anto, stupe Crkve, ⏎ Sveti Anto, učitelju istine, ⏎ Sveti Anto, vjesniče milosti, ⏎ Sveti Anto, revnitelju duša, ⏎ Sveti Anto, utočišće zapuštenih, ⏎ Sveti Anto, utjeho žalosnih, ⏎ Sveti Anto, uskrisitelju mrtvih, ⏎ Sveti Anto, opačina, iskorjenitelju ⏎ Sveti Anto, uzore krjeposti, ⏎ Sveti Anto, kladivo krivo- vjeraca, ⏎ Sveti Anto, svjetlo nevjernika, ⏎ Sveti Anto, ispitatelju srdaca, ⏎ Sveti Anto, mučeniče željom, ⏎ Sveti Anto, trepete zlih duhova, ⏎ Sveti Anto, neprestani čudotvorče, ⏎ Sveti Anto, nalazitelju izgubljenih stvari, ⏎ Milostiv budi, — oprosti nam ⏎ Gospodine! ' ⏎ Milostiv budi, — usliši nas, Gospodine! ⏎ Od svakoga zla, oslobodi nas, Gospodine! ⏎ Od svakoga grijeha, ⏎ Od zasjeda vražjih, ⏎ Od kuge, glada i rata, ⏎ Od smrti vječne, ⏎ Po zaslugama sv. Ante, ⏎ Po gorućoj ljubavi njegovoj, ⏎ Po_ revnim propovijedima ( njegovim, ⏎ Po želji njegovoj za mučeništvom, ⏎ Po ustrajnoj njegovoj poslušnosti, siromaštvu i čistoći, ⏎ Po žarkoj njegovoj ljubavi, kojom se učini dostojan, da te kao maleno djetešce primi na ruke svoje, ⏎ Na dan sudnji, ⏎ Mi grješnici, Tebe molimo, usliši nas! ⏎ Da se dostojiš na pravu nas pokoru ganuti, ⏎ Da se dostojiš oganj svete ljubavi svoje u nama uspaliti, ⏎ Da se dostojiš dati nam svetog Antu za zaštitnika i zagovornika, ⏎ Da nam po zaslugama sv. ⏎ Ante podijeliš pravo pokajanje, duboku poniznost i dar svetoga razmišljanja, ⏎ Da nam pomogneš po zagovoru sv. Ante potpuno pridobiti gjavla, svijet tijelo, ⏎ Da se dostojiš sve one pomoći, koji svetog Antu u svojim nevoljama budu (— zazivali, ⏎ Da se dostojiš uslišati nas, ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se, ⏎ Gospodine! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se!\n"
+  ],
+  [
+   "^Gospodine, smiluj se!\\nKriste,\\. smiluj se!$[\\s\\S]*?^jehe svijeta, usliši nas, Go\\-\\nspodine!$",
+   "\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, ⏎ Duše Sveti, Bože, ⏎ Sveto Trojstvo, jedan Bože, ⏎ Srce Isusa, Sina Oca vječnoga, smiluj nam se! ⏎ Srce Isusovo, u krilu Djevice Majke od Duha Svetoga sazdano, ⏎ Srce Isusovo, s Riječju Božjom bitno sjedinjeno, ⏎ Srce Isusovo, veličanstva beskrajnoga, ⏎ Srce Isusovo, hrame Božji sveti, ⏎ Srce Isusovo, šatore Svevišnjega, ⏎ Srce Isusovo, kućo Božja i vrata nebeska, ⏎ Srce Isusovo, goruća peći ljubavi, ⏎ Srce Isusovo, pravde i ljubavi pohrano, ⏎ Srce Isusovo, dobrote i ljubavi puno, ⏎ Srce Isusovo, sviju krjeposti bezdno, ⏎ Srce Isusovo, predostojno, ⏎ Srce Isusovo, kralju i središte sviju srdaca, ⏎ Srce Isusovo, u kojem je sve blago mudrosti i znanja, ⏎ Srce Isusovo, u kojem stanuje sva punina Božanstva, svake hvale ⏎ Srce Isusovo, koje je Ocu jako omiljelo, ⏎ Srce Isusovo, od kojega punine svi mi primismo, ⏎ Srce Isusovo, željo brežuljaka vječnih, ⏎ Srce Isusovo strpljivo mnogoga milosrgja, ⏎ Srce Isusovo bogato za sve, koji Te zazivlju, ⏎ Srce Isusovo, izvore života i svetosti, ⏎ Srce Isusovo, pomirbo za grijehe naše, ⏎ Srce Isusovo, pogrdama nasićeno, ⏎ Srce Isusovo, zbog opačina naših satrveno, ⏎ Srce Isusovo, sve do smrti poslušno postalo, ⏎ Srce Isusovo, kopljem probodeno, ⏎ Srce Isusovo, izvore sve utjehe, ⏎ Srce Isusovo, živote i uskrsnuće naše, ⏎ Srce Isusovo, žrtvo grijeha, ⏎ Srce Isusovo, spasenje onima, koji se u Te ufaju, ⏎ Srce Isusovo, ufanje onima, koji u Tebi umiru, ⏎ Srce Isusovo, slasti sviju svetih, ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine!\n"
+  ],
+  [
+   "^Gospodine, smiluj se!\\nKriste, smiluj se!\\nGospodine, smiluj se!\\nKriste, čuj nas!\\nKriste, usliši nas!\\nOče, nebeski Bože, smiluj nam se!$[\\s\\S]*?^Gospodine!$",
+   "\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Duše Sveti, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Sveta Marijo, moli za nas! ⏎ Sveta Bogorodice, ⏎ Sveta Dijevo djevica, ⏎ Majko Kristova, ⏎ Majko Božje milosti, ⏎ Majko prebistra, ⏎ Majko prečista, ⏎ Majko neoskvrnuta, ⏎ Majko netaknuta, ⏎ Majko ljubezna, ⏎ Majko divna, ⏎ Majko dobrog savjeta, ⏎ Majko Stvoriteljeva, ⏎ Majko Spasiteljeva, ⏎ Djevice premudra, ⏎ Djevice časna, ⏎ Djevice hvale dostojna, ⏎ Djevice moguća, ⏎ Djevice milostiva, ⏎ Djevice vjerna, ⏎ Ogledalo pravde, ⏎ Prijestolje mudrosti, ⏎ Uzroče naše radosti, ⏎ Posudo duhovna, ⏎ Posudo poštovana, ⏎ Posudo uzorna pobožnosti, ⏎ Ružice tajinstvena, ⏎ Tornju Davidov, ⏎ Tornju bjelokosni, ⏎ Kućo zlatna, ⏎ Skrinjo zavjetna, ⏎ Vrata nebeska, ⏎ Zvijezdo jutarnja, ⏎ Zdravlje bolesnih, ⏎ Utočište grješnih, ⏎ Utjeho žalosnih, ⏎ Pomoćnice kršćana, ⏎ Kraljice angjela, ⏎ Kraljice patrijarka, ⏎ Kraljice proroka, ⏎ Kraljice apostola, ⏎ Kraljice mučenika, ⏎ Kraljice ispovjedalaca, ⏎ Kraljice djevica, ⏎ Kraljice sviju svetih, ⏎ Kraljice bez grijeha istočnoga začeta, ⏎ Kraljice svete krunice, ⏎ Kraljice franjevačkoga reda, ⏎ * Ovaj zaziv moraju moliti svi sinovi i kćeri 1., II. i II. reda sv. Franje, ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se, Gospodine!\n"
+  ],
+  [
+   "^Gospodine, smiluj se!\\nKriste, smiluj se!\\nGospodine, smiluj se!\\nKriste, čuj nas!\\nKriste, usliši nas!\\n$[\\s\\S]*?^spodine!$",
+   "\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Duše Sveti, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Sveta Marijo, moli za nas! ⏎ Sveti Josipe, ⏎ Slavni sine Davida, ⏎ Svjetlosti patrijarka, ⏎ Zaručniče Bogorodice, ⏎ Stidljivi čuvaru Djevice, ⏎ Hranitelju Sina Božjega, ⏎ Brižljivi branitelju Krista, ⏎ Glavaru slavne obitelji, ⏎ Josipe prepravedni, ⏎ Josipe prečisti, ⏎ Josipe premudri, ⏎ Josipe prejaki, ⏎ Josipe prepokorni, ⏎ Josipe prevjerni, ⏎ Ogledalo strpljivosti, ⏎ Ljubitelju siromaštva, ⏎ Uzore radnika, ⏎ Diko obiteljskog života, ⏎ Čuvaru djevica, ⏎ Potpornju obitelji, ⏎ Utjeho nevoljnih, ⏎ Nado bolesnih, ⏎ Zaštitniče umirućih, ⏎ Trepete zlih duhova, ⏎ Pokrovitelju svete Crkve, ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine!\n"
+  ],
+  [
+   "^Sveti Fraho,, revni našljed\\- \\|$[\\s\\S]*?^Kriste, smiluj se!\\nGospodine, smiluj se!$",
+   "\n••• Pobožnost sv. Frani Asiškom\n\nLitanije o sv. ocu Frani.\n\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Duše Sveti, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Sveta Marijo, moli za nas! ⏎ Sveta Bogorodice, ⏎ Sveta Dijevo djevica, ⏎ Sveti oče Frano, preziratelju svijeta, ⏎ Sveti Frano, revni našljedniče Isukrstov, ⏎ Sveti Frano, utemeljitelju triju svetih redova, ⏎ Sveti Frano, čvrsti stupe katoličke Crkve, ⏎ Sveti Frano, učitelju poslušnosti, ⏎ Sveti Frano, ogledalo poniznosti, ⏎ Sveti Frano, ljubitelju siromaštva, ⏎ Sveti Frano, ljiljane čistoće, ⏎ Sveti Frano, primjere krotkosti, ⏎ Sveti Frano, gorljivi ljubitelju Boga, ⏎ Sveti Frano, uzore u ljubavi bližnjega, ⏎ Sveti Frano, odlični izglede evangjeoskih krjeposti, ⏎ Sveti Frano, mužu po Srcu Božjem, ⏎ Sveti Frano, pobjeditelju zlih duhova, ⏎ Sveti Frano, prava sliko propetoga Spasitelja, ⏎ Sveti Frano, sa pet rana narešeni prijatelju Božji, ⏎ Sveti Frano, neprestano čudovište Previšnjega, ⏎ Sveti Frano, gorući serafe od ljubavi k Bogu, ⏎ Sveti Frano, veliki patrijarko ubogih, ⏎ Sveti Frano, rasvjetljeni proroče, ⏎ Sveti Frano, gorljivi apoštole, ⏎ Sveti Frano, mučeniče božanske ljubavi, ⏎ Sveti Frano, divni ispovjedaoče, ⏎ Sveti Frano, strogi čuvaoče djevičanske čistoće, ⏎ Sveti Frano, slavni sugragjanine svih svetih, ⏎ Sveti Frano, mogući zagovorniče kod Boga, ⏎ Sveti Frano, utemeljitelju našega svetoga reda, moli za nas! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se, Gospodine! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se!\n"
+  ],
+  [
+   "^Ja$[\\s\\S]*?^Gospodine, ne kazni!$",
+   "Ja sam pako nevoljan i siromah: pomozi mi, Bože!\n\nTi si moj pomoćnik i izbavitelj: Gospodine, ne kazni!"
+  ],
+  [
+   "^Slava Ocu i Sinu i Duhu$[\\s\\S]*?^koE ko šieike\\]$",
+   "\nS. Slava Ocu i Sinu i Duhu Svetom, ⏎ P. Kako bijaše na početku, tako sada, vazda i u vijeke vjekova. Amen. ⏎ S. Spasi sluge svoje, ⏎ P. Koji ufaju u Te, Bože moj! ⏎ S. Budi nam, Gospodine, čvrsta obrana ⏎ P. Proti neprijatelju. ⏎ S. Ništa ne opravio neprijatelj proti nama, ⏎ P. Ni sin zlobe ne nahudio nama! ⏎ S. Gospodine, ne postupaj s nama po grijesima našim ⏎ P. I ne plaćaj nam po krivicama našim! ⏎ S. Molimo za papu našega N.! ⏎ P. Uzdrži ga, Gospodine, poživi i blaženim učini na zemlji i ne metni ga na dušu neprijateljem njegovim! ⏎ S. Molimo za cara i kralja našega apoštolskoga N.! ⏎ P. Spasi, Gospodine, kralja našega i usliši nas na onaj dan, kad te zazovemo. ⏎ S. Molimo za dobročinitelje naše! ⏎ P. Dostoj se, Gospodine, naplatiti svima, koji nam dobro čine, porad imena tvoga životom vječnim. Amen. ⏎ S. Molimo za vjerne mrtve! ⏎ P. Pokoj vječni daruj im, Gospodine, i svijetlila im svjetlost vječna! ⏎ S. Počivali u miru! ⏎ P. Amen. ⏎ S. Molimo takogjer za braću svoju nenazočnu! ⏎ P. Spasi sluge svoje, koji ufaju u Tebe, Bože moj! ⏎ S. Pošalji im, Gospodine, pomoć sa svetišta ⏎ P. I brani ih sa Siona! ⏎ S. Gospodine, usliši molitvu moju ⏎ P. I vapaj moj Tebi dogji! ⏎ S. Gospodin s vami ⏎ P. I s duhom tvojim.\n"
+  ],
+  [
+   "^nas milostivo neizrecivim milo\\-$[\\s\\S]*?^srgjem svojim, ter nas odrješi od$",
+   "nas milostivo neizrecivim milosrgjem svojim, ter nas odrješi od"
+  ],
+  [
+   "^Preslatki Isuse, ne budi mi$[\\s\\S]*?^izmoli\\. Lav XIII\\. 1878\\.\\) MENA$",
+   "Preslatki Isuse, ne budi mi sudac, nego spasitelj!\n\n(Oprost 50 dana, kolikogod se puta izmoli. Pio IX. 1851.).\n\nO Marijo, bez grijeha začeta, moli za nas, koji se Tebi utječemo.\n\n(Oprost 100 dana jedanput u danu. Lav XIII. 1884.).\n\nBlagoslovljeno sveto i bezgrješno začeće Bl. Djevice Marije!\n\n(Oprost 300 dana kolikogod se puta izmoli. Lav XIII. 1878.)."
+  ],
+  [
+   "^Preporuke,$[\\s\\S]*?^koje običaje naš puk u jutro i u$",
+   "••• Preporuke, koje običaje naš puk u jutro i u večer na zajedničkoj kućnoj molitvi govoriti"
+  ],
+  [
+   "^Misnik: In nomine Patris, et Filii et Spi\\-$[\\s\\S]*?^Gloria tibi, Domine\\.$",
+   "\nMisnik: In nomine Patris, et Filii et Spiritus Sankti. Amen. Introibo itd. ⏎ Poslužnik: Ad Deum, kvi letifikat juventutem meam. ⏎ M. Judika me itd. ⏎ P. Kvia tu es, Deus, fortitudo mea, kvare me repulisti, et kvare tristis incedo, dum afligit me inimikus? ⏎ M. Emite itd. ⏎ P. Et introibo ad altare Dei, ad Deum, kvi letifikat juventutem meam. ⏎ M. Konfitebor itd. ⏎ P. Spera in Deo, kvoniam adhuk konfitebor ili, salutare vultus mei et Deus meus. ⏎ M. Gloria itd. ⏎ P. Sikut erat in principio, et nunk, et semper et in sekula sekulorum! Amen. ⏎ M. Introibo itd. (U misi za mrtve počima se odavle.) ⏎ P. Ad Deum, kvi letifikat juventutem meam. ⏎ M. Adjutorium itd. ⏎ P. Kvi fecit celum et teram. ⏎ M. Konfiteor itd. ⏎ P. Mizereatur tui omnipotens Deus et dimisis pekatis tuis perdukat te ad vitam eternam. ⏎ M. Amen. ⏎ P. Konfiteor Deo omnipotenti, beate Marie semper Virgini, beato Mikaeli Arkangelo, beato Joani Baptiste, sanktis apostolis Petro et Paulo, (beato patri nostro Francisko), omnibus sanktis et tibi, pater, kvia pekavi nimis kogitacione, verbo et opere: mea kulpa, mea kulpa, mea maksima kulpa. Ideo prekor beatam Mariam semper Virginem, beatum Mikaelem Arkangelum, beatum Joanem Baptistam, sanktos apostolos Petrum et Paulum (beatum patrem nostrum Franciskum), omnes sanktos et te, pater, orare pro me ad Dominum Deum nostrum. ⏎ M. Mizereatur itd. ⏎ P. Amen. ⏎ M. Indulgenciam itd. ⏎ P. Amen. ⏎ M. Deus itd. ⏎ P. Et plebs tua letabitur in te. ⏎ M. Ostende itd. ⏎ P. Et salutare tuum da nobis. ⏎ M. Domine itd. ⏎ P. Et klamor meus ad te veniat. ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Kirie eleison ⏎ P. Kirie eleison ⏎ M. Kirie eleison ⏎ P. Kriste eleison ⏎ M. Kriste eleison ⏎ P. Kriste eleison ⏎ M. Kirie eleison ⏎ P. Kirie eleison ⏎ M. Kirie eleison. Gloria itd. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ Na koncu molitava: ⏎ M. Per omnia sekula sekulorum. ⏎ P. Amen. ⏎ Kad se svrši epistola i misnik malo dadne znak glavom, rekne poslužnik: ⏎ Deo gracias! ⏎ M. Dominus itd. ⏎ P. Et kum spiritu tuo! ⏎ M. Sekvencia itd. ⏎ P. Gloria tibi, Domine! ⏎ Kad se svrši evangjelje rekne poslužnik: ⏎ Laus tibi, Kriste! ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Orate, fratres. ⏎ P. Suscipiat Dominus sakrificium de manibus tuis ad laudem et gloriam nominis sui, ad utilitatem kvokve nostram, totiuskve Eklezie sue sankte. ⏎ M. Per omnia sekula sekulorum. ⏎ P. Amen. ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Sursum korda. ⏎ P. Habemus ad Dominum. ⏎ M. Gracias agamus Domino Deo nostro. ⏎ P. Dignum et justum est. ⏎ M. Per omnia sekula sekulorum. ⏎ P. Amen. ⏎ M. ... et ne nos indukas in tentacionem. ⏎ P. Sed libera nos a malo. ⏎ M. Per omnia sekula sekulorum. ⏎ P. Amen. ⏎ M. Paks Domini sit semper vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Per omnia sekula sekulorum. ⏎ P. Amen. ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Ite misa est, ili: Benedikamus Domino. ⏎ P. Deo gracias! (U mrtvačkoj misi: M.: Rekvieskant in pace. P. Amen.) ⏎ M. Dominus vobiskum. ⏎ P. Et kum spiritu tuo. ⏎ M. Initium itd. ⏎ P. Gloria tibi, Domine. ⏎ P. (Kad se svrši zadnje evangjelje): Deo gracias!\n"
+  ],
+  [
    "^(?:[IVXL]+\\.\\s*\\n+)?Na\\ nebesih\\ i\\ na\\ zemlji[\\s\\S]*?Sigurno\\ će\\ u\\ raj\\ doći\\.[^\\n]*$",
-   "\n##Na nebesih i na zemlji\n\nNa nebesih i na zemlji⏎Velike su njeg've moći;⏎Za spasenje čije moli,⏎Sigurno će u raj doći.\n"
+   "\n••• Na nebesih i na zemlji\n\nNa nebesih i na zemlji⏎Velike su njeg've moći;⏎Za spasenje čije moli,⏎Sigurno će u raj doći.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Ljudska\\ podlost,\\ vražja\\ napast,[\\s\\S]*?Pasti\\ neće\\ zacijelo\\.[^\\n]*$",
-   "\n##Ljudska podlost, vražja napast\n\nLjudska podlost, vražja napast,⏎Ako draže duh i tijelo,⏎Tko se Anti izručao,⏎Pasti neće zacijelo.\n"
+   "\n••• Ljudska podlost, vražja napast\n\nLjudska podlost, vražja napast,⏎Ako draže duh i tijelo,⏎Tko se Anti izručao,⏎Pasti neće zacijelo.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Izgubljeno\\ i\\ oteto[\\s\\S]*?Njegovome\\ vazda\\ sjati\\.[^\\n]*$",
-   "\n##Izgubljeno i oteto\n\nIzgubljeno i oteto⏎Na zamolbu brzo vrati;⏎A nada će štićeniku⏎Njegovome vazda sjati.\n"
+   "\n••• Izgubljeno i oteto\n\nIzgubljeno i oteto⏎Na zamolbu brzo vrati;⏎A nada će štićeniku⏎Njegovome vazda sjati.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Sljepim\\ vid\\ je,\\ n'jemim\\ govor,[\\s\\S]*?Tvrdom\\ vjerom\\ zaklinjao\\.[^\\n]*$",
-   "\n##Sljepim vid je, n'jemim govor\n\nSljepim vid je, n'jemim govor,⏎Gluhim sluh je Anto dao,⏎Kadgod ga je samo b'jednik⏎Tvrdom vjerom zaklinjao.\n"
+   "\n••• Sljepim vid je, n'jemim govor\n\nSljepim vid je, n'jemim govor,⏎Gluhim sluh je Anto dao,⏎Kadgod ga je samo b'jednik⏎Tvrdom vjerom zaklinjao.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?On\\ tisuće\\ spasio\\ je,[\\s\\S]*?Kada\\ njemu\\ zavapiše\\.[^\\n]*$",
-   "\n##On tisuće spasio je\n\nOn tisuće spasio je,⏎U oluji kad zdvojiše,⏎Izveo je spete sužnje,⏎Kada njemu zavapiše.\n"
+   "\n••• On tisuće spasio je\n\nOn tisuće spasio je,⏎U oluji kad zdvojiše,⏎Izveo je spete sužnje,⏎Kada njemu zavapiše.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Bolne\\ duše,\\ bolnog\\ t'jela[\\s\\S]*?Upravite\\ k\\ njemu\\ pute\\.[^\\n]*$",
-   "\n##Bolne duše, bolnog t'jela\n\nBolne duše, bolnog t'jela⏎On liječi rane ljute.⏎Želite li ozdraviti,⏎Upravite k njemu pute.\n"
+   "\n••• Bolne duše, bolnog t'jela\n\nBolne duše, bolnog t'jela⏎On liječi rane ljute.⏎Želite li ozdraviti,⏎Upravite k njemu pute.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Nadvladat\\ ćeš\\ sve\\ tjeskobe,[\\s\\S]*?Uz\\ njeg\\ nikad\\ nahuditi\\.[^\\n]*$",
-   "\n##Nadvladat ćeš sve tjeskobe\n\nNadvladat ćeš sve tjeskobe,⏎Ako on te možno štiti;⏎Pakao ti lažni ne će⏎Uz njeg nikad nahuditi.\n"
+   "\n••• Nadvladat ćeš sve tjeskobe\n\nNadvladat ćeš sve tjeskobe,⏎Ako on te možno štiti;⏎Pakao ti lažni ne će⏎Uz njeg nikad nahuditi.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Spasio\\ je\\ dosad\\ mnoge[\\s\\S]*?I\\ njegovi\\ štovatelji\\.[^\\n]*$",
-   "\n##Spasio je dosad mnoge\n\nSpasio je dosad mnoge⏎Iz samrtne pogibelji,⏎Za to svijet sav svjedoči⏎I njegovi štovatelji.\n"
+   "\n••• Spasio je dosad mnoge\n\nSpasio je dosad mnoge⏎Iz samrtne pogibelji,⏎Za to svijet sav svjedoči⏎I njegovi štovatelji.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Od\\ kršćanstva\\ lažna\\ bludnja[\\s\\S]*?Varavoga\\ svijeta\\ mreži\\.[^\\n]*$",
-   "\n##Od kršćanstva lažna bludnja\n\nOd kršćanstva lažna bludnja⏎Pred njegovom r'ječi bježi,⏎A tisuće izmakle su⏎Varavoga svijeta mreži.\n"
+   "\n••• Od kršćanstva lažna bludnja\n\nOd kršćanstva lažna bludnja⏎Pred njegovom r'ječi bježi,⏎A tisuće izmakle su⏎Varavoga svijeta mreži.\n"
   ],
   [
    "^(?:[IVXL]+\\.\\s*\\n+)?Riječ\\ njegova\\ uskrisuje[\\s\\S]*?Prestrašene\\ protivnike\\.[^\\n]*$",
-   "\n##Riječ njegova uskrisuje\n\nRiječ njegova uskrisuje⏎Iz grobova pokojnike,⏎Našeg spasa protjeruje⏎Prestrašene protivnike.\n"
+   "\n••• Riječ njegova uskrisuje\n\nRiječ njegova uskrisuje⏎Iz grobova pokojnike,⏎Našeg spasa protjeruje⏎Prestrašene protivnike.\n"
   ],
   [
    "^[^\\w\\n]*(?:[—=_>«<'“~-]+ ?[\\dA-Za-z&>“ .]{0,6}[—=_o-]*|[a-zA-Z. ]{1,3}|\\d{1,3}|.{0,6}[=—_].{0,5}|Bis ?\\.? ?sv\\. Ante\\..*|- ?\\d+ ?-)\\s*$",
@@ -60,7 +516,7 @@
   ],
   [
    "^Štovatelju sv\\. Ante\\.\\s*$",
-   "\n@@Štovatelju svetog Ante\n"
+   "\n•• Štovatelju svetog Ante\n"
   ],
   [
    "^2\\s*\\n+Sveti je",
@@ -72,287 +528,287 @@
   ],
   [
    "^Što je bio sv\\. Anto\\?\\s*$",
-   "\n@@Što je bio sveti Anto?\n"
+   "\n•• Što je bio sveti Anto?\n"
   ],
   [
    "^L Devet utoraka na čast\\s*\\n+sv\\. Anti\\.\\s*$",
-   "\n@@Devet utoraka na čast svetog Ante\n"
+   "\n•• Devet utoraka na čast svetog Ante\n"
   ],
   [
    "^Pripravna molitva\\.\\s*$",
-   "\n##Pripravna molitva\n"
+   "\n••• Pripravna molitva\n"
   ],
   [
    "^Zaključna molitva\\.\\s*$",
-   "\n##Zaključna molitva\n"
+   "\n••• Zaključna molitva\n"
   ],
   [
    "^Zahvala sv\\. Anti na prim-\\s*\\n+ljenoj milosti\\.\\s*$",
-   "\n##Zahvala svetom Anti na primljenoj milosti\n"
+   "\n••• Zahvala svetom Anti na primljenoj milosti\n"
   ],
   [
    "^Molitva Svecu, ako te još\\s*\\n+nije uslišao\\.\\s*$",
-   "\n##Molitva Svecu, ako te još nije uslišao\n"
+   "\n••• Molitva Svecu, ako te još nije uslišao\n"
   ],
   [
    "^Molitva djetetu Isusu na\\s*\\n+rukama sv\\. Ante\\.\\s*$",
-   "\n##Molitva djetetu Isusu na rukama svetog Ante\n"
+   "\n••• Molitva djetetu Isusu na rukama svetog Ante\n"
   ],
   [
    "^IL Trinaest utoraka na\\s*\\n+čast sv\\. Anti\\.\\.\\s*$",
-   "\n@@Trinaest utoraka na čast svetog Ante\n"
+   "\n•• Trinaest utoraka na čast svetog Ante\n"
   ],
   [
    "^IIL Devetnica sv\\. Anti\\.\\s*$",
-   "\n@@Devetnica svetog Ante\n"
+   "\n•• Devetnica svetog Ante\n"
   ],
   [
    "^IV\\. Trodnevnica sv\\. Anti\\.\\s*$",
-   "\n@@Trodnevnica svetog Ante\n"
+   "\n•• Trodnevnica svetog Ante\n"
   ],
   [
    "^V, Ako tražiš\\. \\(Si kveris\\.\\)\\s*$",
-   "\n@@Ako tražiš\n"
+   "\n•• Ako tražiš\n"
   ],
   [
    "^Si kveris\\.\\.\\.\\s*$",
-   "\n@@DROP\n"
+   "\n••• Si kveris\n"
   ],
   [
    "^Trinaest molitava sv\\. Anti\\s*\\n+za milosti[^\\n]*\\s*$",
-   "\n@@Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«\n"
+   "\n•• Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«\n"
   ],
   [
    "^Krunica sv\\. Ante\\.\\s*$",
-   "\n@@Krunica svetog Ante\n"
+   "\n•• Krunica svetog Ante\n"
   ],
   [
    "^> VL\\. Javna pobožnost u\\s*\\n+čast sv, Anti\\.\\s*$",
-   "\n@@DROP\n"
+   "\n•• Javna pobožnost u čast svetog Ante\n"
   ],
   [
    "^Slavopjev\\.\\s*$",
-   "\n@@Javna pobožnost u čast svetog Ante\n"
+   "\n••• Slavopjev\n"
   ],
   [
    "^VII\\. Blagoslov \\(zapis\\)\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n@@Blagoslov svetog Ante\n"
+   "\n•• Blagoslov svetog Ante\n"
   ],
   [
    "^VIIL Kruh sv\\. Ante\\.\\s*$",
-   "\n@@Kruh svetog Ante\n"
+   "\n•• Kruh svetog Ante\n"
   ],
   [
    "^Molitva, kad daješ u Kruh\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n##Molitva, kad daješ u kruh svetog Ante\n"
+   "\n••• Molitva, kad daješ u kruh svetog Ante\n"
   ],
   [
    "^IX\\. Pobažaa Zadruga\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n@@DROP\n"
+   "\n•• Pobožna Zadruga svetog Ante\n"
   ],
   [
    "^X\\. Ljiljan sv\\. Ante,\\s*$",
-   "\n@@Ljiljan svetog Ante\n"
+   "\n•• Ljiljan svetog Ante\n"
   ],
   [
    "^Obred, kojim se blagosivljaju lji-\\s*$",
-   "\n@@DROP\n"
+   "\n••• Obred, kojim se blagosivljaju ljiljani\n\nObred, kojim se blagosivljaju lji-\n"
   ],
   [
    "^XL Pobožnost za mjesec\\s*\\n+i blagdan sv\\. Ante\\.\\s*$",
-   "\n@@Pobožnost za mjesec i blagdan svetog Ante\n"
+   "\n•• Pobožnost za mjesec i blagdan svetog Ante\n"
   ],
   [
    "^Molitva na čast jeziku\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n##Molitva na čast jeziku svetog Ante\n"
+   "\n••• Molitva na čast jeziku svetog Ante\n"
   ],
   [
    "^XII Sv\\. Anto — nalazitelj\\s*\\n+ki lizgubljenih stvari\\.\\s*$",
-   "\n@@Sveti Anto, nalazitelj izgubljenih stvari\n"
+   "\n•• Sveti Anto, nalazitelj izgubljenih stvari\n"
   ],
   [
    "^XIII\\. Vojska Antine\\s*\\n+mladeži\\.\\s*$",
-   "\n@@DROP\n"
+   "\n•• Vojska Antine mladeži\n"
   ],
   [
    "^Dio II\\.\\s*\\n+Razne molitve sv\\s*\\n+\\. Anti\\.\\s*$",
-   "\n@@Razne molitve svetog Ante\n"
+   "\n•• Razne molitve svetog Ante\n"
   ],
   [
    "^1\\. Pozdrav sv\\. Anti izjutra\\.\\s*$",
-   "\n##Pozdrav svetom Anti izjutra\n"
+   "\n••• Pozdrav svetom Anti izjutra\n"
   ],
   [
    "^2\\. Izaberi 'sv\\. Antu zaštit-\\s*\\n+Snikom\\.\\s*$",
-   "\n##Izaberi svetog Antu zaštitnikom\n"
+   "\n••• Izaberi svetog Antu zaštitnikom\n"
   ],
   [
    "^3\\. Pozdrav sv\\. Anti uvečer,\\s*$",
-   "\n##Pozdrav svetom Anti uvečer\n"
+   "\n••• Pozdrav svetom Anti uvečer\n"
   ],
   [
    "^4\\. Litanije sv\\. Anti\\.\\s*$",
-   "\n@@DROP\n"
+   "\n••• Litanije svetog Ante\n"
   ],
   [
    "^5\\. Molitva zalsvaki utor a\\s*\\n+i kao dan sv\\. Ante\\.\\s*$",
-   "\n@@Razne molitve svetog Ante\n\n##Molitva za svaki utorak kao dan svetog Ante\n"
+   "\n••• Molitva za svaki utorak kao dan svetog Ante\n"
   ],
   [
    "^6\\. Molitva pred oltarom\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n##Molitva pred oltarom svetog Ante\n"
+   "\n••• Molitva pred oltarom svetog Ante\n"
   ],
   [
    "^7\\. Molitva pred slikom\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n##Molitva pred slikom svetog Ante\n"
+   "\n••• Molitva pred slikom svetog Ante\n"
   ],
   [
    "^8, Izruči se zaštiti sv\\. Ante\\.\\s*$",
-   "\n##Izruči se zaštiti svetog Ante\n"
+   "\n••• Izruči se zaštiti svetog Ante\n"
   ],
   [
    "^9, Izruči drugoga zaštiti\\s*\\n+sv\\. Ante\\.\\s*$",
-   "\n##Izruči drugoga zaštiti svetog Ante\n"
+   "\n••• Izruči drugoga zaštiti svetog Ante\n"
   ],
   [
    "^10\\. Molifod sv\\. Ante dar\\s*\\n+čistoće\\.\\s*$",
-   "\n##Moli od svetog Ante dar čistoće\n"
+   "\n••• Moli od svetog Ante dar čistoće\n"
   ],
   [
    "^11\\. Molitva sv\\. Anti za\\s*\\n+sretan izbor stališa\\.\\s*$",
-   "\n##Molitva svetom Anti za sretan izbor stališa\n"
+   "\n••• Molitva svetom Anti za sretan izbor stališa\n"
   ],
   [
    "^12\\. Uzdasi sv\\. Anti\\.\\s*$",
-   "\n##Uzdasi svetom Anti\n"
+   "\n••• Uzdasi svetom Anti\n"
   ],
   [
    "^13\\. Molitve\\s*\\n+na čast radostima, koje je\\s*\\n+sv\\. Anto na zemlji ćutio\\.\\s*\\n+iPrva molitva\\.\\s*$",
-   "\n##Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
+   "\n••• Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
   ],
   [
    "^Druga molitva\\.\\s*$",
-   "\n##Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
+   "\n••• Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
   ],
   [
    "^Treća molitva\\.\\s*$",
-   "\n##Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
+   "\n••• Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio\n"
   ],
   [
    "^Dio Il\\.\\s*\\n+Najpotrebnije obične po-\\s*\\n+božnosti\\.\\s*$",
-   "\n@@KRAJ\n"
+   "\n•• Najpotrebnije obične pobožnosti\n"
   ],
   [
    "^Prvi dan[.]\\s*$",
-   "\n##Prvi dan\n"
+   "\n••• Prvi dan\n"
   ],
   [
    "^Prvi utorak[.,]\\s*$",
-   "\n##Prvi utorak\n"
+   "\n••• Prvi utorak\n"
   ],
   [
    "^Drugi dan[.]\\s*$",
-   "\n##Drugi dan\n"
+   "\n••• Drugi dan\n"
   ],
   [
    "^Drugi utorak[.,]\\s*$",
-   "\n##Drugi utorak\n"
+   "\n••• Drugi utorak\n"
   ],
   [
    "^Treći dan[.]\\s*$",
-   "\n##Treći dan\n"
+   "\n••• Treći dan\n"
   ],
   [
    "^Treći utorak[.,]\\s*$",
-   "\n##Treći utorak\n"
+   "\n••• Treći utorak\n"
   ],
   [
    "^Četvrti dan[.]\\s*$",
-   "\n##Četvrti dan\n"
+   "\n••• Četvrti dan\n"
   ],
   [
    "^Četvrti utorak[.,]\\s*$",
-   "\n##Četvrti utorak\n"
+   "\n••• Četvrti utorak\n"
   ],
   [
    "^Peti dan[.]\\s*$",
-   "\n##Peti dan\n"
+   "\n••• Peti dan\n"
   ],
   [
    "^Peti utorak[.,]\\s*$",
-   "\n##Peti utorak\n"
+   "\n••• Peti utorak\n"
   ],
   [
    "^Šesti dan[.]\\s*$",
-   "\n##Šesti dan\n"
+   "\n••• Šesti dan\n"
   ],
   [
    "^Šesti utorak[.,]\\s*$",
-   "\n##Šesti utorak\n"
+   "\n••• Šesti utorak\n"
   ],
   [
    "^Sedmi dan[.]\\s*$",
-   "\n##Sedmi dan\n"
+   "\n••• Sedmi dan\n"
   ],
   [
    "^Sedmi utorak[.,]\\s*$",
-   "\n##Sedmi utorak\n"
+   "\n••• Sedmi utorak\n"
   ],
   [
    "^Osmi dan[.]\\s*$",
-   "\n##Osmi dan\n"
+   "\n••• Osmi dan\n"
   ],
   [
    "^Osmi utorak[.,]\\s*$",
-   "\n##Osmi utorak\n"
+   "\n••• Osmi utorak\n"
   ],
   [
    "^Deveti dan[.]\\s*$",
-   "\n##Deveti dan\n"
+   "\n••• Deveti dan\n"
   ],
   [
    "^Deveti utorak[.,]\\s*$",
-   "\n##Deveti utorak\n"
+   "\n••• Deveti utorak\n"
   ],
   [
    "^1\\. Smrt\\.\\s*\\n+Molitva za sretnu smrt\\.\\s*$",
-   "\n##Smrt. Molitva za sretnu smrt\n"
+   "\n••• Smrt. Molitva za sretnu smrt\n"
   ],
   [
    "^2\\. Bludnja\\.\\s*\\n+Molitva za ustrajnost u vjeri\\.\\s*$",
-   "\n##Bludnja. Molitva za ustrajnost u vjeri\n"
+   "\n••• Bludnja. Molitva za ustrajnost u vjeri\n"
   ],
   [
    "^3\\. Bijeda\\.\\s*\\n+Molitva u nevolji\\.\\s*$",
-   "\n##Bijeda. Molitva u nevolji\n"
+   "\n••• Bijeda. Molitva u nevolji\n"
   ],
   [
    "^4\\. Vrag\\.\\s*\\n+Molitva proti vražjim napastima\\.\\s*$",
-   "\n##Vrag. Molitva proti vražjim napastima\n"
+   "\n••• Vrag. Molitva proti vražjim napastima\n"
   ],
   [
    "^5\\. Guba\\.\\s*\\n+Molitva proti gubi grijeha\\.\\s*$",
-   "\n##Guba. Molitva proti gubi grijeha\n"
+   "\n••• Guba. Molitva proti gubi grijeha\n"
   ],
   [
    "^6\\. Bolesti\\.\\s*\\n+Molitva u tjelesnim bolestima\\.\\s*$",
-   "\n##Bolesti. Molitva u tjelesnim bolestima\n"
+   "\n••• Bolesti. Molitva u tjelesnim bolestima\n"
   ],
   [
    "^7\\. More\\.\\s*\\n+Molitva za one, koji morem putuju\\.\\s*$",
-   "\n##More. Molitva za one, koji morem putuju\n"
+   "\n••• More. Molitva za one, koji morem putuju\n"
   ],
   [
    "^8\\. Okovi\\.\\s*\\n+Molitva za sužnjeve\\.\\s*$",
-   "\n##Okovi. Molitva za sužnjeve\n"
+   "\n••• Okovi. Molitva za sužnjeve\n"
   ],
   [
    "^10\\. Izgubljene stvari\\.\\s*\\n+Molitva, da se nagju\\.\\s*$",
-   "\n##Izgubljene stvari. Molitva, da se nagju\n"
+   "\n••• Izgubljene stvari. Molitva, da se nagju\n"
   ],
   [
    "^11\\. Pogibelji\\.\\s*\\n+Molitva, da se pogibelji odstrane\\.\\s*$",
-   "\n##Pogibelji. Molitva, da se pogibelji odstrane\n"
+   "\n••• Pogibelji. Molitva, da se pogibelji odstrane\n"
   ],
   [
    "^uskratiti, što budeš za spas moj\\.\\s*$",
@@ -372,15 +828,15 @@
   ],
   [
    "^9\\. Ozlegjena uda\\.\\s*\\n+Molitva za zdravlje očiju, ušiju,\\s*\\n+ruku i nogu\\.\\s*$",
-   "\n##Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu\n"
+   "\n••• Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu\n"
   ],
   [
    "^12\\. Nužda\\.\\s*\\n+Molitva u nuždi siromaštva\\.[ |]*\\s*$",
-   "\n##Nužda. Molitva u nuždi siromaštva\n"
+   "\n••• Nužda. Molitva u nuždi siromaštva\n"
   ],
   [
    "^18\\.\\s*\\n+Molitva u svim nevoljama\\.\\s*$",
-   "\n##Molitva u svim nevoljama\n"
+   "\n••• Molitva u svim nevoljama\n"
   ],
   [
    "^Moli za nas,? blaženi Anto!\\s*\\n+Da budemo vrijedni Kristovih\\s*\\n+obećanja\\.[^\\n]*$",
@@ -419,38 +875,29 @@
    "\\n\\1 \\2\\n"
   ],
   [
-   "^\\((?:Svaki put 100|Oprost od)[^)]*\\)\\s*$",
-   ""
-  ],
-  [
    "^(\\d)[.,] (?=[A-ZČĆŠĐŽ])",
    "\\n\\1. "
   ],
   [
-   "^Sad izmoli litanije[^~]*?pobožnost\\.\\s*$",
-   ""
-  ],
-  [
-   "^3 Oče naš\\. 3 Zdravo[^~]*?devetnice\\.\\)\\s*$",
-   "\n3 Oče naš. 3 Zdravo, Marija. 3 Slava Ocu.\n"
-  ],
-  [
    "^(Oče naš[.,] Zdravo, Marijo\\.(?: Slava Ocu\\.)?)\\s*$",
    "\\n\\1\\n"
+  ],
+  [
+   "^(?:Gs?sSt?[T«]?|GssšT|ČsTG|USKO|Gost|HSE.?|JEKJEK.*|ELE.|EL JEK.*|SJK VJE.*|GpsššT?t?|GsS.?|GgsS«|js2\\)|U mo mon|.{0,2}S[BE]U.{0,3}PZ.*|ISEU.*|.?SEU EZ.*|\\[GSS.*|iSeu Isijsn|“3L OUNJONI|— \\d+ — \\d*%?|Bis\\. ?sv\\. Ante.*)$",
+   ""
   ]
  ],
  "heads": [
   [
    1,
-   "^@@"
+   "^•• "
   ],
   [
    2,
-   "^##"
+   "^••• "
   ]
  ],
  "titled": false,
- "skip": "(?i)^(@@)?drop$",
  "sub": [
   [
    "^[.'`´‘’“”\\\":;,*•·°_|~\\\\^<>=«]+ ?(?=[a-zčćžšđ])",
@@ -839,10 +1286,6 @@
    "trebi"
   ],
   [
-   "^Pobožnosti sv\\. Anti\\.$",
-   ""
-  ],
-  [
    "kao se pero",
    "kao se pero"
   ],
@@ -861,10 +1304,6 @@
   [
    "broj 15 Antin",
    "broj 13 Antin"
-  ],
-  [
-   "^jo, Slava Ocu itd\\.$",
-   ""
   ],
   [
    "^Oče\\. naš, Zdravo, Mari-?$",
@@ -889,169 +1328,330 @@
   [
    "^Bože, ovu milost na zagovor sluge svoga, sv\\. Ante\\.$",
    ""
+  ],
+  [
+   "četerdeseinica",
+   "četrdesetnica"
+  ],
+  [
+   "kadionjak tamnjan",
+   "kadionjak tamjan"
+  ],
+  [
+   "Nema potest duobus dominis",
+   "Nemo potest duobus dominis"
+  ],
+  [
+   "Nonne vas magis",
+   "Nonne vos magis"
+  ],
+  [
+   "adjicere ad staturam suam cubiium",
+   "adjicere ad staturam suam cubitum"
+  ],
+  [
+   "lija agri, quomodo“ crescuni; non laborani",
+   "lilia agri, quomodo crescunt; non laborant"
+  ],
+  [
+   "sicut unum ex isus",
+   "sicut unum ex istis"
+  ],
+  [
+   "quanto magis vas modicae",
+   "quanto magis vos modicae"
+  ],
+  [
+   "coelestis pascitilla\\?",
+   "coelestis pascit illa?"
+  ],
+  [
+   "coeli,\\. quoniam",
+   "coeli, quoniam"
+  ],
+  [
+   "nominis tui incdhoare",
+   "nominis tui inchoare"
+  ],
+  [
+   "Per Christun Dominum",
+   "Per Christum Dominum"
+  ],
+  [
+   "bene\\- \\+ dictione tua sancta bene tdic",
+   "bene+dictione tua sancta bene+dic"
+  ],
+  [
+   "salutari sigraculo",
+   "salutari signaculo"
+  ],
+  [
+   "humano usni tribuisti",
+   "humano usui tribuisti"
+  ],
+  [
+   "Jocisque posita",
+   "locisque posita"
+  ],
+  [
+   "gratiam conicilient",
+   "gratiam concilient"
+  ],
+  [
+   "svećenik dijelf",
+   "svećenik dijeli"
+  ],
+  [
+   "a io se sastoji",
+   "a to se sastoji"
+  ],
+  [
+   "čeivrtine",
+   "četvrtine"
+  ],
+  [
+   "kada se po utočišću",
+   "kada se po utočištu"
+  ],
+  [
+   "pamet, da svoje grijene",
+   "pamet, da svoje grijehe"
+  ],
+  [
+   "u izpraznost izgovorao",
+   "u izpraznost izgovarao"
+  ],
+  [
+   "jesan li na misu",
+   "jesam li na misu"
+  ],
+  [
+   "kakav posgo",
+   "kakav posao"
+  ],
+  [
+   "Srdio ih, a lostio",
+   "Srdio ih, žalostio"
+  ],
+  [
+   "uzalud\\.«< Jesam",
+   "uzalud.« Jesam"
+  ],
+  [
+   "sriedočenskra, Jesam",
+   "svjedočanstva.« Jesam"
+  ],
+  [
+   "nek me rasvjeili",
+   "nek me rasvijetli"
+  ],
+  [
+   "mogao si me za mjih",
+   "mogao si me za njih"
+  ],
+  [
+   "bćno srce",
+   "bôno srce"
+  ],
+  [
+   "svojom ri“ ječju",
+   "svojom riječju"
+  ],
+  [
+   "prateći Te frnovitim",
+   "prateći Te trnovitim"
+  ],
+  [
+   "imati nakanu, priomiti oproste",
+   "imati nakanu, primiti oproste"
+  ],
+  [
+   "Ako smo tevni",
+   "Ako smo revni"
+  ],
+  [
+   "iz grijena mojih",
+   "iz grijeha mojih"
+  ],
+  [
+   "tolike mepravde",
+   "tolike nepravde"
+  ],
+  [
+   "zaslužio sam nesreinu",
+   "zaslužio sam nesretnu"
+  ],
+  [
+   "Zaslužio sam nesreinu",
+   "Zaslužio sam nesretnu"
+  ],
+  [
+   "svrrii okom",
+   "svrni okom"
+  ],
+  [
+   "zaslužene kazne, sadašne",
+   "zaslužene kazne, sadašnje"
+  ],
+  [
+   "joj smijernosti i zahvaljijem",
+   "joj smijernosti i zahvaljujem"
+  ],
+  [
+   "Ružice tajinsivena",
+   "Ružice tajinstvena"
+  ],
+  [
+   "svoju volju, sva čusiva",
+   "svoju volju, sva čustva"
+  ],
+  [
+   "Gospodina moga i utočišću grješnika",
+   "Gospodina moga i utočištu grješnika"
+  ],
+  [
+   "teški križ rnosio",
+   "teški križ nosio"
+  ],
+  [
+   "Koga si; tijeuleć neoskvrnjena",
+   "Koga si, Djevice neoskvrnjena"
+  ],
+  [
+   "Panem de čelo prestitisti",
+   "Panem de celo prestitisti"
+  ],
+  [
+   "Sui moraš\\. inkolatus",
+   "Sui moras inkolatus"
+  ],
+  [
+   "50čenaša,5 Zdravo, Marija",
+   "5 Očenaša, 5 Zdravo, Marija"
+  ],
+  [
+   "Sveti Fraiio, ljiljanje",
+   "Sveti Frano, ljiljane"
+  ],
+  [
+   "Prvi mu irećoreci",
+   "Prvi mu trećoreci"
+  ],
+  [
+   "više od p6\\- drug milijon",
+   "više od po drug milijon"
+  ],
+  [
+   "Crkvi se pokorovatii",
+   "Crkvi se pokoravati"
+  ],
+  [
+   "gladaivojske",
+   "glada i vojske"
+  ],
+  [
+   "pogibelji duhovneivremenite",
+   "pogibelji duhovne i vremenite"
+  ],
+  [
+   "oivrdnutih grješnika",
+   "otvrdnutih grješnika"
+  ],
+  [
+   "stoji, Probode joj britki mać",
+   "stoji, Probode joj britki mač"
+  ],
+  [
+   "britki mać",
+   "britki mač"
+  ],
+  [
+   "I grjena proštenje",
+   "I grjeha proštenje"
+  ],
+  [
+   "Bo\\- \\- žanstveni",
+   "Božanstveni"
+  ],
+  [
+   "gorko izmličeno",
+   "gorko izmučeno"
+  ],
+  [
+   "iz sve mcći",
+   "iz sve moći"
+  ],
+  [
+   "Da s\\? od griha_svegjer' bojim",
+   "Da s' od griha svegjer' bojim"
+  ],
+  [
+   "srca rn'jema",
+   "srca n'jema"
+  ],
+  [
+   "potrebahk, U svih",
+   "potrebah, U svih"
+  ],
+  [
+   "ga ija po bogatim",
+   "ga i ja po bogatim"
+  ],
+  [
+   "nadam se ija po bogatim zaslugania",
+   "nadam se i ja po bogatim zaslugama"
+  ],
+  [
+   "Zi u\\. prijateljstvu",
+   "i u prijateljstvu"
+  ],
+  [
+   "Pijo LX\\.",
+   "Pijo IX."
+  ],
+  [
+   "Y\\. Ova pro nobis",
+   "Y. Ora pro nobis"
+  ],
+  [
+   "i ft\\. d\\.",
+   "i t. d."
+  ],
+  [
+   "Cedunt mare i f\\. d\\.",
+   "Cedunt mare i t. d."
+  ],
+  [
+   "Spasitelj išao\\. teškim",
+   "Spasitelj išao teškim"
+  ],
+  [
+   "vrijeme sprovodila\\. u pobožnom",
+   "vrijeme sprovodila u pobožnom"
+  ],
+  [
+   "milošću svojom priteci i po\\- \\- moću",
+   "milošću svojom priteci i pomoću"
+  ],
+  [
+   "1 s duhom tvojim",
+   "I s duhom tvojim"
+  ],
+  [
+   "Sinu ua otkupljenju",
+   "Sinu na otkupljenju"
+  ],
+  [
+   "Bože moj!:",
+   "Bože moj!"
+  ],
+  [
+   "E\\. Et florebit",
+   "R. Et florebit"
   ]
  ],
- "keep": "^(Oče naš|O slavni|Sv\\. Anto|O sv\\. Anto|Sveti Anto|Amen|Molitva|Razmatranje|O sveti)",
- "rename": {
-  "@@Na nebesih i na zemlji": "Na nebesih i na zemlji",
-  "##Na nebesih i na zemlji": "Na nebesih i na zemlji",
-  "@@Ljudska podlost, vražja napast": "Ljudska podlost, vražja napast",
-  "##Ljudska podlost, vražja napast": "Ljudska podlost, vražja napast",
-  "@@Izgubljeno i oteto": "Izgubljeno i oteto",
-  "##Izgubljeno i oteto": "Izgubljeno i oteto",
-  "@@Sljepim vid je, n'jemim govor": "Sljepim vid je, n'jemim govor",
-  "##Sljepim vid je, n'jemim govor": "Sljepim vid je, n'jemim govor",
-  "@@On tisuće spasio je": "On tisuće spasio je",
-  "##On tisuće spasio je": "On tisuće spasio je",
-  "@@Bolne duše, bolnog t'jela": "Bolne duše, bolnog t'jela",
-  "##Bolne duše, bolnog t'jela": "Bolne duše, bolnog t'jela",
-  "@@Nadvladat ćeš sve tjeskobe": "Nadvladat ćeš sve tjeskobe",
-  "##Nadvladat ćeš sve tjeskobe": "Nadvladat ćeš sve tjeskobe",
-  "@@Spasio je dosad mnoge": "Spasio je dosad mnoge",
-  "##Spasio je dosad mnoge": "Spasio je dosad mnoge",
-  "@@Od kršćanstva lažna bludnja": "Od kršćanstva lažna bludnja",
-  "##Od kršćanstva lažna bludnja": "Od kršćanstva lažna bludnja",
-  "@@Riječ njegova uskrisuje": "Riječ njegova uskrisuje",
-  "##Riječ njegova uskrisuje": "Riječ njegova uskrisuje",
-  "@@Štovatelju svetog Ante": "Štovatelju svetog Ante",
-  "##Štovatelju svetog Ante": "Štovatelju svetog Ante",
-  "@@Što je bio sveti Anto?": "Što je bio sveti Anto?",
-  "##Što je bio sveti Anto?": "Što je bio sveti Anto?",
-  "@@Devet utoraka na čast svetog Ante": "Devet utoraka na čast svetog Ante",
-  "##Devet utoraka na čast svetog Ante": "Devet utoraka na čast svetog Ante",
-  "@@Pripravna molitva": "Pripravna molitva",
-  "##Pripravna molitva": "Pripravna molitva",
-  "@@Zaključna molitva": "Zaključna molitva",
-  "##Zaključna molitva": "Zaključna molitva",
-  "@@Zahvala svetom Anti na primljenoj milosti": "Zahvala svetom Anti na primljenoj milosti",
-  "##Zahvala svetom Anti na primljenoj milosti": "Zahvala svetom Anti na primljenoj milosti",
-  "@@Molitva Svecu, ako te još nije uslišao": "Molitva Svecu, ako te još nije uslišao",
-  "##Molitva Svecu, ako te još nije uslišao": "Molitva Svecu, ako te još nije uslišao",
-  "@@Molitva djetetu Isusu na rukama svetog Ante": "Molitva djetetu Isusu na rukama svetog Ante",
-  "##Molitva djetetu Isusu na rukama svetog Ante": "Molitva djetetu Isusu na rukama svetog Ante",
-  "@@Trinaest utoraka na čast svetog Ante": "Trinaest utoraka na čast svetog Ante",
-  "##Trinaest utoraka na čast svetog Ante": "Trinaest utoraka na čast svetog Ante",
-  "@@Devetnica svetog Ante": "Devetnica svetog Ante",
-  "##Devetnica svetog Ante": "Devetnica svetog Ante",
-  "@@Trodnevnica svetog Ante": "Trodnevnica svetog Ante",
-  "##Trodnevnica svetog Ante": "Trodnevnica svetog Ante",
-  "@@Ako tražiš": "Ako tražiš",
-  "##Ako tražiš": "Ako tražiš",
-  "@@Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«": "Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«",
-  "##Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«": "Trinaest molitava svetog Ante za milosti iz pripjeva »Ako tražiš«",
-  "@@Krunica svetog Ante": "Krunica svetog Ante",
-  "##Krunica svetog Ante": "Krunica svetog Ante",
-  "@@Javna pobožnost u čast svetog Ante": "Javna pobožnost u čast svetog Ante",
-  "##Javna pobožnost u čast svetog Ante": "Javna pobožnost u čast svetog Ante",
-  "@@Blagoslov svetog Ante": "Blagoslov svetog Ante",
-  "##Blagoslov svetog Ante": "Blagoslov svetog Ante",
-  "@@Kruh svetog Ante": "Kruh svetog Ante",
-  "##Kruh svetog Ante": "Kruh svetog Ante",
-  "@@Molitva, kad daješ u kruh svetog Ante": "Molitva, kad daješ u kruh svetog Ante",
-  "##Molitva, kad daješ u kruh svetog Ante": "Molitva, kad daješ u kruh svetog Ante",
-  "@@Ljiljan svetog Ante": "Ljiljan svetog Ante",
-  "##Ljiljan svetog Ante": "Ljiljan svetog Ante",
-  "@@Pobožnost za mjesec i blagdan svetog Ante": "Pobožnost za mjesec i blagdan svetog Ante",
-  "##Pobožnost za mjesec i blagdan svetog Ante": "Pobožnost za mjesec i blagdan svetog Ante",
-  "@@Molitva na čast jeziku svetog Ante": "Molitva na čast jeziku svetog Ante",
-  "##Molitva na čast jeziku svetog Ante": "Molitva na čast jeziku svetog Ante",
-  "@@Sveti Anto, nalazitelj izgubljenih stvari": "Sveti Anto, nalazitelj izgubljenih stvari",
-  "##Sveti Anto, nalazitelj izgubljenih stvari": "Sveti Anto, nalazitelj izgubljenih stvari",
-  "@@Razne molitve svetog Ante": "Razne molitve svetog Ante",
-  "##Razne molitve svetog Ante": "Razne molitve svetog Ante",
-  "@@Pozdrav svetom Anti izjutra": "Pozdrav svetom Anti izjutra",
-  "##Pozdrav svetom Anti izjutra": "Pozdrav svetom Anti izjutra",
-  "@@Izaberi svetog Antu zaštitnikom": "Izaberi svetog Antu zaštitnikom",
-  "##Izaberi svetog Antu zaštitnikom": "Izaberi svetog Antu zaštitnikom",
-  "@@Pozdrav svetom Anti uvečer": "Pozdrav svetom Anti uvečer",
-  "##Pozdrav svetom Anti uvečer": "Pozdrav svetom Anti uvečer",
-  "@@Molitva za svaki utorak kao dan svetog Ante": "Molitva za svaki utorak kao dan svetog Ante",
-  "##Molitva za svaki utorak kao dan svetog Ante": "Molitva za svaki utorak kao dan svetog Ante",
-  "@@Molitva pred oltarom svetog Ante": "Molitva pred oltarom svetog Ante",
-  "##Molitva pred oltarom svetog Ante": "Molitva pred oltarom svetog Ante",
-  "@@Molitva pred slikom svetog Ante": "Molitva pred slikom svetog Ante",
-  "##Molitva pred slikom svetog Ante": "Molitva pred slikom svetog Ante",
-  "@@Izruči se zaštiti svetog Ante": "Izruči se zaštiti svetog Ante",
-  "##Izruči se zaštiti svetog Ante": "Izruči se zaštiti svetog Ante",
-  "@@Izruči drugoga zaštiti svetog Ante": "Izruči drugoga zaštiti svetog Ante",
-  "##Izruči drugoga zaštiti svetog Ante": "Izruči drugoga zaštiti svetog Ante",
-  "@@Moli od svetog Ante dar čistoće": "Moli od svetog Ante dar čistoće",
-  "##Moli od svetog Ante dar čistoće": "Moli od svetog Ante dar čistoće",
-  "@@Molitva svetom Anti za sretan izbor stališa": "Molitva svetom Anti za sretan izbor stališa",
-  "##Molitva svetom Anti za sretan izbor stališa": "Molitva svetom Anti za sretan izbor stališa",
-  "@@Uzdasi svetom Anti": "Uzdasi svetom Anti",
-  "##Uzdasi svetom Anti": "Uzdasi svetom Anti",
-  "@@Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "##Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Prva molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "@@Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "##Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Druga molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "@@Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "##Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio": "Treća molitva na čast radostima, koje je sveti Anto na zemlji ćutio",
-  "@@KRAJ": "KRAJ",
-  "##KRAJ": "KRAJ",
-  "@@Prvi dan": "Prvi dan",
-  "##Prvi dan": "Prvi dan",
-  "@@Prvi utorak": "Prvi utorak",
-  "##Prvi utorak": "Prvi utorak",
-  "@@Drugi dan": "Drugi dan",
-  "##Drugi dan": "Drugi dan",
-  "@@Drugi utorak": "Drugi utorak",
-  "##Drugi utorak": "Drugi utorak",
-  "@@Treći dan": "Treći dan",
-  "##Treći dan": "Treći dan",
-  "@@Treći utorak": "Treći utorak",
-  "##Treći utorak": "Treći utorak",
-  "@@Četvrti dan": "Četvrti dan",
-  "##Četvrti dan": "Četvrti dan",
-  "@@Četvrti utorak": "Četvrti utorak",
-  "##Četvrti utorak": "Četvrti utorak",
-  "@@Peti dan": "Peti dan",
-  "##Peti dan": "Peti dan",
-  "@@Peti utorak": "Peti utorak",
-  "##Peti utorak": "Peti utorak",
-  "@@Šesti dan": "Šesti dan",
-  "##Šesti dan": "Šesti dan",
-  "@@Šesti utorak": "Šesti utorak",
-  "##Šesti utorak": "Šesti utorak",
-  "@@Sedmi dan": "Sedmi dan",
-  "##Sedmi dan": "Sedmi dan",
-  "@@Sedmi utorak": "Sedmi utorak",
-  "##Sedmi utorak": "Sedmi utorak",
-  "@@Osmi dan": "Osmi dan",
-  "##Osmi dan": "Osmi dan",
-  "@@Osmi utorak": "Osmi utorak",
-  "##Osmi utorak": "Osmi utorak",
-  "@@Deveti dan": "Deveti dan",
-  "##Deveti dan": "Deveti dan",
-  "@@Deveti utorak": "Deveti utorak",
-  "##Deveti utorak": "Deveti utorak",
-  "@@Smrt. Molitva za sretnu smrt": "Smrt. Molitva za sretnu smrt",
-  "##Smrt. Molitva za sretnu smrt": "Smrt. Molitva za sretnu smrt",
-  "@@Bludnja. Molitva za ustrajnost u vjeri": "Bludnja. Molitva za ustrajnost u vjeri",
-  "##Bludnja. Molitva za ustrajnost u vjeri": "Bludnja. Molitva za ustrajnost u vjeri",
-  "@@Bijeda. Molitva u nevolji": "Bijeda. Molitva u nevolji",
-  "##Bijeda. Molitva u nevolji": "Bijeda. Molitva u nevolji",
-  "@@Vrag. Molitva proti vražjim napastima": "Vrag. Molitva proti vražjim napastima",
-  "##Vrag. Molitva proti vražjim napastima": "Vrag. Molitva proti vražjim napastima",
-  "@@Guba. Molitva proti gubi grijeha": "Guba. Molitva proti gubi grijeha",
-  "##Guba. Molitva proti gubi grijeha": "Guba. Molitva proti gubi grijeha",
-  "@@Bolesti. Molitva u tjelesnim bolestima": "Bolesti. Molitva u tjelesnim bolestima",
-  "##Bolesti. Molitva u tjelesnim bolestima": "Bolesti. Molitva u tjelesnim bolestima",
-  "@@More. Molitva za one, koji morem putuju": "More. Molitva za one, koji morem putuju",
-  "##More. Molitva za one, koji morem putuju": "More. Molitva za one, koji morem putuju",
-  "@@Okovi. Molitva za sužnjeve": "Okovi. Molitva za sužnjeve",
-  "##Okovi. Molitva za sužnjeve": "Okovi. Molitva za sužnjeve",
-  "@@Izgubljene stvari. Molitva, da se nagju": "Izgubljene stvari. Molitva, da se nagju",
-  "##Izgubljene stvari. Molitva, da se nagju": "Izgubljene stvari. Molitva, da se nagju",
-  "@@Pogibelji. Molitva, da se pogibelji odstrane": "Pogibelji. Molitva, da se pogibelji odstrane",
-  "##Pogibelji. Molitva, da se pogibelji odstrane": "Pogibelji. Molitva, da se pogibelji odstrane",
-  "@@Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu": "Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu",
-  "##Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu": "Ozlegjena uda. Molitva za zdravlje očiju, ušiju, ruku i nogu",
-  "@@Nužda. Molitva u nuždi siromaštva": "Nužda. Molitva u nuždi siromaštva",
-  "##Nužda. Molitva u nuždi siromaštva": "Nužda. Molitva u nuždi siromaštva",
-  "@@Molitva u svim nevoljama": "Molitva u svim nevoljama",
-  "##Molitva u svim nevoljama": "Molitva u svim nevoljama"
- },
+ "keep": ".",
+ "rename": {},
  "names": [
   "blagosivljanja",
   "devetdnevna",
@@ -1114,5 +1714,7 @@
   "zdvojiše",
   "ćine",
   "čistilišću"
- ]
+ ],
+ "foreign": 2,
+ "notes": "^\\* (Ovaj zaziv|Ko svaki dan moli|Ove riječi)"
 }

@@ -2,7 +2,7 @@
  "title": "Katehetičke propovijedi. O vjeri. Prva knjiga",
  "author": "Ivan Ev. Zollner",
  "dates": "",
- "about": "Njemački katolički propovjednik. Neke rečenice i odlomci neprijateljski prema drugim narodima i vjerama izostavljeni su; mjesta izostavljenih rečenica označena su s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena oznakom […]. Izostavljene su i cijele propovijedi IV. – IX.",
+ "about": "Njemački katolički propovjednik",
  "translator": "Stjepan Butura",
  "edition": "Zagreb, Tisak C. Albrechta (Maravić i Dečak), 1905.",
  "written": "",
@@ -15,8 +15,11 @@
  "notes": "^†††",
  "rights": "Tiskano 1905.–1907.; prevoditelj i priregjivač Stjepan Butura, svećenik i duhovnik u bolnici milosrdnih sestara u Zagrebu već 1904., godina smrti nije nađena; Ivan Ev. Zollner, njemački propovjednik (Katechetische Predigten, Regensburg oko 1886.), godine života nisu nađene.",
  "evidence": "KATEHETIČKE PROPOVIJEDI. PRIREDIO IH PO IVANU EV. ZOLLNERU STJEPAN BUTURA. PRVA KNJIGA: Uvod. — Stvorenje i upravljanje svijeta. U ZAGREBU. TISAK C. ALBRECHTA (MARAVIĆ I DEČAK). 1905. Imprimatur: Zagreb, 30. studenoga 1904.",
- "skip": "^(IV|V|VI|VII|VIII|IX)\\. ",
  "sub": [
+  [
+   "^\\W{0,3}Amen\\W{0,4}$",
+   "\nAmen. ⏎\n"
+  ],
   [
    "^Prva nedjelja adventa\\. \\|$",
    "•••|I. Prva nedjelja adventa. O slušanju katehetičkih propovijedi"
@@ -246,10 +249,6 @@
    ""
   ],
   [
-   "^ustrpljivosti, dok kao vjerni nasljednici Isusa, Razapetoga,$",
-   "•END•"
-  ],
-  [
    "^\\W*Kateheti\\w+ propov\\w+\\W*[IVXl1]*\\W*\\w{0,3}\\W*$",
    ""
   ],
@@ -309,19 +308,19 @@
  "fix": [
   [
    "Vi ste dakle po izjavi Isusa samoga samo onda od Boga.*?koje je Gospodin zabacio\\.",
-   " […] "
+   "Vi ste dakle po izjavi Isusa samoga samo onda od Boga, t. j. prijatelji, djeca božja, ako riječ božju, koja vam se u propovijedima navješta, sv. gorljivosti slušate; ako pak riječ božju iz lakoumnosti ili iz umalovaženja i prezira zanemarujete, nijeste od Boga, vi ste djeca svijeta, koja nemaju ukusa za kruh života i sudbina vam je sa židovima, koje je Gospodin zabacio."
   ],
   [
    "Tako je išlo i okorjelim židovima\\..*?umru u svojim grijesima\\.",
-   " […] "
+   "Tako je išlo i okorjelim židovima. Kako vidimo u današnjem evangjelju, Isus Krist je mnogo radio, da ih osvjedoči o svojem božanstvu, te ih sklone na bolji put. Ali njegove pouke nijesu imale nikakova uspjeha; mjesto da u nj vjeruju, te pokoru čine za svoje grijehe, prezirali ga i ružili, posegli pače za kamenjem, da ga ubiju. Nije čudo, da ih Gospodin ostavio sa svojom milosti, te pustio da umru u svojim grijesima."
   ],
   [
    "Što da rečemo o Židovima.*?po cijeloj zemlji\\.",
-   " […] "
+   "Što da rečemo o Židovima, koji su u svojoj zaslijepljenosti i prostoti tako daleko išli, te samoga Isusa, Sina božjega, progonili i na križ pribili? Zar to nije bio grijeh, koji svojom veličinom sve ostale nadvisuje? A ipak o tom grijehu ovisio spas cijeloga roda ljudskoga, jer da nije Isus Krist za nas umro, mi bi još danas bili u okovima gjavla i za uvijek propali. Kako se teško ogriješili Židovi o apostole, kad su evangjelje, koje su im ovi naviještali, uz tolike i tako velike znakove i čudesa, zabacili, oklevetali ih, od grada do grada progonili i neprestano im tamnicom i smrću prijetili! Ali i iz toga zla niklo dobro svijetu. Apostoli su bili prisiljeni pobjeći iz židovske zemlje i razići se megju sve narode zemlje, tim se zbilo, da se kršćanska vjera u kratko vrijeme raširila po cijeloj zemlji."
   ],
   [
    "Pobožne patrijarke Abrahama, Isaka, Jakova, Josipa, svoje.*?kaznio\\.",
-   " […] "
+   "Pobožne patrijarke Abrahama, Isaka, Jakova, Josipa, svoje vjerne sluge Mojsiju i Davida uzeo u svoju zaštitu, a raspuštene gradove Sodomu i Gomoru, bezbožne Kananite, okorele židove, najstrože je kaznio."
   ],
   [
    "\\b([ŽžKkSsNn])akogjer",
@@ -1825,71 +1824,67 @@
   ],
   [
    "Mnogo teže će biti kažnjeni, nego li židovi i pogani.*?od onih\\. ?",
-   " […] "
+   "Mnogo teže će biti kažnjeni, nego li židovi i pogani, jer su zakon božji bolje upoznali od onih. "
   ],
   [
    "Židovi su marljivo prisustvovali govorima Isusovim.*?(?=Da, po nauci)",
-   " […] "
+   "Židovi su marljivo prisustvovali govorima Isusovim, dao Bog, te ih u tom kršćani svi nasljedovali! Ali jer nijesu prihvatili nauke Isusove, i vršili je, bili su zabačeni. Ista sudbina čeka i vas, budete li prisustvovali do duše katehetičkim propovijedima, ali ne budete vršili, što propisuju; jer ne vodi nas znanje bož. zakona, nego vršenje istoga k spasu. "
   ],
   [
    "Odakle to, da toliki milijuni pogana, židova.*?umiru\\? ?",
-   " […] "
+   "Odakle to, da toliki milijuni pogana, židova, muhamedanaca i krivovjernih kršćana u bludnji živu i umiru? "
   ],
   [
    "^Eto dakle, židovi, pogani i u opće svi.*?propadaju\\. ?",
-   " […] "
+   "Eto dakle, židovi, pogani i u opće svi, koji prave vjere nemaju, i radi toga srću u vječnu propast, ne mogu se ispričati i reći: »Mi nijesmo krivi, da ne možemo doći do prave vjere, Bog nam te milosti nije udijelio.« Da oni uvijek slijede glas svoje savjesti i iskreno teže za spasom svojim, to bi Bog prije čudo učinio, nego li pustio da živu i umru u bludnji. Ali jer više ljube tamu od svijetla, prve milosti spasa preziru, te glas svoje savjesti ne slijede, ostaju u bludnji i propadaju. "
   ],
   [
    "I pogani će i židovi i svi, koji prave vjere.*?sramote\\. ?",
-   " […] "
+   "I pogani će i židovi i svi, koji prave vjere nijesu iz vlastite krivnje imali, biti prokleti, ali tako duboko ne će u pakao pasti kao katolici, koji svoju vjeru griješnim životom sramote. "
   ],
   [
    "Taj drugi dio apostolskog vjerovanja razlikuje nas od židova.*?plodova spasenja\\. ?",
-   " […] "
+   "Taj drugi dio apostolskog vjerovanja razlikuje nas od židova, koji ne vjeruju u Isusa Krista, Sina božjega, našega Gospodina i Spasitelja, te s toga ne će biti dionici plodova spasenja. "
   ],
   [
    "Što sa židovima, koji su proti.*?Propali su\\. ?",
-   " […] "
+   "Što sa židovima, koji su proti svim opomenama Isusa i apostola okorelo srce imali i u neskrušenosti ustrajali? Propali su. "
   ],
   [
    "^Žalostan primjer te nestalnosti imađemo u židova.*$",
-   " […] "
-  ],
-  [
-   "^O da mi ne budemo poput tih nestalnih židova! ?",
-   ""
+   "Žalostan primjer te nestalnosti imademo u židova u današnjem evangjelju. Koliku sklonost k Isusu, koliku ljubav k Njemu danas očituju, kad ulazi u Jeruzalem! Nasusret mu idu u velikoj množini, rasprostiru svoja odijela po putu, trgaju grane sa drveća i siplju po putu i sve čine, da prirede njemu, knezu mira, sjajni ulaz u grad. A kad je ušao u nj kliču puni oduševljenja: Hosana, Sinu Davidovu, blagosoven, koji dolazi u ime Gospodinovo. A kako se posve drugačije vladaju još istoga tjedna! Kad im Pilat na veliki petak dovodi božanskoga Spasitelja, u nadi, da će ga osloboditi, viču jedno za drugim: Razpni ga, raspni!"
   ],
   [
    "Ostanemo li pak ležati u grobu.*?neskrušenim židovima\\. ?",
-   " […] "
+   "Ostanemo li pak ležati u grobu naših grijeha, onda je Krist uzalud za nas umro, uzalud uskrsnuo, te nam ostaje izvor milosti spasa zatvoren kao i neskrušenim židovima. "
   ],
   [
    "On je odlučio, da židovstvo.*?ogromnoga djela\\?.*?očekivati\\. ?",
-   " […] "
+   "On je odlučio, da židovstvo i poganstvo propane, a da se kršćanska religija proširi po svoj zemlji. Komu je povjerio izvedenje toga ogromnoga djela? Dvanajest siromašnim, nenaobraženim muževima, apostolima od kojih se, po ljudsku sudeći, nije ništa moglo očekivati. "
   ],
   [
    "A kaki strašni grijeh su počinili Židovi.*?spas i milost\\. ?",
-   " […] "
+   "A kaki strašni grijeh su počinili Židovi, kad su našega bož. Spasitelja na Golgotu izveli i razapeli! A eto taj grijeh grijeha, taj najveći zločin učinio Bog dobrim, jer je smrt Isusova na križu razorila kraljevstvo gjavla, pribavila nam slobodu djece božje i donijela nam spas i milost. "
   ],
   [
    "Za to reče Krist, da židovi imadu veću odgovornost.*$",
-   " […] "
+   "Za to reče Krist, da židovi imadu veću odgovornost od Pilata, jer ga onaj samo od slaboće, a oni iz zlobe na smrt predali. »Onaj, koji me tebi predao, imade veći grijeh. (Iv. 19, 11)."
   ],
   [
    "Zato se gorko tužio na nezahvalnost naroda židovskoga.*$",
-   " […] "
+   "Zato se gorko tužio na nezahvalnost naroda židovskoga veleći: »Čujte nebesa i ti zemljo: Djecu sam uzgojio i uzdigao, a ona me preziru« (Is, I, 2). Strašne su kazne, koje su stigle Jeruzalem: grozan glad, buna i kuga bjesnile u tom nesretnom gradu, na koncu posta ruševina, više od milijun ljudi poginulo, a oni, koji su ostali, bili su kao roblje prodani. Što je bio uzrok, da je na Jeruzalem poslao tako strašnu kaznu? Osobito nezahvalnost židova, koji su sve milosti neba od sebe odbacili i mjesto da budu Bogu zahvalni, urotili se proti njegovom jedinorogjenom Sinu i razapeli ga. »Jeruzaleme, Jeruzaleme«, veli sam Isus Krist, »koji ubijaš proroke i kamenuješ one, koji su k tebi poslani, koliko puta sam hotio tvoju djecu skupiti kao kokoš svoje piliće pod krila, a nijesi hotio! Eto, vaša kuća ostat će vam prazna« (Mat. 23, 37—38)."
   ],
   [
    "Strašan primjer, kako Bog točno ispunja.*?\\(Luk, 19, 44\\)\\. ?",
-   " […] "
+   "Strašan primjer, kako Bog točno ispunja svoje prijetnje, daje nam osobito Jeruzalem. Godine 97. poslije smrti Isusove provališe Rimljani sa velikom vojskom i opkoliše grad. Tito dade oko cijeloga grada zid podići i zatvori židove u Jeruzalem kao zločince u tamnicu, kojih je broj, radi vazmene svetkovine, iznašao do 4 milijuna. Kamo su opsjednuti pogledali, nijesu ništa vidjeli do neprijateljskih tabora, svi izlazi. bijahu opsjednuti i svi putevi za bijeg zatvoreni, smrt i propast prijetila nesretnicima sa sviju strana. Tako se ispunila riječ Kristova: »Doći će na te dani, u koje će te neprijatelji opkopom opasati, odasvuda zatvoriti i sa svih strana te napasti« (Luk. I9, 43). Potpuno zatvorenje svega živeža proizvelo u gradu do skora strašan glad. Muževi otimali ženama, žene muževima, djeca roditeljima, a majke nježnoj svojoj djeci zadnji zalogaj, dapače jedna majka zaklala vlastito dijete i jela ga. Cijele kuće, cijela pokoljenja bijahu uništena gladom. Ravni krovovi bijahu pokriveni oslabljenim ženama i djecom, a ulice ogladnjelim starcima. Mladići i muževi vrludali okolo oslabljeni i padali mrtvi, Mnogi se vukli, da ne ostanu nepokopani, do grobova, prije nego li im nadošao čas. Nikaki se jauk nije čuo, nije bilo glasa, ukoćenim pogledom gledali živi na umiruće i mrtve. Židovi, koje je glad iz grada tjerao, bijahu uhvaćeni od Rimljana i nečovječno ubijeni. Svaki dan bi 500 židova razapeto. U isto vrijeme bjesnila kuga u gradu, kojoj je postao bezbroj ljudi žrtvom. U malo tjedana bi 600.000 lešina preko zida bačeno; osim toga bijahu sve kuće mrtvima napunjene, a na mnogim mjestima grada ležahu kao naslage složenih drva. Smrt vladaše tako strašno megju židovima, da su duboka gradska groblja gotovo napunjena bila lešinama. Kad je Tito jednoga dana oko grada jašio, te u grobovima množinu mrtvih vidio, uzdanu i podignuvši ruku k nebu očitova, da to nije njegovo djelo, već sudbina božja. I tako se opet ispunila riječ Kristova: »Biti će velika nevolja, kakove nije bilo od početka svijeta do sada, niti će je biti. I da se ti dani ne bi prikratili, ne bi se nijedan čovjek spasio« (Mat. 24, 21—22). Rimljani napokon poslije pet mjesečnoga opsjedanja navale na grad i upale ga, Jeruzalem posta sličan moru vatre, sve, isti prekrasni hram posta plijen plamena. Židovi, koji su pali u ruke osvjetljivim Rimljanima, bijahu bez milosrgja pogubljeni, ništa ne bi poštegjeno, niti muž ni žena, ni mladić ni starac, niti djetešce pod srcem materinjim. Na cestama se nije vidjelo više tlo, sve je bilo lešinama prekriveno, krv je poput rijeke tekla gradom. Preko milijun židova nagje smrt kod toga strašnoga opsjedanja. Kad je grad cijeli izgorio, dade Tit razvaline porušiti i sve s tlom izjednačiti. Tako se ispunila i ova riječ Kristova: »S tobom i s tvojom djecom udarit će o zemlju, i ne će ostaviti kamena na kamenu, jer nijesi uvidio dana posjeta tvoga« (Luk. 19, 44). "
   ],
   [
    "Židovi, koji su Krista razapeli te rimski carevi.*?blagosov\\. To isto vrijedi o svim neskrušenim i okorelim grješnicima\\. ?",
-   " […] "
+   "Židovi, koji su Krista razapeli te rimski carevi, koji su kršćane progonili, premda je mudrim i ljubeznim vogjenjem božjim iz njihovog grijeha neizmjerno mnogo dobra izašlo, to su oni ipak u vječnu propast upali, njihov grijeh nije njima, već drugim ljudima donio spas i blagosov. To isto vrijedi o svim neskrušenim i okorelim grješnicima. "
   ],
   [
    "(?i)Židovi i pogani ustali kao najljući neprijatelji evangjelja.*?sinagogu i idole\\. ?",
-   " […] "
+   "Židovi i pogani ustali kao najljući neprijatelji evangjelja i borili se proti raširenju istoga više od 300 godina sa nevjerojatnim naprezanjem i okrutnošću, ali su podlegli, a križ je pobijedio sinagogu i idole. "
   ],
   [
    ">+»?(?=\\w)",
@@ -2605,331 +2600,331 @@
   ],
   [
    "PV kralj bugarski, koji .{151}no, što je najstrašnije\\.",
-   " […] "
+   "Bogoris, kralj bugarski, koji je po svojoj ratobornoj naravi ljubio sve, što je strašno i grozno, naloži redovniku Metodiju, koji je bio na glasu kao izvrsni slikar, da mu naslika ono, što je najstrašnije."
   ],
   [
    "ane bi propovijedali,",
-   " […] "
+   "a ne bi propovijedali,"
   ],
   [
    "\\(Cone\\. trid\\. ss\\. 5 cap\\. 2 de refor\\)\\.",
-   " […] "
+   "(Conc. trid. ss. 5 cap. 2 de refor)."
   ],
   [
    "Za to isti sabor crkveni.{124}\\(ss\\. 24, Cap\\. 4 de ref\\)\\.",
-   " […] "
+   "Za to isti sabor crkveni kaže, da biskup narod marljivo opominje, da je svaki obvezan slušati riječ božju i to, ako je moguće u svojoj župnoj crkvi (ss. 24, Cap. 4 de ref)."
   ],
   [
    "Sveti Ignacij utemeljite.{189} valjani borioc Kristov\\.",
-   " […] "
+   "Sveti Ignacij utemeljitelj družbe Isusove, posjećivao je, kad je bio gotovo 30 godina star, te si kao vojnik stekao veliku slavu u Barceloni, kršćanski nauk vrlo marljivo, da se u znanosti spasa naobrazi i postane valjani borioc Kristov."
   ],
   [
    "Zato ga sam božanski Spa.{208}čni naš spas postignemo!",
-   " […] "
+   "Zato ga sam božanski Spasitelj taho hvalio, te slavio njegovo junaštvo i stavio ga nad sve proroke. Uzmimo si toga velikoga sveca za ugled, te upotrijebimo dane našeg života na spas duša naših, da si mi stečemo dopadnost božju i vječni naš spas postignemo!"
   ],
   [
    "2\\. leto, ljubav Boga je .{29} u sebi naše odregjenje\\.",
-   " […] "
+   "2. I eto, ljubav Boga je druga dužnost, koja uključuje u sebi naše odregjenje."
   ],
   [
    "Tko n\\. pr\\. srgjbu ovdje .{201}u uvrijedu rado oprosti\\.",
-   " […] "
+   "Tko n. pr. srgjbu ovdje ondje nadvlada, i nanešene mu uvrijede mirno snosi, ali isto tako opet u srgjbi plane, taj još ne posjeduje kreposti krotkosti; tom se kreposti može samo onaj ponositi, koji srgjbu uvijek svlada i svaku uvrijedu rado oprosti."
   ],
   [
    "U svako vrijeme napokon .{129}vječni \\(Iv\\. 6, 47\\)\\. men\\.",
-   " […] "
+   "U svako vrijeme napokon živimo u svijetlu vjere, onda će se na nama ispuniti riječ Kristova: U istinu, u istinu kažem Vam, tko u mene vjeruje, ima život vječni (Iv. 6, 47). Amen."
   ],
   [
    "pakao i t\\. d,",
-   " […] "
+   "pakao i t. d."
   ],
   [
    "Kad bi dakle vrijedilo, .{195}a, koje nemaju važnosti\\.",
-   " […] "
+   "Kad bi dakle vrijedilo, da moramo samo glavne istine vjere vjerovati, to bi doskora došlo do toga, da ne bi trebali ništa vjerovati, jer bi malo po malo bile sve istine naše sv. vjere proglašene nuzgrednima, koje nemaju važnosti."
   ],
   [
    "Og pak nije kao čovjek d.{130}će proći« \\(Luk\\. 22, 33\\)\\.",
-   " […] "
+   "»On pak nije kao čovjek da laže« (4. Moj. 23, 19) »sve njegove riječi temelje se na istini« (ps. 118, 160), »nebo i zemlja će proći, ali njegove riječi ne će proći« (Luk. 22, 33)."
   ],
   [
    "što mi ju sčkca predlaže na vjerovanje,",
-   " […] "
+   "što mi ju crkva predlaže na vjerovanje,"
   ],
   [
    "Sjegjaše neki slijepac n.{109}ci iste bili još pogani\\.",
-   " […] "
+   "»Sjegjaše neki slijepac na putu i prosjaše« (Luk. 18. 38).\nPrije više stotina godina izgledalo u našoj domovini još zlo, jer su stanovnici iste bili još pogani."
   ],
   [
    "Slabe im počitanje prema.{90}dovedu, da vjeru izgube\\.",
-   " […] "
+   "Slabe im počitanje prema vjeri i crkvi, potkapaju im vjeru, ucjepljuju razna kriva načela, a često ih do toga dovedu, da vjeru izgube."
   ],
   [
    "Nesretnik je dakle zdvoj.{47}ije reda sudu božjem ša\\.",
-   " […] "
+   "Nesretnik je dakle zdvojnošću tjeran stavio ruku na sebe i predao se prije reda sudu božjem."
   ],
   [
    "Mislite na to, kršćanski.{38} silama od zava\\- SJanja\\.",
-   " […] "
+   "Mislite na to, kršćanski roditelji, i čuvajte djecu svoju svim silama od zavagjanja."
   ],
   [
    "Šu Frukto, biskup Tarago.{92}m idolima i kipu kralja\\.",
-   " […] "
+   "Sv. Frukto, biskup Taragone u Španiji, bio je sa dva gjakona osugjen, da se spali, jer se nije htio klanjati poganskim idolima i kipu kralja."
   ],
   [
    "da je go godišnji Eleaza.{63}emena prolaznoga života,",
-   " […] "
+   "da je 90 godišnji Eleazar prešao na poganstvo radi mojega pretvaranja i radi kratkog vremena prolaznoga života,"
   ],
   [
    "3\\. Mi smo dužni očitovat.{50}o traži zapovijed crkve\\.",
-   " […] "
+   "3. Mi smo dužni očitovati svoju vjeru, ako je to od koristi vjeri i ako to traži zapovijed crkve."
   ],
   [
    "Da ispovijedamo našu vje.{128} u sv\\. misi i časoslovu\\.",
-   " […] "
+   "Da ispovijedamo našu vjeru, imamo svojih simbola ili ispovijesti vjere, naime apostolsku, koju svaki dan molimo, onda nicejsku i atanasijevu, koje dolaze u sv. misi i časoslovu."
   ],
   [
    "Nei pobožni, gorljivi sl.{156}a zadavala žestoke boli\\.",
-   " […] "
+   "Neki pobožni, gorljivi sluga božji, koji je kao misijonar sve ugodnosti života i isto zdravlje za žrtvu prinesao, bijaše na samrti i smijao se blago i veselo, makar mu bolest njegova zadavala žestoke boli."
   ],
   [
    "^Kada valja činiti znak s.{171}napastima i pogibeljima\\.$",
-   " […] "
+   "III. Kada valja činiti znak sv. križa? Dobro je i spasonosno znak sv. križa često činiti, osobito kad ustajemo i polazimo na počinak, prije i poslije molitve, prije svakoga važnoga posla, te u svim napastima i pogibeljima."
   ],
   [
    "Mi svećenici moramo svak.{115}tro, o podne i na večer\\.",
-   " […] "
+   "Mi svećenici moramo svaki dan najmanje tri puta isto moliti kod časoslova, a i vi bi dobro učinili kad bi ga molili svaki dan tri puta, u jutro, o podne i na večer."
   ],
   [
    "^Prvo, što moramo znati o.{136}volju, a tijela nema mia$",
-   " […] "
+   "Prvo, što moramo znati o Bogu, da dobijemo pravi pojam o Njemu, jest, da je On neizmjerno savršen Duh, t. j. biće, koje ima najsavršeniji razum i najsavršeniju volju, a tijela nema."
   ],
   [
    "Često računa čovjek na I.{53}ojih osnova pade u grob\\.",
-   " […] "
+   "Često računa čovjek na 10, 20 godina, a ne živi ni toliko mjeseci, usred svojih osnova pade u grob."
   ],
   [
    "Megju mnogim kneževskim .{162}aljeve i knezove zemlje\\.",
-   " […] "
+   "Megju mnogim kneževskim proscima jedan mi se približio, koji mi reče: Knjeginjo, biraj razborito! i ja ti pružam svoju ruku, koja nosi kraljevstva na svojim prstima i krune dijeli megju kraljeve i knezove zemlje."
   ],
   [
    "Zar On ne će još sadai u.{31}inio, te za nas skrbiti\\?",
-   " […] "
+   "Zar On ne će još sada i u buduće činiti, što je uvijek činio, te za nas skrbiti?"
   ],
   [
    "Ddk su nedužni i dobri b.{95}imali najveću blaženost\\.",
-   " […] "
+   "Dok su nedužni i dobri bili, pričinjao im se Bog kao predobri Otac; s veseljem mu išli na susret, te u općenju s njime imali najveću blaženost."
   ],
   [
    "— —————————————————\\. \\.\\.\\..{173}bno ispunjati i prožeti\\.",
-   " […] "
+   "Bog je svagdje, ali ne samo iz vana, nego i u unutrašnjosti, njegova prisutnost sve ispunja i prodire. Mi ljudi možemo samo iz vana prisutni biti, mi se ne možemo megjusobno ispunjati i prožeti."
   ],
   [
    "3\\. Ali još jednu korist .{154}ema broja« \\(ps\\. 39, 13\\)\\.",
-   " […] "
+   "3. Ali još jednu korist donosi nam spomen na svudašnjega i sveznajućega Boga: tješi nas i jača u mukama. David se našao češće u stici da je uzdisao: »Opkoljen sam nesrećom, kojoj nema broja« (ps. 39, 13)."
   ],
   [
    "Zemlja sastoji od kopna .{15}uzima \\*/, cijele zemlje\\.",
-   " […] "
+   "Zemlja sastoji od kopna i vode, voda zauzima ⅔ cijele zemlje."
   ],
   [
    "Kako je dakle dobro, da je Bog odredio \\*/, zemlje za vodu\\.",
-   " […] "
+   "Kako je dakle dobro, da je Bog odredio ⅔ zemlje za vodu."
   ],
   [
    "On bdravi kao dobar otac u njihovoj sredini,",
-   " […] "
+   "On boravi kao dobar otac u njihovoj sredini,"
   ],
   [
    "Ti mrziš sve, koji zlo č.{21}koji lažu« \\(ps\\. 5, šeij\\.",
-   " […] "
+   "Ti mrziš sve, koji zlo čine i sve uništavaš, koji lažu« (ps. 5, 5—7)."
   ],
   [
    "Dapače kod svojih geelit.{80}je ih ostavio bez kazne\\.",
-   " […] "
+   "Dapače kod svojih gorljivih službenika Mojsije, Arona, Davida, Ezekije mrzio je učinjene pogrješke, i nije ih ostavio bez kazne."
   ],
   [
    "uništava ga i opet ga po.{13}o nas ta vlastitost uči,",
-   " […] "
+   "uništava ga i opet ga popravlja. Što nas ta vlastitost uči,"
   ],
   [
    "Još dalje je išao sv\\. An.{141}o li na grijeh pristao\\.«",
-   " […] "
+   "Još dalje je išao sv. Anselmo, kad je rekao: »Kad bi s jedne strane bio ponor paklen, a s druge grijeh, koji bi me laskajući zavagjao, radije bi živ sišao u pakao, nego li na grijeh pristao.«"
   ],
   [
    "Da dobro shvatimo praved.{33} znači: Bog je pravedan\\.",
-   " […] "
+   "I. Da dobro shvatimo pravednost božju, odgovorit ćemo: 1. Što znači: Bog je pravedan."
   ],
   [
    "Kioskać kralj Eduardo ob.{30}i grad francuski Calais\\.",
-   " […] "
+   "Engleski kralj Eduardo obsjedao g. 1347. dobro utvrgjeni grad francuski Calais."
   ],
   [
    "da se s nama najuže zdru.{63}o na nebu ili na zemlji,",
-   " […] "
+   "da se s nama najuže združi i učini nas dionicima svoje božanske naravi. Je li dakle tko na nebu ili na zemlji,"
   ],
   [
    "It, 33\\)\\.",
-   " […] "
+   "11, 33)."
   ],
   [
    "po imenu »Milostinjaruć,",
-   " […] "
+   "po imenu »Milostinjaru«,"
   ],
   [
    "A svi dani Kaina bijahu gro godina i on je umro\\.",
-   " […] "
+   "A svi dani Kaina bijahu 910 godina i on je umro."
   ],
   [
    "Tako će se bog\\. sluš jed.{86} buduće« \\(Hebr\\. 13, 14\\)\\.",
-   " […] "
+   "Tako će se bog. sluš. jednoć i o nama reći, o meni i o vama, »jer ovdje nemamo stalna prebivališta, već tražimo buduće« (Hebr. 13, 14)."
   ],
   [
    "Manases, kralj židovski,.{229}a najsramotnije opačine\\.",
-   " […] "
+   "Manases, kralj židovski, vladao 25. godina u Jeruzalemu i u to vrijeme činio neizmjerno mnogo zla. Gradio je u Jeruzalemu i drugim mjestima hramove idolima, zanašao se na čarolije i zavagjao narod na službu idola i na najsramotnije opačine."
   ],
   [
    "^L O istinitosti 2\\. O vjernosti božjoj\\.$",
-   " […] "
+   "1. O istinitosti 2. O vjernosti božjoj."
   ],
   [
    "Niti svojim potčinjenim .{127}ažu, ubijaju dušu« \\(Mud\\.",
-   " […] "
+   "Niti svojim potčinjenim napose svojoj djeci ne dopustite laži, poučite ih češće o sramoti te pogrješke i sjećajte ih na riječ Duha sv.: »Usta koja lažu, ubijaju dušu« (Mud."
   ],
   [
    "^To su dvije dužnosti, ko.{156} uvijek istinu govoriti\\.$",
-   " […] "
+   "To su dvije dužnosti, koje za nas nastaju iz istinitosti božje; moramo sve čvrsto i bez dvojbe vjerovati, što nam je Bog, istiniti, objavio, moramo Boga istinitoga nasljedovati i i uvijek istinu govoriti. II."
   ],
   [
    "^Što znači: 1 Bog gje vjeran\\. 2, Što se iz toga učimo\\?$",
-   " […] "
+   "II. Što znači: 1. Bog je vjeran. 2 Što se iz toga učimo?"
   ],
   [
    "Zato sam Krist priznaje:.{42}će proći« \\(Mat\\. 24, 35\\)\\.",
-   " […] "
+   "Zato sam Krist priznaje: »Nebo i zemlja će proći, ali moje riječi ne će proći« (Mat. 24, 35)."
   ],
   [
    "Sva ta obećanja ispunila.{191}rodu božanski Spasitelj\\.",
-   " […] "
+   "Sva ta obećanja ispunila se najtočnije, Abraham dobio za sebe i svoje potomstvo za baštinu zemlju Kanaan, njegovo potomstvo se umnožalo izvanredno i postalo moćan narod, iz njegovoga koljena napokon izagje po ljudskom porodu božanski Spasitelj."
   ],
   [
    "Ali Bog je takogjer vjer.{33} sigurno, čim zaprijeti\\.",
-   " […] "
+   "Ali Bog je takogjer vjeran u svojim prijetnjama i on ispunja sigurno, čim zaprijeti."
   ],
   [
    "Vb\\) Bog je vjeran u svoj.{91}dobru nikad ne oslabimo\\.",
-   " […] "
+   "b) Bog je vjeran u svojim obećanjima, sigurno drži, što obeća, ta istina oživljava gorljivost naše kreposti, da u dobru nikad ne oslabimo."
   ],
   [
    "Bog je do duše katkad po.{55}ješnika vječnim kaznama\\.",
-   " […] "
+   "Bog je do duše katkad polaki ali uvijek vjerni platac, i kazni neskrušenog grješnika vječnim kaznama."
   ],
   [
    "U istinu, u istinu vam k.{87}a Quadima i Markomanima\\.",
-   " […] "
+   "U istinu, u istinu vam kažem, molite li što Oca u ime moje, dat će vam (Iv. 16, 23).\nCar Marko Aurelij ratovao sa Quadima i Markomanima."
   ],
   [
    "S velikim astronomom Neu.{80}avu i duboko je prignuo\\.",
-   " […] "
+   "S velikim astronomom Neutnom častite Boga, koji je uvijek, kad god je čuo ime Boga izgovoriti, otkrio glavu i duboko je prignuo."
   ],
   [
    "Kad su europejski mornar.{183} poznavali pravoga Boga\\.",
-   " […] "
+   "Kad su europejski mornari prije poprilici 500 godina otkrili Ameriku, našli su stanovnike toga novoga dijela svijeta upale gotovo u zvijerski način života, ipak su našli kod njih vjeru u Boga, makar i nijesu poznavali pravoga Boga."
   ],
   [
    "Odatle, što nam je, kako.{94}ga Stvoritelja usegjena\\.",
-   " […] "
+   "Odatle, što nam je, kako kaže sv. Ciril aleks. i drugi oci i crkveni pisci, spoznaja Boga od naravi t.j. od Boga, našega Stvoritelja usegjena."
   ],
   [
    "Za to govori Tertulijan .{79}amih svjedočanstva duše\\?",
-   " […] "
+   "Za to govori Tertulijan bervjerskim poganima svoga vremena: Hoću li vam bivstvovanje Boga dokazati iz samih svjedočanstva duše?"
   ],
   [
    "od onoga časa nije MAD mira,",
-   " […] "
+   "od onoga časa nije imao mira,"
   ],
   [
    "da se Mojsiji javio u gorućem \\&rmu i naložio mu,",
-   " […] "
+   "da se Mojsiji javio u gorućem grmu i naložio mu,"
   ],
   [
    "V aiki crkveni učitelj A.{66}i noći o tomu je mislio\\.",
-   " […] "
+   "Veliki crkveni učitelj Augustin, hotio je tajnu presvetoga Trojstva shvatiti, cijele dane i noći o tomu je mislio."
   ],
   [
    "Ovako reče Bog, kad je č.{110} od nas« \\(1 Moj\\. 3, 22\\)\\.",
-   " […] "
+   "Ovako reče Bog, kad je čovjeka stvarao: »Načinimo čovjeka na svoju sliku i priliku« (1. Moj. 26) i opet: »Eto, Adam postade kao jedan od nas« (1 Moj. 3, 22)."
   ],
   [
    "Duh sv\\. pak ne izlazi samo od Oca, nego ujedno iod Sina\\.",
-   " […] "
+   "Duh sv. pak ne izlazi samo od Oca, nego ujedno i od Sina."
   ],
   [
    "A kad razmatramo preveli.{178}anstvu, o Bogu Duhu sv\\.\\?",
-   " […] "
+   "A kad razmatramo preveliku mjeru te ljubavi, zar da ostanemo hladni, zar da ne uzkliknemo: »Isuse, neizmjerna božanska ljubavi, ljubim Te, želim Te u vijeke ljubiti!« Što da rečem o trećoj osobi u božanstvu, o Bogu Duhu sv.?"
   ],
   [
    "Danas o djelu stvaranja .{49}e stvorio nebo i zemlju\\?",
-   " […] "
+   "Danas o djelu stvaranja i odgovorit ću na tri pitanja: 1. Što znači: Bog je stvorio nebo i zemlju?"
   ],
   [
    "Sunce nam se čini, samo .{48}sati od zemlje udaljeno\\.",
-   " […] "
+   "Sunce nam se čini, samo za to tako maleno, jer je ono preko 40 milijuna sati od zemlje udaljeno."
   ],
   [
    "Najveći umjetnik treba z.{112}, ne može ništa izvesti\\.",
-   " […] "
+   "Najveći umjetnik treba za svoje umjetnine, što ih svojom rukom izvodi, nužne tvari i orugje, ako mu isto fali, to uz svu svoju spretnost, ne može ništa izvesti."
   ],
   [
    "Za to je i rekla majka m.{312}stvorove iz ništa izveo\\.",
-   " […] "
+   "Za to je i rekla majka makabejska najmlagjemu sinu, kad ga bodrila na mučeničku smrt: »Molim te dijete, pogledaj i promatraj nebo i zemlju i sve, što je na njima i znaj da je Bog to i rod ljudski iz ničesa izveo« (2 Mak. 7, 28). To je i crkva izjavila na saboru lateranskom, veleći, da je Bog duhovne i tjelesne, angjeoske i zemaljske stvorove iz ništa izveo."
   ],
   [
    "U tom zračnom prostoru d.{137} svo d nebeski ili nebo\\.",
-   " […] "
+   "U tom zračnom prostoru dizala se velika množina vodenih para, koje su zrak prikrivale, čega radi se pričinja taj zračni prostor kao čvrsti, plavi svod, i zove se svod nebeski ili nebo."
   ],
   [
    "Bog je stvorio nebo i ze.{60}e stvorio nebo i zemlju\\?",
-   " […] "
+   "Bog je stvorio nebo i zemlju? u koliko dana je Bog stvorio nebo i zemlju? i za što je stvorio nebo i zemlju?"
   ],
   [
    "Makar svaki dan bar 100 .{69} pomor uvijek nadoknadi\\.",
-   " […] "
+   "Makar svaki dan bar 100 tiljađa ljudi umre, to se ipak toliko ili još više narodi, tako da se pomor uvijek nadoknadi."
   ],
   [
    "Cijela je zemlja, kad je.{101}o bi im naškoditi moglo\\.",
-   " […] "
+   "Cijela je zemlja, kad je iz ruke Stvoritelja izašla, bila kao raj i ništa nije na njoj bilo, što bi ljudima dotešćalo, ili što bi im naškoditi moglo."
   ],
   [
    "^Lo Ako Bog sve redi i vodi, zašto se dogagja toliko zla\\?$",
-   " […] "
+   "1. Ako Bog sve redi i vodi, zašto se dogagja toliko zla?"
   ],
   [
    "Kao što gospodar u evang.{110}u ima toliko zlih ljudi\\.",
-   " […] "
+   "Kao što gospodar u evangjelju nije bio uzrok, da je na njegovom polju uz pšenicu ponarasao korov, tako ni Bog nije uzrok, da na svijetu ima toliko zlih ljudi."
   ],
   [
    "Bog prepušta zlo 1\\. jer .{37}deizlo obratiti u dobro\\.",
-   " […] "
+   "Bog prepušta zlo 1. jer je ljude slobodne stvorio, 2. jer on znade i zlo obratiti u dobro."
   ],
   [
    "Iz toga slijedi, da mi n.{63}stvo nagrada za zasluge\\.",
-   " […] "
+   "Iz toga slijedi, da mi ne bi mogli biti blaženi, jer je bar kod odraslih vječno blaženstvo nagrada za zasluge."
   ],
   [
    "Tako radnik cijeni fortt.{73}e srećom kod igre dobio\\.",
-   " […] "
+   "Tako radnik cijeni forintu, koju je teškim poslom stekao, sigurno više, nego igrač forintu, koju je srećom kod igre dobio."
   ],
   [
    "Ili da mi zlo činiti mor.{31}oniz njega dobro izvede\\?",
-   " […] "
+   "Ili da mi zlo činiti moramo, da Bogu dademo priliku, te on iz njega dobro izvede?"
   ],
   [
    "da svoja sjetila i svoju.{44}duhovna djela milosrgja,",
-   " […] "
+   "da svoja sjetila i svoju vlastitu volju trapiš, da vršiš tjelovna i duhovna djela milosrgja,"
   ],
   [
    "—a»,—— 0000 oem i mm mam.{27}žimo njegovoj sv\\. volji\\.",
-   " […] "
+   "podložimo njegovoj sv. volji."
   ],
   [
    "\\s*\\[…\\](?:\\s*\\[…\\])*\\s*",
@@ -2942,11 +2937,362 @@
   [
    "^\\s+|\\s+$",
    ""
+  ],
+  [
+   "jestzbirkaknjiga, kojesunapisane",
+   "jest zbirka knjiga, koje su napisane"
+  ],
+  [
+   "rasvjetljenjemi nadanućem",
+   "rasvjetljenjem i nadanućem"
+  ],
+  [
+   "Zove sepismo ilipisana",
+   "Zove se pismo ili pisana"
+  ],
+  [
+   "iistarogainovoga",
+   "i staroga i novoga"
+  ],
+  [
+   "staroga inovoga zavjeta",
+   "staroga i novoga zavjeta"
+  ],
+  [
+   "starogainovogatestamenta",
+   "staroga i novoga testamenta"
+  ],
+  [
+   "Pet knjiva Mojs",
+   "Pet knjiga Mojs"
+  ],
+  [
+   "nalazi s€ samo",
+   "nalazi se samo"
+  ],
+  [
+   "IĆ. stoljeća",
+   "16. stoljeća"
+  ],
+  [
+   "Treba lisv pismo",
+   "Treba li sv. pismo"
+  ],
+  [
+   "sudićii uzeti",
+   "sud ići i uzeti"
+  ],
+  [
+   "nepodđučeni",
+   "nepodučeni"
+  ],
+  [
+   "od va'kada",
+   "od vajkada"
+  ],
+  [
+   "crkva t j\\.",
+   "crkva t. j."
+  ],
+  [
+   "ISI dokaz",
+   "151 dokaz"
+  ],
+  [
+   "Knipperdčllink",
+   "Knipperdöllink"
+  ],
+  [
+   "evangjerju",
+   "evangjelju"
+  ],
+  [
+   "pazitina propise",
+   "paziti na propise"
+  ],
+  [
+   "Dalisemora biblija",
+   "Da li se mora biblija"
+  ],
+  [
+   "ibogoljubnosti",
+   "i bogoljubnosti"
+  ],
+  [
+   "Lanspergus # 1539",
+   "Lanspergus † 1539"
+  ],
+  [
+   "učenikA",
+   "učenika"
+  ],
+  [
+   "tradicijomili predajom",
+   "tradicijom ili predajom"
+  ],
+  [
+   "Jelicrkvena predajaistotakoriječ božja kao isv\\. pismo",
+   "Je li crkvena predaja isto tako riječ božja kao i sv. pismo"
+  ],
+  [
+   "Ienaeij",
+   "Ignacij"
+  ],
+  [
+   "Jelinužnausmena",
+   "Je li nužna usmena"
+  ],
+  [
+   "Zabecuju",
+   "Zabacuju"
+  ],
+  [
+   "yjerovatii činiti",
+   "vjerovati i činiti"
+  ],
+  [
+   "bilabizanas bezkorisna knjigabez",
+   "bila bi za nas bezkorisna knjiga bez"
+  ],
+  [
+   "svenauke, kojeje Isus Kristzanašspasobjavio",
+   "sve nauke, koje je Isus Krist za naš spas objavio"
+  ],
+  [
+   "predajene bi",
+   "predaje ne bi"
+  ],
+  [
+   "^\\(udđesni|^udđesni",
+   "Čudesni"
+  ],
+  [
+   "vjeru\\. E Tako",
+   "vjeru. Tako"
+  ],
+  [
+   "krš\\+ ćanstvo",
+   "kršćanstvo"
+  ],
+  [
+   "se'išlo",
+   "se išlo"
+  ],
+  [
+   "priziva\\. x ot Iz",
+   "priziva. Iz"
+  ],
+  [
+   "i'mi katolici",
+   "i mi katolici"
+  ],
+  [
+   "znadu'sa",
+   "znadu sa"
+  ],
+  [
+   "jedinstvo sE Sami",
+   "jedinstvo. Sami"
+  ],
+  [
+   "sGrkvas;",
+   "»Crkva«,"
+  ],
+  [
+   "blađnje",
+   "bludnje"
+  ],
+  [
+   "proteštantima",
+   "protestantima"
+  ],
+  [
+   "sebez vjerčspasiti",
+   "se bez vjere spasiti"
+  ],
+  [
+   "nađnaravskoga",
+   "nadnaravskoga"
+  ],
+  [
+   "sudina stratište",
+   "sud i na stratište"
+  ],
+  [
+   "mubamedanac",
+   "muhamedanac"
+  ],
+  [
+   "Dogjeli tko",
+   "Dogje li tko"
+  ],
+  [
+   "6—8\\)\\. T opet",
+   "6—8). I opet"
+  ],
+  [
+   "ljud- \\$kom|ljud-\\$kom",
+   "ljudskom"
+  ],
+  [
+   "zato \\$u izdali",
+   "zato su izdali"
+  ],
+  [
+   "Je\\.li tu",
+   "Je li tu"
+  ],
+  [
+   "i\\.o predaji",
+   "i o predaji"
+  ],
+  [
+   "goavori",
+   "govori"
+  ],
+  [
+   "(?<=[\\s(,—-])I(?=\\d)",
+   "1"
+  ],
+  [
+   "(?<=\\d)I(?=[\\d,.;)\\s—])",
+   "1"
+  ],
+  [
+   "(?<=[ (,—])IO(?=[,.;)\\s—])",
+   "10"
+  ],
+  [
+   "(?<=[a-zčćžšđ]\\. )I(?=, \\d)",
+   "1"
+  ],
+  [
+   "^Amen\\. ⏎$",
+   "Amen."
+  ],
+  [
+   "kralj gradova Ivanića",
+   "kralj. gradova Ivanića"
+  ],
+  [
+   "od i prosinca 1904",
+   "od 1 prosinca 1904"
+  ],
+  [
+   "sv\\. pisma m$",
+   "sv. pisma"
+  ],
+  [
+   "3, 3\\.\\) aa Antun",
+   "3, 3.) Sv. Antun"
+  ],
+  [
+   "^Ike sy\\. muža",
+   "Dva sv. muža"
+  ],
+  [
+   "^Kao je (?=sv\\. Bazilij|jednoć neki)",
+   "Kad je "
+  ],
+  [
+   "\\bDuba sv",
+   "Duha sv"
+  ],
+  [
+   "\\bisusa Krista",
+   "Isusa Krista"
+  ],
+  [
+   "potomcim, jesu",
+   "potomcima, jesu"
+  ],
+  [
+   "te-im poslati",
+   "te im poslati"
+  ],
+  [
+   "prema: sv\\.",
+   "prema sv."
+  ],
+  [
+   "već: spomenuo",
+   "već spomenuo"
+  ],
+  [
+   ", -3 lista",
+   ", 3 lista"
+  ],
+  [
+   "34—37\\)-",
+   "34—37)."
+  ],
+  [
+   "sakrament sa i pod",
+   "sakramentu sa i pod"
+  ],
+  [
+   "ana koncu",
+   "a na koncu"
+  ],
+  [
+   "Duha: sv",
+   "Duha sv"
+  ],
+  [
+   "učenika shvatila",
+   "učenikâ shvatila"
+  ],
+  [
+   "\\(Mat\\.'2",
+   "(Mat. 2"
+  ],
+  [
+   "svoga Uca",
+   "svoga Oca"
+  ],
+  [
+   "To je grde ",
+   "To je grda "
+  ],
+  [
+   "A kad tome bi bilo",
+   "A kad to i ne bi bilo"
+  ],
+  [
+   "i už uvjet",
+   "i uz uvjet"
+  ],
+  [
+   "katoličke crkve\\. Bi Danas",
+   "katoličke crkve. Danas"
+  ],
+  [
+   "po-: ?gjite",
+   "pogjite"
+  ],
+  [
+   "nalogu \\(Isusovom",
+   "nalogu Isusovom"
+  ],
+  [
+   "tako bit kršćani",
+   "tako bi i kršćani"
+  ],
+  [
+   "\"stoljeća: „?»Crkva«,;? piše",
+   "stoljeća: »Crkva«, piše"
+  ],
+  [
+   "prkos-: ljivo",
+   "prkosljivo"
+  ],
+  [
+   "našega spasa\\. \\.Bog",
+   "našega spasa. Bog"
   ]
  ],
- "start": "^•••\\|I\\. Prva nedjelja adventa\\. O slušanju katehetičkih propovijedi",
+ "start": "^•••\\|Preuzvišenomu",
  "nth": 0,
- "stop": "^•END•$",
  "heads": [
   [
    1,
@@ -3569,8 +3915,19 @@
  ],
  "text": [
   [
+   "^PREDGOVOR\\.$",
+   "•••|Preuzvišenomu i prečasnomu gospodinu gospodinu Jurju Posiloviću\n\nMetropoliti hrvatskomu, nadbiskupu zagrebskomu, tajnomu savjetniku njegovog veličanstva, opatu bl. Djevice Marije od Topuskog, pokrovitelju književnoga družtva sv. Jeronima, začasnomu gradjaninu kralj. gradova Ivanića, Senja i Požege, doktoru sv. bogoslovja itd. itd.\n\nU znak sinovske odanosti i zahvalnosti smjerno posvjećuje ovo djelo pisac.\n\n•••|Predgovor"
+  ],
+  [
    "što\\.\\s+Bog\\s+od\\s+nas\\s+traži",
    "što Bog od nas traži"
   ]
- ]
+ ],
+ "cuts": [
+  [
+   "^KAZALO\\.$",
+   "^•••\\|I\\. Prva nedjelja adventa"
+  ]
+ ],
+ "keep": "^Amen\\. ⏎$"
 }

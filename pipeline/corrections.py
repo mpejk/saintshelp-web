@@ -37,7 +37,6 @@ HYPHEN = {"cassian-conferences", "cassian-institutes", "vincent-commonitory", "s
 COLOPHON = re.compile(r"^(THE END\.?|END OF (VOLUME ONE|PART I+|THE FIRST PART)\.?|FOOTNOTES?:|TURNBULL AND SPEARS, PRINTERS.*|ABERDEEN: THE UNIVERSITY PRESS\.|Printed in (England|Great Britain)\b.*|PRINTED IN GREAT BRITAIN.*|THE END\\n.*PRINTERS.*|R\. & ?T\. WASHBOURNE, 4.*|Cox And Wyman.*|BOKSTEL.*DRUKKERIJ.*|\{\d+ blank page\}.*)$")
 
 FIX = {
- "douay-rheims-bible": [(r"\baud\b", "and")],
  "imitation-of-christ": [(r"\bremainis\b", "remains"), (r"\beventh subtlety", "even the subtlety"), (r"such has have been", "such as have been")],
  "julian-revelations": [(r"thou shah not", "thou shalt not")],
  "jerome-letters": [(r"\bI shah be\b", "I shall be")],
@@ -50,17 +49,16 @@ FIX = {
  "damascene-holy-images": [(r"[⁰¹²³⁴-⁹]+", "")],
  "five-minute-sermons-1": [(r"\bFaster Sunday\b", "Easter Sunday"), (r"\bmast suffer\b", "must suffer"), (r"\\n—usccb\.org/bible:[^\\]*$", "")],
  "five-minute-sermons-2": [(r"\bdaring it\b", "during it"), (r"^\[Page 46 missing\].*$", "")],
+ "catherine-dialogue": [(r"‰ge Žnorme et dŽlicat", "âge énorme et délicat"), (r"\bna•ve\b", "naïve"), (r"\bin vi‰", "in viâ")],
  "gregory-nyssa-macrina": [(r"\s?\[\d{3,4} ?[A-D]\]", "")],
  "lady-poverty": [(r"\s*♦[^♦]*♦\s*", " ")],
- "chantal-letters": [(r"\s*\[The first lines are illegible\.\]\s*", " ")],
  "butler-lives-1": [(r"\[oe\]", "œ")],
  "bede-history": [(r"(?<=\S)\(\d{1,4}\)", "")],
  "gibbons-faith-of-our-fathers": [(r"(?<=\S)\(\d{1,3}\)", "")],
- "aquinas-summa-virtues": [(r"\s*\[\*[^\[\]]*(\[[^\[\]]*\][^\[\]]*)*\]", ""), (r"\s*\[(Douay|Vulg)\b[^\]]*\]", "")],
+ "aquinas-summa-virtues": [(r"\s*\[\*[^\[\]]*(\[[^\[\]]*\][^\[\]]*)*\]", ""), (r"\s*\[(Douay|Vulg)\b[^\]]*\]", ""), (r"(?<=[a-z])\.\. (?=[A-Z])", ". ")],
  "irenaeus-against-heresies": [(r"\bsome/declare\b", "some declare"), (r"\s*\(peri\\ au0ta/&Eaxute\\\)", "")],
  "sulpicius-martin": [],
  "therese-thoughts": [(r"(?<=[a-z])- (?=[a-z])", "-"), (r"\bTTHERE\b", "There"), (r"\bJJESUS\b", "JESUS")],
- "quadrupani-light-and-peace": [],
 }
 
 # misprints of the source file in headings
@@ -108,18 +106,6 @@ def words(slug, s, hcf):
     if t: s = re.sub(r"[^\W\d_]+", lambda m: t.get(m.group(), m.group()), s)
     if slug in HYPHEN: s = unhyphen(s)
     return s
-
-def starred(paras):
-    """Passages between asterisks are the translator's additions, not the author's; some run over several paragraphs."""
-    out, open_ = [], False
-    for p in paras:
-        keep = ""
-        for i, part in enumerate(p.split("*")):
-            if i: open_ = not open_
-            if not open_: keep += part
-        keep = re.sub(r"\s{2,}", " ", keep).strip()
-        if not re.fullmatch(r"\W*(—\s*(St\.|Saint|Fénelon|Imitation|Bossuet|Ibid)[^.]*(\. ?[A-Z][^.]*)*\.?)?\W*", keep): out.append(keep)
-    return out, open_
 
 ROMANS = set(json.load(open(os.path.join(os.path.dirname(__file__), "romans_notes.json"), encoding="utf8")))
 def drop_romans_notes(paras):
@@ -181,9 +167,6 @@ def correct(slug, secs, src):
     if slug == "therese-thoughts": secs = sayings(secs)
     out = []
     for path, paras in secs:
-        if slug == "quadrupani-light-and-peace":
-            paras, left = starred(paras)
-            if left: print(f"!! {slug}: unpaired asterisk in {path[-1]}")
         if slug == "chrysostom-romans": paras = drop_romans_notes(paras)
         new = []
         for p in paras:

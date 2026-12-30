@@ -3,6 +3,7 @@
 //   meaning  – which passages are about the same thing (vectors), once the model has been loaded
 import * as en from "./text.js";
 import { expand as enExpand } from "./vocabulary.js";
+import { person } from "./people.js";
 import { terms as hrTerms, expand as hrExpand, setLetters } from "./question-hr.js";
 
 const { shardOf } = en, LANG = { en: { terms: en.terms, expand: enExpand }, hr: { terms: hrTerms, expand: hrExpand } };
@@ -12,9 +13,8 @@ const K = 1.2;
 // floor: below this no passage is shown, whatever the others are; spread: how far behind the best one it may lie
 // answer: if nothing in the whole library comes this close, the question gets the honest empty result (real questions reach 0.44 and more, nonsense stays below)
 // spread: weaker than the best by more than this is not shown
-// known, same: from here on a situation brings its own chosen passages if no theme was recognised, and even if one was
 // near, sure: how alike a question and a known situation must be to count a little, and to count fully; steer: how much the situation then weighs against the question's own words
-export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, known: 0.63, same: 0.7,  lex: 0.14, prior: 0.05, answer: 0.4375, far: 0.03, spread: 0.12, floor: 0.3 };
+export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, lex: 0.14, prior: 0.05, answer: 0.4375, far: 0.03, spread: 0.12, floor: 0.3, cover: 0.06, whole: 0.42, clear: 0.11 };
 
 // Not five passages by the same author, and neighbours in a book count as one.
 function pick(list, perAuthor, max) {
@@ -37,43 +37,69 @@ export class Search {
     try { return await this.shards.get(k); } catch (e) { this.shards.delete(k); throw e; }
   }
 
+  // calls f(passage, 2.4 if the word stands in its heading, else 1) for every passage that has the word t; → how many there are
+  each(shard, t, f) {
+    const e = shard.terms.get(t), b = shard.buf; if (!e) return 0;
+    let p = e.at, id = 0;
+    for (let k = 0; k < e.df; k++) { let v = 0, s = 0, c; do { c = b[p++]; v |= (c & 127) << s; s += 7; } while (c > 127); id += v >> 1; f(id, v & 1 ? 2.4 : 1); }
+    return e.df;
+  }
   async words(weights) {
-    const score = new Float32Array(this.total);
-    const list = [...weights];
-    const shards = await Promise.all(list.map(([t]) => this.shard(shardOf(t))));
+    const score = new Float32Array(this.total), list = [...weights], shards = await Promise.all(list.map(([t]) => this.shard(shardOf(t))));
     list.forEach(([t, w], i) => {
-      const e = shards[i].terms.get(t);
-      if (!e) return;
-      const idf = Math.log(1 + (this.total - e.df + 0.5) / (e.df + 0.5)), b = shards[i].buf;
-      let p = e.at, id = 0;
-      for (let k = 0; k < e.df; k++) {
-        let v = 0, s = 0, c; do { c = b[p++]; v |= (c & 127) << s; s += 7; } while (c > 127);
-        id += v >> 1; const tf = v & 1 ? 2.4 : 1;
-        score[id] += w * idf * (tf * (K + 1)) / (tf + K);
-      }
+      const e = shards[i].terms.get(t); if (!e) return;
+      const idf = Math.log(1 + (this.total - e.df + 0.5) / (e.df + 0.5));
+      this.each(shards[i], t, (id, tf) => { score[id] += w * idf * (tf * (K + 1)) / (tf + K); });
     });
     return score;
   }
 
-  // first: hand-chosen passages of the theme the question is about (see topics.js); the three closest lead the list
-  // q: the question; scope: "" | shelf | book slug; embed: text → vector (left out while the model is loading)
-  async search(q, { scope = "", hint = false, embed = null, max = 25, first = [], W = { ...WEIGHT, ...this.meta.weight } } = {}) {
-    let only = null, ask = q;
-    if (!scope) for (const [re, who] of NAMES[this.meta.lang || "en"]) if (re.test(q)) {
-      const hit = this.meta.books.filter((b) => who.test(b.author) || who.test(b.title)), rest = q.replace(re, " ").replace(/\b(what (did|does|do)|says?|said|on|about|by|according to|in the|teach(es)?)\b/gi, " ").replace(/(^|\s)(što|sto|kaže|kaze|govori|piše|pise|uči|uci|rekao|rekla|o|po|prema|u|sv\.?)(?=\s|$)/gi, " ").trim();
-      if (hit.length && this.lang.terms(rest.replace(WHO, " ")).length) { only = new Set(hit); ask = q.replace(re, " "); }
-      else { const life = hit.filter((b) => b.shelf === "lives" && who.test(b.title)); if (life.length) { only = new Set(life); if (WHO.test(q)) ask = `${q.match(re)[0]} ${BORN[this.meta.lang || "en"]}`; } }      // "Who was St. Monica?": her Life, from where she came
-      break;
+  // How much of the question a passage speaks of: 1 when every word asked, or a word that may stand for it, is in it. Rare words count for more, and most of all those that no book has.
+  async cover(groups) {
+    const out = new Float32Array(this.total), had = new Float32Array(this.total); let all = 0;      // had: what this word has given a passage already
+    for (const words of groups) {
+      const shards = await Promise.all(words.map((t) => this.shard(shardOf(t)))), w = Math.log(1 + this.total / ((shards[0].terms.get(words[0])?.df || 0) + 1)); had.fill(0); all += w;
+      words.forEach((t, k) => this.each(shards[k], t, (id) => { const x = k ? 0.7 : 1; if (x > had[id]) { out[id] += w * (x - had[id]); had[id] = x; } }));
     }
-    const inScope = (b) => (only ? only.has(b) : !scope || b.shelf === scope || b.slug === scope);
+    if (all) for (let i = 0; i < out.length; i++) out[i] /= all;
+    return out;
+  }
+
+  // The question names someone (people.js). What may answer it: that person's own words, else the books about the person, else, said openly, passages that only mention the name.
+  //   only: [[from, to], …] or a list of single passages; kind: own | life | some (a few pages of their own) | about | named | none; other: the books of the other language hold this person's own words
+  async whose(q) {
+    const p = person(q); if (!p) return null; const { who, bare, says, life } = p, { books, by = [], elsewhere = [] } = this.meta, lang = this.lang === LANG.hr ? 1 : 0;
+    const cut = by.map(([a, z]) => [a, z]), own = by.filter((x) => who.by.includes(x[2])).map((x) => [x[0], x[1]]), about = books.filter((b) => who.about.includes(b.slug)).map((b) => [b.o, b.o + b.c]);
+    for (const b of books) if (who.by.includes(b.author)) { let o = b.o; for (const [a, z] of cut) if (a >= b.o && a < b.o + b.c) { if (a > o) own.push([o, a]); o = z; } if (o < b.o + b.c) own.push([o, b.o + b.c]); }      // letters by others in the same book are not this person's
+    const r = { id: who.id, name: who.name[lang], other: elsewhere.includes(who.id) }, topic = this.lang.terms(bare).length || this.lang.expand(bare).foreign;
+    if (!topic) {
+      if (!own.length && !about.length) return says ? { ...r, kind: "none" } : null;
+      if (says && own.length) return { ...r, kind: "own", only: own, ask: q };
+      return about.length ? { ...r, kind: "life", only: about, ask: life ? `${r.name} ${BORN[lang ? "hr" : "en"]}` : q } : { ...r, kind: "own", only: own, ask: q };      // "Who was St. Monica?": her Life, from where she came
+    }
+    if (!says && about.length) return { ...r, kind: "life", only: [...own, ...about], ask: p.rest };      // "St. Francis and poverty"
+    const few = own.length && !books.some((b) => who.by.includes(b.author)) && own.reduce((n, [a, z]) => n + z - a, 0) < 60;      // a prayer or a letter in the books of others
+    if (own.length && !few) return { ...r, kind: "own", only: own, ask: says ? bare : p.rest };
+    if (about.length) return { ...r, kind: says ? (few ? "some" : "about") : "life", only: [...own, ...about], ask: says ? bare : p.rest };
+    if (!says) return null;                                    // "a rosary to St. Joseph" is not a question about what someone said
+    const hit = new Set(); for (const w of who.word[lang]?.split(" ").filter(Boolean) || []) { const s = await this.words(new Map(this.lang.terms(w).map((t) => [t, 1]))); s.forEach((x, i) => { if (x) hit.add(i); }); }
+    const its = [...hit].filter((i) => !this.bookOf(i).author.includes(who.word[lang])).map((i) => [i, i + 1]); return its.length || few ? { ...r, kind: few ? "some" : "named", only: [...own, ...its], ask: says ? bare : p.rest } : { ...r, kind: "none" };
+  }
+  bookOf(id) { return this.meta.books.findLast((b) => b.o <= id); }
+  mask(list) { const m = new Uint8Array(this.total); for (const [a, z] of list) m.fill(1, a, z); return m; }
+
+  // q: the question; scope: "" | shelf | book slug; embed: text → vector (left out while the model is loading)
+  async search(q, { scope = "", hint = false, embed = null, max = 25, always = false, W = { ...WEIGHT, ...this.meta.weight } } = {}) {
+    const named = scope ? null : await this.whose(q), { only, ...who } = named || {}, ask = named ? named.ask : q;
+    if (named?.kind === "none") return { ids: [], who, text: q, foreign: false, sem: null, best: [], like: [] };
+    const inScope = (b) => !scope || b.shelf === scope || b.slug === scope, mask = only && this.mask(only), may = (i) => !mask || mask[i];
     const e = this.lang.expand(ask, hint);
-    let sem = null, like = [];
+    let sem = null, like = []; const asks = new Map(e.weights);
     if (embed) {
       const v = embed(e.text); sem = this.meaning(v);
       like = e.foreign ? this.sameWords(q, W) : this.situations(v, W);                           // "should I exercise" → care of health, recreation with measure
-      if (like[0]?.theme === "off" && like[0].sim > W.near + 0.06 && !first.length) return { ids: [], lead: 3, scores: null, text: e.text, foreign: e.foreign, theme: "", sem, best: [], like };      // the weather, recipes, machines
+      if (like[0]?.theme === "off" && like[0].sim > W.near + (W.off ?? 0.06)) return { ids: [], text: e.text, foreign: e.foreign, sem, best: [], like };      // the weather, recipes, machines
       like = like.filter((x) => x.theme !== "off");
-      if (e.foreign && first.length) { const same = like.filter((x) => this.meta.themes?.[x.theme]?.p.some((i) => first.includes(i))); if (same.length) like = same; }      // matched by words only: the recognised theme decides between them
       if (like.length) {
         const other = new Float32Array(this.total);
         for (const { g, k } of like) for (const t of this.known.say[k]) { const s = this.meaning(t); for (let i = 0; i < s.length; i++) { const x = s[i] * g + sem[i] * (1 - g); if (x > other[i]) other[i] = x; } }
@@ -83,36 +109,29 @@ export class Search {
         for (let i = 0; i < sem.length; i++) sem[i] = Math.max(sem[i] * (1 - W.steer) + other[i] * W.steer, other[i] - 0.12);
       }
     }
-    // A situation we know well enough has passages chosen for it. They go before those of the theme when the question is nearly the same, otherwise only when no theme was recognised.
-    const near = like.find((x) => x.p?.length && x.sim >= W.known) || like[0], own = near?.p?.length && near.sim >= (!first.length ? W.known : e.foreign ? 0.9 : W.same);      // words alone say less than meaning
-    const theme = !own && !first.length && near?.theme && near.sim >= W.known ? near.theme : ""; if (theme) first = this.meta.themes[theme].p;      // "I can't stand my mother-in-law" is about difficult people
-    if (own) {                                               // the nearest situation first, then the others that are nearly as near, then the theme
-      const chosen = new Set(near.p); for (const x of like) if (x.sim >= W.known && chosen.size < 3) for (const i of x.p || []) chosen.add(i);
-      for (const i of first) if (chosen.size < 3) chosen.add(i);
-      first = [...chosen];
-    }
-    const lex = await this.words(e.weights);
-    let top = 1; for (const b of this.meta.books) if (inScope(b)) for (let i = b.o, z = b.o + b.c; i < z; i++) if (lex[i] > top) top = lex[i];
+    const lex = await this.words(e.weights), cov = e.groups?.length ? await this.cover(e.groups) : null, asked = only && (await this.words(asks));
+    let top = 1; for (const b of this.meta.books) if (inScope(b)) for (let i = b.o, z = b.o + b.c; i < z; i++) if (lex[i] > top && may(i)) top = lex[i];
     const best = [];                                         // the strongest few hundred, kept sorted lazily
     let floor = -Infinity;
     for (const b of this.meta.books) if (inScope(b)) for (let i = b.o, z = b.o + b.c; i < z; i++) {
-      if (!sem && !lex[i] || this.prior && !this.prior[i]) continue;      // 0: never shown (see pipeline/pack_vectors.py)
-      const s = (sem ? sem[i] : 0) + (W.lex * lex[i]) / top + (this.prior ? W.prior * (this.prior[i] / 255) : 0);
+      if ((!sem && !lex[i]) || !may(i)) continue;
+      const s = (sem ? sem[i] : 0) + (W.lex * lex[i]) / top + (cov ? (W.cover || 0) * cov[i] ** 2 : 0) + (this.prior ? W.prior * (this.prior[i] / 255) : 0);
       if (s > floor) { best.push([s, i, b]); if (best.length > 1200) { best.sort((x, y) => y[0] - x[0]); best.length = 400; floor = best[399][0]; } }
     }
     best.sort((x, y) => y[0] - x[0]);
-    let cut = best, far = false;
+    let cut = best, far = false, near = 0;
     if (sem) {                                                // Croatian questions arrive as a row of English words, which compares a little lower
-      let near = 0; for (let i = 0; i < sem.length; i++) if (sem[i] > near && (!this.prior || this.prior[i])) near = sem[i];
-      const nearest = best.reduce((m, x) => Math.max(m, sem[x[1]]), 0);
-      const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02);
-      far = near < enough && !first.length;                  // nothing answers it well: the closest are shown as such when the question is about life at all, otherwise nothing
-      cut = far && !only && !(like.length && near >= enough - W.far) ? [] : best.filter((x) => sem[x[1]] >= Math.max(nearest - W.spread, only ? 0.05 : W.floor));
-      if (only && nearest < W.floor) far = true;               // someone was named: the closest passages of their books, said to be only that
+      // where the words of the question count much (Croatian), a passage that holds them all answers it although the small model sees little likeness
+      const worth = (i) => sem[i] + (cov ? (W.held || 0) * cov[i] : 0); for (let i = 0; i < sem.length; i++) { const x = worth(i); if (x > near) near = x; }
+      const nearest = best.reduce((m, x) => Math.max(m, worth(x[1])), 0);
+      const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02) - (like[0]?.sim > 0.85 ? 0.03 : 0);      // a question we know almost word for word
+      far = near < enough;                  // nothing answers it well: the closest are shown as such when the question is about life at all, otherwise nothing
+      cut = far && !only && !always && !(like.length && near >= enough - W.far) ? [] : best.filter((x) => worth(x[1]) >= Math.max(nearest - W.spread, only ? 0.05 : W.floor));
+      if (only) far = nearest < W.answer + 0.08 && !best.slice(0, 3).some((x) => asked[x[1]]);      // someone was named: the closest passages of their books, said to be only that when they do not even name the matter
     }
-    const lead = first.filter((i) => !(scope || only) || this.meta.books.some((b) => inScope(b) && i >= b.o && i < b.o + b.c)).map((i, k) => [own ? -k : (sem ? sem[i] : 0) - k * 0.01, i]).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1]);
-    const rest = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]).filter((i) => !lead.some((j) => Math.abs(i - j) < 2));
-    return { ids: [...lead, ...rest].slice(0, max), lead: own && lead.length ? lead.length : 3, scores: null, far, text: e.text, foreign: e.foreign, theme, sem, best, like };
+    const ids = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]), held = cov && !e.foreign ? Math.max(0, ...ids.slice(0, 3).map((i) => cov[i])) : 1;
+    if (sem && !only && ids.length && held < W.whole && near < W.answer + W.clear) far = true;      // the first passages speak of a part of the question only
+    return { ids, far, who: named && who, text: e.text, foreign: e.foreign, near, held, sem, best, like };
   }
 
   // Everyday situations (site/situations.txt): sample questions as vectors, and how the old books speak about the matter. They steer the search and are never shown.
@@ -157,19 +176,7 @@ export class Search {
   }
 }
 
-const WHO = /^\s*(who (is|was|were)|tell me about|(the )?life of|tko (je|su)( bi[ol]\p{L}*)?|život\p{L}*|zivot\p{L}*)(?!\p{L})/iu;
 const BORN = { en: "was born of pious parents, native of the town, childhood and youth", hr: "rodio se od pobožnih roditelja u gradu, djetinjstvo i mladost" };
-// Naming an author or a famous book in the question narrows the search to it: "Augustine on friendship".
-const NAMES = { en: [[/\b(st\.? )?francis of assisi\b/i, /Francis of Assisi/], [/\b(st\.? )?frances of rome\b/i, /Frances of Rome/], [/\b(st\.? )?rita\b/i, /St\. Rita/], [/\b(st\.? )?monica\b/i, /St\. Monica/], [/\b(st\.? )?vincent de paul\b/i, /Vincent de Paul/], [/\b(st\.? )?bonaventure\b/i, /Bonaventure/],
-  [/\b(st\.? )?(john )?vianney\b|\bcur[eé] (of|d[’']) ?ars\b/i, /Vianney/], [/\b(edmund )?campion\b/i, /Campion/], [/\b(st\.? )?malachy\b/i, /Malachy/], [/\b(st\.? )?macrina\b/i, /Macrina/], [/\b(st\.? )?martin of tours\b/i, /St\. Martin/], [/\b(ss?t?s?\.? )?perpetua( and felicity)?\b/i, /Perpetua/],
-  [/\b(st\.? )?augustine('s)?\b/i, /Augustine/], [/\bchrysostom('s)?\b/i, /Chrysostom/], [/\bdesert (fathers|mothers|monks)\b/i, /Desert|Cassian|Palladius/], [/\b(st\.? )?jerome('s)?\b/i, /Jerome/], [/\b(st\.? )?ambrose('s)?\b/i, /Ambrose/],
-  [/\baquinas\b/i, /Aquinas/], [/\bteresa of (avila|ávila|jesus)\b/i, /Teresa/], [/\b(th[eé]r[eè]se|little flower)\b/i, /Thérèse/], [/\b(francis )?de sales\b/i, /de Sales/], [/\bliguori\b|\balphonsus\b/i, /Liguori/], [/\bcatherine of siena\b/i, /Catherine of Siena/],
-  [/\bjohn of the cross\b/i, /John of the Cross/], [/\bignatius of loyola\b|\bloyola\b/i, /Loyola/], [/\bjulian of norwich\b/i, /Julian/], [/\bnewman\b/i, /Newman/], [/\bimitation of christ\b|\b(thomas )?[aà] kempis\b/i, /Kempis/], [/\bbrother lawrence\b/i, /Lawrence/], [/\bcassian\b/i, /Cassian/],
-  [/\bcaussade\b/i, /Caussade/], [/\bcyprian\b/i, /Cyprian/], [/\bathanasius\b/i, /Athanasius/], [/\b(st\.? )?basil\b/i, /Basil/], [/\bbernard of clairvaux\b|\bst\.? bernard\b/i, /Bernard/], [/\bmontfort\b/i, /Montfort/], [/\bscupoli\b/i, /Scupoli/], [/\bst\.? benedict\b/i, /Benedict/], [/\b(what|where) (does|do|did|in) (the )?(holy |sacred )?(bible|scriptures?|gospels?)\b|\b(the )?(bible|scripture|gospels?) (says?|teach(es)?|verses?|quotes?|about|on)\b|\b(bible|scripture|gospel) (verses?|quotes?|passages?)\b|\bin the (bible|scriptures?|gospels?)$/i, /Sacred Scripture/]],
-hr: [[/\b(sv(eti|etog|etoga|\.)? )?augustin(a|u|ov\w*)?\b/i, /Augustin/i], [/\b(sv(eta|ete|\.)? )?(mala )?terezij\w*\b/i, /Terezij/i], [/\balfonz\w*\b|\bliguori\w*\b/i, /Liguori/i], [/\bsale[sš]k\w*\b/i, /Saleški/i], [/\bkempen\w*\b|\bnasljeduj (hrista|krista)\b/i, /Kempen/i],
-  [/\bskupol\w*\b|\bscupol\w*\b/i, /S[ck]upoli/i], [/\bignacij\w* (lojolsk\w*)?\b/i, /Ignacij/i], [/\bgrgur\w* nazijan\w*\b/i, /Nazijan/i], [/\bdominik\w*\b/i, /Dominik/i], [/\balojzij\w*\b/i, /Alojzij/i], [/\b(sv(et\w*|\.)? )?franj\w* ksaver\w*\b/i, /Ksaver/i], [/\bfranj\w* asi[sš]k\w*|\bsv(et\w*|\.)? franj\w*\b/i, /Franj\w* Asiš/i],
-  [/\b((bla[zž]en\w*|sv(et\w*|\.)?) )?(mark\w* )?kri[zž]ev[cč]anin\w*\b/i, /Križevčanin/i], [/\b((bla[zž]en\w*|sv(et\w*|\.)?) )?(robert\w* )?bellarmin\w*\b/i, /Bellarmin/i], [/\b(sv(et\w*|\.)? )?bernardic\w*\b/i, /Bernardic/i], [/\b(sv(et\w*|\.)? )?ro[zž]alij\w*\b/i, /Rožalij/i],
-  [/\b(sv(et\w*|\.)? )?vlah(o|a|u|om)\b/i, /Vlaho/i], [/\b(sv(et\w*|\.)? )?ivan\w* ar[sš]k\w*\b|\bjeanne d/i, /Jeanne/i], [/\b(biblij\w*|svet\w* pism\w*|evan[dđ]elj\w*)\b/i, /Sveto pismo/i]] };
 
 export function parseShard(ab) {
   const buf = new Uint8Array(ab), terms = new Map(), dec = new TextDecoder(); let p = 0;

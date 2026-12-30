@@ -23,6 +23,98 @@
  ],
  "text": [
   [
+   "^zeko one obe PARA A *$",
+   ""
+  ],
+  [
+   "od_mr\\s+tvih",
+   "od mrtvih"
+  ],
+  [
+   "s\\s+ko\\s+jim",
+   "s kojim"
+  ],
+  [
+   "iz\\s+nutra,\\s+Vašem",
+   "iz nutra. Vašem"
+  ],
+  [
+   "^“(?=koji ih nastoje|jer se Gospodin)",
+   ""
+  ],
+  [
+   "uzvišena,\\s+zadaća",
+   "uzvišena zadaća"
+  ],
+  [
+   "uzvišena, za-\\s*daća",
+   "uzvišena za-\ndaća"
+  ],
+  [
+   "tedo\\s+zadnje",
+   "te do zadnje"
+  ],
+  [
+   "Cujte\\s+nađalje",
+   "Čujte nadalje"
+  ],
+  [
+   "^18 *\\n+na *\\n+<\\. *$",
+   ""
+  ],
+  [
+   "ovi\\s+zastavu",
+   "ovu zastavu"
+  ],
+  [
+   "Gospodin\\s+\\.\\s+reče",
+   "Gospodin reče"
+  ],
+  [
+   "^e Bog upotrebio",
+   "je Bog upotrebio"
+  ],
+  [
+   "pobjedi,\\s+Vrijednost",
+   "pobjedi. Vrijednost"
+  ],
+  [
+   "milost,\\s+da\\s+s\\s+ovom",
+   "milost, da s ovom"
+  ],
+  [
+   "nje: \\| *\\ngova",
+   "nje-\ngova"
+  ],
+  [
+   "srcem\\.\\s+služite",
+   "srcem služite"
+  ],
+  [
+   "višiti\\s+volju",
+   "vršiti volju"
+  ],
+  [
+   "vjeru,\\s+Križ",
+   "vjeru. Križ"
+  ],
+  [
+   "spasenje\\s+Ugledajte",
+   "spasenje. Ugledajte"
+  ],
+  [
+   "Bog\\s+e\\s+bi",
+   "Bog te bi"
+  ],
+  [
+   "^I\\. Moć, koju vam",
+   "II. Moć, koju vam"
+  ],
+  [
+   "neprijatelje\\. j *$",
+   "neprijatelje."
+  ],
+  [
    "starješine puka *\\n+> padini voki že *\\n+a “ *\\n+De the *\\n+4 *\\n+na uzvišenje svetoga križa\\. I4I *\\n+",
    "starješine puka\n"
   ],
@@ -966,7 +1058,14 @@
   "nepovredivu",
   "Antuna",
   "Klementa",
-  "Štiglić"
- ],
- "skip": "Kad se bojna zastava"
+  "Štiglić",
+  "Dao",
+  "Floriana",
+  "Leopolda",
+  "Ludovika",
+  "Mauricija",
+  "Sebastijana",
+  "nadvojvodu",
+  "trim"
+ ]
 }
