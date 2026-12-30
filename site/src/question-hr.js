@@ -1,5 +1,6 @@
 // A question put to the Croatian books.
 //   OLD     – today's words → the words the old books use
+//             ("!": the word asked means something else there, so the other words stand in its place)
 //   ENGLISH – an English question is looked up by its Croatian words (the quotations are never translated, only the question's words are)
 //   letters – people often type without č, ć, š, ž, đ: the library's own words tell where they belong
 import { terms, words, stem, fold, isStop } from "./croatian.js";
@@ -8,17 +9,22 @@ import { isStop as englishStop, rawWords, stem as englishStem } from "./text.js"
 const table = (s) => s.trim().split(/[\n|]/).map((x) => x.trim()).filter(Boolean).map((x) => x.split(":").map((y) => y.trim()));
 
 const OLD = new Map(table(`
+promijeniti:!obraćenje popravak život pokajanje|promijenim:!obraćenje popravak život pokajanje|djeca:dijete čedo roditelji|dijete:djeca čedo roditelji|brak:ženidba bračni supružnici|vara:!preljub nevjera vjernost ženidba|prevario:preljub nevjera ženidba|prevarila:preljub nevjera ženidba|prevara:!preljub nevjera lagati|ljubavnica:preljub bludnost|ljubavnik:preljub bludnost|nevjera:preljub bračna|nevjeran:preljub nevjera
+gubitak:!smrt izgubiti žalost pokojnik|izgubiti:izgubljen gubitak smrt|izgubio:gubitak smrt žalost|izgubila:gubitak smrt žalost|bezvrijedan:vrijednost duša malodušnost malen|bezvrijedno:vrijednost duša malodušnost malen|vrijedim:vrijednost duša|nevoljen:ljubav božja samoća|odbačen:zapušten ostavljen utjeha
+zadužen:dug vjerovnik siromaštvo|kredit:dug vjerovnik|nasljedstvo:baština ostavština oporuka parnica|nasljedstva:baština ostavština oporuka parnica|oporuka:baština nasljedstvo|nasljedstvu:baština ostavština oporuka parnica
+izdržati:strpljivost ustrpljivost trpjeti podnositi|podnijeti:strpljivost ustrpljivost trpjeti|podnositi:trpjeti strpljivost|zlo:zla nevolja patnja trpljenje|alkoholičar:pijanac pijanstvo|piti:piće pijanstvo|pijan:pijanstvo|kladiti:igra lakomost|ukrasti:krađa krasti tuđe|krađa:krasti tuđe
+depresiju:žalost potištenost tuga|samoubojstvo:ubiti život očaj samoubojica|ubiti:ubojstvo život|abortus:nerođeno dijete ubojstvo|pobačaj:nerođeno dijete ubojstvo|kontracepcija:ženidba djeca porod|homoseksualnost:bludnost sodomski
 tjeskoba:briga zabrinutost nemir skrb|zabrinut:briga skrb|brinuti:briga skrb|stres:briga nemir muka|panika:strah nemir|depresija:žalost potištenost tuga|depresivan:žalost potištenost|tuga:žalost|tužan:žalost žalostan|nesretan:žalost nesreća|usamljen:samoća osamljen ostavljen|usamljenost:samoća|sam:samoća
 ljut:srdžba gnjev|ljutnja:srdžba gnjev|bijes:srdžba gnjev|bijesan:srdžba gnjev|nervozan:nestrpljivost srdžba|živčan:nestrpljivost srdžba|vičem:srdžba blagost|svađa:prepirka mir|svađati:prepirka mir
 oprostiti:oproštenje uvrjeda neprijatelj|oprost:oproštenje uvrjeda|osveta:neprijatelj uvrjeda|povrijediti:uvrjeda nepravda|izdati:uvrjeda nepravda|prevariti:nevjera brak|vrijeđati:uvrjeda pogrda
 pornografija:bludnost nečistoća požuda|porno:bludnost nečistoća požuda|masturbacija:nečistoća bludnost|seks:bludnost čistoća|požuda:pohota bludnost nečistoća|predbračni:čistoća brak bludnost
 ovisnost:navika zla strast|ovisan:navika strast|alkohol:pijanstvo piće|alkoholizam:pijanstvo|pijem:pijanstvo piće|pušenje:navika|kockanje:igra navika|kocka:igra|mobitel:rastresenost dokolica vrijeme|internet:radoznalost dokolica
 ogovaranje:kleveta jezik govor|ogovarati:kleveta jezik|tračanje:ogovaranje kleveta jezik|trač:ogovaranje kleveta|psovanje:psovka kletva|psujem:psovka kletva|laž:lagati istina|lažem:laž istina
-ljubomora:zavist|ljubomoran:zavist|zavidan:zavist nenavist|ohol:oholost ponos taština|ego:samoljublje oholost|sebičan:samoljublje|sebičnost:samoljublje|taština:slava oholost|pohlepa:lakomost škrtost|škrt:škrtost lakomost|novac:bogatstvo blago|dug:siromaštvo|dugovi:siromaštvo briga
+ljubomora:zavist|ljubomoran:zavist|zavidan:zavist nenavist|ohol:oholost ponos taština|ego:samoljublje oholost|sebičan:samoljublje|sebičnost:samoljublje|taština:slava oholost|pohlepa:lakomost škrtost|škrt:škrtost lakomost|novac:bogatstvo blago|dug:vjerovnik zajam siromaštvo|dugovi:vjerovnik zajam siromaštvo
 lijen:lijenost dokolica|lijenost:nemar dokolica|odgađati:odgoda sutra vrijeme|motivacija:revnost gorljivost|volja:volja|koncentracija:sabranost pažnja|rastresen:rastresenost misli pažnja|rastresenost:misli sabranost
 susjed:bližnji|susjeda:bližnji|susjedi:bližnji|živce:strpljivost srdžba ustrpljivost|živcira:strpljivost srdžba ustrpljivost|smeta:strpljivost ustrpljivost|tvrdoglav:tvrdoglavost poslušnost|sluša:poslušnost posluh|slušati:poslušnost posluh|gledam:pogled radoznalost|spavati:san počinak
 posao:rad zvanje služba|otkaz:siromaštvo providnost nevolja|nezaposlen:siromaštvo providnost|šef:gospodar poglavar|kolega:bližnji|karijera:zvanje rad
-muž:brak supruga ženidba|žena:brak suprug ženidba|suprug:brak žena|supruga:brak muž|razvod:brak rastava|rastava:brak|dečko:čistoća mladić|cura:čistoća djevojka|vjenčanje:ženidba brak|obitelj:roditelji djeca kuća
+muž:brak supruga ženidba|žena:brak suprug ženidba|suprug:brak žena|supruga:brak muž|razvod:brak rastava|rastava:brak|nedjelja:svetkovina posao raditi|cura:čistoća djevojka|vjenčanje:ženidba brak|obitelj:roditelji djeca kuća
 odgoj:odgajati djeca roditelji uzgoj|odgajati:odgoj uzgoj djeca|tinejdžer:mladić mladež|klinci:djeca|beba:dijete
 umro:smrt pokojnik|umrla:smrt pokojnik|preminuo:smrt pokojnik|žalovanje:smrt žalost pokojnik|sprovod:smrt grob|pobačaj:dijete nevino smrt|sahrana:grob smrt
 bolest:bolesnik bol trpljenje|bolestan:bolest bolesnik|rak:bolest trpljenje|bolnica:bolesnik|bol:trpljenje muka|patnja:trpljenje muka križ|patiti:trpljenje muka|trpjeti:trpljenje strpljivost
@@ -53,6 +59,9 @@ export const setLetters = (list) => { letters = new Map(list.filter(Boolean).map
 const bare = (w) => w.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
 const spell = (q) => (/[čćšžđ]/i.test(q) ? q : q.replace(/[a-z]+/gi, (w) => { const x = letters.get(w.toLowerCase()) || letters.get(w.toLowerCase().replace(/dj/g, "d")); return x ? (w[0] !== w[0].toLowerCase() ? x[0].toUpperCase() + x.slice(1) : x) : w; }));
 
+const PHRASE = [[/\bdečk/, "mladić čistoća ženidba"], [/(id|ić|iš|dolaz|hod)\S*.*\bcrkvu\b/, "misa nedjelja vjera"], [/(gubit|izgubi|umr)\S*.*(djetet|sin|kćer|beb)/, "smrt djeteta roditelji utjeha"], [/zašto.*(zl[oa]|patnj|nevolj)|(dopušta|dozvoljava|pušta).*(zl[oa]|patnj)/, "Bog dopušta nevolje providnost"], [/ne (mogu|spavam).*spava|nesanic/, "san počinak briga"], [/(ne slaž|svađ|posvađ)\S*/, "sloga nesloga"]];      // words that mean something together
+// words that carry a sentence but say nothing of what is asked: they count little, and a passage need not hold them
+const LIGHT = new Set("nositi nosim nosi idem idu idi išao išla ići prestati prestanem prestane postoji postojati postoje događa događati dogodi dogoditi početi početak počnem mogu trebati ponašati ponašam postupiti postupati uspjeti uspijevam raditi radim napraviti pokušati pokušavam znam znati saznati riješiti riješim shvatiti reći pitanje pomoći pomozi pomoć daje dati dobiti dobijem postati postanem popraviti pobijediti prevladati prepoznati naći nađem naučiti izbjeći svladati".split(" ").map(stem));
 const BY_STEM = new Map([...OLD].map(([k, v]) => [stem(k), v]));
 export function expand(q, hint = false) {
   const weights = new Map(), add = (w, x) => { for (const t of terms(w)) if (!(weights.get(t) >= x)) weights.set(t, x); };
@@ -62,7 +71,10 @@ export function expand(q, hint = false) {
     sure = hit.length > 1; text = [...new Set(hit)].join(", "); if (!hit.length) { text = q.trim(); }
   } else text = spell(text);
   add(text, 1);
-  const groups = [...weights.keys()].map((t) => [t, ...terms(BY_STEM.get(t) || "")]);      // each word asked, with the words that may stand for it
+  for (const [re, w] of PHRASE) if (!foreign && re.test(text.toLowerCase())) add(w, 0.6);
+  for (const t of [...weights.keys()]) if (BY_STEM.get(t)?.startsWith("!")) { add(BY_STEM.get(t), 0.9); weights.set(t, 0.2); }
+  const said = [...weights.keys()].filter((t) => weights.get(t) === 1 || weights.get(t) === 0.2), heavy = said.filter((t) => !LIGHT.has(t)); if (heavy.length) for (const t of said) if (LIGHT.has(t)) weights.set(t, 0.3);
+  const groups = (heavy.length ? heavy : said).map((t) => [t, ...terms(BY_STEM.get(t) || "")]);      // each word asked, with the words that may stand for it
   for (const t of [...weights.keys()]) { const m = BY_STEM.get(t); if (m) add(m, 0.45); }
   return { weights, text, foreign, sure, groups };
 }

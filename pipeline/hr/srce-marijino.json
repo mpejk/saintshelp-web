@@ -181,6 +181,10 @@
   [
    "(?<=[a-zčćžšđ,]) *\\n{4,}(?=[„(A-ZČĆŽŠĐa-zčćžšđ])",
    "\n"
+  ],
+  [
+   "(?<=\\n\\n)(?:Po\\ sve\\ dneve\\ blagoslivljamo\\ tebe\\.|1\\.\\ Jedno\\ drugomu\\ čuvati\\ poštenje;|Blagoslovljeno\\ njegovo\\ sveto\\ Ime\\.|6\\.\\ Uztrajati\\ hotomice\\ u\\ nepokori\\.|U\\ uskrsno\\ vrieme\\ 7\\.\\ kitica\\ glasi:|2\\.\\ jedni\\ za\\ druge\\ Bogu\\ se\\ moliti;|V\\.\\ Moli\\ za\\ nas,\\ žalostna\\ Djevice!|koje\\ vrieme\\ dok\\ sv\\.\\ misa\\ započme\\.|Pokoj\\ vječni\\ daruj\\ im,\\ Gospodine\\.|Kano\\ sudac\\ vjerujemo\\ da\\ ćeš\\ doći\\.|vješćenju\\ postalo\\ stanom\\ božjim,|V\\.\\ Moli\\ za\\ nas\\ sveta\\ Bogorodice\\.|4\\.\\ \"Ti\\ ga,\\ Bože\\ moj,\\ razsvietli\\.|5\\.\\ Ti\\ si\\ toga\\ vriedan,\\ Bože\\ moj\\.|2\\.\\ Koji\\ neka\\ nam\\ potvrdi\\ ufanje\\.|I\\ svietlila\\ im\\ svjetlost\\ vječna\\.|HI\\.\\ U\\ utorak\\ moli\\ za\\ dobru\\ smrt\\.|5\\.\\ do\\ smrti\\ zajedno\\ prebivati:\\ '|Isuse,\\ angjele\\ velikoga\\ savjeta,|1\\.\\ Koji\\ neka\\ nam\\ upravlja\\ misli\\.|6\\.\\ krotkost,\\ 7\\.\\ revnost\\ u\\ dobru\\.|\\(Na\\ sliedeći\\ se\\ redak\\ klekne\\.\\):|Duše\\ sveti\\ Bože,\\ smiluj\\ nam\\ se:|Preporuči\\ dušu\\ umirućega\\ ovako:|Srce\\ Isusovo,\\ utjeho\\ žalostnih,|3\\.\\ Privoljivati\\ na\\ tudji\\ grieh\\.|1\\.\\ Svetkuj\\ zapovjedne\\ blagdane\\.|R\\.\\ Gospodine\\ pohiti\\ mi\\ pomoći\\.|Sveć:\\ I\\ svih\\ njegovih\\ razkoši\\?|2\\.\\ Koji\\ neka\\ nam\\ utvrdi\\ volju\\.|5\\.\\ odvraćat\\ ih\\ od\\ svakoga\\ zla,|\\.\\ Moli\\ za\\ nas\\ sv\\.\\ Bogorodice\\.\\.|1\\.\\ Koji\\ je\\ uzkrsnuo\\ od\\ mrtvih\\.|Moli\\ za\\ nas,\\ sveta\\ Bogorodice\\.|Sveć\\.:\\ I\\ svih\\ njegovih\\ djela\\ \\#|1\\.\\ Koji\\ neka\\ nam\\ razsvieti\\ um\\.|Molitve\\ prije\\ zadnje\\ pomasti\\.|mudrosti\\.\\ Zdravo\\ Marijo!\\ itd\\.|Svećenik\\ moli\\ s\\ pukom\\ tripul:|5\\.\\ Koji\\ je\\ za\\ nas\\ bio\\ razpet\\.|\\(Svaki\\ put\\ 300\\ dana\\ oprosta\\.\\)|Umnoži\\ nam,\\ Gospodine,\\ vjeru\\.|2\\.\\ Koji\\ neka\\ nam\\ ravna\\ govor\\.|Moli\\ za\\ nas\\ sveta\\ Bogorodice\\.|V\\.\\ Bože,\\ u\\ pomoć\\ mi\\ priteci!|Sveć\\.:\\ Odričete\\ li\\ se\\ vraga\\?|3\\.\\ zapoviedat\\ im\\ s\\ ljubavju,|Jaganjče\\ Božji,\\ itd\\.\\ —\\ dine!|V\\.\\ Licu\\ tvomu\\ klanjat\\ će\\ se\\.|3\\.\\ Koga\\ si,\\ Djevice,\\ rodila\\.|\\(Od\\ sv\\.\\ Franje\\ Xaverskoga\\)\\.|V\\.\\ Bože\\ u\\ pomoć\\ mi\\ priteci\\.|Klekni,\\ prekriži\\ se\\ i\\ kaži:|V\\.\\ U\\ četvrtak\\ moli\\ za\\ nebo\\.|Otče\\ naš\\.\\ Zdravo,\\ Marijo\\.\\ '|Poslje\\ blagoslova\\ pjeva\\ se:|Sveć\\.:\\ Vjera\\ što\\ vam\\ daje\\?|3\\.\\ dragovoljna\\ podložnica,|2\\.\\ Koji\\ je\\ uzašao\\ na\\ nebo\\.|V\\.\\ Moli\\ za\\ nas\\ sv\\.\\ Josipe\\.|8\\.\\ davat\\ im\\ dobar\\ izgled,|21\\.\\ Četiri\\ zadnje\\ stvari\\.|dine\\ smiluj\\ se\\.\\ Otče\\ naš\\.|Inomolimo\\ te,\\ usliši\\ nas!|Otče\\ naš\\.\\ Zdravo,\\ Marijo\\.|Blagoslovljerni\\ budi\\ Bog\\.|Neka\\ se\\ doda\\ zazivanje:\\ '|Moli\\ za\\ nas\\ sveti\\ Josipe\\.|I\\ vapaj\\ moj\\ k\\ tebi\\ dodji|Otče\\ naš\\ Zdravo,\\ Marijo\\.|ga\\ \\]\\ oznavate\\ i\\ ljubite\\.|dobro\\ ti\\ bude\\ na\\ zemlji\\.|Otče\\ naš\\.\\ Zdravo\\ Marijo\\.|Dužni\\ su\\ sinovi\\ i\\ kćeri:|oslobodi\\ nas,\\ Gospodine!|Otče\\ naš\\.\\ Zdravo\\.\\ Marijo|R\\.\\ Svi\\ bogataši\\ naroda\\.|Molitva\\ prije\\ pričesti\\.|Muž\\ ženi\\ valja\\ da\\ bude:|6\\.\\ Bolestnika\\ pohoditi\\.|toga\\ u\\ naša\\ srca\\ uliti,|9\\.\\ Braniti\\ tudji\\ grieh\\.|\\(Od\\ Uzkrsa\\ do\\ Došašća\\.\\)|1\\.\\ prava\\ prijateljica,|presv\\.\\ Srcu\\ Marijinu\\.\\)|8:\\ Pomagati\\ na\\ “grieh\\.|Zdravo\\ Marijo;\\ za\\ tim:|7\\.\\ Ne\\ pokavati\\ grieh\\.|Dužni\\ su\\ roditelji:\\ '|Litanije\\ za\\ bolestne\\.|2\\.\\ Zapoviedati\\ erieh\\.|Pet\\ otajstva\\ slavnih\\.|\\.\\ Hotomično\\ ubojstvo\\.|LL\\.\\ LX\\ smiluj\\ nam\\ se!|3\\.\\ stan\\ Duha\\ svetoga\\.|2,\\ vjerna\\ drugarica,|stvarih\\ podpomagati\\.|13\\.\\ Osam\\ blašenstva\\.|6\\.\\ Šutjeti\\ na\\ grieh\\.|7\\.\\ Mrtvaca\\ pokopati\\.|Puk\\.:\\ Zivot\\ vječni\\.|4\\.\\ ljubezna\\ sestra,|5\\.\\ milosrdna\\ majka\\.|oslobodi\\ nas,\\ Isuse|1\\.\\ pravi\\ prijatelj,|\\.\\ Sodomski\\ grieh\\.|ljevstvo\\ nebesko\\.|Puk\\.\\ Vjerujemo\\.\\ '|ljeno,\\ i\\ nam\\ se!|\\(Sv\\.\\ Mechtilda\\)\\.|Puk\\.:\\ Vjerujemo\\.|Cezni\\ za\\ Isusom\\.|Puk\\.:\\ Obećajemo\\.|Puk,\\ Vjerujemo\\.|Puk\\.\\ Vjerujemo\\.|Puk\\.:\\ Odričemo\\.|\\(P\\.\\ Gallifel\\)\\.|Pobudi\\ vjeru\\.|7\\.\\ Ne\\ ukradi\\.|Slava\\ Otonu\\.|prežalostno,|Puk\\.:\\ Vjeru\\.|Pomolimo\\ se\\.|moli\\ za\\ nas!|Slava\\ Otou\\.|Čin\\ v\\ jere\\.|5\\.\\ Ne\\ ubij\\.|Isus\\ dodaj:|Slava\\ Oteu\\.|\\(Izpovied\\.\\)|Slava\\ Otcu,|rijo!“\\ itd\\.|Pokajanje\\.|smiluj\\ nam|pomoćnici\\.|mon\\ smiluj|Otče\\ naš\\.|Priprava\\.|Kk\\.\\ Amen\\.|Napose:|žanstvo|U\\ obće:|za\\ nas!|nam\\ se!|Npr\\ gn|vjere,|inas!,|Božje\\.|Konac\\.|moli)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "heads": [
@@ -258,6 +262,10 @@
   ]
  ],
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
   [
    "^\\W*$",
    ""
@@ -2438,5 +2446,6 @@
   "aganjče",
   "Čislo",
   "čislo"
- ]
+ ],
+ "keep": "⏎⁢$"
 }

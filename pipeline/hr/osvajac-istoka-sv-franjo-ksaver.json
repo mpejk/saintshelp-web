@@ -2,7 +2,7 @@
  "title": "Osvajač istoka, apostol Indije i Japana sv. Franjo Ksaver",
  "author": "Pisac nije naveden",
  "dates": "",
- "about": "Kratak životopis u slikama, prilog časopisa „Katoličke misije“. Knjižica je u snimci oštećena: nečitljiva mjesta označena su s „[…]“, nekoliko nečitljivih gesala nad poglavljima je ispušteno, a kraj nedostaje",
+ "about": "Kratak životopis u slikama, prilog časopisa „Katoličke misije“. Primjerak je oštećen: gdje je papir otrgnut, stoji […], a kraj posljednjega poglavlja nedostaje",
  "translator": "",
  "edition": "Prilog „Katoličkih misija“, 1936.",
  "written": "",
@@ -20,7 +20,7 @@
   ],
   [
    "nosili Gospinu\\n+lr nini o\\.ii, a",
-   "nosili Gospinu\n[…], a"
+   "nosili Gospinu\nkrunicu, a"
   ],
   [
    "Japa\\^ *$",
@@ -84,7 +84,7 @@
   ],
   [
    "^i se\\n+bo „,[^\\n]*\\n+\\. I\\. Kor\\. 9\\. 25\\.\\n+mi$",
-   ""
+   "[…]i se bore, da dobiju raspadljivi vijenac, a mi neraspadljiv. - I. Kor. 9, 25.\n\n"
   ],
   [
    "^a\\. ton„i[^\\n]*\\n",
@@ -92,7 +92,7 @@
   ],
   [
    "^svojoj naudi\\? - Mat\\. 16, 26\\.$",
-   ""
+   "Što koristi čovjeku, ako sav svijet dobije, a duši svojoj naudi? - Mat. 16, 26.\n\n"
   ],
   [
    "^Ti a r\\.i«[^\\n]*$",
@@ -100,11 +100,11 @@
   ],
   [
    "^Koji uzvjeruje i P okr[^\\n]*\\n+ne uzvjeruje , osudi# ce\\*\\n+• a koji\\n+»$",
-   ""
+   "Koji uzvjeruje i pokrsti se, spasit će se; a koji ne uzvjeruje, osudit će se. - Mk. 16, 16.\n\n"
   ],
   [
    "^, c „i ćete tako iz&~\\n+Ako ne budete činili pokore,\\n+nuli- - Lk\\. 13, 3\\.$",
-   ""
+   "Ako ne budete činili pokore, svi ćete tako izginuti. - Lk. 13, 3.\n\n"
   ],
   [
    "^Kn„ na • —[^\\n]*$",
@@ -112,7 +112,7 @@
   ],
   [
    "Franjo je isprva\\n+dfi, sjeme Božjih riječi pade;\\?\\n+ie se više moliti i napo\\| r[^\\n]*\\n+pozivu\\. t\\* »»$",
-   "Franjo je isprva […]"
+   "Franjo je isprva mrmljao, ali sjeme Božjih riječi pade na plodno tlo. Stade se više moliti i napokon se odazove Božjem pozivu."
   ],
   [
    "^Luk\\. 5 , tt$",
@@ -120,11 +120,11 @@
   ],
   [
    "Osim\\n+ft S ! et i krst 1[^\\n]*\\n+bvitala je",
-   "[…]\nSvitala je"
+   "Osim nje primilo je sveti krst i mnogo velikaša.\nSvitala je"
   ],
   [
    "^•i POP 3 -!® crkve",
-   "[…] crkve"
+   "Ti divljaci popale crkve"
   ],
   [
    "^ik 3 \" Bunt",
@@ -132,19 +132,19 @@
   ],
   [
    "sobom bar\\n+\\^\\^ U[^\\n]*pouzdanje u Boga",
-   "sobom bar\n[…] pouzdanje u Boga"
+   "sobom bar\nprotuotrove. »Pouzdanje u Boga"
   ],
   [
    "^Godinu dana putovao je sv\\. Franjo Ksaver\\n+morem i 3 542\\. stiže",
-   "••• [naslov u snimci nečitljiv]\n\nGodinu dana putovao je sv. Franjo Ksaver\nmorem i 1542. stiže"
+   "••• Prijatelj malenih, 1542\n\nTko primi jedno takvo dijete u ime moje, mene prima. - Mt. 18, 5.\n\nGodinu dana putovao je sv. Franjo Ksaver\nmorem i 1542. stiže"
   ],
   [
    "^Marcel izvrši svoj zavjet i ode u indijske\\n+p- [^\\n]*$",
-   "Marcel izvrši svoj zavjet i ode u indijske […]"
+   "Marcel izvrši svoj zavjet i ode u indijske […] pošalju dalje u […]"
   ],
   [
    "^HODOČAŠĆE\\. 1536\\.$",
-   "\n••• Hodočašće, 1536\n"
+   "\n••• Hodočašće, 1536\n\nTko ide za mnom, ne će hodati u tmini. - Iv. 8, 12.\n\n"
   ],
   [
    "^IETINJSTVO, 1512 \\.$",
@@ -160,7 +160,7 @@
   ],
   [
    "^POSLANJE, 1540\\.$",
-   "\n••• Poslanje, 1540\n"
+   "\n••• Poslanje, 1540\n\nTi si Petar, i na toj stijeni sagradit ću crkvu svoju. - Mt. 16, 18.\n\n"
   ],
   [
    "^OPROŠTAJ, 1541$",
@@ -176,7 +176,7 @@
   ],
   [
    "^ŽIVINE SLUGE, 1543\\.$",
-   "\n••• Živine sluge, 1543\n"
+   "\n••• Šivine sluge, 1543\n"
   ],
   [
    "^VELIKA iETVA, 1544\\.$",
@@ -192,7 +192,7 @@
   ],
   [
    "^NR OTOKU nnBOINI, 1546\\.$",
-   "\n••• Na otoku Amboini, 1546\n"
+   "\n••• Na otoku Amboini, 1546\n\nKrist mi je život, a smrt dobitak. - Filiplj. 1, 21.\n\n"
   ],
   [
    "^IZGUBLJENO RASPELO, 1546$",
@@ -224,7 +224,7 @@
   ],
   [
    "^POVRATAK IZ MITAKA, 1551\\.$",
-   "\n••• Povratak iz Mijaka, 1551\n"
+   "\n••• Povratak iz Miyaka, 1551\n"
   ],
   [
    "^IDE KRALJU OD BUNGfl, 1551\\.$",
@@ -251,7 +251,6 @@
  ],
  "titled": false,
  "first": "Uvod",
- "skip": "S muslimanom",
  "whole": false,
  "sub": [
   [
@@ -575,6 +574,98 @@
   [
    "16 „ 9",
    "16, 9"
+  ],
+  [
+   "kraljevati\\. ?[-—] U\\. Tim",
+   "kraljevati. — II. Tim"
+  ],
+  [
+   "slijepcima\\. Mt\\. 15\\. 14",
+   "slijepcima. — Mt. 15, 14"
+  ],
+  [
+   "raspetoga\\. Mk\\. 16, 6",
+   "raspetoga. — Mk. 16, 6"
+  ],
+  [
+   "i molite se\\. da ne",
+   "i molite se, da ne"
+  ],
+  [
+   "Iv\\. 3, 21$",
+   "Iv. 3, 21."
+  ],
+  [
+   "Melinđu",
+   "Melindu"
+  ],
+  [
+   "odakle to dolari",
+   "odakle to dolazi"
+  ],
+  [
+   "divi datvu",
+   "divi danas"
+  ],
+  [
+   "sjeća na noćnih",
+   "sjeća nas noćnih"
+  ],
+  [
+   "pariški sve",
+   "pariski sve"
+  ],
+  [
+   "na savjetovano",
+   "na zavjetovano"
+  ],
+  [
+   "i čava\\.",
+   "i Čava."
+  ],
+  [
+   "Dalolo",
+   "Džilolo"
+  ],
+  [
+   "da odustaje od svoje",
+   "da odustane od svoje"
+  ],
+  [
+   "jedrenjaci\\.",
+   "jedrenjači."
+  ],
+  [
+   "zajželi",
+   "zaželi"
+  ],
+  [
+   "Holanđezi",
+   "Holandezi"
+  ],
+  [
+   "Bobađilla",
+   "Bobadilla"
+  ],
+  [
+   "Rođrigues",
+   "Rodrigues"
+  ],
+  [
+   "Šakaju",
+   "Sakaju"
+  ],
+  [
+   "ušla sv, vjera",
+   "ušla sv. vjera"
+  ],
+  [
+   "blago Indije, tijelo",
+   "blago Indije: tijelo"
+  ],
+  [
+   "Čuvajte se lažnih proroka[.!]? ?[-—]? ?Mt\\. 7,? ?1?5?\\.?$",
+   "Čuvajte se lažnih proroka! — Mt. 7, 15."
   ]
  ],
  "names": [
@@ -602,6 +693,25 @@
   "morojskim",
   "morojskih",
   "melindijskih",
-  "navariski"
+  "navariski",
+  "Melindu",
+  "Melinde",
+  "melindijskih",
+  "Vasco",
+  "Gama",
+  "Muhameda",
+  "Muhamed",
+  "kasi",
+  "Šivine",
+  "Miyaka",
+  "Džilolo",
+  "Čava",
+  "Holandezi",
+  "Bobadilla",
+  "Rodrigues",
+  "Sakaju",
+  "danas",
+  "krunicu",
+  "protuotrove"
  ]
 }

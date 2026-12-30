@@ -366,11 +366,11 @@
  "fix": [
   [
    "Tako je Gospodin Židove kaznio.*?nepokori\\.",
-   "Tako je Gospodin Židove kaznio, jer su proti svim spasonosnim opomenama imali okorjelo srce i ustrajali u nepokori. Katehetičke propovijedi VIII. 9"
+   "Tako je Gospodin Židove kaznio, jer su proti svim spasonosnim opomenama imali okorjelo srce i ustrajali u nepokori."
   ],
   [
    "Za to govori sam po proroku opakim Židovima:.*?\\(Is\\. I, 15\\)\\.",
-   " […] "
+   "Za to govori sam po proroku opakim Židovima: »Kad vi svoje ruke raširite, ja ću ipak od vas odvratiti svoje ruke, pa ako i mnogo molite, ipak vas ne ću uslišati, jer su vaše ruke pune krvi« (Is. 1, 15)."
   ],
   [
    "\\b([ŽžKkSsNn])akogjer",
@@ -4130,15 +4130,15 @@
   ],
   [
    "^Ista sudbina snalazi svakoga grješnika.*?(?=Uzmimo si k srcu)",
-   "Katehetičke propovijedi VIII. 9 Ista sudbina snalazi svakoga grješnika, koji ne će čuti o pokori i obraćenju. Kad progje odregjeno vrijeme milosti, padne kao žrtva u ruke Božje pravde. — "
+   "Ista sudbina snalazi svakoga grješnika, koji ne će čuti o pokori i obraćenju. Kad progje odregjeno vrijeme milosti, padne kao žrtva u ruke Božje pravde. "
   ],
   [
    "Kršćani imadu biti ne kao židovi puteni.*?sakramentom\\. ?",
-   " […] "
+   "Kršćani imadu biti ne kao židovi puteni nego sveti narod, te ne samo zemlju, već i nebo napučiti, zato je Krist posvetio ženidbu i učinio ju sakramentom. "
   ],
   [
    "^„Kad se Isus približio i grad pogledao, proplaka nad njim“.*$",
-   "Kad se Isus približio i grad pogledao, proplaka nad njim“ (Luk. 19, 41.) Neges"
+   "Kad se Isus približio i grad pogledao, proplaka nad njim« (Luk. 19, 41.)"
   ],
   [
    ">+»?(?=\\w)",
@@ -4858,23 +4858,23 @@
   ],
   [
    "Prije nego počnemo svoju.{167}ašega vječnoga spasenja\\.",
-   "L Prije nego počnemo svoju savjest ispitivati, moramo sazvati Duha svetoga, a ako vrijeme i okolnosti dopuštaju i druge pobožnosti ovršiti I, Ispovijed je vrlo važna stvar, jer se tiče našega vječnoga spasenja."
+   "I. Prije nego počnemo svoju savjest ispitivati, moramo sazvati Duha svetoga, a ako vrijeme i okolnosti dopuštaju i druge pobožnosti ovršiti, 1, Ispovijed je vrlo važna stvar, jer se tiče našega vječnoga spasenja."
   ],
   [
    "A to svijetlo dolazi od .{664} na poboljšanje učiniti\\.",
-   "A to svijetlo dolazi od Duha sv. Taj Duh svijetla i istine mora nas probu - diti iz naše prevare i dovesti nas do toga da uvidimo našu bijedu, mora našu nutrinju prosvijetliti, da mi sve, što je u nama zla spoznamo kako spoznati moramo. i. Da dostojno primimo sakramenat pokore, treba da gri jehe svoje ne samo upoznamo, već ih i okajemo i ozbiljno odlučimo, više ih ne počinjati. Bez pokajanja i odluke ne će nam nikad biti oprošteni ni mali, a kamo li smrtni grijesi. Ali mi sami svojim naravskim silama ne možemo što vrhunaravsko, za spasenje naše korisno učiniti, niti pače misliti, ne možemo ni grijeha naših sami po sebi nadnaravski okajati, niti ozbiljnu, na nadnaravskim razlozima počivajuću odluku na poboljšanje on mora, kako veli učiniti."
+   "A to svijetlo dolazi od Duha sv. Taj Duh svijetla i istine mora nas probuditi iz naše prevare i dovesti nas do toga da uvidimo našu bijedu, mora našu nutrinju prosvijetliti, da mi sve, što je u nama zla spoznamo kako spoznati moramo. Da dostojno primimo sakramenat pokore, treba da grijehe svoje ne samo upoznamo, već ih i okajemo i ozbiljno odlučimo, više ih ne počinjati. Bez pokajanja i odluke ne će nam nikad biti oprošteni ni mali, a kamo li smrtni grijesi. Ali mi sami svojim naravskim silama ne možemo što vrhunaravsko, za spasenje naše korisno učiniti, niti pače misliti, ne možemo ni grijeha naših sami po sebi nadnaravski okajati, niti ozbiljnu, na nadnaravskim razlozima počivajuću odluku na poboljšanje učiniti."
   ],
   [
    "Poslije je opet otišla p.{133}vu nedostojne grješnice\\.",
-   "Poslije je opet otišla pred sliku Blažene Djevice, bacila se na koljena i kazala: »Ti predobra Djevice pokazala si svoju ljubav na meni i nijesi odbila molitvu nedoE: stojne grješnice."
+   "Poslije je opet otišla pred sliku Blažene Djevice, bacila se na koljena i kazala: »Ti predobra Djevice poE. kazala si svoju ljubav na meni i nijesi odbila molitvu nedostojne grješnice."
   ],
   [
    "Da saznate o grijesima, .{305}edi, a ne će ništa naći\\.",
-   "Da saznate o grijesima, koje ste mislima, riječima, činima i propustom počinili, treba proći zapovijedi Božje, crkvene, dužnosti staležairazne vrste grijeha. Tako ispitivanje pretpostavlja točno poznavanje svega, što koja zapovijed zapovijeda ili zabranjuje, tko to ne zna, taj može proći sve zapovijedi, a ne će ništa naći."
+   "Da saznate o grijesima, koje ste mislima, riječima, činima i propustom počinili, treba proći zapovijedi Božje, crkvene, dužnosti staleža i razne vrste grijeha. Tako ispitivanje pretpostavlja točno poznavanje svega, što koja zapovijed zapovijeda ili zabranjuje, tko to ne zna, taj može proći sve zapovijedi, a ne će ništa naći."
   ],
   [
    "Mnogi premalo vremena za.{597} ostat će v ioni tvoren\\.",
-   "1. Mnogi premalo vremena za ispitivanje savjesti upotrijebe. Površni pogled samo bace na prošli život; samo ono, što im odmah u pamet dogje, ulove i upamte i na to se tuže. Ljudi, koji se cijele godine ne ispovijedaju, za nekoliko časaka su ispitali savjest. A zar je moći korov prebrojiti samo mimo idući? Ako se ne mogu gorljivi kršćani, koji na svaki svoj korak paze i svaki dan svoje srce ispituju, brzo dovoljno ispitati, a što ćemo reći o onima, koji mjesece i godine u lakoumnosti i rastresenosti živu, a za koju minutu se ispitaju? Ne, ponor j vi nijeste nikada ni malo svijetla pustili, ne će odmah biti jasan, ponor iskvarenosti ostat će vam zatvoren."
+   "1. Mnogi premalo vremena za ispitivanje savjesti upotrijebe. Površni pogled samo bace na prošli život; samo ono, što im odmah u pamet dogje, ulove i upamte i na to se tuže. Ljudi, koji se cijele godine ne ispovijedaju, za nekoliko časaka su ispitali savjest. A zar je moći korov prebrojiti samo mimo idući? Ako se ne mogu gorljivi kršćani, koji na svaki svoj korak paze i svaki dan svoje srce ispituju, brzo dovoljno ispitati, a što ćemo reći o onima, koji mjesece i godine u lakoumnosti i rastresenosti živu, a za koju minutu se ispitaju? Ne, ponor srca vašega, u koji vi nijeste nikada ni malo svijetla pustili, ne će odmah biti jasan, ponor iskvarenosti ostat će vam zatvoren."
   ],
   [
    "Q ove ili one pogrješke .{125}d svećenikom osramotile\\.",
@@ -4886,7 +4886,7 @@
   ],
   [
    "^3 Al ako sinu dužni svoj.{1059} ga poslije ispovjediti\\.$",
-   "3. Ali ako smo dužni svoje grijehe marljivo ispitivati, to ipak ne smijemo kod toga prestrašljivi biti. Prevelika strašljivost nigdje ne valja, a najmanje kod ispitivanja sesti. Imade ih, koji premda se često ispovijedaju, i svaki dan vje vjedi nikad nijesu gotovi svoju savjest ispituju, ipak prije ispo sa ispitivanjem savjesti, neprestano ih uznemiruje misao, moglo bi još što biti na srcu, što im ne pada na pamet. Još za odrješenja i poslije odrješenja muči ih strah, da su koji grijeh zaboravili, tako da im ispovijed, koja bi im imala biti na slatko umirenje, prouzrokuje nemir i muke. Takovi neka se tim tješe, da, je li im radi ljudske zaboravljivosti u njihovom ispitivanju savjesti koji grijeh ostao, to im radi njihove dobre volje i gorljivosti ne će biti upisano u zlo. Tko svoju savjest koliko može bolje ispituje prije svake ispovijedi, ne treba se ništa bojati. Ako se i ne sjeti kojega teškoga grijeha, to će taj biti uključen u ispovijedi i s ostalim ispovjegjenim grijesima otpušten. Sjeti li se poslije kojega od tih grijeha, to nema druge dužnosti, nego ga poslije ispovjediti."
+   "3. Ali ako smo dužni svoje grijehe marljivo ispitivati, to ipak ne smijemo kod toga prestrašljivi biti. Prevelika strašljivost nigdje ne valja, a najmanje kod ispitivanja savjesti. Imade ih, koji premda se često ispovijedaju, i svaki dan svoju savjest ispituju, ipak prije ispovjedi nikad nijesu gotovi sa ispitivanjem savjesti, neprestano ih uznemiruje misao, moglo bi još što biti na srcu, što im ne pada na pamet. Još za odrješenja i poslije odrješenja muči ih strah, da su koji grijeh zaboravili, tako da im ispovijed, koja bi im imala biti na slatko umirenje, prouzrokuje nemir i muke. Takovi neka se tim tješe, da, je li im radi ljudske zaboravljivosti u njihovom ispitivanju savjesti koji grijeh ostao, to im radi njihove dobre volje i gorljivosti ne će biti upisano u zlo. Tko svoju savjest koliko može bolje ispituje prije svake ispovijedi, ne treba se ništa bojati. Ako se i ne sjeti kojega teškoga grijeha, to će taj biti uključen u ispovijedi i s ostalim ispovjegjenim grijesima otpušten. Sjeti li se poslije kojega od tih grijeha, to nema druge dužnosti, nego ga poslije ispovjediti."
   ],
   [
    "Oada se valja pitati naj.{53}a li smo pokoru obavili\\.",
@@ -4898,11 +4898,11 @@
   ],
   [
    "Po i ravO poe samo bol, .{174}lo, odmah bi ga uništio\\.",
-   "Pokajanje ali nije samo bol, nego i mržnja na učinjene grijehe. Tko pravo pokajanje ima, on promatra učinjeni grijeh kao nešto vrlo gadna, za to ima svetu mržnju proti istomu i mrzi ga kao najgore zlo i kad bi mu moguće bilo, odmah bi ga uništio. Pokajanje"
+   "ali nije samo bol, nego i mržnja na učinjene grijehe. Tko pravo pokajanje ima, on promatra učinjeni grijeh kao nešto vrlo gadna, za to ima svetu mržnju proti istomu i mrzi ga kao najgore zlo i kad bi mu moguće bilo, odmah bi ga uništio."
   ],
   [
    "Raa kajanje je najnužnij.{230} ako vam fali pokajanje\\.",
-   "Pokajanje je najnužniji uvjet za oproštenje grijeha i se ne može zamijeniti. Ispitajte i ispovijedite svoje grijehe najtočnije, neka vam svećenik udijeli odrješenje, najgorljivije izvršite zadanu zadovoljštinu, ipak oproštenja grijeha ne ćete postići, ako vam fali pokajanje."
+   "Pokajanje je najnužniji uvjet za oproštenje grijeha i ničim se ne može zamijeniti. Ispitajte i ispovijedite svoje grijehe najtočnije, neka vam svećenik udijeli odrješenje, najgorljivije izvršite zadanu zadovoljštinu, ipak oproštenja grijeha ne ćete postići, ako vam fali pokajanje."
   ],
   [
    "Mis o sa sve učinili, ka.{244} znao\\.«A kako se varaju!",
@@ -4918,11 +4918,11 @@
   ],
   [
    "U životu sv\\. Sebastijana.{148} umolio, da ga iscijeli\\.",
-   "U životu sv. Sebastijana pripovijeda se o nekom Kromaciju, koji je bio upraVitelj u Rimu i teško obolio. jer je čuo o čudesnom liječenju k sv. Sebastijana, pozvao ga k sebi i umolio, da ga iscijeli."
+   "U životu sv. Sebastijana pripovijeda se o nekom Kromaciju, koji je bio upravitelj u Rimu i teško obolio. Jer je čuo o čudesnom liječenju sv. Sebastijana, pozvao ga k sebi i umolio, da ga iscijeli."
   ],
   [
    "Nadnaravsko pokajanje mo.{277}smo njima nebo izgubili,",
-   "Nadnaravsko Pokajanje može biti savrše noilinesavršeno. Ta razlika je važna. Savršeno je pokajanje ako dolazi iz savršene ljubavi, t.j. ako mi grijeh više od svakoga drugoga zla mrzimo jedino radi toga, jer smo njim Boga, najveće dobro uvrijedili. Je li naše pokajanje savršeno, to mi naše grijehe mrzimo ne t samo za to, što su nešto gadna i ružna, ili jer smo njima nebo izgubili,"
+   "Nadnaravsko pokajanje može biti savršeno ili nesavršeno. Ta razlika je važna. Savršeno je pokajanje ako dolazi iz savršene ljubavi, t. j. ako mi grijeh više od svakoga drugoga zla mrzimo jedino radi toga, jer smo njim Boga, najveće dobro uvrijedili. Je li naše pokajanje savršeno, to mi naše grijehe mrzimo ne samo za to, što su nešto gadna i ružna, ili jer smo njima nebo izgubili,"
   ],
   [
    "U istinu, kad bi nam mo\\-.{115}n jedini put uvrijedili\\.",
@@ -4930,7 +4930,7 @@
   ],
   [
    "»O Tebi ne ću ništa znatile Može li biti veće zlobe od ove\\?",
-   ">O Tebi ne ću ništa znatile Može li biti veće zlobe od ove?"
+   "»O Tebi ne ću ništa znati!« Može li biti veće zlobe od ove?"
   ],
   [
    "I kod toga da ne oćčutite bol srca\\?",
@@ -4938,11 +4938,11 @@
   ],
   [
    "po kojemu ćete sačuvati .{70}obrom smrti Bazu silama,",
-   "po kojemu ćete sačuvati u sebi duh skru -. šenosti, kazne grijeha u čistilištu utrnuti i jednoć dobrom smrti umrijeti. Upamtite si, braćo kršćanska, što sam vam danas rekao O pokajanju, i sve činite, što je u vašim silama,"
+   "po kojemu ćete sačuvati u sebi duh skrušenosti, kazne grijeha u čistilištu utrnuti i jednoć dobrom smrti umrijeti. Upamtite si, braćo kršćanska, što sam vam danas rekao o pokajanju, i sve činite, što je u vašim silama,"
   ],
   [
    "Hoćemo li se s asii mora.{443} kornicima mjesto u nebu",
-   "Hoćemo li se spasiti, moramo imati pravo, nadnaravsko Pokajanje, bez njega je sakramenat pokore za nas bez koristi, bez njega idemo u susret vječnoj propasti. Svi grješnici, koji su se spasili, spasili su se po Pravom pokajanju, a svi koji su Propali, propali su samo radi pomanjkanja pravoga pokajanja. Pogjimo stopama sv. pokornika, probudimo kod svake ispovijedi i svaki dan pravo, nadnaravsko pokajanje, da nam Bog naše grijehe oprosti, s nama se izmiri, te nam jednoć kao pokornicima mjesto u nebu odredi, Amen. XXXI. Propovijed."
+   "Hoćemo li se spasiti, moramo imati pravo, nadnaravsko pokajanje, bez njega je sakramenat pokore za nas bez koristi, bez njega idemo u susret vječnoj propasti. Svi grješnici, koji su se spasili, spasili su se po pravom pokajanju, a svi koji su propali, propali su samo radi pomanjkanja pravoga pokajanja. Pogjimo stopama sv. pokornika, probudimo kod svake ispovijedi i svaki dan pravo, nadnaravsko pokajanje, da nam Bog naše grijehe oprosti, s nama se izmiri, te nam jednoć kao pokornicima mjesto u nebu odredi. Amen. XXXII Propovijed."
   ],
   [
    "Odakle ti ponovni padi\\?",
@@ -4950,23 +4950,23 @@
   ],
   [
    "3\\. Odluka mora na dalje .{459}ti više ga ne počinjati\\.",
-   "3. Odluka mora na dalje biti nadnaravska, t, j. odlučiti više ne griješiti, jer nam vjera kaže, da po grijehu Boga vrijegjamo, milost gubimo, nebo si zatvaramo, pakao zaslužujemo, itd, Kao što ima jednostavno naravsko pokajanje, tako ima i naravska odluka. Tko samo iz naravskih uzroka odluči koji grijeh više ne počinjati, n. p. radi kake vremenite naravske štete, sramote, kazne, odluka je samo naravska. Taka odluka nije dovoljna za oproštenje grijeha. Po grijehu vrijegjamo Boga; radi Boga moramo ga okajati i odlučiti više ga ne počinjati."
+   "3. Odluka mora na dalje biti nadnaravska, t. j. odlučiti više ne griješiti, jer nam vjera kaže, da po grijehu Boga vrijegjamo, milost gubimo, nebo si zatvaramo, pakao zaslužujemo, itd. Kao što ima jednostavno naravsko pokajanje, tako ima i naravska odluka. Tko samo iz naravskih uzroka odluči koji grijeh više ne počinjati, n. p. radi kake vremenite naravske štete, sramote, kazne, odluka je samo naravska. Taka odluka nije dovoljna za oproštenje grijeha. Po grijehu vrijegjamo Boga; radi Boga moramo ga okajati i odlučiti više ga ne počinjati."
   ],
   [
    "Na to odgovara sv\\. Augus.{73}, a bili au pobjegjeni«\\.",
-   "Na to odgovara sv. Augustin: »To je pogibeljna preuzetnost, jer si mnogi utvaraju da su pobjedili, a bili au pobjegjeni«."
+   "Na to odgovara sv. Augustin »To je pogibeljna preuzetnost, jer si mnogi utvaraju da su pobjedili, a bili a u pobjegjeni«."
   ],
   [
    "Pak jeste li ovaj ili on.{155}ti, napadne i upropasti\\.",
-   "Pak jeste li ovaj ili onaj puta bez grijeha prošli, tko vam dobro stoji, da će to i u buduće biti? Možda vas gjavao namjerice u miru pustio, da vas onda, kad ćete se najmapje nadati, napadne i upropasti."
+   "Pak jeste li ovaj ili onaj puta bez grijeha prošli, tko vam dobro stoji, da će to i u buduće biti? Možda vas gjavao namjerice u miru pustio, da vas onda, kad ćete se najmanje nadati, napadne i upropasti."
   ],
   [
    "Onda ode u posve usku če.{151}amo koji čas otpočinuti\\.",
-   "Onda ode u posve usku čelicu, dade vrata zapečatiti, da se posve od svijeta rastavi. Malo kruha i vode bijaše njezina hrana, hladni pod u sobici njezin krevet, gdje je mogla samo koji čas otpočinuti."
+   "Onda ode u posve usku ćelicu, dade vrata zapečatiti, da se posve od svijeta rastavi. Malo kruha i vode bijaše njezina hrana, hladni pod u sobici njezin krevet, gdje je mogla samo koji čas otpočinuti."
   ],
   [
    "Kad sen\\. pr\\. nekomu pota.{51}, to je onda razbojstvo\\.",
-   "Kad sen. pr. nekomu potajno što uzme, to je kragja, a ako se što silom uzme, to je onda razbojstvo."
+   "Kad se n. pr. nekomu potajno što uzme, to je kragja, a ako se što silom uzme, to je onda razbojstvo."
   ],
   [
    "da se ilaki grijesi ispovijedaju,",
@@ -4974,23 +4974,23 @@
   ],
   [
    "Teške grijehe sa brojem .{158}vnoga nas pada sačuvati\\.",
-   "Teške grijehe sa brojem i onim okolnostima, koje vrst grijeha mijenjaju ili .iz lakoga čine teški i u oće sve, po čem će ispovjednik moći točno naše duševno stanje prosuditi i od ponovnoga nas pada sačuvati."
+   "Teške grijehe sa brojem i onim okolnostima, koje vrst grijeha mijenjaju ili iz lakoga čine teški i u oće sve, po čem će ispovjednik moći točno naše duševno stanje prosuditi i od ponovnoga nas pada sačuvati."
   ],
   [
    "Ponizimo se dakle kad id.{176}štenje grijeha i milost\\.",
-   "Ponizimo se dakle kad idemo na ispovijed od svega srca, smatrajmo se za ono, što u istinu jesmo, za siromašne grješnike i podložimo se sudu ispovjednika kao namjesnika Kristova, da u Boga stečemo oproštenje grijeha i milost. €)"
+   "Ponizimo se dakle kad idemo na ispovijed od svega srca, smatrajmo se za ono, što u istinu jesmo, za siromašne grješnike i podložimo se sudu ispovjednika kao namjesnika Kristova, da u Boga stečemo oproštenje grijeha i milost."
   ],
   [
    "Molite koliko vam drago,.{100}što će to sve koristiti\\?",
-   "Molite koliko vam dva go, vršite najstrožu pokoru, razdijelite sav svoj imutak siromasima, vršite krjeposti svetih, što će to sve koristiti?"
+   "Molite koliko vam drago, vršite najstrožu pokoru, razdijelite sav svoj imutak siromasima, vršite krjeposti svetih, što će to sve koristiti?"
   ],
   [
    "Tcga ne čini ispovjednik.{54} stenj ugasiti ne smije\\.",
-   "Tcga ne čini ispovjednik, on znade, da se slaba šipka Prekinuti niti tinjajući stenj ugasiti ne smije."
+   "Tcga ne čini ispovjednik, on znade, da se slaba šipka prekinuti niti tinjajući stenj ugasiti ne smije."
   ],
   [
    "Što je taj svetac učinio.{86}ati za ispovjednu tajnu\\.",
-   "Što je taj svetac učinio, morao bi i svaki drugi svećenik i danas učiniti, u nužd morao bi dobro i život žrtvovati za ispovjednu tajnu."
+   "Što je taj svetac učinio, morao bi i svaki drugi svećenik i danas učiniti, u nuždi morao bi dobro i život žrtvovati za ispovjednu tajnu."
   ],
   [
    "Ako vam je teško ipak ko.{104}i usugjujem ispovjediti\\.",
@@ -5006,11 +5006,11 @@
   ],
   [
    "2\\. Ispovijed napokon mor.{581}povijeda i ispovijednik\\.",
-   "2. Ispovijed napokon mora biti razgovjetna. Tu se ponajprije traži, da jasno i razgovjetno govorite. Ne smije se glasno govoriti, jer bi mogli okolo stojeći čuti, ali ipak treba tako govoriti, da ispovjednik razumije. Tko bi namjerice tako nejasno govorio, da ga ispovjednik ne bi razumio, taj bi se stavljao u pogibao, da će mu ispovijed biti nevaljana. Govorite dakle tiho ali razgovjetno, da vas ispovijednik sve razumjeti može. Da okolo stojeći ne čuju, dobro je s jedne strane staviti rubac ili knjigu. Okolo stojeći ne smiju preblizu stajati kod ispovijedaonice, tako da ne /mogu razumjeti, što govori onaj, kojise ispovijeda i ispovijednik."
+   "2. Ispovijed napokon mora biti razgovjetna. Tu se ponajprije traži, da jasno i razgovjetno govorite. Ne smije se glasno govoriti, jer bi mogli okolo stojeći čuti, ali ipak treba tako govoriti, da ispovjednik razumije. Tko bi namjerice tako nejasno govorio, da ga ispovjednik ne bi razumio, taj bi se stavljao u pogibao, da će mu ispovijed biti nevaljana. Govorite dakle tiho ali razgovjetno, da vas ispovjednik sve razumjeti može. Da okolo stojeći ne čuju, dobro je s jedne strane staviti rubac ili knjigu. Okolo stojeći ne smiju preblizu stajati kod ispovijedaonice, tako da ne mogu razumjeti, što govori onaj, koji se ispovijeda i ispovijednik."
   ],
   [
    "3\\. Općenita ispovijed im.{78} kod običnih ispovijedi\\.",
-   "3. Općenita ispovijed ima tukoris,' daponjojjačeodluke za poboljšanježivotastvorimo,negolijeto kodobičnih ispovijedi."
+   "3. Općenita ispovijed ima tu korist, da po njoj jače odluke za poboljšanje života stvorimo, nego li je to kod običnih ispovijedi."
   ],
   [
    "Ab,",
@@ -5022,11 +5022,11 @@
   ],
   [
    "Općenita ispovijed se p .{139}a časovi i dani milosti\\.",
-   "čuo dobrv. onima, koji svoju polaze; jer i kod njih od njih u svojem poslu na"
+   "dobrv. Općenita ispovijed se preporuča i onima, koji svoju službu ostavljaju i u mir polaze; jer i kod njih nastaje promjena staleža. Mnogi su od njih u svojem poslu na."
   ],
   [
    "Tu ima mnogo duhovnih vj.{217}eja daleko veću punomoć,",
-   "Tu ima mnogo duhovnih vježba: riječ Božja navješta se često i na osobiti način, razne javne pobožnosti se drže i od svih se vjernika traži, da se duhovno obnove i dostojne plodove pokore donesu. I ispovjednici imadu za vrijeme misija i jubileja daleko veću punomoć,"
+   "vrijeme misija ijubileja. Tu ima mnogo duhovnih vježba: riječ Božja navješta se često i na osobiti način, razne javne pobožnosti se drže i od svih se vjernika traži, da se duhovno obnove i dostojne plodove pokore donesu. I ispovjednici imadu za vrijeme misija i jubileja daleko veću punomoć,"
   ],
   [
    "a dalje Bog daje za vrij.{38}te i izvanredne milosti,",
@@ -5034,11 +5034,11 @@
   ],
   [
    "Približava li se svaki č.{709}e a dijelom vrlo oslabe\\.",
-   "Približava li se svaki čas smrti, to se valja što više osigurati, to traži razboritost i kršćansko sebeljublje. Vjera uči, da o smrti ovisi cijela vječnost, umremo li dobro, bit ćemo sretni za cijelu vječnost. umremo li zlo, bit ćemo nesretni za cijelu vječnost, ništa, ništa nas više ne može spasiti. Tko dakle ne bi na smrtnom krevetu učinio općenitu ispovijed, da prijašnje ispovijedi, jesu li nevaljane bile, popravi, milost posvećujuću steče i dobrom smrti umre. Dakako općenitu ispovijed ne valja odgagjati do smrti, jer ne znamo hoćemo li se onda u opće i moći ispovjediti. Smrt može nenadano doći i uzet nas bez svećenika i bez sakramenata, ili možemo govor i svi jest izgubiti. A ako se to i ne dogodi, to smrtni krevet za općenitu ispovijed nije zgodan, jer sile duševne i tjelesne većim dijelom vrlo oslabe."
+   "Približava li se svaki čas smrti, to se valja što više osigurati, to traži razboritost i kršćansko sebeljublje. Vjera uči, da o smrti ovisi cijela vječnost, umremo li dobro, bit ćemo sretni za cijelu vječnost; umremo li zlo, bit ćemo nesretni za cijelu vječnost, ništa, ništa nas više ne može spasiti. Tko dakle ne bi na smrtnom krevetu učinio općenitu ispovijed, da prijašnje ispovijedi, jesu li nevaljane bile, popravi, milost posvećujuću steče i dobrom smrti umre. Dakako općenitu ispovijed ne valja odgagjati do smrti, jer ne znamo hoćemo li se onda u opće i moći ispovjediti. Smrt može nenadano doći i uzet nas bez svećenika i bez sakramenata, ili možemo govori svi jest izgubiti. A ako se to i ne dogodi, to smrtni krevet za općenitu ispovijed nije zgodan, jer sile duševne i tjelesne većim dijelom vrlo oslabe."
   ],
   [
    "Samo ako to prije nije u.{165} i kad ju valja obaviti\\.",
-   "Samo ako to prije nije učinjeno, valja svakako na samrti, jer kako sam rekao bez općenite ispovijedi neka nitko ne otigje iz ovoga života, Sad sam vam protumačio, kad jeopćenita ispovijed nužna i korisna, i kad ju valja obaviti."
+   "Samo ako to prije nije učinjeno, valja svakako na samrti, jer kako sam rekao bez općenite ispovijedi neka nitko ne otigje iz ovoga života. Sad sam vam protumačio, kad je općenita ispovijed nužna i korisna, i kad ju valja obaviti."
   ],
   [
    "A da to milosrdno djelo .{17}oliku je žrtvu prinesao!",
@@ -5046,19 +5046,19 @@
   ],
   [
    "Tu preostaju obično još .{135}a zemlji ikuje od krsta,",
-   "Dr kore, Tu Preostaju obično još pravdi Božjoj zadovoljiti ili na a obično preostaju ili ovdje na zemlji ikuje od krsta,"
+   "Tu preostaju obično još vremenite kazne, za koje valja pravdi Božjoj zadovoljiti ili na zemlji ili u čistilištu."
   ],
   [
    "»Ako ne budete zadovolji.{154}ju zadovoljštinu činiti\\.",
-   "»Ako ne budete: pokore činili svi ćete zajedno propasti«, kaže Krist Gospodin. Dakle marljivo moramo naloženu pokoru izvršiti, da za grijehezadovoljimo i milosrgja vrijedni budemo On nam u sakramentu pokore oprašta grijehe i vječnu kaznu, ali uz pogodbu,. da imamo pravu volju zadovoljštinu činiti."
+   "»Ako ne budete pokore činili svi ćete zajedno propasti«, kaže Krist Gospodin. Dakle marljivo moramo naloženu pokoru izvršiti, da za grijehe: zadovoljimo i milosrgja vrijedni budemo On nam u sakramentu pokore oprašta grijehe i vječnu kaznu, ali uz pogodbu,. da imamo pravu volju zadovoljštinu činiti."
   ],
   [
    "Bog nam u sv\\. sakramentu.{604}e bi imali volje 1n\\. pr,",
-   "Bog nam u sv. sakramentu pokore ne će bez svake pokore grijeha oprostiti kao u krstu, on traži, da vremenitoj kazni zadovoljimo pokorničkim djelima. Kad bi nas koji ispovjevnik hotio odriješiti i ne zadati nam pokore, to bi očito radio proti volji Božjoj i griješio bi. Imade li ispovjednik pravo i dužnost pokoru zadavati, to ju onda mi moramo primiti i vršiti Ako te dužnosti ne bi izvršili griješili bi proti poslušnosti, koju dugujemo ispovjedniku. b) Još više; ako ne bi hotjeli nal izvršiti, mogla bi vam pače biti. To bi bilo, kad već prije od zadanu pokoru izvršiti. Kad bin. pokoru zadaje, mislili, žene pokore ispovijed nevaljana rješenja ne bi imali volje Pr."
+   "Bog nam u sv. sakramentu pokore ne će bez svake pokore grijeha oprostiti kao u krstu, on traži, da vremenitoj kazni zadovoljimo pokorničkim djelima. Kad bi nas koji ispovjednik hotio odriješiti i ne zadati nam pokore, to bi očito radio proti volji Božjoj i griješio bi. Imade li ispovjednik pravo i dužnost pokoru zadavati, to ju onda mi moramo primiti i vršiti. Ako te dužnosti ne bi izvršili griješili bi proti poslušnosti, koju dugujemo ispovjedniku. b) Još više; ako ne bi hotjeli naložene pokore izvršiti, mogla bi vam pače ispovijed nevaljana biti. To bi bilo, kad već prije odrješenja ne bi imali volje zadanu pokoru izvršiti. Kad bi n. pr.,"
   ],
   [
    "Pošto su dvije tri godin.{31} su u drugi: slušajućih\\.",
-   "Pošto su dvije tri godine u tom razredu sproveli, uzeti snu drugi: slušajućih."
+   "Pošto su dvije tri godine u tom razredu sproveli, uzeti su u drugi: slušajućih."
   ],
   [
    "Znak je mlakosti, kad se.{15}oga vremena nau odgagja\\.",
@@ -5074,7 +5074,7 @@
   ],
   [
    "Na dalje ako svojevoljne.{35} mnogih zasluga za nebo\\.",
-   "Na dalje ako svojevoljne pokore ne činimo, to vama mnogih zas iti i čistilišta se posve vati pokornička djela ?- VO ovdje pokornička ako pak ne nastojimo se lišaluga za nebo."
+   "Na dalje ako svojevoljne pokore ne činimo, to se lišavamo mnogih zasluga za nebo."
   ],
   [
    "koja uslijed pomanjkanja.{19}da ser ne može donijeti\\.",
@@ -5086,15 +5086,15 @@
   ],
   [
    "Jedan je e dobro, drugi .{130}rljivosti i dobre volje\\.",
-   "Jedan je čuvao svoje dobro, drugi par volova, treći ženu svoju i zato nije mogao na gozbu doći. Priznati valja, da rijetkom ispo: og pomanjkanje vremena, nego pomanjkanje volje."
+   "Jedan je čuvao svoje dobro, drugi par volova, treći ženu svoju i zato nije mogao na gozbu doći. Priznati valja, da rijetkom ispovjedanju nije razlog pomanjkanje vremena, nego pomanjkanje gorljivosti i dobre volje."
   ],
   [
    "6\\. Veli se napokon: Ispo.{127}spovijed što dalje mogu\\.",
-   "6. Velisenapokon:Ispovijedatiseiumrijeti,to su mi dvanajveća zlanasvijetu uvijek se čovjek mora bojati,jdane bude odriješen, zato odgagjajuispovijed što dalje mogu."
+   "6. Veli se napokon: Ispovijedati se i umrijeti, to su mi dva najveća zla na svijetu, uvijek se čovjek mora bojati, da ne bude odriješen, zato odgagjaju ispovijed što dalje mogu."
   ],
   [
    "Ta je ozbiljna riječ, št.{88}ožeš biti upraviteljem\\.«",
-   "le je ozbiljna riječ, što će ju“ jednoć Božanski Sudac na nas upraviti: »Daj račun o upravi tvojoj; jer više ne možeš biti upraviteljem.«"
+   "To je ozbiljna riječ, što će ju jednoć Božanski Sudac na nas upraviti: »Daj račun o upravi tvojoj; jer više ne možeš biti upraviteljem.«"
   ],
   [
    "Bez smisla ne bi bili ta.{94}še godina pokoru činiti\\.",
@@ -5102,19 +5102,19 @@
   ],
   [
    "NE sau M\\.",
-   "Š Ik"
+   ""
   ],
   [
    "Da to nije bilo samo dig.{226}o udijeliti u svoje ime\\.",
-   "- Da to nije bilo samo dignuće izopćenja ili crkvene kazne, nego oprost u užem smislu, t. j. otpuštenje vremenite kazne, označuje izraz o»mjesto Krista«; jer za otpuštenje jednostavne crkvene kazne, ne bi apostolu potrebna bila Božja punomoć to je mogao udijeliti u svoje ime."
+   "IO). Da to nije bilo samo dignuće izopćenja ili crkvene kazne, nego oprost u užem smislu, t. j. otpuštenje vremenite kazne, označuje izraz o»mjesto Krista«; jer za otpuštenje jednostavne crkvene kazne, ne bi apostolu potrebna bila Božja punomoć to je mogao udijeliti u svoje ime."
   ],
   [
    "Mnogi su okajali poslije.{53}na novo u crkvu primiti\\.",
-   "Mnogi su okajali poslije svoju sladošli k biskupu i molili su, da budu na novo u crkvu"
+   "Mnogi su okajali poslije svoju slaboću i došli k biskupu i molili su, da budu na novo u crkvu primiti."
   ],
   [
    "U kolilo su dakle dobra .{223}o njihova djela vrijede\\.",
-   "U kolilo su dakle dobra djela svetaca zaslužna bila, u nebu su potpuno naplaćena, au koliko su zadovoljujuća, za to nijesu potpunu plaću primili, jer nemaju toliko zadovoljavati za vremenite kazne, koliko njihova djela vrijede."
+   "U koliko su dakle dobra djela svetaca zaslužna bila, u nebu su potpuno naplaćena, a u koliko su zadovoljujuća, za to nijesu potpunu plaću primili, jer nemaju toliko zadovoljavati za vremenite kazne, koliko njihova djela vrijede."
   ],
   [
    "A zar'ima crkva pravo za.{22}asluga Krista i svetaca\\?",
@@ -5126,7 +5126,7 @@
   ],
   [
    "da su oni nekorisni ili .{29}ti \\(ss\\. 25\\. d se eccl\\.\\)\\.",
-   "da su oni nekorisni ili da ih crkva nema vlast dijeliti (ss. 25. d se eccl.)."
+   "da su oni nekorisni ili da ih crkva nema vlast dijeliti (ss. 25. d se eccl)."
   ],
   [
    "RR t\\. Tko želi oprost do.{43}rost od teškoga grijeha\\.",
@@ -5138,19 +5138,19 @@
   ],
   [
    "krunica križni put i t\\. d\\. Kad :8e te molitve obavljaju,",
-   "krunica. križni putit.d. Kad se te molitve obavljaju,"
+   "krunica, križni put i t. d. Kad se te molitve obavljaju,"
   ],
   [
    "Koncil tridentski napoko.{199} oslabi \\(ss\\. 25 de md\\.\\)\\.",
-   "Koncil tridentski napokon traži ne samo djela pokornička od grješnika, nego govori takogjer napose o oprostima, da kod dijeljenja istih valja paziti na starija vremena i duh pokornički crkve zadržati, da disciplina crkve ne oslabi (ss. 25 de md.)."
+   "Koncil tridentski napokon traži ne samo djela pokornička od grješnika, nego govori takogjer napose o oprostima, da kod dijeljenja istih valja paziti na starija vremena i duh pokornički crkve zadržati, da disciplina crkve ne oslabi (ss. 25 de md)."
   ],
   [
    "Tko se nedostojn» ispovi.{160}ao ni od crkvenih kazna\\.",
-   "Tko se nedostojn» ispovijedi, jer na pr. nema pravoga pokajanja ili nešto, što bi očitovati morao, zašuti, taj ne bude valjano odriješen ni od pridržanih niti od nepridržanih grijeha kao ni od crkvenih kazna."
+   "Tko se nedostojno ispovijedi, jer na pr. nema pravoga pokajanja ili nešto, što bi očitovati morao, zašuti, taj ne bude valjano odriješen ni od pridržanih niti od nepridržanih grijeha kao ni od crkvenih kazna."
   ],
   [
    "I moraju primiti sv\\. sak.{16} presv\\. olt\\. sakramenta;",
-   "I moraju primiti sv. sakramenat pokore i presv. oli. sakramenta;"
+   "1. moraju primiti sv. sakramenat pokore i presv. oli« sakramenta;"
   ],
   [
    "Po papinskom breveu župn.{37}stojnici te bratovštine\\.",
@@ -5158,7 +5158,7 @@
   ],
   [
    "Tre\\-\\. čega svibnja 1822\\..{241}ebne općine milostinjom\\.",
-   "Tre- wo čega svibnja 1822. osnovaše pobožne, bogobojazne osobe u 4 Lionu u Francuskoj društvo, kojega je svrha bila, podupirati katoličke misijonare kod raširenja vjere u tugjim zemljama. Članovi toga društva mole molitvom i dobrim djelima pomoć neba za apostolske radnike, te ih podupiru njih i nji< hove potrebne općine milostinjom."
+   "Tre- “ čega svibnja 1822. osnovaše pobožne, bogobojazne osobe u x Lionu u Francuskoj društvo, kojega je svrha bila, podupirati katoličke misijonare kod raširenja vjere u tugjim zemljama. Članovi toga društva mole molitvom i dobrim djelima pomoć neba za apostolske radnike, te ih podupiru njih i nji“ hove potrebne općine milostinjom."
   ],
   [
    "Franjo Ksaverski m Milos.{158}ku i savjesti doprinesu\\.",
@@ -5166,11 +5166,11 @@
   ],
   [
    "m djelima njih i nji: ol.{221}ovršiti oprosne molitve\\.",
-   "smrti, ako pravom skrušenosti bar srcem, ako ne mogu ustima, presveto Ime Isusovo zazovu Za postignuće toga potpunoga oprosta traži se: primiti sakramenat pokore i oltara i pobožno ovršiti oprosne molitve."
+   "smrti, ako pravom skrušenosti bar srcem, ako ne mogu ustima, presveto Ime Isusovo zazovu. Za postignuće toga potpunoga oprosta traži se: primiti sakramenat pokore i oltara i pobožno ovršiti oprosne molitve."
   ],
   [
    "Pobožne molitve, koje ka.{166}asti svoje neumrle duše\\.",
-   "Pobožne molitve, koje kao članovi društva vršite i male pomoći, koje dadete, pratiti će veliki blagoslov i biti povod, da krivovjerci nevjernici dogju do prave katoličke vjere i spasu od propasti svoje neumrle duše."
+   "Pobožne molitve, koje kao članovi društva vršite i male pomoći, koje dadete, pratiti će veliki blagoslov i biti povod, da krivovjerci nevjernici dogju dv prave katoličke vjere i spasu od propasti svoje neumrle duše,"
   ],
   [
    "^Ovaj oprost na smrtnom č.{621}ada o mjesnim oprostima\\.$",
@@ -5194,11 +5194,11 @@
   ],
   [
    "Tako se dogodi, da to vr.{103}omalo iu Evropi nastalo\\.",
-   "Tako se dogodi,. da to vršenje po pobožnim i svetim osobama, koje su svetu. zemlju posjećivale, da zadovolje svojoj pobožnosti, pomalo i u Evropi nastalo."
+   "Tako se dogodi; da to vršenje po pobožnim i svetim osobama, koje su svetu zemlju posjećivale, da zadovolje svojoj pobožnosti, pomalo i u Evropi nastalo."
   ],
   [
    "a onda na koncu još 5 Oč.{26}et jedan O enaš za papu\\.",
-   "ZdravoMarija, a onda na koncu još 5 Očenaša i Zdravo Marijai opet jedan O enaš za papu."
+   "Zdravo Marija, a onda na koncu još 5 Očenaša i Zdravo Marija i opet jedan O enaš za papu."
   ],
   [
    "Privilegovani oltari su .{92} spasenje iz čistilišta\\.",
@@ -5210,43 +5210,43 @@
   ],
   [
    "o podneina večeri to klečeći,",
-   "o podne i na večeri to klečeći,."
+   "o podne i na večer i to klečeći,"
   ],
   [
    "2\\. Spomenut ću neke pobo.{28}jima su spojeni oprosti\\.",
-   "2. Spomenut ću neke pobožnvuvsti i dobra djela, s kojima su spojeni oprosti."
+   "2. Spomenut ću neke pobožnosti i dobra djela, s kojima su spojeni oprosti."
   ],
   [
    "Za probugjenje sviju Boč.{79} vjeru, ufanje i ljubav\\.",
-   "Za probugjenje sviju Bož. krjeposti nije nužna posebna formula, može biti kako mu drago samo da sadržaje vjeru, ufanje i ljubav. .."
+   "Za probugjenje sviju Bož. krjeposti nije nužna posebna formula, može biti kako mu drago samo da sadržaje vjeru, ufanje i ljubav,"
   ],
   [
    "^Tko pobožno moli: Memora.{76}a, tko ju kroz aičavati\\.$",
-   "Tko pobožno moli: N. Memorare — Spomeni se presveta Djevice itd., svaki put do bije oprost od tristo dana, tko ju kroz"
+   "Tko pobožno moli: Memorare — Spomeni se presveta Djevice itd., svaki put dobije oprost od tristo dana, tko ju kroz"
   ],
   [
    "^«cijeli nije ec bar jedn.{104}oprosne molitve u crkvi\\.$",
-   "cijeli nije.ec bar jednoć moli, dobiva na koji mu drago dan u mjesecu potpuni oprost poslije ispovijedi i pričesti i obavljene oprosne molitve u crkvi."
+   "cijeli mjesec bar jednoć moli, dobiva na koji mu drago dan u mjesecu potpuni oprost poslije ispovijedi i pričesti i obavljene oprosne molitve u crkvi."
   ],
   [
    "a ako se na te dane ispo.{101}dragena za sve vjernike,",
-   "a ako se na te dane ispovijede i pričeste oprost od sedam godina. Tim oprostima dodao je papa Klement XII. oprost od \"7 godina i 7 kvadragena za sve vjernike,"
+   "a ako se na te dane ispovijede i pričeste oprost od sedam godina. Tim oprostima dodao je papa Klement XII. oprost od 7 godina i 7 kvadragena za sve vjernike,"
   ],
   [
    "^Dva čovjeka ugjoše u hram, da se mole« \\(Luk\\. 1\\$, 10\\)\\.$",
-   "Dva čovjeka ugjoše u hram, da se mole« (Luk. IŠ, IO). La"
+   "»Dva čovjeka ugjoše u hram, da se mole« (Luk. 18, 10)."
   ],
   [
    "Posve općenito govori ta.{176}dnjoj pomasti otpuštaju\\?",
-   "Posve općenito govori takogjer sabor tridentski: »Mazanje sv. Duha (zadnja pomast) uništava prestupke, koji su još za oprostiti« (zad, 14, c. 2) Pita se se samo: koji su to teški grijesi, što se po zadnjoj pomasti otpuštaju?"
+   "Posve općenito govori takogjer sabor tridentski: »Mazanje sv. Duha (zadnja pomast) uništava prestupke, koji su još za oprostiti« (zas. 14, c. 2) Pita se samo: koji su to teški grijesi, što se po zadnjoj pomasti otpuštaju?"
   ],
   [
    "E eZ s koi ia 4\\.\\.S tim d.{140}obično je vrlo žalostan\\.",
-   "4. S tim djelovanjem zadnje pomasti u savezu je drugo: ona jači bolesnika u muci i napastima, osobito u smrtnoj borbi Položaj bolesnika i umirujućega obično je vrlo žalostan."
+   "4. S tim djelovanjem zadnje pomasti u savezu je drugo: ona jači bolesnika u muci i napastima, osobito u smrtnoj borbi. Položaj bolesnika i umirujućega obično je vrlo žalostan."
   ],
   [
    "To je onaj spasonosni sa.{181}ntski \\(oss\\. 14, cap\\. 2\\)\\.",
-   "To je onaj spasonosni sakramenat, koji dušu bolesnika prosvijetljuje i jači, pošto mu ulijeva veliko pouzdanje u Bož. milosrgje, pokojemu bude podignut, te teškoće i nevolje laglje snosi, kaže sabor tridentski (oss. 14, cap. 2)."
+   "To je onaj spasonosni sakramenat, koji dušu bolesnika prosvijetljuje i jači, pošto mu ulijeva veliko pouzdanje u Bož. milosrgje, po kojemu bude podignut, te teškoće i nevolje laglje snosi, kaže sabor tridentski (oss. 14, cap. 2)."
   ],
   [
    "kao zojnici,",
@@ -5254,19 +5254,19 @@
   ],
   [
    "Božja milost mora grješn.{215} svojom jezika nijemoga\\.",
-   "Božja milost mora grješnika prosvijetliti, jačati ga, da se uzmogne obratiti. Grješnik megjutim mora sudjelovati, milost aa spasenje upotrijebiti, jer onaj, koji nas je bez nas stvorio, ne će nas bez nas spasiti. Spasitelj se dotiče slinom svojom jezika nijemoga."
+   "Božja milost mora grješnika prosvijetliti, jačati ga, da se uzmogne obratiti. Grješnik megjutim mora sudjelovati, milost za spasenje upotrijebiti, jer onaj, koji nas je bez nas stvorio, ne će nas bez nas spasiti. Spasitelj se dotiče slinom svojom jezika nijemoga."
   ],
   [
    "i čvrstom odlukom ići st.{72}sve, što je Božanski Spa",
-   "učini, kako je pobožni redovnik (Volfgang Grafeneg) svaku večer učinio, prije nego li je išao na počinak. On si mislio, da leži na smrtnom krevetu, uzeo raspelo u ruku i držao ga najprie na čelu, da očisti svoje unutarnje osjećaje i govorio: Po svojem svetom križu i svojem milosnom milosrgju oprosti mi Bog grijehe, koje sam počinio pamćenjem, razumom, voljom i fantazijom. Na to se dotakao križem ostalih sjetila govoreći: Po ovom svetom križu it. d., oprostio mi Bog što sam sagrješio vidom i t. d, Kako spasonosna vježba bit će to za vas, ako se po tom primjeru prije počinka na smrt sjetite, na sveto ulje, kojim će vas svećenik mazati, kako se ufate i ako se onda križem blagosivate i molite: Po svojem svetom križu i t. d. oprosti mi Bože, što sam sagrješio sjetilima svojim i daj da umrem smrću pravednika! Sigurno ta česta vježba, uzdržat će vas u strahu Božjem i učiniti, da jednoć umrete blaženom smrti. Amen."
+   "učini, kako je pobožni redovnik (Volfgang Grafeneg) svaku večer učinio, prije nego li je išao na počinak. On si mislio, da leži na smrtnom krevetu, uzeo raspelo u ruku i držao ga najprije na čelu, da očisti svoje unutarnje osjećaje i govorio: Po svojem svetom križu i svojem milosnom milosrgju oprosti mi Bog grijehe, koje sam počinio pamćenjem, razumom, voljom i fantazijom. Na to se dotakao križem ostalih sjetila govoreći: Po ovom svetom križu i t. d., oprostio mi Bog što sam sagrješio vidom i t. d. Kako spasonosna vježba bit će to za vas, ako se po tom primjeru prije počinka na smrt sjetite, na sveto ulje, kojim će vas svećenik mazati, kako se ufate i ako se onda križem blagosivate i molite: Po svojem svetom križu i t. d. oprosti mi Bože, što sam sagrješio sjetilima svojim i daj da umrem smrću pravednika! Sigurno ta česta vježba, uzdržat će vas u strahu Božjem i učiniti, da jednoć umrete blaženom smrti. Amen."
   ],
   [
    "Donesoše nekoga gluhonij.{154} koje vrši na bolesniku\\.",
-   "Donesoše nekoga gluhonijemoga k njemu« (Mark. 7, 32.) Ieqs, isetjeljuje gluhonijemoga, ali to čudo, ne čini On nevidljivom moći svoje svemoguće volje, nego i raznim vanjskim činima, koje vrši na bolesniku."
+   "Donesoše nekoga gluhonijemoga k njemu (Mark. 7, 32.) Isus iscjeljuje gluhonijemoga, ali to čudo, ne čini On nevidljivom moći svoje svemoguće volje, nego i raznim vanjskim činima, koje vrši na bolesniku."
   ],
   [
    "Čemu drugo, nego dasliko.{222}en od duhovne nijemosti\\.",
-   "Čemu drugo, nego. da slikovito .pokaže,. što, se s grješnikom mora dogoditi, da bude njegova duša iscijeljena. Isus uze gluhonijemoga iz naroda na samo. Tako se mora i grješnik, što moguće više od buke svijeta odijeliti, te osobito bližnju priliku na grijeh izbjegavati, da se uzmogne obratiti. Dok on sa lakoumnim, grješnim svijetom opći i kod njegovih zabava prisustvuje. ne će opaziti glasa Bož. milosti, ili ako ga opazi ne će na nj paziti, ostat će lakouman i na Boga zaboravan, kao i svijet „s kojim opći. Još se nije nitko obratio, ako nije više manje, prema okolnostima svoga staleža svijet ostavio i samoću ljubio. Spasitelj stavlja svoje prste u uši nijemoga. Prst Isusov znači silu Božju, Božji duh. Tim je označio da je obraćenje grješnika djelo Božje milosti. Božja milost mora grješnika prosvijetliti, jačati ga, da se uzmogne obratiti. Grješnik megjutim mora sudjelovati, milost aa spasenje upotrijebiti, jer onaj, koji nas je bez nas stvorio, ne će nas bez nas spasiti. Spasitelj se dotiče slinom svojom jezika nijemoga. Slina je znak Božje mudrosti i znači, da grješnik, koji se u istinu želi obratiti mora težiti za nebeskim mudrostima, t, j. zemaljsko malo Eijenitu srce svoje Bogu i vječnim stvarima obrati. Isus pogleda prema nebui uzdahne. To mora i grješnik činiti, koji pravu pokoru čini, on mora k nebu pogledati i uzdisati, moliti i svoje grijehe okajati, mora ga vrlo boljeti, što je tako nezahvalan bio prema svomu Bogu i Gospodinu, te ga tako teško uvrijedio. To je Bogu dopadna žalost, koju djeluje postojana pokora (2. Kor. 7, 13.) Bož. Spasitelj reče napokon: Efeta, t. j. otvori se! Tim pokazuje, da se grješnik mora pun prezira od zla odvra- «tit; od grijeha, koji je do sada ljubio ništa više htjeti čuti, niti znati, nego srce i uši glasu Božjemu otvoriti, i čvrstom odlukom ići stazom krijeposti u sve dane svoga života. Eto braćo kršćanska, kako je sve, što je Božanski Spasitelj kod iscijeljenja nijemoga učinio, bilo puno značenja, slika onoga, što se s grješnikom mora dogoditi, da bude iscijeljen od duhovne nijemosti."
+   "Čemu drugo, nego da slikovito pokaže, što se s grješnikom mora dogoditi, da bude njegova duša iscijeljena.\nIsus uze gluhonijemoga iz naroda na samo. Tako se mora i grješnik, što moguće više od buke svijeta odijeliti, te osobito bližnju priliku na grijeh izbjegavati, da se uzmogne obratiti. Dok on sa lakoumnim, grješnim svijetom opći i kod njegovih zabava prisustvuje, ne će opaziti glasa Bož. milosti, ili ako ga opazi ne će na nj paziti, ostat će lakouman i na Boga zaboravan, kao i svijet s kojim opći. Još se nije nitko obratio, ako nije više manje, prema okolnostima svoga staleža svijet ostavio i samoću ljubio.\nSpasitelj stavlja svoje prste u uši nijemoga. Prst Isusov znači silu Božju, Božji duh. Tim je označio da je obraćenje grješnika djelo Božje milosti. Božja milost mora grješnika prosvijetliti, jačati ga, da se uzmogne obratiti. Grješnik megjutim mora sudjelovati, milost za spasenje upotrijebiti, jer onaj, koji nas je bez nas stvorio, ne će nas bez nas spasiti.\nSpasitelj se dotiče slinom svojom jezika nijemoga. Slina je znak Božje mudrosti i znači, da grješnik, koji se u istinu želi obratiti mora težiti za nebeskim mudrostima, t. j. zemaljsko malo cijeniti, srce svoje Bogu i vječnim stvarima obrati.\nIsus pogleda prema nebu i uzdahne. To mora i grješnik činiti, koji pravu pokoru čini, on mora k nebu pogledati i uzdisati, moliti i svoje grijehe okajati, mora ga vrlo boljeti, što je tako nezahvalan bio prema svomu Bogu i Gospodinu, te ga tako teško uvrijedio. To je Bogu dopadna žalost, koju djeluje postojana pokora (2. Kor. 7, 13.)\nBož. Spasitelj reče napokon: Efeta, t. j. otvori se! Tim pokazuje, da se grješnik mora pun prezira od zla odvratiti; od grijeha, koji je do sada ljubio ništa više htjeti čuti, niti znati, nego srce i uši glasu Božjemu otvoriti, i čvrstom odlukom ići stazom krijeposti u sve dane svoga života.\nEto braćo kršćanska, kako je sve, što je Božanski Spasitelj kod iscijeljenja nijemoga učinio, bilo puno značenja, slika onoga, što se s grješnikom mora dogoditi, da bude iscijeljen od duhovne nijemosti."
   ],
   [
    "U tu svrhu očisti se i p.{187}m i malo soli ili kruha\\.",
@@ -5274,11 +5274,11 @@
   ],
   [
    "Pomolimo se: Gospodine I.{121}av, neprestano zdravlje\\.",
-   "Pomolimo se: Gospodine Isuse Kriste, dolazkom naše niskosti, navratla se u ovu kuću vječna sreća, božansko dobro, nepomućeno veselje, plodna ljubav, neprestano zdravlje."
+   "Pomolimo se: Gospodine Isuse Kriste, dolazkom naše niskosti, navratila se u ovu kuću vječna sreća, božansko dobro, nepomućeno veselje, plodna ljubav, neprestano zdravlje."
   ],
   [
    "Zazivlju na koncu Janje .{101}o su u litanijam molili\\.",
-   "Zazivlju na koncu Janje Božje, da se bolesniku smiluje, te napokon u Očenašu, u toj kruni molit .va, spajaju sve zajedno, zašto su u litanijam molili."
+   "Zazivlju na koncu Janje Božje, da se bolesniku smiluje, te napokon u Očenašu, u toj kruni molitva, spajaju sve zajedno, zašto su u litanijam molili."
   ],
   [
    "Liječi ga od rana, što m.{118} je li na spasenje duše\\.",
@@ -5290,15 +5290,15 @@
   ],
   [
    "da napred stupa Toga pra.{14}va uriiručemu bolesniku\\.",
-   "da napred stupar Toga pratioca moli crkva urnirućemu bolesniku."
+   "da napred stupa. Toga pratioca moli crkva umirućemu bolesniku."
   ],
   [
    "Preporuča ga ponovno mil.{97} vremenitost i vječnost\\.",
-   "Preporuča ga ponovno milosti Trojednoga Boga 'i moli ga, da on svako zlo od njega odstrani i sve mu dade, što mu treba za vremenitost i vječnost. Ko:"
+   "Preporuča ga ponovno milosti Trojednoga Boga i moli ga, da on svako zlo od njega odstrani i sve mu dade, što mu treba za vremenitost i vječnost."
   ],
   [
    "Na koncu upravi svećenik.{148} ža spasenje svoje duše\\.",
-   "Ko: Na koncu upravi svećenik nekoliko riječi na bolesnika i stavi mu na-srce, da Bogu prije svega zahvali za primitak sv. sakramenta i vrijeme bolesti svoje gorljivo upotrijebi Za spasenje .svoje duše."
+   "Na koncu upravi svećenik nekoliko riječi na bolesnika i stavi mu na srce, da Bogu prije svega zahvali za primitak sv. sakramenta i vrijeme bolesti svoje gorljivo upotrijebi za spasenje svoje duše."
   ],
   [
    "Još više, ona nas poziva.{143} nego Krist živi u meni\\.",
@@ -5310,23 +5310,23 @@
   ],
   [
    "da su redovi podijeljeni.{59} ništetni ili da su omi,",
-   "da su redovi podijeljeni od biskupa bez privole i poziva naroda ili svjetske vlasti ništetni ili da su omi,"
+   "da su redovi podijeljeni od biskupa bez privole i poziva naroda ili svjetske vlasti ništetni ili da su oni,"
   ],
   [
    "Nijesu sami izabrali nov.{229}imi« \\(dj\\. ap\\. 1, 23—25\\)\\.",
-   "Nijesu sami izabrali novoga apostola, nego su dvojicu predložili, Josipa prozvana Barsabu s dodatkom pravednoga i Matiju, molili su i kazali: »Gospodine, koji poznaš srca sviju, pokaži, kojega si od obojice izabrao, da mjesto ove službe i apoštolstva primi« (dj. ap. 1 23—25)."
+   "Nijesu sami izabrali novoga apostola, nego su dvojicu predložili, Josipa prozvana Barsabu s dodatkom pravednoga i Matiju, molili su i kazali: »Gospodine, koji poznaš srca sviju, pokaži, kojega si od obojice izabrao, da mjesto ove službe i apoštolstva primi« (dj. ap. 1, 23—25)."
   ],
   [
    "Po ljudskom sudu valjda .{130} Boga za aposto izabran\\.",
-   "Po ljudskom sudu valjda bi bio Barsaba izabran, jer bijaše rogjak Gospodinov, a pobožnost njegova više poznata nego li od Matije, a ipak bi posljedni od Boga za aposto 9 izabran."
+   "Po ljudskom sudu valjda bi bio Barsaba izabran, jer bijaše rogjak Gospodinov, a pobožnost njegova više poznata nego li od Matije, a ipak bi posljedni od Boga za aposto ke izabran."
   ],
   [
    "koje je prije pozvao i k.{32}rljivo i vjerno služiti\\.",
-   "koje je prije pozvao i koji ćeu svojem visokom zvanju gorljivo i vjerno služiti."
+   "koje je prije pozvao i koji će u svojem visokom zvanju gorljivo i vjerno služiti."
   ],
   [
    "Ta skupa prije posvete e.{246}užbe Božje pripravljati\\.",
-   "Ta služba zove se exorcitat, a koji ju vrši exorcista. Poslije su exorciste dobili još i druge službe kako se vidi iz nagovora biskupa prije posvete exorcista: »Predragi sinovi, koji imađete biti posvećeni za službu exorcista, morate znati, što preuzimate. Exorcista mora zle duhove izgoniti, puku navještati, da onomu, koji na pričest ide načini mjesto, i vodu kod službe Božje pripravljati."
+   "Ta služba zove se exorcitat, a koji ju vrši exorcista. Poslije su exorciste dobili još i druge službe kako se vidi iz nagovora biskupa prije posvete exorcista: »Predragi sinovi, koji imadete biti posvećeni za službu exorcista, morate znati, što preuzimate. Exorcista mora zle duhove izgoniti, puku navještati, da onomu, koji na pričest ide načini mjesto, i vodu kod službe Božje pripravljati."
   ],
   [
    "Za to su i molitve, koji.{19}jeli dulje i čustvenije\\.",
@@ -5334,15 +5334,15 @@
   ],
   [
    "Djela apostolska pripovi.{109}i na njih ruke položili\\.",
-   "Djela apostolska pripovijedaju, da je sakupljeno mnoštvo pobožne muževe za gjakone izabralo i apolima ih predstavilo, koji su molili i na njih ruke položili."
+   "Djela apostolska pripovijedaju, da je sakupljeno mnoštvo pobožne muževe za gjakone izabralo i apostolima ih predstavilo, koji su molili i na njih ruke položili."
   ],
   [
    "koji se dotiču presvetog.{120} žrtvovanoga Spasitelja\\.",
-   "koji se dotiču presvetoga Tijela Isusova i vjernicima ga za uživanje dijele i jer je svaka milost svećeničkoga reda izvor zasluga našega za rias žrtvo - vanoga Spasitelja."
+   "koji se dotiču presvetoga Tijela Isusova i vjernicima ga za uživanje dijele i jer je svaka milost svećeničkoga reda izvor zasluga našega za nas žrtvovanoga Spasitelja."
   ],
   [
    "Poslije toga stavi bisku.{138} zadržiš zadržat će sec\\.",
-   "Poslije toga stavi biskup na svakoga od regjenika, koji kleći pred njim obje ruke veleći: »Primi Duha svetoga, kojim oprostiš grijehe, oprostit će im se, a kojima zadržiš zadržat će se«."
+   "Poslije toga stavi biskup na svakoga odregjenika, koji kleći pred njim obje ruke veleći: »Primi Duha svetoga, kojim oprostiš grijehe, oprostit će im se, a kojima zadržiš zadržat će se«."
   ],
   [
    "Sveti oci govore često o.{131}oliko više na biskupsko\\.",
@@ -5350,107 +5350,107 @@
   ],
   [
    "Opomena, da vjerno to vr.{126}aljnje pouke ni opomene\\.",
-   "se u biskupskom regjenju posve nova vlast ne dijeli, nego se samo svećenička usavršuje, to biskupsko i svećeničko regjenje sačinjavaju samo jedan red. Iz toga slijedi da samo onaj može biskup postati, koji je svećenik, samo se ono može proširiti i usavršiti, što već opstoji. Da li je biskupski red sakramenat, to još nije odlučeno, ali se vjeruje. To svjedoči sv. pismo. Ona bo mjesta, koja dokazuju sakramentalnu čast reda protežu se na red sv. Timoteja, koji je bio biskup. Sveti oci govore često o posebnoj milosti biskupskog reda i njihove izjave, da je red svećenički sakramenat ne protežu se toliko na svećeničko regjenje koliko više na biskupsko. I to što biskupski red daje neizbrisiv biljeg svjedoči o njegovoj sakramentalnoj časti. Kako se može i pomisliti, da biskupski red nije sakramenat, kad biskupi po Božjoj odredbi više stoje i važnije i teže službe imadu od svećenika? Zar da red, koji najviše i teške obveze ima ne bude sakramenat, kad je već red gjakona i svećenika takav. Dakle nema dvojbe da biskupski red ima čast sakramenta od Krista usta. novljenoga. Proučimo sad ceremonije kojima se dijeli biskupski red. Mora to biti u koju nedjelju, jer je bila nedjelja, u koju je Duh sv. punoćom svoje milosti na apostole sašao, ili na blagdan kojega apostola, jer su biskupi nasljednici apostola. Biskupsko regjenje zove se konsekracija, a biskup koji ga dijeli konsekrator. Moraju još dva biskupa prisutna biti i samo u slučaju ako ne može drugi i treći biskup doći, dispenzira papa, da mogu opati biti mjesto njih. Dan prije konsekracije mora"
+   "Opomena, da vjerno to vrši, izostane, jer se u biskupa pretpostavlja tako jasno poznavanje važnosti njegovih dužnosti i taka savršenost, da ne treba daljnje pouke ni opomene."
   ],
   [
    "Od osobitog je značenja .{63} čemu da primi sv\\. Duha\\.",
-   " […] "
+   "Od osobitog je značenja što biskupu u kratko kažu: »Primi Duha sv.« ništa ne dodavši, k čemu da primi sv. Duha."
   ],
   [
    "Samo se od prekomjernost.{95}ura i nije nigdje dobro\\.",
-   " […] "
+   "Samo se od prekomjernosti valja čuvati, jer previše nije nigdje dobro,"
   ],
   [
    "da svoju djecu za nebo u.{35} vjerno vrše vea Pit se:",
-   " […] "
+   "da svoju djecu za nebo uzgoje i u opće dužnosti svoga staleža do smrti vjerno vrše\n2. Pita se:"
   ],
   [
    "On prispodablja krst sa .{146}ere otpanu, krst ostaje\\.",
-   " […] "
+   "On prispodablja krst sa ženidbom i kaže, da sakramenat ženidbe kod onih ostaje, koji se megjusobno rastanu i drugu ženidbu sklope isto tako, kao i kod kršćana, koji od vjere otpanu, krst ostaje."
   ],
   [
    "Po ženidbi ima se rasplo.{69}omu spada i uzgoj djece\\.",
-   " […] "
+   "Po ženidbi ima se rasplogjivati rod ljudski. To se ne postizava samo rogjenjem djece, već k tomu spada i uzgoj djece."
   ],
   [
    "nerazdijeni,",
-   " […] "
+   "nerazdijeljeni,"
   ],
   [
    "»Onima, koji su ženidbom.{109} izmiri sa svojim mužem\\.",
-   " […] "
+   "»Onima, koji su ženidbom vezani, zabranjujem ne ja, nego Gospodin, da se žena od muža ne rastavlja, neka ostane bez muža, ili neka se izmiri sa svojim mužem."
   ],
   [
    "Ali uz to, što se tomu r.{186}bu \\(Mat\\. 19,9\\. i 5, 23\\)\\.",
-   " […] "
+   "Ali uz to, što se tomu protive jasne izjave kod Marka, Luke i sv. Pavla, ni na onim mjestima, koja navagjaju nema onoga, što oni misle. Ta mjesta glase: »Tko svoju ženu otpusti bilo radi preljuba, i drugu uzme, krši ženidbu (Mat. 19, 9. i 5, 23)."
   ],
   [
    "Pošto im je tako protuma.{304}konu, koji goga razloga\\.",
-   " […] "
+   "pravo rastavi po zakonu Mojsijevom. Pošto im je tako protumačio zakon Mojsijev, kaže, da u buduće ne će nijedan razlog biti, niti isti preljub uslijed kojega bi mogla biti rastava dopuštena, dodavajući: »Tko drugu oženi (bilo s kojega razloga) krši ženidbu, a tko rastavljenu uzima, krši ženidbu«. Isus želi reći: Po Mojsijevom zakonu, može se ženidba radi preljuba ili drugoga važnoga razloga razriješiti, po mojem pak zakonu, koji će odmah vrijediti, rastava braka nije moguća niti radi preljuba, niti iz kojega drugoga razloga."
   ],
   [
    "Nerazriješivost ženidbe .{209}ža ala, za drugoga uda«\\.",
-   " […] "
+   "Nerazriješivost ženidbe vidi se uz kršćanske predaje. Od crkvenih otaca navest ću samo tri: Tertulijan kaže: »Rimljani čine preljub, ako nijesu rastavljeni (a žene se), nama pak kršćanima nije dopušteno ponovno ženiti se, ako smo i rastavljeni«. Sv. Bazilij kaže: »Nije dopušteno, da muž, koji je svoju ženu od sebe otpustio, niti da žena koja se od muža rastala, za drugoga uda«,"
   ],
   [
    "ali papa ost osta nepromjenljiv i javi kralju,",
-   " […] "
+   "ali papa osta nepromjenljiv i javi kralju,"
   ],
   [
    "Tako crkva 1nikada nije .{34}e ženidbe vez razriješi\\.",
-   " […] "
+   "Tako crkva nikada nije dopustila, da se valjano sklopljene ženidbe vez razriješi."
   ],
   [
    "Ali ako se nevjernik žel.{113}vao« \\(t Kor\\. 7, Io —15\\.\\)",
-   " […] "
+   "Ali ako se nevjernik želi rastati, može se, jer u tom slučaju brat ili sestra (kršćanski muž ili žena) nije vezan, jer nas u miru Bog pozvao« (I Kor. 7, 10—15.)"
   ],
   [
    "Koncil tridentski kaže: .{124}e izopćen« \\(sj\\. 24\\. can\\.",
-   " […] "
+   "Koncil tridentski kaže: »Reče li tko, da ženidba valjano sklopljena, ali ne izvršena, ne bude po svečanom zavjetu redovničkom razriješena, neka bude izopćen« (sj. 24. can."
   ],
   [
    "Ali da ta obostrana priv.{88}gibli za neuzdržaljivot\\.",
-   " […] "
+   "Ali da ta obostrana privola vrijedi, moraju se oba obvezati na potpunu uzdržaljivost, i ne smije biti bližnje pogibli za neuzdržaljivost."
   ],
   [
    "Pak ako njezina kr\\- Jepo.{166}aboravi da je kršćanica\\.",
-   " […] "
+   "Pak ako njezina krjepost, krotkost, čednost i riječ ljubavi ne može promijeniti odnošaje, te je ona sa sedmerostrukim mačem na duši sama, niti oca ni majke, koji bi pomoći mogli: neka ne zaboravi da je kršćanica."
   ],
   [
    "Nastojte, da srca vaša b.{161}nidbenim drugovima u net",
-   " […] "
+   "Nastojte, da srca vaša budu uvijek sve čistija, život sve svetiji, broj dobrih djela sve veći, gorljivost u dobru sve življa, da poslije prolaznoga ovoga života budete pridruženi sv. ženidbenim drugovima u nebu. Amen."
   ],
   [
    "Posve mu se dajući govor.{55}e moj, aja sam njegova«\\.",
-   " […] "
+   "Posve mu se dajući govori sa zaručnicom u pjesmi nad pjesmama: »Moj ljubeznik je moj, a ja sam njegova«."
   ],
   [
    "Ali još više, i sve ća ž.{185}oljstvo i mnoga nevolja\\.",
-   " […] "
+   "Ali još više, i sreća ženidbe traži, da se supruzi megjusobno ljube. Samo tako iskrena ljubav spaja srca, ona je zadovoljstvo i sreća, a gdje su srca mržnjom i neslogom razdijeljena, tu vlada zlovolja, nezadovoljstvo i mnoga nevolja."
   ],
   [
    "Da uzgoj djece u takim o.{398}vom ili ubijstvom druga\\.",
-   " […] "
+   "Da uzgoj djece u takim okolnostima ne može uspijevati, ne treba ni spominjati, kako bi bilo, kad djeca nikaki ili samo polovični uzgoj imadu, a svaki dan zločesti primjer roditelja glegju? Često dogje s takim ženidbenim drugovima do skrajnjega: tuže se pred duhovnim i svjetovnim sudom i nemiruje dok ne budu rastavljeni, ili kako je sada običaj u naše nekršćansko vrijeme, učine kraj nesnosnom ženidbenom životu samoubijstvom ili ubijstvom druga."
   ],
   [
    "Kako je ljubezan bio s n.{83}opazio pravu skrušenost\\.",
-   " […] "
+   "Kako je ljubezan bio s najvećim grješnicima i kako pripravno im udijelio milost, čim je u njihovim srcima opazio pravu skrušenost."
   ],
   [
    "bdijte na svoje vči i na.{29} zla pohota u vaše srce,",
-   " […] "
+   "bdijte na svoje oči i na srce i ne dajte da ugje koja zla pohota u vaše srce,"
   ],
   [
    "U prijašnje vrijeme, još.{153}stom su kazali za njima\\.",
-   " […] "
+   "U prijašnje vrijeme, još pred pedeset godina bijahu ženidbeni odnošaji uregjeni, pak je li muž i žena što pogrješio proti ženidbenoj vjernosti bijaše općoj sramoti izvrgnuto, prstom su kazali za njima,"
   ],
   [
    "Spomen na to bi vas stra.{39}ašnijom žiživota vašega\\?",
-   " […] "
+   "Spomen na to bi vas strahom napunio; i zadnju uru učinio najstrašnijom života vašega?"
   ],
   [
    "d\\& će se iskreno ljubiti.{56}avagjaju razne izgovore\\.",
-   " […] "
+   "da će se iskreno ljubiti i megjusobno dijeliti radost i žalost. Mnogi supruzi navagjaju razne izgovore."
   ],
   [
    "Živite u \\&udorednoj čist.{64}i i smrtnu uru oteščati\\.",
@@ -5462,655 +5462,655 @@
   ],
   [
    "Na to opo mudri Sirah ve.{183}savjeta vaših roditelja\\.",
-   " […] "
+   "Na to opominje mudri Sirah veleći: »Prije svakoga čina slušaj pravu riječ, prije svakoga djela sigurni savjet« (Eccl. 37, 20). […] kršćanski sinovi i kćeri, nikad si ne smijete druga izabrati, da prije nijeste čuli savjeta vaših roditelja."
   ],
   [
    "F4 se htjeli kod izbora .{167}i onda; se tek odlučiti\\.",
-   " […] "
+   "se htjeli kod izbora staleža posve osloboditi njihove vlasti. Nijeste baš dužni onu osobu uzeti, koju roditelji žele, ali ipak možete saslušati njihove razloge i iste dobro razmisliti i onda se tek odlučiti."
   ],
   [
    "Ne budite dakle mladi lj.{233}u ne ćete moći opozvati\\.",
-   " […] "
+   "Ne budite dakle mladi ljudi lakoumni, svojeglavi kod izbora ženidbenoga druga, ne zanašajte se puno na svoju uvigjavnost i razbor; tražite savjet kod roditelja i drugih pobožnih i razboritihkršćana, da ne učinite koraka, kojega više na nesreću svoju ne ćete moći opozvati."
   ],
   [
    "Kod aas katolika je ženi.{92}iše razloga razriješiti\\.",
-   " […] "
+   "Kod nas katolika je ženidba nerazriješiva, a kod krivovjeraca, n. pr. protestanata a i kod pravoslavnih može se iz više razloga razriješiti,"
   ],
   [
    "Svojtni su muž s rogjacima žene, a žena s rogjacima muža\\.",
-   " […] "
+   "Svojtni su muž s rogjacima žene, a žena s rogjacima muža."
   ],
   [
    "U tom se slučaju pe može.{67}voj valjanoj pristupiti\\.",
-   " […] "
+   "U tom se slučaju ne može dispenzirati, nego mora nevaljano sklopljenu ženidbu ostaviti i prvoj valjanoj pristupiti."
   ],
   [
    "Ustraju li u takoj ženid.{65}susret vječnoj propasti\\.",
-   " […] "
+   "Ustraju li u takoj ženidbi, to su svi ženidbeni čini teški grijesi, a taki drugovi idu u susret vječnoj propasti."
   ],
   [
    "Obavite svaki dan, dok s.{190}jeli milost i blagoslov\\.",
-   " […] "
+   "Obavite svaki dan, dok ste u zarukama, stanovitu molitvu, da vam Bog po zaslugama svoga Sina Isusa Krista i po zagovoru presv. zaručnika Marije i Josipa za vašu ženidbu udijeli milost i blagoslov."
   ],
   [
    "Taka zaklinjanja ili exo.{225}ine\\) prema sakramentima\\?",
-   " […] "
+   "Taka zaklinjanja ili exorcismi dolaze n. pr. kod sv. krsta i svakoga blagoslova vode. Pošto sam vam u kratko protumačio, što su sakramentalije (blagoslovine), odgovorit ću sada na četiri pitanja: 1. Kako se imadu sakramentalije (blagoslovine) prema sakramentima?"
   ],
   [
    "Jivo dijeljenje milosti,.{398}oem M novoga djelovanja\\.",
-   " […] "
+   "Najveća pak razlika medju sakramentima i sakramentalima jest obzirom na nevidljivo dijeljenje milosti. Kod sakramenta je Isus Krist nevidljivu milost na vidljivi znak svezao, čim se dakle vidljivi znak sakramenta upotrijebi, dijeli se i nevidljiva milost, ako inače primaoc ne stavlja nikake zapreke. Nije tako sa sakramentalima, jer oni nemaju svoje milosno djelovanje od vidljivoga znaka, nego od molitve i blagoslova crkve. Sakramenti i sakramentali razlikuju se takodjer obzirom na sigurnost njihovoga djelovanja."
   ],
   [
    "Sakramentali slišati, Bl.{118}ih odne bi do snita zla\\.",
-   " […] "
+   "Sakramentali ne, jer njihovo djelovanje ovisi o zagovoru crkve i o Bogu hoće li molitvu crkve uslišati. Blagoslovine i za to ne mogu tako sigurno djelovati kao sakramenti, jer pravilno imadu svrhu ljudima podijeliti vremenita dobra, ili od njih odvratiti vremenita zla."
   ],
   [
    "n\\. p\\. dar iš o, p da od .{24}\\. p\\. bolest kojima žude,",
-   " […] "
+   "n. p. zdravlje dobimo, ili da od nas koje vremenito zlo n. p. bolest odvraćena bude,"
   ],
   [
    "Sveti sakramenti nam nai.{73} ako ju već posjedujemo\\.",
-   " […] "
+   "Sveti sakramenti nam naime uz posebne milosti dijele još i milost posvećujuću, ili ju povećavaju, ako ju već posjedujemo."
   ],
   [
    "Dok su naši prar roditel.{87}jazni i rado ih slušali\\.",
-   " […] "
+   "Dok su naši praroditelji živjeli u nevinosti, sva narav im je bila podložna, svi stvorovi bili su s njima prijazni i rado ih slušali."
   ],
   [
    "Zar se u tom djelovanju .{93} as njezinim gospodarem\\?",
-   " […] "
+   "Zar se u tom djelovanju crkve očito ne pokazuje prijašnje gospodstvo čovjeka nad naravi, a po tom i njezino izmirenje s njezinim gospodarem?"
   ],
   [
    "kad to i ji i činjeni svjesti,",
-   " […] "
+   "kad to"
   ],
   [
    "d svi stvorovi uzdišu i .{77}ojoj ovdje a tot govori,",
-   " […] "
+   "da svi stvorovi uzdišu i u bolima rogjena još uvijek leže« (Rimlj. 8, 21). Ta potpuna preobrazba naravi, o kojoj ovdje apostol govori,"
   ],
   [
    "posvećenim iii veće ako .{41}i poju naravi ili u tom,",
-   " […] "
+   "posvećenim. Tako je glavna svrha sakramentala u očišćenju i posvećenju naravi ili u tom,"
   ],
   [
    "Zar nije bio gjavao, koj.{65}je slunoći života lišio\\?",
-   " […] "
+   "Zar nije bio gjavao, koji je sedam muževa Sare u prvoj zaručnoj noći života lišio?"
   ],
   [
    "Sakramenta su dakle najj.{359}tvrdio da nema vraćanja\\.",
-   " […] "
+   "Sakramentali su dakle najjače sredstvo protiv napadaja gjavla, oni čine da nam on ne može škoditi i oslobagjaju nas od onih zala, kojima je on početnik.\n2. Sakramentali imadu takogjer moć gjavolske vještine, vraćanja uništiti. Kao što bi bludnja bila, svako zlo, proti kojemu si možemo odmah sredstvo naći, držati za vraćanje, isto tako bilo bi proti nauci sv. Pisma i nauci crkve kad bi tko tvrdio da nema vraćanja."
   ],
   [
    "š smo o tom kazali u prvoj zapovijedi Božjoj,",
-   " […] "
+   "što smo o tom kazali u prvoj zapovijedi Božjoj,"
   ],
   [
    "Efrem o tom piše: Za što.{76} on nije liječni tijela\\?",
-   " […] "
+   "Već sv. Efrem o tom piše: Za što ti tražiš, jesi li bolestan, pomoć samo u liječnika, a ne u Krista, kao da i on nije liječnik tvoga tijela?"
   ],
   [
    "nevremenu suši vlagi, ne.{80}\\. pi i nepokretna dobra,",
-   " […] "
+   "nevremenu, suši, vlagi, neplodnosti kao i u opće proti raznim nesrećama, koje snalaze ljude i životinje pokretna i nepokretna dobra."
   ],
   [
    "Osobito su krjepko sreds.{444}e od svega srca prezire\\.",
-   " […] "
+   "Osobito su krjepko sredstvo proti svim napastima, slabe njihovu navalu i oduzimaju im jakost, dolazile od zla neprijatelja ili od vlastite zle sklonosti. Ali tu mogu sakramentali samo onda djelovati, ako čovjek nije sam take napasti i strasti dozvao i svojevoljno ili ih ne podržava. Sakramentali pokazuju svoju moć osobito u napastima, koje čovjeka bez njegove krivnje snagju i koje ga na psovanje, klevetanje, nevjeru, nečistoću i druge opačine potiču, koje od svega srca prezire."
   ],
   [
    "i oni će ozdrav\\+ ljati \\(Marko 16,",
-   " […] "
+   "i oni će ozdravljati (Marko 16,"
   ],
   [
    "Martin e znakom svetoga .{113}astepao u tisuću komada\\.",
-   " […] "
+   "Martin je znakom svetoga križa pogasio strašni požar; sveti Benedikt je blagoslovio pehar u kojem je bilo otrovano vino, i taj čas se on rastepao u tisuću komada."
   ],
   [
    "srce naše \\& nebu dići i napuniti nas zahvalnosti prema Bogu,",
-   " […] "
+   "srce naše k nebu dići i napuniti nas zahvalnosti prema Bogu,"
   ],
   [
    "Kad koji sakramental upo.{211}čni svoj cilj postignem\\.",
-   " […] "
+   "Kad koji sakramental upotrebljavamo to nas ima uvijek misao i odluka oduševljavati: Gospodine ako oduzmeš ovo zlo od mene, ili mi to dobro udijeliš, bit ću ti cijeli život zahvalan, i nastojat ću pobožno živjeti, da ti se dopadnem i vječni svoj cilj postignem."
   ],
   [
    "12\\)\\. ar nije upadno,",
-   " […] "
+   "12). Zar nije upadno,"
   ],
   [
    "au istinu proteže se na gjavla samoga,",
-   " […] "
+   "a u istinu proteže se na gjavla samoga,"
   ],
   [
    "Danas vrlo rijetko gjava.{162} su crkvena zaklinjanja\\.",
-   " […] "
+   "Danas vrlo rijetko gjavao koga opsjedne, ali gjavao ne mora stvorova formalno zaposjesti, i iz vana može on na njih djelovati i škoditi im. Proti takovoj vrsti napadanja i oštećivanja ta su crkvena zaklinjanja."
   ],
   [
    "Kod prvoga zaklinjanja d.{228}a sv\\. i njegove milosti\\.",
-   " […] "
+   "Kod prvoga zaklinjanja dahne svećenik tri puta kršteniku u lice veleći: »Odlazi od njega nečisti duše, i daj mjesto Duhu sv., Utješitelju!« To udahnjivanje ima dvostruko značenje: znači otpuhivanje gjavla i njegovih paklenih požuda, kao i dijeljenje Duha sv. i njegove milosti."
   ],
   [
    "Po križu je Katehetičke propovijedi VIHI\\.",
-   " […] "
+   "Po križu je"
   ],
   [
    "U tom slučaju mogu i smi.{132}ivenu vlast nad gjavlom\\.",
-   " […] "
+   "U tom slučaju mogu i smiju svećenici zaklinjati, kako se to vidi iz izdanih propisa crkve. To su eto najobičnija zaklinjanja, kojima vrši crkva od Krista dobivenu vlast nad gjavlom."
   ],
   [
    "Onda smo bil uplivu gjavla oduzeti,",
-   " […] "
+   "Onda smo bili uplivu gjavla oduzeti,"
   ],
   [
    "Koji Bo a od sebe i svog.{57}mljac, ol razuma nemaju,",
-   " […] "
+   "»Koji Boga od sebe i svoga srca izključuju i svoju putenost toliko njeguju kao konj i mulac, koji razuma nemaju,"
   ],
   [
    "Čuvajte se či da svojom .{197}ta, koja se vrši na oso\\.",
-   " […] "
+   "Čuvajte se dakle svake nečistoće, da svojom krivnjom ne upadnete u gjavolsko silništvo i ne izgubite visoku posvetu, koje je dionica postala duša i tijelo kod svetoga krsta.\nII. Drugi sakramental je posveta, koja se vrši na osobama i stvarima."
   ],
   [
    "Mješaju se u našu radost.{2176} istu se upotrebljavaju\\.",
-   " […] "
+   "Mješaju se u našu radost i našu žalost, oni slavlje slave s našom slavom Boga i uzdišu s našom skrušenom prošnjom. Oni donose mir i utjehu u srce, koje je Bogu odano i potresu zločinca u dubinu duše. Njihov glas prodire kao neki poziv iz višega svijeta svaki dan u život ljudi, da njihova srca gore podigne te ih oprezne učini na pravo odregjenje njihovoga života. Svi važni momenti osobito u religijoznom života čovjeka popraćeni su zvukom zvonova. Zovu nas u hram Svevišnjega i naviještaju onaj čas, u koji Sin Božji u presvetoj žrtvi na oltar silazi, javljaju prima li koji bolesnik sv. poputbinu i očituju zadnje udarce njegova umirućega srca, prije ne umuknu nego li kršćanin svoje zemaljsko putovanje zaključi, i tijelo njegovo nagje mir u grobu. Radi te uske sveze sa religijoznim životom čovjeka, sa cijelom službom Božjom, budu zvonovi posvećivani, što narod naziva takogjer »krštenje zvonova«. To ipak nije naziv crkve, jer posveta zvonova nije u nikakvoj svezi sa sakramentom krsta. Posveta zvonova obavlja se ovako: Zvono bude po biskupu iz nutra i zvana oprano sv. vodom, da, kako kaže s tim spojena molitva, svuda, kamo glas njegov dopre, neprijateljske moći, bljeska i zla vremena nestane, u vjernicima pobožnost poraste, te oni vesela srca u krilo crkve pohrle, da Boga u sv. pjesmama slave. Onda biskup pomaže zvono, čineći uljem bolesničkim sedam križeva izvana, a sa sv. krizmom četiri iz nutra. Molitva s tim mazanjem spojena tumači tu ceremoniju naime da se zvonu podijeli nebeska moć blagoslova, da od vjernika suzdrži svaki neprijateljski napadaj i potakne ih na radosni primitak Božanskih istina. Sedmero mazanje sjeća na sedam darova Duha sv., koji spomenuto djelovanje u srcima vjernika proizvodi. Na koncu stavi biskup posudu, u kojoj je timijana, tamjana i mirte pod zvono, u znak da kao što glas zvona mora srca ljudi k nebu podizati i ganuti ih, tako po sv. životu moraju biti ugodan miris Krista. Spomenuto pranje dalo je povod, da se ta posveta nazvala krštenje zvona; za to je običaj postao, da se zvonu dade ime kojega sveca i kum odredi, koji je morao crkvi nešto darovati. Predbacuje se nama da dajemo našim zvonovima neku čarobnu moć proti strijeli i nevremenu, ali je to predbacivanje neistinito. Svakako pak vjerujemo, da glas posvećenih zvonova djeluje proti oluji, ali to djelovanje ne tražimo u zvonovima, nego očekujemo od moći molitve, što ju crkva spaja sa posvetom zvonova.\n4. Još imamo posvete predmeta, koji su u uskoj svezi sa službom Božjom i za istu se upotrebljavaju."
   ],
   [
    "koji svoje gri i skrušen.{96}m skručenoš tim im dade,",
-   " […] "
+   "koji svoje grijehe skrušeno priznaju, da onima, koji se njim posipati dadu, isposluje milost i spasenje, da sve napuni duhom skrušenosti i silu im dade,"
   ],
   [
    "Vn a se i blagoslovljeni.{1598}ada se krizma posvećuje\\.",
-   " […] "
+   "Onda se tim blagoslovljenim pepelom vjernici pepele po glavi uz riječi što ih je Bog Adamu kazao poslije pada: »Spomeni se čovječe, da si prah i da ćeš se u prah pretvoriti«. Tim bude svakomu na čelu označena osuda smrti s opomenom, da ozbiljno pokoru čini, da ne upadne u vječnu smrt. Djelovanje toga pepelenja sastoji osobito u tomu, da pomogne do prave poniznosti, probugjenja srdačnoga, nadnaravskoga pokajanja i za sprovagjanje pravoga pokorničkoga života.\nZatim je blagoslov palma na Cvjetnicu. Toga dana je naš Bož. Spasitelj svečano ušao u Jeruzalem, gdje ga narod primio sa palmovim grančicama. Na spomen te zgode odredila je crkva, da se palme ili druge grančice blagoslivlju i u procesiji nose. I taj blagoslov se obavlja uz više molitava i kagjenjem grančica i škropljenjem vodom. U posvetnim molitvama izražena su djelovanja, koja su spojena s tim palmovim grančicama. Crkva naime moli, da oni, koji grančice u rukama nose, Kristu u susret pogju sa dobrim djelima, a po njem uvedeni budu u vječnu blaženost, do pobjede nad kraljevstvom smrti i budu dionici slavnoga Uskrsnuća Isusovoga, da napokon stanovnici mjesta, kamo budu palmove grančice donesene, prime Bož. obranu i blagoslov za dušu i tijelo. Kod blagoslova grančica treba da molimo Boga, da on u našu dušu ulije svoju nebesku milost i da kao što se grančice palme zelene i cvatu i mi budemo zeleni dobrim odlukama i donesemo plodove pravde, te jednoć s Kristom u nebeski Jeruzalem ući uzmognemo.\nNa veliki četvrtak obavlja se posveta sv. ulja, t. j. ulja za krštenje, za bolesnike i krizma. Biskup okružen sa 12 svećenika, 7 djakona i 5 subgjakona stupi poslije pretvorbe k ulju, koje je odregjeno za mazanje bolesnika i nad njim govori najprije zaklinjanje i onda ga blagoslovi moleći Boga, da svojim sv. blagoslovom ovo ulje za sve, koji će njim pomazani biti, bude na obranu duše i tijela, za odstranjenje svih boli i svake tjelesne i duševne bolesti. Onda se nastavi sv. misa do pričesti, tada se krizma posvećuje."
   ],
   [
    "koji njim pomazani budu izmirba i obrana spasenja u vijeke\\.",
-   " […] "
+   "koji njim pomazani budu izmirba i obrana spasenja u vijeke."
   ],
   [
    "^Na veliku subotu posveću.{1351}e od sv naroda opkoljen\\.$",
-   " […] "
+   "Na veliku subotu posvećuje se i nova vatra te uskrsna svijeća. Jer crkva sve posvećuje, što rabi za službu Božju, to čini i sa svijetlom, koje na njezinim oltarima gori. A čini to baš na veliku subotu, jer je vatra, koja se ima iz kamena iskresati, slika uskrsnuloga Spasitelja, koji se sam naziva ugaljnim kamenom, na komu cijelo spasenje počiva. Nad tom vatrom iz kamena iskresanom tri se molitve izmole i blagoslovi pet zrna tamjana, koji se stavi na uskrsnu svijeću, a na koncu budu ta zrna kao i vatra sa vodom poškropljena. Iz nove vatre zapale se sve svijeće u crkvi, pošto su one prijašnje prije ugašene. Posveta uskrsne svijeće jest slavospjev na Krista, Uskrsnuloga, koji se tom svijećom predstavlja. Nebo i zemlja se potiču na slavu nad uskrsnućem Gospodinovim, svijeća, u koju se u znak pet svetih rana Kristovih stavi pet zrna tamjana, upali se uz slavljenje Uskrsnuloga, koji je svijetlo svijeta. Na koncu te posvete svijeća se stavi na stran evangjelja, gdje do blagdana Uzašašća Kristova kod svake svečane službe Božje gori. Na blagdan Uskrsnuća se odstrani, u znak, da je Krist ostavio zemlju i u nebo uzašao. Eto, crkva želi sve, i najneznatnije, što je odregjeno za službu Božju, posvetiti, da On, Presveti, imade svetu okolinu, koja odgovara njegovomu neizmjernomu Veličanstvu. To je ozbiljna opomena za nas, da se mi krjeposnim životom, a osobito, kad u crkvu dolazimo i svetim tajnama prisustvujemo, po poniznosti, počitanju i iskrenoj pobožnosti posvetimo: da Gospodin u svojem sv. stanu bude od sv. naroda opkoljen.\nII. Jednostavni blagoslov takogjer se vrši na osobama i stvarima."
   ],
   [
    "Razlika izmegju posvete .{394}ne blagoslovena uživati\\.",
-   " […] "
+   "Razlika izmegju posvete i blagoslova je u tomu, da posvećene osobe postizavaju neku višu čast i stupaju u užu svezu s Bogom, a blagoslovene osobe i poslije blagoslova ostanu iste, što su prije bile; na dalje, da se posvećeni predmeti smiju upotrebljavati samo za bogoslužnu porabu, a ne za svjetsku, a blagoslovljeni se i poslije blagoslova mogu upotrijebiti za običnu porabu kao n. pr. blagoslovljena hrana, koja se može kao i neblagoslovena uživati."
   ],
   [
    "i za to iB ne treba pona.{49}agoslov počima riječima:",
-   " […] "
+   "i za to ih ne treba ponavljati kod svakoga pojedinoga blagoslova. Svaki blagoslov počima riječima:"
   ],
   [
    "Te nas riječi sjećaju, d.{1031}dje se isto ne poduzima\\.",
-   " […] "
+   "Te nas riječi sjećaju, da mi sve milosti i blagoslove jedino od Boga očekivati smijemo ili potpunim pouzdaniem očekivati moramo, jer Bog, koji je nama za ljubav stvorio nebo i zemlju, sklon je sigurno, dati nam one milosti, koje ga u ime njegovog jedinorogjenoga Sina molimo. Onda slijedi molitva blagoslova, koja je kod raznih blagoslova razna prema raznolikosti milosti, za koje molimo. Obično su te molitve upravljene na Boga Oca, jer je Otac vječni izvor svojega u biti istoga Sina, za to ga smatramo kao izvor svih milosti i svakoga blagoslova i s toga na nj upravljamo svoje molitve. Svršavaju se pak molitve blagoslova riječima: »Po Kristu Gospodinu našem«, jer mi smijemo od Oca samo radi njegovoga Sina milost i blagoslov očekivati. Kod svakoga blagoslova se nad osobom ili stvari načini znak sv. križa, običaj, koji se u crkvi vazda za tako važan držao, da se bez njega blagoslov nevaljanim smatrao. Na koncu bude blagoslovena osoba ili stvar sa sv. vodom poškropljena u znak, da blagoslovom Božjim milost kao blaga rosa na nas teče, a nama je ozbiljna opomena, jer voda ima moć čistiti, da moramo srce od grijeha očistiti, hoćemo li postati dionici milosti. Osim toga ima škropljenje sa blagoslovenom vodom kod svakoga blagoslova svrhu, zamijeniti zaklinjanje, gdje se isto ne poduzima."
   ],
   [
    "Klečeći na u kojem on po.{106} po zagovječnoga života\\.",
-   " […] "
+   "Klečeći na stubama oltara prima blagoslov svećenika, u kojem on postojano Boga moli, da milostivo poglegje na zahvalnost svoje službenice i dade njoj zajedno s njezinim djetetom po zagovoru bl. Djevice doći do vječnoga života."
   ],
   [
    "Sveć oju kod njihova odl.{33}u po mogućnosti poprave,",
-   " […] "
+   "Svećenik dolazi u kuću"
   ],
   [
    "Kad si predstavimo, kako.{265} i vodi mrtvika na grob\\.",
-   " […] "
+   "Kad si predstavimo, kako duša pokojnika pred vječnim Sucem stoji, to ne bi mogli Bož. milosrgje srdačnije moliti za milost, nego li je u tom psalmu sadržano. Moli svećenik, da Bog u svojem neizmjernom milosrgju dušu oslobodi od svih njezinih ljaga, poškropi još jednoć blagoslovljenom vodom i vodi mrtvika na grob."
   ],
   [
    "Još noć moli milosrgje z.{1418}se pobožno upotrebljava\\.",
-   " […] "
+   "Još jednoć moli milosrgje za pokojnoga, načini sa križem nad lijesom znak spasenja i zaželi svim pokojnima vječni pokoj. Na grob se postavi križ uz znak, da tu počivaju kosti kršćanina i da kršćane sjeća na dužnost ljubavi, da za pokoj njegove duše mole pobožne molitve.\nII. Još imam govoriti o blagoslovu neživih predmeta. Najobičniji je: 1. blagoslov vode, svake subote ili nedjelje. Već u starom zavjetu bijaše običaj blagoslivljati vodu. Svaki Israjelita morao se, je li se okaljao, očistiti vodom i svi predmeti za žrtvu morali se tom vodom očistiti. To je značilo, da samo čista srca i čisti predmeti mogu pred Boga doći i njegovoj službi služiti. Radi toga slikovitoga značenja prošla je poraba čišćenja i u kršćanstvo. U prva stoljeća prali su kršćani prije ulaza u crkvu ruke i lice posve, tek poslije mjesto pranja dogje škropljenje. Ta voda se od vajkada napose blagoslivlja. Blagoslov bude ovako: Najprije se voda i sol zaklinje. U slijedećim molitvicama moli svećenik da Bog toj vodi udijeli moć, da svagdje, gdje se njom škropi, protjera zle duhove, bolesnika da liječi, mjesto gdje se čuva od svake nečistoće očuva i sve odstrani što bi zdravlju i miru vjernika škodilo. Onda se blagoslovljena sol u vodu pomiješa, što ima osobito značenje. Kao što sol čuva od gnjiloće, tako se mora kršćanin sačuvati od gnjiloće grijeha, i kao što sol daje tek jelu, tako mora kršćanin sva svoja dobra djela posvetiti dobrom nakanom i Bogu dopadnim učiniti. Poslije toga miješanja slijedi još jedna molitva za milost, da ta voda svaku napast gjavlja izjalovi. Eto tako ima blagoslovljena voda razno djelovanje, ako se pobožno upotrebljava,"
   ],
   [
    "Treba se dakle ne samo u.{172}e lake grijehe uništiti\\.",
-   " […] "
+   "Treba se dakle ne samo u crkvi nego i kod kuće često i to ne samo iz običaja već pobožno i skrušena srca poškropiti blagoslovljenom vodom, a napose uporaba iste po nauku sv. Tome aq. ima djelovanje lake grijehe uništiti."
   ],
   [
    "Osim spomenutih ima još .{208} crkve o sakramentalima\\.",
-   " […] "
+   "Osim spomenutih ima još i drugih blagoslova kao: križeva, medalja, krunica, slika, zastava, za tim stvari, koje služe za posve svjetsku porabu n. p. hrane, medicine, usjeva, kuća, lagja i t. d. Tako sam vam protumačio u kratko nauk crkve o sakramentalima."
   ],
   [
    "A da se pobliže označi, .{799}opaske govorit ću danas:",
-   " […] "
+   "A da se pobliže označi, u čemu sastoje ta čuvstva dodaje se: da Boga hvalimo, da mu zahvaljujemo ili ga za milost molimo. Kod molitve može se u nama troje čuvstvo probuditi, može nas siliti, da Boga radi njegove neizmjerne veličine i slave hvalimo i slavimo, ili mu za primljene milosti i dobročinstva zahvaljujemo ili priznajući svoju nemoć i slaboću za novu milost ga molimo. U prvom slučaju je molitva slavna, u drugom zahvalna, a u trećem prosbena. Tako je n. pr. Očenaš osobito molitva prosbena; molitva poslije jela zahvalna; a Te Deum zahvalna, slavna i prosbena. Te tri vrsti molitve većinom su megjusubno spojene, samo se jedna ili druga vrst u raznim molitvama osobito ističe. Posve je naravski, da mi Boga iznajprije hvalimo i slavimo, onda mu za primljena dobročinstva zahvaljujemo, napokon ga za milosti nove molimo. Poslije ove kratke opaske govorit ću danas:"
   ],
   [
    "Molimo li ili ne, nije n.{37} potiče zapovijed Božja\\.",
-   " […] "
+   "I. Molimo li ili ne, nije našoj volji prepušteno, na molitvu nas potiče zapovijed Božja."
   ],
   [
    "Vidimo stoga, da pogani,.{122}ki povjesničar sta kaže:",
-   " […] "
+   "Vidimo stoga, da pogani, koji nijesu poznavali objave Božje, bijahu osvjedočeni o dužnosti molitve, te su se u istinu svojim božanstvima molili. Grčki povjesničar Plutarh kaže:"
   ],
   [
    "Tko molitvu zanem griješ.{44}, i ne može biti blažen\\.",
-   " […] "
+   "Tko molitvu zanemaruje, griješi isto tako, kao i onaj, koji koju mu drago zapovijed Božju krši, i ne može biti blažen."
   ],
   [
    "zahvalna ili prosbena u biti je svojoj klanjanje aruje,",
-   " […] "
+   "zahvalna ili prosbena u biti je svojoj klanjanje"
   ],
   [
    "Traži li vladar, da ga n.{686}ito u molitvi zabvalnci\\.",
-   " […] "
+   "Traži li vladar, da ga njegovi podložnici za vladara priznaju, traži li otac da ga djeca njegova priznaju za oca, a zar Bog naš Gospodin i Otac da ne traži, da ga priznamo svojim Gospodinom i Ocem? Molitva je dakle očito zapovijed, tko te zapovijed ne vrši, niječe Bogu dužno štovanje i podložnost i bude gjavao u spodobi ljudskoj. U molitvi slavimo Boga; to se dogagja osobito u slavnoj molitvi. Dužnost je pak za svakoga čovjeka, da Boga hvali i slavi, jer sebi u čast i proslavu Bog je cijeli svijet stvorio. Za to sveto Pismo toliko puta potiče sve razumne i nerazumne, žive i nežive stvorove da Boga hvale i slave. Ako dakle koji čovjek nikad ne moli, onda nikad Boga ne hvali ni ne slavi, on tim ne spoznaje svrhu svoga bivstvovanja, radi proti svomu odregjenju i griješi. U molitvi hvalimo Bogu, to osobito u molitvi zahvalnoj."
   ],
   [
    "A zar nije dužnost svako.{662}nikad za ništa ne prosi\\?",
-   " […] "
+   "A zar nije dužnost svakoga čovjeka, da se Bogu zahvaljuje? Zar mi nijesmo sve po njemu? Zar nemamo sve od njega? Tražimo li mi zahvalnost za mala djela ljubavi za komadić kruha, zar da Bog za tako velika dobročinstva, koja nam dijeli, ne traži zahvalnost? Ne, Bog sa svom strogošću traži, da mu budemo zahvalni, a nezahvalnost je zločin u očima njegovima. Za to nas i sveto pismo toliko puta opominje, da Bogu zahvalimo za njegova dobročinstva, a sv. evangjelje izvješćuje, kako je Isus Krist vrlo za zlo uzeo, što je od deset gubavaca, koje je njegova dobrota iscijelila, samo se jedan vratio i zahvalio mu. Tko dakle ne moli, griješi proti dužnosti zahvalnosti, on je najgadniji stvor, koji ne zaslužuje, da živi na zemlji Božjoj. U molitvi Boga molimo, to je osobito u prosbenoj molitvi. Što ćemo suditi o čovjeku, koji nikad ne moli i Boga nikad za ništa ne prosi?"
   ],
   [
    "Da mi moramo moliti u ne.{48}litva izrično propisana\\.",
-   " […] "
+   "Da mi moramo moliti u nedjelje i blagdane jasno je, jer je na te dane molitva izrično propisana."
   ],
   [
    "Tim že reći: Ja doduše l.{926}povijeda, oja Je asenja\\?",
-   " […] "
+   "Tim želi reći: Ja doduše ljubim dobro i želim ga izvršiti, ali ta zla pohota u neprestanoj je borbi s mojom voljom i želi me na zlo potaći. S tim neprijateljem stoji u savezu drugi, gjavao, koji poput lava ričućega obilazi i traži koga da proždre (I. Pet. 5, 8). Mi osim toga živimo u svijetu, gdje ima toliko zlih primjera i sablazni, da moramo o sreći govoriti, ako u krjeposti ne oslabimo i ne zalutamo. Koje nam je sredstvo dano, koje će nas proti svim pogibeljima štititi, podizati i jačati, da dobar boj bijemo i pobjedu izvojštimo? Molitva je, puna vjere, ponizna i postojana molitva. Isus izrično kaže: »Molite i bdijte, da ne padnete u napast« (Mat. 24, 41). Po molitvi postizavamo milost Božju, koja nas prosvijetljuje i snagom oboružava, da lukave napadaje neprijatelja naših duša upoznamo, te im se ozbiljno protivimo. »Dok god moliš, veli sv. Augustin, »možeš siguran biti, da Božje milosrgje ne će uskratiti pomoći.« »Rik lava«, veli sv. Krisostom, »ne straši toliko divljih životinja, koliko molitva pravednika neprijatelje.« Pobožni egipatski pustinjaci savjetovali se, kako sv. Alfonžo pripovijeda, koja je vježba svakomu"
   ],
   [
    "^komu kršćaninu najnužnij.{59}va i postojana moliti a\\.$",
-   " […] "
+   "kršćaninu najnužnija za postignuće vječnoga spasenja? I svi se složiše u tom, da je to gorljiva i postojana molitva."
   ],
   [
    "^I svi se složi svaki od .{277}, ako pa ćemo propasti\\.«$",
-   " […] "
+   "I zaključiše, da svaki od njih mora često s Davidom moliti: »O Bože pazi na moju pomoć, Gospodine pohiti mi pomoći« (ps. 39, 18). »Ti pobožni muževi«, veli svetac, »imadu potpuno pravo, jer ako mi neprestano k Bogu uzdišemo, sigurno ćemo postići vječnu blaženost, ako pak prestanemo moliti, sigurno ćemo propasti.«"
   ],
   [
    "jesu li prije zanemariva.{15}ečernju i druge mol tve,",
-   " […] "
+   "jesu li prije zanemarivali jutarnju i večernju i druge molitve,"
   ],
   [
    "da su svaki prosti čas u.{66} često sabrali j molili;",
-   " […] "
+   "da su svaki prosti čas u molitvi sproveli te se usred istih poslova i rastresenosti svijeta često sabrali i molili;"
   ],
   [
    "si ila ih,",
-   " […] "
+   "silila ih,"
   ],
   [
    "Ako koji čovjek nera o m.{112}reće s ogom moći općiti\\.",
-   " […] "
+   "Ako koji čovjek nerado moli, ili mu je molitva dosadna, gadna, to je očiti znak, da on ima smisla samo za zemaljsko i da ne zna cijeniti sreće s Bogom moći općiti."
   ],
   [
    "^Čovjek gotovo uvijek ona.{1046}, preobrati i preobrazi\\.$",
-   " […] "
+   "Čovjek gotovo uvijek onako osjeća i moli kao i oni, s kojima često opći. Opći li uvijek sa opakima, to će skoro izgubiti svoja dobra načela, postati lakouman i baciti se u naručaj opačine. Običava li pak općiti sa dobrima, on će se po njihovom primjeru ravnati i poći putem krjeposti. Kako bi moglo drugačije biti, nego da kršćani, koji često s Bogom po molitvi opće, prema njemu budu, ljube što on ljubi, čine, što se Njemu dopada? Sv. Krisostom kaže: ako oni, koji s mudrim ljudima dolaze često u doticaj u kratko vrijeme od mudrosti njihove posve novi ljudi postanu, što će se tek s onima dogoditi, koji po molitvi često opće sa vječnom i najvišom Mudrosti? Kako mudri, krjeposni, pobožni će po molitvi postati? Časni Ljudevit od Granade kaže: »Kao što vosak na suncu poblijedi i svaki dan sve čišći i bijeliji bude, tako i duša, koja se pred sunce pravde postavlja«. Sv. pismo pripovijeda o Mojsiji, da su mu iz njegove glave odsijevale zrake, a lice mu se sjalo, kad je sišao iz brda Sinaj, gdje je četrdeset dana kod Boga boravio, i k narodu se povratio. Tako se i duša kršćana, koji se u sv. pobožnosti s Bogom združuje, preobrati i preobrazi."
   ],
   [
    "O ov\\. zaspoložei i ako j.{1256}ednakom vjernosti služe\\?",
-   " […] "
+   "Molitva nas uvijek, ako ju vršimo u duhu pobožnosti, stavlja u sv. raspoloženje, prosvjetljuje nas, da mi veličinu i ljupkost Boga, ljepotu krjeposti i važnost našega spasenja te grdobu i propast grijeha i ništetnost svega zemaljskoga upoznamo; napunja nas odvratnošću pred zlim, a ljubavlju za krjepost, uništava u nama neuredne pohote i strasti i budi težnju za vječnim dobrima, bodri nas napokon, da velike stvari za Boga činimo te mu se posve za žrtvu doprinesemo. Ta djelovanja proizvagjala je molitva u svim svecima. Ili odakle to, da su oni dobra i naslade zemaljske, za kojima djeca ljudska toliko teže, jedva pogledali, te ih se često posve odrekli, da su siromaštvo, prezir, progon i nevolje svake vrsti ne samo ustrpljivo već i veselo trpjeli, da su usred svijeta svoju nevinost sačuvali, te više kao angjeli nego li kao ljudi živjeli, da su oni, dok su tako velike stvari megju ljudima djelovali te njihovo vremenito i vječno dobro na svaki način širili, svoje vječno spasenje neprestano pred očima sačuvali i nijesu imali veće težnje nego umrijeti i s Kristom biti? O odakle inače nego od života molitve, koji su njegovali čudesnom gorljivosti? Pak koji su to kršćani, koji svoje ime u istinu zaslužuju, oni kršćani, koji se od iskvarenosti svijeta neokaljani čuvaju, te Bogu u dobrim kao i zlim danima jednakom vjernosti služe?"
   ],
   [
    "Oogle Raku kratku zolira.{43}e koji imadu itvu obave,",
-   " […] "
+   "Pogledajte opet one, koji o molitvi ne će ništa čuti ili koji najviše kaku kratku molitvu obave,"
   ],
   [
    "Mladić se sada oporavi o.{81}o i uvijek je pobijedio\\.",
-   " […] "
+   "Mladić se sada oporavi od svoje zaslijepljenosti, počne moliti i kadgod se napast pojavila, moljaše zažgano i uvijek je pobijedio."
   ],
   [
    "Eto sile ilolitve, makar.{54}teljima našega spasenja\\.",
-   " […] "
+   "Eto sile molitve, makar smo još tako slabi daje nam jakost proti svim neprijateljima našega spasenja. »"
   ],
   [
    "\\*\\$Kao što je korijen nuždan,",
-   " […] "
+   "»Kao što je korijen nuždan,"
   ],
   [
    "On čedno odgovori: Ia u .{48}olim, kad se slab ćutim\\.",
-   " […] "
+   "On čedno odgovori: Ja u svojem stanu imam malu kapelu, ja onamo odem i molim, kad se slab ćutim."
   ],
   [
    "I Otac nebeski poslao mu.{299}tva nas tješi u žalosti\\.",
-   " […] "
+   "I Otac nebeski poslao mu angjela, koji ga ojačao u strahu njegovom, da je pun mira i odvažnosti svoj put muke počeo i isti na Golgoti svršio. Eto tako će Bog i k nama poslati angjela, budemo li u svojoj slaboći i nemoći gorljivo molili, on će nas bodriti i jačati, da novim veseljem radimo oko spasenja našega i sretno ga postignemo. 5. Molitva nas tješi u žalosti."
   ],
   [
    "Pravo ima mudri Sirah ka.{465}rećeni nei gena tražimo\\?",
-   " […] "
+   "Pravo ima mudri Sirah kad kaže: Mnogo je nevolja svim ljudima prirogjeno. Teški jaram leži na djeci Adamovoj od dana kad izagju iz utrobe materinje, do dana, u koji budu u zemlju, koja je nas svih majka, pokopani« (Ekkli 40, 1—2). Eto u molitvi imademo opet nepresušivo vrelo utjehe u svim neprilikama i nevoljama života. Sam Bog govori po proroku: »Pozovi me u dan nevolje i spasit ću te i ti ćeš me slaviti« (ps. 49, 15). A Krist poziva najljubeznijim riječima sve nevoljne k sebi i obećaje mi utjehu i pomoć veleći: Dogjite k meni svi, koji ste umorni i opterećeni i ja ću vas okrjepiti« (Mat. 11, 28)."
   ],
   [
    "u, A što je naravskije n.{331}vim prili pat bi iješen\\.",
-   " […] "
+   "A što je naravskije nego da u molitvi utjehu tražimo? Je li nam već lakše, kad nagjemo prijatelja, koji s nama sućut ima, kad mu svoje potrebe otkrijemo, koliko više utjeha moramo u molitvi crpsti, u kojoj nam je dopušteno s Bogom samim pouzdano govoriti i sve mu otkriti što u srcu imademo? To su znali sveci, za to su u teškoćama ovoga života svoju glavnu utjehu tražili u molitvi. Tako David sam o sebi kaže: »U nevolji povikah ka Gospodinu i Gospodin me čuo« (ps. 117, 5). I sv. Pavao u svim prilikama obratio se k molitvi i svaki put bi utješen."
   ],
   [
    "Sam Isus Krist označuje .{109}bit će te« \\(Mat 21, 22\\)\\.",
-   " […] "
+   "Sam Isus Krist označuje molitvu takovom, kad kaže: »Molite i bit će vam dano« (Mat. 7, 7). I opet: »Štogod u molitvi u vjeri molite, dobit ćete« (Mat 21, 22)."
   ],
   [
    "»Moć molitve«, veli sv\\. .{723}dimo kod Davida i Petra\\.",
-   " […] "
+   "»Moć molitve«, veli sv. Bonaventura, »neizmjerna je, sve korisno nam može pribaviti i sve štetno od nas odvratiti«. Bezbrojni primjeri sv. pisma i povjesti svih vremena potvrgjuju to i uče nas, da nam molitva još i onda pomoć pruža, kad po ljudsku sudeći spasenje nije moguće. Molitva je napose po kojoj mi postizavamo milost ustrajati do smrti u dobru. Svi ljudi i najpravedniji trebaju posebne milosti, da postignu konačnu ustrajnost, milost, koju sv. Augustin naziva darom nebeskim, dar koji je kruna i usavršenje svih milosti i o kojemu ovisi vječna blaženost. Tu najveću i najpoželjniju od svih milost u strogom smislu riječi ne može nitko zaslužiti ona je dar milosrdne ljubavi Božje. Pravednik može zaslužiti, da mu se milosti posvećujuća umnoži, ali ne može zaslužiti, da on ovo stanje milost postigne, kojim bi u milosti posvećujućoj do konca ustrajao i u istoj umro. Tko bi u životu čistiji bio od Josipa, ustrpljiviji od Joba, svetiji od Davida, to bi Bog ipak dopustiti mogao, da ga napast koja snagje i on padne, kako vidimo kod Davida i Petra."
   ],
   [
    "^Da postignemo plodove mo.{52}; 4 odano u volju Božju;$",
-   " […] "
+   "Da postignemo plodove molitve, moramo moliti: 1. Pobožno; 2. ponizno; 3. pouzdano; 4 odano u volju Božju;"
   ],
   [
    "^Prva vlastitost dobre mo.{108}pobožnu molitvu obaviti\\.$",
-   " […] "
+   "I. Prva vlastitost dobre molitve jest pobožnost. Prije moram protumačiti, što to znači pobožno moliti i što treba činiti, da uzmognemo pobožnu molitvu obaviti."
   ],
   [
    "1\\. Kod molitve moraju bi.{32}stce osobito zabavljeno\\.",
-   " […] "
+   "1. Kod molitve moraju biti ne samo usta, već takogjer i srce osobito zabavljeno."
   ],
   [
    "Ali nije nužno, da mi na.{63}a smisao cijelih izreka\\.",
-   " […] "
+   "Ali nije nužno, da mi na smisao svake pojedine riječe pazimo, nego dosta je da pazimo na smisao cijelih izreka."
   ],
   [
    "da kod nje ćutite neku hladnoću i neutjebu,",
-   " […] "
+   "da kod nje ćutite neku hladnoću i neutjehu,"
   ],
   [
    "Kad je on hotio svoga si.{153} ćemo sek vama vratiti\\.«",
-   " […] "
+   "Kad je on hotio svoga sina Izaka na brdu Moriji žrtvovati, ostavio je svoga magarca, sluge i sve, što nije bilo nužno za žrtvu, pod brdom, veleći: »Pošto ćemo se pokloniti, onda ćemo se k vama vratiti.«"
   ],
   [
    "Na žalost ima kršćana ve.{19}kod molitve ng ponizuju\\.",
-   " […] "
+   "Na žalost ima kršćana veliki broj, koji se kod molitve ne ponizuju."
   ],
   [
    "Pazite! da VA oholost i taština ne otme svaki plod molitve\\.",
-   " […] "
+   "Pazite! da vam oholost i taština ne otme svaki plod molitve."
   ],
   [
    "Zar ti ozbiljno žele ono.{197}i ruke za ono, što žele\\.",
-   " […] "
+   "Zar ti ozbiljno žele ono, što traže? Sigurno ne, jer od svoje strane ne čine, što je nužno za postignuće kruha svakdanjega. Slično mole tisuće i tisuće kršćana: Gospodine, Gospodine, sad traže ovo, sad ono, a niti ne maknu ruke za ono, što žele. Taka neiskrena molitva"
   ],
   [
    "A da Bog ne bude uvrijeg.{109}ustraju u neskrušenosti\\.",
-   " […] "
+   "A da Bog ne bude uvrijegjen, kad vidi, da mi ono, što ga molimo, niti ne želimo. Mnogi i radi toga pravo ne mole, jer uvijek ustraju u neskrušenosti."
   ],
   [
    "Mole Boga za ovu ili onu.{118}ne znadu, štu su molili\\.",
-   " […] "
+   "Mole Boga za ovu ili onu milost, ali su u svojoj molitvi posve rastreseni, ništa ne misle na ono, što Bogu govore, a kad su na koncu molitve, ne znadu, što su molili."
   ],
   [
    "Isus Krist osigurao nam .{61}imamo vjeru i pouzdanje\\.",
-   " […] "
+   "Isus Krist osigurao nam uslišanje naše molitve, ali uz uvjet, da imamo vjeru i pouzdanje. »"
   ],
   [
    "Tko dakle kod molitve ni.{31}ima, ne će biti uslišan\\.",
-   " […] "
+   "Tko dakle kod molitve nikakovo ili samo slabo pouzdanje ima, ne će biti uslišan."
   ],
   [
    "Bili mi još tako raz ori.{194} i našoj putenosti aska\\.",
-   " […] "
+   "Bili mi još tako razboriti i pametni, ipak ne znamo, što je za nas u istinu dobro i spasonosno. Mi svi smo kratkovidni i ne možemo posljedice koje stvari proračunati, a često nas zaslijepi sebeljublje tako da mi ono, što našem častohleplju i našoj putenosti laska, smatramo"
   ],
   [
    "Što sepak protivi našoj .{435}ari molimo\\. Gospodar ak\\.",
-   " […] "
+   "Što se pak protivi našoj putenosti proti tomu se borimo rukama i nogama i držimo zlim, makar je ipak veliko dobro. Majka Mojsijeva morala je gorko plakati, kad je to svoje djetešce odmah poslije poroda u vodu izložiti morala, sigurno za nju ne bi bilo radosnije vijesti nego: Farao ti dopušta, da zadržiš maloga Mojsiju. A baš to ne bi bilo dobro, jer Mojsija ne bi bio nikad došao na kraljevski dvor i ne bi bio osloboditelj svoga potištenoga naroda. Jer mi ne znamo, što je za nas dobro i spasonosno, dogodi se često, da za zle stvari molimo."
   ],
   [
    "^Tojom teškom mukom izlaz.{699}se osoba, koja je mn os!$",
-   " […] "
+   "Gospodar, koji sa svojom teškom mukom izlaziti može, moli za bolji dohodak. »Da sam ja tako bogat kao moj susjed, koji svega u obilju imade, bio bi najsretniji čovjek na svijetu, a ja, žena i djeca moja bili bi Bogu zahvalni za to i pobožno živjeli«. Bojati se, da se taj pobožni čovjek vara. Da ga Bog bogatim učini, moglo ko bi se tako dogoditi, da on i njegova familija po lijenosti i lakoumnosti života vremenito i vječno propadne. Kolikima je i bilo bogatstvo zamka, po kojoj su izgubili vremenito i vječno dobro. Ondje opet moli bolesnik, komu nijedna medicina ne pomaže: O Bože moj, povrati mi opet zdravlje, bit ću Ti cijeli život zahvalan i svom Ti gorljivosti služiti. Obećanje je svakako dobro, a bi li zdravlje bilo sredstvo da se to obećanje izvrši, pitanje je. Moguće bi bolesnik u dane zdravlja na Boga zaboravio, obolio na duši svojoj i umro zlom smrti. Uzdiše opet i tuži se osoba, koja je"
   ],
   [
    "Poeena i ništa više ne ž.{1454}c njegovoj svetoj volji\\.",
-   " […] "
+   "mnogim poslovima i brigama opterećena i ništa više ne želi nego da joj Bog oduzme teški teret i miran joj život udijeli, onda bi ona, kako misli, sprovodila sv. život. Ovo bi se željelo, a bi li u istinu to bilo, dvoji se. Iskustvo uči, da mnogi u dan mira Bogu mnogo gore služe, nego li kad su imali silu briga. Zar će Bog ove i slične molitelje uslišati i dati im, što od njega gorljivo traže? Sigurno ne. On je naš Otac, koji nas ljubi te nam samo najbolje želi. Ne može nam dakle dati kamen, koji mi u svojoj nerazboritosti držimo za kruh. Dogodi li se da Bog katkad i koju ludu molbu usliša, ali to čini samo za to, da našu svojeglavost kazni, te nas do toga dovede, da se u buduće njegovoj sv. volji više ne protivimo, obično nas pak ne usliša. Makar mi bili nevaljana djeca i iz svega grla vikali, on nam ipak ne daje noža, kojim bi se mogli raniti. Sv. Augustin kaže: Bog nas katkad ne usliša, ali za to nas ne usliša, jer nas ljubi, jer nam želi svoje milosrgje iskazati. Tko pun pouzdanja Gospodina za potrebe ovoga života moli, on će biti iz milosti uslišan, iz milosrgja neuslišan, jer liječnik znade bolje nego li bolesnik, što mu je korisno. Liječnik, koji bolesnika ljubi, ne dopusti mu ono, što bi mu škoditi moglo. mnogi napokon ne mole pravo, jer u molitvi ne ustraju. O tom ćemo pobliže čuti, kad ćemo o postojanosti u molitvi govoriti. Kad mi dakle u molitvi svojoj nijesmo uslišani, ne smijemo Boga već sebe kriviti. Molimo gorljivo čistim ili barem skrušenim srcem, pobožno i pouzdano, to će Bog našu molitvu sigurno dopadno primiti i ono nam, što molimo ili mjesto toga, nešto bolje udijeliti.\nIV. Druga vlastitost molitve je: odanost u volju Božju. Bogu moramo propustiti da nas usliša kako i kada hoće. Neki pustinjak, koji si u svojem vrtiću zasadio povrća, molio je postojano za kišu, jer je držao da je potrebno za njegove mlade biljke. I kišilo je. Onda opet molio za vedro nebo i bude tako. Tako je dulje vremena uvijek za svoj vrtić dobio onako vrijeme kako je želio, ali za čudo njegovo, biljke mu nijesu uspijevale. U početku je mislio, da je ona godina u opće zla, ali kad je posjetio drugoga pustinjaka i našao, da u vrtu njegovom sve uspijeva, potužio mu se i dodao: »Ja sam ipak uvijek imao ono vrijeme, za koje sam molio«. »Brate dragi«, reče mu drugi, »meni se čini, da te Bog kaznio, jer si mu propisivao, kako vrijeme da ti pošalje, a nijesi se predao njegovoj svetoj volji«."
   ],
   [
    "Ona vikaše: »Gospodine S.{34}ćer teško muči zao duh«\\.",
-   " […] "
+   "Ona vikaše: »Gospodine Sine Davidov, smiluj mi se, moju kćer teško muči zao duh«."
   ],
   [
    "Ako molite dobro i spaso.{134} će vam se« \\(Luk rr, 9\\)\\.",
-   " […] "
+   "Ako molite dobro i spasonosno, predobri Bog će s dopadnošću vašu molitvu primiti i dati vam zašto ga molite prema uvjeravanju našega Spasitelja: »Molite i dat će vam se« (Luk. 11, 9). Amen."
   ],
   [
    "n»Vi licumjerci, šta me .{186}o da ga u riječi uhvate\\.",
-   " […] "
+   "Vi licumjerci, šta me kušate« (Mat. 22, 18).\n»Vi licumjerci! što me kušate?« mogao je Gospodin doviknuti prema poslanicima farizeja, jer ga oni pitaju, je li dopušteno caru porez dati ili nije, ne, da budu od njega poučeni, nego da ga u riječi uhvate."
   ],
   [
    "^Po opomeni \\[siisovoj mor.{105}slije jela, i kad zvoni\\.$",
-   " […] "
+   "I. Po opomeni Isusovoj moramo uvijek moliti, ali osobito u napastima, u potrebama privatnim i javnim, u jutro i u večer, prije i poslije jela, i kad zvoni."
   ],
   [
    "Kad je sproveo tjedan da.{157}a veleći: »Otvori brate!",
-   " […] "
+   "Kad je sproveo tjedan dana i svoju zairu potrošio, mučio ga glad i dosada. I dogje u večer kasno k kolibici svoga takogjer za spasenje zauzetog ali razboritog brata i pokuca na vrata veleći: »Otvori brate!"
   ],
   [
    "i ti pobiti odmah k Bogui moli ga ža pomoć,",
-   " […] "
+   "i ti pohiti odmah k Bogu i moli ga za pomoć,"
   ],
   [
    "Zar ne bi bila sramota, .{88} dobra u krevet legnete\\?",
-   " […] "
+   "Zar ne bi bila sramota, da se kao nerazumne životinje bez pobožna i zahvalna pogleda na Boga, djelitelja svega dobra u krevet legnete?"
   ],
   [
    "molite 5 očenaša i Zd Marija,",
-   " […] "
+   "molite 5 očenaša i Zdravo Marija,"
   ],
   [
    "Napokon blagosovite se s.{82}lima legnite na počinak\\.",
-   " […] "
+   "Napokon blagosovite se sv. vodom, načinite znak sv. križa, zazvavši ime Isusa, Marije i Josipa, s dobrim mislima legnite na počinak."
   ],
   [
    "Svakako nijesu hvale vri.{125}iti, nijesu bez grijeha\\.",
-   " […] "
+   "Svakako nijesu hvale vrijedne gospodarice i kuharice, koje su nemarne kod pripravljanja jela, ali i previše prokšene osobe takogjer se ne mogu pohvaliti, nijesu bez grijeha."
   ],
   [
    "David govori u svojem ps.{311}e nego kad smo na tašte\\.",
-   " […] "
+   "David govori u svojem psalmu o napadaima »podnevnoga gjavla« (ps. 90, 6). Kakav je to gjavao? Onaj koji običaje ljude poslije jela napastovati. Je li naše tijelo dobro nahranjeno i napojeno, vrlo je sklono na grijeh nečistoće, srdžbe i lijenosti i vrlo pristupno grijehu više nego kad smo na tašte."
   ],
   [
    "koje bude u nama spasonosne misli £ naše srce k nebu dižu;",
-   " […] "
+   "koje bude u nama spasonosne misli i naše srce k nebu dižu;"
   ],
   [
    "zar sve to ne će duh pobožnosti oži\\-\\. vjeti,",
-   " […] "
+   "zar sve to ne će duh pobožnosti oživjeti,"
   ],
   [
    "ili mu kod molitve fali prava gorljivo\\$t,",
-   " […] "
+   "ili mu kod molitve fali prava gorljivost,"
   ],
   [
    "Ali u crkvi se uvijek po.{97}ete i milost postignete\\.",
-   " […] "
+   "Ali u crkvi se uvijek ponašajte dostojno, tiho i čedno i molite pobožno, da Boga proslavite, bližnjemu dobar primjer dadete i milost postignete."
   ],
   [
    "I\\. Za sve lj Ke moramo moliti\\.",
-   " […] "
+   "1. Za sve ljude moramo moliti."
   ],
   [
    "Prije go godina držane su u jednom mjestu Francuske misije\\.",
-   " […] "
+   "Prije 50 godina držane su u jednom mjestu Francuske misije."
   ],
   [
    "U istinu, tko za sva nih.{265}koji je Petra oslobodio\\.",
-   " […] "
+   "U istinu, tko za sva ta dobročinstvu nema srca, tko mjesto da moli za svećenike, njih napada, prezire, kleveće, nezahvalan je čovjek i nosi znak prokletstva na svojemu čelu. Razmotrite prve kršćane, kako su gorljivo molili za sv. Petra kad je bio u tamnici. Oni nijesu prestali dan i noć na nebo svojom molitvom navaljivati, dok Bog nije angjela poslao, koji je Petra oslobodio."
   ],
   [
    "Molite za 5iskupa svoga,.{99}ku na dobro stada svoga\\.",
-   " […] "
+   "Molite za biskupa svoga, da ga Bog prosvijetli nebeskom mudrosti i oboruža apostolskom jakosti, da vrši svoju službu pastirsku na dobro stada svoga."
   ],
   [
    "U ostalom, molitva, kojo.{92}remenito i vječno dobro\\.",
-   " […] "
+   "U ostalom, molitva, kojom za njih molimo i nama dobro dolazi, jer čim oni bolje vladaju, tim više pospješuju naše vremenito i vječno dobro."
   ],
   [
    "Ljubimo dakle krivovjerc.{89} put istine\\-i krjeposti\\.",
-   " […] "
+   "Ljubimo dakle krivovjerce, nevjernike i u opće grješnike i molimo za njih, da im se Bog smiluje, te ih dovede na put istine i krjeposti."
   ],
   [
    "^2\\. O nutarnjoj molitvi ilio razmatranju\\.$",
-   " […] "
+   "2. O nutarnjoj molitvi ili o razmatranju.\nI."
   ],
   [
    "Posljedica toga bila bi,.{95}zeto jedinstvo i temelj\\.",
-   " […] "
+   "Posljedica toga bila bi, da bi cijelo kršćanstvo zaspalo, jer bi mu prestankom javne i zajedničke službe Božje bilo oduzeto jedinstvo i temelj."
   ],
   [
    "glasno svoju molitvu s d.{17}molitva nužna i korisna,",
-   " […] "
+   "glasno svoju molitvu s drugima združe! Usmena je dakle molitva nužna i korisna,"
   ],
   [
    "1\\. Razmatranje već stoga.{74}bar u u glavu om vršimo\\.",
-   " […] "
+   "1. Razmatranje već stoga moramo vršiti, jer je ono jedno od najnužnijih sredstava, da zakon Božji bar u glavnom vršimo."
   ],
   [
    "Treće napokon, a tih ima.{226} povisuje ljepotu druge\\.",
-   " […] "
+   "Treće napokon, a tih ima mnogo, dolaze poslije razmatranja, kao goreće odluke i želje sve krjeposti vršiti kao: poslušnost, ustrpljivost, čistoća, ljubav bližnjega i t. d. Te se krjeposti združuju u raznim vježbama megjusobno na čudesni način, te jedna povisuje ljepotu druge."
   ],
   [
    "od knezova razboritost n vladanju;",
-   " […] "
+   "od knezova razboritost u vladanju;"
   ],
   [
    "Tu osobito vrijedi riječ.{80}ga kuša« \\(Ecch\\. 18, 23\\\\\\.",
-   " […] "
+   "Tu osobito vrijedi riječ mudroga Siraha »Prije molitve priredi dušu svoju i ne budi kao čovjek, koji Boga kuša« (Ecch. 18, 23)."
   ],
   [
    "po kojima ćete ići do kr.{31}o neba ko md LL oma, ron",
-   " […] "
+   "po kojima ćete ići do kršćanske savršenosti i napokon do neba. Amen."
   ],
   [
    "Danas na cijelom svijetu.{135}pastir i jedan ovčinjak\\.",
-   " […] "
+   "Danas na cijelom svijetu nema zemlje, gdje ne bi bilo katoličke crkve, te uvijek još raste, a na koncu svijeta sve će ljude u svojem krilu imati, bit će jedan pastir i jedan ovčinjak."
   ],
   [
    "Ne, om glasi »Oče«\\.",
-   " […] "
+   "Ne, on glasi »Oče«."
   ],
   [
    "grd,",
-   " […] "
+   "grd,"
   ],
   [
    "pruži preko svih mas svo.{15}juću ruku i udijeli nam,",
-   " […] "
+   "pruži preko svih nas svoju blagoslivljajuću ruku i udijeli nam,"
   ],
   [
    "Ta prošnja pravom zauzim.{152}st, ljubav i poslušnost\\.",
-   " […] "
+   "Ta prošnja pravom zauzima prvo mjesto, jer smo mi svi za to stvoreni, da Boga spoznajemo, služimo mu, ljubimo ga i proslavljujemo, i jer Njega kao našega oca prije svega ide čast, ljubav i poslušnost."
   ],
   [
    "da ga sablažnjujete i na grijeh zavagjate! e\\] prošnja:",
-   " […] "
+   "da ga sablažnjujete i na grijeh zavagjate! O prošnja: »"
   ],
   [
    "nastojat ćemo oko nee\\-,",
-   " […] "
+   "nastojat ćemo oko neo"
   ],
   [
    "O da i mi sv\\. volju Božj.{51}emo: »Budi volja tvoja«\\.",
-   " […] "
+   "O da i mi sv. volju Božju u svemu s veseljem vršimo, da u istinu reći uzmognemo: »Budi volja tvoja«. m “ iaai e. s. i"
   ],
   [
    "Jer još nije znala, što .{65} tvoja, ane moja volja«\\.",
-   " […] "
+   "Jer još nije znala, što je volja Božja kod toga, već je rekla: »Gospodine daj, da se vrši tvoja, a ne moja volja«."
   ],
   [
    "Slijede druge četiri pro.{74} vremenitost i vječnost\\.",
-   " […] "
+   "\nIII. Slijede druge četiri prošnje, koje se na nas protežu i koje sve sadržaju, što si možemo željeti za vremenitost i vječnost."
   ],
   [
    "Tim je izključena svaka .{116}olitvan aim oi a noviti\\.",
-   " […] "
+   "Tim je izključena svaka prevelika briga za vremenito, a ujedno označena dužnost često moliti, jer svaki dan imademo potrebe, posve je naravski, da ćemo svaki dan svoju molitvu obnoviti. Jer molimo samo za danas, to molitva naša ima znak djetinjstva."
   ],
   [
    "^Je li dijete danas od oc.{420}o ćemo dugo još živjeti\\.$",
-   " […] "
+   "Je li dijete danas od oca dobilo komad kruha, zadovoljno je, ne pita, hoće li i sjutra dobiti. A kad sjutrašnji dan dogje, a dijete je gladno, opet ide k ocu i moli. Taka djeca moramo i mi biti, ako danas nužno imamo, moramo biti zadovoljni i ne brinuti se: »Što ću sjutra jesti«. Za to će naš Otac nebeski skrbjeti. Ne znamo hoćemo li sjutra živjeti, jer mi smo svi ljudi od danas. Ludo bi bilo, kad bi se bavili dalekom budućnosti, kad ne znamo, kako ćemo dugo još živjeti."
   ],
   [
    "ZR jm svada ir meruiam d\\) Mi molimo kruh\\.",
-   " […] "
+   "d) Mi molimo kruh."
   ],
   [
    "Lijeni kršćani rade dakl.{132}ego nezasluženi i tugji\\.",
-   " […] "
+   "Lijeni kršćani rade dakle proti volji Božjoj i moraju se stidjeti kadgod mole: »Daj nam danas naš kruh svakdanji«, jer kruh što ga jedu nije njihov kruh, nego nezasluženi i tugji."
   ],
   [
    "2\\. Peta prošnja glasi: ».{211}e tražiti zadovoljštinu\\.",
-   " […] "
+   "2. Peta prošnja glasi: »Otpusti nam duge naše kako i mi otpuštamo dužnicima našim«. Pod dugovima, o kojima je ovdje govor, razumijevaju se grijesi i to laki i teški. Grijesi se pravom nazivaju dugovima, jer mi, kad griješimo, Bogu oduzimamo, što mu dugujemo, čast, ljubav i poslušnost, i jer Bog pravom radi toga od nas može tražiti zadovoljštinu."
   ],
   [
    "onda se od Boga nikako ne možemo riadati oproštenju\\.",
-   " […] "
+   "onda se od Boga nikako ne možemo nadati oproštenju."
   ],
   [
    "Kad opomene njegove nije.{30} oridje služio sv\\. misu\\.",
-   " […] "
+   "Kad opomene njegove nije posluhnuo, odveo ga u kapelu i ondje služio sv. misu."
   ],
   [
    "Bazilij kaže: \\+Dvije vrs.{48}napasti koje same dogju\\.",
-   " […] "
+   "Bazilij kaže: »Dvije vrsti napasti ima, napasti koje čovjek sam traži i napasti koje same dogju."
   ],
   [
    "Pošto smo svoje prošnje .{173}jela hv al eipr ošn j e\\.",
-   " […] "
+   "Pošto smo svoje prošnje kralju neba i zemlje u Očenašu prinesli, obraćamo se k Mariji, da se ona kod Boga za nas zauzme i svojim moćnim zagovorom ispunjenje naših prošnja postigne. Pozdrav angjeoski sastoji iz dva dijela: hvale i prošnje."
   ],
   [
    "Prošnja sastoji iz ženam.{136}va sada ćemo razmotriti\\.",
-   " […] "
+   "Prošnja sastoji iz riječi, što ih katolička crkva dodala i glasi: »Isus. Sveta Marijo Majko Božja, moli za nas grješnike sada i u čas smrti naše«. Sadržaj angjeoskog pozdrava sada ćemo razmotriti."
   ],
   [
    "Jl »Zdravo k Tom riječi .{124}oga poslan, k Mariji Bl\\.",
-   " […] "
+   "1. »Zdravo!« Tom riječi počima molitva. Po običnom mnijenju dogje arkangjeo Gabrijel godine 4004. od postanka svijeta 25. ožujka, jednoga petka, od Boga poslan, k Mariji Bl."
   ],
   [
    "Za to ona odregjuje, da .{150}rstu dobiti, ime Marija\\.",
-   " […] "
+   "Za to ona odregjuje, da ga svećenik kod javnih molitava uvijek uz naklon glave izgovara. U Poljskoj, prije 400 godina po uvedenju kršćanstva, nije nijedno dijete smjelo na krstu dobiti ime Marija."
   ],
   [
    "2 »Puna milosti«, tako m.{94}očetnika milosti rodila\\.",
-   " […] "
+   "2. »Puna milosti«, tako molimo dalje, jer je Marija već od rogjenja puna milosti bila, u milosti uvijek napredovala i početnika milosti rodila."
   ],
   [
    "Izvanredna milost, koje .{30}o neo skvr njeno Začeće\\.",
-   " […] "
+   "Izvanredna milost, koje je Marija dionica, jest njezino neoskvrnjeno Začeće."
   ],
   [
    "O njoj se može na neki n.{282}anuje« \\(Kološ\\. 2, 3, 9\\)\\.",
-   " […] "
+   "O njoj se može na neki način reći, što sv. evangjelje govori o Bož. Spasitelju: »Isus napredovaše u mudrosti, dobi i milosti kod Boga i ljudi« (Luk. 2, 52). Ali Marija zaslužuje osobito za to ime: »Milosti puna«, jer je rodila Isusa Krista, u kojem je svako blago mudrosti i znanja i »u kojem cijela punoća Božanstva stanuje« (Kološ. 2, 3, 9)."
   ],
   [
    "\\(3\\.\\\\»Gospodin s Tobom«\\.",
-   " […] "
+   "3. »Gospodin s Tobom«."
   ],
   [
    "Ali na daleko savršeniji.{51}elima, Bog je s Marijom\\.",
-   " […] "
+   "Ali na daleko savršeniji i izvrsniji način nego li sa svecima i istim angjelima, Bog je s Marijom."
   ],
   [
    "Kad ne bi imali Majke Bo.{105} mogli do spasenja doći\\.",
-   " […] "
+   "Kad ne bi imali Majke Božje, ne bi imali Isusa Krista, Spasitelja, a da nemamo Spasitelja, čamili bi svi u tami i sjeni smrti i ne bi mogli do spasenja doći. »"
   ],
   [
    "Hvalimo ju i slavimo, Dj.{62}vena Ti megju, ženama4«\\.",
-   " […] "
+   "Hvalimo ju i slavimo, Djevicu i Majku Božju, koliko možemo i molimo od srca: »Blagoslovena Ti megju ženama«."
   ],
   [
    "^OGI blagosloven plod utroba Tvoje — Isus«\\.$",
-   " […] "
+   "5. »I blagosloven plod utrobe Tvoje — Isus«."
   ],
   [
    "Presvšto ime Isus nije E.{81}oj nije bilo objavljeno\\.",
-   " […] "
+   "Presveto ime Isus nije Elizabeta izgovorila, koja je te riječi na Mariju upravila, a nije ga mogla, jer joj nije bilo objavljeno."
   ],
   [
    "Je li Marija megju svim .{153}elje i prošnje uslišati\\.",
-   " […] "
+   "Je li Marija megju svim angjelima i ljudima najsvetija, to u nju možemo imati najveće pouzdanje, jer čim je tko svetiji, tim ga više ljubi Bog i tim je skloniji njegove želje i prošnje uslišati."
   ],
   [
    "B\\- z oklijevanja digne opsjedanje i Rim bi spašen\\.",
-   " […] "
+   "Bez oklijevanja digne opsjedanje i Rim bi spašen."
   ],
   [
    "Majci Božjoj u stanovito.{65}li svemoguća jeu e može\\.",
-   " […] "
+   "Majci Božjoj u stanovitom smislu svemogućnost, ona je u istinu svemoguća, ne po svojoj naravi, kao Bog, ali svemoguća je u"
   ],
   [
    "Ako nam je ikada, a to j.{15}as smrti potrebna pomoć\\.",
-   " […] "
+   "Ako nam je ikada, a to je osobito u čas smrti potrebna pomoć."
   ],
   [
    "Da Krist nije čovjekom p.{107}uvijek zatvoreno ostalo\\.",
-   " […] "
+   "Da Krist nije čovjekom postao, još danas bi bili u vezovima bludnje i grijeha, ne bi imali sredstva za spasenje, a nebo bi nam za uvijek zatvoreno ostalo."
   ],
   [
    "Kad bi nam Bog dopustio,.{214}mrti na križu umrijeti\\?«",
-   " […] "
+   "Kad bi nam Bog dopustio, da sami odredimo, kako želimo biti oslobogjeni od grijeha i vječne propasti, zar bi itko došao na misao: »Sin Božji se mora odreći svoje slave, u spodobi sluge na zemlji živjeti i napokon sramotnom i najbolnijom smrti na križu umrijeti?«"
   ],
   [
    "Jer nam daje priliku, da.{25}mo i ido Boga uzdignemo\\.",
-   "jer nam daje priliku, da misli svoje češće saberemoi ido Boga uzdignemo."
+   "jer nam daje priliku, da misli svoje češće saberemo i do Boga uzdignemo."
   ],
   [
    "Molili se u večer k angj.{194} put oprost od roo dana\\.",
-   "Molili se u večer k angjelu Gospodnjem još psalam »De profundis«< ili Očenaš i Zdravo Marijo s dodatkom: »Pokoj vječni daruj im Gospodine, i svijetlost vječna neka im svijetli«, za duše u očistilištu, 1o se dobije svaki put oprost od 100 dana,"
+   "Molili se u večer k angjelu Gospodnjem još psalam »De profundis«ili Očenaš i Zdravo Marijo s dodatkom: »Pokoj vječni daruj im Gospodine, i svijetlost vječna neka im svijetli«, za duše u čistilištu, za to se dobije svaki put oprost od 100 dana."
   ],
   [
    "\\s*\\[…\\](?:\\s*\\[…\\])*\\s*",
@@ -6955,6 +6955,1474 @@
   [
    "bi iu mirnom|xxxx",
    "xxxx"
+  ],
+  [
+   "^Zlevs Krist",
+   "Isus Krist"
+  ],
+  [
+   "Jeruralemu",
+   "Jeruzalemu"
+  ],
+  [
+   "posve-\\. ?čuje",
+   "posvećuje"
+  ],
+  [
+   "svijeta, trajati",
+   "svijeta trajati"
+  ],
+  [
+   "milost h: kroz",
+   "milost kroz"
+  ],
+  [
+   "najvećom ': dopadnosti; iskazivao",
+   "najvećom dopadnosti; iskazivao"
+  ],
+  [
+   "poniznostii skrušenosti",
+   "poniznosti i skrušenosti"
+  ],
+  [
+   "odrješenje daje Drugo",
+   "odrješenje daje. Drugo"
+  ],
+  [
+   "nebu«, \\[i opet",
+   "nebu«, i opet"
+  ],
+  [
+   "anostolimainjihovim",
+   "apostolima i njihovim"
+  ],
+  [
+   "poslao, to\\. očituje",
+   "poslao, to očituje"
+  ],
+  [
+   "veleći:-»Kojima",
+   "veleći: »Kojima"
+  ],
+  [
+   "prestati, - grijeha",
+   "prestati, grijeha"
+  ],
+  [
+   "dok ć: svijeta",
+   "dok će svijeta"
+  ],
+  [
+   "krstite the ne samo",
+   "krstite ih« ne samo"
+  ],
+  [
+   "Bogom nas 3\\. Da pak",
+   "Bogom nas izmiriti.\n3. Da pak"
+  ],
+  [
+   "ponovnoga padai pomoći",
+   "ponovnoga pada i pomoći"
+  ],
+  [
+   "zadr-\\. ?žavati",
+   "zadržavati"
+  ],
+  [
+   "Godirie",
+   "Godine"
+  ],
+  [
+   "Bar-\\. ?nard",
+   "Bernard"
+  ],
+  [
+   "korisji",
+   "koristi"
+  ],
+  [
+   "Jona biskup: orl",
+   "Jona biskup orl"
+  ],
+  [
+   "sklo\\+ ?nosti",
+   "sklonosti"
+  ],
+  [
+   "u; crkvi",
+   "u crkvi"
+  ],
+  [
+   "Nazainski",
+   "Nazianski"
+  ],
+  [
+   "ispovijest veću ?3\\. ?stoljeću",
+   "ispovijest već u 3. stoljeću"
+  ],
+  [
+   "Tertulijan u sv\\. Ciprijan",
+   "Tertulijan i sv. Ciprijan"
+  ],
+  [
+   "ne budei najveći",
+   "ne bude i najveći"
+  ],
+  [
+   "držati\\.;\\) A kako",
+   "držati.\nA kako"
+  ],
+  [
+   "upozna io svojoj",
+   "upozna i o svojoj"
+  ],
+  [
+   "pomisao na tg: Ako",
+   "pomisao na to: Ako"
+  ],
+  [
+   "uništiti«\\. 5\\. Sakramenat",
+   "uništiti«.\n5. Sakramenat"
+  ],
+  [
+   "prije nego dogju- k",
+   "prije nego dogju k"
+  ],
+  [
+   "bezispovijedi",
+   "bez ispovijedi"
+  ],
+  [
+   "ima vrlo: milosno",
+   "ima vrlo milosno"
+  ],
+  [
+   "vremenitih, :3 vraća",
+   "vremenitih, 3. vraća"
+  ],
+  [
+   "jedinaqdobro",
+   "jedina dobro"
+  ],
+  [
+   "sakramenat po kore",
+   "sakramenat pokore"
+  ],
+  [
+   "zakletvama",
+   "zakletvama"
+  ],
+  [
+   "Lijenčina diže se",
+   "Lijenčina diže se"
+  ],
+  [
+   "dao nje Lijenčina",
+   "dao njegova uda. Lijenčina"
+  ],
+  [
+   "i svrhu vota promašuje",
+   "i svrhu života promašuje"
+  ],
+  [
+   "o radu i; djelovanju",
+   "o radu i kućnom djelovanju"
+  ],
+  [
+   "stečeno d gova uda\\. svoga žiaje svojim kućnom ukućanima",
+   "stečeno daje svojim ukućanima"
+  ],
+  [
+   "Kananejcima, Pazi",
+   "Kananejcima. Pazi"
+  ],
+  [
+   "Rječ\\. 3:, 13",
+   "Rječ. 31, 13"
+  ],
+  [
+   "i u t mu svoju",
+   "i u tomu svoju"
+  ],
+  [
+   "mnogo\\. \\[e li štedljivost taku",
+   "mnogo. Je li štedljivost tako"
+  ],
+  [
+   "40 igo godina",
+   "40 i 50 godina"
+  ],
+  [
+   "^0\\) Ali žene",
+   "b) Ali žene"
+  ],
+  [
+   "čedne, - popustljive",
+   "čedne, popustljive"
+  ],
+  [
+   "teški posao, radi ili",
+   "teški posao radi ili"
+  ],
+  [
+   "marljiva Žena",
+   "marljiva žena"
+  ],
+  [
+   "zapovijeda moj|yyyy",
+   "yyyy"
+  ],
+  [
+   "^\\s*142$",
+   ""
+  ],
+  [
+   "Krist ma jednom",
+   "Krist na jednom"
+  ],
+  [
+   "opro-' ?štenje",
+   "oproštenje"
+  ],
+  [
+   "odriješeni\\? - zašto",
+   "odriješeni? zašto"
+  ],
+  [
+   "3, 6, Io, 20",
+   "3, 6, 10, 20"
+  ],
+  [
+   "„su to u svakoj",
+   "su to u svakoj"
+  ],
+  [
+   "^2, Oskvrnuće",
+   "2. Oskvrnuće"
+  ],
+  [
+   "biskupiji: i\\. Krivovjerje",
+   "biskupiji:\n1. Krivovjerje"
+  ],
+  [
+   "krviljudske",
+   "krvi ljudske"
+  ],
+  [
+   "akojena koji način",
+   "ako je na koji način"
+  ],
+  [
+   "rodi telje",
+   "roditelje"
+  ],
+  [
+   "podmetnučće",
+   "podmetnuće"
+  ],
+  [
+   "opro-\\. ?stiti",
+   "oprostiti"
+  ],
+  [
+   "^2, Sakramenat",
+   "2. Sakramenat"
+  ],
+  [
+   "trpjeti ilina ovom",
+   "trpjeti ili na ovom"
+  ],
+  [
+   "nego bogati sretan",
+   "nego bogat i sretan"
+  ],
+  [
+   "milo-\\. ?štivo",
+   "milostivo"
+  ],
+  [
+   "ljubazani milosrdan",
+   "ljubazan i milosrdan"
+  ],
+  [
+   "isdovijedi",
+   "ispovijedi"
+  ],
+  [
+   "pove ćaje",
+   "povećaje"
+  ],
+  [
+   "veći stupani ",
+   "veći stupanj "
+  ],
+  [
+   "koji mas vežu",
+   "koji nas vežu"
+  ],
+  [
+   "uteći se tom petru",
+   "uteći se tom patru"
+  ],
+  [
+   "pokajanje\\. 3\\. U sakramentu",
+   "pokajanje.\n3. U sakramentu"
+  ],
+  [
+   "itd\\.\\)\\. 6\\. Sodomija",
+   "itd.).\n6. Sodomija"
+  ],
+  [
+   "veza\\. 8\\. Kriva",
+   "veza.\n8. Kriva"
+  ],
+  [
+   "^Isus uze gluhonijemoga iz naroda na samo\\.$",
+   ""
+  ],
+  [
+   "^Tako se mora i grješnik, što moguće više od buke[\\s\\S]*$",
+   ""
+  ],
+  [
+   "^Pako se mora i grješnik, što moguće više od buke[\\s\\S]*$",
+   ""
+  ],
+  [
+   "^Spasitelj stavlja svoje prste u uši nijemoga\\.$",
+   ""
+  ],
+  [
+   "^\\.?Prst Isusov znači silu Božju[\\s\\S]*$",
+   ""
+  ],
+  [
+   "^Isus pogleda prema nebu ?i,? ?uzdahne\\. To mora[\\s\\S]*$",
+   ""
+  ],
+  [
+   "(da nijesu što|srcu, silila ih,) što žešće se",
+   "\\1 što češće se"
+  ],
+  [
+   "(?<!\\w)Kojima\\ oprotite(?=\\ grijehe)",
+   "Kojima oprostite"
+  ],
+  [
+   "(?<!\\w)piti\\.\\ Najemo(?=\\ li)",
+   "piti. Nagjemo"
+  ],
+  [
+   "(?<!\\w)nas\\ krivama(?=\\ vječnoga)",
+   "nas krivcima"
+  ],
+  [
+   "(?<!\\w)vidljivi\\ znaki(?=\\ ceremonije)",
+   "vidljivi znak i"
+  ],
+  [
+   "(?<!\\w)sv\\ \\(Ecc(?=\\ 3)",
+   "sv (Ecce"
+  ],
+  [
+   "(?<!\\w)u\\ imiru(?=\\ obave)",
+   "u miru"
+  ],
+  [
+   "(?<!\\w)i\\ imući(?=\\ Kristovoj)",
+   "i muci"
+  ],
+  [
+   "(?<!\\w)riječi\\ Gospodineve(?=,\\ zlatne)",
+   "riječi Gospodinove"
+  ],
+  [
+   "(?<!\\w)pokoru,\\ vjednik(?=\\ zadao)",
+   "pokoru, što ju ispovjednik"
+  ],
+  [
+   "(?<!\\w)malo\\ promislih(?=\\ da)",
+   "malo promisliti"
+  ],
+  [
+   "(?<!\\w)svojih\\ drugih(?=\\ pogrješaka)",
+   "svojih dragih"
+  ],
+  [
+   "(?<!\\w)jer\\ ona\\ a\\ i(?=\\ svjedok)",
+   "jer on nije bio"
+  ],
+  [
+   "(?<!\\w)na\\ MA(?=\\ napunja)",
+   "na njih"
+  ],
+  [
+   "(?<!\\w)je\\ Mike\\ i\\ nije(?=\\ svomu)",
+   "je sagriješio proti"
+  ],
+  [
+   "(?<!\\w)još\\ je(?=\\ nitko)",
+   "još nije"
+  ],
+  [
+   "(?<!\\w)su\\ uvije\\ ispovijedali(?=,\\ što)",
+   "su uvijek ispovjedali"
+  ],
+  [
+   "(?<!\\w)da\\ mijesa(?=\\ imali)",
+   "da nijesu"
+  ],
+  [
+   "(?<!\\w)iskrenu\\ ispovijeć(?=\\ nijesu)",
+   "iskrenu ispovijed"
+  ],
+  [
+   "(?<!\\w)sv\\.\\ greg\\ 4i(?=\\ nekomu)",
+   "sv. Terezija"
+  ],
+  [
+   "(?<!\\w)gjavao\\ sama\\ je(?=\\ mreže)",
+   "gjavao nema bolje"
+  ],
+  [
+   "(?<!\\w)od\\ Bogat(?=\\ rastajemo)",
+   "od Boga i"
+  ],
+  [
+   "(?<!\\w)pr\\.\\ prati(?=\\ sv)",
+   "pr. proti"
+  ],
+  [
+   "(?<!\\w)drugom\\ svijeta(?=,\\ je)",
+   "drugom svijetu"
+  ],
+  [
+   "(?<!\\w)vaši\\ griješi(?=\\ ga)",
+   "vaši grijesi"
+  ],
+  [
+   "(?<!\\w)milost\\ Bo\\ ju(?=\\ postignete)",
+   "milost Božju"
+  ],
+  [
+   "(?<!\\w)smo\\ griješnici(?=,\\ mnogo)",
+   "smo grješnici"
+  ],
+  [
+   "(?<!\\w)li\\ svećenika(?=\\ te)",
+   "li svećenik za"
+  ],
+  [
+   "(?<!\\w)ih\\ ma(?=\\ samrti)",
+   "ih na"
+  ],
+  [
+   "(?<!\\w)dalje\\ pobožnoj(?=\\ kršćanski)",
+   "dalje pobožno i"
+  ],
+  [
+   "(?<!\\w)primjer\\ ku(?=\\.\\ On)",
+   "primjer imamo u sv. Ivanu Nepomuku"
+  ],
+  [
+   "(?<!\\w)ali\\ \\[van(?=\\ je)",
+   "ali [Ivan"
+  ],
+  [
+   "(?<!\\w)i\\ sve(?=\\ Ivan)",
+   "i sveti"
+  ],
+  [
+   "(?<!\\w)Jeste\\ i\\ grije(?=\\ bez)",
+   "Jeste li grijeh"
+  ],
+  [
+   "(?<!\\w)se\\ čoviek(?=\\ jednoć)",
+   "se čovjek"
+  ],
+  [
+   "(?<!\\w)ne\\ i(?=\\ općenitom)",
+   "ne čekaju sa"
+  ],
+  [
+   "(?<!\\w)za\\ 2\\ a\\ i\\ ana(?=\\ obave)",
+   "za zdravih dana"
+  ],
+  [
+   "(?<!\\w)ispovijed,\\ me(?=\\ treba)",
+   "ispovijed, ne"
+  ],
+  [
+   "(?<!\\w)vršite\\ BEZ\\ njene(?=\\ odluke)",
+   "vršite učinjene"
+  ],
+  [
+   "(?<!\\w)govori:\\ Zao(?=\\ mi)",
+   "govori: Žao"
+  ],
+  [
+   "(?<!\\w)čovjekom\\ postavi(?=\\ i)",
+   "čovjekom postati"
+  ],
+  [
+   "(?<!\\w)opraštaju\\.\\ Još(?=\\ vremenite)",
+   "opraštaju. a obično preostaju još"
+  ],
+  [
+   "(?<!\\w)pokora\\ razl(?=\\ po)",
+   "pokora razlikuje od krsta, jer"
+  ],
+  [
+   "(?<!\\w)ima\\ trn(?=\\ suda)",
+   "ima tri"
+  ],
+  [
+   "(?<!\\w)Bogu\\ krsti(?=\\ oprašta)",
+   "Bogu krstu"
+  ],
+  [
+   "(?<!\\w)koristi\\ Diže(?=\\ ako)",
+   "koristi ništa"
+  ],
+  [
+   "(?<!\\w)lijek:\\ ti(?=,\\ ako)",
+   "lijek: ne koristi"
+  ],
+  [
+   "(?<!\\w)zadati\\ mego(?=\\ i)",
+   "zadati nego"
+  ],
+  [
+   "(?<!\\w)u\\ čistilišta(?=\\ kraće)",
+   "u čistilištu"
+  ],
+  [
+   "(?<!\\w)su\\ maše(?=\\ misli)",
+   "su naše"
+  ],
+  [
+   "(?<!\\w)krjeposti\\ ii(?=\\ svetosti)",
+   "krjeposti i"
+  ],
+  [
+   "(?<!\\w)umre,\\ putom(?=\\ slijedi)",
+   "umre, po tom"
+  ],
+  [
+   "(?<!\\w)zanijekali\\ Mika(?=\\ i)",
+   "zanijekali vjeru"
+  ],
+  [
+   "(?<!\\w)može\\.\\ Take(?=,\\ što)",
+   "može. Tako"
+  ],
+  [
+   "(?<!\\w)u\\ godim(?=,\\ jer)",
+   "u godini"
+  ],
+  [
+   "(?<!\\w)uskrsna\\ bije(?=\\ oprost)",
+   "uskrsna pričest da se dobije"
+  ],
+  [
+   "(?<!\\w)protegnuli\\ st(?=\\ ga)",
+   "protegnuli su"
+  ],
+  [
+   "(?<!\\w)svijetla:\\ S(?=\\ godina)",
+   "svijetla: 5"
+  ],
+  [
+   "(?<!\\w)ako\\ jedi(?=\\ i)",
+   "ako se na te dane ispovijedi"
+  ],
+  [
+   "(?<!\\w)na\\ nakana(?=\\ sv)",
+   "na nakanu"
+  ],
+  [
+   "(?<!\\w)njoj\\ ponapokon(?=\\ ću)",
+   "njoj poučavati. Napokon"
+  ],
+  [
+   "(?<!\\w)svoju\\ miloste(?=\\.\\ Braćo)",
+   "svoju milost"
+  ],
+  [
+   "(?<!\\w)borbi;\\ S(?=\\.\\ često)",
+   "borbi; 5"
+  ],
+  [
+   "(?<!\\w)svakoga\\ zlat(?=\\ uzdržao)",
+   "svakoga zla i"
+  ],
+  [
+   "(?<!\\w)Amen«\\.\\ Grkva(?=\\ je)",
+   "Amen«. Crkva"
+  ],
+  [
+   "(?<!\\w)Sionu\\.\\ Bo(?=\\ istom)",
+   "Sionu. Po"
+  ],
+  [
+   "(?<!\\w)podiže,\\ jača(?=\\ u)",
+   "podiže, jači"
+  ],
+  [
+   "(?<!\\w)nam\\ Bose(?=\\ dobar)",
+   "nam Bog"
+  ],
+  [
+   "(?<!\\w)od\\ 73(?=\\.\\ stoljeća)",
+   "od 13"
+  ],
+  [
+   "(?<!\\w)t\\.\\ i(?=\\ milost)",
+   "t. j"
+  ],
+  [
+   "(?<!\\w)crkvi\\ Ne(?=\\ posvete)",
+   "crkvi svoje sile"
+  ],
+  [
+   "(?<!\\w)svijeće\\ po\\ zuju(?=,\\ da)",
+   "svijeće pokazuju"
+  ],
+  [
+   "(?<!\\w)taj\\ Duli(?=\\ ne)",
+   "taj Duh"
+  ],
+  [
+   "(?<!\\w)čini\\ preljube(?=\\ \\(Luk)",
+   "čini preljub"
+  ],
+  [
+   "(?<!\\w)što\\ šuti(?=\\ prsteni)",
+   "što su ti"
+  ],
+  [
+   "(?<!\\w)je\\ rastati(?=\\ od)",
+   "je rastav"
+  ],
+  [
+   "(?<!\\w)na\\ meka(?=\\ mjesta)",
+   "na neka"
+  ],
+  [
+   "(?<!\\w)kažu,\\ la(?=\\ se)",
+   "kažu, da"
+  ],
+  [
+   "(?<!\\w)bolje\\ razumij\\ o\\ mjesto,\\ jemo(?=\\ to)",
+   "bolje razumijemo"
+  ],
+  [
+   "(?<!\\w)će\\ o(?=\\ na)",
+   "će on"
+  ],
+  [
+   "(?<!\\w)to\\.\\ Teza(?=\\.\\ im)",
+   "to. Isus"
+  ],
+  [
+   "(?<!\\w)samo\\ prela(?=\\ i)",
+   "samo preljub"
+  ],
+  [
+   "(?<!\\w)crkve,\\ negoli(?=\\ da)",
+   "crkve, n nego li"
+  ],
+  [
+   "(?<!\\w)udovicom\\.\\ Al(?=\\ jedva)",
+   "udovicom. Ali"
+  ],
+  [
+   "(?<!\\w)slozi\\ živa(?=\\ i)",
+   "slozi živu"
+  ],
+  [
+   "(?<!\\w)Eto\\ te(?=\\ je)",
+   "Eto to"
+  ],
+  [
+   "(?<!\\w)o\\ \\[susu(?=:\\ »Jer)",
+   "o [Isusu"
+  ],
+  [
+   "(?<!\\w)Isus\\.\\ pas(?=\\ je)",
+   "Isus. nas"
+  ],
+  [
+   "(?<!\\w)ga\\ ma(?=\\ zločin)",
+   "ga na"
+  ],
+  [
+   "(?<!\\w)svoje\\ oči(?=\\ i)",
+   "svoje uči"
+  ],
+  [
+   "(?<!\\w)sjajnu\\ pojedu(?=\\.\\ Puna)",
+   "sjajnu pobjedu"
+  ],
+  [
+   "(?<!\\w)vaše\\ uke(?=,\\ nego)",
+   "vaše ruke"
+  ],
+  [
+   "(?<!\\w)nego\\ rječi(?=\\ i)",
+   "nego riječi"
+  ],
+  [
+   "(?<!\\w)vas\\ staležka(?=\\ dužnost)",
+   "vas staleška"
+  ],
+  [
+   "(?<!\\w)brata\\ opomenut(?=,\\ to)",
+   "brata opomenuti"
+  ],
+  [
+   "(?<!\\w)kršćanima\\.\\ Nast(?=\\ obaviti)",
+   "kršćanima. Nastojte prije vjenčanja"
+  ],
+  [
+   "(?<!\\w)dobro\\ želji(?=\\ Bog)",
+   "dobro želi i"
+  ],
+  [
+   "(?<!\\w)uzeti\\ a\\ ravna(?=\\ voda)",
+   "uzeti naravna"
+  ],
+  [
+   "(?<!\\w)uvijek\\ Kaje\\ a(?=,\\ ako)",
+   "uvijek djeluju milost"
+  ],
+  [
+   "(?<!\\w)često\\ zdravlje\\ amo:\\ 0(?=,\\ pače)",
+   "često ne bi dobro bilo"
+  ],
+  [
+   "(?<!\\w)uplivu\\ gjavola(?=\\ nego)",
+   "uplivu gjavolskomu"
+  ],
+  [
+   "(?<!\\w)moguće\\ saća(?=\\ njezinu)",
+   "moguće vraća"
+  ],
+  [
+   "(?<!\\w)oduzima\\ štetu(?=\\ ga)",
+   "oduzima štetno, te"
+  ],
+  [
+   "(?<!\\w)ju\\ staviti(?=\\ prijašnje)",
+   "ju stavi u"
+  ],
+  [
+   "(?<!\\w)sakramentali\\ čajna(?=,\\ vanjska)",
+   "sakramentali ponajprije slučajna"
+  ],
+  [
+   "(?<!\\w)ljudi\\ odstran(?=\\ tako)",
+   "ljudi odstranjuju, te im isto"
+  ],
+  [
+   "(?<!\\w)i\\ du\\ ovna(?=\\ zla)",
+   "i duhovna"
+  ],
+  [
+   "(?<!\\w)zla\\ nasta\\ a(?=\\ od)",
+   "zla nastala"
+  ],
+  [
+   "(?<!\\w)i\\ poče\\ gurnu(?=\\ pomoć)",
+   "i pružaju sigurnu"
+  ],
+  [
+   "(?<!\\w)ih\\ ka(?=\\ posve)",
+   "ih katkad"
+  ],
+  [
+   "(?<!\\w)mole\\ vise(?=\\ molitava)",
+   "mole više"
+  ],
+  [
+   "(?<!\\w)padne\\ red(?=\\ oltar)",
+   "padne pred"
+  ],
+  [
+   "(?<!\\w)i\\ do(?=\\ Njega)",
+   "i da"
+  ],
+  [
+   "(?<!\\w)moli\\ Bo(?=:\\ da)",
+   "moli Boga"
+  ],
+  [
+   "(?<!\\w)milostivo\\ p\\.glegje(?=\\ na)",
+   "milostivo poglegje"
+  ],
+  [
+   "(?<!\\w)blagoslovljen\\ bi(?=\\ molitvu)",
+   "blagoslovljen uz"
+  ],
+  [
+   "(?<!\\w)s\\ molitvami(?=\\ poslije)",
+   "s molitvom i"
+  ],
+  [
+   "(?<!\\w)je\\ on(?=\\ naravski)",
+   "je onda"
+  ],
+  [
+   "(?<!\\w)po\\ ime\\ i(?=,\\ koji)",
+   "po imenu navesti"
+  ],
+  [
+   "(?<!\\w)je\\ živo\\ a(?=\\ To)",
+   "je život"
+  ],
+  [
+   "(?<!\\w)krotke,\\ i(?=\\ pustinjaka)",
+   "krotke, legoše do nogu"
+  ],
+  [
+   "(?<!\\w)svaku\\ odvažnosti;\\ odvratiti;»odvratiti(?=\\ pade)",
+   "svaku odvažnost i"
+  ],
+  [
+   "(?<!\\w)je\\ elika(?=,\\ kaže)",
+   "je velika"
+  ],
+  [
+   "(?<!\\w)puta,\\ a(?=\\ ga)",
+   "puta, kad"
+  ],
+  [
+   "(?<!\\w)je\\ olina(?=\\ suza)",
+   "je dolina"
+  ],
+  [
+   "(?<!\\w)siromašne\\ jeca(?=\\ Evine)",
+   "siromašne djece"
+  ],
+  [
+   "(?<!\\w)naslade\\ O\\.\\ litva(?=\\ je)",
+   "naslade molitva"
+  ],
+  [
+   "(?<!\\w)molitve\\ ću;\\ time(?=,\\ opstojati)",
+   "molitve ćutimo"
+  ],
+  [
+   "(?<!\\w)molitvu\\?\\ »Molitelji\\ i(?=«,\\ veli)",
+   "molitvu? »Molitelju"
+  ],
+  [
+   "(?<!\\w)dvoji,\\ naići(?=\\ morskom)",
+   "dvoji, naliči"
+  ],
+  [
+   "(?<!\\w)Takav\\ čovje(?=\\ ne)",
+   "Takav čovjek"
+  ],
+  [
+   "(?<!\\w)7\\)\\.\\ Ta(?=\\ već)",
+   "7). Tako"
+  ],
+  [
+   "(?<!\\w)pravo\\ p(?=\\)\\ Još)",
+   "pravo b"
+  ],
+  [
+   "(?<!\\w)ono,:\\ o(?=\\ za)",
+   "ono,: što žele"
+  ],
+  [
+   "(?<!\\w)jer\\ znate(?=\\ da)",
+   "jer znade"
+  ],
+  [
+   "(?<!\\w)ja\\ Ivane(?=\\.\\ Ali)",
+   "ja Ivan"
+  ],
+  [
+   "(?<!\\w)livade,\\ ta\\ i(?=\\ im)",
+   "livade, tati"
+  ],
+  [
+   "(?<!\\w)zaštite\\ Bož(?=\\ valja)",
+   "zaštite Božje za noć, moliti ga"
+  ],
+  [
+   "(?<!\\w)općenju\\ 8(?=\\ ljudima)",
+   "općenju s"
+  ],
+  [
+   "(?<!\\w)kao\\ k(?=\\ Onda)",
+   "kao kod jutarnje molitve"
+  ],
+  [
+   "(?<!\\w)ispit\\ sav(?=\\ kako)",
+   "ispit savjesti i promislite bar koji čas"
+  ],
+  [
+   "(?<!\\w)dogagja,\\ pa(?=\\ pobožnost)",
+   "dogagja, na"
+  ],
+  [
+   "(?<!\\w)po\\ dubu(?=\\ svijeta)",
+   "po duhu"
+  ],
+  [
+   "(?<!\\w)Mat\\.\\ :2(?=,\\ 34)",
+   "Mat. :12"
+  ],
+  [
+   "(?<!\\w)ne\\ napusti\\ s(?=«\\.\\ Tim)",
+   "ne napustiš"
+  ],
+  [
+   "(?<!\\w)ili\\ a(?=\\ Marijom)",
+   "ili s"
+  ],
+  [
+   "(?<!\\w)grijeha\\ rastavljeni(?=\\ s)",
+   "grijeha rastavljeno i"
+  ],
+  [
+   "(?<!\\w)istinu\\ maliči(?=\\ zrnu)",
+   "istinu naliči"
+  ],
+  [
+   "(?<!\\w)to\\ činime(?=\\ i)",
+   "to činimo"
+  ],
+  [
+   "(?<!\\w)Riječ\\ sotac(?=«\\ sjeća)",
+   "Riječ otac"
+  ],
+  [
+   "(?<!\\w)Tvoj\\ sin(?=«\\ \\(Luk)",
+   "Tvoj sine"
+  ],
+  [
+   "(?<!\\w)Vidite\\ samu(?=,\\ kako)",
+   "Vidite samo"
+  ],
+  [
+   "(?<!\\w)Riječ:\\ »dana\\ se(?=,\\ označuje)",
+   "Riječ: »danas"
+  ],
+  [
+   "(?<!\\w)danas,\\ jutra(?=\\ ćemo)",
+   "danas, sjutra"
+  ],
+  [
+   "(?<!\\w)svaki\\ dao(?=\\ lomi)",
+   "svaki dan"
+  ],
+  [
+   "(?<!\\w)način:\\ soprostiš(?=\\ li)",
+   "način: oprostiš"
+  ],
+  [
+   "(?<!\\w)kapelu\\.\\ Orida(?=\\ je)",
+   "kapelu. Onda"
+  ],
+  [
+   "(?<!\\w)neprijateljima\\.\\ —\\ Meka(?=\\ budu)",
+   "neprijateljima. — Neka"
+  ],
+  [
+   "(?<!\\w)Jesu\\ ti(?=\\ svi)",
+   "Jesu li"
+  ],
+  [
+   "(?<!\\w)čas\\ nov(?=\\ zasluga)",
+   "čas novih"
+  ],
+  [
+   "(?<!\\w)da\\ nami(?=\\ koju)",
+   "da nam"
+  ],
+  [
+   "(?<!\\w)je\\ odregjenja(?=\\ uvijek)",
+   "je odregjenje"
+  ],
+  [
+   "(?<!\\w)i\\ ga\\-\\.\\ nema(?=\\ njezino)",
+   "i ganemo"
+  ],
+  [
+   "(?<!\\w)pogrješila\\ prot(?=\\ šestoj)",
+   "pogrješila proti"
+  ],
+  [
+   "(?<!\\w)zavjete\\ i\\ jenjati(?=,\\ od)",
+   "zavjete mijenjati"
+  ],
+  [
+   "(?<!\\w)u\\ čisti\\.;\\ listu(?=\\ više)",
+   "u čistilištu"
+  ],
+  [
+   "(?<!\\w)Na\\ dužni(?=\\ dan)",
+   "Na dušni"
+  ],
+  [
+   "(?<!\\w)sakramenat\\ fer(?=\\ tko)",
+   "sakramenat Jer"
+  ],
+  [
+   "(?<!\\w)se\\ dubu(?=\\ i)",
+   "se duhu"
+  ],
+  [
+   "(?<!\\w)od\\ ženidbeni(?=\\ zapreka)",
+   "od ženidbenih"
+  ],
+  [
+   "(?<!\\w)ispovijed\\ fer(?=\\ kako)",
+   "ispovijed Jer"
+  ],
+  [
+   "(?<!\\w)Kod\\ evangielja(?=\\ svetog)",
+   "Kod evangjelja"
+  ],
+  [
+   "(?<!\\w)dulje\\ žao(?=,\\ čekajuć)",
+   "dulje vremena ondje ležao"
+  ],
+  [
+   "(?<!\\w)2\\.\\ Moja(?=\\.\\ 17)",
+   "2. Mojs"
+  ],
+  [
+   "(?<!\\w)utješena,\\ viera(?=\\ ti)",
+   "utješena, vjera"
+  ],
+  [
+   "(?<!\\w)umrla,\\ dogju(?=\\ stavi)",
+   "umrla, dogji i"
+  ],
+  [
+   "(?<!\\w)Veličanstvo\\?\\ Gospodim(?=\\ gospodstva)",
+   "Veličanstvo? Gospodin"
+  ],
+  [
+   "(?<!\\w)živio\\ niiedne(?=\\ molbe)",
+   "živio nijedne"
+  ],
+  [
+   "(?<!\\w)nego\\ o(?=\\]\\ slijedeće)",
+   "nego kod"
+  ],
+  [
+   "(?<!\\w)valja\\ Ni\\ Općenita(?=\\ ispovijed)",
+   "valja upotrijebiti!\n4. Općenitu"
+  ],
+  [
+   "(?<!\\w)to\\ djelima(?=\\ svoj)",
+   "to djelo ima"
+  ],
+  [
+   "(?<!\\w)sto\\ dan(?=\\ forint)",
+   "sto forinti a i jedan"
+  ],
+  [
+   "(?<!\\w)svaki\\ da(?=\\ Zdravomarijo)",
+   "svaki dan Očenaš i"
+  ],
+  [
+   "(?<!\\w)primiti:\\ t(?=\\)\\ trećega)",
+   "primiti: 1"
+  ],
+  [
+   "(?<!\\w)još\\ oprostu(?=\\ deset)",
+   "još oprost od deset"
+  ],
+  [
+   "(?<!\\w)svetom\\ križni\\ t(?=\\.\\ d)",
+   "svetom križu i t"
+  ],
+  [
+   "(?<!\\w)7\\ tom\\)\\ a(?=\\.\\ Protivnici)",
+   "7 10—11"
+  ],
+  [
+   "(?<!\\w)biti:\\ NE\\ 1(?=\\.\\ unutarnje)",
+   "biti: 1"
+  ],
+  [
+   "(?<!\\w)i\\ obećam(?=\\ velike)",
+   "i obeća im"
+  ],
+  [
+   "(?<!\\w)papi\\ još(?=\\ još)",
+   "papi Vjerni, i počeo uvoditi protestantizam u Englesku. Papa osta"
+  ],
+  [
+   "(?<!\\w)slijedeće:\\ a(?=\\)\\ slobodno)",
+   "slijedeće: d"
+  ],
+  [
+   "(?<!\\w)razriješen\\ e(?=\\)\\ Jakost)",
+   "razriješen e"
+  ],
+  [
+   "(?<!\\w)odregjeno\\ il(?=\\ neodregjeno)",
+   "odregjeno ili"
+  ],
+  [
+   "(?<!\\w)Luk\\.\\ Ig,\\ Io(?=\\.\\)\\ Putovao)",
+   "Luk. 19, 10"
+  ],
+  [
+   "(?<!\\w)8,\\ Io(?=\\.\\)\\ Kako)",
+   "8, 19"
+  ],
+  [
+   "(?<!\\w)Tob\\.\\ 0(?=,\\ 17)",
+   "Tob. 6"
+  ],
+  [
+   "(?<!\\w)4,\\ 0(?=\\.\\)\\ Taka)",
+   "4, 6"
+  ],
+  [
+   "(?<!\\w)6,\\ Io(?=\\.\\)\\ Sv)",
+   "6, 10"
+  ],
+  [
+   "(?<!\\w)28\\.\\)\\ 6(?=\\)\\ Drugo)",
+   "28.) b"
+  ],
+  [
+   "(?<!\\w)5,\\ 10(?=\\)\\.\\ Svakako)",
+   "5, 10"
+  ],
+  [
+   "(?<!\\w)Bogu\\ Jednaki\\?\\ Isto(?=\\ se)",
+   "Bogu jednaki? Isto"
+  ],
+  [
+   "(?<!\\w)mijenjati\\ m(?=\\.\\ pr)",
+   "mijenjati n"
+  ],
+  [
+   "(?<!\\w)Mateja\\ \\(10(?=,\\ :\\)\\ kaže)",
+   "Mateja (10, 1"
+  ],
+  [
+   "(?<!\\w)crkvenom\\ zakli(?=\\-\\ 2)",
+   "crkvenom zaklinjanju. 2"
+  ],
+  [
+   "(?<!\\w)na\\ krste\\-\\.\\ \\-\\ niku(?=\\ veleći)",
+   "na kršteniku"
+  ],
+  [
+   "(?<!\\w)kalež,\\ patena\\ korporal\\ i\\ sv(?=\\.\\ odijelo)",
+   "kalež, patena, korporal i sv"
+  ],
+  [
+   "(?<!\\w)i\\ do\\ čaju(?=,\\ pred)",
+   "i doprinijeti žrtvu, da bude proglašena čistom po svećeniku. Taj je zakon, kako u evangjelju čitamo i ista bl. Djevica Marija ispunila, makar na to nije bila obvezana. Taj lijepi primjer nasljeduju kršćanske majke, kad svoje dijete Gospodinu prikazuju i blagoslov primaju. Majka se klekne imajući dijete u naručaju"
+  ],
+  [
+   "(?<!\\w)moli\\ jeti(?=\\ i)",
+   "moli 23. psalam, u kojem se spominju krjeposti, kojima se ima odlikovati kršćanska majka, spominje se takogjer najveće gospodstvo Boga nad svim stvorenim i tako potiče majku na zahvalnost za darovano joj dijete. Onda uvede na stoli svećenik majku u crkvu i to je slika, da ona samo po zaslugama Isusa Krista može Bogu dopadno živjeti"
+  ],
+  [
+   "(?<!\\w)djecu\\ sv(?=\\ dolaska)",
+   "djecu svoju kod njihova"
+  ],
+  [
+   "(?<!\\w)moli\\ psalami(?=\\ De)",
+   "moli psalam"
+  ],
+  [
+   "(?<!\\w)dana\\ kod(?=\\ Boga)",
+   "dana kod"
+  ],
+  [
+   "(?<!\\w)7\\ 10(?=\\),\\ da)",
+   "7 10"
+  ],
+  [
+   "(?<!\\w)Mark\\.\\ a(?=\\ 24)",
+   "Mark. 11,"
+  ],
+  [
+   "(?<!\\w)u\\ životni(?=\\ smrti)",
+   "u životu i"
+  ],
+  [
+   "(?<!\\w)sv\\.\\ sakra\\ i\\ mente(?=,\\ obavivši)",
+   "sv. sakramente"
+  ],
+  [
+   "(?<!\\w)steći,\\ što\\ će\\ mu\\ u\\ vječnosti\\ si\\.\\ gurno(?=\\ od)",
+   "steći, što će mu u vječnosti sigurno"
+  ],
+  [
+   "kad\\ svećenik\\ te\\ pokore\\ ne\\ ću\\ izvršiti,\\ to\\ bi\\ onda\\ od\\ volja\\ zadovoljštinu\\ izvršiti\\ nužni\\ dio\\ sakramenta\\ pokore\\ i\\ Bog",
+   "kad svećenik pokoru zadaje, mislili, te pokore ne ću izvršiti, to bi onda od svećenika podijeljeno odrješenje bilo pred Bogom nevaljano, i nedostojno bi primili sakramenat pokore. Razlog je, jer je volja zadovoljštinu izvršiti nužni dio sakramenta pokore i Bog"
+  ],
+  [
+   "proplaka\\ nad\\ njim«\\ \\(Luk\\.\\ 19,\\ 41\\.\\)",
+   "proplaka nad njim« (Luk. 19, 41.)\nIsus se približava Jeruzalemu, da u nj svečano ugje. Sve je puno slavlja, ali on to slavlje ne dijeli, — on plače! A za što plače? Zato, što Jeruzalem nije hotio upoznati, što mu na spasenje bijaše, jer dan posjeta, vrijeme milosti nije upotrijebio. Zato dogje strašna kazna, što ju Božanski Spasitelj u današnjem evangjelju naprijed prorekao nepokorničkom gradu. Dogjoše Rimljani, opkoliše Jeruzalem i zatvoriše Židove, koji su se k svetkovini vazma u velikoj množini sakupili kao zločince u jednu tamnicu. Doskora se pojavi u gradu, kojemu se ništa nije moglo privesti, nevolja i bijeda sa svih strana, mnoge tisuće padoše u ruke Rimljana i bijahu razapeti. Smrt je tako strašno bijesnila u Jeruzalemu, da se gradska groblja napunila, i da se nije moglo načiniti nekoliko koraka na ulici, a da se ne spotakne o hrpu gladnih i udavljenih Židova. Napokon Rimljani provališe u Jeruzalem, sve što im pod ruku došlo uništiše, krv je tekla potocima, palače i kuće, i isti hram postade plijen vatre, cijeli grad bi razoren i sa zemljom izjednačen. Tako je Gospodin Židove kaznio, jer su proti svim spasonosnim opomenama imali okorjelo srce i ustrajali u nepokori."
+  ],
+  [
+   "i\\ s\\ Tobom\\ proslavljen\\ biti\\ stan\\ blagoslovljenom\\ vodom\\ i\\ govori:\\ Poškropi\\ me",
+   "i s Tobom proslavljen biti."
+  ],
+  [
+   "poškropi\\ bolesnika,\\ prisutne\\ i\\ Gospodine\\ hisopom",
+   "poškropi bolesnika, prisutne i stan blagoslovljenom vodom i govori: Poškropi me Gospodine hisopom"
+  ],
+  [
+   "To\\ su\\ u\\ istinu\\ i\\ da\\ pokorom",
+   "To su u istinu časovi i dani milosti. Bog želi grješnika spasiti za to ga prosvijetljuje i sili ga da razriješi svoju grješnu vezu i da pokorom"
+  ],
+  [
+   "dobrv\\.\\ Općenita\\ ispovijed\\ se",
+   "Općenita ispovijed se"
+  ],
+  [
+   "Mnogi\\ su\\ od\\ njih\\ u\\ svojem\\ poslu\\ na\\.\\ Bog\\ želi\\ grješnika\\ spasiti:\\ za\\ to\\ ga\\ prosvijetljuje\\ i\\ sili\\ ga\\ da\\ razriješi\\ svoju\\ grješnu\\ vezu\\ Boga\\ i\\ spasenje",
+   "Mnogi su od njih u svojem poslu na Boga i spasenje"
+  ],
+  [
+   "pripravu\\ na\\ smrt,\\ 3\\.\\ Za\\ općenitu\\ ispovijed\\ osobito\\ je\\ zgodno\\ vrjeme\\ i\\ sija\\ i\\ jubileja\\.\\ vrijeme\\ misija\\ ijubileja\\.\\ Tu\\ ima",
+   "pripravu na smrt.\n3. Za općenitu ispovijed osobito je zgodno vrijeme misija i jubileja. Tu ima"
+  ],
+  [
+   "Da\\ bolje\\ razumijemo\\ to\\ mjesto,\\ iz\\ svakoga",
+   "Da bolje razumijemo to mjesto, moramo opaziti, da su megju židovskim učenjacima glede bračne rastave bila dva razna mnijenja. Jedno: Ženidba se smije razriješiti samo radi preljuba ili iz vrlo važnih razloga; druga: iz svakoga"
+  ],
+  [
+   "Mojsijev\\ i\\ kaže:\\ samo\\ prel",
+   "Mojsijev i kaže: Ne svaki, nego samo prel"
+  ],
+  [
+   "daje\\ sijevom\\.\\ pravo",
+   "daje pravo"
+  ],
+  [
+   "posljedice\\ slobodnoga\\ staleža\\ za\\ one",
+   "posljedice slobodnoga staleža po mogućnosti poprave, napokon za one"
+  ],
+  [
+   "Isto\\ činite\\ i\\ položaju",
+   "Isto činite i vi, te molite za svoje duhovnike. Molite za sv. oca, koji se za sada nalazi u istom položaju"
+  ],
+  [
+   "Kad\\ zvoni\\ Ove\\ Maria",
+   "Kad zvoni Ave Maria"
+  ],
+  [
+   "takogjer\\ Ove\\ Maria",
+   "takogjer Ave Maria"
+  ],
+  [
+   "presv\\.\\ oli«\\ sakramenta;",
+   "presv. oltarskoga sakramenta;"
+  ],
+  [
+   "PO\\ propisu",
+   "po propisu"
+  ],
+  [
+   "supruga,\\ a\\ te\\ su\\ tri:\\ vjernost;\\ 3,\\ pomaganje\\.",
+   "supruga, a te su tri:\n1. Ljubav;\n2. vjernost;\n3. pomaganje."
+  ],
+  [
+   "na\\ Saula\\ i\\ U\\ dan",
+   "na Saula i Barnabu. U dan"
+  ],
+  [
+   "To\\ su\\ ljudi\\ srce\\ samo",
+   "To su ljudi koji imadu srce samo"
+  ],
+  [
+   "samoga\\ niti\\ Napokon\\ mnogi",
+   "samoga niti na Njega. Napokon mnogi"
+  ],
+  [
+   "a\\ tine\\ misliš",
+   "a ti ne misliš"
+  ],
+  [
+   "skrušenu\\ ispovijed\\ i\\ primiti\\.",
+   "skrušenu ispovijed i sv. pričest dostojno primiti."
+  ],
+  [
+   "sakramentali\\ se\\ utičemo",
+   "sakramentali, kojima se utičemo"
+  ],
+  [
+   "mnoge\\ činjenice\\ Ali\\ crkvi",
+   "mnoge činjenice povjesti. Ali crkvi"
+  ],
+  [
+   "nad\\ njima\\ ima\\ moć«",
+   "nad njima ima gjavao moć«"
+  ],
+  [
+   "svoju\\ djecu\\ za\\ nebo\\ 3\\.\\ Kao",
+   "svoju djecu za nebo uzgajati.\n3. Kao"
+  ],
+  [
+   "blagoslivlja\\ i\\ kod\\ To\\ čini",
+   "blagoslivlja i kod odlaska iz svijeta. To čini"
+  ],
+  [
+   "O\\ potrebi\\ 2\\.\\ o\\ plodovima",
+   "O potrebi molitve, 2. o plodovima"
+  ],
+  [
+   "Zdravo\\ Poslije\\ te",
+   "Zdravo Marijo. Poslije te"
+  ],
+  [
+   "bolesnu\\ dušu\\ treba\\ učiniti",
+   "bolesnu dušu iscijeliti.\nŠto treba učiniti"
+  ],
+  [
+   "trpjeti\\ ili\\ u\\ čistilištu\\.\\ U\\ tom",
+   "trpjeti ili ovdje na zemlji ili u čistilištu. U tom"
+  ],
+  [
+   "blagoslovljena\\ ti\\ megju\\ i\\ blagoslovljen",
+   "blagoslovljena ti megju ženama i blagoslovljen"
+  ],
+  [
+   "n\\.u\\ se\\ ulagivati",
+   "mu se ulagivati"
+  ],
+  [
+   "uzvišenja\\ sv\\.\\.Križa",
+   "uzvišenja sv. Križa"
+  ],
+  [
+   "dobra\\ zapovjegjena,\\ što\\ ju\\ ispo\\-\\ S\\ mislima",
+   "dobra zapovjegjena. S mislima"
+  ],
+  [
+   "do\\-\\ puštate",
+   "dopuštate"
+  ],
+  [
+   "dA\\ ostanu",
+   "da ostanu"
+  ],
+  [
+   "od\\ I000,\\ 10\\.000,\\ I000\\.000",
+   "od 1000, 10.000, 1000.000"
+  ],
+  [
+   "\\&\\)\\ Oprosti\\ na\\ dalje",
+   "b) Oprosti na dalje"
+  ],
+  [
+   "presveto\\-\\ Ime",
+   "presveto Ime"
+  ],
+  [
+   "listopadu\\ I22I\\.",
+   "listopadu 1221."
+  ],
+  [
+   "dogje\\ sA\\ pred",
+   "dogje pred"
+  ],
+  [
+   "stavlja\\ svoje\\ prste\\ u\\.njegove",
+   "stavlja svoje prste u njegove"
+  ],
+  [
+   "prostre\\ «e\\ stol",
+   "prostre se stol"
+  ],
+  [
+   "sklopljena,,ali",
+   "sklopljena, ali"
+  ],
+  [
+   "gdje\\ je\\ 4o\\ dana",
+   "gdje je 40 dana"
+  ],
+  [
+   "se\\ u\\.vijeke",
+   "se u vijeke"
+  ],
+  [
+   "želje\\ i\\.potrebe",
+   "želje i potrebe"
+  ],
+  [
+   "želimo\\ i\\ u:nev",
+   "želimo i u nev"
+  ],
+  [
+   "\\(ps\\-\\ 33,\\ 2\\)",
+   "(ps. 33, 2)"
+  ],
+  [
+   "uzima\\ na\\-\\ sebe",
+   "uzima na sebe"
+  ],
+  [
+   "»De\\ profundis«ili",
+   "»De profundis« ili"
+  ],
+  [
+   "pamet\\ i\\.taka\\ pogrješka",
+   "pamet i taka pogrješka"
+  ],
+  [
+   "činima\\ i\\.propuštanjem",
+   "činima i propuštanjem"
+  ],
+  [
+   "potrošili,\\ u\\.nadi",
+   "potrošili, u nadi"
+  ],
+  [
+   "stvorio,\\ u:ime",
+   "stvorio, u ime"
+  ],
+  [
+   "milostivo\\ p\\.glegje",
+   "milostivo poglegje"
+  ],
+  [
+   "(?<=, )(?=trećega prosinca na blagdan)",
+   "2) "
+  ],
+  [
+   "(?<=, )(?=na blagdan navještenja Marijina)",
+   "3) "
+  ],
+  [
+   "(?<=, )(?=na blagdan uzeća Marijina ili)",
+   "4) "
+  ],
+  [
+   "(?<=, )(?=na dv?.? ?dana svakoga mjeseca, koje si)",
+   "5) "
+  ],
+  [
+   "(?<=, )(?=jedanput u godini, kad je spomen svih pokojnih)",
+   "6) "
+  ],
+  [
+   "(?<=, )(?=jednoć u godini na dan spomena za umrle)",
+   "7) "
+  ],
+  [
+   "(?<=, )(?=napokon za sve članove, u čas)",
+   "8) "
   ]
  ],
  "start": "^•••\\|Preuzvišenomu",

@@ -17,7 +17,7 @@
  "text_file": "ocr_zivot_blazene_djevice_marije_presvete_matere_bozje_1898-josip_pazman",
  "evidence": "PUČKA KNJIŽNICA IZDAVANA DRUŠTVOM SVETOJERONIMSKIM. ŽIVOT BLAŽENE DJEVICE MARIJE PRESVETE MATERE BOŽJE. OD DRA. JOSIPA PAZMANA. ZAGREB. TISAK DIONIČKE TISKARE. 1898. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. (Prvi svezak: od staroga zavjeta do mudraca od istoka, poglavlja 1.–21. Vlastito čitanje snimke, uspoređeno s čitanjem arhiva; prve riječi poglavlja s ukrašenim slovom pročitane su sa slike stranice.)",
  "rights": "Tiskano 1898.; Josip Pazman † 5. XII. 1925.",
- "start": "^PREDGOVOR\\.$",
+ "start": "^••• Posveta",
  "stop": "^Poglavlje 1\\. Marija i stari|^SADRŽAJ",
  "heads": [
   [
@@ -30,6 +30,10 @@
   ]
  ],
  "text": [
+  [
+   "^PRESVETOJ I PREČISTOJ$[\\s\\S]*?^PISAC\\.$",
+   "••• Posveta\n\nPresvetoj i prečistoj bez ljage istočnoga grijeha začetoj preblagoslovenoj i slavnoj Vladarici našoj Bogorodici i vazda Djevi Mariji ovo djelce kakovo da je prikazuje u znak zahvalnosti, poštovanja i odanosti\n\nKako ovako sa svom smjernošću Pisac."
+  ],
   [
    "pogled odaju vanrednu svetost\\n+liki je",
    "pogled odaju vanrednu svetost\ni savršenost života, premda je u djetinjoj jošte dobi. Koliki je"
@@ -1045,6 +1049,10 @@
   [
    "^A i bi bila",
    "A i bi bila"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [

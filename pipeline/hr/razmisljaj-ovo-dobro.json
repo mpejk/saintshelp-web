@@ -15,8 +15,20 @@
  "file": 0,
  "text": [
   [
+   "^RAZMIŠLJAJ OVO DOBRO\\.$",
+   "\nRazmišljaj ovo dobro.\n"
+  ],
+  [
+   "^RAZMIŠLJAJ OVO\\nDOBRO\\n+(?=ISTINE)",
+   ""
+  ],
+  [
    "^• ?",
    ""
+  ],
+  [
+   "\\A[\\s\\S]*?(?=^•?ISTINE VJ)",
+   "\n•Poljubljenomu narodu slovinskomu na jugu!\n\nČim je dielcu ovomu triput doslje izdanomu ponestalo iztisakah, to si i opet uzeh k srdcu i brizi, da ga novim četvrtim izdanjem zamienim. Pa deseći se po srieći u Rimu, tu zadaću načetu u Požegi dočeh u ovom s. gradu. Nadam se, da je «Razmišljaj ovo dobro» s veće pole podosta izpravljeno, budući marljivo mojimi predragimi prijatelji kapitula s. Jeronima razgledano i pravilnijim, ter s toga slastnijim jezikom začinjeno.\n\nPrimi, mili Narode moj! u ime vele prema Tebi ljubavi ovo malo truda moga; primi pod okrilje Tvoje knjigu ovu malašnu doduše, ali dragosti punu, jer odišuću vječnimi i jedino spasovnimi istinami. Odista, ako o njih ozbiljno razmišljati, u srdce ih smjestiti i življenje Tvoje po njih ravnati budeš, uspjeti ćeš brezdvojbeno u svakovrstnoj trajnoj srieći, u pravom napredku i pravoj izobraženosti. Znaj bo i u duši obsvjedočen budi, da se ni jednoga toga blagoslova ne domogneš, ako ti se u življenju Tvomu nauk katolički, jedini čisti i pravi, kako u zrcalu neodsieva. Neprestano dakle hrani si dušu hranom nebeskom; jer težko duši brez nje, kô travici brez rosice.\n\nSpomeni se mene, dragi Narode, u molitvah Tvojih presladkim' srdcima Isusovu i Marijinu namienjenih, i vjeruj, da sam uvjek\n\nU Rimu u oči s. Ignjatija, 1865.\n\nTebi posve odan\n\nO. Vinko Basile, Druž. Is. poslan. apošt.\n\n\n"
   ],
   [
    "^ISTINE\\ VJEKOVITE\\.$",
@@ -107,10 +119,6 @@
    "\n•Dočetak. Tri važna razloga, s kojih ti se čuditi življenju i sliepilu ljudskomu\n"
   ],
   [
-   "^RAZMIŠLJAJ OVO DOBRO\\.$",
-   ""
-  ],
-  [
    "^(?:[Vvi•]{0,2} ?)?(Primjer|Pripoviest|Nauk)[.,]?$",
    "\\n••\\1\\n"
   ],
@@ -185,6 +193,10 @@
   [
    "^\\W{0,3}DJELO TEMELJITE ODLUKE\\W*$",
    "\n•••Djelo temeljite odluke\n"
+  ],
+  [
+   "(?<=\\n\\n)(?:U\\ Rimu\\ u\\ oči\\ s\\.\\ Ignjatija,\\ 1865\\.|Razmišljaj\\ ovo\\ dobro\\.|Tebi\\ posve\\ odan)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "start": "^•",
@@ -207,6 +219,10 @@
  "notes": "^@@",
  "sub": [],
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
   [
    "^\\W*$",
    ""
@@ -2469,5 +2485,6 @@
   "griešne",
   "preljubezljivoga",
   "Neiman"
- ]
+ ],
+ "keep": "⏎⁢$"
 }

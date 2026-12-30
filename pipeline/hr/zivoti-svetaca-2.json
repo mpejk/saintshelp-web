@@ -2,7 +2,7 @@
  "title": "Životi svetaca i svetica Božjih. Travanj, svibanj, lipanj",
  "author": "Franjo Iveković",
  "dates": "1834. – 1914.",
- "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Drugi dio, od 1. travnja do 30. lipnja. Gdje su početni redci na snimci nečitki, stoji […]. Izostavljeni su naslovni listovi, popisi i jedna uvredljiva rečenica o Židovima (5. svibnja, označeno s […])",
+ "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Drugi dio, od 1. travnja do 30. lipnja. Izostavljeni su naslovni listovi i popisi",
  "translator": "",
  "edition": "Zagreb, Knjižara Dioničke tiskare, 1895., drugo popravljeno izdanje",
  "written": "1873. – 1888.",
@@ -394,6 +394,30 @@
   [
    "pušta <i> vednike",
    "pušta […]"
+  ],
+  [
+   "\\[…\\](?= U da-)[\\s\\S]*?svijetli se",
+   "Iz života svakoga sveca možemo se mnogovrsnim krepostima naučiti, no gotovo u svakoga sjaji se gdjekoja krepost većma od drugih, a upravo onu sjajniju krepost treba da osobito motrimo i za njom se povodimo. U današnje svečarice svijetli se"
+  ],
+  [
+   "\\[…\\](?= jučerašnjom svetkovinom)[\\s\\S]*?svetkovinom",
+   "Za jučerašnjom svetkovinom"
+  ],
+  [
+   "\\[…\\](?= ugleda svjetlo)[\\s\\S]*?svjetlo",
+   "I današnji svetac rodi se u istom gradu, u kojem jučerašnja svetica: u Firenci. Filip ugleda svjetlo"
+  ],
+  [
+   "\\[…\\](?= ovoga imena Treći)[\\s\\S]*?Treći",
+   "Sveti Ferdinando kralj Leonski i Kastilski (u Španjolskoj) ovoga imena Treći"
+  ],
+  [
+   "\\[…\\](?= rodi se oko godine 457)[\\s\\S]*?457",
+   "Medardo (narod naš kaže mu i Medur) rodi se oko godine 457"
+  ],
+  [
+   "Mnogim ljudima, koji razmatraju[\\s\\S]*?nema?o?\\. Kratak no potpun odgovor daje nam sv\\.?\\s+Petar veleći \\(II\\. 2, 9; 3, 8\\): ,Zna Gospodin \\S+",
+   "Mnogim ljudima, koji razmatraju ovakve dogagjaje, izliježu se kojekakve naopake misli, te govore: a gdje je Bog, kad dopušta ovakve nepravde? ta svaki pravedni čovjek, samo kad bi mogao, opro bi se onakovu zlikovcu te bi nevina izbavio od njegovih ruku, a zašto Bog to ne čini? upravlja li Bog ovim svijetom?\n\nNa ovakove govore i pitanja može odgovoriti svaki kršćanin, koji zna kršćanski nauk; i mi smo na njih već više puta odgovorili opisujući živote svetaca. Ali kako je češće moći čuti ovakove tužbe, ne će biti s gorega, ako se i opet na njih osvrnemo. Kratak no potpun odgovor daje nam sv. Petar veleći (II. 2, 9; 3, 8): „Zna Gospodin pobožne"
   ]
  ],
  "start": "^••• Travanj",
@@ -473,12 +497,8 @@
  ],
  "fix": [
   [
-   "Židove za koje je papa znao[^.]*\\.",
-   "[…]"
-  ],
-  [
    "pušta <i> vednike",
-   "pušta […]"
+   "pušta pravednike"
   ]
  ],
  "words": {
@@ -1273,7 +1293,60 @@
   "šućenje",
   "šućenjem",
   "žalne",
-  "živovanje"
+  "živovanje",
+  "Ferdinando",
+  "Filip",
+  "Firenci",
+  "Kastilski",
+  "Leonski",
+  "Medardo",
+  "Medur",
+  "Sveti",
+  "Treći",
+  "današnje",
+  "današnji",
+  "drugih",
+  "gdjekoja",
+  "godine",
+  "gotovo",
+  "gradu",
+  "imena",
+  "istom",
+  "jučerašnja",
+  "jučerašnjom",
+  "kaže",
+  "kojem",
+  "kralj",
+  "krepost",
+  "krepostima",
+  "mnogovrsnim",
+  "motrimo",
+  "možemo",
+  "narod",
+  "naučiti",
+  "naš",
+  "njom",
+  "oko",
+  "onu",
+  "osobito",
+  "ovoga",
+  "povodimo",
+  "rodi",
+  "sjaji",
+  "sjajniju",
+  "svakoga",
+  "sveca",
+  "svetac",
+  "svetica",
+  "svetkovinom",
+  "svijetli",
+  "svjetlo",
+  "treba",
+  "ugleda",
+  "upravo",
+  "većma",
+  "Španjolskoj",
+  "života"
  ],
  "keep": "^Pomolimo se"
 }

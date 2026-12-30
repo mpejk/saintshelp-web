@@ -4,7 +4,7 @@
  "dates": "",
  "about": "Zagrebački sveučilišni profesor; razmatranja za svibanj, održana u Senju 1870. i 1871.: o spasenju, grijehu, posljednjim stvarima i životu Isusovu, s primjerima",
  "translator": "",
- "edition": "Drugo ispravljeno izdanje, Zagreb 1897. Izostavljeni su pripomenak, odobrenja i dodatak s redom duhovnih vježba.",
+ "edition": "Drugo ispravljeno izdanje, Zagreb 1897.",
  "written": "1870.–1871.",
  "shelf": "mary",
  "order": 63,
@@ -14,8 +14,8 @@
  "twin": "",
  "evidence": "DUHOVNA RAZMATRANJA. Napisao Dr. Martin Štiglić, kr. sveučilišni profesor, počasni kanonik sv. Jeronima u Rimu i prisjednik biskupskoga stola senjskoga i modruškoga. Drugo ispravljeno izdanje. S dopuštenjem nadbiskupskoga duhovnoga stola u Zagrebu i Sarajevu te biskupskoga u Djakovu. U Zagrebu 1897. (Vlastito čitanje snimke; u arhivu knjiga stoji pod godinom 1907.)",
  "rights": "Tiskano u Zagrebu 1897. (dozvola duhovnoga stola od 27. travnja 1897.). Pisac je bio profesor već prije 1887. i držao je ova razmatranja 1870. i 1871.; godina smrti nije nađena.",
- "start": "^••• Razmatranje prvo",
- "stop": "^Dodatak\\.",
+ "start": "^••• Dozvole",
+ "stop": "^£never",
  "heads": [
   [
    1,
@@ -30,6 +30,18 @@
  "whole": true,
  "run": "^[\\W\\d_]*$",
  "text": [
+  [
+   "^Dozvole: 1 \\| odobrenja\\.$[\\s\\S]*?^Dr\\. M\\. Štiglić\\.$",
+   "••• Dozvole i odobrenja\n\nKako ovako Br. 3194.\n\nVelemožni i veleučeni Gospodine!\n\nVaše djelo „Duhovna razmatranja“ ne samo ne sadržaje ništa, što bi se protivilo vjeri i ćudorednosti, nego će nasuprot biti od velike koristi za kršćanski život te vrlo dobro doći i svećenstvu i puku. S toga Vam ovaj nadbiskupski ordinarijat dozvoljava, da to djelo tiskom izdadete s njegovim „dopuštenjem.“\n\nNadbiskupski duhovni stol. U Zagrebu 26. rujna 1890.\n\nKako ovako Josip Card. Nadbiskup.\n\nVelem. i preč. gospodinu Dru. Martinu Štigliću, sveučilišnomu profesoru u Zagrebu.\n\n„Duhovna razmatranja“, što ih izdaješ lijepa su i dobra. U njima se glavnije istine naše svete vjere tumače za puk jezgrovito, jasno, a i ugodno, tako te čovjek lako prevlada protimbu pokvarene naravi, koja nam ne da čitati knjiga takove ruke. Mora se priznati, da rečena razmatranja razumljivim načinom kršćanina upoznavaju sa kršćanskim životom ter ga gone, da ide tragom, kojim je naš Gospodin hodio. Za to goruće želim, da se ta knjiga čim više u puku raširi, ne bi li mu pripomogla, da se otrese mlitavosti, koja i njemu prijeti, kako je otmeniji svijet na žalost već zahvatila.\n\nKako ovako Sarajevo dne 18. rujna 1890.\n\n† Josip Nadbiskup vrhbosanski.\n\nKako ovako Prečasni gospodine!\n\nDopisom Vašim od 17. kolovoza t. g. priposlane tiskane arke novoga djela, što ga pod naslovom „duhovna razmatranja“ izdati kanite, predao sam na čitanje Monsignoru Dru. Voršaku. Pak jer me je isti izvijestio, da su rečena razmatranja, udešena po sistemu svetog Ignacije Loyole, veoma sgodna i poučna, kojima će se i svećenstvo naše i puk naš doista okoristiti moći: to Vam i ja svoju biskupsku aprobaciju za izdanje toga djela dajem, ovlašćujuć Vas, da ju slobodno na čelu knjige odtisnuti možete.\n\nU Djakovu dne 28. kolovoza 1890.\n\nKako ovako Josip Juraj Biskup.\n\nKako ovako Broj 1752.\n\nKako ovako Prečasni gospodine!\n\nPodneskom Vašim od 27. o. mj. zamoljena dozvola, da smijete po drugi put tiskom izdati Vaše djelo pod naslovom „Duhovna razmatranja“ — ovime Vam se podjeljuje s time, da na naslovnom listu dadete odtisnuti: „S dopuštenjem nadbiskupskog duhovnoga stola zagrebačkoga“.\n\nNadbiskupski duhovni stol. U Zagrebu, 27. travnja 1897.\n\nKako ovako Juraj.\n\n••• Pripomenak\n\nOva sam razmatranja držao u Senju mjeseca svibnja g. 1870. i 1871., a i inače često puta kroz godinu, imenito u svom rodnom mjestu Praputniku i u Zagrebu. Mnogi, koji su ih čuli ili u rukopisu čitali, zamoliše me, da ih tiskom izdam, što evo napokon i činim.\n\nKako se iz kazala vidi, predmet ovim razmatranjima jest takav, da mogu služiti ne samo za svibanjsku pobožnost, nego i drugda u puno raznim prigodama. Mnogo puta kroz godinu dadu se upotrebiti za propovijedi, a zgodna se takogjer čine, da se preporuče i za duhovno čitanje. — Navlastito pako, učiniv ovdje ondje po koju malu promjenu, moći ih je rabiti prigodom duhovnih vježba, jerbo im je gragja u glavnom ona ista, koju ima sveti Ignacije Loyolski u svojoj zlatnoj knjizi „Exercitia Spiritualia“. Pak sam zato i mislio, da ne će biti s gorega, ako pokažem, kako bi se od prilike dala u tu svrhu zgodno podijeliti. Čitatelj naći će tu razdiobu na koncu u „dodatku“, i to za osmo-dnevne, petero-dnevne i tro-dnevne duhovne vježbe.\n\nHoće li se tko kada služiti ovim razmatranjima za svibanjsku pobožnost, to će mu možda dobro doći oni primjeri, koji se nalaze u prvoj polovici.\n\nBudući da sva razmatranja sačinjavaju jednu cjelinu, zato ih u samoj knjizi ne lučim.\n\nU izragjivanju ovih razmatranja rabio sam osobito ascetička djela sv. Alfonza Liguorija, onda „Raccolta di meditazioni“ od A. Ciccolinia, „Il mese dei fiori“ od Klementa Vigne i „Gedanken über die wichtigsten Wahrheiten“ od Humberta.\n\nZahvaljujem veleuč. g. dru. J. Voloviću, što mi je rukopis pregledao i za odobrenje preporučio preč. duhovnoj oblasti.\n\nBilo i neznatno ovo djelce Bogu na veću slavu, a ljudem na spasenje!\n\nU Zagrebu na Malu Gospu 8. rujna 1890.\n\nKako ovako Dr. M. Štiglić."
+  ],
+  [
+   "^Dodatak\\.\\)$[\\s\\S]*?^\\. O presvetom oltarskom kasktnta z$",
+   "••• Dodatak\n\n•••• a) Red za osmo-dnevne duhovne vježbe\n\nPrvi dan. ⏎ 1. O postanku i svrsi čovjeka. ⏎ 2. Sa strahom i trepetom treba raditi o spasenju duše. ⏎ 3. Zašto je Bog stvorio druge stvari? ⏎ 4. O dragocjenosti vremena.\n\nDrugi dan. ⏎ 1. O trovrsnom grijehu. ⏎ 2. O vlastitim grijesima. ⏎ 3. O kazni grijeha. ⏎ 4. O malom grijehu.\n\nTreći dan. ⏎ 1. Kako smrt porazuje tijelo. ⏎ 2. O posebnom sudu. ⏎ 3. O paklu. ⏎ 4. O nebeskom kraljevstvu.\n\nČetvrti dan. ⏎ 1. O Rasipnom sinu. ⏎ 2. O obraćenju Marije Magdalene. ⏎ 3. O dvjema zastavama. ⏎ 4. O ispovijedi.\n\nPeti dan. ⏎ 1. O pobožnim pastirima. ⏎ 2. O bijegu u Misir (Egipat). ⏎ 3. O Isusovom življenju od dvanaeste do tridesete godine. ⏎ 4. Isus napastovan u pustinji.\n\nŠesti dan. ⏎ 1. Isus goni prodavaoce iz hrama. ⏎ 2. Isus sa pet hljebaca i dvije ribe nahranjuje pet tisuća ljudi. ⏎ 3. Isus uskrisuje Lazara i večera u kući Simona gubavoga. ⏎ 4. O svečanom ulazu Isusovom u Jeruzalem.\n\nSedmi dan. ⏎ 1. Isus u vrtu Getsemanu. ⏎ 2. Isus pred Pilatom. ⏎ 3. Isus predan na smrt, odveden na Kalvariju i raspet. ⏎ 4. Isus visi na križu.\n\nOsmi dan. ⏎ 1. Isus uskrsnu od mrtvih. ⏎ 2. Isus se javi Mariji Magdaleni. ⏎ 3. Isus se javi svojim učenicima. ⏎ 4. O presvetom oltarskom sakramentu.\n\n•••• b) Red za petero-dnevne duhovne vježbe\n\n1. O postanku i svrsi čovjeka. ⏎ 2. O spasenju duše. ⏎ 3. O spasenju tijela. ⏎ 4. Zašto je Bog stvorio druge stvari?\n\nDrugi dan. ⏎ 1. O trovrsnom grijehu. ⏎ 2. O vlastitim grijesima. ⏎ 3. O kazni grijeha. ⏎ 4. Što je Isus za grijeh trpio.\n\nTreći dan. ⏎ 1. Smrt promatrana osjetilima. ⏎ 2. O općenitom sudu. ⏎ 3. O paklu. ⏎ 4. O dvjema zastavama.\n\nČetvrti dan. ⏎ 1. O utjelovljenju Sina Božjega (počam od točke 1.). ⏎ 2. O očišćenju Marijinu i prikazanju Isusovu u hramu. ⏎ 3. Isus tvori prvo čudo na svadbi u Kani. ⏎ 4. O zadnjoj večeri.\n\nPeti dan. ⏎ 1. Isus uhvaćen i odveden k Ani. ⏎ 2. Isus pred Irudom. ⏎ 3. O Isusovom pogrebu. ⏎ 4. O Isusovom uzašašću na nebo (počam od točke 1.).\n\n•••• c) Red za tro-dnevne duhovne vježbe\n\nPrvi dan. ⏎ 1. O postanku i svrsi čovjeka. ⏎ 2. O spasenju duše. ⏎ 3. Zašto je Bog stvorio druge stvari? ⏎ 4. O zloći grijeha.\n\nDrugi dan. ⏎ 1. O smrti otvrdnutog i obraćenog grješnika. ⏎ 2. O vječnosti paklenih muka. ⏎ 3. O obraćenju sv. Petra. ⏎ 4. O ispovijedi.\n\nTreći dan. ⏎ 1. O svečanom ulazu Isusovom u Jeruzalem. ⏎ 2. O zadnjoj večeri. ⏎ 3. Isus pred Kajfom. ⏎ 4. O presvetom oltarskom sakramentu."
+  ],
+  [
+   "^445$",
+   "£never"
+  ],
   [
    "^8\\ Razmatranje\\ prvo$(?=\\s*\\n+zasadi\\ tu\\ klicu\\ krjeposti\\ u\\ srce,\\ tko\\ da\\ nam\\ ju\\ goji\\ i)",
    ""
@@ -8702,6 +8714,10 @@
   [
    "pomno slušaj\\. Jedan",
    "pomno slušaj. „Jedan"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [

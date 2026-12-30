@@ -15,6 +15,10 @@
  "twin": "",
  "fix": [
   [
+   "\\s*⏎⁢",
+   ""
+  ],
+  [
    "(?<!\\w)KkojI(?!\\w)",
    "koji"
   ],
@@ -3035,6 +3039,10 @@
   [
    "(?<=[a-zčćšž“»).,]) ?[*'!’]+(?= [A-ZČĆŠŽĐ(]|$)",
    ""
+  ],
+  [
+   "(?<=\\n\\n)(?:LAV\\ PP\\.\\ XIII\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "start": "^• ?SLAVENSKIM HODOČAS",
@@ -3072,5 +3080,6 @@
  "rename": {
   "Poglavje II. S. Metod izabran Poklisarom „a latere“ k Slavenima povraća se u Moravsku. Suprotivštine i patnje pretrpljene. Osvadjen, opet se povraća u": "Poglavje II. S. Metod izabran Poklisarom „a latere“ k Slavenima povraća se u Moravsku. Suprotivštine i patnje pretrpljene. Osvadjen, opet se povraća u Rim na poziv Ivana VIII. Pripoznat je zdravim i katoličkim njegov nauk. Odobrena je liturgija u Slavenskom jeziku",
   "Poglavje III. S. Metod pohvaljen Ivanom VIII povraća se u Moravsku. Obrati na Hristovu vjeru Česki narod. Naviesti s. Vangjelje mnogim Slavenskim plem": "Poglavje III. S. Metod pohvaljen Ivanom VIII povraća se u Moravsku. Obrati na Hristovu vjeru Česki narod. Naviesti s. Vangjelje mnogim Slavenskim plemenima i osnuje Crkve. Povrati se u Moravsku. Njegova smrt i pogreb"
- }
+ },
+ "keep": "⏎⁢$"
 }

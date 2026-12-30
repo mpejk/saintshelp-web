@@ -26,6 +26,7 @@ dryness:aridity desolation|boring:weariness tepidity|bored:weariness|lukewarm:te
 god's will:divine will|calling:vocation|vocation:state of life calling|discernment:discern counsel|decision:counsel deliberation choose|decide:counsel choose|purpose:end created|meaning:end created|future:providence morrow|trust:confidence|control:resignation providence|surrender:abandonment resignation
 doubt:faith doubts|doubts:faith|atheist:unbeliever faith|believe:faith|suicide:despair|suicidal:despair hope|hopeless:despair hope|despair:hope|failure:falls courage|failed:falls courage|discouraged:discouragement courage|give up:perseverance discouragement|perseverance:persevere
 happy:happiness joy|happiness:beatitude joy|gratitude:thanksgiving|grateful:thanksgiving gratitude|thankful:thanksgiving|kindness:charity meekness|kind:charity meekness|gentle:meekness gentleness|racism:neighbour hatred|justice:just|abortion:infants murder|war:peace enemies|politics:rulers kings
+swearing:oaths swear blaspheme cursing profane|swear:oaths blaspheme cursing profane|cursing:blaspheme profane oaths|impure:impurity chastity lust temptations|worthless:dignity precious value|cheating:adultery unfaithful|cheated:adultery unfaithful|affair:adultery|adultery:unfaithful husband wife|drugs:drunkenness habit prodigal|gay:sodom chastity lust|inheritance:covetousness divide|honour:devotion veneration|honor:devotion veneration
 afterlife:eternal life|heaven:paradise eternal|hell:eternal punishment|purgatory:departed prayers|devil:demons satan|demon:demons devil|demons:devil|angel:angels|temptation:tempted|tempted:temptation|habit:custom|clothes:apparel dress|makeup:adornment|makeup:adorning|food:gluttony meats|overeating:gluttony|eating:gluttony|sleep:sleep
 `));
 
@@ -74,6 +75,9 @@ export function isCroatian(q, hint = false) {
   return c.known > 0 && (hint || c.stop > 0) && en === 0 && (c.stop + c.known) / c.ws.length > 0.6 && !c.ws.some((w) => MODERN.has(w));
 }
 
+// words that carry a sentence but say nothing of what is asked: they count little, and a passage need not hold them
+const LIGHT = new Set("cope coping deal dealing handle handling stop start quit find finding know need keep keeps get getting going go goes try trying make happen happens feel feeling want help tell exist exists improve overcome learn become manage".split(" ").map(stem));
+
 // Question → { weights: term → weight for the word index, text: English wording for the meaning search }
 export function expand(q, hint = false) {
   const weights = new Map(), add = (w, x) => { for (const t of terms(w)) if (!(weights.get(t) >= x)) weights.set(t, x); };
@@ -82,6 +86,7 @@ export function expand(q, hint = false) {
   add(text, 1);
   const extra = [], groups = new Map([...weights.keys()].map((t) => [t, []]));      // each word asked, with the words that may stand for it
   for (const w of new Set(rawWords(text))) { const m = MODERN.get(w); if (m) { const own = terms(w)[0]; if (groups.has(own)) groups.get(own).push(...terms(m)); add(m, 0.45); extra.push(m); } }
+  if ([...groups.keys()].some((t) => !LIGHT.has(t))) for (const t of [...groups.keys()]) if (LIGHT.has(t)) { groups.delete(t); weights.set(t, 0.4); }
   return { weights, text, extra: extra.join(" "), foreign: hr, sure, groups: [...groups].map(([t, l]) => [t, ...l]) };
 }
 export { stem };

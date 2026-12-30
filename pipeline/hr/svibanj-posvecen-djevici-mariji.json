@@ -874,6 +874,10 @@
   [
    "^\\W*(Molitva|Melitva)\\W*$",
    "\n•••• Molitva\n"
+  ],
+  [
+   "(?<=\\n\\n)(?:Magnificat\\ anima\\ mea\\ Dominum\\ etc\\.|Na\\ slavu\\ T\\ radosti\\ B\\.\\ D\\.\\ Marije\\.|V\\.\\ Moli\\ za\\ nas\\ sveta\\ Bogorodice!|V\\.\\ Moli\\ za\\ nas\\ sveta\\ Bogorodice\\.|R\\.\\ Sveta\\ Bogorodice\\ moli\\ za\\ nas!|Slava\\ Ocu\\ itd\\.\\ Kako\\ bijaše\\ itd\\.|Quam\\ terra,\\ pontus,\\ sidera\\ ete\\.|11\\.\\ Majko\\ draga!\\ ti\\ nas\\ brani,|Djelo\\ vjere,\\ ufanja\\ i\\ ljubavi\\.|R\\.\\ I\\ ona\\ zače\\ po\\ Duhu\\ svetom\\.:|V\\.\\ Kruh\\ s\\ neba\\ podao\\ si\\ njima|V\\.\\ Bože\\ na\\ pomoć\\ moju\\ nastoj\\.|Magnificat\\ anima\\ mea\\ Dominum\\.|Isukrst\\ je\\ na\\ križ\\ uzdignut\\.|Zatim\\ reci\\ s\\ podvornikom:\\ \\-:|V\\.\\ Moli\\ za\\ nas\\ sveti\\ Josipe!|Sina\\ božjeg\\ itd\\.\\ vidi\\ gore\\.|Misnik\\ razdijeljuje\\ Ostiju\\.|Molitve\\ prije\\ ispovijesti\\.|Quem\\ terra\\ pontus\\ sidera\\.|Na\\ posljednim\\ molitvama\\.|Pristup\\ ili\\ introitus\\.|R\\.\\ Kako\\ bijaše\\ i\\ t\\.\\ d\\.|Misnik\\ otkriva\\ kalež\\.|Svi\\ dopremo\\ do\\ raja\\.|V\\.\\ Slava\\ Ocu\\ i\\ t\\.\\ d\\.|Misnik\\ počinje\\ misu\\.|Misnik\\ ide\\ k\\ Otaru\\.|Misnik\\ umiva\\ ruke\\.|Na,Ite\\ missa\\ est\\.“|Rad\\?\\ dobra\\ tolika,|Kraljice\\ angjela\\-|Alma\\ Redemptoris\\.|Molitva\\ po\\ misi\\.|I\\.\\ Aug\\.\\ Kaznačić|J\\.\\ V\\.\\ Đetondi\\.|Na\\ evangjelje\\.|Na\\ blagoslovu\\.|J\\.\\ V\\.\\ Betondi\\.|Na\\ molitvama\\.:|Iz\\ pjesme\\ 102\\.|2\\ Pomolimo\\ se\\.|Na,Agnus\\ Dei\\.“|Na\\ uzvišenje\\.|Na\\ poslanici\\.|Nalješković\\.|Nalješković,|goslovljena\\.|Pomolimo\\ se\\.|Na\\ predpjev\\.|Baro\\ Betera\\.|Zatim\\ reci:|Na\\ Oče\\ naš\\.|B\\.\\ Betera\\.|Kanavelić\\.|B\\.\\ Betera,|\\(Namjena\\.\\)|Vitaljić\\.|Gjergjić\\.|Kanižlić,|Primović,|Aquilini\\.|Primović\\.|Vitaljić,|Vitaljić|Marulić\\.|Radić\\.|Štuk\\.|Rad\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "run": "^[\\W_]*(\\d|l|i|0|o|O|j)?[\\W_]*\\d{0,3}[\\W_]*%?\\d?[\\W_]*$|^Digitized|G[o0]+gle|^\\d{1,2}$|^Km$|^boji$|^\\.?\\W?ai?\\W?$",
@@ -1386,6 +1390,10 @@
   "žaše": "žaše"
  },
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
   [
    "(?<=[.!?…“])\\s*(['«‘:/>-]+|\\bX|\\bj|\\bU|\\bS|\\bboji|\\.|> «)$",
    ""
@@ -5129,5 +5137,7 @@
   "ishode",
   "odabrava",
   "alojiž"
- ]
+ ],
+ "foreign": 2,
+ "keep": "⏎⁢$"
 }

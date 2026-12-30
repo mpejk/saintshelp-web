@@ -1,1 +1,1 @@
-{"weight": {"near": 0.48, "sure": 0.68, "answer": 0.28, "spread": 0.14, "floor": 0.17, "far": 0.25, "lex": 0.3, "cover": 0.1, "held": 0.12, "prior": 0.1, "steer": 0.3, "whole": 0.66, "clear": 0.12, "off": 0.03}, "total": 104510, "dim": 384, "bits": 2, "scale": 0.05041138827800751}
+{"weight": {"near": 0.48, "sure": 0.68, "answer": 0.28, "spread": 0.14, "floor": 0.17, "far": 0.25, "lex": 0.3, "cover": 0.1, "held": 0.12, "prior": 0.1, "steer": 0.15, "known": 0.7, "whole": 0.66, "clear": 0.12, "off": 0.03}, "total": 104510, "dim": 384, "bits": 2, "scale": 0.05041138827800751}

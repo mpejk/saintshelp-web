@@ -11,8 +11,8 @@
  "ia": "kita_duhovnoga_cvica_molitvenik_1885-nikola_roglic",
  "evidence": "Kita duhovnoga cvića: Istine vikovičnje svetoga Alfonsa Ligorija i različite molitve. Po četvrti put skitio Nikola Roglić misnik. Arcibiskupovim dopušćenjem. U Zadru, Brzotiskom Špira Artale, 1885. — Predgovor: „Kita nosi prinešene u naš jezik Istine Vikovičnje, složene slatno od Svetog Alfonsa Ligorija.“ — Reimprimatur. Ex Archiepiscopali Curia Jaderae die 6 Juni 1885. Petrus-Domnius Archiepiscopus. Ovdje su samo Istine vikovičnje i razmišljanja O muci Isukrsta Spasitelja (str. 27–111).",
  "rights": "Sv. Alfonso † 1787. Prijevod Nikole Roglića, misnika, tiskan je već 1885. u četvrtom izdanju; godina prevoditeljeve smrti nije nađena.",
- "start": "^•Istine",
- "stop": "^Kazmišljaj\\.",
+ "start": "^•Način kako",
+ "stop": "^£never",
  "notes": "^@@",
  "heads": [
   [
@@ -26,6 +26,18 @@
  ],
  "untitled": ".",
  "text": [
+  [
+   "^NAČIN KAK0 RAZMIŠLJATI\\.$[\\s\\S]*?^i priveo nas u život vičnji\\. Amen\\.$",
+   "•Način kako razmišljati\n\nZa razmišljanje, hoće ti se tri stvari.\n\nI. Najprije: valja da se na razmišljanje pripraviš, zato: 1. Promisli da si prid Bogom: pokloni mu se, i ponizi se. 2. Pitaj milost u Boga, da možeš dobro razmisliti onu istinu, koju namišljaš razmišljati, i prosi odvitovanje pričiste Divice Marije, svoga Andjela Čuvara, i svih Svetih. 3. Svrni pamet na ono, što ti je razmišljati.\n\nII. Pozatim: 1. Razmišljaj potihano, što si stao razmišljati. 2. Uzbudjivaj u sebi različita bogomiona ganuća, kako donosi razmišljanje. 3. Odlučuj temeljito, da ćeš prigrliti, što ti razmišljanje kaže da je dobro, a da ćeš odbaciti, što kaže da je zlo.\n\nIII. Napokon: kad si svršio razmišljanje: 1. Zahvali Bogu na dobrim mislima, i na prosvitljenju, što si primio u razmišljanju. 2. Pokloni Bogu, što si u razmišljanju odlučio učiniti. 3. Prosi u Boga milost, da izvršiš podpuno, što si u razmišljanju odlučio, pa zovi u pomoć pričistu Divicu Mariju, svoje svete Odvitnike, sve Andjele i sve Svete.\n\n••Molitva prije razmišljanja\n\nBože moj, ja stanovito virujem da sam prid tvojim neizmirnim Božanstvom. Ja ti se nevoljni grišnik klanjam priduboko. Priznajem, Bože moj, da sam dostojan svake pedipse, jer sam grišeći uvridio Tebe, moga Boga pridobroga: ali se kajem svim srdcem. Molim Te, mili Bože, da mi prostiš. Odlučujem, s pomoću tvojom, da Te ne ću već uvriditi.\n\nProsvitli, Bože moj, moju pamet i ražeži moje srdce, da se ovim razmišljanjem moja duša okoristi.\n\nPričista Divice Marijo, Andjele moj Čuvaru, svi Sveti i Svetice Božiji, molite se za me.\n\nSveti Otac Papa Benedikto XIV podilio je 7 godina Prošćenja svim onim, koji za pô ure na dan razmišljaju koju istinu vikovičnju; a Podpuno Prošćenje onim, koji to čine svagdano za misec dana, pa se izpovide i pričeste.\n\n••Po razmišljanju\n\nHvale ti uzdajem, Bože moj, na prosvitljenju, s kojim si me u ovom razmišljanju prosvitlio. Kajem se, što sam se hrdjavo podnio prid neizmirnim tvojim Božanstvom.\n\nPoklanjam Ti sve, što sam odlučio učiniti: da ću se pokoriti, i onoga griha ostaviti, kojim sam Te većma uvridio (imenuj grih). Ti mi uto daj milost, da izpunim što sam odlučio.\n\nPričista Divice, moli za me, i odvituj moju prošnju prid pristoljem tvoga Božanstvenoga Sina — Sveti moji Odvitnici, molite se za me.\n\nBogu hvala! Slava svetim! Pokoj mrtvim! Božja pomoć umirućim! Andjeoska družba putnicim! Marija molitve primila, i pridragomu se svomu Sinu Isukrstu molila, nami milost izprosila, i pomogla nas u svim našim potribam duševnim i tilesnim!\n\nBlagoslov Boga Svemogućega, Otca, i Sina, i Duha Svetoga, sašao na nas, i priveo nas u život vičnji. Amen."
+  ],
+  [
+   "^Kazmišljaj\\.$[\\s\\S]*?^ca Gospina, kako ćeš naći u Kitt\\.$",
+   "••Razmišljaj. Žalosti Pričiste Divice Marije\n\nI. Razmišljaj, kako Isus, znajući da mu je već prispilo vrime smrti, pohodi svoju milu Majku Divicu Mariju: zahvaljuje joj na svem, što je učinila i pritrpila za ljubav njegovu; pa po zadnji put oprašta se š njom i polazi. Na to ostane Blažena Gospa sirotica tužna, pa, sklonivši se na molitvu, motri u duhu sve muke miloga joj sina: motri ga, da skončaje, i da se poti krvlju; vidi da pada licem na zemlju, zapušćen od svakoga: plače Gospa i tuži, što svomu Isusu ne može u ništo da priskoči. Vidi Gospa Isusa; vidi Petra da ga niče: vojnike da ga vežu, i razdiru; krvnike da ga gnjave; sudce da ga osudjuju: vidi svoga Isusa zapljuvana, zaušena, pogrdjena, obučena kao lûdu. Broji one nemile udarce, one ljute biče, što razdiru Isusovo tilo, a njoj majčino srdce: vidi da mu krv strahovito cipa po svuda; vidi mu kožu omaknutu, pût razderanu, kosti oguljene; vidi ga svega u zgolja rani. Čuje da puk viče: Hoćemo zdrava, prosta Barabu! na križ Isusa! Ah! mili Sinko, vapije Gospa raztužena, jeda ti itkoga na pomoć? Svi su te zapustili! Da bi ti mogla barem ja u što priteći i pomoći! Ah mili Sinko: O moj Bože, strašne muke! A ti, dušo moja, što radiš? Isus prolije krv, Gospa plače četvorostrukim suzam: ajde cvili i ti, dušo moja, koja si svojim grisima bila uzrok Isusovoj muci i Gospinoj žalosti.\n\nII. Razmišljaj potom i ovo: Pošto začu Gospa, da je Isus osudjen na smrt, trče da se š njim oprosti po zadnji put; čim idje putem, vidi da pronose orudje za gorku muku odredjeno; susrita svoga Isusa okrunjena trnjem, zametnuta križem; vidi da mu krv teče po svuda iz razderana tila; vidi pakosnjake da ga nogam gruaju, da ga potežu kao Janjca na brdo Kalvarij. Prati tužna Gospa svoga Isusa. Kad dopriše na brdo, to veći je dopadaju jadi; gleda da svlače haljine Isusu, i da ga pribiju na križ; gleda da mu uzkraćuju srčak vode, a da mu pokučuju kvasine ožučene; čuje Isusa da tuži; čuje da nju ostavlja Ivanu za Majku, a Ivana Njoj za sina. Donajposli čuje Isusa da priporučuje svoj duh Otcu, i pokle dahnu jako, vidi ga mrtva; pozatim vidi da mu nemilo kopljem probiju svete prsi, donapokon vidi ga pokopana u grebu, gdi Ona ostavlja zakopano svoje srdce. Mili Bože! jada, muke po Gospu. Dušo moja, prati Blaženu Divicu Mariju, plači svim srdcem š njome, sažaljuj joj se muci, udri š njom u plač, ljubi tu milu Majku, koja za ljubav tvoju prikomirno trpi i tuguje.\n\nPlod I. Sažaljuj se Gospi na muci, i nasliduj je ustrpljivo u tuzi.\n\nPlod II. Svake subote govori Krunicu na čast raztuženoga Srdca Gospina, kako ćeš naći u Kiti."
+  ],
+  [
+   "^— 116 —\\nNAČIN$[\\s\\S]*?^KAKO SLUŠATI SVETU MISU$",
+   "£never"
+  ],
   [
    "na 0-\\nnom",
    "na onom"
@@ -931,6 +943,10 @@
   [
    "(?<![^\\W\\d_])it(?![^\\W\\d_])",
    "i"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [

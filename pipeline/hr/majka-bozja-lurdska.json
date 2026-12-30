@@ -142,6 +142,10 @@
   [
    "(?<=\\w) [—–](\\n+)(?=\\S)",
    "\\1— "
+  ],
+  [
+   "(?<=\\n\\n)(?:18\\.\\ Prizivanje\\ sv\\.\\ imena\\ Isusova,|U\\ Požegi\\ 1\\.\\ svibnja\\ 1892\\.\\ I\\.\\ H\\.|19\\.\\ Prizivanje\\ imena\\ Marijina\\.|12\\.\\ Moj\\ Isuse,\\ milosrdje!|Otče\\ naš;\\ Zdravo,\\ Marijo!|Gospodine,\\ smiluj\\ se!|Kriste,\\ usliši\\ nas!|Zdravo,\\ Marijo\\ itd\\.|Kriste,\\ smiluj\\ se!|Kriste,\\ čuj\\ nas!\\.|Pomolimo\\ se\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "start": "^••• Predgovor k prvom",
@@ -191,6 +195,10 @@
  ],
  "fix": [
   [
+   "\\s*⏎⁢",
+   ""
+  ],
+  [
    "⁠",
    ""
   ]
@@ -203,5 +211,6 @@
   "napolak",
   "potankostih",
   "proštenjište"
- ]
+ ],
+ "keep": "⏎⁢$"
 }

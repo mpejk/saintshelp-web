@@ -521,9 +521,17 @@
   [
    "(?<= )[—–]$",
    "— "
+  ],
+  [
+   "(?<=\\n\\n)(?:149\\.\\ Kako\\ glasi\\ pozdrav\\ angjelov\\?|3\\)\\ Koj\\ nam\\ uzpirio\\ goruću\\ ljubav!|137\\.\\ Što\\ je\\ posljednje\\ pomazanje\\?|9\\.\\ Nepoželi\\ žene\\ bližnjega\\ svoga\\.|81\\.\\ Koje\\ su\\ osobite\\ vrsti\\ grieha\\?|10\\.\\ Je\\ li\\ Bog\\ počeo\\ kada\\ živjeti\\?|Puk\\.\\ Koji\\ se\\ ufaju\\ u\\ tebe,\\ Bože!|A\\.\\ Proti\\ kojoj\\ zapovjedi\\ božjoj\\.|Puk\\.\\ Ni\\ sin\\ zloće\\ nenahudio\\ nam!|87\\.\\ Tko\\ je\\ kršćanski\\ kriepostan\\?|77\\.\\ Ima\\ li\\ razlike\\ medju\\ griesi\\?|1\\)\\ Koj\\ nam\\ pomnožio\\ pravu\\ vjeru!|123\\.\\ Što\\ je\\ svetotajstvo\\ pokore\\?|27\\.\\ Kako\\ su\\ se\\ zvali\\ prvi\\ ljudi\\?|Nebo\\ je\\ mjesto\\ vječnoga\\ veselja\\.|40\\.\\ Kakova\\ je\\ čudesa\\ činio\\ Isus\\?|2\\)\\ Koj\\ nam\\ oživio\\ tvrdo\\ ufanje!|57\\.\\ Koje\\ duše\\ idu\\ u\\ čistilište\\?|\\(Od\\ početka\\ korizme\\ do\\ Uzkrsa\\.\\)|5\\.\\ Nepiruj\\ u\\ zabranjeno\\ vrieme\\.|Sveć\\.\\ Moli\\ za\\ nas\\ sveti\\ Josipe!|Puk\\.\\ Proti\\ našim\\ neprijateljem\\.|D\\.\\ griehom\\ proti\\ duhu\\ svetomu\\.|3\\)\\ Kojega\\ si,\\ djevice,\\ rodila\\.|13\\.\\ Je\\ li\\ svaka\\ ova\\ osoba\\ Bog\\?|Sveć\\.\\ Molimo\\ za\\ papu\\ našega\\ I\\.|92\\.\\ Koj\\ je\\ put\\ do\\ savršenstva\\?|79\\.\\ Zašto\\ je\\ grieh\\ toliko\\ zlo\\?|1\\)\\ Koj\\ je\\ uzkrsnuo\\ od\\ mrtvih\\.|62\\.\\ Koja\\ je\\ najveća\\ zapovjed\\?|Puk\\.\\ I\\ k\\ tebi\\ dopro\\ glas\\ moj!|147\\.\\ Kako\\ glasi\\ „Otče\\ naš!\\ u\\?|2\\.\\ Što\\ nam\\ treba\\ zato\\ činiti\\?|126\\.\\ Što\\ imamo\\ zatim\\ učiniti\\?|43\\.\\ Što\\ je\\ za\\ nas\\ trpio\\ Isus\\?|64\\.\\ Zašto\\ imamo\\ Boga\\ ljubiti\\?|Sveć\\.\\ Molimo\\ za\\ vjerne\\ mrtve\\.|2\\)\\ Koj\\ je\\ za\\ nas\\ bio\\ bičevan\\.|5\\)\\ Koj\\ je\\ za\\ nas\\ bio\\ propet\\.|Ima\\ posebni,\\ odmah\\ po\\ smrti\\.|78\\.\\ Je\\ li\\ grieh\\ veliko\\ zlo\\?|10\\.\\ Nepoželi\\ tudjega\\ blaga\\.|69\\.\\ Kada\\ ljubimo\\ bližnjega\\?|48\\.\\ Što\\ će\\ biti\\ prije\\ suda\\?|21\\.\\ Skrbi\\ li\\ Bog\\ i\\ za\\ nas\\?|3\\)\\ Posvetba\\ i\\ 4⁠\\)\\ Pričest\\.|9\\.\\ Možemo\\ li\\ Boga\\ vidjeti\\?|Puk\\.\\ I\\ brani\\ jih\\ sa\\ Siona\\.|85\\.\\ Koji\\ su\\ tudji\\ griesi\\?|2\\)\\ Koj\\ je\\ uzišao\\ na\\ nebo\\.|106\\.\\ Zašto\\ se\\ ovako\\ zove\\?|58\\.\\ Koje\\ duše\\ idu\\ u\\ nebo\\?|Svaki\\ čovjek\\ bez\\ razlike\\.|117\\.\\ Što\\ je\\ sv\\.\\ pričest\\?|142\\.\\ Što\\ će\\ reći\\ moliti\\?|E\\.\\ kojim\\ tudjim\\ griehom\\.|Sveć\\.\\ Spasi\\ sluge\\ svoje\\.|Pet\\ otajstvah\\ radostnih\\.|Pet\\ otajstvah\\ žalostnih\\.|36\\.\\ Tko\\ je\\ Isusova\\ mati\\?|Nasljedovanje\\ Isukrsta\\.|144\\.\\ Kada\\ imamo\\ moliti\\?|\\(Od\\ Uzkrsa\\ do\\ došašća\\.\\)|67\\.\\ Tko\\ je\\ nas\\ bližnji\\?|35\\.\\ Gdje\\ se\\ rodio\\ Isus\\?|1\\.\\ Zašto\\ smo\\ na\\ svietu\\?|143\\.\\ Kako\\ imamo\\ moliti\\?|H\\.\\ Izpituj\\ se\\ napokon:|51\\.\\ Što\\ će\\ zatim\\ biti\\?|65\\.\\ Kada\\ ljubimo\\ Boga\\?|Pet\\ otajstvah\\ slavnih\\.|Franjo\\ Sic,\\ kateketa\\.|39\\.\\ Što\\ je\\ učio\\ Isus\\?|6\\.\\ Nesagrieši\\ bludno\\.|59\\.\\ Tko\\ ide\\ u\\ pakao\\?|34\\.\\ Je\\ li\\ Isus\\ Bog\\?|C\\.\\ glavnim\\ griehom\\.|8\\.\\ Zna\\ li\\ Bog\\ sve\\?|52\\.\\ Što\\ je\\ pakao\\?|75,\\ Što\\ je\\ grieh\\?|26\\.\\ Što\\ je\\ duša\\?|53\\.\\ Što\\ je\\ nebo\\?|7\\.\\ Gdje\\ je\\ Bog\\?|6\\.\\ Što\\ je\\ Bog\\?|Izpitavaj\\ se:|7\\.\\ Neukradi\\.|Pomolimo\\ se!|5\\.\\ Neubi\\.|Molitva\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
   [
    "i d r u ž i c a m i",
    "i družicami"
@@ -2296,5 +2304,7 @@
   "živinicom"
  ],
  "notes": "^[^\\w]{0,2}[\\dlIiT#a]{0,2} ?\\) ?(?:[IVX]+\\. ?|\\d\\. ?)?[A-ZČĆŠ]\\w+\\.?,? (?:ep\\. |\\w+\\. )?\\d|^[lT\\W]{1,3} ?\\) [A-Z]|^\\*+ ?\\) ",
- "poems": 44
+ "poems": 44,
+ "foreign": 2,
+ "keep": "⏎⁢$"
 }

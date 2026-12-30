@@ -37,6 +37,10 @@
  "titled": false,
  "text": [
   [
+   "(?<=dana oprosta)[ ,.:;'I]*$",
+   "."
+  ],
+  [
    "^SADRŽAJ\\.$",
    "\n§A0§\n"
   ],
@@ -743,9 +747,21 @@
   [
    "(?<= )[—–]$",
    "— "
+  ],
+  [
+   "(?<=\\n\\n)(?:O\\.\\ I\\ vapaj\\ moj\\ k\\ tebi\\ neka\\ dogje\\.|Sv\\.\\ Pomoć\\ naša\\ u\\ imenu\\ Gospodina\\.|R\\.\\ Isuse\\ krotki\\ i\\ ponizni\\ Srcem\\.|R\\.\\ Moli\\ za\\ nas\\ sveta\\ Bogorodice\\.|\\.\\ Bože\\ moj,\\ koji\\ se\\ u\\ te\\ ufaju\\.|Odg\\.\\ Koji\\ stvori\\ nebo\\ i\\ zemlju\\.|R\\.\\ Molimo\\ za\\ dobrotvore\\ svoje\\.|R\\.\\ Za\\ braću\\ svoju\\ nenazočnu\\.|R\\.\\ I\\ ne\\ uvedi\\ nas\\ u\\ napast\\.|R\\.\\ Molimo\\ za\\ papu\\ našega\\ N\\.|R\\.\\ Molimo\\ za\\ vjerne\\ mrtve\\.|O\\.\\ Nego\\ izbavi\\ nas\\ od\\ zla\\.|Ad\\ os,\\ compressis\\ labiis\\.|b\\)\\ Hrvatski\\.\\ Strana\\ 180\\.|O\\.\\ I\\ brani\\ ih\\ sa\\ Siona\\.|Ad\\ lumbos\\ sive\\ renes\\.|O\\.\\ I\\ s\\ duhom\\ tvojim\\.|\\.\\ Spasi\\ sluge\\ svoje\\.|Protiv\\ neprijatelja\\.|R\\.\\ Počivali\\ u\\ miru\\.|S\\.\\ Gospodin\\ s\\ vama\\.|Slava\\ ocu\\ itd\\.|Postea\\ dicit:|a\\)\\ Latinski\\.|Ad\\ oculos\\.|Ad\\ manus\\.|Ad\\ aures\\.|Ad\\ pedes\\.|Ad\\ nares\\.|O\\.\\ Amen\\.|Oremus\\.|Orémus\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
+  [
+   "Preglatki Isuse",
+   "Preslatki Isuse"
+  ],
   [
    "(?<!\\w)hd itav(?!\\w)",
    "Čitav"
@@ -1971,7 +1987,11 @@
   "ćutljivim",
   "ćutljivosti",
   "živčevlja",
-  "žrtva"
+  "žrtva",
+  "istam",
+  "morti"
  ],
- "notes": "^\\*+ ?\\)"
+ "notes": "^\\*+ ?\\)",
+ "foreign": 2,
+ "keep": "⏎⁢$"
 }

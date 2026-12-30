@@ -15,7 +15,7 @@
  "evidence": "PASTIRSKI LIST ZADARSKOGA NADBISKUPA VJERNICIM SVOJE NADBISKUPIJE ZA KORIZMU GODINE 1915. Zadar, tiskara J. Ferrari, 1915. — Vinko Dr. Pulišić, po milosti Božjoj i svete Apostolske Stolice nadbiskup zadarski, prvostolnik Dalmacije, ljubljenim vjernicima svoje nadbiskupije pozdrav i mir od Gospodina.",
  "rights": "Tiskano 1915.; pisac je umro 6. veljače 1936.",
  "start": "^VINKO D\\.r PULI",
- "stop": "^Iza čitanja lanjskog",
+ "stop": "^£never",
  "heads": [
   [
    1,
@@ -47,7 +47,10 @@
   ]
  ],
  "fix": [
-  ["4 lipnja 1995, i", "4 lipnja 1905, i"],
+  [
+   "4 lipnja 1995, i",
+   "4 lipnja 1905, i"
+  ],
   [
    "\\bpivu Pričest",
    "prvu Pričest"
@@ -75,6 +78,10 @@
   [
    "^\\^|(?<=[ -])\\^(?=[a-z])",
    ""
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [
@@ -101,5 +108,15 @@
   "luteranina",
   "neprogrješiva"
  ],
- "skip": ""
+ "skip": "",
+ "text": [
+  [
+   "^PO MILOSTI BOŽJOJ I SVETE APOSTOLSKE STOLICE$[\\s\\S]*?^POZDRAV I MIR OD GOSPODINA\\.$",
+   "Vinko D.r Pulišić po milosti Božjoj i svete Apostolske Stolice nadbiskup zadarski prvostolnik Dalmacije ljubljenim vjernicima svoje nadbiskupije pozdrav i mir od Gospodina."
+  ],
+  [
+   "^\\*5< VINKO, Nadbiskup\\.$",
+   "Kako ovako VINKO, Nadbiskup."
+  ]
+ ]
 }

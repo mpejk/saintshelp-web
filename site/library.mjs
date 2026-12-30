@@ -9,6 +9,7 @@ import { PEOPLE } from "./src/people.js";
 // library/signed.txt: letters, chapters and notes that someone else wrote than the author of the book.   book | heading, or its beginning | who wrote it
 const list = (f, n) => { try { return fs.readFileSync(path.join(ROOT, f), "utf8").split("\n").filter((l) => l.trim() && !l.startsWith("##")).map((l) => { const x = l.split(" | ").map((y) => y.trim()); if (x.length !== n) throw new Error(`${f}: ${l}`); return x; }); } catch (e) { if (e.code === "ENOENT") return []; throw e; } };
 export const SIGNED = list("library/signed.txt", 3);
+const OWN = new Set([]);   // books whose own author wrote the summaries over the chapters
 // library/notes.txt: what we add beside a passage, never in it.   book | how the passage begins | the note
 export const NOTES = list("library/notes.txt", 3);
 
@@ -53,7 +54,7 @@ const memo = {};
 export function library(lang = edition().lang) {
   if (memo[lang]) return memo[lang];
   let o = 0;
-  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); for (const s of b.sections) { const h = s.path.join(" > "), r = SIGNED.filter((x) => x[0] === c.slug && h.startsWith(x[1])).sort((x, y) => y[1].length - x[1].length)[0]; if (r) s.by = r[2]; }
+  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); for (const s of b.sections) { const h = s.path.join(" > "), r = SIGNED.find((x) => x[0] === "*" && lang === "en" && h.endsWith(x[1].slice(1)) && !OWN.has(c.slug)) || SIGNED.filter((x) => x[0] === c.slug && h.startsWith(x[1])).sort((x, y) => y[1].length - x[1].length)[0]; if (r) s.by = r[2]; }
     for (const [slug, open, note] of NOTES) if (slug === c.slug) { const p = b.sections.flatMap((s) => s.passages).find((x) => passageText(x).startsWith(open)); if (!p) throw new Error(`library/notes.txt: no passage of ${slug} begins with “${open}”`); p.note = note; }
     b.pages = paginate(b); b.o = o; o += b.count; return b; });
   books.sort((a, b) => a.o - b.o);

@@ -103,6 +103,7 @@ const MINE = /(^|[^\p{L}])(my|our|moj\p{L}*|mog\p{L}?|mom\p{L}?|na[sš]\p{L}*|su
 export function person(q) {
   for (const who of PEOPLE) {
     const m = q.match(who.re); if (!m) continue; const at = m.index + m[1].length, name = m[2], after = q.slice(at + name.length), rest = (q.slice(0, at) + " " + after).replace(/\s+/g, " ").trim(), says = SAYS.test(rest) || ON.test(after);
+    if (who.id === "bible" && !says && at && !/(^|\s)(u|iz|in|from)\s+(the\s+)?$/iu.test(q.slice(0, at)) && !/^(what|where|how) /i.test(name)) return null;      // "how should I read the Bible" asks about it, not what it says
     if (/^\p{L}+$/u.test(name) && MINE.test(q) && !says) return null;      // "my son Dominic is ill"
     return { who, rest, bare: rest.replace(LIFE, " ").split(/[^\p{L}\d’']+/u).filter((w) => w && !FILL.test(w)).join(" "), says, life: LIFE.test(q) };
   }

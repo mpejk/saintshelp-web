@@ -16,6 +16,10 @@
  "stop": "^Sadržaj:$",
  "text": [
   [
+   "^Os komini snblime dedit, coelamque tneri iussit et$[\\s\\S]*?^erectos ad siđem tollere vaitus\\. \\(Ovidius, Met\\. 1, 2\\.\\)$",
+   "Kako ovako Os homini sublime dedit, coelumque tueri iussit et erectos ad sidera tollere vultus. (Ovidius, Met. 1, 2.)"
+  ],
+  [
    "^Glava ([a-zšđčćž]+)\\.\\n+([^\\n]+?)\\.?$",
    "@@\\2"
   ],
@@ -254,6 +258,10 @@
   [
    "(?<![^\\W\\d_])đttžan(?![^\\W\\d_])",
    "dužan"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [

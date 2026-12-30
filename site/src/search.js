@@ -14,7 +14,7 @@ const K = 1.2;
 // answer: if nothing in the whole library comes this close, the question gets the honest empty result (real questions reach 0.44 and more, nonsense stays below)
 // spread: weaker than the best by more than this is not shown
 // near, sure: how alike a question and a known situation must be to count a little, and to count fully; steer: how much the situation then weighs against the question's own words
-export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, lex: 0.14, prior: 0.05, answer: 0.4375, far: 0.03, spread: 0.12, floor: 0.3, cover: 0.06, whole: 0.42, clear: 0.11 };
+export const WEIGHT = { near: 0.5, sure: 0.75, steer: 0.6, known: 0.9, lex: 0.14, prior: 0.05, answer: 0.4375, far: 0.03, spread: 0.12, floor: 0.3, cover: 0.06, whole: 0.42, clear: 0.11 };
 
 // Not five passages by the same author, and neighbours in a book count as one.
 function pick(list, perAuthor, max) {
@@ -103,10 +103,11 @@ export class Search {
       if (like.length) {
         const other = new Float32Array(this.total);
         for (const { g, k } of like) for (const t of this.known.say[k]) { const s = this.meaning(t); for (let i = 0; i < s.length; i++) { const x = s[i] * g + sem[i] * (1 - g); if (x > other[i]) other[i] = x; } }
+        const steer = W.known && !e.foreign ? W.steer + (W.known - W.steer) * like[0].g ** 2 : W.steer;      // the better we know the question, the more its book words lead
         const sure = like[0].g;                              // the words of the books count as well as the words of the question
         for (const [t, w] of e.weights) e.weights.set(t, w * (1 - 0.6 * sure));
         for (const { g, say } of like) for (const t of this.lang.terms(say.join(" "))) if (!(e.weights.get(t) >= 0.5 * g)) e.weights.set(t, 0.5 * g);
-        for (let i = 0; i < sem.length; i++) sem[i] = Math.max(sem[i] * (1 - W.steer) + other[i] * W.steer, other[i] - 0.12);
+        for (let i = 0; i < sem.length; i++) sem[i] = Math.max(sem[i] * (1 - steer) + other[i] * steer, other[i] - 0.12);
       }
     }
     const lex = await this.words(e.weights), cov = e.groups?.length ? await this.cover(e.groups) : null, asked = only && (await this.words(asks));
@@ -124,13 +125,13 @@ export class Search {
       // where the words of the question count much (Croatian), a passage that holds them all answers it although the small model sees little likeness
       const worth = (i) => sem[i] + (cov ? (W.held || 0) * cov[i] : 0); for (let i = 0; i < sem.length; i++) { const x = worth(i); if (x > near) near = x; }
       const nearest = best.reduce((m, x) => Math.max(m, worth(x[1])), 0);
-      const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02) - (like[0]?.sim > 0.85 ? 0.03 : 0);      // a question we know almost word for word
+      const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02) - (like[0]?.sim > 0.8 ? 0.06 : 0);      // a question we know almost word for word
       far = near < enough;                  // nothing answers it well: the closest are shown as such when the question is about life at all, otherwise nothing
       cut = far && !only && !always && !(like.length && near >= enough - W.far) ? [] : best.filter((x) => worth(x[1]) >= Math.max(nearest - W.spread, only ? 0.05 : W.floor));
       if (only) far = nearest < W.answer + 0.08 && !best.slice(0, 3).some((x) => asked[x[1]]);      // someone was named: the closest passages of their books, said to be only that when they do not even name the matter
     }
     const ids = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]), held = cov && !e.foreign ? Math.max(0, ...ids.slice(0, 3).map((i) => cov[i])) : 1;
-    if (sem && !only && ids.length && held < W.whole && near < W.answer + W.clear) far = true;      // the first passages speak of a part of the question only
+    if (sem && !only && ids.length && !(like[0]?.sim > 0.8) && held < W.whole && near < W.answer + W.clear) far = true;      // the first passages speak of a part of the question only
     return { ids, far, who: named && who, text: e.text, foreign: e.foreign, near, held, sem, best, like };
   }
 

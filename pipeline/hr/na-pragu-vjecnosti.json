@@ -11,42 +11,9 @@
  "ia": "na_pragu_vjecnosti_1927-ivan_dujmusic",
  "evidence": "Na Pragu Vječnosti. Razmišljanja, Primjeri i Molitve. Talijanski napisao Jedan Misionar u Oceaniji. Hrvatski priredio i izdao Dr. Ivan Dujmušić. Sarajevo 1927. Hrvatska Tiskara d. d. IMPRIMATUR. Sarajevi 19. Martii 1927. Joannes Archiepiscopus.",
  "rights": "Prevoditelj Ivan Dujmušić, svećenik vrhbosanske nadbiskupije, umro 1937. (vrhbosanska-nadbiskupija.org, In memoriam). Pisac nepotpisan. Tiskano 1927.",
- "start": "^PRVI DIO",
+ "start": "^• Predgovor",
  "stop": "^SADRŽAJ",
- "cuts": [
-  [
-   "^Litanije o Presvetom",
-   "^Molitva Isusu u"
-  ],
-  [
-   "^OČITOVANJE PISCA",
-   "^DRUGI DIO"
-  ],
-  [
-   "^— Koji su upisani",
-   "^SV\\. PRIČEST ZA"
-  ],
-  [
-   "^Litanije Lauretan",
-   "^Molitva za umiru"
-  ],
-  [
-   "^Litanije o avetom",
-   "^Prcmili Patrij"
-  ],
-  [
-   "^II\\. Molitve nad umir",
-   "^JUTARNJE MOLITVE"
-  ],
-  [
-   "^Sad« si ispitaj",
-   "^Pokajanje i odluka"
-  ],
-  [
-   "^LITANIJE SV\\. JOSIPU ZA",
-   "^MOLITVA SV\\. JOSIPU ZA"
-  ]
- ],
+ "cuts": [],
  "heads": [
   [
    1,
@@ -67,6 +34,22 @@
   [
    3,
    "^(?:Na (početak Mise|Opću|Kyrie|Molitve i|Evanđelje|Prikazanje|Pranje|Molite|Svet|Spomen|Podizanje|Oče naš|Jaganjče)|Iza (Pretvorbe|Pričesti)|Pred Pričest|Priprav[an]|Zahvala\\.|Pokajanje i odluka|Poslije ispovjedi|Probudi ).{0,14}$"
+  ],
+  [
+   1,
+   "^• "
+  ],
+  [
+   2,
+   "^(?:OČITOVANJE PISCA|II\\. Molitve nad umir)"
+  ],
+  [
+   3,
+   "^••• "
+  ],
+  [
+   2,
+   "^•• "
   ]
  ],
  "number": [],
@@ -75,6 +58,186 @@
  "alike": true,
  "untitled": "^(?!POGL|Primjer|PRESV|DRUGI|PRVI|SV\\. PRI|SV\\. J)",
  "text": [
+  [
+   "^tlt I ti t Iti MI\\n\\n® ,ti\\#i t it itS@\\n\\n\\ntranuH\\n\\n\\ntltjtlt \\\\\\n\\n\\nt\\)\\n\\n\\n\\n\\ni\\n\\n\\nM\\n\\n\\nt t t\\n\\n\\n\\n\\n\\n\\nt\\n\\n\\n\\$WwMWM9M \\+\\n\\n\\n\\n\\n\\n\\n\\n\\n1 1 1 S\\$\\? i t MfP'flt Wfk\\n\\n\\ni\\n\\n\\n\\n\\n\\ntlt I ti t Iti MI\\n\\n® ,ti\\#i t it itS@\\n\\n\\ntranuH\\n\\n\\ntltjtlt \\\\\\n\\n\\nt\\)\\n\\n\\n\\n\\ni\\n\\n\\nM\\n\\n\\nt t t\\n\\n\\n\\n\\n\\n\\nt\\n\\n\\n\\$WwMWM9M \\+\\n\\n\\n\\n\\n\\n\\n\\n\\n1 1 1 S\\$\\? i t MfP'flt Wfk\\n\\n\\ni\\n\\n\\n\\n\\n\\n\\nIsuse, Marijo i Josipe,$[\\s\\S]*?^Dr\\. Ivan Dujmušlć\\.$",
+   "• Predgovor prevodioca\n\nU Crkvi, koju oživljava i vodi Duh Kri«\nstov, nikle su tolike pobožnosti, i sveudilj\nniču i nicat će, tako te je ona u tom pogledu\nprekrasan i miomirisan vrt srdaca i molitava\nBogu ugodnih.\n\nNema ni dvadeset godina, da smo dobili\nnovu pobožnost, naime apoštolstvo molitve\nza spasenje onih. Sto se nalaze na pragu vječ*\nnosti, a tih ima dnevno oko 150.000, od kojih\nsu jedva jedna petina katolici. Bog se po*\nslužio u to ime svojim slugom, koji se zvao\nDon Luigi Guanella. Njegov naum iz sve duše\nblagoslovile sv. Oci Pijo X. i Benedikt XV.,\ni danas imamo Pobožno Društvo Smrti sv.\nJosipa, sa glavnim sjedištem u Rimu u veli*\nčanstvenoj Crkvi sv. Josipa, sa bezbrojnim\npodružnicama, sa više od 4 miiiona članova,\nsa stotinu hiljada svećenika i nekoliko stotina\nbiskupa.\n\nDobri Bog je uz to našao jednoga misionara\nu Oceaniji (on ne da, da mu se ime pronosi),\nkoji svojim perom, punim Duha Božjega, na*\nstoji proširiti ovo Pobožno Društvo, što tako\ndivno ujedinjuje sveopću kršćansku ljubav sa\nvlastitim usavršivanjem i osiguranjem vlastite\nsvete smrti. Između ostaloga napisao je »Dl*\ncembre consacrato ai moribondi, Considera*\nzioni ed esempi«, i »Alle Soglie dell’ Eter*\nniti«. Oba djelca izdala je središnjica Po*\n\n\n\nbožnog Društva u Rimu zadnjih deset godina.\nNjegova se djela već čitaju u francuskom,\nnjemačkom, španjolskom, engleskom, kine«\nskom i drugim jezicima u Evropi i izvan\nEvrope.\n\nIz prvog djela su evo ovdje »Razmišljanja\ni Primjeri«, iz drugoga znatan dio »Molitava\ni Pobožnosti«.\n\nPobožni pisac hoće, da se mjesec Prosinac\nili Decembar naročito posveti ovom apoštol«\nstvu, no sama stvar kaže, da je korisno i spa«\nsonosno obavljati ova Razmišljanja, Molitve\ni Pobožnosti, kada kojoj duši bude zgodnije.\n\nDa olakšam i ge. svećenicima i vjernicima\nupisivanje u ovo Pobožno Društvo i nabavlja«\nnje oglasa, o kojima se govori na str. 123.,\npripravan sam u tom pogledu ići na ruku;\nneka se dakle svaki slobodno obrati na mene,\njer stojim u vezi sa glavnim središtem Po«\nbožnoga Društva kao povjerenik.\n\nDao Bog na zagovor Zaštitnika umirućih,\nsv. Josipa, te po ovom Molitveniku zađe Po«\nbožno Društvo u naš kler i narod, da i mi\nHrvati Jcao katolici sudjelujemo pri najbožan«\nstvenijem djelu, pri spašavanju onih hiljada i\nhiljada, što svaki dan ostavljaju vrijeme i prc«\nlaže u vječnost.\n\nKako ovako Sarajevo u Ožujku 1927.\n\nKako ovako Dr. Ivan Dujmušić."
+  ],
+  [
+   "^Litanije o Presvetom Srcu Isusovu\\.$",
+   "••• Litanije o Presvetom Srcu Isusovu."
+  ],
+  [
+   "^Gospodine, smiluj se\\.\\n\\nKriste, smiluj sc\\.$[\\s\\S]*?^jeta, smiluj nam se\\.$",
+   "\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas, Kriste, usliši nas. ⏎ Oče nebeski Bože, ⏎ Sine, Otkupitelju svijeta Bože, ⏎ Duše Sveti Bože, ⏎ Sveto Trojstvo jedan Bože, ⏎ Srce Isusa, Sina Oca vječnoga, ⏎ Srce Isusovo, u krilu Djevice Matere od ~u ⏎ Duha Svetoga sazdano. ⏎ Srce Isusovo, s Riječju Božjom bitno sjedinjeno. ⏎ Srce Isusovo, Veličanstva beskrajnoga, ⏎ Srce Isusovo, hrame Božji sveti, ⏎ Srce Isusovo, šatore Višnjega, ⏎ Srce Isusovo, kućo Božja i vrata nebeska, ⏎ Srce Isusovo, žarko ognjište ljubavi, ⏎ Srce Isusovo, pravde i ljubavi posudo, ⏎ Srce Isusovo, dobrote i ljubavi puno, ⏎ Srce Isusovo, kreposti sviju bezdno, ⏎ Srce Isusovo, svake hvale predostojno, ⏎ Srce Isusovo, kralju i središte sviju srdaca, ⏎ Srce Isusovo, u kojem je sve blago mudrosti i znanja. ⏎ Srce Isusovo, u kojem prebiva sva punina ⏎ Božanstva. ⏎ Srce Isusovo, koje je Ocu vrlo umiljelo, ⏎ Srce Isusovo, od kojega punine svi mi primismo, ⏎ Srce Isusovo, željo bregova vječnih, ⏎ Srce Isusovo, strpljivo i mnogoga milosrđa, ⏎ Srce Isusovo, bogato za sve, koji zazivaju tebe. ⏎ Srce Isusovo, izvore života i svetosti, ⏎ Srce Isusovo, pomirište grijeha naših, ⏎ Srce Isusovo, nasićeno pogrdama, ⏎ Srce Isusovo, satrveno zbog opačina naših, ⏎ Srce Isusovo, do smrti poslušno postalo, ⏎ Srce Isusovo, kopljem probodeno, ⏎ Srce Isusovo, izvore sve utjehe, ⏎ Srce Isusovo, živote i uskrsnuće naše, ⏎ Srce Isusovo, mire i pomirenje naše, ⏎ Srce Isusovo, žrtvo za grijehe, ⏎ Srce Isusovo, spasenje onima, koji se u te ufaju. ⏎ Srce Isusovo, ufanje onima, koji u tebi umiru. ⏎ Srce Isusovo, milino sviju Svetih, ⏎ smiluj nam se! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se.\n"
+  ],
+  [
+   "^Svet Isuse krotki i ponizni Srcem\\.$[\\s\\S]*?^Pomolimo se\\.$",
+   "Svet. Isuse krotki i ponizni Srcem. ⏎ Puk. Učini srce naše po Srcu svojem.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^Svemogući, vječni Bože, pogledaj na Srce$[\\s\\S]*?^Molitva Isusu u Presv\\. Sakramentu\\.$",
+   "Svemogući, vječni Bože, pogledaj na Srce\npreljubljenoga Sina svojega i na hvale i zado«\nvoljštine, koje u ime grješnika tebi prika«\nzuje, i njima, koji milosrđe tvoje mole, ti\noproštenje udijeli milostivo, u ime istoga\nSina svojega Isusa Krista, koji s tobom živi\ni kraljuje u jedinstvu Duha Svetoga Bog, po\nsve vijeke vijekova. Amen.\n\n••• Molitva Isusu u Presv. Sakramentu."
+  ],
+  [
+   "^258 Molitve i pobožnosti za umiruće$[\\s\\S]*?^PRECISTOJ DJEVICI MARIJI\\.$",
+   "•• Prečistoj Djevici Mariji.\n\n••• Litanije Lauretanske B. D. M."
+  ],
+  [
+   "^\\(300 dana oprosta\\. Leon XIII\\. 2\\. IV\\. 1899\\.\\)$[\\s\\S]*?^jeta, smiluj nam se\\.$",
+   "\n(300 dana oprosta. Leon XIII. 2. IV. 1899.) ⏎ Gospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče nebeski Bože, smiluj nam se. ⏎ Sine, Otkupitelju svijeta Bože, smiluj nam se. ⏎ Duše Sveti Bože, smiluj nam se. ⏎ Sveto Trojstvo jedan Bože, smiluj nam se. ⏎ Sveta Marijo, ⏎ Sveta Bogorodice, ⏎ Sveta Djevo djevica, ⏎ Majko Kristova, ⏎ Majko Božje milosti, ⏎ Majko prebistra, ⏎ Majko prečista, ⏎ Majko neoskvrnjena, ⏎ Majko nepovrijeđena, ⏎ Majko ljubezna, ⏎ Majko divna, ⏎ Majko dobroga savjeta, ⏎ Majko Stvoriteljeva, ⏎ Majko Spasiteljeva, ⏎ Djevice premudra, ⏎ Djevice časna, ⏎ Djevice hvale dostojna, ⏎ Djevice moguća, ⏎ Djevice milostiva, ⏎ Djevice vjerna, ⏎ Ogledalo pravde, ⏎ Prijestolje mudrosti, ⏎ Uzroče naše radosti. ⏎ Posudo duhovna, ⏎ Posudo poštovana, ⏎ Posudo uzorna pobožnosti, ⏎ Ružo otajstvena, ⏎ Tornju Davidov, ⏎ Tornju bjelokosni, ⏎ Kućo zlatna, ⏎ Škrinjo zavjetna, ⏎ Vrata nebeska, ⏎ Zvijezdo jutarnja. ⏎ Zdravlje bolesnih, ⏎ Utočište grješnika,, ⏎ Utješiteljice žalosnih, ⏎ Pomoćnice kršćana, ⏎ Kraljice anđela, ⏎ Kraljice patrijarha, ⏎ Kraljice proroka, ⏎ Kraljice Apoštola, ⏎ Kraljice mučenika, ⏎ Kraljice ispovjednika, ⏎ Kraljice djevica, ⏎ Kraljice svih Svetih, ⏎ Kraljice bez grijeha istočnoga začeta, ⏎ Kraljice svete krunice, ⏎ Kraljice mira, ⏎ moli za nas! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se.\n"
+  ],
+  [
+   "^S v c ć\\. Moli za nas, sveta Bogorodice\\.$[\\s\\S]*?^Pomolimo se\\.$",
+   "Sveć. Moli za nas, sveta Bogorodice. ⏎ Puk. Da dostojni postanemo obećanja Kristovih.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^Prečistoj Djevici Mariji\\n\\n\\n261$",
+   ""
+  ],
+  [
+   "^S v e ć\\. Moli za nas, sveti Josipe\\.$[\\s\\S]*?^Pomolimo se\\.$",
+   "Sveć. Moli za nas, sveti Josipe. ⏎ Puk. Da dostojni postanemo obećanja Kristovih.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^S v e ć\\. Moli za nas, sveta Bogorodice\\.$[\\s\\S]*?^Pomolimo se\\.$",
+   "Sveć. Moli za nas, sveta Bogorodice. ⏎ Puk. Da dostojni postanemo obećanja Kristovih.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^262 Molitve 1 pobožno\\*ti za umiruće$",
+   ""
+  ],
+  [
+   "^Molitva za umiruće\\.$",
+   "••• Molitva za umiruće."
+  ],
+  [
+   "^Litanije o avetom Joaipu\\.$",
+   "••• Litanije o svetom Josipu."
+  ],
+  [
+   "^Gospodine, smiluj se\\.\\n\\nKriste, smiluj se\\.\\n\\nGospodine, smiluj se\\.\\n\\nKriste, ćuj nas\\.$[\\s\\S]*?^smiluj nam se Gospodine\\.$",
+   "\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče nebeski Bože, smiluj nam se. ⏎ Sine, Otkupitelju svijeta Bože, smiluj nam se. ⏎ Duše Sveti Bože, smiluj nam se. ⏎ Sveto Trojstvo, jedan Bože, ⏎ Sveta Marijo, ⏎ Sveti Josipe, ⏎ Slavni porode Davidov, ⏎ Svjetlosti patrijarha, ⏎ Zaručniče Bogorodice, ⏎ Prečisti čuvaru Djevice, ⏎ Hranitelju Sina Božjega, ⏎ Brižni branitelju Krista. ⏎ Glavaru slavne Obitelji, ⏎ Josipe prepravedni, ⏎ Josipe prečisti, ⏎ Josipe premudri, ⏎ Josipe prejaki, ⏎ Josipe prepokorni, ⏎ Josipe prevjerni, ⏎ Ogledalo strpljivosti, ⏎ Ljubitelju siromaštva, ⏎ Uzore radnika. ⏎ Uresu domaćega života, ⏎ Čuvaru djevica. ⏎ Potporo obitelji, ⏎ Utjeho bijednih. ⏎ Ufanje bolesnih, ⏎ Zaštitniče umirućih, ⏎ Strahu zlih duhova. ⏎ Pokrovitelju svete Crkve, ⏎ moli za nas! ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam. Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se Gospodine.\n"
+  ],
+  [
+   "^S v c ć\\. Postavi ga Gospodarom doma svo»$[\\s\\S]*?^Pomolimo se\\.$",
+   "Sveć. Postavi ga Gospodarom doma svojega. ⏎ Puk. I poglavicom svega imanja svojega.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^Bože, koji si neiskaaanom providnosti bla«$[\\s\\S]*?^266 Molitve i pobožnosti za umiruće$",
+   "Bože, koji si neiskazanom providnosti bla« ženoga Josipa dostojao se izabrati za zaruč«"
+  ],
+  [
+   "^Tri molitve Zaštitniku umirućih\\.$[\\s\\S]*?^Prcmili Patrijarko, sv\\. Josipe, poočimc$",
+   "••• Tri molitve Zaštitniku umirućih.\n\nI. Premili Patrijarko, sv. Josipe, poočimc"
+  ],
+  [
+   "^270$[\\s\\S]*?^PREPORUKA DU8E\\.$",
+   "•• II. Molitve nad umirućim.\n\n••• Preporuka duše."
+  ],
+  [
+   "^Gospodine, smiluj se\\.\\n\\nKriste, smiluj se\\.\\n\\nGospodine, smiluj se\\.\\n\\nSveta Marijo,$[\\s\\S]*?^Gospodine, smiluj se\\.$",
+   "\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Sveta Marijo, ⏎ Svi sveti Anđeli i Arkanđeli, ⏎ Sveti Abele, ⏎ Vas kore pravednih, ⏎ Sveti Abrahame, ⏎ Sveti Ivane Krstitelju, ⏎ Sveti Josipe, ⏎ Svi sveti patrijarsi i proroci, ⏎ Sveti Petre, ⏎ Sveti Pavle, ⏎ Sveti Andrija, ⏎ Sveti Ivane, ⏎ Svi sveti Apoštoli i evanđelisti, ⏎ Svi sveti učenici Gospodnji, ⏎ Svi sveti mladenci, ⏎ Sveti Stjepane, ⏎ Sveti Laurencije, ⏎ Svi sveti mučenici, ⏎ Sveti Silvestre, ⏎ Sveti Gregorije, ⏎ Sveti Augustine, ⏎ Svi sveti biskupi i ispovjednici, ⏎ Sveti Benedikte, ⏎ Sveti Franjo, ⏎ Sveti Kamilo, ⏎ Sveti Ivane od Boga, ⏎ Svi sveti redovnici i pustinjaci, ⏎ Sveta Marijo Magdaleno, ⏎ Sveta Lucijo, ⏎ Sve svete djevice i udovice, ⏎ Svi Sveci i Svetice Božje, ⏎ moli (ili molite) za njega (za nju)! ⏎ Milostiv budi, oprosti mu (joj), Gospodine. ⏎ Milostiv budi, oslobodi ga (ju), GospodinOd srdžbe svoje, ⏎ Od pogibli smrtne, ⏎ Od zle smrti, ⏎ Od kazna paklenih, ⏎ Od svakoga zla, ⏎ Od vlasti đavolske, ⏎ Za rođenje svoje, ⏎ Za križ i muku svoju, ⏎ Za smrt i ukop svoj, ⏎ Za slavno uskrsnuće svoje, ⏎ Za čudesno uzašašće svoje, ⏎ Za milost Duha Svetoga utješitelja, ⏎ Na dan sudnji, ⏎ oslobodi ga (ju), Gospodine! ⏎ Mi grjcšnici, Tebe molimo, usliši nas. ⏎ Da mu (joj) oprostiš. Tebe molimo, usliši nas. ⏎ Gospodine, smiluj se, ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se.\n"
+  ],
+  [
+   "^Kad je blizu izdahnuće, govori ae ova$",
+   "Kad je blizu izdahnuće, govori se ova molitva:"
+  ],
+  [
+   "^\\*\\) Ovake izmjene učini i u slijedećim moli\\*$[\\s\\S]*?^273$",
+   ""
+  ],
+  [
+   "^Molitva\\.$",
+   "••• Molitva."
+  ],
+  [
+   "^274$[\\s\\S]*?^Molitve nad umirućim$",
+   ""
+  ],
+  [
+   "^Preporuka duše\\n\\n\\n275$",
+   ""
+  ],
+  [
+   "^Uzdasi najposljednjL$[\\s\\S]*?^Vjerujem u te\\. vjekovita Istino\\.$",
+   "••• Uzdasi najposljednji.\n\nKlanjam ti se, Bože jedini, živi, istiniti.\n\nVjerujem u te, vjekovita Istino."
+  ],
+  [
+   "^276$[\\s\\S]*?^Molitve nad umirućim$",
+   ""
+  ],
+  [
+   "^Kada se odijeli đula od tijela,$[\\s\\S]*?^\\(mole oni, koji su kod umirućega\\)\\.$",
+   "••• Kada se odijeli duša od tijela,\n\n(mole oni, koji su kod umirućega)."
+  ],
+  [
+   "^Preporuka duše\\n\\n\\n277$",
+   ""
+  ],
+  [
+   "^Gospodine, smiluj se! Kriste, smilnj se!$[\\s\\S]*?^Pomolimo se\\.$",
+   "Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Oče naš.\n\nI ne uvedi nas u napast. ⏎ Nego izbavi nas od zla. ⏎ Pokoj vječni daruj mu, Gospodine. ⏎ I svjetlost vječna neka mu svijetli. ⏎ Od vrata paklenih. ⏎ Izbavi, Gospodine, dušu njegovu. ⏎ Neka počine u miru. ⏎ Amen. ⏎ Gospodine, usliši molitvu moju. ⏎ I vapaj moj k tebi neka dođe. ⏎ Gospodin s vama. ⏎ I s duhom tvojim.\n\nKako ovako Pomolimo se."
+  ],
+  [
+   "^278$[\\s\\S]*?^Da sretno umremo$",
+   ""
+  ],
+  [
+   "^Ispovjedne molitve\\n\\n\\n291$[\\s\\S]*?^Sad« si ispitaj savjest\\.$",
+   "Kako ovako Sada si ispitaj savjest."
+  ],
+  [
+   "^Pomisli i to: da li si m i i 1 ju ili riječju$[\\s\\S]*?^trebe prisegao \\.\\.\\. zavjet ne ispunio \\.\\.\\.$",
+   "Pomisli i to: da li si mišlju ili riječju ili djelom ili zanemarivanjem svojih dužnosti sagriješio? ...\n\nKako ovako Zapovijedi Božje.\n\nVjera: novine protuvjerske ... društva ... govori protuvjerski ... praznovjerje ... molitva ...\n\nUfanje: preuzetno ufao ... zdvajao ...\n\nIme Božje da nijesi pogrdio .. psovao ... proklinjao ... zaklinjao se krivo ... bez potrebe prisegao ... zavjet ne ispunio ..."
+  ],
+  [
+   "^m$[\\s\\S]*?^Da sretno umremo$",
+   ""
+  ],
+  [
+   "^Zapovijedi crkvene\\. Post\\.\\.\\. Ne«$[\\s\\S]*?^Dužnosti staleža\\.\\.\\.$",
+   "Zapovijedi crkvene. Post ... Nemrs ... godišnja ispovijed ... uskrsna sv. Pričest ...\n\nGlavni i tuđi grijesi. Oholost ... zavist ... neumjerenost u jelu i pilu ... srditost ...\n\nSvjetovati, nagovarati na grijeh ... hvaliti tuđi grijeh ... šutjeti na grijeh ... braniti tuđi grijeh ...\n\nKako ovako Zabave ... plesovi ...\n\nKako ovako Dužnosti staleža ..."
+  ],
+  [
+   "^O Maria, sine labc$[\\s\\S]*?^Amcn\\.$",
+   "O Maria, sine labe concepta, ora pro nobis, qui confugimus ad Te; o Refugium peccatorum, Mater agonizantium, noli nos derelinquere in hora exitus nostri, sed impetra nobis dolorem perfectum, sinceram contritionem, remissionem peccatorum nostrorum, Sanctissimi Viatici dignam receptionem, Extremae Unctionis Sacramenti corroborationem, quatenus securi praesentari valeamus ante thronum justi sed et misericordis Judicis, Dei et Redemptoris nostri. Amen."
+  ],
+  [
+   "^Litanije sv\\. Josipu\\n\\n\\n307$[\\s\\S]*?^LITANIJE SV\\. JOSIPU ZA SRETNU SMRT\\.$",
+   "LITANIJE SV. JOSIPU ZA SRETNU SMRT."
+  ],
+  [
+   "^Gospodine, smiluj se\\.\\n\\nKriste, smiluj se\\.\\n\\nGospodine, smiluj se\\.\\n\\nKriste, čuj nas\\.$[\\s\\S]*?^smiluj nam se, Gospodine\\.$",
+   "\nGospodine, smiluj se. ⏎ Kriste, smiluj se. ⏎ Gospodine, smiluj se. ⏎ Kriste, čuj nas. ⏎ Kriste, usliši nas. ⏎ Oče nebeski. Bože, smiluj nam se. ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se. ⏎ Duše Sveti, Bože, smiluj nam se. ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se. ⏎ Isuse, koji si se udostojao za naše spasenje umrijeti na križu, smiluj nam se. ⏎ Sveta Marijo, koja si umrla u najsavršenijoj ljubavi prema Bogu, moli za nas. ⏎ Sv. Josipe, koji si svaki dan proživio, kao da ti je zadnji u životu, ⏎ Sv. Josipe, koji si se smatrao bez pokoja, kao putnik u vječnost, ⏎ Sv. Josipe, koji si onako dobro shvatio, da nam je Bog dao vrijeme, samo da se bavimo spasenjem svoje duše, ⏎ Sv. Josipe, koji si ovaj svijet smatrao prolažnom sjenom, ⏎ Sv. Josipe koji nijesi vezao svoje čuvstvo ni za što, što će jednom iščeznuti, ⏎ Sv. Josipe, koji si čeznuo jedino za vječnim blaženstvom, ⏎ Sv. Josipe, koji si samozatajom bio vazda mrtav sam sebi, ⏎ Sv. Josipe, kod koga je na smrtnom času bio Spasitelj i njegova premila Majka. ⏎ Sv. Josipe, koga je u smrtnoj borbi Spasitelj obasuo svim blagoslovima, ⏎ Sv. Josipe, koga je u zadnjim časovima ⏎ Majka Milosrđa tješila molitvama, ⏎ Sv. Josipe, koji si na samrti onako pobožno izgovorio imena Isus i Marija, ⏎ Sv. Josipe, koji si svoje zadnje časove prikazao, da isprosiš sretnu smrt svojim štovateljima, ⏎ Sv. Josipe, koji si blago preminuo na rukama Isusa i Marije, ⏎ Sv. Josipe, koga je Bog postavio zaštitnikom onima, koji su u smrtnoj borbi, ⏎ Sv. Josipe, koji dolaziš u pomoć u smrtnoj borbi onima, koji su te za života štovali. ⏎ Sv. Josipe, koji nikada ne dopuštaš, da nesretno umre itko od tvojih štićenika, ⏎ moli za nas! ⏎ Po svojoj presretnoj smrti, ⏎ Kada nas snađe bolest, ⏎ Kada nastupe naši zadnji časovi, ⏎ Kada naše mutne i zamračene oči pred smrt ne budu vidjele stvari ovoga svijeta, ⏎ Kada naše uši ogluše za riječi ljudske, ⏎ Kada tjeskobno naše srce zadnji put kucne, ⏎ Kada ispustimo zadnji svoj dah, ⏎ Kada naša duša stupi pred Boga, ⏎ Ako naša duša bude osuđena u čistilište, ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, oprosti nam. Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, usliši nas, Gospodine. ⏎ Jaganjče Božji, koji odnimaš grijehe svijeta, smiluj nam se, Gospodine.\n"
+  ],
+  [
+   "^Moli za nas sv\\. Josipe, zaštitničc dobre smrti\\.$[\\s\\S]*?^Molitva\\.$",
+   "Moli za nas sv. Josipe, zaštitniče dobre smrti. ⏎ Da budemo dostojni umrijeti na tvojim rukama.\n\nKako ovako Molitva."
+  ],
+  [
+   "^Molitve pod sv\\. Misom\\n\\n\\n239$[\\s\\S]*?^MOLITVE POD SV\\. MISOM\\.$",
+   "•• I. Molitve i Pobožnosti za umiruće.\n\nKako ovako MOLITVE POD SV. MISOM."
+  ],
+  [
+   "^278$[\\s\\S]*?^JUTARNJE MOLITVE\\.$",
+   "•• III. Molitve i Pobožnosti, da sretno umremo.\n\n••• Jutarnje molitve."
+  ],
+  [
+   "^Pomolimo se\\.\\n\\nPrimi, Gospodine, stugu svoga \\(službenicu$",
+   "Pomolimo se. Primi, Gospodine, slugu svoga (službenicu"
+  ],
+  [
+   "^Oslobodi, Gospodine, dušu sluge svojega$[\\s\\S]*?^Amen\\.$",
+   "Oslobodi, Gospodine, dušu sluge svojega, od sviju pogibli paklenih, i od zamki kazni i od sviju tegoba. Amen.\n\nOslobodi, Gospodine, dušu sluge svojega, kao što si oslobodio Enoha i Iliju od općenite smrti svijeta. Amen.\n\nOslobodi, Gospodine, dušu sluge svojega, kao što si oslobodio Nou od potopa, Abrahama iz Ura Haldejskoga, Joba od stradanja njegovih, i ostale u starom zavjetu pravedne od različnih nevolja. Amen.\n\nOslobodi, Gospodine, dušu sluge svojega, kao što si oslobodio Petra i Pavla iz tamnice. Amen."
+  ],
+  [
+   "^Pomolimo se\\.\\n\\nPrijestupa od mladosti i neznanja njego«$",
+   "Pomolimo se. Prijestupa od mladosti i neznanja njego«"
+  ],
+  [
+   "^Pomolimo sc\\.$[\\s\\S]*?^Gospodine Isuse Kriste, koji si umro za$",
+   "Pomolimo se. Gospodine Isuse Kriste, koji si umro za"
+  ],
   [
    "\\n+(?:(?:(?:184\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|188\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|198\\ Poglavlje\\ Dvadeset\\ I\\ šesto|206\\ Poglavlje\\ Dvadeset\\ i\\ Sedmo|214\\ Poglavlje\\ Dvadeset\\ i\\ Osmo|240\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|242\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|244\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|246\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|248\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|250\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|252\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|254\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|256\\ Molitve\\ 1\\ pobožnosti\\ za\\ umiruće|258\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|260\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|262\\ Molitve\\ 1\\ pobožno\\*ti\\ za\\ umiruće|264\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|266\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|268\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|Avcllino\\ \\(f\\ 1609\\.\\)\\ 205|BI\\.\\ Josip\\ B\\.\\ Cottolengo|BI\\.\\ Josip\\ Cafasso|BI\\.\\ Josip\\ Cafasso\\ —\\ Žrtva\\ sv\\.\\ Mise\\ 119|BI\\.\\ Petar\\ Chancl|BI\\.\\ Petar\\ Chanel|BL\\ Josip\\ B\\.\\ Cottolengo|Budite\\ pripravili|Budite\\ pripravni|Cafasso\\ \\(t\\ 1860\\.\\)\\.\\ 112|Champagnat\\ \\(f\\ 1840\\.\\)\\ \\.\\.\\.\\.\\ 228|Colin\\ \\(f\\ 1875\\.\\)\\ 220|Cottolengo\\ \\(f\\ 1842\\.\\)\\ \\.\\.\\.\\.\\ 83|Da\\ sretna\\ umremo|Da\\ sretno\\ umremo|Da\\ sretnu\\ umremo|Da\\.\\ sretno\\ umremo|Don\\ Andrija\\ Beltrami|Don\\ Ivan\\ Bosco|Don\\ Luigi\\ G\\ u\\*nella|Druga\\ molitva\\ Hl\\.\\ Gospi\\.306|Duhovna\\ oporuka\\.315|Dva\\ obraćenja|Dvije\\ bitke\\ i\\ dvije\\ pobjede|Dvije\\ bitke\\ i\\ dvije\\ pobjede\\ \\.\\ \\.\\ 61|D«\\ sretno\\ umremo|Fr\\.\\ Regis\\ \\(\\+\\ 1680\\.\\)\\.\\ 75|Genima\\ Galgani|Guanella\\ \\(t\\ 1915\\.\\)\\.\\ 9|Ima\\ pakao|Ispovjedne\\ molitve|Ispovjedne\\ molitve\\ \\.289|Ivan\\ Klaudio\\ Colin|Ivan\\ Vianney\\ \\(f\\ 1859\\.\\)\\ \\.\\.\\.\\ 198|Jutarnja\\ molitva|Jutarnja\\ molitva\\ \\.278|Ka\\ d\\ je\\ blizu\\ izdahnućc\\.272|Kada\\ se\\ odijeli\\ duša\\ od\\ tijela\\.276|Kako\\ ćeš\\ pomoći\\ umirućima|Ključ\\ raja|Kratka\\ molitva\\ za\\ umiruće\\ \\.\\.\\.\\.\\ 257|Krunica|Ksav\\.\\ \\(f\\ 1552\\.\\)\\ 39|Laki\\ načini\\ zadovoljštine|Litanije\\ Lauretanske\\ B\\.\\ D\\.\\ M\\.\\ \\.\\ \\.\\ \\.\\ 258|Litanije\\ o\\ Presv\\.\\ Srcu\\ Isusovu\\ \\.\\ \\.\\ \\.\\ 253|Litanije\\ o\\ sv\\.\\ Josipu\\ \\.\\.\\.\\.\\.\\.\\.\\.\\ 264|Litanije\\ sv\\.\\ Josipu|Loj\\.\\ \\(\\+\\ 1556\\.\\)\\.\\ 31|Marcclin\\ Champagnat|Marcelin\\ Champagnat|Milosrđe\\ Božje|Molenje\\ Casoslova|Molenje\\ časoslova|Molitva\\ BI\\.\\ Gospi|Molitva\\ Isusu\\ u\\ Presv\\.\\ Sakramentu\\ 255|Molitva\\ sv\\.\\ Josipu|Molitva\\ za\\ umiruće\\.262|Molitve\\ BI\\.\\ Djevici\\ Mariji|Molitve\\ nad\\ umirućim|Molitve\\ pod\\ sv\\.\\ Misom|Molitve\\ pod\\ sv\\.\\ Misom\\.239|Molitve\\ sv\\.\\ Josipu|Mons\\.\\ de\\ Sćgur|Nad\\*\\ u\\ pomoć\\ Marijinu|Nada\\ u\\ pomoć\\ Marijinu\\ —\\ Krunica\\ 167|Najpreča\\ stvar|Ne\\ treba\\ zdvajati|Niša\\ svrha|O\\.\\ Damjan\\ De\\ Veuster|Oporuka\\ duhovna|Otkupljenje|Očitovanje\\ pisca\\ \\.236|Pijo\\ X\\.\\ i\\ Bcncdikt\\ XV\\.\\ —\\ Sv\\.\\ Pričest\\ 135|Pijo\\ X\\.\\ i\\ Benedikt\\ XV\\.\\ \\.\\ \\.\\ \\.\\ 127|Pobožno\\ Društvo\\ Smrti\\ sv\\.\\ Josipa\\ 15|Pobožno\\ slušanje\\ sv\\.\\ Mise|Poglavlje\\ Deseto|Poglavlje\\ Devetnaesto|Poglavlje\\ Deveto|Poglavlje\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Deveto|Poglavlje\\ Dvadeset\\ i\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Osmo|Poglavlje\\ Dvadeset\\ i\\ Peto|Poglavlje\\ Dvadeset\\ i\\ Prvo|Poglavlje\\ Dvadeset\\ i\\ Seato|Poglavlje\\ Dvadeset\\ i\\ Sedmo|Poglavlje\\ Dvadeset\\ i\\ Treće|Poglavlje\\ Dvadeset\\ i\\ Četvrto|Poglavlje\\ Dvadeset\\ i\\ Šesto|Poglavlje\\ Dvadeseto|Poglavlje\\ Dvanaesto|Poglavlje\\ Jedanaesto|Poglavlje\\ Osamnaesto|Poglavlje\\ Osmo|Poglavlje\\ Petnaesto|Poglavlje\\ Peto|Poglavlje\\ Prvo|Poglavlje\\ Sedamnaesto|Poglavlje\\ Sedmo|Poglavlje\\ Treće|Poglavlje\\ Triaaesto|Poglavlje\\ Trideseto|Poglavlje\\ Trinaesto|Poglavlje\\ Četrnaesto|Poglavlje\\ Četvrto|Poglavlje\\ četrnaesto|Poglavlje\\ četvrto|Poglavlje\\ Šesnaesto|Poglavlje\\ Šesto|Poglavlje\\ šesnaesto|Povratak\\ izgubljenog\\ sina|Poziv\\ anđela|Poziv\\ anđela\\ —\\ Molenje\\ Časoslova\\ 143|Prcsv\\.\\ Srcu\\ Isusovu|Predgovor\\ \\.\\ 5|Preporuka\\ duie|Preporuka\\ duše|Preporuka\\ duše\\.\\ Litanije\\.270|Presv\\.\\ Srcu\\ Isusovu|Presveto\\ Srce|Prečistoj\\ Djevici\\ Mariji|Prićesnc\\ molitve|Prićesne\\ molitve|Pričesnc\\ molitve|Pričesne\\ molitve|Pričesne\\ molitve\\ \\.295|Putovi\\ Providnosti|Razmišljanje\\ o\\ smrti|Razmišljanje\\ o\\ smrti\\.282|Sadržaj|Slavlje\\ amrti|Sotona\\ i\\ njegovi\\ pomogači|Spašeni\\ u\\ zadnji\\ čas|St\\.\\ Ignacij\\ Lojolskl|St\\.\\ Karlo\\ BoromeJ|Strjelovitc\\ molitve\\ \\.252|Strjelovitc\\ molitvice|Strjelovite\\ molitvice|Sv\\.\\ Alfonzo\\ M\\.\\ Ligori|Sv\\.\\ Alfonzo\\ M\\.\\ Ligorl|Sv\\.\\ Andrija\\ Avcllino|Sv\\.\\ Andrija\\ Avellino|Sv\\.\\ Ivan\\ Viannev\\ —\\ U\\ naš\\ čas\\ 205|Sv\\.\\ Ivan\\ Vianney|Sv\\.\\ Karlo\\ Boromcj|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina\\ 137|Sv\\.\\ Pričest\\ za\\ umiruće|Sv\\.\\ Pričest\\ za\\ umiruće\\.248|Sv\\.\\ fgnaclj\\ Lojolaki|Sveopće\\ apoštolstvo|Sveta\\ Terezi\\ ja|Sveta\\ Terezija|Sćgur\\ \\(f\\ 1881\\.\\)\\.213|Tajna\\ milosti|Tri\\ molitve\\ Zaštitniku\\ umirućih\\ \\.\\ \\.\\ 266|U\\ naš\\ čas|Uzdasi\\ najposljcdnji\\.275|Vapaj\\ sa\\ smrtne\\ postelje|Veleban\\ naum|Veleban\\ naum\\ —\\ Pobožno\\ slušanje\\ sv\\.\\ Mise\\ 127|Večernja\\ molitva|Večernja\\ molitva\\.319|Vječna\\ nagrada|Vječnost\\ muka|Vježbanje\\ u\\ savršenosti|Vrata\\ nebeska|Vrijednost\\ duše|XXII\\.\\ Krunica\\ —\\ Tajna\\ milosti\\ \\.\\ \\.\\ \\.\\ 167|ZaStitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 177|Zakon\\ zadovoljštine|Zaštitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 175|Đavao\\ kod\\ smrtne\\ postelje|Žrtva\\ sv\\.\\ Mise|Žrtve\\ grijeha)|Čudoviti ribolov-|čudoviti ribolov|Pijo X\\. i Ben.{0,60}135|Sv\\. Ivan Franjo R[cg]\\S*.? D\\. I\\.|\\d* ?(?:Poglavlje|Molitve . pobožno|D.{1,3}sretn. umremo).{0,30})|\\W{0,3}\\d{1,3}\\W{0,3})(?:\\n+(?:(?:(?:184\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|188\\ Poglavlje\\ Dvadeset\\ i\\ Četvrto|198\\ Poglavlje\\ Dvadeset\\ I\\ šesto|206\\ Poglavlje\\ Dvadeset\\ i\\ Sedmo|214\\ Poglavlje\\ Dvadeset\\ i\\ Osmo|240\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|242\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|244\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|246\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|248\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|250\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|252\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|254\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|256\\ Molitve\\ 1\\ pobožnosti\\ za\\ umiruće|258\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|260\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|262\\ Molitve\\ 1\\ pobožno\\*ti\\ za\\ umiruće|264\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|266\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|268\\ Molitve\\ i\\ pobožnosti\\ za\\ umiruće|Avcllino\\ \\(f\\ 1609\\.\\)\\ 205|BI\\.\\ Josip\\ B\\.\\ Cottolengo|BI\\.\\ Josip\\ Cafasso|BI\\.\\ Josip\\ Cafasso\\ —\\ Žrtva\\ sv\\.\\ Mise\\ 119|BI\\.\\ Petar\\ Chancl|BI\\.\\ Petar\\ Chanel|BL\\ Josip\\ B\\.\\ Cottolengo|Budite\\ pripravili|Budite\\ pripravni|Cafasso\\ \\(t\\ 1860\\.\\)\\.\\ 112|Champagnat\\ \\(f\\ 1840\\.\\)\\ \\.\\.\\.\\.\\ 228|Colin\\ \\(f\\ 1875\\.\\)\\ 220|Cottolengo\\ \\(f\\ 1842\\.\\)\\ \\.\\.\\.\\.\\ 83|Da\\ sretna\\ umremo|Da\\ sretno\\ umremo|Da\\ sretnu\\ umremo|Da\\.\\ sretno\\ umremo|Don\\ Andrija\\ Beltrami|Don\\ Ivan\\ Bosco|Don\\ Luigi\\ G\\ u\\*nella|Druga\\ molitva\\ Hl\\.\\ Gospi\\.306|Duhovna\\ oporuka\\.315|Dva\\ obraćenja|Dvije\\ bitke\\ i\\ dvije\\ pobjede|Dvije\\ bitke\\ i\\ dvije\\ pobjede\\ \\.\\ \\.\\ 61|D«\\ sretno\\ umremo|Fr\\.\\ Regis\\ \\(\\+\\ 1680\\.\\)\\.\\ 75|Genima\\ Galgani|Guanella\\ \\(t\\ 1915\\.\\)\\.\\ 9|Ima\\ pakao|Ispovjedne\\ molitve|Ispovjedne\\ molitve\\ \\.289|Ivan\\ Klaudio\\ Colin|Ivan\\ Vianney\\ \\(f\\ 1859\\.\\)\\ \\.\\.\\.\\ 198|Jutarnja\\ molitva|Jutarnja\\ molitva\\ \\.278|Ka\\ d\\ je\\ blizu\\ izdahnućc\\.272|Kada\\ se\\ odijeli\\ duša\\ od\\ tijela\\.276|Kako\\ ćeš\\ pomoći\\ umirućima|Ključ\\ raja|Kratka\\ molitva\\ za\\ umiruće\\ \\.\\.\\.\\.\\ 257|Krunica|Ksav\\.\\ \\(f\\ 1552\\.\\)\\ 39|Laki\\ načini\\ zadovoljštine|Litanije\\ Lauretanske\\ B\\.\\ D\\.\\ M\\.\\ \\.\\ \\.\\ \\.\\ 258|Litanije\\ o\\ Presv\\.\\ Srcu\\ Isusovu\\ \\.\\ \\.\\ \\.\\ 253|Litanije\\ o\\ sv\\.\\ Josipu\\ \\.\\.\\.\\.\\.\\.\\.\\.\\ 264|Litanije\\ sv\\.\\ Josipu|Loj\\.\\ \\(\\+\\ 1556\\.\\)\\.\\ 31|Marcclin\\ Champagnat|Marcelin\\ Champagnat|Milosrđe\\ Božje|Molenje\\ Casoslova|Molenje\\ časoslova|Molitva\\ BI\\.\\ Gospi|Molitva\\ Isusu\\ u\\ Presv\\.\\ Sakramentu\\ 255|Molitva\\ sv\\.\\ Josipu|Molitva\\ za\\ umiruće\\.262|Molitve\\ BI\\.\\ Djevici\\ Mariji|Molitve\\ nad\\ umirućim|Molitve\\ pod\\ sv\\.\\ Misom|Molitve\\ pod\\ sv\\.\\ Misom\\.239|Molitve\\ sv\\.\\ Josipu|Mons\\.\\ de\\ Sćgur|Nad\\*\\ u\\ pomoć\\ Marijinu|Nada\\ u\\ pomoć\\ Marijinu\\ —\\ Krunica\\ 167|Najpreča\\ stvar|Ne\\ treba\\ zdvajati|Niša\\ svrha|O\\.\\ Damjan\\ De\\ Veuster|Oporuka\\ duhovna|Otkupljenje|Očitovanje\\ pisca\\ \\.236|Pijo\\ X\\.\\ i\\ Bcncdikt\\ XV\\.\\ —\\ Sv\\.\\ Pričest\\ 135|Pijo\\ X\\.\\ i\\ Benedikt\\ XV\\.\\ \\.\\ \\.\\ \\.\\ 127|Pobožno\\ Društvo\\ Smrti\\ sv\\.\\ Josipa\\ 15|Pobožno\\ slušanje\\ sv\\.\\ Mise|Poglavlje\\ Deseto|Poglavlje\\ Devetnaesto|Poglavlje\\ Deveto|Poglavlje\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Deveto|Poglavlje\\ Dvadeset\\ i\\ Drugo|Poglavlje\\ Dvadeset\\ i\\ Osmo|Poglavlje\\ Dvadeset\\ i\\ Peto|Poglavlje\\ Dvadeset\\ i\\ Prvo|Poglavlje\\ Dvadeset\\ i\\ Seato|Poglavlje\\ Dvadeset\\ i\\ Sedmo|Poglavlje\\ Dvadeset\\ i\\ Treće|Poglavlje\\ Dvadeset\\ i\\ Četvrto|Poglavlje\\ Dvadeset\\ i\\ Šesto|Poglavlje\\ Dvadeseto|Poglavlje\\ Dvanaesto|Poglavlje\\ Jedanaesto|Poglavlje\\ Osamnaesto|Poglavlje\\ Osmo|Poglavlje\\ Petnaesto|Poglavlje\\ Peto|Poglavlje\\ Prvo|Poglavlje\\ Sedamnaesto|Poglavlje\\ Sedmo|Poglavlje\\ Treće|Poglavlje\\ Triaaesto|Poglavlje\\ Trideseto|Poglavlje\\ Trinaesto|Poglavlje\\ Četrnaesto|Poglavlje\\ Četvrto|Poglavlje\\ četrnaesto|Poglavlje\\ četvrto|Poglavlje\\ Šesnaesto|Poglavlje\\ Šesto|Poglavlje\\ šesnaesto|Povratak\\ izgubljenog\\ sina|Poziv\\ anđela|Poziv\\ anđela\\ —\\ Molenje\\ Časoslova\\ 143|Prcsv\\.\\ Srcu\\ Isusovu|Predgovor\\ \\.\\ 5|Preporuka\\ duie|Preporuka\\ duše|Preporuka\\ duše\\.\\ Litanije\\.270|Presv\\.\\ Srcu\\ Isusovu|Presveto\\ Srce|Prečistoj\\ Djevici\\ Mariji|Prićesnc\\ molitve|Prićesne\\ molitve|Pričesnc\\ molitve|Pričesne\\ molitve|Pričesne\\ molitve\\ \\.295|Putovi\\ Providnosti|Razmišljanje\\ o\\ smrti|Razmišljanje\\ o\\ smrti\\.282|Sadržaj|Slavlje\\ amrti|Sotona\\ i\\ njegovi\\ pomogači|Spašeni\\ u\\ zadnji\\ čas|St\\.\\ Ignacij\\ Lojolskl|St\\.\\ Karlo\\ BoromeJ|Strjelovitc\\ molitve\\ \\.252|Strjelovitc\\ molitvice|Strjelovite\\ molitvice|Sv\\.\\ Alfonzo\\ M\\.\\ Ligori|Sv\\.\\ Alfonzo\\ M\\.\\ Ligorl|Sv\\.\\ Andrija\\ Avcllino|Sv\\.\\ Andrija\\ Avellino|Sv\\.\\ Ivan\\ Viannev\\ —\\ U\\ naš\\ čas\\ 205|Sv\\.\\ Ivan\\ Vianney|Sv\\.\\ Karlo\\ Boromcj|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina|Sv\\.\\ Pričest\\ i\\ sv\\.\\ Popudbina\\ 137|Sv\\.\\ Pričest\\ za\\ umiruće|Sv\\.\\ Pričest\\ za\\ umiruće\\.248|Sv\\.\\ fgnaclj\\ Lojolaki|Sveopće\\ apoštolstvo|Sveta\\ Terezi\\ ja|Sveta\\ Terezija|Sćgur\\ \\(f\\ 1881\\.\\)\\.213|Tajna\\ milosti|Tri\\ molitve\\ Zaštitniku\\ umirućih\\ \\.\\ \\.\\ 266|U\\ naš\\ čas|Uzdasi\\ najposljcdnji\\.275|Vapaj\\ sa\\ smrtne\\ postelje|Veleban\\ naum|Veleban\\ naum\\ —\\ Pobožno\\ slušanje\\ sv\\.\\ Mise\\ 127|Večernja\\ molitva|Večernja\\ molitva\\.319|Vječna\\ nagrada|Vječnost\\ muka|Vježbanje\\ u\\ savršenosti|Vrata\\ nebeska|Vrijednost\\ duše|XXII\\.\\ Krunica\\ —\\ Tajna\\ milosti\\ \\.\\ \\.\\ \\.\\ 167|ZaStitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 177|Zakon\\ zadovoljštine|Zaštitnik\\ onima,\\ koji\\ su\\ na\\ umoru\\ 175|Đavao\\ kod\\ smrtne\\ postelje|Žrtva\\ sv\\.\\ Mise|Žrtve\\ grijeha)|Čudoviti ribolov-|čudoviti ribolov|Pijo X\\. i Ben.{0,60}135|Sv\\. Ivan Franjo R[cg]\\S*.? D\\. I\\.|\\d* ?(?:Poglavlje|Molitve . pobožno|D.{1,3}sretn. umremo).{0,30})|\\W{0,3}\\d{1,3}\\W{0,3}))*\\n+(?=[a-zčćžšđ])",
    "\n"
@@ -108,16 +271,8 @@
    ""
   ],
   [
-   "^I\\. Molitve I Pobožnostl\\n+c« umiruće\\.",
-   ""
-  ],
-  [
    "^POGLAVLJE ([A-ZČŠŽĆ]+) 1 ",
    "POGLAVLJE \\1 I "
-  ],
-  [
-   "^III\\. Molitve I PobožnostI, da\\s+sretno umremo\\.",
-   ""
   ],
   [
    "^(Jaganj[čć]e Božji, koji oduzima)j",
@@ -1162,6 +1317,142 @@
   [
    "(?<=[a-zčćžšđ]{4})(?<!gosp)(?<!theol)(?<!teor)(?<!proč)(?<!čitaj)(?<!blaž)(?<!prof)(?<!Knjig)\\. (?=[a-zčćžšđ])",
    " "
+  ],
+  [
+   "od \\~u\\\\nDuha Svetoga ",
+   "od Duha Svetoga"
+  ],
+  [
+   "punina\\\\nBožanstva",
+   "punina Božanstva"
+  ],
+  [
+   "grješnika,,",
+   "grješnika,"
+  ],
+  [
+   "O bkga,",
+   "O blaga,"
+  ],
+  [
+   "GospodinOd srdžbe svoje",
+   "Gospodine.\\\\nOd srdžbe svoje"
+  ],
+  [
+   "govori se ova molitva: molitva:",
+   "govori se ova molitva:"
+  ],
+  [
+   "Prcvišnjega",
+   "Previšnjega"
+  ],
+  [
+   "bla« ženoga",
+   "blaženoga"
+  ],
+  [
+   "za zaruč« nika",
+   "za zaručnika"
+  ],
+  [
+   "zavri jedimo",
+   "zavrijedimo"
+  ],
+  [
+   "Arkanđcla",
+   "Arkanđela"
+  ],
+  [
+   "Kcrubina",
+   "Kerubina"
+  ],
+  [
+   "\\(službenicu svoju\\) \\*\\)",
+   "(službenicu svoju)"
+  ],
+  [
+   "prečiste ljage",
+   "prečiste ljage"
+  ],
+  [
+   "Ne moja preslatki",
+   "Ne moja, preslatki"
+  ],
+  [
+   "Obescli,",
+   "Obeseli,"
+  ],
+  [
+   "molimo' te",
+   "molimo te"
+  ],
+  [
+   "Bogu se\\. koji je",
+   "Bogu se, koji je"
+  ],
+  [
+   "Mihacl Arkanđeo",
+   "Mihael Arkanđeo"
+  ],
+  [
+   "Neka dodu pred",
+   "Neka dođu pred"
+  ],
+  [
+   "smiluj mi sel",
+   "smiluj mi se!"
+  ],
+  [
+   "primi dužu moju",
+   "primi dušu moju"
+  ],
+  [
+   "Preporučujemo ti\\. Gospodine",
+   "Preporučujemo ti, Gospodine"
+  ],
+  [
+   "i molimo te\\. Gospodine",
+   "i molimo te, Gospodine"
+  ],
+  [
+   "ne spominji se\\. Gospodine",
+   "ne spominji se, Gospodine"
+  ],
+  [
+   "oprosti nam\\. Gospodine",
+   "oprosti nam, Gospodine"
+  ],
+  [
+   "da oprostiš\\. Tebe",
+   "da oprostiš, Tebe"
+  ],
+  [
+   "dobrostivosti otarL",
+   "dobrostivosti otari."
+  ],
+  [
+   "Hrvati Jcao katolici",
+   "Hrvati kao katolici"
+  ],
+  [
+   "i ge\\. svećenicima",
+   "i gg. svećenicima"
+  ],
+  [
+   "za spasenje onih\\. Što se",
+   "za spasenje onih, što se"
+  ],
+  [
+   "Suca\\. Boga i Otkupitelja",
+   "Suca, Boga i Otkupitelja"
+  ],
+  [
+   "Marijo, bez i jage začeta",
+   "Marijo, bez ljage začeta"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "rename": {
