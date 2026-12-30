@@ -35,7 +35,7 @@ function load(E) {
   const meta = {
     ...search, bytes: model.length + vec.length, lang: E.lang, words: WORDS,
     books: books.map((b) => ({ slug: b.slug, title: b.title, author: b.author, cred: credit(b), shelf: b.shelf, ...(b.shelf === "scripture" && { short: b.short }), o: b.o, c: b.count, pages: b.pages.map((p) => p[0].passages[0].n) })),
-    themes: Object.fromEntries(all.map((t) => [t.id, { t: T(t.en, t.hr), p: t.passages.map(gid) }])), care: themes.care.map(gid),      // chosen passages lead the results; "care" for someone in danger
+    themes: Object.fromEntries(all.map((t) => [t.id, { t: T(t.en, t.hr), p: t.passages.map(gid) }])),      // chosen passages lead the results
   };
   for (const b of books) if (b.shelf === "scripture") b.pages.forEach((pg, k) => pg.forEach((x) => { const [name, ch] = x.s.path, n = +ch.replace(/\D+/g, ""), bk = b.books?.[name] || name; if (bk !== name) bible.names[bk] = name; (bible[bk] ||= [])[n] ||= `${b.slug}/${k + 1}/#s${x.i}`; }));
   const metaJson = JSON.stringify(meta), bibleJson = JSON.stringify(bible), d = dayData(E, bySlug), daysJson = JSON.stringify(d);

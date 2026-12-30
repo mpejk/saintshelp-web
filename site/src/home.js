@@ -2,8 +2,6 @@ import { $, $$, BASE, DATA, MODEL, ROOT, HR, LANG, T, home, esc, describe, asked
 import { icons, bin } from "./parts.js";
 import { bibleRef } from "./bible.js";
 import { topics, crisis } from "./topics.js";
-import { helpNote } from "./help.js";
-import { isCroatian } from "./vocabulary.js";
 
 const form = $("#ask"), q = $("#q"), where = $("#in"), results = $("#results"), front = $("#front");
 const wipe = $("#wipe"), grow = () => {
@@ -41,10 +39,10 @@ async function passage(gid) {
 }
 
 // ---- the notebook ----
-let danger = false, given = [], said = "", read = "", proper = "", say = "";        // proper: the question written properly; say: the language it is written in; read: as it was understood, when a word was typed wrong; said: the line that tells so
-// A question and its first three passages are written down on this device, except when someone may be in danger: nobody else should find that here.
+let closed = false, given = [], said = "", read = "", proper = "", say = "";        // proper: the question written properly; say: the language it is written in; read: as it was understood, when a word was typed wrong; said: the line that tells so
+// A question and its first three passages are written down on this device.
 function note() {
-  if (danger || !last || !given.length) return;
+  if (closed || !last || !given.length) return;
   const x = { q: q.value.trim(), lang: LANG, in: where.value, where: where.value && where.selectedOptions[0].textContent, at: Date.now(), a: given, ...(proper && { t: proper }), ...(say && { say }) };
   if (note.done === at && asked.has(x)) return; if (!note.fresh && asked.has(x)) return;      // coming back to a list is not asking again
   note.done = at; asked.add(x);
@@ -74,10 +72,9 @@ async function search(text, scope, push, back, exact) {      // exact: take the 
   results.innerHTML = `<p id="status" class="status" role="status" tabindex="-1"></p><div id="direct"></div><p id="also" class="also"></p><div class="quotes" id="list"></div><p class="go" id="more" hidden><button type="button" class="btn quiet">${T("Three more", "Još tri")}</button></p><p id="end" class="also end"></p>`;
   status(T("Searching…", "Tražim…")); $("#status").focus({ preventScroll: true }); document.title = `${text} – SaintsHelp`;
   const mine = ++id; other.href = `${home(OTHER)}?${new URLSearchParams({ q: text, from: LANG })}`;      // the same question in the other language's books
-  const risk = crisis(text); danger = !!risk; if (risk) $("#direct").innerHTML = helpNote(risk, isCroatian(text, HR && !location.search.includes("from=en")));      // needs no data: it must appear even on a bad connection
+  closed = crisis(text); if (closed) return none();
   try {
     await ready(); if (mine !== id) return;
-    if (risk) { open = false; status(""); return show({ stage: "full", ids: meta.care }, 3, back?.y ?? null); }
     const themes = scope ? [] : topics(text); subjects(themes);
     const ref = bibleRef(text, LANG);
     if (ref) json(DATA + "bible.json").then((b) => { const pg = b[ref.book]?.[ref.chapter]; if (pg && mine === id) $("#direct").innerHTML = `<p class="go"><a class="btn" href="${BASE}read/${pg}">${T("Open", "Otvori")}: ${esc(b.names[ref.book] || ref.book)} ${ref.chapter}</a>${ref.note ? `<small>${T(...ref.note)}</small>` : ""}</p>`; }).catch(() => {});
@@ -86,6 +83,8 @@ async function search(text, scope, push, back, exact) {      // exact: take the 
   } catch (e) { if (mine === id) fail(e.gone); }
 }
 const subjects = (l) => { $("#also").innerHTML = l.length ? `${T("Subject:", "Tema:")} ${l.map((t) => `<a href="${BASE}themes/${t}/">${esc(meta.themes[t].t)}</a>`).join(" ")}` : ""; };
+// a question about suicide or violence (crisis() in topics.js): no passages, only this
+function none() { open = false; last = null; shown = []; $("#list").innerHTML = $("#also").innerHTML = ""; $("#more").hidden = true; status(`<b>${T("There is no answer to this question.", "Nema odgovora na ovo pitanje.")}</b>`); }
 async function fail(gone) {
   const mine = id; if (results.hidden || (gone && (await renew())) || mine !== id) return;
   open = false; if (last?.stage === "full") return;
@@ -97,7 +96,7 @@ function onMessage({ data: m }) {
   if (m.type === "progress") { progress = m.f; const b = $("#status progress"); if (b) b.value = m.f; return; }
   if (m.id !== id) return;
   if (m.type === "failed") return fail(m.gone);
-  if (m.type === "risk") { danger = true; open = false; $("#direct").innerHTML = helpNote(m.risk, isCroatian(q.value, HR && !location.search.includes("from=en"))); status(""); show({ stage: "full", ids: meta.care }, 3); return; }      // a misspelled cry for help
+  if (m.type === "none") { closed = true; return none(); }      // the same question, misspelled
   if (m.type !== "results") return;
   proper = m.title || ""; say = m.say || ""; understood(m.read);
   if (m.stage === "words") { if (m.ids.length && !last) show(m); waiting(m.ids.length); return; }

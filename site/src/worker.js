@@ -51,7 +51,7 @@ onmessage = async ({ data: m }) => {
     latest = m.id; const ready = model && (await Promise.race([model.then(() => true, () => false), new Promise((r) => setTimeout(r, 30, false))]));
     try {
       const r = m.exact ? { text: m.q, changed: false, others: [] } : reading(m.q, await spell(), engine.meta.lang || "en"); if (latest !== m.id) return;
-      if (r.changed) { const risk = [r.text, ...r.others].map(crisis).find(Boolean); if (risk) { postMessage({ type: "risk", id: m.id, risk }); return; } }
+      if (r.changed) { if ([r.text, ...r.others].some(crisis)) { postMessage({ type: "none", id: m.id }); return; } }
       let q = r.text, read = r.changed ? q : ""; const lists = await spell(), own = engine.meta.lang || "en", name = () => ({ title: title(q, lists, own, m.exact), say: tongue(m.q, lists, own) });
       await getPrior().catch(getPrior);                       // it says which passages must never be shown, so nothing is answered without it
       if (!ready) answer(m.id, "words", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint, first: first(q, m.scope) }));

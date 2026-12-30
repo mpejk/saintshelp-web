@@ -8,6 +8,8 @@ SaintsHelp finds passages from Scripture and Catholic spiritual books that speak
 
 ## Rules that must not be broken
 
+- **Change nothing the owner has not asked for.** Name every change exactly and ask whether the owner wants it so, before making it. This holds for the site, the books, the search and the wording. (Owner's order, 30 December 2026.)
+- **The site adds nothing of its own to an answer**: no advice, no help numbers, no comments.
 - **Never write, shorten, merge or translate a quotation.** Every quoted word comes from `library/texts/` or, in the Croatian edition, `library/hr/texts/`. The Croatian books are old Croatian prints, never translations made for the site. No generated answers, summaries or "reflections" anywhere on the site.
 - **Never guess a source.** Author, translator, edition and year come from the edition itself. If the translator is unknown, say so.
 - **Books:** Catholic, printed before 1930 (ideally 19th century or earlier; Croatian also 1930–1945 when every named author, editor and translator died before 1946, or none is named), public domain, no machine translations, no silently modernised web texts.
@@ -15,7 +17,7 @@ SaintsHelp finds passages from Scripture and Catholic spiritual books that speak
 - An honest empty result is better than a weak passage.
 - Questions never leave the visitor's device. No analytics, no external requests.
 - The interface exists in English and Croatian; every new string needs both: `T(en, hr)`, in the build and in the browser, returns the one of the page being written. A page is in one language; its twin is linked by the language button.
-- The question history stays in `localStorage` and never holds a question that `crisis()` recognises.
+- The question history stays in `localStorage`.
 
 ## Commands
 
@@ -38,8 +40,8 @@ pipeline/refresh.sh RAW MODEL [book]  # after changing books; needs Python with 
 - `data/`: `vectors.bin` (2 bits per dimension), `prior.bin` (one byte per passage: counsel high, chronicle and polemic low, **0 = never shown as a result**), `model.bin` and `vocab.txt` (the packed text-comparison model), `search.json`.
 - `site/build.mjs` writes every page and the 256 word-index shards. `site/engine.mjs` runs the browser's search code in Node for tests.
 - `site/src/`: `search.js` (wording + meaning + prior), `embedder.js` (the model in plain JavaScript), `worker.js` (both, off the main thread), `vocabulary.js` (Croatian to English search words, everyday words to old ones), `bible.js` (references such as "John 3:16"), and one file per page type.
-- `site/themes.json`: `[book, passage number, "opening words"]`, the most helpful first. The build fails if the opening words no longer match. `care` holds the three passages shown to someone in danger.
-- `site/src/topics.js`: plain-word rules (English and Croatian) that say which theme a question is about; three of that theme's chosen passages then lead the results. The same file recognises questions about suicide and violence: those get `help.js` (emergency numbers) and the `care` passages **instead of** search results. Never remove this; check the numbers once a year.
+- `site/themes.json`: `[book, passage number, "opening words"]`, the most helpful first. The build fails if the opening words no longer match.
+- `site/src/topics.js`: plain-word rules (English and Croatian) that say which theme a question is about; three of that theme's chosen passages then lead the results. `crisis()` in the same file recognises questions about suicide and violence: they get only the sentence “There is no answer to this question.”, by the owner's decision.
 - `site/situations*.txt`: everyday situations, `EN questions | HR questions | EN book language | HR book language | theme, - or off`. The visitor's question is compared with the sample questions (`data/situations.bin`); the nearest ones add the book language to the search (`situations()` in `search.js`). They steer the search and are never shown. `off` marks questions the library has no business answering (weather, football, prices): they get the honest empty result. When a question gets a poor answer, add a situation rather than changing weights.
 - `site/answers.json`, `site/answers.hr.json`: the passages chosen for each situation, `{"first English question": [[book, passage number, "opening words"], …]}`, the most helpful first. When the question is clearly about that situation, only these are shown first; the rest wait behind “Three more”. No entry means that nothing fitting was found.
 - Croatian search: `croatian.js` (spelling, ikavian forms and stems; `test/croatian.test.mjs`), `question-hr.js` (modern to old words, English to Croatian words). The library's own words restore missing accents (`letters.txt`).
