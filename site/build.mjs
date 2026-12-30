@@ -59,6 +59,8 @@ function creditPlain(b) { return [b.translator && (unnamed(b) ? "" : T("tr.", "p
 function credit(b) { return esc(creditPlain(b)); }
 
 // ---- the saying for each day of the year ----
+// The name under a saying is ours, not the book's: the saint is called as people call him today. (library/hr/days.txt has the usual Croatian names.)
+const NAMED = { "Ven. Louis de Granada": "Ven. Louis of Granada", "Bl. Albert the Great": "St. Albert the Great", "Ven. John Tauler": "John Tauler", "Bl. John Tauler": "John Tauler", "St. Mechtildis": "St. Mechtilde", "Ven. Bartholomew of Martyrs": "St. Bartholomew of the Martyrs", "Bl. Bartholomew of Martyrs": "St. Bartholomew of the Martyrs" };
 function dayData(E, bySlug) {
   const days = {}, feasts = Object.fromEntries(read("site/calendar.txt").split("\n").filter((l) => /^\d/.test(l)).map((l) => { const [k, en, hr] = l.split("|"); return [k.split("-").map(Number).join("-"), T(en, hr)]; }));
   if (E.days) {                                                                 // month-day|saying|who said it; the first line names the book
@@ -71,7 +73,7 @@ function dayData(E, bySlug) {
     const [m, d] = s.path.at(-1).split(" "), t = s.passages.map(passageText).join(" "), x = t.match(/^(.*?)\s*[—–-]+\s*([^—]+?)\.?$/s);
     if (!x || !MONTHS.includes(m)) continue;
     const small = (w) => w.toLowerCase().replace(/(^|[\s.\-])([a-zà-ÿ])/g, (_, a, c) => a + c.toUpperCase()).replace(/\b(Of|The|De|And|Da|Du)\b/g, (y) => y.toLowerCase()).replace(/^the /, "The ");
-    days[`${MONTHS.indexOf(m) + 1}-${+d}`] = [x[1].replace(/^([A-Z]{2,})\b/, (w) => w[0] + w.slice(1).toLowerCase()), small(x[2])];
+    days[`${MONTHS.indexOf(m) + 1}-${+d}`] = [x[1].replace(/^([A-Z]{2,})\b/, (w) => w[0] + w.slice(1).toLowerCase()), NAMED[small(x[2])] || small(x[2])];
   }
   return { days, feasts, book: [b.slug, b.title] };
 }

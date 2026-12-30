@@ -29,7 +29,7 @@ AUTHORS = {
  "Clement of Alexandria": ("c. 150–215", "Early Christian teacher (not on the Roman calendar of saints)"),
  "Acts of the Martyrs": ("3rd century", "Eyewitness accounts of the early martyrs"),
  "Palladius of Galatia": ("c. 363–430", "Bishop who recorded the lives of the Desert Fathers"),
- "St. Boethius": ("c. 480–524", "Philosopher and martyr, honoured as St. Severinus Boethius"),
+ "Boethius": ("c. 480–524", "Philosopher and martyr, honoured as St. Severinus Boethius"),
  "Thomas à Kempis": ("1380–1471", "Augustinian canon"),
  "St. Catherine of Siena": ("1347–1380", "Dominican tertiary, Doctor of the Church"),
  "Julian of Norwich": ("1343–after 1416", "English anchoress and mystic"),

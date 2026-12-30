@@ -74,7 +74,7 @@ BOOKS = {
  "clement-rich-man": ("Who Is the Rich Man That Shall Be Saved?", "Clement of Alexandria", "William Wilson", "1885", "c. 203", F, ("hcf", ["Clement of Alexandria/Who is the Rich Man that Shall Be Saved.html"]), {"ed": AN}),
  "perpetua-felicity": ("The Passion of Saints Perpetua and Felicity", "Acts of the Martyrs", "Robert Ernest Wallis", "1885", "c. 203", L, ("hcf", ["Passion of Saints Perpetua and Felicity"]), {"ed": AN}),
  "palladius-lausiac-history": ("The Lausiac History of the Desert Fathers", "Palladius of Galatia", "W. K. Lowther Clarke", "1918", "c. 420", L, ("hcf", ["Palladius of Galatia/The Lausiac History/Text.html"]), {}),
- "boethius-consolation": ("The Consolation of Philosophy", "St. Boethius", "H. R. James", "1897", "c. 524", C, ("pg", 14328), {}),
+ "boethius-consolation": ("The Consolation of Philosophy", "Boethius", "H. R. James", "1897", "c. 524", C, ("pg", 14328), {}),
  # ---- Saints and spiritual classics ---------------------------------------------------------
  "imitation-of-christ": ("The Imitation of Christ (The Following of Christ)", "Thomas à Kempis", "Bishop Richard Challoner", "1819", "c. 1420", C, ("pg", 60377), {"joinfrag": 1}),
  "catherine-letters": ("Letters", "St. Catherine of Siena", "Vida D. Scudder", "1905", "c. 1370–1380", S, ("pg", 7403), {"catherine": 1}),

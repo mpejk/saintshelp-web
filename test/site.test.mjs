@@ -68,3 +68,8 @@ test("every page is in one language and knows its twin", () => {
   }
   for (const b of HR) if (b.twin) assert(EN.some((x) => x.slug === b.twin), `${b.slug}: ${b.twin}`);
 });
+test("saints are called by their usual names", () => {
+  const known = new Set(fs.readFileSync(new URL("./saints.txt", import.meta.url), "utf8").split("\n")), check = (l, who, where) => assert(known.has(`${l}|${who}`), `${who} (${where}): is this the usual name today? If so, add it to test/saints.txt`);
+  for (const f of files.filter((x) => x.endsWith("days.json"))) { const j = JSON.parse(fs.readFileSync(f, "utf8")), l = j.feasts["12-28"].startsWith("Nevina") ? "hr" : "en"; for (const [k, [, who]] of Object.entries(j.days)) check(l, who, k); }
+  for (const [l, books] of [["hr", HR], ["en", EN]]) for (const b of books) if (/^(Sv|Bl|St|Ven)\. /.test(b.author)) check(l, b.author, b.slug);
+});

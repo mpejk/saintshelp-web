@@ -62,14 +62,14 @@
 04-02|St. Francis of Paola|Sv. Franjo Paulski
 04-04|St. Isidore, Bishop and Doctor|Sv. Izidor, biskup i naučitelj
 04-05|St. Vincent Ferrer|Sv. Vinko Fererski
-04-11|St. Leo the Great, Pope and Doctor|Sv. Leon Veliki, papa i naučitelj
+04-11|St. Leo the Great, Pope and Doctor|Sv. Lav Veliki, papa i naučitelj
 04-13|St. Hermenegild, Martyr|Sv. Hermenegild, mučenik
 04-14|St. Justin, Martyr|Sv. Justin, mučenik
 04-17|St. Anicetus, Pope and Martyr|Sv. Anicet, papa i mučenik
-04-21|St. Anselm, Bishop and Doctor|Sv. Anselmo, biskup i naučitelj
+04-21|St. Anselm, Bishop and Doctor|Sv. Anzelmo, biskup i naučitelj
 04-22|Sts. Soter and Caius, Popes and Martyrs|Sv. Soter i Kajo, pape i mučenici
 04-23|St. George, Martyr|Sv. Juraj, mučenik
-04-24|St. Fidelis of Sigmaringen, Martyr|Sv. Fidel Sigmarinški, mučenik
+04-24|St. Fidelis of Sigmaringen, Martyr|Sv. Fidelije Sigmaringenski, mučenik
 04-25|St. Mark the Evangelist|Sv. Marko, evanđelist
 04-26|Sts. Cletus and Marcellinus, Popes and Martyrs|Sv. Klet i Marcelin, pape i mučenici
 04-27|St. Peter Canisius, Doctor|Sv. Petar Kanizije, naučitelj
@@ -110,11 +110,11 @@
 06-09|Sts. Primus and Felician, Martyrs|Sv. Primo i Felicijan, mučenici
 06-10|St. Margaret of Scotland, Queen and Widow|Sv. Margareta Škotska, kraljica i udovica
 06-11|St. Barnabas, Apostle|Sv. Barnaba, apostol
-06-12|St. John of San Facundo|Sv. Ivan Fakundski
+06-12|St. John of San Facundo|Sv. Ivan iz Svetoga Fakunda
 06-13|St. Anthony of Padua, Doctor|Sv. Antun Padovanski, naučitelj
 06-14|St. Basil the Great, Bishop and Doctor|Sv. Bazilije Veliki, biskup i naučitelj
 06-15|Sts. Vitus, Modestus and Crescentia, Martyrs|Sv. Vid, Modest i Krescencija, mučenici
-06-18|St. Ephrem the Syrian, Doctor|Sv. Efrem Sirski, naučitelj
+06-18|St. Ephrem the Syrian, Doctor|Sv. Efrem Sirijski, naučitelj
 06-19|St. Juliana Falconieri, Virgin|Sv. Julijana Falconieri, djevica
 06-20|St. Silverius, Pope and Martyr|Sv. Silverije, papa i mučenik
 06-21|St. Aloysius Gonzaga|Sv. Alojzije Gonzaga
@@ -128,7 +128,7 @@
 06-30|The Commemoration of St. Paul, Apostle|Spomen sv. Pavla, apostola
 07-01|The Most Precious Blood of Our Lord|Predragocjena Krv Gospodina našega Isusa Krista
 07-02|The Visitation of the Blessed Virgin Mary|Pohođenje Blažene Djevice Marije
-07-03|St. Leo II, Pope|Sv. Leon II., papa
+07-03|St. Leo II, Pope|Sv. Lav II., papa
 07-05|St. Anthony Mary Zaccaria|Sv. Antun Marija Zaccaria
 07-06|Octave Day of Sts. Peter and Paul|Osmina sv. Petra i Pavla
 07-07|Sts. Cyril and Methodius, Bishops|Sv. Ćiril i Metod, biskupi
@@ -177,7 +177,7 @@
 08-21|St. Jane Frances de Chantal, Widow|Sv. Ivana Franciska de Chantal, udovica
 08-22|The Immaculate Heart of Mary|Prečisto Srce Marijino
 08-23|St. Philip Benizi|Sv. Filip Benizi
-08-24|St. Bartholomew, Apostle|Sv. Bartolomej, apostol
+08-24|St. Bartholomew, Apostle|Sv. Bartol, apostol
 08-25|St. Louis, King|Sv. Ljudevit, kralj
 08-26|St. Zephyrinus, Pope and Martyr|Sv. Zefirin, papa i mučenik
 08-27|St. Joseph Calasanctius|Sv. Josip Kalasancije
@@ -188,7 +188,7 @@
 09-01|St. Giles, Abbot|Sv. Egidije, opat
 09-02|St. Stephen, King of Hungary|Sv. Stjepan, kralj Ugarske
 09-03|St. Pius X, Pope|Sv. Pio X., papa
-09-05|St. Lawrence Justinian, Bishop|Sv. Lovro Giustiniani, biskup
+09-05|St. Lawrence Justinian, Bishop|Sv. Lovro Justiniani, biskup
 09-08|The Nativity of the Blessed Virgin Mary|Rođenje Blažene Djevice Marije
 09-09|St. Gorgonius, Martyr|Sv. Gorgonije, mučenik
 09-10|St. Nicholas of Tolentino|Sv. Nikola Tolentinski
@@ -207,7 +207,7 @@
 09-24|Our Lady of Ransom|Gospa od Otkupljenja
 09-26|Sts. Cyprian and Justina, Martyrs|Sv. Ciprijan i Justina, mučenici
 09-27|Sts. Cosmas and Damian, Martyrs|Sv. Kuzma i Damjan, mučenici
-09-28|St. Wenceslaus, Duke and Martyr|Sv. Vjenceslav, vojvoda i mučenik
+09-28|St. Wenceslaus, Duke and Martyr|Sv. Vjenceslav, knez i mučenik
 09-29|The Dedication of St. Michael the Archangel|Posveta crkve sv. Mihaela arkanđela
 09-30|St. Jerome, Priest and Doctor|Sv. Jeronim, svećenik i naučitelj
 10-01|St. Remigius, Bishop|Sv. Remigije, biskup
@@ -262,7 +262,7 @@
 11-30|St. Andrew, Apostle|Sv. Andrija, apostol
 12-02|St. Bibiana, Virgin and Martyr|Sv. Bibijana, djevica i mučenica
 12-03|St. Francis Xavier|Sv. Franjo Ksaverski
-12-04|St. Peter Chrysologus, Bishop and Doctor|Sv. Petar Zlatoslov, biskup i naučitelj
+12-04|St. Peter Chrysologus, Bishop and Doctor|Sv. Petar Krizolog, biskup i naučitelj
 12-05|St. Sabbas, Abbot|Sv. Saba, opat
 12-06|St. Nicholas, Bishop|Sv. Nikola, biskup
 12-07|St. Ambrose, Bishop and Doctor|Sv. Ambrozije, biskup i naučitelj
