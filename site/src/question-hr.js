@@ -72,7 +72,7 @@ export function expand(q, hint = false) {
     const w = rawWords(q), hit = w.map((x) => ENGLISH.get(x) || (englishStop(x) ? "" : [...ENGLISH].find(([k]) => k.length > 3 && englishStem(k) === englishStem(x))?.[1] || "")).filter(Boolean);
     sure = hit.length > 1; text = [...new Set(hit)].join(", "); if (!hit.length) { text = q.trim(); }
   } else text = spell(text);
-  add(text, 1);
+  add(text.replace(/(^|\s)misl(im|imo|iš|ite|iti|e)(?=\s+o\s)/giu, " "), 1);      // "što da mislimo o …" asks about the thing, not about thinking
   for (const [re, w] of PHRASE) if (!foreign && re.test(text.toLowerCase())) add(w, 0.6);
   for (const t of [...weights.keys()]) if (BY_STEM.get(t)?.startsWith("!")) { add(BY_STEM.get(t), 0.9); weights.set(t, 0.2); }
   const said = [...weights.keys()].filter((t) => weights.get(t) === 1 || weights.get(t) === 0.2), heavy = said.filter((t) => !LIGHT.has(t)); if (heavy.length) for (const t of said) if (LIGHT.has(t)) weights.set(t, 0.3);

@@ -8,6 +8,7 @@ export function fold(w) {
 }
 const END = ("ijemu ijega ijeg ijem ijih ijim ijima ijoj ijom ijama ijah ija ije iji iju ovima evima ovah ovasmo ovaste ovana ovani ovano ovanem ovane ovanu ovati ujete ujemo ujem ujes uju ujuci uje uj ovao ovala ovali ovalo ovale ovavsi ovase ovan ove ova ovi ovom ovu evi eva eve evom evu ovih ovim ovo asmo aste ahu asti ase ismo iste ise ijahu ajuci uci eci ajte ajmo ujte ujmo ite imo im is ete emo em es aju amo ate am as aj ati iti eti uti at it ut ala alo ali ale ao avsi av ila ilo ili ile io ivsi iv ela elo eli ele eo evsi ula ulo uli ule uo uvsi use ose ane anem anu ana ano ani an anih anim anoga anog anom anomu ene enem enu ena eno eni en enih enim enog enoga enom enomu ama ima ega eg emu oga og omu ome om oj ih ah oh eh e a i o u ost osti oscu nost nosti noscu tel tela telu teli telem telima tele jem jemo stvo stva stvu stvom stvima").split(" ").sort((a, b) => b.length - a.length);
 export function stem(word) {
+  if (/^z\u030cidov|^židov/i.test(word)) return "zidov";                  // Židovi are not walls ("zidovi")
   let w = fold(word).replace(/^lub.*/, "lubav").replace(/([oe])scu$/, "$1st").replace(/^smrcu$/, "smrt");
   if (w === "lubav") return w; if (/^u?strpl/.test(w)) return "strpl"; const m = w.match(/^(rad|mil|zal|kost)ost/); if (m) return m[0];      // joy, grace, sorrow: too short to lose their ending ("rad" is work)
   if (/^dus[aeiuo]/.test(w)) return "dusa"; if (/^duh/.test(w)) w = w.replace(/^duh(ov[ai]|u|om|a)?$/, "duh");

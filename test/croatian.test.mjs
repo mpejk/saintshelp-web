@@ -11,6 +11,6 @@ test("old and new spellings, dialects and endings become one search word", () =>
   }
 });
 test("different words stay apart", () => {
-  for (const [a, b] of [["radost", "raditi"], ["milost", "mio"], ["svijet", "svet"], ["linija", "lijen"], ["pisan", "pas"], ["duh", "duša"], ["post", "posto"], ["smrt", "smrad"], ["bolest", "bol"]]) assert.notEqual(one(a), one(b), `${a} and ${b}`);
+  for (const [a, b] of [["radost", "raditi"], ["milost", "mio"], ["svijet", "svet"], ["linija", "lijen"], ["pisan", "pas"], ["duh", "duša"], ["post", "posto"], ["smrt", "smrad"], ["bolest", "bol"], ["Židovima", "zidovima"]]) assert.notEqual(one(a), one(b), `${a} and ${b}`);
 });
 test("small words are left out, in every spelling", () => { for (const w of ["čovjek", "čovik", "nije", "što", "sto", "koji"]) assert.equal(one(w), "", w); });
