@@ -90,7 +90,7 @@ BOOKS = {
  "caussade-abandonment": ("Abandonment to Divine Providence", "Jean-Pierre de Caussade", "Ella McMahon", "1887", "c. 1740", C, ("pg", 52057), {}),
  "liguori-glories-of-mary": ("The Glories of Mary", "St. Alphonsus Liguori", "from the Italian, translator not named", "1852", "1750", M, ("pg", 72411), {}),
  "quadrupani-light-and-peace": ("Light and Peace", "Carlo Giuseppe Quadrupani", "from the French, translator not named", "1898", "1795", C, ("pg", 38355), {}),
- "emmerich-dolorous-passion": ("The Dolorous Passion of Our Lord Jesus Christ", "Bl. Anne Catherine Emmerich", "written down by Clemens Brentano; from the German", "1904", "1833", C, ("pg", 10866), {}),
+ "emmerich-dolorous-passion": ("The Dolorous Passion of Our Lord Jesus Christ", "Bl. Anne Catherine Emmerich", "written down by Clemens Brentano; from the German", "1904", "told 1818–1824 to the poet Clemens Brentano, who wrote it down and arranged it; first printed in 1833", C, ("pg", 10866), {}),
  "therese-story-of-a-soul": ("The Story of a Soul", "St. Thérèse of Lisieux", "Thomas N. Taylor", "1912", "1895–1897", S, ("pg", 16772), {}),
  "hammer-thoughts-saints": ("Thoughts and Counsels of the Saints for Every Day", "Various saints", "Bonaventure Hammer", "1900", "", S, ("pg", 33649), {}),
  "gilli-month-of-mary": ("The Month of Mary, in the Spirit of St. Francis de Sales", "Gaspar Gilli", "a Sister of the Institute of Charity", "1890", "", M, ("pg", 48887), {}),

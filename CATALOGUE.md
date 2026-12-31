@@ -4,7 +4,7 @@ Written by `site/catalogue.mjs`; do not edit by hand.
 
 # The English library
 
-143 books, 15,075,376 words.
+143 books, 15,075,390 words.
 
 ## Holy Scripture
 
@@ -44,7 +44,7 @@ Written by `site/catalogue.mjs`; do not edit by hand.
 | The Dark Night of the Soul | St. John of the Cross | David Lewis | 1908 | 46,309 | [Internet Archive, scan of the printed book](https://archive.org/details/TheDarkNightOfTheSoul1908) |
 | The Living Flame of Love, Letters and Maxims | St. John of the Cross | David Lewis | 1919 | 72,594 | [Internet Archive, scan of the printed book](https://archive.org/details/a588512100johnuoft) |
 | Letters to Persons in the World | St. Francis de Sales | Henry Benedict Mackey | 1890 | 117,038 | [Internet Archive, scan of the printed book](https://archive.org/details/letterstopersons00franuoft) |
-| The Spirit of the Curé of Ars | St. John Vianney | collected by A. Monnin, translated under John Edward Bowden | 1865 | 62,048 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritcurarsstj00monngoog) |
+| The Spirit of the Curé of Ars | St. John Vianney | collected by A. Monnin, translated under John Edward Bowden | 1865 | 62,062 | [Internet Archive, scan of the printed book](https://archive.org/details/spiritcurarsstj00monngoog) |
 | Preparation for Death | St. Alphonsus Liguori | A Catholic clergyman | 1893 | 124,573 | [Internet Archive, scan of the printed book](https://archive.org/details/preparation_for_death_1893-st_alphonsus_m_liguori) |
 
 ## Church Fathers and early writers

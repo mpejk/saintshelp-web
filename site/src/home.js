@@ -1,6 +1,6 @@
 import { $, $$, BASE, DATA, MODEL, ROOT, HR, LANG, T, home, esc, describe, asked, markSaved, resume, renew, OFFLINE } from "./app.js";
 import { icons, bin } from "./parts.js";
-import { bibleRef, verseSpan } from "./bible.js";
+import { bibleRef, lookUp, verseSpan } from "./bible.js";
 import { topics, crisis } from "./topics.js";
 
 const form = $("#ask"), q = $("#q"), where = $("#in"), results = $("#results"), front = $("#front");
@@ -75,11 +75,26 @@ async function search(text, scope, push, back, exact) {      // exact: take the 
   closed = crisis(text); if (closed) return none();
   try {
     await ready(); if (mine !== id) return;
-    const ref = bibleRef(text, LANG);
-    if (ref) json(DATA + "bible.json").then((b) => { const pg = b[ref.book]?.[ref.chapter]; if (pg && mine === id) $("#direct").innerHTML = `<p class="go"><a class="btn" href="${BASE}read/${pg}">${T("Open", "Otvori")}: ${esc(b.names[ref.book] || ref.book)} ${ref.chapter}</a>${ref.note ? `<small>${T(...ref.note)}</small>` : ""}</p>`; }).catch(() => {});
+    const ref = bibleRef(text, LANG), b = ref && (await json(DATA + "bible.json").catch(() => null)); if (mine !== id) return;
+    if (b && (await bible(ref, b, back))) return;
     if (back) { if (back.stage !== "full") waiting(1); await show(back, back.n, back.y); if (mine !== id || (last && back.stage === "full")) return; if (last) touched = true; await ready(); }
     worker.postMessage({ type: "search", id: mine, q: text, scope, hint: new URLSearchParams(location.search).has("from"), exact });
   } catch (e) { if (mine === id) fail(e.gone); }
+}
+// "Iv 3,16": the place itself is shown. Nothing is corrected and nothing similar is looked for.
+async function bible(ref, b, back) {
+  const r = lookUp(b, ref); if (!r) return false; const mine = id, name = b.names[ref.book] || ref.book, at = (c, v) => `${name} ${c}${v ? (HR ? "," : ":") + v : ""}`;
+  const other = ref.other && lookUp(b, { book: ref.book, refs: [ref.other] }), say = r.say.map((s) => ({
+    chapter: T(`${name} has no chapter ${s.c}. The last one is ${s.end}.`, `${name}: poglavlje ${s.c} ne postoji. Posljednje je ${s.end}.`), lost: T(`${at(s.c)} is missing from this copy of the book.`, `${at(s.c)}: to poglavlje nedostaje u ovom prijepisu.`),
+    verse: T(`${at(s.c, s.v)} does not exist. The chapter ends with verse ${s.end}.`, `${at(s.c, s.v)} ne postoji. Poglavlje završava retkom ${s.end}.`), gone: s.v && T(`${at(s.c, [].concat(s.v).join(", "))} is missing from this copy of the book.`, `${at(s.c, [].concat(s.v).join("."))} nedostaje u ovom prijepisu.`),
+  })[s.kind]);
+  const btn = ([c, u], quiet) => `<a class="btn${quiet ? " quiet" : ""}" href="${BASE}read/${u}">${T("Open", "Otvori")}: ${esc(at(c))}</a>`;
+  if (r.ids.length) await show({ ids: r.ids, stage: "full" }, back?.n || 3, back?.y ?? null); else { last = null; $("#list").innerHTML = ""; $("#more").hidden = true; }
+  if (mine !== id) return true; open = false;
+  const cards = $$("#list .quote"); if (cards.length <= r.marks.length) cards.forEach((c, i) => { const s = $$("blockquote sup", c), hit = s.filter((x) => r.marks[i]?.includes(+x.textContent)); if (hit.length < s.length) hit.forEach((x) => x.parentElement.classList.add("hit")); });
+  if (say.length) status(`<b>${esc(say.join(" "))}</b>`);
+  $("#direct").innerHTML = r.open.length || other?.open.length ? `<p class="go bible">${r.open.map((x) => btn(x)).join(" ")}${ref.note ? `<small>${T(...ref.note)}</small>` : ""}${other?.open.length ? `<small>${T("If you meant the number the Vulgate gives it:", "Ako ste mislili na broj po Vulgati:")} <a href="${BASE}read/${other.open[0][1]}">${esc(at(other.open[0][0]))}</a></small>` : ""}</p>` : "";
+  return true;
 }
 // the page of the subject the question is about, by the words of the language it is written in
 const subjects = (l) => { $("#also").innerHTML = l.length ? `${T("Subject:", "Tema:")} ${l.map((t) => `<a href="${BASE}themes/${t}/">${esc(meta.themes[t])}</a>`).join(" ")}` : ""; };
@@ -174,8 +189,8 @@ asked.tidy(before);
 resume($("#resume"));
 // a day without a saying of its own keeps the one before it
 json(DATA + "days.json").then(({ days, feasts, book }) => {
-  const d = new Date(), on = (n) => { const t = new Date(d); t.setDate(t.getDate() - n); return days[`${t.getMonth() + 1}-${t.getDate()}`]; }, x = Array.from({ length: 60 }, (_, n) => on(n)).find(Boolean), box = $("#today"); if (!x) return;
-  $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b>${x[2] ? `<span class="remark">${esc(x[2])}</span>` : ""}<span class="cred">${T("in", "u knjizi")} <a href="${BASE}library/${book[0]}/">${esc(book[1])}</a></span>`;
+  const d = new Date(), on = (n) => { const t = new Date(d); t.setDate(t.getDate() - n); return days[`${t.getMonth() + 1}-${t.getDate()}`]; }, back = Array.from({ length: 60 }, (_, n) => n).find(on), box = $("#today"); if (back === undefined) return; const x = on(back), from = new Date(d); from.setDate(from.getDate() - back);
+  $("blockquote", box).textContent = x[0]; $(".src", box).innerHTML = `<b>${esc(x[1])}</b>${x[2] ? `<span class="remark">${esc(x[2])}</span>` : ""}<span class="cred">${T("in", "u knjizi")} <a href="${BASE}read/${x[3]}">${esc(book[1])}</a>${back ? `, ${T("for", "za")} ${from.toLocaleDateString(HR ? "hr" : "en-GB", { day: "numeric", month: "long" })}` : ""}</span>`;
   const y = d.getFullYear(), leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0), day = d.getMonth() === 1 && leap && d.getDate() > 23 ? d.getDate() - 1 : d.getDate(), feast = d.getMonth() === 1 && leap && d.getDate() === 24 ? null : feasts[`${d.getMonth() + 1}-${day}`];      // in a leap year St. Matthias is kept on the 25th
   if (feast) $(".feast", box).textContent = feast;
   $("h2", box).textContent = d.toLocaleDateString(HR ? "hr" : "en-GB", { weekday: "long", day: "numeric", month: "long" }).replace(/^./, (c) => c.toUpperCase()); box.hidden = false;

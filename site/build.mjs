@@ -26,13 +26,15 @@ fs.rmSync(OUT, { recursive: true, force: true });
 // ---- the words a misspelled question is compared with, for both editions ----
 const LISTS = { hr: read("site/words/hr.txt"), en: read("site/words/en.txt") }, WORDS = "w" + hash(LISTS.hr, LISTS.en); for (const l in LISTS) write(`m/${WORDS}/${l}.txt`, LISTS[l]);
 const THEMES = JSON.parse(read("site/themes.json"));
+// The last verse of every chapter, by the Douay Bible, which is complete. Both Bibles here follow the Vulgate, so a verse the Croatian scan has lost can be told from one that never was.
+const verseEnds = () => { const o = {}; for (const b of library("en").books) if (b.shelf === "scripture") for (const s of b.sections) (o[s.path[0]] ||= [0])[+s.path[1].replace(/\D+/g, "")] = Math.max(...s.passages.flatMap((p) => verses(p) || [])); return o; };
 // ---- search data, one set for each edition ----
 function load(E) {
   const { books, total } = library(E.lang), bySlug = new Map(books.map((b) => [b.slug, b]));
   const search = JSON.parse(read(E.data + "/search.json"));
   if (search.total !== total) throw new Error(`${E.data}/ holds ${search.total} passages but the library has ${total}. Run pipeline/refresh${E.dir && "_hr"}.sh.`);
   const vec = read(E.data + "/vectors.bin", null), prior = read(E.data + "/prior.bin", null), known = read(E.data + "/situations.bin", null), list = situations(E.lang), model = read(E.data + "/model.bin", null), vocab = read(E.data + "/vocab.txt", null);
-  const texts = books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText))), shards = buildPostings(texts, E.lang), marks = E.lang === "hr" ? letters(texts) : "", bible = { names: {} };
+  const texts = books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText))), shards = buildPostings(texts, E.lang), marks = E.lang === "hr" ? letters(texts) : "", bible = { names: {}, last: structuredClone(verseEnds()) };
   const themes = structuredClone(THEMES), all = themes.groups.flatMap((g) => g.themes);
   setLang(E.lang);
   const meta = {
@@ -40,7 +42,9 @@ function load(E) {
     books: books.map((b) => ({ slug: b.slug, title: b.title, author: b.author, cred: credit(b), shelf: b.shelf, ...(b.shelf === "scripture" && { short: b.short }), o: b.o, c: b.count, pages: b.pages.map((p) => p[0].passages[0].n) })),
     themes: Object.fromEntries(all.map((t) => [t.id, T(t.en, t.hr)])),
   };
-  for (const b of books) if (b.shelf === "scripture") b.pages.forEach((pg, k) => pg.forEach((x) => { const [name, ch] = x.s.path, n = +ch.replace(/\D+/g, ""), bk = b.books?.[name] || name; if (bk !== name) bible.names[bk] = name; (bible[bk] ||= [])[n] ||= `${b.slug}/${k + 1}/#s${x.i}`; }));
+  for (const b of books) if (b.shelf === "scripture") b.pages.forEach((pg, k) => pg.forEach((x) => { const [name, ch] = x.s.path, n = +ch.replace(/\D+/g, ""), bk = b.books?.[name] || name; if (bk !== name) bible.names[bk] = name; if ((bible[bk] ||= [])[n]) return;
+    const l = x.s.passages.map((p) => (verses(p) || [])), end = Math.max(...l.flat()); if (!(bible.last[bk][n] >= end)) bible.last[bk][n] = end;
+    bible[bk][n] = [`${b.slug}/${k + 1}/#s${x.i}`, b.o + x.s.passages[0].n, l.map((v) => verseSpan(v).replace(/–/g, "-").replace(/ /g, ""))]; }));
   const metaJson = JSON.stringify(meta), bibleJson = JSON.stringify(bible), d = dayData(E, bySlug), daysJson = JSON.stringify(d);
   if (keys(list).join() !== JSON.parse(read(E.data + "/situations.json")).keys.join()) throw new Error(`Run ${E.dir && "EDITION=hr "}node site/situations.mjs`);
   const listJson = JSON.stringify(list.map(({ n, say, theme, other }) => ({ n, say, theme, other })));
@@ -60,11 +64,16 @@ function credit(b) { return esc(creditPlain(b)); }
 // ---- the saying for each day of the year ----
 // The name under a saying is ours, not the book's: the saint is called as people call him today. (library/hr/days.txt has the usual Croatian names.)
 const NAMED = { "Ven. Louis de Granada": "Ven. Louis of Granada", "Bl. Albert the Great": "St. Albert the Great", "Ven. John Tauler": "John Tauler", "Bl. John Tauler": "John Tauler", "St. Mechtildis": "St. Mechtilde", "Ven. Bartholomew of Martyrs": "St. Bartholomew of the Martyrs", "Bl. Bartholomew of Martyrs": "St. Bartholomew of the Martyrs" };
+// where a saying stands in its book: the passage that holds it, or the one it begins in
+function placeOf(b, words, n) {
+  if (n === undefined) { const all = b.sections.flatMap((s) => s.passages), begins = words.split(" ").slice(0, 5).join(" "); n = (all.find((p) => passageText(p).includes(words)) || all.find((p) => passageText(p).includes(begins)))?.n; if (n === undefined) throw new Error(`no passage of ${b.slug} begins: ${words}`); }
+  const k = b.pages.findIndex((pg) => pg.some((x) => x.passages.some((p) => p.n === n))); return `${b.slug}/${k + 1}/#p${n}`;
+}
 function dayData(E, bySlug) {
   const days = {}, feasts = Object.fromEntries(read("site/calendar.txt").split("\n").filter((l) => /^\d/.test(l)).map((l) => { const [k, en, hr] = l.split("|"); return [k.split("-").map(Number).join("-"), T(en, hr)]; }));
   if (E.days) {                                                                 // month-day|saying|who said it; the first line names the book
     const [slug, ...lines] = read(E.days).trim().split("\n"), b = bySlug.get(slug), text = b.sections.flatMap((s) => s.passages.map(passageText)).join(" ");
-    for (const l of lines) { const [k, t, who, note] = l.split("|"); if (!text.includes(t)) throw new Error(`the saying for ${k} is not in ${slug}: ${t}`); days[k] = note ? [t, who, note] : [t, who]; }
+    for (const l of lines) { const [k, t, who, note] = l.split("|"); if (!text.includes(t)) throw new Error(`the saying for ${k} is not in ${slug}: ${t}`); days[k] = [t, who, note || "", placeOf(b, t)]; }
     return { days, feasts, book: [slug, b.title] };
   }
   const b = bySlug.get("hammer-thoughts-saints"), MONTHS = "January February March April May June July August September October November December".split(" ");
@@ -72,7 +81,7 @@ function dayData(E, bySlug) {
     const [m, d] = s.path.at(-1).split(" "), t = s.passages.map(passageText).join(" "), x = t.match(/^(.*?)\s*[—–-]+\s*([^—]+?)\.?$/s);
     if (!x || !MONTHS.includes(m)) continue;
     const small = (w) => w.toLowerCase().replace(/(^|[\s.\-])([a-zà-ÿ])/g, (_, a, c) => a + c.toUpperCase()).replace(/\b(Of|The|De|And|Da|Du)\b/g, (y) => y.toLowerCase()).replace(/^the /, "The ");
-    days[`${MONTHS.indexOf(m) + 1}-${+d}`] = [x[1].replace(/^([A-Z]{2,})\b/, (w) => w[0] + w.slice(1).toLowerCase()), NAMED[small(x[2])] || small(x[2])];
+    days[`${MONTHS.indexOf(m) + 1}-${+d}`] = [x[1].replace(/^([A-Z]{2,})\b/, (w) => w[0] + w.slice(1).toLowerCase()), NAMED[small(x[2])] || small(x[2]), "", placeOf(b, null, s.passages[0].n)];
   }
   return { days, feasts, book: [b.slug, b.title] };
 }
@@ -153,10 +162,17 @@ for (const b of books) {
 
 // ---- library ----
 const n0 = (n) => n.toLocaleString(HR ? "hr-HR" : "en-US"), many = (n) => (HR && n % 10 > 1 && n % 10 < 5 && !(n % 100 > 11 && n % 100 < 15) ? "knjige" : "knjiga");
+// Said beside the title when a book is not whole here; its page says what is missing.
+const PART = { "nepotpuna snimka": "sveti-antun-padovanski nasljeduj-hrista tri-knjige-o-teznji-za-savrsenstvom zivot-i-nauka-isusa-krista-2 ziva-ruzica vrt-bogoljubnosti zvoncec-nebeski koledar-svetaca osvajac-istoka-sv-franjo-ksaver blazeni-marko-krizevcanin srce-marijino", "nepotpun prijepis": "vjezbaj-se-u-savrsenosti-1 vjezbaj-se-u-savrsenosti-2 vjezbaj-se-u-savrsenosti-3 prava-poboznost zivot-i-nauka-isusa-krista-1 zivot-i-nauka-isusa-krista-4 citanja-i-evandjelja-simoncic", "dio knjige": "pjesme-svete-terezije sveta-prica-o-solunskoj-braci" };
+const part = (b) => { const l = Object.keys(PART).find((k) => PART[k].split(" ").includes(b.slug)); return l ? ` <small class="part">${l}</small>` : ""; };
+// Other names people look for a book or a writer by. The title stays as the edition has it.
+const ALSO = HR ? { "Sveto pismo": "Biblija Sveti", "Toma Kempenac": "Kempis Kempenski", "Sv. Franjo Saleški": "Sales", "Sv. Terezija od Djeteta Isusa": "Mala Terezija iz Lisieuxa Lisieux", "Sv. Terezija Avilska": "Velika Terezija od Isusa", "Sv. Alfonz Marija Liguori": "Alfons", "Sv. Ljudevit Marija Grignon Montfortski": "Montfort Louis", "O. Alfonz Rodriguez D. I.": "Alfons Rodrigues", "Josip Deharbe": "Joseph", "Lorenzo Scupoli": "Lovro Skupoli", "Franjo Spirago": "Franz", "Georges Bertrin": "Lourdes", "nasljeduj-hrista": "Naslijeduj Krista Nasljedovanje Krista", "duhovni-boj": "Duhovna borba", "filotea": "Filoteja", "sveto-pismo-evandjelja-stadler": "Novi zavjet evanđelje evanđelja Matej Marko Luka Ivan", "sveto-pismo-stari-zavjet-skaric": "Stari zavjet psalmi", "sveto-pismo-poslanice-skaric": "Novi zavjet poslanice Pavao Otkrivenje Apokalipsa", "prava-poboznost": "Prava pobožnost prema Mariji", "miomirisni-cvjetici": "Cvjetići svetog Franje", "povijest-jedne-duse": "Autobiografija", "sveti-ciril-i-metod-bartolini": "Ćiril", "sv-ciril-i-metod-tkalcic": "Ćiril" }
+  : { "Sacred Scripture": "Holy Bible", "Thomas à Kempis": "Kempis", "St. Thérèse of Lisieux": "Little Flower", "St. Teresa of Avila": "Teresa of Jesus", "St. Alphonsus Liguori": "Alphonsus de Liguori", "douay-rheims-bible": "Bible Old Testament New Testament Gospel Gospels Psalms Vulgate" };
+const names = (a, bs) => [a, ALSO[a], ...bs.flatMap((b) => [b.title, b.translator, ALSO[b.slug]])].filter(Boolean).join(" ").toLowerCase();
 const shelfHtml = SHELVES.map(([id, en, hr]) => {
   const list = books.filter((b) => b.shelf === id); if (!list.length) return "";
   const authors = new Map(); for (const b of list) { if (!authors.has(b.author)) authors.set(b.author, []); authors.get(b.author).push(b); }
-  return `<section class="shelf" id="${id}"><h2>${T(en, hr)}</h2><dl>${[...authors].map(([a, bs]) => `<div data-find="${esc((a + " " + bs.map((b) => b.title).join(" ")).toLowerCase())}"><dt>${esc(a)}<small>${esc(bs[0].dates || "")}</small></dt><dd>${bs.map((b) => `<a href="${HOME}library/${b.slug}/">${esc(b.title)}</a>`).join("")}</dd></div>`).join("")}</dl></section>`;
+  return `<section class="shelf" id="${id}"><h2>${T(en, hr)}</h2><dl>${[...authors].map(([a, bs]) => `<div data-find="${esc(names(a, bs))}"><dt>${esc(a)}<small>${esc(bs[0].dates || "")}</small></dt><dd>${bs.map((b) => `<a href="${HOME}library/${b.slug}/">${esc(b.title)}${part(b)}</a>`).join("")}</dd></div>`).join("")}</dl></section>`;
 }).join("");
 const FIRST = E.first.map((k) => bySlug.get(k)).filter(Boolean);
 const first = `<section class="shelf first"><h2>${T("Books to begin with", "Knjige za početak")}</h2><ul>${FIRST.map((b) => `<li><a href="${HOME}library/${b.slug}/">${esc(b.title)}<small>${esc(b.author)}</small></a></li>`).join("")}</ul></section>`;
@@ -164,7 +180,7 @@ const totalWords = books.reduce((a, b) => a + b.words, 0);
 page("library/", {
   title: T("Library – SaintsHelp", "Knjižnica – SaintsHelp"), page: "library", script: "library",
   desc: T(`${books.length} books by and about the saints, free to read.`, `${books.length} ${many(books.length)} svetaca i o svecima, besplatno.`),
-  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain.`, `${books.length} ${many(books.length)}, ${n0(Math.round(totalWords / 1e5) / 10)} milijuna riječi. Sve su tiskane na hrvatskom do 1945. i u javnoj su domeni.`)}</p>
+  body: `<h1>${T("The library", "Knjižnica")}</h1><p class="lead">${T(`${books.length} books, ${Math.round(totalWords / 1e5) / 10} million words. All of them were printed before 1930 and are in the public domain in the United States.`, `${books.length} ${many(books.length)}, ${n0(Math.round(totalWords / 1e5) / 10)} milijuna riječi. Sve su tiskane na hrvatskom do 1945.`)}</p>
 <p id="resume" hidden></p>
 <label class="field"><span class="vh">${T("Find a book or author", "Pronađi knjigu ili autora")}</span><input id="find" type="search" autocomplete="off" ${attr("placeholder", "Find a book or author", "Pronađi knjigu ili autora")}></label>
 <div role="status"><p id="none" hidden>${T("No book or author by that name.", "Nema knjige ni autora s tim imenom.")}</p></div>
@@ -187,7 +203,7 @@ for (const b of books) {
   page(`library/${b.slug}/`, {
     title: `${b.title} – ${b.author}`, desc: T(`Read ${b.title} by ${b.author} in full, or search inside it.`, `${b.title}, ${b.author}: cijeli tekst i pretraživanje.`), page: "library", script: "library", exact: !!twinOf(b), twin: OTHER.E.dir + (twinOf(b) ? `library/${twinOf(b).slug}/` : "library/"),
     body: `<p class="crumb"><a href="${HOME}library/">${T("Library", "Knjižnica")}</a></p><h1>${esc(b.title)}</h1>
-<p class="lead"><b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about.replace(/\.$/, ""))}.</span>` : ""}</p>
+<p class="lead">${part(b) ? part(b).trim() + "<br>" : ""}<b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about.replace(/\.$/, ""))}.</span>` : ""}</p>
 <p class="go"><a class="btn" id="start" href="${HOME}read/${b.slug}/1/">${T("Start reading", "Počni čitati")}</a></p>
 <form class="inside" action="${HOME}" method="get"><input type="hidden" name="in" value="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input name="q" type="search" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
 ${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] marks a place where words are unreadable in the scan." : ""}`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a>, ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Znak […] označuje mjesto gdje su riječi na snimci nečitljive." : ""}`)}</p>` : ""}

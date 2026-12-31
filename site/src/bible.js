@@ -14,16 +14,44 @@ Matthew mt mat matej mateju|Mark mk mar marko marku|Luke lk luka luki|John iv iv
 1 Timothy 1tim 1timoteju|2 Timothy 2tim 2timoteju|Titus tit titu|Philemon flm filemonu|Hebrews heb hebrejima|James jak jakov jakovljeva|1 Peter 1pt 1petrova|2 Peter 2pt 2petrova|1 John 1iv 1ivanova|2 John 2iv 2ivanova|3 John 3iv 3ivanova|Jude jd judina|Apocalypse otk otkrivenje`
   .split(/[|\n]/).flatMap((l) => { const m = l.match(/^((?:\d )?[A-Z]\w+) (.+)$/); return m[2].split(" ").map((a) => [a, m[1].replace(/_/g, " ")]); }));
 
+// A psalm of today's Bibles in the numbering of the Vulgate, verse by verse: 116,1–9 is 114 and 116,10–19 is 115; 147,1–11 is 146 and from 12 on it is 147.
+const vulgate = (c, v) => (c === 10 ? [9, v + 21] : c === 114 ? [113, v] : c === 115 ? [113, v + 8] : c === 116 ? [v < 10 ? 114 : 115, v] : c === 147 ? [v < 12 ? 146 : 147, v] : c > 10 && c < 147 ? [c - 1, v] : [c, v]);
+const PARTS = { 10: [[9, 22, null]], 114: [[113, 1, 8]], 115: [[113, 9, null]], 116: [[114, 1, null], [115, 1, null]], 147: [[146, 1, null], [147, 1, null]] };      // the whole psalm
+// psalms whose title English Bibles do not count, while the Douay counts it as the first verse or two
+const TITLED = new Set("3 4 5 6 7 8 9 12 13 18 19 20 21 22 30 31 34 36 38 39 40 41 42 44 45 46 47 48 49 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 67 68 69 70 75 76 77 80 81 83 84 85 88 89 92 102 108 140 142".split(" ").map(Number));
+
 // The book is given by its Douay name in both languages; d/…/bible.json knows where it stands and what the edition calls it.
+// refs: [{ chapter, from, to }], from and to are null when the whole chapter is meant. other: the same number read as the Vulgate counts.
 export function bibleRef(t, lang = "en") {
-  const m = t.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/\./g, " ").match(/^([123]?\s*[a-z ]+?)\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–]\s*\d{1,3})?)?$/); if (!m) return null;
+  const m = t.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/\./g, " ").match(/^([123]?\s*[a-z ]+?)\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?$/); if (!m) return null;
   const name = m[1].replace(/\s+/g, "").replace(/^(evandelje|poslanica)(po)?/, ""), book = lang === "hr" ? HR[name] || N[name] : N[name] || HR[name]; if (!book) return null;
-  let chapter = +m[2], note = null;
-  if (book === "Psalms" && chapter >= 10 && chapter <= 147) {         // the Douay follows the Vulgate numbering
-    const c = chapter, to = c <= 10 ? 9 : c <= 113 ? c - 1 : c <= 115 ? 113 : c === 116 ? 114 : c - 1;
-    note = [`Psalm ${c} in modern Bibles is Psalm ${to} in this one.`, `Psalam ${c} u današnjim Biblijama ovdje je Psalam ${to}.`]; chapter = to;
+  const c = +m[2], from = m[3] ? +m[3] : null, to = from && Math.max(from, +m[4] || from), own = { chapter: c, from, to }; let refs = [own], note = null, other = null;
+  if (book === "Psalms") {
+    if (from) { refs = []; for (let v = from; v <= to; v++) { const [k, w] = vulgate(c, v), r = refs.at(-1); if (r?.chapter === k) r.to = w; else refs.push({ chapter: k, from: w, to: w }); } }
+    else refs = (PARTS[c] || [[vulgate(c, 1)[0], null, null]]).map(([chapter, a, z]) => ({ chapter, from: a === 1 && !z ? null : a, to: z }));
+    if (refs.length > 1 || refs[0].chapter !== c) {
+      const l = refs.map((r) => r.chapter + (from ? "|" + (r.to > r.from ? `${r.from}–${r.to}` : r.from) : r.from ? `|${r.from}${r.to ? "–" + r.to : " ff."}` : "")), asked = from ? c + "|" + (to > from ? `${from}–${to}` : from) : String(c), say = (x, s) => x.replace("|", s), many = l.length > 1;
+      note = [`Psalm ${say(asked, ":")} in modern Bibles is ${many ? "Psalms" : "Psalm"} ${l.map((x) => say(x, ":")).join(" and ")} in this one, which counts the psalms as the Vulgate does.`, `Psalam ${say(asked, ",")} u današnjim Biblijama ovdje ${many ? "su Psalmi" : "je Psalam"} ${l.map((x) => say(x, ",")).join(" i ").replace(/ ff\./g, " i dalje")}, jer ova Biblija broji psalme po Vulgati.`];
+    }
+    if (c > 8 && c < 148 && !(refs.length === 1 && refs[0].chapter === c)) other = own;
+    if (from && lang === "en" && TITLED.has(c)) { refs.at(-1).more = 2; note = [`${refs[0].chapter !== c ? `Psalm ${c} in modern Bibles is Psalm ${refs[0].chapter} in this one, which counts the psalms as the Vulgate does. ` : ""}Its title is counted here as the first verse or two, so verse ${from} of many modern Bibles can stand one or two numbers further on.`, ""]; }
   }
-  return { book, chapter, verse: +m[3] || null, note };
+  return { book, chapter: refs[0].chapter, verse: refs[0].from, refs, note, other };
+}
+const held = (s) => s.split(",").flatMap((x) => { const [a, z] = x.split("-").map(Number); return Array.from({ length: (z || a) - a + 1 }, (_, i) => a + i); });
+// What the edition holds of the place asked for. b: d/…/bible.json, where a chapter is [page, number of its first passage, the verses of each passage] and last[book] has the last verse of each chapter.
+export function lookUp(b, { book, refs }) {
+  if (!b.last[book]) return null; const ids = [], say = [], open = [], marks = [];
+  for (const { chapter: c, from, to, more = 0 } of refs) {
+    const x = b[book]?.[c], end = b.last[book][c];
+    if (!end) { say.push({ kind: "chapter", c, end: b.last[book].length - 1 }); continue; }
+    if (!x) { say.push({ kind: "lost", c }); continue; }
+    open.push([c, x[0]]); if (!from) { ids.push(...x[2].map((_, i) => x[1] + i)); continue; }
+    if (from > end || to > end) say.push({ kind: "verse", c, end, v: to > Math.max(from, end + 1) ? `${Math.max(from, end + 1)}–${to}` : to });
+    const lost = []; for (let v = from; v <= Math.min((to || end) + more, end); v++) { const at = x[2].findIndex((s) => held(s).includes(v)); if (at < 0) { if (v <= (to || end)) lost.push(v); continue; } let i = ids.indexOf(x[1] + at); if (i < 0) { i = ids.push(x[1] + at) - 1; marks[i] = []; } if (!more) marks[i].push(v); }
+    if (lost.length) say.push({ kind: "gone", c, v: lost });
+  }
+  return { ids, say, open, marks };
 }
 
 // The verses a passage really holds: [15, 16, 18, 19] → "15–16, 18–19", in Croatian "15–16.18–19". A verse that is missing is never covered up.

@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { engine } from "../site/engine.mjs";
-import { bibleRef, verseSpan } from "../site/src/bible.js";
+import { bibleRef, lookUp, verseSpan } from "../site/src/bible.js";
 import { expand } from "../site/src/vocabulary.js";
 import { stem } from "../site/src/text.js";
 import { topics, crisis } from "../site/src/topics.js";
@@ -40,6 +40,16 @@ test("a question the library cannot answer gets an honest empty result", async (
 test("matching by wording alone works while the model loads", async () => { const { hits } = await ask("patience in suffering", { embed: null }); assert(hits.length >= 5 && hits.slice(0, 5).every((h) => /patien|suffer/i.test(h.text))); });
 test("Bible references are recognised", () => {
   assert.deepEqual([bibleRef("John 3:16").book, bibleRef("John 3:16").chapter], ["John", 3]); assert.equal(bibleRef("Psalm 23").chapter, 22); assert.equal(bibleRef("1 Samuel 3").book, "1 Kings"); assert.equal(bibleRef("Mt 5,3").book, "Matthew"); assert.equal(bibleRef("how to pray"), null); assert.equal(bibleRef("my 3 children"), null);
+});
+test("psalms of today's Bibles are found in the numbering of the Vulgate, verse by verse", () => {
+  const at = (q) => bibleRef(q, "hr").refs.map((r) => `${r.chapter}:${r.from ?? ""}-${r.to ?? ""}`).join(" ");
+  for (const [q, x] of [["Ps 9,3", "9:3-3"], ["Ps 10,1", "9:22-22"], ["Ps 23", "22:-"], ["Ps 114,2", "113:2-2"], ["Ps 115,1", "113:9-9"], ["Ps 116,9", "114:9-9"], ["Ps 116,12", "115:12-12"], ["Ps 116,8-11", "114:8-9 115:10-11"], ["Ps 116", "114:- 115:-"], ["Ps 147,11", "146:11-11"], ["Ps 147,15", "147:15-15"], ["Ps 147", "146:- 147:-"], ["Ps 148,1", "148:1-1"]]) assert.equal(at(q), x, q);
+  assert.equal(bibleRef("Ps 116,12", "hr").other.chapter, 116); assert.equal(bibleRef("Otk 21,4", "hr").book, "Apocalypse");
+});
+test("a verse that never was is told from a verse this copy has lost", () => {
+  const b = { last: { John: [0, 51, 25, 36] }, John: [null, ["x/1/#s0", 5, ["1-20", "22-51"]], null, ["x/2/#s2", 7, ["1-13", "14-17", "18-36"]]] }, f = (q) => lookUp(b, bibleRef(q));
+  assert.deepEqual(f("John 3:16").ids, [8]); assert.deepEqual(f("John 3:16").marks, [[16]]); assert.deepEqual(f("John 3:17-18").ids, [8, 9]); assert.deepEqual(f("John 3").ids, [7, 8, 9]);
+  assert.deepEqual([f("John 3:99").ids, f("John 3:99").say[0].kind], [[], "verse"]); assert.equal(f("John 1:21").say[0].kind, "gone"); assert.equal(f("John 2:1").say[0].kind, "lost"); assert.equal(f("John 4").say[0].kind, "chapter"); assert.equal(f("Mark 1"), null);
 });
 test("language detection", () => { assert(expand("Kako moliti").foreign); assert(expand("tjeskoba i strah").foreign); for (const q of ["how to pray", "pride", "sin", "peace", "I am sad", "do I need a priest"]) assert(!expand(q).foreign, q); assert(expand("mir", true).foreign); });
 test("word forms meet", () => { assert.equal(stem("prayers"), stem("prayer")); assert.equal(stem("prayeth"), stem("prayed")); assert.equal(stem("neighbour"), stem("neighbors")); assert.equal(stem("forgiving"), stem("forgive")); });
