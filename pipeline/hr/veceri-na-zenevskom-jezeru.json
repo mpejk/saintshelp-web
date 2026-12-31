@@ -13,9 +13,13 @@
  "file": 0,
  "evidence": "VEČERI NA ŽENEVSKOM JEZERU. POLJSKI NAPISAO KS. MARIJAN MORAWSKI D. I., BIVŠI PROFESOR NA JAGELONSKOM SVEUČILIŠTU U KRAKOVU. PREVEO I IZDAO ZBOR DUHOVNE MLADEŽI ZAGREBAČKE. U ZAGREBU. TISKARA HRV. KATOL. TISKOVNOGA DRUŠTVA. 1908. S dopuštenjem nadbisk. duhovne oblasti u Zagrebu od 14. svibnja 1908. br. 2464.",
  "rights": "Tiskano 1908.; pisac Marian Morawski umro 1901.; preveo Zbor duhovne mladeži zagrebačke (bez imena prevoditelja).",
- "start": "^Prvo veče\\.$",
+ "start": "^•?\\W*Predgovor NMXQ",
  "stop": "^Sadržaj|^SADRŽAJ|^Kazalo",
  "text": [
+  [
+   "^Dragi prijatelju![\\s\\S]*?(?=^Prvo veče\\.$)",
+   "\n• Predgovor NMXQ\n\nMili i ozbiljni razgovori s Tobom i s drugima po svijetu, koji istražuju istinu kao i Ti, bili su mi pobudom, da napišem ovu knjigu. Odatle oblik razgovora, kojim se u njima poslužujem.\n\nNijesam zasnovao na široko knjigu; zapravo ovo nije nikakova apologetika. Tražim samo kratak put, kojim bi mogli moderni duhovi kao Vi doći do osvjedočenja, koje im je nužno.\n\nOkolina, u koju Vas prenosim, jest internacionalna. Ta uistinu su različiti narodi stvorili tu duševnu atmosferu, u kojoj dišete, a osim toga su pitanja, o kojima imamo raspravljati, pitania po naravi i značaju za sve ljude.\n\nTvoj iskreno odani Pisac.\n\n"
+  ],
   [
    "\\bie\\b",
    "je"
@@ -43,15 +47,29 @@
   [
    "(ko|mo|tvo|svo|Mo|Ko|Tvo|Svo|sto)i([aeiu])",
    "\\1j\\2"
+  ],
+  [
+   "(?<=\\n\\n)(?:Tvoj\\ iskreno\\ odani\\ Pisac\\.)(?=\\n\\n|\\n?\\Z)",
+   "\\g<0> ⏎⁢"
   ]
  ],
  "heads": [
   [
    1,
+   "^•?\\W*Predgovor NMXQ"
+  ],
+  [
+   1,
    "^(Prvo|Drugo|Treće|Četvrto|Peto|Šesto|Sedmo) veče[.,]?$"
   ]
  ],
- "rename": {},
+ "rename": {
+  "Predgovor NMXQ": "Dragi prijatelju!",
+  "• Predgovor NMXQ": "Dragi prijatelju!",
+  "Predgovor NMXQ⁠": "Dragi prijatelju!",
+  "• Predgovor NMXQ⁠": "Dragi prijatelju!",
+  "⁠Predgovor NMXQ": "Dragi prijatelju!"
+ },
  "titled": false,
  "notes": "^\\*+\\)",
  "sub": [
@@ -65,6 +83,10 @@
   ]
  ],
  "fix": [
+  [
+   "\\s*⏎⁢",
+   ""
+  ],
   [
    " [.'`´‘’:;*•·°_|~\\\\^<>=]+(?=[a-zčćžšđ])",
    " "
@@ -212,6 +234,10 @@
   [
    "(?<![^\\W\\d_])snosliivost(?![^\\W\\d_])",
    "snošljivost"
+  ],
+  [
+   "pitania po naravi",
+   "pitanja po naravi"
   ]
  ],
  "words": {
@@ -574,6 +600,97 @@
   "zloradni",
   "čanstvom",
   "čarava",
-  "šestnaestom"
- ]
+  "šestnaestom",
+  "Mili",
+  "Nijesam",
+  "Odatle",
+  "Okolina",
+  "Pisac",
+  "Ta",
+  "Ti",
+  "Tobom",
+  "Tražim",
+  "Tvoj",
+  "Vas",
+  "Vi",
+  "a",
+  "apologetika",
+  "atmosferu",
+  "bi",
+  "bili",
+  "da",
+  "dišete",
+  "do",
+  "doći",
+  "drugima",
+  "duhovi",
+  "duševnu",
+  "i",
+  "im",
+  "imamo",
+  "internacionalna",
+  "iskreno",
+  "istinu",
+  "istražuju",
+  "je",
+  "jest",
+  "kao",
+  "knjigu",
+  "koje",
+  "koji",
+  "kojim",
+  "kojima",
+  "kojoj",
+  "koju",
+  "kratak",
+  "ljude",
+  "mi",
+  "moderni",
+  "mogli",
+  "na",
+  "napišem",
+  "naravi",
+  "narodi",
+  "nije",
+  "nikakova",
+  "njima",
+  "nužno",
+  "o",
+  "oblik",
+  "odani",
+  "osim",
+  "osvjedočenja",
+  "ovo",
+  "ovu",
+  "ozbiljni",
+  "pitania",
+  "pitanja",
+  "po",
+  "pobudom",
+  "poslužujem",
+  "prenosim",
+  "put",
+  "raspravljati",
+  "razgovora",
+  "razgovori",
+  "različiti",
+  "s",
+  "samo",
+  "se",
+  "stvorili",
+  "su",
+  "sve",
+  "svijetu",
+  "toga",
+  "tu",
+  "u",
+  "uistinu",
+  "za",
+  "zapravo",
+  "zasnovao",
+  "značaju",
+  "široko"
+ ],
+ "foreign": 2,
+ "keep": "⏎⁢$"
 }

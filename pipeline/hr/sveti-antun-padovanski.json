@@ -4,7 +4,7 @@
  "dates": "20. stoljeće",
  "about": "Svećenik reda karmelitskoga u Ugarskoj",
  "translator": "Jedan župnik kalačko-bačke nadbiskupije (ime nije navedeno)",
- "edition": "Po osmom nadopunjenom izdanju, Subotica, 1902. U skenu nedostaju stranice 65–80 (početak pobožnosti devet utorakah); litanije, misna čitanja i oprosti izostavljeni su; oštećena mjesta označena su s […].",
+ "edition": "Po osmom nadopunjenom izdanju, Subotica, 1902. U primjerku, po kojem je knjiga prenesena, nedostaju stranice 65–80 (početak pobožnosti devet utorakah).",
  "written": "1899. – 1902.",
  "shelf": "saints",
  "order": 62,
@@ -12,7 +12,7 @@
  "file": 0,
  "evidence": "Naslovna strana: „Sveti Antun Padovanski. Molitvenik za širenje štovanja sveca, velikoga čudotvorca. Sastavio O. Stipan Soós, svećenik reda karmelitskog. Po osmom nadopunjenom izdanju priveo jedan župnik kalačko-bačke nadbiškupije. Izdano troškom Krušca sv. Ante u subotičkoj … Odobreno od kalačkog crkvenog poglavarstva pod brojem 3816. god. 1902.“ Prevoditelj u predgovoru: „hvala neka je preč. g. piscu Stipanu Soós, koji je dozvolu za privod svesrdno ustupio“.",
  "rights": "Godina smrti pisca nije nađena; knjiga tiskana 1902., prevoditelj nepoznat.",
- "start": "^§1 Životopis",
+ "start": "^§1 Bilješka pisca",
  "stop": "^SADRŽAJ",
  "heads": [
   [
@@ -26,17 +26,68 @@
  ],
  "titled": false,
  "poems": 40,
- "cuts": [
+ "cuts": [],
+ "text": [
   [
-   "^§X",
-   "^§[12] "
+   "^BILJEŠKA\\. \\|$[\\s\\S]*?^Glas, bogastvo, svetu silu\\.$",
+   "§1 Bilješka pisca ove knjige na početku\n\nPo pravilama Crkve, osobito u smislu dekreta pape Urbana 8-og pisac ove knjige izjavljuje, da u ovoj knjižici napomenutim čudnovatim dogogjajima samo toliko povirenja pripisuje, koliko se uopće na svidočanstvo čovičje graditi može.\n\n§1 Pridgovor privoditelja ove knjige\n\nBunjevci i šokci uvik su vrli štovatelji bili sv. Antuna; ipak, kako je u novije vrime pobožnost svetomu Antunu u svetoj Majki Crkvi posvud nikim izvanrednim načinom zauzela maha, to i bunjevci i šokci još revniji štovatelji postadoše velikoga sveca čudotvorca.\n\nDa u ovoj pobožnosti pouzdanu knjigu dadem u ruke svojemu rodu i širenju štovanja sv. Antuna u pomoć pritečem, na ponukovanje preč. franjevačkog samostana subotičkog, priveo sam evo knjižicu o štovanju sv. Antuna, odobrenu od crkvene vlasti ostrogonske nadbiskupije i poglavarstva reda karmelitskog, koja je na magjarskom jeziku već u 80,000 primerakah razpačana.\n\nDao Bog te i naši bunjevci i šokci takogjer prigrlili ovu knjižicu i u njoj mnogo duševne naslade i pokripe našli.\n\nNapokon hvala neka je preč. g. piscu Stipanu Soós, koji je dozvolu za privod svesrdno ustupio.\n\nKako ovako Privoditelj.\n\n§1 Životopis svetog Antuna čudotvorca padovanskoga\n\nRaduj se srićna Paduo, ⏎ Blago kriješ u svom krilu. ⏎ Novi život, sjaj, blagosov, ⏎ Glas, bogastvo, svetu silu."
   ],
   [
-   "^§X",
-   "^§[12] "
-  ]
- ],
- "text": [
+   "^\\&pistola,$[\\s\\S]*?^\\(Knjiga crkovnjaka 31\\. 8—11\\.\\)$",
+   "§2 Epistola na misi u čast svetom Antunu\n\nKako ovako (Knjiga crkovnjaka 31. 8—11.)"
+  ],
+  [
+   "^\\. Blago bogatašu, koj je nagjen bez$",
+   "Blago bogatašu, koj je nagjen bez"
+  ],
+  [
+   "^a nijega učinio\\. I zato su njegova dobra$",
+   "a nije ga učinio. I zato su njegova dobra"
+  ],
+  [
+   "^Gvangelium\\.$[\\s\\S]*?^\\(Mat\\. 5\\. 18—19\\.\\)$",
+   "§2 Evangelium na misi u čast svetom Antunu\n\nKako ovako (Mat. 5. 18—19.)"
+  ],
+  [
+   "^Litanije na čast sv\\. Antunu\\.$[\\s\\S]*?^\"Po Isukrstu Gospodinu našemu\\. Amen\\.$",
+   "§1 Litanije na čast sv. Antunu\n\nKako ovako (Samo za posebnu porabu.)\n\nGospodine pomiluj! ⏎ Isukrste pomiluj! ⏎ Gospodine pomiluj! ⏎ Isukrste čuj nas! ⏎ Isukrste usliši nas! ⏎ Oče nebeski Bože, pomiluj nas! ⏎ Sine Otkupitelju svita Bože, pomiluj nas! ⏎ Duše sveti Bože, pomiluj nas! ⏎ Sveta Trojico jedini Bože, pomiluj nas! ⏎ Sveta Marijo, ⏎ Sveta Bogorodico, ⏎ Sveta divo divicah, ⏎ Majko Isukrstova, ⏎ Sveti Antune padovanski, ⏎ Sveti Antune, virni slugo Božji ⏎ Sveti Antune, diko tvoga reda ⏎ Sveti Antune, stupe majke crkve ⏎ Sveti Antune, mužu po srcu Božjemu ⏎ Sveti Antune, ljiljane neuvrigjene nevinosti ⏎ Sveti Antune, ljubitelju uboštva ⏎ Sveti Antune, izglede poniznosti ⏎ Sveti Antune, uzore poslušnosti ⏎ Sveti Antune, ogledalo ustrpljivosti ⏎ Sveti Antune, zvizdo svetosti ⏎ Sveti Antune, apoštolski virovisniče ⏎ Sveti Antune, griha revni izkorenitelju ⏎ Sveti Antune, razkolništvah porušitelju ⏎ Sveti Antune, zlih duhova strašitelju ⏎ Sv. Antune, budućnosti čudni proroče ⏎ Sveti Antune, mrtvih uskrisitelju ⏎ Sveti Antune, žalosnih utiho ⏎ Sveti Antune, trpećih u potribi pomoćniče ⏎ Sveti Antune, robovah osloboditelju ⏎ Sveti Antune, izgubljenih stvari nalazniče ⏎ Sveti Antune, naš moćni zagovorniče ⏎ Sveti Antune, veliki čudotvorče ⏎ Sveti Antune, ljubeznivi naš pokrovitelju ⏎ moli se za nas! ⏎ Milostiv nam budi! — Gospodine pomiluj! ⏎ Milostiv nam budi! — Gospodine usliši nas! ⏎ Od svakoga zla ⏎ Od svakoga griha ⏎ Od zasida gjavaolskih ⏎ Od smrti vične ⏎ Za zasluge sv. Antuna ⏎ Za junačke kriposti sv. Antuna ⏎ Za serafsku ljubav sv. Antuna ⏎ Za revnost sv. Antuna ⏎ Za neumorno dilovanje sv. Antuna ⏎ Za slavnu smrt sv. Antuna ⏎ Za čudnovata dila sv. Antuna ⏎ Na dan sudnji ⏎ oslobodi nas Gospodine! ⏎ Mi grišnici ⏎ Da nas na pravu pokoru uzbudiš ⏎ Da oganj tvoje ljubavi u nama uzpaliti dostojiš se ⏎ Da nas za prave štovatelje sveta Antuna učiniti dostojiš se ⏎ Da nas po zagovoru sv. Antuna od svakoga zla obraniti dostojiš se ⏎ Da nas u svakoj potribi pomoći dostojiš se ⏎ Da nas u smrti obraniti dostojiš se ⏎ Da nas u tvoju kraljevinu primiti dostojiš se ⏎ Da svakog štićenika sv. Antuna pomilovati dostojiš se ⏎ Da nas uslišiti dostojiš se ⏎ Sine Božji ⏎ Tebe molimo usliši nas! ⏎ Jaganjče Božji, koji odnimaš grihe svita ⏎ Oprosti nam Gospodine! ⏎ Jaganjče Božji, koji odnimaš grihe svita ⏎ Usliši nas Gospodine! ⏎ Jaganjče Božji, koji odnimaš grihe svita ⏎ Pomiluj nas! ⏎ Isukrste čuj nas, ⏎ Isukrste usliši nas, ⏎ Gospodine pomiluj ⏎ Isukrste pomiluj ⏎ Gospodine pomiluj. ⏎ Oče naš. — Zdravo Marija.\n\nProšnja. Molimo te, Gospodine, po zagovoru svetog Antuna, udili puku tvom vasda pomoć, da na zemlji tvoje milosti, a u nebu vičnih radosti dionici postanemo. Po Isukrstu Gospodinu našemu. Amen."
+  ],
+  [
+   "^SEDMI UTORAK\\.$[\\s\\S]*?^u ovoj uzajamnoj ljubavi prema Isusu$",
+   "§2 Sedmi utorak. O ljubavi svetog Antuna prema Isusu\n\n„Pokle je Isus svoje ljubio, koji u svitu bijahu, ljubio ih do kraja.“ Jest ljubio ih do kraja priko svake mire, neizmirno! Pokazao je ovo svojim utilovljenjem, čitavim životom i svojim dilovanjem. Ni sad nas ne zaboravlja, kada sidi ob desnu Oca. Svaki dan i sat nov i nov zalog nam daje ljubavi svoje. Pa što želi, čim da mu to povratimo? Samo to mu je želja, da ga ljubimo iz svega srca. O barem, da smo prilični sv. Antunu u ovoj uzajamnoj ljubavi prema Isusu,"
+  ],
+  [
+   "^To hoćemo mi s ovom knjižicom una\\-$[\\s\\S]*?^Izpuni je — molim te — ako se ne$",
+   "To hoćemo mi s ovom knjižicom unapriditi.\n\nSveti Antune Padovanski, prijatelju Isusa, moli se za nas!\n\n§1 Pobožnost devet utorakah na čast svetog Antuna\n\n§2 Četvrti utorak. Čistoća svetog Antuna\n\n[…] Izpuni je — molim te — ako se ne"
+  ],
+  [
+   "^u strogom redu držao\\. Već u ditinstvu$[\\s\\S]*?^Pod odurnom haljinom nosio je pokor\\-$",
+   "u strogom redu držao. Već u ditinstvu trapio je tilo postom i samozatajom. Pod odurnom haljinom nosio je pokor-"
+  ],
+  [
+   "^vara\\. U prvom redu samo to kos$[\\s\\S]*?^Amen\\.$",
+   "vara. U prvom redu samo to prosim od tebe: Učini me virnim slugom Božjim. Po Gospodinu našemu Isusu Kristu. Amen."
+  ],
+  [
+   "^da tvojim krotkim duhom vogjen miigsić$",
+   "da tvojim krotkim duhom vogjen mogao"
+  ],
+  [
+   "^priporučiti\\) pokle ti već u nebeskoj BANA$",
+   "priporučiti) pokle ti već u nebeskoj slavi"
+  ],
+  [
+   "^da napokon izpuniće mu se vruća Želta$[\\s\\S]*?^ka Antun zaista mogao je reći sa$",
+   "da napokon izpuniće mu se vruća želja srca, moće se navike sdružiti s Bogom! Sveti Antun zaista mogao je reći sa"
+  ],
+  [
+   "^maljskom životu tako u vičnosti\\. Isuse$[\\s\\S]*?^uhvam se u tebe, ljubim Te i za <\\.$",
+   "maljskom životu tako u vičnosti. Isuse, Gospodine moj, pod prilici kruha sakriveni Bože virujem, da si ovde prisutan, uhvam se u tebe, ljubim Te i za tobom"
+  ],
+  [
+   "^\\.o_——iAEahki i$[\\s\\S]*?^k lis$",
+   ""
+  ],
   [
    "stigoše u\\s+(\\S{1,4}\\s+)*?(?=Koimbru)",
    "stigoše u "
@@ -154,10 +205,6 @@
    "\n§1 Krušac svetog Antuna\n"
   ],
   [
-   "^trapio je tilo postom i samozatajom\\.(?=\\n+\\| 81)",
-   "\n§1 Pobožnost devet utorakah na čast svetog Antuna\n\n§2 Četvrti utorak. Čistoća svetog Antuna\n\n[…] trapio je tilo postom i samozatajom.\n"
-  ],
-  [
    "^PETI UTORAK\\.\\n+\\(0\\) samozafaji sv\\. Anfuna\\.(?=\\n+»Ko učenik moj hoće biti, neka zataje)",
    "\n§2 Peti utorak. O samozataji svetog Antuna\n"
   ],
@@ -178,14 +225,6 @@
    "\n§2 Deveti utorak. O smrti svetog Antuna\n"
   ],
   [
-   "^ME ohe: Je Isus svoje ljubio, koji u svitu\\n+vjahu, ljubio ih do kraja\\.“ Jest ljubio\\n+ih ja pri\\n+omu kraja priko svake mire, neizmirno !\\n+za \\. \\.\\. :\\n+Zao je ovo svojim utilovljenjem,\\n+či \\. ve\\. \\. \\.\\. :\\n+itavim životom i svojim dilovanjem\\. Ni\\n+sad nas ne zaboravlja, kada sidi ob\\n+desnu Oca\\. Svaki dan i sat nov i nov\\n+zalog nam daje ljubavi svoje\\. Pa što\\n+2 poći to povratimo \\? Samo(?=\\n+S : želja, da ga ljubimo iz svega)",
-   "[…] ljubio ih do kraja.“ Jest ljubio\nih […] priko svake mire, neizmirno!\n[…] svojim utilovljenjem, […]\nčitavim životom i svojim dilovanjem. Ni\nsad nas ne zaboravlja, kada sidi ob\ndesnu Oca. Svaki dan i sat nov i nov\nzalog nam daje ljubavi svoje. […]"
-  ],
-  [
-   "^S : želja, da ga ljubimo iz svega\\n+kae arem, da smo prilični sv\\. Antunu(?=\\n+u ovoj uzajamnoj ljubavi prema Isusu)",
-   "želja, da ga ljubimo iz svega\nsrca […] da smo prilični sv. Antunu"
-  ],
-  [
    "^Molitva\\.(?=\\n+O sveti Antune, koji si u samozataji)",
    "\n"
   ],
@@ -204,10 +243,6 @@
   [
    "^Molitva\\.(?=\\n+\"O sveti Antune, koji si smrću bla\\-\\-)",
    "\n"
-  ],
-  [
-   "^vara\\. U prvom redu samo to kos\\n+\\\\\\n+86 : \\|\\n+\\| 87\\n+dil tebe: VŠ: MRA\\n+be: Učini me virnim slugom Božjim(?=\\n+Po i Š)",
-   "vara. U prvom redu samo to […] tebe: Učini me virnim slugom Božjim\n[…]"
   ],
   [
    "^Po i Š(?=\\n+Gospodinu našemu Isusu Kristu,)",
@@ -244,10 +279,6 @@
   [
    "^Wa opću prošnju\\.(?=\\n+Svemogući vični Bože, koji si tvoga)",
    "\n§2 Na opću prošnju\n"
-  ],
-  [
-   "^\\&pistola,(?=\\n+\\(Knjiga crkovnjaka 31\\. 8—11\\.\\))",
-   "\n§X\n"
   ],
   [
    "^Ma offertorium\\.(?=\\n+Primi milostivi sveti Oče, svemogući)",
@@ -292,10 +323,6 @@
   [
    "^Sedam prošnja k' Oeu nebeskom i sv\\.\\n+Antunu\\.(?=\\n+1\\.)",
    "\n§1 Sedam prošnja k Ocu nebeskom i svetom Antunu\n"
-  ],
-  [
-   "^Litanije na čast sv\\. Antunu\\.(?=\\n+\\(Samo za posebnu porabu\\.\\))",
-   "\n§X\n"
   ],
   [
    "^Molitve za svaki dan priko neđilje\\.\\n+U nedilju\\.(?=\\n+Svemogući Bože, Bože milosrdnosti !)",
@@ -1354,10 +1381,6 @@
    "."
   ],
   [
-   "o_——iAEahki i( k lis)?",
-   "[…]"
-  ],
-  [
    "\\.&(rihe|ribe) ",
    "grihe "
   ],
@@ -1490,10 +1513,6 @@
    "Slava Isusu"
   ],
   [
-   "samo to \\[…\\] tebe: Učini me virnim slugom Božjim ?(\\[…\\])? ?",
-   "samo to […] tebe: Učini me virnim slugom Božjim […] "
-  ],
-  [
    "\\bk'\\. ",
    "k "
   ],
@@ -1587,6 +1606,10 @@
   ],
   [
    "^Slika sv\\. Antuna u Padovi\\.$",
+   ""
+  ],
+  [
+   "^Kako ovako ",
    ""
   ]
  ],
@@ -1926,7 +1949,13 @@
   "§1 Pisme na čast svetog Antuna": "Pisme na čast svetog Antuna",
   "§2 Misna pisma": "Misna pisma",
   "§2 Stara pisma za dan svetog Antuna": "Stara pisma za dan svetog Antuna",
-  "§2 Mila pisma svetog Antuna k blaženoj Divici": "Mila pisma svetog Antuna k blaženoj Divici"
+  "§2 Mila pisma svetog Antuna k blaženoj Divici": "Mila pisma svetog Antuna k blaženoj Divici",
+  "§1 Bilješka pisca ove knjige na početku": "Bilješka",
+  "§1 Pridgovor privoditelja ove knjige": "Pridgovor",
+  "§2 Epistola na misi u čast svetom Antunu": "Epistola",
+  "§2 Evangelium na misi u čast svetom Antunu": "Evangelium",
+  "§1 Litanije na čast sv. Antunu": "Litanije na čast sv. Antunu",
+  "§1 Životopis svetog Antuna čudotvorca padovanskoga": "Životopis svetog Antuna"
  },
  "notes": "^\\*+\\)"
 }

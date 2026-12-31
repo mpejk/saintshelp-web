@@ -4,13 +4,13 @@
  "dates": "1863. – 1925.",
  "about": "Svećenik, bogoslov i profesor, urednik „Glasnika sv. Josipa“",
  "translator": "",
- "edition": "Zagreb, Društvo sv. Jeronima, 1900. Nečitka mjesta snimka na str. 31–32 označena su s […].",
+ "edition": "Zagreb, Društvo sv. Jeronima, 1900.",
  "written": "1900",
  "shelf": "lives",
  "order": 50,
  "ia": "zivot_sv.josipa_po_sv.pismu_po_predaji_sv.otaca_i_po_nekim_piscima_1900-josip_pazman",
  "file": 0,
- "evidence": "ŽIVOT SV. JOSIPA. PO SV. PISMU, PO PREDAJI SV. OTACA I PO NEKIM PISCIMA NAPISAO Dr. JOSIP PAZMAN. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. ZAGREB. TISAK DIONIČKE TISKARE. 1900. (Sažetci u nekoliko redaka na početku svakoga poglavlja nijesu preneseni; naslov je poglavlja uzet iz njih.)",
+ "evidence": "ŽIVOT SV. JOSIPA. PO SV. PISMU, PO PREDAJI SV. OTACA I PO NEKIM PISCIMA NAPISAO Dr. JOSIP PAZMAN. NA SVIJET IZDALO DRUŠTVO SV. JERONIMA. ZAGREB. TISAK DIONIČKE TISKARE. 1900.",
  "rights": "Tiskano 1900.; Josip Pazman † 5. XII. 1925.",
  "start": "^PREDGOVOR\\.",
  "stop": "^Sadržaj\\.",
@@ -36,68 +36,76 @@
  "keep": "^(sv\\.|B\\. ?D\\.|naš|Isus)[^—]*$|^\\d+\\. ",
  "text": [
   [
+   "^°d plemena Judina, iz kojega se rodio Mesija, nego ta\\-$[\\s\\S]*?^i od iste porodice\\.$",
+   "od plemena Judina, iz kojega se rodio Mesija, nego takodjer i iz doma i porodice Davidove, najslavnije porodice plemena Judina i cijeloga naroda. To se vidi odatle, što su Josip i Marija išli zajedno u Betlehem na popis, kad je izašla zapovijed od cara Augusta, da se popiše cio svijet. Da su oni bili samo od istoga plemena, ne bi morali ići baš u Betlehem, jer u plemenu Judinu bilo je više drugih gradova. Ali kad sv. Pismo naročito spominje, da su išli u Betlehem, u rodno mjesto Davidovo i po njegove porodice, a svatko je morao ići u svoj grad na popis, to je onda nedvojbeno, da su njih oboje lozu vukli iz porodice Davidove. — Pa već i zaruci Marije s Josipom dokazom su za tu tvrdnju. Postojao je naime zakon, što ga je Bog izdao po Mosiji i koji je bio uveden u običaj kod Židova: „Svi muškarci neka si uzimaju žene iz plemena i porodice svoje: i sve ženske neka si uzimaju muževe od istog plemena, da baština ostane u porodici i da se plemena ne pomiješaju medjusobno, već da tako ostanu, kako ih je razdijelio Gospodin“. (4. knj. Mojs. 36., 7. i sl.) Da nijesu dakle bili od istoga plemena i porodice, ne bi ni došlo do zaruka izmedju Marije i Josipa. — Tako i arhandjeo Gabriel reče Mariji, da će Gospodin Bog dati Isusu prijestolje oca njegova Davida, a drugom zgodom više put naziva sv. Pismo Isusa naročito sinom Davidom, t. j. potomkom, koji po upravnoj lozi potječe od Davida. A ne bi se mogao tako zvati, da majka njegova B. D. Marija ne vuče takodjer lozu od iste porodice. A sv. Josipa opet andjeo Gospodnji više put u sv. Pismu zove sinom Davidom. I Marija dakle i Josip pripadaju istomu plemenu i istoj porodici. Pa i sv. Pavao odrješito tvrdi za Gospodina Isusa, da se je rodio „iz porodice Davidove po krvi“, (Rim. 1., 3.) a na drugom mjestu veli, da je potekao „iz plemena Judina“. To se pako može tvrditi za sina samo onda, ako mu i roditelji potječu od istoga plemena i od iste porodice."
+  ],
+  [
+   "^svake milosti, i s«e Sto i™dwno mi li\\.\\.d\\. tmademo od$[\\s\\S]*?^8\\. Sto je dosada rečeno o sv\\. Josipu, pokazuje do\\-$",
+   "svake milosti, i sve što imademo mi ljudi, imademo od Hrista. A B. D. Marija je posrednica milosti; pa kao što po cijevi dolazi voda iz izvora, tako dolazi i k nama voda iz izvora Hrista po Mariji. A tko je stajao bliže Mariji, nego li muž njezin sv. Josip? Tko je stajao bliže Isusu — osim Marije — van sv. Josip, othranitelj Isusov i pred zakonom zastupnik oca? Nije li dakle Marija najodličnija i najplemenitija osoba na svijetu po milosti, pred Bogom, a sv. Josip odmah iza nje? Čini se da je upravo to kanio istaknuti sv. evandjelist veleći: „Kad je bila zaručena mati Isusova Marija Josipu . . .“ (Mat. 1., 18.) Iza Isusa dolazi Marija, a iza Marije odmah sv. Josip. I tako je on najobilnije crpao iz vrela, kod kojega je tako blizu stajao; i tako je bio najsličniji B. D. Mariji, kojoj je bio dostojnim zaručnikom.\n\n7. Drugi pisac na ini način opisuje plemenitost i odliku sv. Josipa i njegovu sličnost sa nebeskom kraljicom. Pogledamo li, veli on, na uzrok plemenitosti Josipove, to je trostruko njegovo dostojanstvo; zemaljsko, duhovno i nebesko; t. j. kraljevsko, svećeničko i proročko, i baš ovo posljednje je nebesko dostojanstvo, jer proricati budućnost osobiti je dar Božji. David je bio kralj, Abraham svećenik, Natan prorok, a svi su to pradjedovi Josipa, od kojih je on baštinio trostruko njihovo dostojanstvo. Ali i sam po sebi bio je sv. Josip trostruko plemenit: po duši bio je pravednik, t. j. svetac; po dostojanstvu muž kraljice nebeske, a po zanimanju othranitelj Sina Božjega. Po djelima napokon svojim očitovao je na trostruki način svoju plemenitu dušu: primio je Spasitelja svijeta pod svoj krov, pratio ga na putu i branio, hranio ga kroz više godina radom ruku svojih. To su prednosti, koje plemstvo sv. Josipa okružuju i uzvisuju ga nad ostale smrtnike. A zar takav muž nije sličan najuzvišenijoj medju ženama, najdostojnijoj medju svim stvorovima? Ne čini li ta odlika i to dostojanstvo sv. Josipa dostojnim da bude zaručnikom i nerazdjeljenim drugom presvete Djeve i Bogorodice?\n\n8. Što je dosada rečeno o sv. Josipu, pokazuje do¬"
+  ],
+  [
    "^P\\w+e prvo\\. *\\n(?:.*\\n){1,16}?(?=1\\. Svaka stvar)",
-   "\nPOGLAVLJE PRVO. Tajna imena nekih izabranika. Ime Josip nadjenuto od Boga.\n\n"
+   "\nPOGLAVLJE PRVO. Tajna imena nekih izabranika. Ime Josip nadjenuto od Boga.\n\nTajna imena nekih izabranika. — Ime Josip nadjenuto od Boga. — Značenje tog imena. — Ime Josipovo časno u sv. Pismu, — slavljeno na nebu.\n\n"
   ],
   [
    "^P\\w+e drugo\\. *\\n(?:.*\\n){1,16}?(?=Budući da je sv\\. Josip bio po naravi)",
-   "\nPOGLAVLJE DRUGO. Sv. Josip vuče lozu iz porodice i doma Davidova.\n\n"
+   "\nPOGLAVLJE DRUGO. Sv. Josip vuče lozu iz porodice i doma Davidova.\n\nSv. Josip vuče lozu iz porodice i doma Davidova. — Rodoslovlje sv. Josipa po evandjelju sv. Mateja i sv. Luke. — Tko je bio otac sv. Josipa? — Sv. Josip, sin Davidov, — koji daleko natkriljuje slavom oca svoga Davida.\n\n"
   ],
   [
    "^P\\w+e treće\\. *\\n(?:.*\\n){1,16}?(?=1\\. Da Ii je rodno)",
-   "\nPOGLAVLJE TREĆE. Rodno mjesto sv. Josipa. Mladost i zanimanje njegovo.\n\n"
+   "\nPOGLAVLJE TREĆE. Rodno mjesto sv. Josipa. Mladost i zanimanje njegovo.\n\nRodno mjesto sv. Josipa. — Mladost i zanimanje njegovo. — Zašto je odabrao obrt tesarski? — Sv. Josip pravi Izraelac. — Da li je bio Esen? — Ina svojstva sv. Josipa.\n\n"
   ],
   [
    "^P\\w+e četvrto\\. *\\n(?:.*\\n){1,16}?(?=1\\. Sve, što se na svijetu)",
-   "\nPOGLAVLJE ČETVRTO. Bog uredjuje sve na svijetu. On preodabire sv. Josipa B. D. Mariji za zaručnika.\n\n"
+   "\nPOGLAVLJE ČETVRTO. Bog uredjuje sve na svijetu. On preodabire sv. Josipa B. D. Mariji za zaručnika.\n\nBog uredjuje sve na svijetu. — On preodabire sv. Josipa B. D. Mariji za zaručnika. — Sv. Josip po tom Isusu i Mariji najbliži. — Sličnost izmedju sv. Josipa i B. D. Marije: — po krvi i rodu; — po plemenštini srca i duše. — Trostruko dostojanstvo sv. Josipa. — Je li začet bio bez ljage istočnoga grijeha? — Sv. Josip posvećen prije narodjenja svoga.\n\n"
   ],
   [
    "^P\\w+e peto\\. *\\n(?:.*\\n){1,16}?(?=1\\. Kud je na došlo)",
-   "\nPOGLAVLJE PETO. Sv. Josip zaručnik Marijin.\n\n"
+   "\nPOGLAVLJE PETO. Sv. Josip zaručnik Marijin.\n\nSv. Josip zaručnik Marijin. — Predaja o zarukama sv. Josipa s Marijom. — Procvala šibljika. — Obred kod zaruka. — Kako nam slikari ovjekovječile taj dogadjaj. — Zaručni prsten Marijin. — Dokazi iz sv. Pisma. — Svrha tih zaruka: da se obrani čast Marijina; — da imade svjedoka djevičanstva svoga; — da se ustanovi rodoslovlje Isusa Hrista; — da se djavlu zataji otajstvo utjelovljenja.\n\n"
   ],
   [
    "^P\\w+e šesto\\. *\\n(?:.*\\n){1,16}?(?=U predjašnjem poglavlju)",
-   "\nPOGLAVLJE ŠESTO. Sv. Josip muž Marijin.\n\n"
+   "\nPOGLAVLJE ŠESTO. Sv. Josip muž Marijin.\n\nSv. Josip muž Marijin. — Razlika izmedju zaruka i ženidbe prije i sada. — Dokazi iz sv. Pisma, sv. Otaca i papinske okružnice. — Djevičanska ženidba Josipa s Marijom. — Dokazi za tu tvrdnju: sv. Pisma. — Marija Agredska. — Sv. Brigita i sv. Toma Akvinski. — Ini razlozi. — Djevičanstvo se ne protivi biti ženidbe. — Nije smetao ni zavjet djevičanstva. — Čistoća u starom zavjetu. — Ženidba Josipa s Marijom uzor kršć. ženidbe. — Uzvišeno dostojanstvo sv. Josipa kao muža Marijina.\n\n"
   ],
   [
    "^P\\w+e sedmo\\. *\\n(?:.*\\n){1,16}?(?=1\\. Kao što se zlato)",
-   "\nPOGLAVLJE SEDMO. Tjeskoba sv. Josipa.\n\n"
+   "\nPOGLAVLJE SEDMO. Tjeskoba sv. Josipa.\n\nTjeskoba sv. Josipa. — Odakle ta tjeskoba? — Je li sv. Josip znao za otajstvo utjelovljenja? — Je li sv. Josip sumnjao o vjeri i čistoći Marijinoj? — Sv. Josip se smatrao nevrijednim da boravi uz Mariju. — Svjedočanstvo sv. Bernarda, — sv. Bernardina i sv. Petra Hrizologa. — Utjeha s neba. — Primjer prekrasnih vrlina u sv. Josipa.\n\n"
   ],
   [
    "^P\\w+e osmo\\. *\\n(?:.*\\n){1,16}?(?=1\\. Za cijelo vrijeme ženidbenoga)",
-   "\nPOGLAVLJE OSMO. Čista ljubav izmedju Josipa i Marije.\n\n"
+   "\nPOGLAVLJE OSMO. Čista ljubav izmedju Josipa i Marije.\n\nČista ljubav izmedju Josipa. — Razlozi te ljubavi. — Josip vrši dužnosti muža. — Josipovo putovanje s Marijom u Betlehem. — Njihovi uzdasi za Mesijom. — Skrb sv. Josipa. — Sv. Josip jedini svjedok rodjenja Mesijina. — Radost njegova. — Sv. Josip s Marijom prvi se poklanja Isusu. — Šutnja sv. Josipa.\n\n"
   ],
   [
    "^P\\w+e deveto\\. *\\n(?:.*\\n){1,16}?(?=1\\. Otkako se rodio Hrist)",
-   "\nPOGLAVLJE DEVETO. Sv. Josip otac Isusov.\n\n"
+   "\nPOGLAVLJE DEVETO. Sv. Josip otac Isusov.\n\nSv. Josip otac Isusov. — Ina imena. — Pravo znamenje rieči: otac Isusov. — Jedno tumačenje. — Drugo tumačenje. — Isus po Josipu potomak Davidov. — Sv. Josip vrši vlast očinsku kod obrezovanja. — Sv. Josip nadijeva ime Isusu. — Sv. Josip zamjenik Oca nebeskoga. — Zakon očišćavanja i prikazanja. — Put u Jerusalem i obred prikazanja. — Isus bijaše Josipu podložan. — Dostojanstvo sv. Josipa. — Riječi sv. Leonarda. — Moć sv. Josipa u nebu.\n\n"
   ],
   [
    "^P\\w+e deseto\\. *\\n(?:.*\\n){1,16}?(?=1\\. Ako je sv\\. Josip muž)",
-   "\nPOGLAVLJE DESETO. Sv. Josip glava sv. Obitelji.\n\n"
+   "\nPOGLAVLJE DESETO. Sv. Josip glava sv. Obitelji.\n\nSv. Josip glava sv. Obitelji. — Od Boga naročito postavljen. — Kako sv. Josip vrši svoju dužnost? — Bijeg u Egipat. — Riječi sv. Petra Hrizologa. — Na putu u Egipat: Zakon o polasku hrama jerusolimskoga. — Sv. Obitelj vrši taj zakon. — Isus ostaje u hramu iza svečanosti. — Tuga sv. Josipa za izgubljenim Isusom. — Radost njegova, što je našao Isusa. — Smisao riječi Marijinih. — Kako se može naći Isus?\n\n"
   ],
   [
    "^P\\w+e jedanaesto\\. *\\n(?:.*\\n){1,16}?(?=U hramu jerusalemskom očitovao)",
-   "\nPOGLAVLJE JEDANAESTO. Nazaret. Sv. Josip othranitelj Isusov.\n\n"
+   "\nPOGLAVLJE JEDANAESTO. Nazaret. Sv. Josip othranitelj Isusov.\n\nNazaret. — Prizor u kućici Nazaretskoj. — Sv. Josip othranitelj Isusov. — Poslušnost Isusova. — Sv. Josipu se klanja sunce i mjesec. — Isus pomaže sv. Josipu pri obrtu. — Rad izvor sreće i blagoslova. — Sv. Josip uzor i zaštitnik radnika i obrtnika. — U sv. Josipa neka se ugleda svaki otac obitelji. — Medjusobna ljubav sv. Obitelji: Isus ljubi majku svoju i sv. Josipa. — Isusa ljube majka njegova i Josip, — ljubavi osobitom, — koja ne pozna granica, — ljubavi jakom kao smrt. — Sv. Obitelj uzor uzajamne ljubavi.\n\n"
   ],
   [
    "^P\\w+e dvanaesto\\. *\\n(?:.*\\n){1,16}?(?=Dok je sv\\. Josip boravio)",
-   "\nPOGLAVLJE DVANAESTO. Vanredne vrline i osobita svetost sv. Josipa.\n\n"
+   "\nPOGLAVLJE DVANAESTO. Vanredne vrline i osobita svetost sv. Josipa.\n\nVanredne vrline i osobita svetost sv. Josipa odgovaraju službama, koje je obnašao. — Stupanj svetosti ovisi od obilja milosti i revnosti u sudjelovanju. — Osobita ljubav sv. Josipa naprama Isusu. — Mudrost sv. Josipa. — Napredak u svetosti po primjeru Isusa i Marije. — Živa vjera sv. Josipa. — Njegova vanredna čistoća. — Divna poniznost sv. Josipa. — Sv. Josip uzor i zaštitnik redovničkoga života. — Riječi biskupa Bossueta. — Pravednost sv. Josipa. — Sv. Josip iza B. D. Marije najveći u svetosti. — Dvanaest odlika sv. Josipa.\n\n"
   ],
   [
    "^P\\w+e trinaesto\\. *\\n(?:.*\\n){1,16}?(?=1\\. Pošto je sv\\. Josip izvršio)",
-   "\nPOGLAVLJE TRINAESTO. Zadnji časovi sv. Josipa.\n\n"
+   "\nPOGLAVLJE TRINAESTO. Zadnji časovi sv. Josipa.\n\nZadnji časovi sv. Josipa. — Teška bolest. — Isus otkriva sv. Josipu tajnu gorke muke svoje. — Kada je preminuo sv. Josip? — Koji dan? — Doba sv. Josipa. — Blaženo preminuće sv. Josipa. — Drevna legenda na istoku. — Sv. Josip preminu smrću pravednika uz Isusa i Mariju. — Gdje je sahranjen sv. Josip? — Duša sv. Josipa tješi pravednike u limbu. — Utjeha za nas. — Sv. Josip zaštitnik sretne smrti.\n\n"
   ],
   [
    "^P\\w+e četrnaesto\\. *\\n(?:.*\\n){1,16}?(?=Razmotrimo sada o onom)",
-   "\nPOGLAVLJE ČETRNAESTO. Sv. Josip u slavi.\n\n"
+   "\nPOGLAVLJE ČETRNAESTO. Sv. Josip u slavi.\n\nKad je Isus na križu umro, uskrsnuše mnoga tjelesa svetih. — Što uči o tom sv. Toma. — Sv. Josip uskrsnuo iz groba. — Svjedočanstvo sv. Bernardina. — Nagrada i zahvalnost. — Sv. Josip u slavi. — U čem sastoji slava sv. Josipa. — Nuzgredne nagrade. — Sv. Josip zauzima visoko mjesto na nebu po dostojanstvu svojem, — po vrlinama i svetosti svojoj. — Što veli o tom učenjak Suarez? — Što papa Pijo IX? — Što ostali pisci? — Riječi kardinala Toleta. — Sv. Josip veći u slavi od svetaca novoga zavjeta, — veći u slavi od angjela nebeskih.\n\n"
   ],
   [
    "^P\\w+e petnaesto\\. *\\n(?:.*\\n){1,16}?(?=Nema dvojbe da su)",
-   "\nPOGLAVLJE PETNAESTO. Štovanje sv. Josipa.\n\n"
+   "\nPOGLAVLJE PETNAESTO. Štovanje sv. Josipa.\n\nU prvo doba kršćanstva neznatno je štovanje sv. Josipa. — Koji su razlozi tomu. — Isus i Marija prvi štovatelji sv. Josipa. — Apostoli i sv. Oci. — Redovnici Karmelićani i štovanje sv. Josipa u istočnoj crkvi. — Štovanje sv. Josipa u zapadnoj crkvi. — Sv. Terezija osobita štovateljica sv. Josipa. — Sv. Petar Alkantarski. — Sv. Franjo Saleski. — Svetkovina sv. Josipa zapovjedjeni blagdan. — Vrhunac u 19. stoljeću. — Okružnica Leona XIII. — Pokazali se plodovi. — Ispunjeno proročanstvo.\n\n"
   ],
   [
    "^P\\w+e šesnaesto\\. *\\n(?:.*\\n){1,16}?(?=Kao što je Bog stvarajući)",
-   "\nPOGLAVLJE ŠESNAESTO. Sv. Josip zaštitnik katoličke Crkve.\n\n"
+   "\nPOGLAVLJE ŠESNAESTO. Sv. Josip zaštitnik katoličke Crkve.\n\nŽalosne prilike današnjega vremena. — Zgodno sredstvo za pomoć. — Sv. Josip zaštitnik katoličke Crkve. — Njegova moć kod Boga. — Riječi sv. Bernarda. — Sv. Josip u nebu zapovijeda. — Sv. Josip uzor i zaštitnik sviju staleža, — pojedinaca, obitelji i radioničkih družba.\n\n"
   ],
   [
    "Kud je na došlo vrijeme",
@@ -112,24 +120,12 @@
    "\nMOLITVA SV. JOSIPU.\n"
   ],
   [
-   "^°d plemena Judina, iz kojega[\\s\\S]*?^i od iste porodice\\.$",
-   "od plemena Judina, iz kojega se rodio Mesija, nego takodjer i iz doma i porodice Davidove, najslavnije […]"
-  ],
-  [
-   "^svake milosti, i s«e Sto[\\s\\S]*?plemenitost i\\s+odliku s, Josipa",
-   "svake milosti […] odliku sv. Josipa"
-  ],
-  [
    "^sviieta pod svoj krov, pratio ga na putu i branio, hran o *$",
    "svijeta pod svoj krov, pratio ga na putu i branio, hranio"
   ],
   [
    "više g dina radom",
    "više godina radom"
-  ],
-  [
-   "^25T-a\\. iju plemenitu duku: primi\\. je Spa- *$",
-   "[…] primio je Spasitelja"
   ],
   [
    "ponizno- ?\\n?ne 9.*$",
@@ -917,6 +913,10 @@
   ],
   [
    " $",
+   ""
+  ],
+  [
+   "^Kako ovako ",
    ""
   ]
  ],

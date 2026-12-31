@@ -8,7 +8,7 @@
  "twin": "",
  "about": "Franjevac iz Rame u Bosni, propovjednik i vjerski pisac. Njegove propovijedi o nauku kršćanskom izdao je nanovo Josip Stadler, nadbiskup vrhbosanski",
  "titled": false,
- "start": "^PROPOVIED BR 1$",
+ "start": "^¤Bl\\. Djevici",
  "names": [
   "agneta",
   "agnete",
@@ -421,6 +421,10 @@
   [
    "\\bmjese[oe]\\b(?= (?:siečanj|veljaču|ožujak))",
    "mjesec"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "words": {
@@ -695,10 +699,18 @@
  "written": "1894",
  "order": 54,
  "file": 3,
- "stop": "^Opazka\\. Buduć da su se",
+ "stop": "^£never",
  "evidence": "PROPOVIEDI O NAUKU KRŠĆANSKOM O. Jeronima Filipovića, Franjevca iz Rame u Bosni. Knjiga VIII. U Sarajevu. Tisak „Bosanske Pošte“. Posveta: Josip, nadbiskup vrhbosanski. Propoviedi za godinu 1894.",
  "rights": "Tiskano 1894. Pisac Jeronim Filipović umro je 1765., izdavač Josip Stadler 1918.; za pojedine suradnike godina smrti nije nađena, ali je knjiga tiskana prije 1915.",
  "text": [
+  [
+   "^Haec est autem vita aeterna; ut$[\\s\\S]*?^Propovied za godinu 1894,$",
+   "¤Bl. Djevici Mariji, Kraljici bez grieha začetoj\n\nHaec est autem vita aeterna; ut cognoscant te, solum Deum verum, et quem misisti Jesum Christum. Joann. 17, 3.\n\nTebi bez grieha začetoj vazda Djevici, koja si kao sjajni oblak s neba dovela presjajni sav sviet prosvjetljujući bljesak Krista, smjerno prikazujem ove propoviedi, moleći te iz dna srca svoga, da prosvietliš svećenike, koji ih uzčitaju, te razsvjetljeni tim svjetlom i progrijani toplinom njegovom raznesu posvuda tvoj glas, koji u sebi krije rieč Božju, da se ona trajno useli u srce svih vjernika.\n\nTvoj pravi prem nevjerni sluga † Josip, nadbiskup vrhbosanski."
+  ],
+  [
+   "^Opazka\\. Buduć da su se yoć mjesecem rujnom svršilo Filipovićeve propo\\-$[\\s\\S]*?^bili pripravni kr$",
+   "¤Opazka na koncu knjige osme i posljednje\n\nBuduć da su se već mjesecem rujnom svršile Filipovićeve propoviedi o svem kršćanskom nauku, što su se izdavale eto kroz osam godina, to se je u naknadu knjižica bl. Ludoviga Marije Grignona otisnula i razaslala predplatnikom propoviedi. Tim je svršeno naše poduzeće, te neće više izlaziti propoviedi. Ako se kaže, da po tom djelu mogu i svećenici sami puno naučiti i narod primiti spasonosne hrane, to je najmanje što se može o njem kazati. Mi hvalimo Bogu po Majki Mariji upravo iz dna srca svojega, što nas je rukovodio, da se to djelo na svjetlo izda. — Osim prvoga svezka, koji je razprodan, mogu se dobiti svi ostali svezci od 2—8 svaki vezan po 2 for. kod slavnoga uredničtva naše krasne „Vrhbosne“ u Sarajevu.\n\nKako ovako Konac.\n\nKralju vječnomu, bezsmrtnomu i nevidivu, jedinomu Bogu čast i slava na vieke vjekova. Amen.\n\n£never"
+  ],
   [
    "(?m)^\\W*I\\ Za\\ mjesec\\ siečanj\\.\\s+1\\.\\ Propovied\\ za\\ novu\\ godinu\\ \\(1\\ siečnja\\)\\.\\s*$",
    "\nPROPOVIED BR 1\n"
@@ -947,6 +959,10 @@
  "heads": [
   [
    1,
+   "^¤"
+  ],
+  [
+   1,
    "^PROPOVIED BR \\d+$"
   ]
  ],
@@ -1011,6 +1027,8 @@
   "PROPOVIED BR 58": "Propovied za blagdan bezgriešnoga začetka bl. dj. Marije (8. prosinca).",
   "PROPOVIED BR 59": "Propovied za Božić (25. prosinca).",
   "PROPOVIED BR 60": "Propovied za blagdan sv. Stjepana, prvoga mučenika (26. prosinca).",
-  "PROPOVIED BR 61": "Propovied na staru godinu (31. prosinca)."
+  "PROPOVIED BR 61": "Propovied na staru godinu (31. prosinca).",
+  "¤Bl. Djevici Mariji, Kraljici bez grieha začetoj": "Bl. Djevici Mariji, Kraljici bez grieha začetoj",
+  "¤Opazka na koncu knjige osme i posljednje": "Opazka"
  }
 }

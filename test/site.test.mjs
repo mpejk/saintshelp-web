@@ -39,7 +39,7 @@ test("subject pages quote the library exactly", () => {
 });
 test("a letter by someone else is signed with that name, in the reader and in the results", () => {
   const page = (b, n) => fs.readFileSync(path.join(DIR, dir(b), "read", b.slug, String(b.pages.findIndex((pg) => pg.some((x) => x.passages.some((p) => p.n === n))) + 1), "index.html"), "utf8");
-  const b = books.find((x) => x.slug === "jerome-letters"), s = b.sections.find((x) => x.path[0].startsWith("Letter 56.")); assert.equal(s.by, "St. Augustine"); assert(page(b, s.passages[0].n).includes('data-by="St. Augustine"'));
+  const b = books.find((x) => x.slug === "jerome-letters"), s = b.sections.find((x) => x.path[0].startsWith("Letter 56.") && x.path.length === 1); assert.equal(s.by, "St. Augustine"); assert(page(b, s.passages[0].n).includes('data-by="St. Augustine"'));
   const d = books.find((x) => x.slug === "duhovni-dnevnik"), p = d.sections.flatMap((x) => x.passages).find((x) => x.note); assert.match(p.note, /Anzelmo/); assert(page(d, p.n).includes(p.note));
 });
 test("nothing is loaded from other servers, and no key is in the site", () => {

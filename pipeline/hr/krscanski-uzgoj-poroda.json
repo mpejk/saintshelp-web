@@ -338,7 +338,6 @@
  ],
  "start": "^•••\\|Kršćanski uzgoj poroda",
  "nth": 0,
- "stop": "^•END•$",
  "heads": [
   [
    1,
@@ -354,5 +353,15 @@
   ]
  ],
  "titled": false,
- "names": []
+ "names": [],
+ "text": [
+  [
+   "^POZDRAV I MIR OD GOSPODINA\\.$",
+   "Ljubljenim vjernicima svoje nadbiskupije pozdrav i mir od Gospodina."
+  ],
+  [
+   "^ZADAR, 2\\. veljače 1917\\.\\s*$\\s*^\\W*j\\W* VINKO Nadbiskup\\.\\s*$",
+   "Zadar, 2. veljače 1917. ⏎ Vinko Nadbiskup.\n"
+  ]
+ ]
 }

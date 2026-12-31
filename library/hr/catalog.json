@@ -23,7 +23,7 @@
    "url": "https://archive.org/details/sveto_evangjelje_g_n_isusa_krista_1912-josip_stadler",
    "scan": true
   },
-  "words": 86800
+  "words": 87059
  },
  {
   "slug": "sveto-pismo-stari-zavjet-skaric",
@@ -90,7 +90,7 @@
    "url": "https://archive.org/details/svetopismostarogainovogauvitaslog1-12ivanmatijaskaric",
    "scan": true
   },
-  "words": 543724
+  "words": 558451
  },
  {
   "slug": "sveto-pismo-poslanice-skaric",
@@ -133,7 +133,7 @@
    "url": "https://archive.org/details/svetopismostarogainovogauvitaslog1-12ivanmatijaskaric",
    "scan": true
   },
-  "words": 57736
+  "words": 59647
  },
  {
   "slug": "povijest-jedne-duse",
@@ -151,7 +151,7 @@
    "url": "https://archive.org/details/povijest_jedne_duse_1925-sveta_terezija_od_maloga_isusa",
    "scan": true
   },
-  "words": 82671
+  "words": 91782
  },
  {
   "slug": "sv-terezija-knjiga-o-zivotu",
@@ -169,7 +169,7 @@
    "url": "https://archive.org/details/Djela_svete_terezije_od_isusasvezak_1-fran_binicki",
    "scan": true
   },
-  "words": 109233
+  "words": 110728
  },
  {
   "slug": "sv-terezija-dusevni-grad",
@@ -273,7 +273,7 @@
    "url": "https://archive.org/details/duhovni_dnevnik_izabrane_izreke_i_djela_svetaca_1901",
    "scan": true
   },
-  "words": 109124
+  "words": 109649
  },
  {
   "slug": "filotea",
@@ -291,7 +291,7 @@
    "url": "https://archive.org/details/filotea-uvod_u_pobozni_zivot_1922-sv.franjo_saleski",
    "scan": true
   },
-  "words": 68526
+  "words": 69842
  },
  {
   "slug": "sv-terezija-izvjestaji",
@@ -342,7 +342,7 @@
    "url": "https://archive.org/details/djela_sv_terezije_od_isusa_svezak_3_1933-fran_binicki",
    "scan": true
   },
-  "words": 15501
+  "words": 26310
  },
  {
   "slug": "sv-terezija-pjesme",
@@ -376,7 +376,7 @@
    "url": "https://archive.org/details/KakoDaUzljubimoIsusaKristaAlfonsoMariaDeLiguori",
    "scan": true
   },
-  "words": 43812
+  "words": 52599
  },
  {
   "slug": "istine-vikovicne",
@@ -393,7 +393,7 @@
    "url": "https://archive.org/details/kita_duhovnoga_cvica_molitvenik_1885-nikola_roglic",
    "scan": true
   },
-  "words": 11410
+  "words": 12284
  },
  {
   "slug": "pjesme-svete-terezije",
@@ -427,7 +427,7 @@
    "url": "https://archive.org/details/put_svetoga_kriza_od_pilatova_dvora_do_vrha_kalvarije_1867",
    "scan": true
   },
-  "words": 8902
+  "words": 10077
  },
  {
   "slug": "sveti-antun-padovanski",
@@ -436,7 +436,7 @@
   "dates": "20. stoljeće",
   "about": "Svećenik reda karmelitskoga u Ugarskoj",
   "translator": "Jedan župnik kalačko-bačke nadbiskupije (ime nije navedeno)",
-  "edition": "Po osmom nadopunjenom izdanju, Subotica, 1902. U skenu nedostaju stranice 65–80 (početak pobožnosti devet utorakah); litanije, misna čitanja i oprosti izostavljeni su; oštećena mjesta označena su s […].",
+  "edition": "Po osmom nadopunjenom izdanju, Subotica, 1902. U primjerku, po kojem je knjiga prenesena, nedostaju stranice 65–80 (početak pobožnosti devet utorakah).",
   "written": "1899. – 1902.",
   "shelf": "saints",
   "source": {
@@ -444,7 +444,7 @@
    "url": "https://archive.org/details/sveti_antun_padovanski_molitvenik_1902-stipan_soos",
    "scan": true
   },
-  "words": 14012
+  "words": 14770
  },
  {
   "slug": "o-svecenictvu",
@@ -462,7 +462,7 @@
    "url": "https://archive.org/details/o_svecenictvu_besjeda_sv.gregora_naziancanina_1889-j.rieger",
    "scan": true
   },
-  "words": 17014
+  "words": 24886
  },
  {
   "slug": "sv-jeronim-poslanice-1",
@@ -471,7 +471,7 @@
   "dates": "oko 347. – 420.",
   "about": "Crkveni otac i naučitelj, prevoditelj Svetoga pisma",
   "translator": "O. Ivan Marković",
-  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke i sažetci pred poslanicama nisu preneseni. Oštećeno mjesto na početku VII. poslanice izostavljeno je i označeno s […].",
+  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke pod crtom nisu prenesene.",
   "written": "oko 370. – 420.",
   "shelf": "fathers",
   "twin": "jerome-letters",
@@ -480,7 +480,7 @@
    "url": "https://archive.org/details/izabrane_poslanice_sv_jeronima_prvi_svezak_1908-ivan_markovic",
    "scan": true
   },
-  "words": 56961
+  "words": 72717
  },
  {
   "slug": "sv-jeronim-poslanice-2",
@@ -489,7 +489,7 @@
   "dates": "oko 347. – 420.",
   "about": "Crkveni otac i naučitelj, prevoditelj Svetoga pisma",
   "translator": "O. Ivan Marković",
-  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke i sažetci pred poslanicama nisu preneseni. Prenesene su poslanice čiji je tekst u skenu dobro čitljiv: XXXVI., XXXVII., XLII., XLVII., XLIX., LIII.–LV., LVIII.–LX., LXIV., LXV., LXVII. i LXVIII. Mjesta oštećena u skenu izostavljena su i označena s […].",
+  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke ispod teksta nisu prenesene. Mjesta koja se u skenu ne mogu pročitati označena su s […].",
   "written": "oko 370. – 420.",
   "shelf": "fathers",
   "source": {
@@ -497,7 +497,7 @@
    "url": "https://archive.org/details/IzabranePoslaniceSv.Jeronima2.SvezakIvanMarkovic",
    "scan": true
   },
-  "words": 40362
+  "words": 79181
  },
  {
   "slug": "nasljeduj-hrista",
@@ -506,7 +506,7 @@
   "dates": "oko 1380. – 1471.",
   "about": "Augustinski kanonik iz samostana kraj Zwollea",
   "translator": "dr. Stjepan Bosanac",
-  "edition": "Zagreb, Društvo svetojeronimsko, 1903.",
+  "edition": "Zagreb, Društvo svetojeronimsko, 1903. U snimku nedostaju stranice VII–X (svršetak predgovora) i 323–334 (početak molitava poslije svete pričesti)",
   "written": "oko 1420. – 1427.",
   "shelf": "classics",
   "twin": "imitation-of-christ",
@@ -515,7 +515,7 @@
    "url": "https://archive.org/details/nasljeduj_hrista_1903-toma_kempenac",
    "scan": true
   },
-  "words": 48622
+  "words": 53361
  },
  {
   "slug": "duhovni-boj",
@@ -533,7 +533,7 @@
    "url": "https://archive.org/details/duhovni_boj_1905-laurencije_scupoli",
    "scan": true
   },
-  "words": 57947
+  "words": 65192
  },
  {
   "slug": "savrseno-pokajanje",
@@ -567,7 +567,7 @@
    "url": "https://archive.org/details/u_samoci_trodnevne_duhovne_vjezbe_za_bogoljubne_duse_1915",
    "scan": true
   },
-  "words": 10681
+  "words": 10684
  },
  {
   "slug": "vjezbaj-se-u-savrsenosti-1",
@@ -585,7 +585,7 @@
    "url": "https://archive.org/details/vjezbaj_se_u_savrsenosti_1905-alfonzo_rodriguez",
    "scan": true
   },
-  "words": 179497
+  "words": 182557
  },
  {
   "slug": "vjezbaj-se-u-savrsenosti-2",
@@ -628,7 +628,7 @@
   "dates": "1816. – 1892.",
   "about": "Isusovac",
   "translator": "Milosrdne sestre",
-  "edition": "Zagreb, tisak Antuna Scholza, 1899.",
+  "edition": "Zagreb, tisak Antuna Scholza, 1899. U snimci Dodatka nedostaju str. 49–52 molitvenika (kraj molitve i čislo ili krunica).",
   "written": "1851.",
   "shelf": "classics",
   "source": {
@@ -636,7 +636,7 @@
    "url": "https://archive.org/details/tri_knjige_o_teznji_za_savrsenstvom_osobito_u_redovnickom_stalisu_1899-zagreb",
    "scan": true
   },
-  "words": 31493
+  "words": 46570
  },
  {
   "slug": "pomoc-u-bolesti",
@@ -653,7 +653,7 @@
    "url": "https://archive.org/details/pomoc_u_bolesti_prirucnik_bolesnicima_1910-martin_markov",
    "scan": true
   },
-  "words": 65543
+  "words": 70083
  },
  {
   "slug": "vjecno-klanjanje",
@@ -662,7 +662,7 @@
   "dates": "1723. – iza 1782.",
   "about": "Benediktinac iz samostana u Sankt Gallenu",
   "translator": "Sestre Krvi Isusove u Banjoj Luci; himne, pretpjeve i dio psalama Petar Angjelić; dio psalama iz Vatančićeva psaltira",
-  "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju. Zazivi „Gospodine, otvori usne moje“, koji se ponavljaju na početku svakoga sata, ovdje su ispušteni",
+  "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju",
   "written": "18. stoljeće",
   "shelf": "classics",
   "source": {
@@ -670,14 +670,14 @@
    "url": "https://archive.org/details/vjecno_klanjanje-o.j.valser",
    "scan": true
   },
-  "words": 125610
+  "words": 126346
  },
  {
   "slug": "zivot-gospodina-nasega-isusa-krista",
   "title": "Život Gospodina našega Isusa Krista kako ga četiri evangjelista opisuju",
   "author": "Georgije Heser",
   "dates": "1609. – poslije 1676.",
-  "about": "Isusovac. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+  "about": "Isusovac. Život Isusov iz četiri evanđelja s tumačenjima svetih otaca, podijeljen na čitanja za svaki dan u godini.",
   "translator": "dr. Josip Stadler, koji je knjigu dijelom popravio i popunio",
   "edition": "Zagreb, Društvo sv. Jeronima, 1895. – 1897.",
   "written": "",
@@ -687,7 +687,7 @@
    "url": "https://archive.org/details/zivot_gospodina_nasega_isusa_krista_1-2-3_1895-josip_stadler",
    "scan": true
   },
-  "words": 167884
+  "words": 169306
  },
  {
   "slug": "zivot-i-nauka-isusa-krista-1",
@@ -713,7 +713,7 @@
   "dates": "",
   "about": "Svećenik i učitelj vjere na velikoj realci u Zagrebu; molitvenik je priredio dok je ondje predavao",
   "translator": "",
-  "edition": "Treće ispravljeno izdanje. Naklada knjižare L. Hartmana, Zagreb, bez godine (iza 1883., vjerojatno prije 1903.). Bez zrcala duše, litanija, najobičnijih molitava i zbirke pjesama",
+  "edition": "Treće ispravljeno izdanje. Naklada knjižare L. Hartmana, Zagreb, bez godine (iza 1883., vjerojatno prije 1903.).",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -721,14 +721,14 @@
    "url": "https://archive.org/details/razgovor_s_bogom_molitvenik-cvjetko_rubetic",
    "scan": true
   },
-  "words": 34830
+  "words": 46562
  },
  {
   "slug": "zivot-i-nauka-isusa-krista-2",
   "title": "Život i nauka Isusa Krista. II. svezak: Uskrsno doba",
   "author": "Matija Kulunčić",
   "dates": "1855. – 1945.",
-  "about": "Isusovac, svećenik hrvatske pokrajine Družbe Isusove",
+  "about": "Isusovac, svećenik hrvatske pokrajine Družbe Isusove. U snimljenom primjerku nedostaje posljednja stranica zadnjega razmatranja (str. 458.), pa tekst završava usred rečenice",
   "translator": "",
   "edition": "Split, Hrvatska knjižara, 1927.",
   "written": "1927",
@@ -738,7 +738,7 @@
    "url": "https://archive.org/details/zivot_i_nauka_isusa_krista_2_uskrsno_doba_1927-matija_kulunic",
    "scan": true
   },
-  "words": 101221
+  "words": 102941
  },
  {
   "slug": "katolicki-katekizam-deharbe",
@@ -747,7 +747,7 @@
   "dates": "1800. – 1871.",
   "about": "Njemački isusovac, pisac katekizama",
   "translator": "prevoditelj nije naveden",
-  "edition": "Zagreb, za crkvenu porabu, 1909. (bez dodatka s molitvama, litanijama i pjesmama)",
+  "edition": "Zagreb, za crkvenu porabu, 1909.",
   "written": "1847.",
   "shelf": "classics",
   "source": {
@@ -755,7 +755,7 @@
    "url": "https://archive.org/details/katolicki_katekizam_za_crkvenu_porabu_po_deharbu_1909",
    "scan": true
   },
-  "words": 29086
+  "words": 38098
  },
  {
   "slug": "put-k-unutrasnjem-miru",
@@ -764,7 +764,7 @@
   "dates": "",
   "about": "Isusovac, francuski duhovni pisac 19. stoljeća",
   "translator": "Stjepan Gjanić",
-  "edition": "Drugo izdanje, Asketska knjižnica, Zagreb, Nadbiskupska tiskara, 1919. Dvadeset odlomaka koji su u snimci nečitljivi označeno je s […].",
+  "edition": "Drugo izdanje, Asketska knjižnica, Zagreb, Nadbiskupska tiskara, 1919",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -772,16 +772,16 @@
    "url": "https://archive.org/details/put_k_unutrasnjem_miru_1919-p.de_lehen",
    "scan": true
   },
-  "words": 99581
+  "words": 102138
  },
  {
   "slug": "ziva-ruzica",
-  "title": "Živa ružica. Molitvena knjižica za kršćane, osobito bratinstva Svete krunice (izabrane molitve)",
+  "title": "Živa ružica. Molitvena knjižica za kršćane, osobito bratinstva Svete krunice",
   "author": "Stipan N. Grgić",
   "dates": "",
   "about": "Pisac pučkih molitvenih knjiga; knjižicu, pisanu ikavicom, složio je u Szent-Istvánu za bunjevačke Hrvate",
   "translator": "",
-  "edition": "Izdavanje sedmo. Subotica, tisak Kardoša, 1892. Samo predgovor, pouka o krunici i molitve; bez pisama i litanija. U predlošku nedostaju stranice",
+  "edition": "Izdavanje sedmo. Subotica, tisak Kardoša, 1892. U snimljenom primjerku nedostaju stranice 17–96 (pisme od krunice, Litanije Lauretanske, razdil o bratinstvima) i 98–109 (molitve na svetoj misi).",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -789,7 +789,7 @@
    "url": "https://archive.org/details/ziva_ruzica_to_jest_molitvena_knjizica-vinac_angjeoski_1892-stipan_grgic",
    "scan": true
   },
-  "words": 4370
+  "words": 16814
  },
  {
   "slug": "zivot-i-nauka-isusa-krista-3",
@@ -806,16 +806,16 @@
    "url": "https://archive.org/details/zivot_i_nauka_isusa_krista_3_duhovsko_doba_1927-matija_kuluncic",
    "scan": true
   },
-  "words": 141271
+  "words": 141758
  },
  {
   "slug": "molitvenica-balenovic",
-  "title": "Molitvenica za porabu učećim mladićem u višjih učionah",
+  "title": "Molitvenica i pesmarica za porabu učećim mladićem u višjih učionah",
   "author": "Šimo Balenović",
   "dates": "",
   "about": "Svećenik nadbiskupije zagrebačke; molitvenik i pouke sastavio je za učenike viših škola",
   "translator": "",
-  "edition": "Beč, trošak c. kr. prodaonice školskih knjiga, 1864. Iz knjige „Molitvenica i pesmarica za porabu učećim mladićem u višjih učionah“: molitvenica, bez pesmarice, litanija i pjesama; znak nad slovom e (staro ě, è) nije prenesen jer ga snimka ne čita pouzdano; ispušteno je označeno s […]",
+  "edition": "Beč, trošak c. kr. prodaonice školskih knjiga, 1864. Znak nad slovom e (staro ě, è) nije prenesen jer ga snimka ne čita pouzdano.",
   "written": 1864,
   "shelf": "classics",
   "source": {
@@ -823,7 +823,7 @@
    "url": "https://archive.org/details/molitvenica_i_pesmarica_za_porabu_ucecim_mladicem_1864-simo_balenovic",
    "scan": true
   },
-  "words": 43971
+  "words": 64035
  },
  {
   "slug": "razmisljaj-ovo-dobro",
@@ -832,7 +832,7 @@
   "dates": "1701. – 1787.",
   "about": "Francuski isusovac, duhovni pisac",
   "translator": "O. Vinko Basile, D. I.",
-  "edition": "Četvrto izdanje popravljeno, Rim 1865. (bez dodatka molitava)",
+  "edition": "Četvrto izdanje popravljeno, Rim 1865. (molitve s kraja knjige zasebna su knjiga: „Nauk o promišljanju i kratka promišljanja za svaki dan mjeseca“)",
   "written": "18. stoljeće",
   "shelf": "classics",
   "source": {
@@ -840,7 +840,7 @@
    "url": "https://archive.org/details/razmisljaj_ovo_dobro_1865-bartol_baudrand",
    "scan": true
   },
-  "words": 22419
+  "words": 22640
  },
  {
   "slug": "zivot-i-nauka-isusa-krista-4",
@@ -866,7 +866,7 @@
   "dates": "1699. – 1777.",
   "about": "Isusovac iz Požege, pjesnik i duhovni pisac",
   "translator": "",
-  "edition": "Dodatak knjizi Razmišljaj ovo dobro, Rim 1865. (priredio Vinko Basile; bez molitava)",
+  "edition": "Dodatak knjizi Razmišljaj ovo dobro, Rim 1865. (priredio Vinko Basile)",
   "written": "18. stoljeće",
   "shelf": "classics",
   "source": {
@@ -874,7 +874,7 @@
    "url": "https://archive.org/details/razmisljaj_ovo_dobro_1865-bartol_baudrand",
    "scan": true
   },
-  "words": 7246
+  "words": 24089
  },
  {
   "slug": "vrt-bogoljubnosti",
@@ -883,7 +883,7 @@
   "dates": "",
   "about": "Kanonici dubrovački; molitvenik je započeo Stijepo Skurla (umro prije 1890.), a dovršio ga je Vice Palunko (1842. – 1921.), poslije biskup",
   "translator": "",
-  "edition": "Dubrovnik, naklada knjižare Drag. Pretnera, 1890. Bez dvostupačnih latinskih tekstova, litanija, pjesama i crkvenih obreda; ispušteno je označeno s […]. Izvornik ima dubrovački govor (prišo, dostojo, svijeh)",
+  "edition": "Dubrovnik, naklada knjižare Drag. Pretnera, 1890. U snimku nedostaju str. 81. i 82., a nekoliko riječi na str. 187. nisu čitljive ([…]). Izvornik ima dubrovački govor (prišo, dostojo, svijeh)",
   "written": 1890,
   "shelf": "classics",
   "source": {
@@ -891,7 +891,7 @@
    "url": "https://archive.org/details/vrt_bogoljubnosti_molitvenik_1890-stijepo_skurla",
    "scan": true
   },
-  "words": 27716
+  "words": 47355
  },
  {
   "slug": "zvoncec-nebeski",
@@ -900,7 +900,7 @@
   "dates": "",
   "about": "Mali pučki molitvenik bez imena sastavljača; najviše mjesta zauzimaju molitve pod misom i križni put",
   "translator": "",
-  "edition": "Zagreb, naklada J. Hrašovec rođ. Kochanek, 1929. Bez kućnog blagoslova, litanija, krunice, najobičnijih molitava i pjesama; u snimci nedostaju posljednje stranice",
+  "edition": "Zagreb, naklada J. Hrašovec rođ. Kochanek, 1929. U snimci nedostaju posljednje stranice (iza str. 302)",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -908,7 +908,7 @@
    "url": "https://archive.org/details/zvoncec_nebeski_molitvenik_nedostaju_stranice",
    "scan": true
   },
-  "words": 6782
+  "words": 12654
  },
  {
   "slug": "iskrice-ljubavi",
@@ -925,14 +925,14 @@
    "url": "https://archive.org/details/IskriceLjubaviSvetootajstvenomIsusu",
    "scan": true
   },
-  "words": 86043
+  "words": 91341
  },
  {
   "slug": "kita-ruza-svete-terezije",
   "title": "Kita ruža na čast svete Terezije Maloga Isusa",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Iz molitvenika su uzete molitve svetoj Tereziji, devetnica, trodnevnica za bolesnike i molitve koje je svetica sama sastavila; misa, pričesne molitve, blagoslov ruža i pjesme nisu uzeti",
+  "about": "Molitvenik u čast svete Terezije od Djeteta Isusa: sveta misa, pričesne molitve, devetnica, trodnevnica za bolesnike, razne molitve i pjesme",
   "translator": "",
   "edition": "Split, 1941.",
   "written": "1941.",
@@ -942,14 +942,14 @@
    "url": "https://archive.org/details/kita_ruza_na_cast_sv_terezije_maloga_isusa_1941",
    "scan": true
   },
-  "words": 8145
+  "words": 12821
  },
  {
   "slug": "biserje-svetog-ante",
   "title": "Biserje svetog Ante",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Iz molitvenika su uzeti život svetog Ante Padovanskoga te molitve i pobožnosti u njegovu čast; obične molitve, litanije, latinski obredi i pravila društava nisu uzeti",
+  "about": "Molitvenik u čast svetog Ante Padovanskoga: njegov život, pobožnosti i molitve te najpotrebnije obične pobožnosti, kršćanski nauk i pjesme. Nedostaju upisnica i kalendar s početka knjige, kojih se tablice u snimci ne mogu pročitati.",
   "translator": "",
   "edition": "Šesto izdanje, uredništvo »Glasnika sv. Ante«, Visoko, 1915.",
   "written": "do 1915.",
@@ -959,7 +959,7 @@
    "url": "https://archive.org/details/biserje_sv_ante_molitvenik_1915",
    "scan": true
   },
-  "words": 13348
+  "words": 37171
  },
  {
   "slug": "bogoljubnost-za-petak-veliki",
@@ -968,7 +968,7 @@
   "dates": "† 1732.",
   "about": "Isusovac u Limi u Peruu, začetnik pobožnosti triju ura",
   "translator": "P. Pimo Trosani; godine života nisu nađene",
-  "edition": "VI. izdanje, Dubrovnik, D. Pretner, 1897. Latinske molitve, dvojezični zaziv Duha Svetoga i upute o redu pobožnosti ovdje su ispušteni",
+  "edition": "VI. izdanje, Dubrovnik, D. Pretner, 1897.",
   "written": "18. stoljeće",
   "shelf": "classics",
   "source": {
@@ -976,7 +976,7 @@
    "url": "https://archive.org/details/bogoljubnost_za_petak_veliki_1897-simo_trosani",
    "scan": true
   },
-  "words": 10242
+  "words": 11853
  },
  {
   "slug": "covjecje-duznosti",
@@ -993,7 +993,7 @@
    "url": "https://archive.org/details/covjecje_duznosti_nuzdna_i_ugodna_pouka_za_mladez_1863-silvijo_pellik",
    "scan": true
   },
-  "words": 19937
+  "words": 21051
  },
  {
   "slug": "presveti-oltarski-sakramenat",
@@ -1002,7 +1002,7 @@
   "dates": "1835–1915",
   "about": "Svećenik u Tirolu; knjiga o pričesti: što je presveti sakrament, zašto je dan, kako ga primati i kako zahvaliti",
   "translator": "Stjepan Gjanić",
-  "edition": "Asketska knjižnica, uredništvo Glasnika sv. Josipa, Zagreb 1919. Izostavljeni su predgovor, dodatak s molitvama i bilješke pod crtom.",
+  "edition": "Asketska knjižnica, uredništvo Glasnika sv. Josipa, Zagreb 1919. Bilješke pod crtom nisu unesene.",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -1010,16 +1010,16 @@
    "url": "https://archive.org/details/presveti_oltarski_sakramenat_1919-josip_walter",
    "scan": true
   },
-  "words": 95996
+  "words": 101750
  },
  {
   "slug": "vjencic-svetog-franje",
   "title": "Vjenčić molitava i pobožnosti svetom Ocu Franji",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Kratak život svetog Franje Asiškoga, devetnica, štovanje njegovih rana i molitve; litanije, pjesme, pravila Trećega reda i obične molitve nisu uzeti",
+  "about": "Kratak život svetog Franje Asiškoga, devetnica, litanije, štovanje njegovih rana, molitve i pjesme, pravila i oprosti Trećega reda, ispovjedne i pričesne molitve",
   "translator": "",
-  "edition": "Treće izdanje, izdali OO. kapucini u Splitu, Hrvatska knjižara, Split, 1926. Mjesta oštećena u skenu označena su s […]; pjesme, litanije, oprosti i pravila nisu uzeti.",
+  "edition": "Treće izdanje, izdali OO. kapucini u Splitu, Hrvatska knjižara, Split, 1926. Na dva mjesta stranica je u skenu odrezana, što je označeno s […].",
   "written": "1926.",
   "shelf": "classics",
   "source": {
@@ -1027,14 +1027,14 @@
    "url": "https://archive.org/details/vjencic_molitava_i_poboznosti_sv_ocu_franji_asiskomu_1926-oo_kapucini_split",
    "scan": true
   },
-  "words": 4355
+  "words": 8694
  },
  {
   "slug": "bogoljubna-razmisljanja-frankovic",
   "title": "Bogoljubna razmišljanja verhu muke Gospodinove",
   "author": "Sebastijan Franković",
   "dates": "1800–1864",
-  "about": "Franjevac rodom iz Dubrovnika, sionski biskup i apostolski namjesnik u Bosni. Razmišljanja je složio po knjigama sv. Bonaventure. Izostavljene su pučka pjesma „Muka i plač“ i bilješke o oprostima; oštre riječi o Židovima izostavljene su; mjesta su označena s […]",
+  "about": "Franjevac rodom iz Dubrovnika, sionski biskup i apostolski namjesnik u Bosni. Razmišljanja je složio po knjigama sv. Bonaventure.",
   "translator": "",
   "edition": "U Rimu, slovotjeskom Sv. skupa raširenja vjere, 1861.",
   "written": "",
@@ -1044,14 +1044,14 @@
    "url": "https://archive.org/details/bogoljubna_razmisljanja_verhu_muke_gospodinove_1861-sebastian_frankovic",
    "scan": true
   },
-  "words": 18503
+  "words": 21172
  },
  {
   "slug": "zdrav-razum-i-posteno-srdce",
   "title": "Zdrav razum i pošteno srdce",
   "author": "Cesare Cantù",
   "dates": "1804.–1895.",
-  "about": "Talijanski katolički povjesničar i pučki pisac; na hrvatski preradio fra Ivan Despot, franjevac. Izostavljeni su životopis pisca, prerađivačev proslov i razgovori o politici i ratu. Nekoliko rečenica o drugim narodima izostavljeno je; mjesta su označena s […].",
+  "about": "Talijanski katolički povjesničar i pučki pisac; na hrvatski preradio fra Ivan Despot, franjevac.",
   "translator": "Ivan Despot (preradio)",
   "edition": "Zagreb, Matica hrvatska, 1881.",
   "written": "",
@@ -1061,16 +1061,16 @@
    "url": "https://archive.org/details/zdrav_razum_i_posteno_srce_1881-cezar_cantu",
    "scan": true
   },
-  "words": 112016
+  "words": 125908
  },
  {
   "slug": "kucanstvo-za-skolu-i-dom",
   "title": "Kućanstvo za školu i dom",
   "author": "Klotilda Cvetišić",
   "dates": "",
-  "about": "Ravnateljica Kraljevske zemaljske ženske stručne škole u Zagrebu. Iz knjige su uzeta poglavlja o svojstvima dobre kućanice, o služinčadi i o duševnom odgoju djece; izostavljena su poglavlja o živežu, tkaninama, stanu, pranju i liječenju.",
+  "about": "Ravnateljica Kraljevske zemaljske ženske stručne škole u Zagrebu. Školska knjiga o kućanstvu, od svojstava dobre kućanice do uzgoja djece. Slikovna tablica o hranivim tvarima u živežu nije prenesena.",
   "translator": "",
-  "edition": "Zagreb, L. Hartman (Stj. Kugli), treće izdanje, propisano 1893.; izbor poglavlja.",
+  "edition": "Zagreb, L. Hartman (Stj. Kugli), treće izdanje, propisano 1893.",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -1078,7 +1078,7 @@
    "url": "https://archive.org/details/Kucanstvo_za_skolu_i_dom1893-klotilda_cvetisic",
    "scan": true
   },
-  "words": 4700
+  "words": 56699
  },
  {
   "slug": "sto-malih-pripoviedakah-1",
@@ -1102,7 +1102,7 @@
   "title": "Sto malih pripoviedakah za mladež, II. dio",
   "author": "Christoph von Schmid",
   "dates": "1768.–1854.",
-  "about": "Njemački katolički svećenik, augsburški kanonik, pisac pripovijedaka za mladež. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+  "about": "Njemački katolički svećenik, augsburški kanonik, pisac pripovijedaka za mladež",
   "translator": "Ivan Filipović",
   "edition": "Zagreb, naklada L. Hartmana, 1867.",
   "written": "",
@@ -1112,7 +1112,7 @@
    "url": "https://archive.org/details/sto_malih_pripoviedakah_za_mladez_2_dio_1867-kristof_smid",
    "scan": true
   },
-  "words": 10849
+  "words": 10850
  },
  {
   "slug": "slava-presvetoj-krvi",
@@ -1129,16 +1129,16 @@
    "url": "https://archive.org/details/slava_presvetoj_krvi_isusovoj_1929-josip_lang",
    "scan": true
   },
-  "words": 11261
+  "words": 14968
  },
  {
   "slug": "katolicka-moralka",
   "title": "Katolička moralka",
   "author": "Feliks Suk",
   "dates": "1845.–1915.",
-  "about": "Svećenik, profesor bogoslovlja u Zagrebu. Iz školske knjige uzet je drugi dio, posebna moralka: dužnosti prema Bogu, sebi i bližnjemu; izostavljeni su opći dio i poglavlja o Crkvi i državi.",
+  "about": "Svećenik, profesor bogoslovlja u Zagrebu. Školska knjiga: opća moralka (zakon, savjest, slobodna volja, dobro i grijeh) i posebna moralka (dužnosti prema Bogu, sebi i bližnjemu, Crkvi i državi).",
   "translator": "",
-  "edition": "Zagreb, Kr. zemaljska tiskara, 2. izdanje, 1912.; drugi dio.",
+  "edition": "Zagreb, Kr. zemaljska tiskara, 2. izdanje, 1912.",
   "written": "1894.",
   "shelf": "classics",
   "source": {
@@ -1146,7 +1146,7 @@
    "url": "https://archive.org/details/katolicka_moralka_za_vise_razrede_srednjih_ucilista_1912-feliks_suk",
    "scan": true
   },
-  "words": 52830
+  "words": 78046
  },
  {
   "slug": "veceri-na-zenevskom-jezeru",
@@ -1163,7 +1163,7 @@
    "url": "https://archive.org/details/veceri_na_zenevskom_jezeru_1908-ks_marijan_morawski",
    "scan": true
   },
-  "words": 55115
+  "words": 55236
  },
  {
   "slug": "obrana-u-borbi-proti-modernom-bezvjerstvu",
@@ -1180,7 +1180,7 @@
    "url": "https://archive.org/details/obrana_u_borbi_proti_modernom_bezvjerstvu_ii_1906-petar_nilkes",
    "scan": true
   },
-  "words": 30197
+  "words": 30367
  },
  {
   "slug": "prirucnik-pocasne-straze",
@@ -1189,7 +1189,7 @@
   "dates": "19. stoljeće",
   "about": "Franjevac trećoredac, sastavljač priručnika Počasne straže Srca Isusova",
   "translator": "",
-  "edition": "Zagreb, tisak i naklada Antuna Scholza, 1899. Ustrojstvo bratovštine, oprosti, staroslavenska misa i litanije izostavljeni su; mjesta kojima je u skenu odrezan rub stranice označena su s […].",
+  "edition": "Zagreb, tisak i naklada Antuna Scholza, 1899.",
   "written": "oko 1897.",
   "shelf": "classics",
   "source": {
@@ -1197,16 +1197,16 @@
    "url": "https://archive.org/details/prirucnik_pocasne_straze_presvetoga_srca_isusova_1899-zagreb",
    "scan": true
   },
-  "words": 8569
+  "words": 17912
  },
  {
   "slug": "katolicka-apologetika",
   "title": "Katolička apologetika",
   "author": "Feliks Suk",
   "dates": "1845.–1915.",
-  "about": "Svećenik, profesor bogoslovlja u Zagrebu. Iz školske knjige uzeta su poglavlja o vjeri, o istinitosti evanđelja, o Isusu Kristu i o Crkvi; izostavljena su poglavlja o knjigama i o povijesti Staroga zavjeta.",
+  "about": "Svećenik, profesor bogoslovlja u Zagrebu.",
   "translator": "",
-  "edition": "Zagreb, Hrvatski štamparski zavod, 5. nepromijenjeno izdanje, 1923.; izbor poglavlja.",
+  "edition": "Zagreb, Hrvatski štamparski zavod, 5. nepromijenjeno izdanje, 1923.",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -1214,16 +1214,16 @@
    "url": "https://archive.org/details/katolicka_apologetika_za_vise_razrede_srednjih_ucilista_1923-feliks_suk",
    "scan": true
   },
-  "words": 41938
+  "words": 59079
  },
  {
   "slug": "excelsior",
   "title": "Excelsior! Nekoliko misli katoličkoga laika",
   "author": "pisac nije naveden (katolički laik)",
   "dates": "",
-  "about": "Knjiga za katoličku mladež koja se školuje, s predgovorom biskupa Antuna Mahnića. Izostavljeni su predgovor i poglavlja o javnom radu i o ljubavi prema narodu.",
+  "about": "Knjiga za katoličku mladež koja se školuje, s predgovorom biskupa Antuna Mahnića.",
   "translator": "",
-  "edition": "Zagreb, Hrvatsko katoličko akademičko društvo Domagoj, 1911.; izbor poglavlja.",
+  "edition": "Zagreb, Hrvatsko katoličko akademičko društvo Domagoj, 1911.",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -1231,14 +1231,14 @@
    "url": "https://archive.org/details/excelsior_1911-hrvatsko_katolicko_akademicko_drustvo_domagoj",
    "scan": true
   },
-  "words": 15254
+  "words": 24352
  },
  {
   "slug": "u-skoli-trpljenja",
   "title": "U školi trpljenja",
   "author": "Paul Wilhelm von Keppler",
   "dates": "1852.–1926.",
-  "about": "Njemački katolički biskup u Rottenburgu; misli o trpljenju, bolesti, žalosti i smrti. Izostavljeni su predgovor prevoditelja i poglavlje o ratu; odlomci koji su u snimci nečitljivi zamijenjeni su oznakom […]",
+  "about": "Njemački katolički biskup u Rottenburgu; misli o trpljenju, bolesti, žalosti i smrti.",
   "translator": "Ferdo Rožić",
   "edition": "Zagreb, Društvo sv. Jeronima, 1917.",
   "written": "",
@@ -1248,7 +1248,7 @@
    "url": "https://archive.org/details/u_skoli_trpljenja_1917-pavao_keppler",
    "scan": true
   },
-  "words": 25616
+  "words": 29529
  },
  {
   "slug": "isus-krist",
@@ -1265,7 +1265,7 @@
    "url": "https://archive.org/details/isus_krist_1925_komplet_knjige_1-3-rudolf_vimer",
    "scan": true
   },
-  "words": 269006
+  "words": 272443
  },
  {
   "slug": "sveti-dominik",
@@ -1282,7 +1282,7 @@
    "url": "https://archive.org/details/sveti_dominik_1921-lacordaire",
    "scan": true
   },
-  "words": 62200
+  "words": 63534
  },
  {
   "slug": "sveti-ignacije-lojolski",
@@ -1299,7 +1299,7 @@
    "url": "https://archive.org/details/sv_ignacije_lojolski_1902-josip_predragovic",
    "scan": true
   },
-  "words": 62499
+  "words": 67451
  },
  {
   "slug": "sveti-alojzije-gonzaga",
@@ -1316,7 +1316,7 @@
    "url": "https://archive.org/details/zivot_svetog_alojzija_gonzage_uzora_i_zastitnika_krscanske_mladezi_1891-v.cepari",
    "scan": true
   },
-  "words": 92812
+  "words": 96780
  },
  {
   "slug": "zarucnica-isusova",
@@ -1333,7 +1333,7 @@
    "url": "https://archive.org/details/zarucnica_isusova_poucna_i_molitvena_knjiga_namienjena_djevojkam",
    "scan": true
   },
-  "words": 48695
+  "words": 56567
  },
  {
   "slug": "zivot-svetoga-josipa",
@@ -1342,7 +1342,7 @@
   "dates": "1863. – 1925.",
   "about": "Svećenik, bogoslov i profesor, urednik „Glasnika sv. Josipa“",
   "translator": "",
-  "edition": "Zagreb, Društvo sv. Jeronima, 1900. Nečitka mjesta snimka na str. 31–32 označena su s […].",
+  "edition": "Zagreb, Društvo sv. Jeronima, 1900.",
   "written": "1900",
   "shelf": "lives",
   "source": {
@@ -1350,14 +1350,14 @@
    "url": "https://archive.org/details/zivot_sv.josipa_po_sv.pismu_po_predaji_sv.otaca_i_po_nekim_piscima_1900-josip_pazman",
    "scan": true
   },
-  "words": 52122
+  "words": 53658
  },
  {
   "slug": "zivoti-svetaca-1",
   "title": "Životi svetaca i svetica Božjih. Siječanj, veljača, ožujak",
   "author": "Franjo Iveković",
   "dates": "1834. – 1914.",
-  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Prvi dio, od 1. siječnja do 31. ožujka, s pristupom o nasljedovanju svetaca. Gdje su početni redci na snimci nečitki, stoji […]. Izostavljeni su naslovni listovi i popisi",
+  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Prvi dio, od 1. siječnja do 31. ožujka, s pristupom o nasljedovanju svetaca. Izostavljeni su naslovni listovi i popisi",
   "translator": "",
   "edition": "Zagreb, Knjižara Dioničke tiskare, 1892., drugo izdanje",
   "written": "1873. – 1888.",
@@ -1367,14 +1367,14 @@
    "url": "https://archive.org/details/zivoti_svetaca_i_svetica_bozjih_1892-francisko_ivekovic",
    "scan": true
   },
-  "words": 137542
+  "words": 137550
  },
  {
   "slug": "zivoti-svetaca-2",
   "title": "Životi svetaca i svetica Božjih. Travanj, svibanj, lipanj",
   "author": "Franjo Iveković",
   "dates": "1834. – 1914.",
-  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Drugi dio, od 1. travnja do 30. lipnja. Gdje su početni redci na snimci nečitki, stoji […]. Izostavljeni su naslovni listovi, popisi i jedna uvredljiva rečenica o Židovima (5. svibnja, označeno s […])",
+  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Drugi dio, od 1. travnja do 30. lipnja. Izostavljeni su naslovni listovi i popisi",
   "translator": "",
   "edition": "Zagreb, Knjižara Dioničke tiskare, 1895., drugo popravljeno izdanje",
   "written": "1873. – 1888.",
@@ -1384,7 +1384,7 @@
    "url": "https://archive.org/details/zivoti_svetaca_i_svetica_bozjih_1892-francisko_ivekovic",
    "scan": true
   },
-  "words": 140750
+  "words": 140835
  },
  {
   "slug": "miomirisni-cvjetici",
@@ -1401,14 +1401,14 @@
    "url": "https://archive.org/details/miomirisni_cvjetici_1913-fra_narcis",
    "scan": true
   },
-  "words": 33527
+  "words": 33958
  },
  {
   "slug": "zivot-isusa-hrista-gudek-1",
   "title": "Život Gospodina našega Isusa Hrista, prvi svezak: od rođenja do obećanja euharistije",
   "author": "Dominik Gudek",
   "dates": "zaređen 1891.",
-  "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+  "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod.",
   "translator": "",
   "edition": "Sveto pismo novoga zavjeta za narod, knjiga I., sveska I. Zagreb, Društvo sv. Jeronima, 1914. (bez slika i kazala)",
   "written": "1914.",
@@ -1418,14 +1418,14 @@
    "url": "https://archive.org/details/sveto_pismo_novoga_zavjeta_knjiga_1_sveska_1-dominik_gudek",
    "scan": true
   },
-  "words": 62552
+  "words": 62591
  },
  {
   "slug": "zivoti-svetaca-3",
   "title": "Životi svetaca i svetica Božjih. Srpanj, kolovoz, rujan",
   "author": "Franjo Iveković",
   "dates": "1834. – 1914.",
-  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Treći dio, od 1. srpnja do 30. rujna. Gdje su početni redci na snimci nečitki, stoji […]. Izostavljeni su naslovni listovi i popisi",
+  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Treći dio, od 1. srpnja do 30. rujna. Izostavljeni su naslovni listovi i popisi",
   "translator": "",
   "edition": "Zagreb, Knjižara Dioničke tiskare, 1898., drugo popravljeno izdanje",
   "written": "1873. – 1888.",
@@ -1435,14 +1435,14 @@
    "url": "https://archive.org/details/zivoti_svetaca_i_svetica_bozjih_1892-francisko_ivekovic",
    "scan": true
   },
-  "words": 132340
+  "words": 135594
  },
  {
   "slug": "zivot-isusa-hrista-gudek-3",
   "title": "Život Gospodina našega Isusa Hrista, treći svezak: muka, smrt i uskrsnuće",
   "author": "Dominik Gudek",
   "dates": "zaređen 1891.",
-  "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod. Neke rečenice o prokletstvu, odbačenosti ili kazni židovskoga naroda izostavljene su; mjesta su označena s […]",
+  "about": "Svećenik zagrebačke nadbiskupije, doktor bogoslovlja, pisac biblijskih knjiga za narod.",
   "translator": "",
   "edition": "Sveto pismo novoga zavjeta za narod, knjiga I., sveska III. Zagreb, Društvo sv. Jeronima, 1916. (bez slika i kazala)",
   "written": "1916.",
@@ -1452,14 +1452,14 @@
    "url": "https://archive.org/details/sveto_pismo_novoga_zavjeta_knjiga_I_sveska_III-dominik_gudek",
    "scan": true
   },
-  "words": 55109
+  "words": 55336
  },
  {
   "slug": "zivoti-svetaca-4",
   "title": "Životi svetaca i svetica Božjih. Listopad, studeni, prosinac",
   "author": "Franjo Iveković",
   "dates": "1834. – 1914.",
-  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Četvrti dio, od 1. listopada do 31. prosinca. Gdje su početni redci na snimci nečitki, stoji […]. Izostavljeni su naslovni listovi i popisi te abecedno kazalo",
+  "about": "Hrvatski svećenik i jezikoslovac, kanonik zagrebački. Životi svetaca za svaki dan godine, svaki s poukom i molitvom. Četvrti dio, od 1. listopada do 31. prosinca. Izostavljeni su naslovni listovi i popisi te abecedno kazalo",
   "translator": "",
   "edition": "Zagreb, Hrvatsko katoličko tiskovno društvo, 1908., drugo popravljeno izdanje",
   "written": "1873. – 1888.",
@@ -1469,14 +1469,14 @@
    "url": "https://archive.org/details/zivoti_svetaca_i_svetica_bozjih_1892-francisko_ivekovic",
    "scan": true
   },
-  "words": 121174
+  "words": 121393
  },
  {
   "slug": "sveti-alojzije-zastitnik-mladezi",
   "title": "Sv. Alojzio, zaštitnik i uzornik kršćanske mladeži",
   "author": "Nepoznat pisac",
   "dates": "",
-  "about": "Knjižica za školsku mladež, sastavljena po nalogu Duhovnoga stola zagrebačkoga: život svetoga Alojzija, način štovanja i molitve. Pisac se u knjizi ne potpisuje. Izostavljeni su predgovor, pravila Družbe sv. Alojzija, popis oprosta, litanije, pjesma, spomendani i, jer su slabo čitljivi, promatranja s odlukama i vježbe za svaki dan",
+  "about": "Knjižica za školsku mladež, sastavljena po nalogu Duhovnoga stola zagrebačkoga: život svetoga Alojzija, družba njegova imena, šest tjedana pobožnosti, vježbe i molitve. Predgovor je potpisan slovima S. B.",
   "translator": "",
   "edition": "Zagreb, Brzotiskom Dragutina Albrehta (predgovor potpisan 1863.)",
   "written": "1860. – 1863.",
@@ -1486,14 +1486,14 @@
    "url": "https://archive.org/details/sv_alojzio_zastitnik_i_uzornik_krscanske_mladezi",
    "scan": true
   },
-  "words": 18160
+  "words": 27131
  },
  {
   "slug": "jeanne-d-arc",
   "title": "Jeanne d’Arc, djevica orleanska",
   "author": "Mirko Marchetti",
   "dates": "",
-  "about": "Hrvatski sveučilišni profesor u Zagrebu. Predavanje održano u Hrvatskom katoličkom kasinu 28. ožujka 1909., uoči proglašenja svete Ivane Arške blaženom. Izostavljen je završni dio o tadašnjim političkim strankama",
+  "about": "Hrvatski sveučilišni profesor u Zagrebu. Predavanje održano u Hrvatskom katoličkom kasinu 28. ožujka 1909., uoči proglašenja svete Ivane Arške blaženom.",
   "translator": "",
   "edition": "Zagreb, Tiskara Hrvatskog katoličkog tiskovnog društva, 1909.",
   "written": "1909.",
@@ -1503,14 +1503,14 @@
    "url": "https://archive.org/details/Jeanne_darc_djevica_orleanska_1909-mirko_marchetti",
    "scan": true
   },
-  "words": 7816
+  "words": 8222
  },
  {
   "slug": "sveti-vlaho",
   "title": "Sveti Vlaho, biskup i mučenik od Sevasta",
   "author": "Stijepo Skurla",
   "dates": "",
-  "about": "Kanonik u Dubrovniku. Život i mučeništvo svetoga Vlaha, zaštitnika Dubrovnika i zagovornika u bolestima grla. Uzet je samo početak knjige (prva dva poglavlja prvoga razdjela); izostavljene su bilješke i ostala poglavlja, koja govore o moćima, o štovanju sveca i o dubrovačkoj povijesti",
+  "about": "Kanonik u Dubrovniku. Život i mučeništvo svetoga Vlaha, zaštitnika Dubrovnika i zagovornika u bolestima grla, njegovo štovanje na istoku i zapadu, obrana i čašćenje sveca u Dubrovniku te opaske s ispravama.",
   "translator": "",
   "edition": "Dubrovnik, Tiskom Dragutina Pretnera, 1871.",
   "written": "1870.",
@@ -1520,7 +1520,7 @@
    "url": "https://archive.org/details/sveti_vlaho_biskup_i_mucenik_od_sevasta_1871-stijepo_skurla",
    "scan": true
   },
-  "words": 6976
+  "words": 59064
  },
  {
   "slug": "sveta-bernardica-subiru",
@@ -1537,7 +1537,7 @@
    "url": "https://archive.org/details/sveta_bernardica_subiru_1937-dobra_stampa",
    "scan": true
   },
-  "words": 26951
+  "words": 27051
  },
  {
   "slug": "kisa-ruza-svete-terezije",
@@ -1563,7 +1563,7 @@
   "dates": "",
   "about": "Životi svetaca za svaki dan, pisani ikavicom za puk, s odobrenjem splitskoga biskupskog ureda (1896.); u predgovoru se pisac potpisao samo riječju „Pisac“",
   "translator": "",
-  "edition": "Split, Nakladom Narodne Tiskare, 1898. Dostupna snimka završava s 31. srpnjem; mjeseci od kolovoza do prosinca nedostaju. Izostavljeni su predgovor, tablica pomičnih blagdana i dnevni popisi iz Rimskoga martirologija.",
+  "edition": "Split, Nakladom Narodne Tiskare, 1898. Dostupna snimka završava s 31. srpnjem; mjeseci od kolovoza do prosinca nedostaju. Nedostaje i tablica pomičnih blagdana s početka knjige.",
   "written": "",
   "shelf": "lives",
   "source": {
@@ -1571,7 +1571,7 @@
    "url": "https://archive.org/details/koledar_svih_svetaca_i_svetica_bozjih_1898",
    "scan": true
   },
-  "words": 78688
+  "words": 113692
  },
  {
   "slug": "mali-put-svete-terezije",
@@ -1588,16 +1588,16 @@
    "url": "https://archive.org/details/mali_put_sv.terezije_malog_isusa_1945",
    "scan": true
   },
-  "words": 9172
+  "words": 9544
  },
  {
   "slug": "sveti-ciril-i-metod-bartolini",
   "title": "Sveti Ćirilo i Metod",
   "author": "Dominik Bartolini",
   "dates": "1813. – 1887.",
-  "about": "Kardinal Rimske Crkve (Domenico Bartolini), prestojnik Svetoga zbora obreda. Ovdje su prva tri poglavlja njegove knjige: cijeli život svete braće, od poslanstva među Hazare do smrti i ukopa svetoga Metoda",
+  "about": "Kardinal Rimske Crkve (Domenico Bartolini), prestojnik Svetoga zbora obreda. Život svete braće, s okružnicom Lava XIII. Grande munus, poglavljem o njihovim grobovima i svetim moćima i dodatkom o slikama svetih Petra i Pavla u Vatikanu",
   "translator": "pop Ivan Danilo",
-  "edition": "Zadar, Brzotiskom „Narodnoga lista“, 1885. Izostavljeni su predgovori, okružnica Grande munus, bilješke pod crtom, četvrto poglavlje (o grobovima i svetim moćima) i dodatak; na mjestu izostavljene skrižaljke kozarskih pokrajina stoji […].",
+  "edition": "Zadar, Brzotiskom „Narodnoga lista“, 1885. Bilješke pod crtom i latinski izvornik okružnice, otisnut usporedo s prijevodom, nisu uneseni.",
   "written": "",
   "shelf": "lives",
   "source": {
@@ -1605,14 +1605,14 @@
    "url": "https://archive.org/details/sveti_cirilo_i_metod_1885-dominik_bartolini",
    "scan": true
   },
-  "words": 16576
+  "words": 38306
  },
  {
   "slug": "cvjetnjak-svetog-antuna",
   "title": "Cvjetnjak svetog Antuna Padovanskoga",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Iz molitvenika franjevaca konventualaca u Splitu uzeto je ono što se odnosi na svetog Antuna: razmatranja za trinaest utoraka, devetnice, molitve za razne potrebe, njegove pouke, kruh svetog Antuna i kratak život. Misa, molitve za ispovijed i pričest, blagoslovi, vijest o bratovštini i dodatak s općim molitvama nisu uzeti; jedno mjesto koje se na snimci ne može pročitati označeno je s […]",
+  "about": "Iz molitvenika franjevaca konventualaca u Splitu: pobožnost trinaest utoraka, misa, molitve za ispovijed i pričest, devetnice, molitve za razne potrebe, blagoslovi, pouke svetog Antuna, kruh svetog Antuna i kratak život, a na kraju bratovština svetog Antuna, posebne molitve i pobožnosti, križni put, krunice, litanije i himni. Riječi koje se na snimci ne mogu pročitati označene su s […]",
   "translator": "",
   "edition": "Šesto popunjeno izdanje. Izdali oo. franjevci konventualci u Splitu; Jugoslovanska tiskarna u Ljubljani, 1934.",
   "written": "1934.",
@@ -1622,16 +1622,16 @@
    "url": "https://archive.org/details/cvjetnjak_sv_antuna_padovanskog_1934",
    "scan": true
   },
-  "words": 18190
+  "words": 31095
  },
  {
   "slug": "sv-ciril-i-metod-tkalcic",
   "title": "Na uspomenu tisuću-godišnjice sv. Cyrilla i Methoda, slovjenskih apostolah",
   "author": "Ivan Krstitelj Tkalčić",
   "dates": "1840. – 1905.",
-  "about": "Hrvatski svećenik i povjesničar, tada kapelan u Sisku. Ovdje je prvi dio njegove knjige: cijeli život svete braće do smrti i ukopa svetoga Metoda",
+  "about": "Hrvatski svećenik i povjesničar, tada kapelan u Sisku. Prvi odsjek knjige je život svete braće do smrti i ukopa svetoga Metoda, drugi poviest slovjenskoga bogoslužja. Nedostaje dodatak: nekoliko staroslavenskih spisa tiskanih glagoljicom",
   "translator": "",
-  "edition": "Zagreb, tiskom i troškom Albrechtovim, 1863. Izostavljeni su predgovor, bilješke pod crtom i drugi odsjek knjige (Poviest slovjenskoga bogoslužja); dvije tiskarske pogreške ispravljene su po popisu pogrešaka u samoj knjizi",
+  "edition": "Zagreb, tiskom i troškom Albrechtovim, 1863. Bilješke pod crtom i dodatak otisnut glagoljicom nisu uneseni; dvije tiskarske pogreške ispravljene su po popisu pogrešaka u samoj knjizi",
   "written": "1863.",
   "shelf": "lives",
   "source": {
@@ -1639,7 +1639,7 @@
    "url": "https://archive.org/details/na_uspomenu_tisucu_godisnjice_sv_cyrilla_i_methoda_1863-tkalcic",
    "scan": true
   },
-  "words": 19064
+  "words": 46160
  },
  {
   "slug": "sveta-prica-o-solunskoj-braci",
@@ -1665,7 +1665,7 @@
   "dates": "",
   "about": "Knjižica Glasnika Srca Isusova: kratak život sv. Josipa po Svetom pismu i predaji, te sv. Josip kao uzor i pomoć",
   "translator": "",
-  "edition": "Naklada Glasnika Srca Isusova, Zagreb 1937. Izostavljene su litanije i molitve sv. Josipu na kraju knjižice.",
+  "edition": "Naklada Glasnika Srca Isusova, Zagreb 1937.",
   "written": "",
   "shelf": "lives",
   "source": {
@@ -1673,7 +1673,7 @@
    "url": "https://archive.org/details/sveti_josip1937",
    "scan": true
   },
-  "words": 7551
+  "words": 8227
  },
  {
   "slug": "sveta-rozalija",
@@ -1682,7 +1682,7 @@
   "dates": "1699. – 1777.",
   "about": "Isusovac iz Požege, pjesnik i duhovni pisac. Život svete Rozalije iz Palerma u stihovima: sveta djevica iz špilje piše rodu knjigu (pismo) o tome kako je ostavila svijet, živjela u pustinji i nadvladala napasti. Slavonska ikavica (vrime = vrijeme, divica = djevica) u starom pravopisu",
   "translator": "",
-  "edition": "Drugi puta izdao Miroslav Kraljević, Požega, 1863. Cijela pjesma; izostavljeni su predgovor i život pjesnikov. Tiskarske pogreške koje knjiga sama navodi na kraju ispravljene su, ostalo je kako je otisnuto. Stihovi su ovdje složeni u odlomke od nekoliko kitica",
+  "edition": "Drugi puta izdao Miroslav Kraljević, Požega, 1863. Dvije bilješke pod crtom u predgovoru nisu unesene. Tiskarske pogreške koje knjiga sama navodi na kraju ispravljene su, ostalo je kako je otisnuto. Stihovi su ovdje složeni u odlomke od nekoliko kitica",
   "written": "Prvo izdanje: Beč 1780. (po predgovoru ove knjige); ovdje po izdanju iz 1863.",
   "shelf": "lives",
   "source": {
@@ -1690,14 +1690,14 @@
    "url": "https://archive.org/details/sveta_rozalija_panormitanska_divica_1863-antun_kanizlic",
    "scan": true
   },
-  "words": 17475
+  "words": 20497
  },
  {
   "slug": "osvajac-istoka-sv-franjo-ksaver",
   "title": "Osvajač istoka, apostol Indije i Japana sv. Franjo Ksaver",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Kratak životopis u slikama, prilog časopisa „Katoličke misije“. Knjižica je u snimci oštećena: nečitljiva mjesta označena su s „[…]“, nekoliko nečitljivih gesala nad poglavljima je ispušteno, a kraj nedostaje",
+  "about": "Kratak životopis u slikama, prilog časopisa „Katoličke misije“. Primjerak je oštećen: gdje je papir otrgnut, stoji […], a kraj posljednjega poglavlja nedostaje",
   "translator": "",
   "edition": "Prilog „Katoličkih misija“, 1936.",
   "written": "",
@@ -1707,7 +1707,7 @@
    "url": "https://archive.org/details/osvajac_istoka_apostol_indije_i_kine_sv.franjo_ksaver-katolicke_misije_1936",
    "scan": true
   },
-  "words": 5867
+  "words": 6253
  },
  {
   "slug": "blazeni-marko-krizevcanin",
@@ -1731,7 +1731,7 @@
   "title": "Život bl. Roberta kardinala Bellarmina Družbe Isusove",
   "author": "Ante Alfirević D. I.",
   "dates": "†1945",
-  "about": "Životopis isusovca, crkvenoga naučitelja i kardinala Roberta Bellarmina: mladost, redovništvo, znanstveni rad, briga za siromahe, služba nadbiskupa u Kapui, pisma, sveta smrt i proglašenje blaženim. Iz predgovora je izostavljen popis starih hrvatskih izdanja njegova katekizma; mjesto je označeno s „[…]“",
+  "about": "Životopis isusovca, crkvenoga naučitelja i kardinala Roberta Bellarmina: mladost, redovništvo, znanstveni rad, briga za siromahe, služba nadbiskupa u Kapui, pisma, sveta smrt i proglašenje blaženim.",
   "translator": "",
   "edition": "Zagreb, tiskom Glasnika Srca Isusova, 1924.",
   "written": "1924",
@@ -1741,14 +1741,14 @@
    "url": "https://archive.org/details/bl_robert_bellarmin_druzbe_isusove_1924-ante_alfirevic",
    "scan": true
   },
-  "words": 28111
+  "words": 28307
  },
  {
   "slug": "povijest-sv-franje-asiskoga-1",
   "title": "Povijest sv. Franje Asiškoga, prvi dio",
   "author": "Lav Le Monnier",
   "dates": "1834–1908",
-  "about": "Životopis svetoga Franje Asiškoga po najstarijim vrelima (Toma Celanski, Tri druga, sv. Bonaventura): predgovor i glave I–XII, od Franjina rođenja do maročkih mučenika (1181–1221). Bilješke ispod crte s navodima vrela, posvete, pisma i predgovor hrvatskomu izdanju nisu preneseni.",
+  "about": "Životopis svetoga Franje Asiškoga po najstarijim vrelima (Toma Celanski, Tri druga, sv. Bonaventura): predgovor i glave I–XII, od Franjina rođenja do maročkih mučenika (1181–1221). Bilješke ispod crte s navodima vrela nisu prenesene.",
   "translator": "fra Arkanđeo Brković (†1939)",
   "edition": "Zagreb, Hrvatska knjižara, 1918., prvi dio.",
   "written": "1889",
@@ -1758,7 +1758,7 @@
    "url": "https://archive.org/details/PovijestSv.FranjeAsiskoga1.Dio1918LavLeMonnier",
    "scan": true
   },
-  "words": 81572
+  "words": 83374
  },
  {
   "slug": "povijest-sv-franje-asiskoga-2",
@@ -1792,7 +1792,7 @@
    "url": "https://archive.org/details/marijino_cvijece_niz_pouka_o_krjepostima_blazene_djevice_marije-antun_kotlarski",
    "scan": true
   },
-  "words": 33693
+  "words": 34125
  },
  {
   "slug": "gospa-sinjska",
@@ -1809,7 +1809,7 @@
    "url": "https://archive.org/details/gospa_sinjska_1899-ivan_markovic",
    "scan": true
   },
-  "words": 29898
+  "words": 30519
  },
  {
   "slug": "ave-maria-molitvenik",
@@ -1818,7 +1818,7 @@
   "dates": "",
   "about": "Molitvenik riječkih kapucina, izdan prigodom pedesete obljetnice proglašenja dogme o Bezgrješnom začeću (1854.–1904.) i gradnje crkve Gospe Lurdske u Rijeci",
   "translator": "",
-  "edition": "Rijeka, 1905. Bez uvodnih govora, litanija, najobičnijih molitava, ispita savjesti, kazala oprosta i pjesama",
+  "edition": "Rijeka, 1905.",
   "written": "",
   "shelf": "mary",
   "source": {
@@ -1826,7 +1826,7 @@
    "url": "https://archive.org/details/ave_maria_molitvenik_1905-oci_kapucini_rijeka",
    "scan": true
   },
-  "words": 19280
+  "words": 62780
  },
  {
   "slug": "prava-poboznost",
@@ -1835,7 +1835,7 @@
   "dates": "1673.–1716.",
   "about": "Francuski svećenik i pučki misionar, utemeljitelj redovničkih družbi",
   "translator": "J. St.",
-  "edition": "Sarajevo, Bosanska Pošta, 1894., otisnuto uz VIII. knjigu Filipovićevih propoviedi. Prevedeno po njemačkom prijevodu; prevoditelj je na naslovnici označen samo slovima „J. St.“. Ovdje su Grignonova molitva i sva čitanja svibanjske pobožnosti; prevoditeljev pripomenak, psalmi i hvalopjev sv. Bonaventure i litanije nisu preneseni. Snimka je na vrhu mnogih stranica oštećena; što se ondje ne može pročitati, označeno je s […].",
+  "edition": "Sarajevo, Bosanska Pošta, 1894., otisnuto uz VIII. knjigu Filipovićevih propoviedi. Prevedeno po njemačkom prijevodu; prevoditelj je na naslovnici označen samo slovima „J. St.“. Snimka je na vrhu mnogih stranica oštećena; ono, što je strojno čitanje ondje izgubilo, pročitano je sa slike stranica.",
   "written": "1894",
   "shelf": "mary",
   "twin": "montfort-true-devotion",
@@ -1844,7 +1844,7 @@
    "url": "https://archive.org/details/propoviedi_o_nauku_krscanskom_knjiga_1890-jeronim_filipovic",
    "scan": true
   },
-  "words": 36122
+  "words": 39316
  },
  {
   "slug": "srce-marijino",
@@ -1853,7 +1853,7 @@
   "dates": "1829. – 1907.",
   "about": "Austrijski isusovac, pučki pisac i promicatelj štovanja Srca Isusova",
   "translator": "",
-  "edition": "Hrvatski prijevod iz 1894. (Sarajevo, predgovor na Svijećnicu 1894.), bez pravila bratovštine i dodatka molitava.",
+  "edition": "Hrvatski prijevod iz 1894. (Sarajevo, predgovor na Svijećnicu 1894.). U snimci nedostaju prve dvije stranice predgovora.",
   "written": "",
   "shelf": "mary",
   "source": {
@@ -1861,14 +1861,14 @@
    "url": "https://archive.org/details/srce_marijino_ili_pobozna_razmatranja_1894-franz_hattler",
    "scan": true
   },
-  "words": 63828
+  "words": 113348
  },
  {
   "slug": "lurdska-prikazanja-i-ozdravljenja",
   "title": "Kritična povijest dogagjaja Lurdskih. Prikazanja i ozdravljenja",
   "author": "Georges Bertrin",
   "dates": "1851. – 1924.",
-  "about": "Francuski svećenik, profesor Katoličkoga sveučilišta u Parizu. Povijest prikazanja Majke Božje u Lurdu i ispitivanje čudesnih ozdravljenja. Izostavljeni su pismo pape Pija X., pismo tarbeskoga biskupa, riječ prevoditelja, bilješke pod tekstom i treći dio (Dodatak: statistika, svjedodžbe)",
+  "about": "Francuski svećenik, profesor Katoličkoga sveučilišta u Parizu. Povijest prikazanja Majke Božje u Lurdu i ispitivanje čudesnih ozdravljenja. Treći dio (Dodatak) donosi statistiku i svjedodžbe. Bilješke pod tekstom nisu unesene",
   "translator": "kapucini na Rijeci",
   "edition": "Rijeka, Naklada O. O. Kapucina, 1908.",
   "written": "1905.",
@@ -1878,14 +1878,14 @@
    "url": "https://archive.org/details/kriticna_povijest_dogagjaja_lurdskih_prikazanja_i_ozdravljenja_1908-juraj_bertrin",
    "scan": true
   },
-  "words": 84170
+  "words": 101805
  },
  {
   "slug": "najnovija-cudesa-u-lurdu",
   "title": "Najnovija čudesa u Lurdu",
   "author": "Bl. Ivan Merz",
   "dates": "1896. – 1928.",
-  "about": "Hrvatski katolički laik i odgojitelj mladeži. Zapisi s hodočašća u Lurd u kolovozu 1924.: bolesnici, molitve i ozdravljenja, kako ih je sam vidio i čuo. Izostavljene su bilješke pod tekstom i jedna rečenica o starokatoličkom biskupu (označeno s […])",
+  "about": "Hrvatski katolički laik i odgojitelj mladeži. Zapisi s hodočašća u Lurd u kolovozu 1924.: bolesnici, molitve i ozdravljenja, kako ih je sam vidio i čuo. Izostavljene su bilješke pod tekstom.",
   "translator": "",
   "edition": "Zagreb, 1924.",
   "written": "1924.",
@@ -1895,14 +1895,14 @@
    "url": "https://archive.org/details/najnovija_cudesa_u_lurdu_1924-ivan_merz",
    "scan": true
   },
-  "words": 10999
+  "words": 11057
  },
  {
   "slug": "majka-bozja-lurdska",
   "title": "Majka Božja Lurdska. Poviest proštenjišta lurdskoga",
   "author": "Ignacij Horvat",
   "dates": "",
-  "about": "Svećenik nadbiskupije zagrebačke. Pučka povijest lurdskih ukazanja i života svete Bernardice, sastavljena po njemačkoj knjizi A. Schotta. Izostavljeni su predgovori, litanije, devetnica, molitve i pjesme na kraju knjige",
+  "about": "Svećenik nadbiskupije zagrebačke. Pučka povijest lurdskih ukazanja i života svete Bernardice, sastavljena po njemačkoj knjizi A. Schotta, s molitvama, devetnicom i pjesmama na čast Majci Božjoj",
   "translator": "",
   "edition": "Zagreb, Lav. Hartman (Kugli i Deutsch), treće izdanje (predgovor 1892.)",
   "written": "1889.",
@@ -1912,7 +1912,7 @@
    "url": "https://archive.org/details/majka_bozja_lurdska_poviest_prostenjista_lurdskoga-ignacij_horat",
    "scan": true
   },
-  "words": 11920
+  "words": 18952
  },
  {
   "slug": "marijina-kongregacija",
@@ -1921,7 +1921,7 @@
   "dates": "19. stoljeće",
   "about": "Imena dvojice svećenika nisu navedena u knjizi",
   "translator": "",
-  "edition": "Drugo, iz „Vrhbosne“ preštampano i umnoženo izdanje, Sarajevo, naklada Preč. kaptola vrhbosanskoga, 1898. Izostavljeni su oprosti, obredi, pravila, povijesni popisi, litanije, latinski dijelovi i pjesme.",
+  "edition": "Drugo, iz „Vrhbosne“ preštampano i umnoženo izdanje, Sarajevo, naklada Preč. kaptola vrhbosanskoga, 1898.",
   "written": "1898.",
   "shelf": "mary",
   "source": {
@@ -1929,7 +1929,7 @@
    "url": "https://archive.org/details/marijina_kongregacija_poucna_i_molitvena_knjizica_1898",
    "scan": true
   },
-  "words": 26985
+  "words": 60113
  },
  {
   "slug": "zivot-blazene-djevice-marije-1",
@@ -1946,7 +1946,7 @@
    "url": "https://archive.org/details/zivot_blazene_djevice_marije_presvete_matere_bozje_1898-josip_pazman",
    "scan": true
   },
-  "words": 52856
+  "words": 52890
  },
  {
   "slug": "zivot-blazene-djevice-marije-2",
@@ -1972,7 +1972,7 @@
   "dates": "",
   "about": "Kanonik u Dubrovniku. Razmišljanja, molitve i primjeri za svaki dan mjeseca svibnja „preveo je iz nekog talijanskog Svibnjaka“ (kako sam piše u predgovoru; talijanski pisac nije naveden)",
   "translator": "",
-  "edition": "Dubrovnik, naklada tiskare Dragutina Pretnera, 1876. Prenesena su razmišljanja za cijeli mjesec i posvećenje; izostavljeni su predgovor, opomene, misne i druge molitve te pjesmice na kraju knjige.",
+  "edition": "Dubrovnik, naklada tiskare Dragutina Pretnera, 1876.",
   "written": "1876",
   "shelf": "mary",
   "source": {
@@ -1980,7 +1980,7 @@
    "url": "https://archive.org/details/svibanj_posvecen_bl_djevici_mariji_1876-stjepan_skurla",
    "scan": true
   },
-  "words": 30996
+  "words": 51099
  },
  {
   "slug": "razmatranja-stiglic",
@@ -1989,7 +1989,7 @@
   "dates": "",
   "about": "Zagrebački sveučilišni profesor; razmatranja za svibanj, održana u Senju 1870. i 1871.: o spasenju, grijehu, posljednjim stvarima i životu Isusovu, s primjerima",
   "translator": "",
-  "edition": "Drugo ispravljeno izdanje, Zagreb 1897. Izostavljeni su pripomenak, odobrenja i dodatak s redom duhovnih vježba.",
+  "edition": "Drugo ispravljeno izdanje, Zagreb 1897.",
   "written": "1870.–1871.",
   "shelf": "mary",
   "source": {
@@ -1997,7 +1997,7 @@
    "url": "https://archive.org/details/Duhovna_razmatranja1907-martin_stiglic",
    "scan": true
   },
-  "words": 136855
+  "words": 137780
  },
  {
   "slug": "vazni-uzroci",
@@ -2014,7 +2014,7 @@
    "url": "https://archive.org/details/vazni_uzroci_s_kojih_gospodina_isukrsta_ljubiti_moramo_1864-antun_kanizlic",
    "scan": true
   },
-  "words": 40122
+  "words": 46997
  },
  {
   "slug": "otce-budi-volja-tvoja",
@@ -2031,7 +2031,7 @@
    "url": "https://archive.org/details/otce_budi_volja_tvoja_molitvena_knjiga_1869-juraj_dobrila",
    "scan": true
   },
-  "words": 40293
+  "words": 58409
  },
  {
   "slug": "kako-ces-uzgajati-djecu",
@@ -2048,7 +2048,7 @@
    "url": "https://archive.org/details/kako_ces_uzgajati_djecu_1911-marko_m_majevic",
    "scan": true
   },
-  "words": 25531
+  "words": 25772
  },
  {
   "slug": "propovijedi-za-razne-prigode",
@@ -2065,14 +2065,14 @@
    "url": "https://archive.org/details/propovijedi_za_razne_prigode_1897-martin_stiglic",
    "scan": true
   },
-  "words": 73165
+  "words": 74568
  },
  {
   "slug": "pucki-katekizam-2",
   "title": "Katolički pučki katekizam, dio II. Nauka o ćudoregju",
   "author": "Franjo Spirago",
   "dates": "1862. – 1942.",
-  "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena oznakom […]. Izostavljeni su i jedan odlomak o alkoholu te cijela poglavlja o vjerskoj snošljivosti, narodnosti, položaju žene i socijalizmu",
+  "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije u ovoj knjižnici",
   "translator": "Stjepan Butura",
   "edition": "Zagreb, Tisak Hrvatskog katoličkog tiskovnog društva, 1912.",
   "written": "",
@@ -2082,14 +2082,14 @@
    "url": "https://archive.org/details/katolicki_pucki_katekizam_1-3-1911-franjo_spirago",
    "scan": true
   },
-  "words": 119585
+  "words": 149672
  },
  {
   "slug": "pucki-katekizam-3",
   "title": "Katolički pučki katekizam, dio III. Sredstva milosti",
   "author": "Franjo Spirago",
   "dates": "1862. – 1942.",
-  "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije uvršten jer mu je snimka loša. Neke rečenice neprijateljske prema drugim narodima i vjerama izostavljene su; mjesta su označena s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena oznakom […]. Izostavljeno je i poglavlje o vjerskim društvima",
+  "about": "Svećenik, profesor i vjeroučitelj u Pragu. Prvi dio djela (Nauka o vjeri) nije u ovoj knjižnici",
   "translator": "Stjepan Butura",
   "edition": "Zagreb, Tisak Hrvatskog katoličkog tiskovnog društva, 1913.",
   "written": "",
@@ -2099,7 +2099,7 @@
    "url": "https://archive.org/details/katolicki_pucki_katekizam_1-3-1911-franjo_spirago",
    "scan": true
   },
-  "words": 93685
+  "words": 107557
  },
  {
   "slug": "neven-cvijece",
@@ -2116,14 +2116,14 @@
    "url": "https://archive.org/details/neven_cvijece_pouke_i_savjeti_krscanskim_djevojkama_1904-krscanska_skola",
    "scan": true
   },
-  "words": 17122
+  "words": 17697
  },
  {
   "slug": "kateheticke-propovijedi-1",
   "title": "Katehetičke propovijedi. O vjeri. Prva knjiga",
   "author": "Ivan Ev. Zollner",
   "dates": "",
-  "about": "Njemački katolički propovjednik. Neke rečenice i odlomci neprijateljski prema drugim narodima i vjerama izostavljeni su; mjesta izostavljenih rečenica označena su s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena oznakom […]. Izostavljene su i cijele propovijedi IV. – IX.",
+  "about": "Njemački katolički propovjednik",
   "translator": "Stjepan Butura",
   "edition": "Zagreb, Tisak C. Albrechta (Maravić i Dečak), 1905.",
   "written": "",
@@ -2133,14 +2133,14 @@
    "url": "https://archive.org/details/kateheticke_propovijedi_1_godiste_o_vjeri_prva_knjiga_1905-stjepan_butura",
    "scan": true
   },
-  "words": 109139
+  "words": 139233
  },
  {
   "slug": "kateheticke-propovijedi-3",
   "title": "Katehetičke propovijedi. O vjeri. Treća knjiga: Od četvrtoga do desetoga članka",
   "author": "Ivan Ev. Zollner",
   "dates": "",
-  "about": "Njemački katolički propovjednik. Neke rečenice i odlomci neprijateljski prema drugim narodima i vjerama izostavljeni su; mjesta izostavljenih rečenica označena su s […]. Izostavljene su i cijele propovijedi XVIII., XIX., XX., XXII., XXIV. i XXV. (prepirka s drugim kršćanskim crkvama)",
+  "about": "Njemački katolički propovjednik",
   "translator": "Stjepan Butura",
   "edition": "Zagreb, Tisak C. Albrechta (Maravić i Dečak), 1905.",
   "written": "",
@@ -2150,7 +2150,7 @@
    "url": "https://archive.org/details/kateheticke_propovijedi_2_godiste_o_vjeri_treca_knjiga_1905-stjepan_butura",
    "scan": true
   },
-  "words": 127689
+  "words": 172931
  },
  {
   "slug": "lijek-dusevnim-bolima",
@@ -2167,7 +2167,7 @@
    "url": "https://archive.org/details/lijek_dusevnim_bolima_1929-u_talija",
    "scan": true
   },
-  "words": 12673
+  "words": 13754
  },
  {
   "slug": "propovijedi-za-sve-nedjelje",
@@ -2184,14 +2184,14 @@
    "url": "https://archive.org/details/propovijedi_za_sve_nedjelje_u_crkvenoj_godini_1914-ivo_kraljevic",
    "scan": true
   },
-  "words": 69993
+  "words": 74850
  },
  {
   "slug": "kateheticke-propovijedi-8",
   "title": "Katehetičke propovijedi. O kršćanskoj savršenosti. Osma knjiga: Od pokore do molitve",
   "author": "Ivan Ev. Zollner",
   "dates": "",
-  "about": "Njemački katolički propovjednik. Neke rečenice i odlomci neprijateljski prema drugim narodima i vjerama izostavljeni su; mjesta izostavljenih rečenica označena su s […]. Gdje je tisak u snimci nečitljiv, rečenica je također zamijenjena oznakom […]. Izostavljena je i cijela propovijed XLV. (o posebnim dužnostima ženidbenih drugova)",
+  "about": "Njemački katolički propovjednik",
   "translator": "Stjepan Butura",
   "edition": "Zagreb, 1907.",
   "written": "",
@@ -2201,7 +2201,7 @@
    "url": "https://archive.org/details/kateheticke_propovijedi_5_godiste_o_krscanskoj_savrsenosti_osma_knjiga_1907-stjepan_butura",
    "scan": true
   },
-  "words": 138643
+  "words": 163445
  },
  {
   "slug": "na-pragu-vjecnosti",
@@ -2218,14 +2218,14 @@
    "url": "https://archive.org/details/na_pragu_vjecnosti_1927-ivan_dujmusic",
    "scan": true
   },
-  "words": 48114
+  "words": 51084
  },
  {
   "slug": "pouka-o-molitvi",
   "title": "Pouka o molitvi",
   "author": "Vinko Pulišić",
   "dates": "1853. – 1936.",
-  "about": "Nadbiskup zadarski. Nekoliko rečenica i odlomaka o drugim narodima i o ratnim pobjedama izostavljeno je; mjesta izostavljenih rečenica označena su s […]. Izostavljene su i bilješke ispod teksta",
+  "about": "Nadbiskup zadarski. Bilješke ispod teksta nisu prenesene.",
   "translator": "",
   "edition": "Zadar, Tisak S. Artale, 1919.",
   "written": "",
@@ -2235,7 +2235,7 @@
    "url": "https://archive.org/details/PoukaOMolitviPastirskiListZaKorizmu1919VinkoPulisic",
    "scan": true
   },
-  "words": 8753
+  "words": 9916
  },
  {
   "slug": "krscanski-uzgoj-poroda",
@@ -2252,7 +2252,7 @@
    "url": "https://archive.org/details/KrscanskiUzgojPorodaPastirskiList1917VinkoPulisic",
    "scan": true
   },
-  "words": 8580
+  "words": 8633
  },
  {
   "slug": "razmatranja-za-svaki-dan",
@@ -2269,7 +2269,7 @@
    "url": "https://archive.org/details/razmatranja_za_svaki_dan_crkvene_godine_2.dio-antun_boissieu",
    "scan": true
   },
-  "words": 144997
+  "words": 144995
  },
  {
   "slug": "duhovna-razmatranja",
@@ -2303,7 +2303,7 @@
    "url": "https://archive.org/details/hrvatske_pucke_propoviedi_dio_i_1862-josip_juraj_strosmajer",
    "scan": true
   },
-  "words": 122741
+  "words": 122850
  },
  {
   "slug": "propoviedi-o-nauku-krscanskom-4",
@@ -2346,7 +2346,7 @@
   "dates": "1648. – 1719.",
   "about": "Njemački premonstratenac, župnik i pisac nabožnih knjiga",
   "translator": "Zbor duhovne mladeži zagrebačke",
-  "edition": "Treće izdanje, Zagreb, Dionička tiskara, 1899. (prvo izdanje 1857.; bez predgovora i lauretanskih litanija s molitvama iza njih)",
+  "edition": "Treće izdanje, Zagreb, Dionička tiskara, 1899. (prvo izdanje 1857.)",
   "written": "1690.",
   "shelf": "sermons",
   "source": {
@@ -2354,7 +2354,7 @@
    "url": "https://archive.org/details/zivot_katolicke_crkve_za_mladez_i_odrasle_1899-leonard_goffine",
    "scan": true
   },
-  "words": 100159
+  "words": 101335
  },
  {
   "slug": "propoviedi-o-nauku-krscanskom-5",
@@ -2388,7 +2388,7 @@
    "url": "https://archive.org/details/hrvatske_pucke_propoviedi_dio_i_1862-josip_juraj_strosmajer",
    "scan": true
   },
-  "words": 81554
+  "words": 85201
  },
  {
   "slug": "propoviedi-o-nauku-krscanskom-6",
@@ -2405,7 +2405,7 @@
    "url": "https://archive.org/details/propoviedi_o_nauku_krscanskom_knjiga_1890-jeronim_filipovic",
    "scan": true
   },
-  "words": 165238
+  "words": 165533
  },
  {
   "slug": "homilije-za-sve-nedjelje",
@@ -2422,7 +2422,7 @@
    "url": "https://archive.org/details/homilije_za_sve_nedjelje_1891-martin_stiglic",
    "scan": true
   },
-  "words": 123837
+  "words": 124059
  },
  {
   "slug": "propoviedi-o-nauku-krscanskom-8",
@@ -2439,7 +2439,7 @@
    "url": "https://archive.org/details/propoviedi_o_nauku_krscanskom_knjiga_1890-jeronim_filipovic",
    "scan": true
   },
-  "words": 132832
+  "words": 133061
  },
  {
   "slug": "razlicita-predavanja",
@@ -2448,7 +2448,7 @@
   "dates": "† 24. listopada 1915.",
   "about": "Svećenik u bolnici sestara milosrdnica u Zagrebu; predavanja je sastavio po dr. Klemensu Wagereru",
   "translator": "",
-  "edition": "Zagreb, Nadbiskupska tiskara, 1916. (izbor: četrnaest od dvadeset i devet predavanja, bez kratkih sadržaja na početku)",
+  "edition": "Zagreb, Nadbiskupska tiskara, 1916.",
   "written": "1915.",
   "shelf": "sermons",
   "source": {
@@ -2456,7 +2456,7 @@
    "url": "https://archive.org/details/razlicita_predavanja_za_omladinska_i_ina_drustva_1916-stjepan_butura",
    "scan": true
   },
-  "words": 22853
+  "words": 57883
  },
  {
   "slug": "pastirski-list-za-korizmu-1915",
@@ -2473,7 +2473,7 @@
    "url": "https://archive.org/details/PastirskiListZaKorizmu1915VinkoPulisic",
    "scan": true
   },
-  "words": 11598
+  "words": 11663
  },
  {
   "slug": "korizmene-propovijedi-kalic-1",
@@ -2582,7 +2582,7 @@
   "title": "Besjede duhovne",
   "author": "Bernard Zuzorić (Cuceri)",
   "dates": "1683–1762",
-  "about": "Dubrovački isusovac i pučki misionar. Ove je besjede govorio skupštini Dobre smrti u dubrovačkoj crkvi sv. Ignacija, pa mnoge govore o smrti i sudu. Bilješke izdavača s tumačenjem riječi nisu prenesene. Na tri mjesta oštre riječi o Židovima izostavljene su i označene s […].",
+  "about": "Dubrovački isusovac i pučki misionar. Ove je besjede govorio skupštini Dobre smrti u dubrovačkoj crkvi sv. Ignacija, pa mnoge govore o smrti i sudu. Bilješke izdavača s tumačenjem riječi nisu prenesene.",
   "translator": "",
   "edition": "Diel I., Zagreb, Tiskom Lavoslava Hartmána i družbe, 1872.",
   "written": "",
@@ -2592,7 +2592,7 @@
    "url": "https://archive.org/details/besjede_duhovne_diel_1_1872-bernard_cucer",
    "scan": true
   },
-  "words": 78530
+  "words": 83740
  },
  {
   "slug": "propovjedi-jirsik-3",
@@ -2601,7 +2601,7 @@
   "dates": "1798. – 1883.",
   "about": "Češki biskup u Češkim Budějovicama, prije kanonik kod sv. Vida u Pragu",
   "translator": "Franjo Šic",
-  "edition": "Zagreb, Dragutin Albrecht, 1865.; bez dodatka, propoviedi prevoditeljeve na župničku namjestbu.",
+  "edition": "Zagreb, Dragutin Albrecht, 1865.",
   "written": "",
   "shelf": "sermons",
   "source": {
@@ -2609,7 +2609,7 @@
    "url": "https://archive.org/details/propovjedi_svezak_i_ii_iii_za_sve_nedjelje_i_blagdane_1863-ivan_valerijan_jirsik",
    "scan": true
   },
-  "words": 77161
+  "words": 79349
  },
  {
   "slug": "kratko-razlaganje-katekizma-1",
@@ -2618,7 +2618,7 @@
   "dates": "1800. – 1871.",
   "about": "Isusovac, propovjednik i pisac katekizama",
   "translator": "Jedan svećenik nadbiskupije zagrebačke",
-  "edition": "Zagreb, Dragutin Albrecht, 1870.; bez predgovora za katehete i bez kazala. Priče koje u knjizi stoje kao bilješke na dnu stranice stavljene su iza odlomka uz koji idu; kratke bilješke i bilješke kojih kraj u snimci nije čitljiv izostavljene su.",
+  "edition": "Zagreb, Dragutin Albrecht, 1870.; bez kazala. Priče koje u knjizi stoje kao bilješke na dnu stranice stavljene su iza odlomka uz koji idu; kratke bilješke o izvorima izostavljene su.",
   "written": "",
   "shelf": "sermons",
   "source": {
@@ -2626,7 +2626,7 @@
    "url": "https://archive.org/details/kratko_razlaganje_katekizma_1-2_1870-josip_deharbe",
    "scan": true
   },
-  "words": 144151
+  "words": 153248
  },
  {
   "slug": "kratko-razlaganje-katekizma-2",
@@ -2660,7 +2660,7 @@
    "url": "https://archive.org/details/o_lijepom_vladanju_1914-j.bern-krier",
    "scan": true
   },
-  "words": 42600
+  "words": 42617
  },
  {
   "slug": "citanja-i-evandjelja-simoncic",
@@ -2684,7 +2684,7 @@
   "title": "O pristojnom ponašanju i o čistoći",
   "author": "Josip Kotarski",
   "dates": "",
-  "about": "Župnik u Loboru. Nekoliko riječi o drugom narodu izostavljeno je; mjesto je označeno s […].",
+  "about": "Župnik u Loboru",
   "translator": "",
   "edition": "Zagreb, Društvo sv. Jeronima, 1890.",
   "written": "1890.",
@@ -2694,7 +2694,7 @@
    "url": "https://archive.org/details/o_pristojnom_ponasanju_i_o_cistoci_1890-josip_kotarski",
    "scan": true
   },
-  "words": 16381
+  "words": 16385
  },
  {
   "slug": "propovednik-svelc-3",
@@ -2703,7 +2703,7 @@
   "dates": "",
   "about": "Svećenik Zagrebačke nadbiskupije. Dvadeset i sedam starih pučkih propovijedi u izvornom pravopisu (ě = ije ili je, èr = r): kratak život sveca ili smisao blagdana i pouka za život, od svetoga Andrije u studenom do svetoga Marka u travnju",
   "translator": "",
-  "edition": "Zagreb, tiskom Narodne tiskarnice dra. Ljudevita Gaja, 1855. Tiskarske pogreške stare knjige ostavljene su kako jesu; dvije uvredljive rečenice o Izraelcima izostavljene su i označene s […]",
+  "edition": "Zagreb, tiskom Narodne tiskarnice dra. Ljudevita Gaja, 1855. Tiskarske pogreške stare knjige ostavljene su kako jesu",
   "written": "1855.",
   "shelf": "sermons",
   "source": {
@@ -2711,14 +2711,14 @@
    "url": "https://archive.org/details/propovednik_knjiga_iii_1855-vilhelm_svelc",
    "scan": true
   },
-  "words": 58990
+  "words": 59012
  },
  {
   "slug": "vojska-srca-isusova-proti-psovki",
   "title": "Vojska Srca Isusova proti psovki, kletvi i proklinjanju",
   "author": "Glavni odbor Vojske Srca Isusova",
   "dates": "",
-  "about": "Pisac nije poimence naveden. Izostavljena su pravila i uredba družbe, popisi i pjesme s notama.",
+  "about": "Pisac nije poimence naveden. Note uz dvije pjesme na kraju knjige nisu prenesene.",
   "translator": "",
   "edition": "Zagreb, Antun Scholz, 1904.",
   "written": "1903.",
@@ -2728,7 +2728,7 @@
    "url": "https://archive.org/details/vojska_srca_isusova_proti_psovki_kletvi_i_proklinjanju_1904",
    "scan": true
   },
-  "words": 5931
+  "words": 11461
  },
  {
   "slug": "propovednik-svelc-4",
@@ -2737,7 +2737,7 @@
   "dates": "",
   "about": "Svećenik Zagrebačke nadbiskupije. Trideset i četiri starih pučkih propovijedi u izvornom pravopisu (ě = ije ili je, èr = r): kratak život sveca ili smisao blagdana i pouka za život, od svetih Filipa i Jakova u svibnju do svetoga Martina u studenom",
   "translator": "",
-  "edition": "Zagreb, troškom Lavoslava Hartmána, 1863. Tiskarske pogreške stare knjige ostavljene su kako jesu; nekoliko uvredljivih rečenica o Židovima izostavljeno je i označeno s […]",
+  "edition": "Zagreb, troškom Lavoslava Hartmána, 1863. Tiskarske pogreške stare knjige ostavljene su kako jesu",
   "written": "1863.",
   "shelf": "sermons",
   "source": {
@@ -2745,14 +2745,14 @@
    "url": "https://archive.org/details/propovednik_knjiga_iv_1863-vilhelm_svelc",
    "scan": true
   },
-  "words": 64607
+  "words": 64696
  },
  {
   "slug": "zelis-li-svoju-srecu-zvanje",
   "title": "Želiš li svoju sreću? Zvanje",
   "author": "William Doyle",
   "dates": "1873.–1917.",
-  "about": "Irski isusovac, vojni kapelan, poginuo 1917. Izostavljen je popis redova i naslova na kraju knjižice.",
+  "about": "Irski isusovac, vojni kapelan, poginuo 1917.",
   "translator": "prevoditelj nije naveden",
   "edition": "Zagreb, Glasnik Srca Isusova, 1925.",
   "written": "",
@@ -2762,7 +2762,7 @@
    "url": "https://archive.org/details/zelis_li_svoju_srecu_zvanje_1925-william_doyle",
    "scan": true
   },
-  "words": 9858
+  "words": 10524
  },
  {
   "slug": "razgovor-o-bogu",
@@ -2786,7 +2786,7 @@
   "title": "Razgovor o duši",
   "author": "Ferdo Rožić",
   "dates": "1877.–1949.",
-  "about": "Tajnik Društva sv. Jeronima; razgovor o ljudskoj duši, iz zbornika „Poučni razgovori“. Nekoliko rečenica o drugim narodima izostavljeno je; mjesta su označena s […].",
+  "about": "Tajnik Društva sv. Jeronima; razgovor o ljudskoj duši, iz zbornika „Poučni razgovori“.",
   "translator": "",
   "edition": "Zagreb, Društvo sv. Jeronima, „Poučni razgovori“ V, 1910.",
   "written": "",
@@ -2796,7 +2796,7 @@
    "url": "https://archive.org/details/PoucniRazgovoriV1910DrustvoSv.Jeronima",
    "scan": true
   },
-  "words": 11673
+  "words": 12015
  },
  {
   "slug": "propoviedi-skender-1",

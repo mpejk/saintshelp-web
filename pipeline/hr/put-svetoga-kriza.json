@@ -12,8 +12,8 @@
  "file": 0,
  "evidence": "Naslovna strana: „Put svetoga križa Od Pilatova dvora do vrha Kalvarije. Taljanski ga sastavio Bl. Leonardo iz Porta Mauricija Reda sv. Franja serafinskoga misnik i vjeroviestnik. A Hrvatski ga protumačio i 1765. g. izdao njeki redovnik serafinske države sv. Križa Hrvatsko-Kranjske. Četvrto izpravljeno izdanje. … U Gorici, Tiskao Seitz 1867.“ Pisac je iste godine 1867. proglašen svetim. Predgovor izdavača o oprostima izostavljen je.",
  "rights": "Pisac † 1751.; prijevod iz 1765., izdanje iz 1867.",
- "start": "^§1 Početak",
- "stop": "^Sve na veću slav",
+ "start": "^Isus noseć svoj",
+ "stop": "^£never",
  "heads": [
   [
    1,
@@ -27,6 +27,14 @@
  "titled": false,
  "poems": 40,
  "text": [
+  [
+   "^Itut noteć tvoj križ uputi te k onomu mjestu,$[\\s\\S]*?^Digitized by \\^ooQle$",
+   "Isus noseć svoj križ uputi se k onomu mjestu, koje se zove Kalvarija, a židovski Golgota, gdje ga propeše. Iv. XIX. 17—18.\n\nO vi svi, koji prohodite putem, razgledajte, i razmišljajte, je li boli, kako je moja bol. Tuž. Jer. I. 12.\n\nKako ovako §1 Pobožni štioče\n\nMedju ostalimi u Crkvi Katoličkoj pobožnostmi, koje razmišljanje muke i smrti našega Spasitelja Isusa za predmet imaju, osobitim se načinom odlikuje pobožnost svetoga križnoga puta. Pričetak ove pobožnosti proteže se ća na vrieme uzašašća u nebo Spasitelja našega Isukrsta, u kojem prvi Krstjani stanujući u Jerusolimu, počeše častiti i štovati ona sveta mjesta, koja je naš nebeski Odkupitelj svojom pregorkom mukom i smrtju posvetio, i svojom neprocienjenom krvlju natopio. Za tim, kako svjedoči sv. Jeronim, pobožni Krstjani jatomice u Jerusolim putovahu, da sveta mjesta časte i štuju. Njegovo vrieme iz najdaljnjih krstjanstva stran pobožni putnici prihadjahu, da ovu pobožnost ovrše. I rimski Otci Pape mnogobrojna i velika podieljivahu proštenja svim onim pobožnim krstjanom, koji bi u Jerusolim prihadjali, da sveta mjesta časte i slave.\n\nKašnje nastojanjem redovnikah sv. Franja serafinskoga, koji su već 1342. godine u Jerusolimu stalan stan zauzeli, i onih svetih mjest duhovnu prigledbu i upravljanje poprimili, bude ova pobožnost svetoga križnoga puta posvema uredjena, utemeljena, i u Europu prenešena. Napokon ova sveta pobožnost bude po blaženom Otcu Leonardu a Portu Mauritio reda Otacah Franjevacah, koj radi svojih velikih kriepostih, i svetoga života, i radi svojih mnogih čudes, glas svetosti zadobi, i u Rimu 1751 godine preminu, neumornim trudom i nastojanjem posvuda razprostranjena i razširena. On je sastavio knjižicu ove pobožnosti sa četrnajst mjest, iliti postajališć, kako se sada činiti običaje, i tako se od onoga vremena ova pobožnost po svem katoličkom svietu od bogoljubnih svake vrsti Krstjanov bez prestanka ovršiva.\n\nIz ovoga uzroka mnogi rimski Pape jurve od 1561. godine samo redu sv. Franja serafinskoga križni put sa četrnajst mjest i slik, u Crkvah sa proštenjem podignuti, i ponamjestiti dopustiše; tako: da tkogodis medju pravovjernih Krstjanov, razmišljajuć muku i smrt Spasitelja svoga Isukrsta, pobožno čini križni put u Crkvah i kapelah podignut po redovniku sv. Franja serafinskoga, dobiva sva ona mnogobrojna proštenja, koja rimski Pape podieliše onim pobožnim putnikom, koji u Jerusolimu pohadjaju sveta mjesta, krvlju našega Odkupitelja napojena. Ovakova proštenja mnoga su podpuna; i zato svatko, tko čini križni put, jedno od takovih proštenj može zadobiti za sebe; a druga za duše u purgatoriju, osobito za svoje pokojne, za koje veću dužnost imade, kao: za otca, majku, bratju, sestre, rodjake, prijatelje, dobročinitelje, i za ostale polag volje.\n\nOvu povlast redu sv. Franja serafinskoga podieljenu, kašnije rimski Pape, kao: INNOCENCO XI. u svom apoštolskom Breveu, od 5 Septembra 1686; INNOCENCO XII. u svom Breveu, koj počimlje: Ad ea per quae itd. od. 24. Decembra 1692; i u svom drugom Breveu, koj počimlje: Sua nobis itd. od 26 Decembra 1695; BENEDIKTO XIII. u svojoj Bulli, koja počimlje; Inter plurima, et maxima itd. od 3. Marta 1726, navlastito pako KLEMENT XII. u svom Breveu, koj počimlje: Exponi nobis itd. od 16 Januara 1731; i BENEDICTO XIV. u svom Breveu, koj počimlje: Cum tanta itd. od 30 Augusta 1741; opet na novo potvrdiše. Križni put nije drugo, nego onoj put, što ga je naš predragi Spasitelj Isus teškim drvenim križem obterećen, oštrom trnovom krunom okrunjen, vas izbičan, izranjen, krvlju oblit, popljuvan, i porugan, od dvora Pilatova na vrh Kalvarije učinio, da na njem veliku onu i neprocienjenu žrtvu istinite prama nam ljubavi Bogu Otcu prikaže. I zato se put ovaj obćim načinom imenuje takojer: put Kalvarije, put tuge i žalosti, put muke i trpljenja. I budući, da se je predragi Spasitelj na ovom putu dvanajst krat zastavio, a poslije smrti u naručje svoje prežalostne i razcviljene majke Marije postavljen, i za tim u grob položen bio; zato je ovaj križni put na četrnajst mjest, ili postajališć razdieljen. Nadalje; jer je takojer za pješki kamo hoditi potrebito, da se čovjek giblje, i koraca; isto tako na ovom križnom putu mora se hoditi, ili barem, koliko to prostor dopušća, iz mjesta na mjesto gibati, i da svaki srcem i mišlju sliedi molitve, koje redovnik izgovara. Jedino bolestni i nemoćni su izuzeti, da promišljavajuć nebeska otajstva muke i smrti Odkupitelja mogu na mjestu ostati.\n\nObći pako nauk katoličke Crkve je, da se svaki, koj kakovo proštenje zadobiti želi, mora nahoditi u stanju božje milosti. Proštenja bo nikada dug smrtnoga grieha neizbrišuju, nego samo opraštaju vremenitu kazan, koju bi čovjek za svoje griehe, premda po pravednoj izpovjedi oproštene, na ovom ili na drugom svietu u mjestu purgatorija podnesti morao; zato je potrebito, da se vsaki onaj, koji se u smrtnom griehu nalazi, i proštenje križnoga puta zadobiti želi, po pravednoj izpovjedi, i skrušenom pokajanju postavi u stanje božje milosti.\n\nKrižni put je neizgovorne ciene i koristi svim pravovjernim krstjanom, pravednim i griešnim. On je koristan pravednim; pravedne bo i svete duše nahode u ovoj pobožnosti razmišljanjem muke i smrti Isukrstove, duševnu hranu, i duševni liek, za sve rane duše svoje, utjehu u nevoljah svojih, i duševno oružje, da mogu nadvladati svekolike napasti tjela, svieta, i duha paklenoga. Ova pobožnost ugašuje u svačijih prsih oganj nečiste ljubavi, i napunjuje srca strahom božjim; zato sv. Auguštin veli: razmišljanje muke i smrti Isusove poteže k sebi naša srca, probudjuje nas na pobožnost, i nju uzdržaje. Razmišljanje muke i smrti Isukrstove postavlja uzdu griešnim pohotnostim, pokoruje tjelo, prezire sviet, podieljuje svjetlost umu, mir srcu, i duševnosti; i giblje nas, da sve više napred stupamo na putu milosti i ljubavi božanstvene.\n\nKrižni put je takojer koristan i griešnikom; griešnici bo u ovoj pobožnosti nahode čisto i liepo ogledalo, u kojem mogu opaziti rugotu zloć, i opačin svojih, i svoju preveliku nezahvalnost prama Bogu stvoritelju svomu; kao takodjer, da uvide cienu duše svoje, mukom i smrtju Boga i čovjeka odkupljene. Radi česa govori, sv. Bernardo: tko bi bio tako tvrdoglav, da se promišljajuć muku i smrt Isusovu nebi na pokoru ganuo? tko tako ohol, da se nebi snizio? tko tako osvetljiv, da nebi oprostio? tko tako mehkoputan, i nasladan, da se nebi čuvao zabranjenih naslad? tko tako zloban, da se nebi kajao? i tko tako opak, da se nebi poboljšao? muka bo gospodina našega Isukrsta, kako govori nadalje isti sv. Bernardo: koja kadra bijaše ganuti zemlju, i razpršiti najtvrdje pećine; kako dakle neće biti kadra omekšati tvrdokorna srca? Pa ako je jedan jedini pogled Isukrstov kadar bio pretvoriti Petrove oči u dva suzna vrela; kako neće dakle razmišljanje muke i smrti njegove biti dovoljno, da raztopi ledeno srce griešnika? Riečju: križni put je vrlo koristan pravednim, da ostanu na putu pravednosti, i nepostanu griešnici; isto tako je koristan griešnikom, da se laglje izbave svojih griehov, i postanu pravedni. Radi toga se križni put vruće preporučuje svim pravovjernim krstjanom, tako pravednim, da kriepostju pobožnosti ove, svoje duševne neprijatelje laglje svladaju, i na putu pravednosti ostanu; kao takojer i griešnikom, da razmišljanjem muke i smrti Isusove, množtvo i veličinu griehov svojih pripoznaju, i takovih se po pravednoj izpovjedi, i po skrušenom pokajanju izbave, za nje božjoj pravdi zadovolje, i spasenje vjekovito laglje postignu.\n\nNa Kostanjevici više Gorice dne 1. Veljače 1867.\n\nKako ovako Izdatelj."
+  ],
+  [
+   "^0 Marijo!\\n\\n\\nSve na veću slava Božja,$",
+   "Kako ovako O Marijo!\n\n£never"
+  ],
   [
    "^I\\. MJESTO\\n+mat\\.\\n+Isus je na smrt ođsuđjen\\.\\n+B\\n+n »i\\*®\\n+Google\\n+— 15 —\\n+I\\. MJESTO\\.\\n+lim Je na ■mrt ođaudjen\\.(?=\\n+t\\. Klanjamo se Tebi Isnkrste, i blagoslivljamo Tebe\\.)",
    "\n§2 I. mjesto. Isus je na smrt odsudjen\n"
@@ -1550,6 +1558,14 @@
   [
    "(?<![\\w])Sto on čini(?!\\w)",
    "Što on čini"
+  ],
+  [
+   "Kako ovako ",
+   ""
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [
@@ -1794,7 +1810,8 @@
   "§1 Pjesma o oproštenju neprijateljem": "Pjesma o oproštenju neprijateljem",
   "§1 Uzdasi pokornika": "Uzdasi pokornika",
   "§1 Pjesma o žalostnoj djevici Mariji": "Pjesma o žalostnoj djevici Mariji",
-  "§1 Uzdasi k Mariji majki milosti": "Uzdasi k Mariji majki milosti"
+  "§1 Uzdasi k Mariji majki milosti": "Uzdasi k Mariji majki milosti",
+  "§1 Pobožni štioče": "Pobožni štioče"
  },
  "notes": "^\\*+\\)"
 }

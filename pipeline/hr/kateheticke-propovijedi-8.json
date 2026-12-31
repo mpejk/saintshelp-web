@@ -25,6 +25,26 @@
    "\nAko si dakle ovo, što sam o angjelu Gospodnjem rekao k srcu uzmete, to ćete se sigurno osvjedočiti, da je ta molitva vrlo časna i spasonosna. Nije dakle čudo, da se u vrijeme, kad je vjera još živa bila, srca ljudi oduševljavala ne samo kršćana jednostavnoga staleža nego i istih kraljeva i knezova, koji su angjeo Gospodnji s najvećom pobožnosti molili. Bili na javnoj cesti ili se u društvu zabavljali, čim bi angjeo Gospodnji pozvonio, pali bi na koljena i molili. Sv. Karlo Boromejski, a s njim mnogi pobožni kršćani, ako bi se vozili, a zazvonilo pozdravljenje, odmah bi sašli iz kola i klečeći molili angjeo Gospodnji. Nasljedujmo te pobožne, pune vjere kršćane i molimo svaki dan tri puta tu molitvu. Ne dajte se nevjerom i mlakosti tolikih kršćana odvratiti od te pobožne vježbe, katolički ste kršćani, koji u utjelovljenju Sina Božjega razlog svoga ufanja i izvor spasenja poznajete, vi ste katolici, koji nježnu ljubav u Mariji, Božjoj Majci imadete, te u njezin zagovor sve pouzdanje stavljate.\n\nSa angjelovim pozdravom i Angjelom Gospodnjim zaključujem pouku što sam vam ju više godina o našem katekizmu davao. Bogu moram od srca zahvaliti, koji mi je život uzdržao i usposobio me, da poduzeti posao sretno svršim. Neka taj posao blagoslovi, da meni i mnogom kršćaninu donese plod za dan vječnosti! Na koncu obraćam se na vas i molim vas i zaklinjem, da sve što sam vam na srce stavio, vjerno izvršite. Znadete da nijesu slušatelji zakona pravedni pred Bogom, nego vršitelji zakona budu opravdani (Rimlj. 2, 13). Vjerujte s toga sve, što je Bog objavio i po sv. crkvi predlaže na vjerovanje. U naše vrijeme imademo ih mnogo, kojima je vjera oslabila, zabacuju svete tajne kršćanstva, niječu isto Božanstvo Kristovo, neumrlost duše, trajanje vječnih muka pakla i druge istine vjere, sami si stvaraju vjeru, kako je prema njihovom svjetskom duhu i strastima. Ne idite stopama tih zaslijepljenih, čvrsto se držite sv. vjere i to svete katoličke vjere, jer je ta jedina, koju nas je Krist učio, i koja do spasenja vodi.\n\nAli svoju vjeru potvrdite pobožnim, pravim kršćanskim životom. Kad bi bili, što se vjere tiče najbolji katolici, a ne bi krjeposno i bogobojazno živjeli, vjera vam ne bi koristila, »jer vjera bez djela je mrtva« (Jak. 2, 17). Dapače u tom slučaju bili bi još više kazne vrijedni pred Bogom i prokletstvo bi se povećalo. Samo onda ćete do spasenja doći, ako po propisima vjere živjeli budete, t. j. zapovijedi Božje i crkvene savjesno vršili, dužnosti staleža ispunjali, grijeh i opačine izbjegavali, kršćansku krjepost i dobra djela vršili, gorljivo radili oko svoga usavršenja i posvećenja.\n\nA da vam to sve moguće bude, nužna vam je milost Božja, jer bez nje ne možemo djelo spasenja našega dovršiti. Marljivo upotrebljavajte dakle sredstva milosti naime sv. sakramente i molitvu. Primajte osobito sv. sakramente pokore i oltara koliko je moguće češće i s dobrom pripravom, jer su ta dva sakramenta neizmjerni izvor milosti Božje i stavljaju nas u stanje da na putu krjeposti napredujemo. Gorljivo i s ljubavi molite, jer to je ključ k srcu Božjem, sva dobra i milosti, koja za vremenitost i vječnost trebamo, plod su gorljive i pouzdane molitve. Osobito budite štovatelji bl. Djevice, Majke Božje, Marije, izaberite ju za Majku svoju, molite ju uvijek za zaštitu i zagovor, ljubite ju kao djeca majku svoju, uvijek ju imajte pred očima, da slijedite njezine krjeposti.\n\nA sad se obraćam još k tebi svemogući, vječni Bože, Oče milosrgja i molim Te po neizmjernim zaslugama Tvoga Sina, našega Gospodina i Spasitelja, Isusa Krista, i po zaslugama i zagovoru Bl. Djevice Marije i svih svetih, daj, da uvijek kao dobri kršćani živimo; vjerujemo što nam predlažeš za vjerovanje po katoličkoj svojoj crkvi, da činimo što nam nalažeš po njoj, upotrebljavamo sredstva milosti, koja si u nju stavio. Daj, da mi cijeli naš život tvojoj službi posvetimo, te se po iskvarenim načelima svijeta i neprijateljima našega spasenja ne dademo zavesti iz puta pravoga, daj, da svaki dan oko našega usavršenja i posvećenja radimo, te u Tvojoj milosti i ljubavi do zadnjega daha ustrajemo, daj napokon, da poslije ovoga kratkoga, prolaznoga života primljeni budemo u Tvoje kraljevstvo, gdje ćemo Tebe, sveti, Trojedni Bože, s angjelima i svetima hvaliti i slaviti u sve vijeke\n\nAmen.\n\nSve na veću slavu Božju!\n"
   ],
   [
+   "^cijelu povijest našega spasenja\\..*\\n+ležećim, na pol.*\\n+koji je po grijehu.*oteo blago *$",
+   ""
+  ],
+  [
+   "tko ju kroz *\\n(?:.{0,12}\\n)*?.?cijeli mje.ec",
+   "tko ju kroz\\ncijeli mjesec"
+  ],
+  [
+   "Po križu je *\\n(?:.{0,40}\\n)*?Isus zloga",
+   "Po križu je\\nIsus zloga"
+  ],
+  [
+   "(zabavama svijeta\\.) *\\nda *$",
+   "\\1"
+  ],
+  [
+   "(sve članove, u čas)\\. *\\n\\s*podupirati *\\n\\s*zemljama\\. *$",
+   "\\1"
+  ],
+  [
    "(?m)^(.{40,}[^.!?«\\n]|.{53,})\\n\\n+(?=.{12,}$)",
    "\\1\\n"
   ]
@@ -8423,6 +8443,302 @@
   [
    "(?<=, )(?=napokon za sve članove, u čas)",
    "8) "
+  ],
+  [
+   "izraža-: vama",
+   "izražavamo"
+  ],
+  [
+   "primamo sakramenat pokore,? se grijesi",
+   "primamo sakramenat pokore, to nam se grijesi"
+  ],
+  [
+   "^Amen\\.\\\\ncijelu povijest našega spasenja\\. Prema tomu.*$",
+   "Amen."
+  ],
+  [
+   "u duhovnom smislu i u njoj vide Bož\\. milosti i duši njegovoj",
+   "u duhovnom smislu i u njoj vide cijelu povijest našega spasenja. Prema tomu pod onim na cesti ležećim, na pol mrtvim čovjekom razumijevaju cijeli rod ljudski, koji je po grijehu pao u ropstvo gjavola, što mu oteo blago Bož. milosti i duši njegovoj"
+  ],
+  [
+   "\\ m\\ “\\ iaai\\ e\\.\\ s\\.\\ i",
+   ""
+  ],
+  [
+   "Djevice\\ poE\\.\\ kazala\\ si",
+   "Djevice pokazala si"
+  ],
+  [
+   "to,\\ ,'se\\ onda",
+   "to se onda"
+  ],
+  [
+   "Zdravo\\-\\ Marija,\\ Zdravo\\ Marija,\\ a\\ onda",
+   "Zdravo-Marija, a onda"
+  ],
+  [
+   "još\\ oprost\\ od\\ deset\\ deset\\ godina",
+   "još oprost od deset godina"
+  ],
+  [
+   "djeca»\\ družina",
+   "djeca, družina"
+  ],
+  [
+   "nedužno\\ živjeti,\\ ',\\ 4\\.\\ sa\\ čistom",
+   "nedužno živjeti,\n4. sa čistom"
+  ],
+  [
+   "oni\\ koji\\ do»\\ \\-\\ duše\\ pripadaju",
+   "oni koji doduše pripadaju"
+  ],
+  [
+   "n\\.\\ pr»\\ netko",
+   "n. pr. netko"
+  ],
+  [
+   "crkva\\ :\\-\\ ustanovila",
+   "crkva ustanovila"
+  ],
+  [
+   "zaklinjanju\\.\\ 2\\-\\ 2\\.\\ Drugo",
+   "zaklinjanju.\n2. Drugo"
+  ],
+  [
+   "daleko\\ veću\\ \\.\\-\\ ugodnost\\ nači",
+   "daleko veću ugodnost nači"
+  ],
+  [
+   "vjere\\.\\ Tre\\-\\ “\\ čega\\ svibnja",
+   "vjere. Trećega svibnja"
+  ],
+  [
+   "nj\\.\\-\\ bovih\\ pravila",
+   "njihovih pravila"
+  ],
+  [
+   "nji“\\ hove\\ potrebne",
+   "njihove potrebne"
+  ],
+  [
+   "osobe\\ u\\ x\\ Lionu",
+   "osobe u Lionu"
+  ],
+  [
+   "sto\\ i\\ deset:\\ članova",
+   "sto i deset članova"
+  ],
+  [
+   "njezino\\ jedinstvo\\.»\\ Svaki«",
+   "njezino jedinstvo. »Svaki«"
+  ],
+  [
+   "iz\\ nutra«'\\ Tko",
+   "iz nutra«! Tko"
+  ],
+  [
+   "oproštenje\\ postići\\.'",
+   "oproštenje postići."
+  ],
+  [
+   "dok\\ traje\\ pogibao\\ smrti\\-\\ Vršite",
+   "dok traje pogibao smrti. Vršite"
+  ],
+  [
+   "Božjega\\ 'I\\.\\ Kor,\\ 6",
+   "Božjega (I. Kor. 6"
+  ],
+  [
+   "svetog\\ Mateja\\ \\(10,\\ 1,\\ :\\)",
+   "svetog Mateja (10, 1.)"
+  ],
+  [
+   "preko\\ i900\\ godina",
+   "preko 1900 godina"
+  ],
+  [
+   "umre\\ moj\\ sin“",
+   "umre moj sin«"
+  ],
+  [
+   "nema\\ spasenja\\ \\?'",
+   "nema spasenja?"
+  ],
+  [
+   "bratovštinama\\ !'\\ Što",
+   "bratovštinama! Što"
+  ],
+  [
+   "O\\ enaš\\ za\\ papu",
+   "Očenaš za papu"
+  ],
+  [
+   "Primi\\ Duba\\ svetoga",
+   "Primi Duha svetoga"
+  ],
+  [
+   "» »(?=\\w)",
+   "»"
+  ],
+  [
+   "(?<=\\s)«(?=\\w)",
+   "»"
+  ],
+  [
+   "(?<=\\s)'(?=[\\wČŠŽ])",
+   ""
+  ],
+  [
+   "(?<=\\s)[.:](?=[A-ZČŠŽ\\d])",
+   ""
+  ],
+  [
+   "(?<=[.!?]) \\.(?= ?[—\\d])",
+   ""
+  ],
+  [
+   "  +",
+   " "
+  ],
+  [
+   "Koliko\\ puta\\ čujemo\\ o\\ nasmrti\\.\\ »Oni",
+   "Koliko puta čujemo o nagloj smrti? Osobito grješnici imadu se bojati nenadane, nagle smrti. »Oni"
+  ],
+  [
+   "Moć,\\ a\\ po\\ tomi\\ čast",
+   "Moć, a po tom i čast"
+  ],
+  [
+   "koju\\ mu\\ b\\)\\ Ropstvo\\.",
+   "koju mu je obećao, dao Liu. Slučajna bludnja nije zapreka. Kad n. pr. netko uzima osobu, za koju misli da je bogata, zdrava, pobožna, a poslije vjenčanja se osvjedoči o protivnom, ženidba je valjana. Treba prije oprezan biti.\nb) Ropstvo."
+  ],
+  [
+   "Te\\ zapreke\\ jesu:\\ a\\)\\ Bludnja\\.",
+   "Te zapreke jesu:\na) Bludnja."
+  ],
+  [
+   "duhovnoj\\ gragjansko",
+   "duhovno i gragjansko"
+  ],
+  [
+   "koprenu;\\ prstea",
+   "koprenu; prste"
+  ],
+  [
+   "uvrijediti!«\\ —\\ »»Sr\\.\\ Marijo",
+   "uvrijediti!« — »Sv. Marijo"
+  ],
+  [
+   "lučnjava,\\ kruh",
+   "tučnjava, kruh"
+  ],
+  [
+   "bogoslužja\\.\\ \\[sto\\ su",
+   "bogoslužja. Isto su"
+  ],
+  [
+   "naći\\.\\ \\[dete\\ na\\ pr\\.",
+   "naći. Idete na pr."
+  ],
+  [
+   "bi\\ čutjeli",
+   "bi ćutjeli"
+  ],
+  [
+   "Pomoću\\ Bogat",
+   "Pomoću Boga i"
+  ],
+  [
+   "(?<!\\w)posve\\ izminiti(?=\\ i)",
+   "posve izmiriti"
+  ],
+  [
+   "(?<!\\w)Božjih,\\ mego(?=\\ samo)",
+   "Božjih, nego"
+  ],
+  [
+   "(?<!\\w)da\\ vije(?=\\ jednako)",
+   "da uvijek"
+  ],
+  [
+   "(?<!\\w)jer\\ sino(?=\\ okusili)",
+   "jer smo"
+  ],
+  [
+   "(?<!\\w)pravo\\ posvećenu(?=\\ koji)",
+   "pravo posvećeni i"
+  ],
+  [
+   "(?<!\\w)Još\\ vise(?=\\ je)",
+   "Još više"
+  ],
+  [
+   "(?<!\\w)kruh\\ bi(?=\\ vino)",
+   "kruh i"
+  ],
+  [
+   "(?<!\\w)Pomoću\\ Bogat(?=\\ našega)",
+   "Pomoću Boga i"
+  ],
+  [
+   "(?<!\\w)radi\\ Bogat(?=\\ reče)",
+   "radi Boga i"
+  ],
+  [
+   "(?<!\\w)člancima\\ sva(?=\\ opačinu)",
+   "člancima svu"
+  ],
+  [
+   "(?<!\\w)ljubavi,\\ boja(?=\\ se)",
+   "ljubavi, koja"
+  ],
+  [
+   "(?<!\\w)Angjeo\\ Gospodnju(?=\\ sjeća)",
+   "Angjeo Gospodnji i"
+  ],
+  [
+   "(?<!\\w)ili\\ ma(?=\\ ulici)",
+   "ili na"
+  ],
+  [
+   "ne smije tražiti ženidbene obećao, dao Liu\\..*?oprezan biti ?noga duga",
+   "ne smije tražiti ženidbenoga duga"
+  ],
+  [
+   "ne smije tražiti ženidbene obećao, dao Liu\\..*?noga duga",
+   "ne smije tražiti ženidbenoga duga"
+  ],
+  [
+   "i\\ postigne\\ primi,\\ on\\ dobiva,\\ kako\\ smo\\ već\\ čuli,\\ oproštenje\\ grijeha,\\ a\\ ako\\ milostivi\\ sud",
+   "i postigne milostivi sud"
+  ],
+  [
+   "Tko\\ sakramenat\\ pokore\\ dostojno\\ su\\ to\\ teški",
+   "Tko sakramenat pokore dostojno primi, on dobiva, kako smo već čuli, oproštenje grijeha, a ako su to teški"
+  ],
+  [
+   "Tebi živime(?=\\W)",
+   "Tebi živim"
+  ],
+  [
+   "(Sada o mjesnim oprostima\\.) TE$",
+   "\\1"
+  ],
+  [
+   " Pobožni egipatski pustinjaci savjetovali se, kako sv\\. Alfonžo pripovijeda, koja je vježba svakomu$",
+   ""
+  ],
+  [
+   "^kršćaninu najnužnija za postignuće",
+   "Pobožni egipatski pustinjaci savjetovali se, kako sv. Alfonžo pripovijeda, koja je vježba svakomu kršćaninu najnužnija za postignuće"
+  ],
+  [
+   " Uzdiše opet i tuži se osoba, koja je$",
+   ""
+  ],
+  [
+   "^mnogim poslovima i brigama",
+   "Uzdiše opet i tuži se osoba, koja je mnogim poslovima i brigama"
   ]
  ],
  "start": "^•••\\|Preuzvišenomu",

@@ -504,3 +504,4 @@ more("faber-growth-in-holiness", words=[("fiiE Oratory. IiOMDom, Fkast of St. Ra
 more("john-cross-spiritual-canticle", words=[("wh'ch Thou", "which Thou")])
 more("teresa-way-of-perfection", words=[("* Imitation, bk. iii. ch. xxxii. 3.\n", "")])
 more("chantal-letters", dropp=r"^SELECTED LETTERS OF ST\. JANE FRANCES DE CHANTAL$")
+more("scupoli-spiritual-combat", front=[(13763, 13795, "Library of Spiritual Works for English Catholics", {"linesub": [(r"^I T is", "It is"), (r"(?<=[a-z,;.-]) [|I!ij,]$", "")]})], words=[('"un-English”', "“un-English”")])

@@ -14,9 +14,13 @@
  "twin": "",
  "evidence": "HRVATSKE PUČKE PROPOVIEDI, TUMAČEĆE SVETU ISTINU BOGOLJUBNIH NAUKAH I MOLITAVAH. Za tisak pripravljene MILOSTJU PREUZVIŠENOGA, PRESVIETLOGA I PREČASTNOGA GOSPODINA JOSIPA JURAJA ŠTROSMAJERA, milosti Boga i apostolske stolice bosansko-djakovačko-sriemskoga biskupa … Dio I. Troškom A. Jakića. U ZAGREBU. BRZOTISKOM ANTE JAKIĆA. 1862. — Pisac po životopisu u III. dielu: ŽIVOT velečastnog otca MARIANA JAKOVLJEVIĆA, reda sv. otca Franje, svećenika države srebreno-bosanske … Opisali BOSANSKI SVEĆENICI, 1863.; „Životopis pisca propoviedih otca Mariana Jakovljevića“ (sadržaj III. diela).",
  "rights": "Tiskano 1862.; Marian Jakovljević rodjen 16. travnja 1780., † 10. prosinca 1853. (životopis u III. dielu iste knjige).",
- "start": "^Odsjek prvi\\.",
+ "start": "^Obaviest izdavatelja ove knjige",
  "stop": "^Sadržaj\\.$",
  "heads": [
+  [
+   1,
+   "^Obaviest izdavatelja ove knjige$"
+  ],
   [
    2,
    "^(Razgovor|Nauk) [IVXL]+\\. \\S"
@@ -32,6 +36,10 @@
  ],
  "titled": false,
  "text": [
+  [
+   "^OBAVIEST\\.$[\\s\\S]*?^Odsjek prvi\\.$",
+   "Obaviest izdavatelja ove knjige\n\nEvo predajem u sviet I. svezak knjige, na koju sam bio razpisao predbrojenje. Nastojat ću, da još ostala dva svezka što prije budu gotova.\n\nUz posliednji svezak dodati će se razlazući predgovor ime i životopis pisca, koj je umio ovako preliepo djelo napisati. Uvjeren sam, da će gg. predbrojitelji, pročitavši ovaj svezak, s velikom nestrpljivosti izgledati nastavak i kraj ove preznamenite knjige, kojoj će, kako se pouzdano nadam, čim bude njezina vrlina upoznata, i broj predplatnikah narasti.\n\nNastojao sam glede tiskarskoga posla, što većma ugoditi čitateljem, te će mi to i nadalje biti poglavita briga, i ako je gdje koja mana dosada, odsele je nikako biti neće.\n\nKako ovako Odsjek prvi."
+  ],
   [
    "^Razgovor\\ I\\.\\n+Kako\\ je\\ potrebit\\ nauk\\ kršćanski\\ svakomu\\ krŠćaninu\\-katoliku\\ ,\\ da\\ sret\\-\\n+no\\ umre\\ i\\ blaženstvo\\ steče\\ \\.$",
    "\nRazgovor I. Kako je potrebit nauk kršćanski svakomu kršćaninu-katoliku, da sretno umre i blaženstvo steče.\n"
@@ -3485,6 +3493,13 @@
   [
    "(?<!\\w)uevredno(?!\\w)",
    "nevredno"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
- ]
+ ],
+ "rename": {
+  "Obaviest izdavatelja ove knjige": "Obaviest"
+ }
 }

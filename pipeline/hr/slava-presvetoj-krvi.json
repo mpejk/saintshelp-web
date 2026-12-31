@@ -13,11 +13,15 @@
  "twin": "",
  "evidence": "SLAVA PRESVETOJ KRVI ISUSOVOJ. PROMATRANJA O PREDRAGOCIJENOJ KRVI I VJENČIĆ MOLITAVA. NAPISAO Dr JOSIP LANG, BISKUP. U ZAGREBU 1929. IZDALA NARODNA PROSVJETA. (Predgovor k II. i III. izdanju: „krasnu knjižicu, koju Narodna Prosvjeta izdaje evo i u trećem izdanju“.)",
  "rights": "Tiskano 1929.; biskup dr. Josip Lang † 1. 11. 1924. (prema predgovoru trećega izdanja).",
- "start": "^Promatranja o predrag",
+ "start": "^• Predgovor",
  "nth": 0,
  "stop": "^PREPORUČAMO",
  "titled": false,
  "heads": [
+  [
+   1,
+   "^• "
+  ],
   [
    1,
    "^(Promatranja o predrag|Vjenčić molitava\\.|Put križa$)"
@@ -25,9 +29,73 @@
   [
    2,
    "^(O štovanju presv\\. krvi Isusove\\.$|Osobiti štovatelji presv|Ostaci presv\\. krvi\\. —|Kako da častimo presv\\. krv Isusovu ?\\?|Još jedan način, kako da častimo krv Kristovu|Pobožnošću k presv\\. krvi Kristovoj možeš spri|Pobožnost k presv\\. krvi Isusovoj olak|Čudesa presv\\. krvi Isusove|Dnevna molitva Bl|Sedam prinosa pred|Molitva na počast|Oprosna molitva\\.|Uzdasi k|Molitva presvetoj Krvi|Oprosne molitve|Pozdrav svetih rana|Molitve zahvalnice|Molitva sv\\. A|Molitvice sv\\. Grg|Molitva za blaženu|Na čast Isusu u|Posvetna molitva|Molitva, da sv|Molitva za preminule|Za umiruće|Molitva pristupna|Završna molitva|[IVX]+\\. stajalište\\. Isus|V\\. stajalište\\. Simon|VI\\. stajalište\\. Veronika|Promotri nadalje, kad je sve Isus)"
+  ],
+  [
+   2,
+   "^•• "
   ]
  ],
  "text": [
+  [
+   "^PROMATRANJA$[\\s\\S]*?^O štovanju presv\\. krvi Isusove\\.$",
+   "• Predgovor k I. izdanju\n\nJedna od najmilijih i po našu dušu jedna od najkorisnijih pobožnosti u kat. Crkvi jest pobožnost k presvetoj krvi Isusovoj. Ova nam pobožnost tako živo dozivlje u pamet svu gorku muku i smrt Gospodina Našega Isusa Krista i Njegovu neizmjernu ljubav prema nama, koju nam je tom mukom i smrću očitovao. Ima krajeva u Crkvi, gdje se veoma lijepo njeguje ova pobožnost k presv. krvi, pa na prošnju i vruću želju drugih napisana je ova knjižica, da bi se ova pobožnost i kod nas što bolje upoznala i dušama što više koristi donijela. Sastavljena je pak više manje po onom, što je o tom napisano već u drugim knjigama, koje su od Crkvene vlasti odobrene. Bilo sve na čast i slavu presv. krvi Isusovoj, a na korist mnogim kršćanskim dušama!\n\n• Predgovor k II. i III. izdanju\n\nPrvo izdanje ove knjižice vrlo se brzo raspačalo, napose u Ludbregu, gdje se osobito časti presv. krv, zato je u ovom izdanju dodano i nekoliko riječi o tom prošteništu.\n\nOd prvog izdanja nije ništa ispušteno, samo su neki članci dodani. S dobrohotnom dozvolom vlč. g. Franje Štefana, preuzeto je ovamo cijelo poglavlje „Ostaci presv. krvi\" i „Čudesa presv. krvi\" iz njegove lijepe knjižice „Štovanje presv. krvi\".\n\nPri koncu je dodano više novih molitava iz raznih latinskih i njemačkih molitvenika i k tomu slike za sv. križni put. — Već II. izdanje nije mogao da priredi presv. biskup Dr Josip Lang, koji je upravo u času štampanja bio teško obolio; nešto kasnije 1. XI. 1924. ostavio nas je čovjek svetoga života, davši hrvatskom katoličkom narodu ovu prekrasnu knjižicu, koju Narodna Prosvjeta izdaje evo i u trećem izdanju.\n\nPromatranja o predragocijenoj krvi\n\nO štovanju presv. krvi Isusove."
+  ],
+  [
+   "^1, 2\\.\\)\\. A propovijedajući Isusa raspetoga, pro\\-$[\\s\\S]*?^biremo iz riječi sv\\. Pavla Židovima :$",
+   "1, 2.). A propovijedajući Isusa raspetoga, propovijedahu dašto o božanskoj njegovoj krvi za grijehe svijeta prolivenoj. To lijepo razabiremo iz riječi sv. Pavla Židovima:"
+  ],
+  [
+   "^ujmo jedan lijepi primjer:$[\\s\\S]*?^Amen\\.\" '$",
+   "Kako ovako Čujmo jedan lijepi primjer:\n\nPripovijeda se, da je živio neki otac, opak i bezbožan, koji nije mario za crkvu, a proklinjao je i razuzdano živio, da je strahota. Svoju dobru i pobožnu ženu opakim je svojim životom tako žalostio i tako ju zlostavio, da je od tuge i žalosti umrla.\n\nJoš mu je ostala jedna dobra kćerka, koja je bila u istinu pobožno, nedužno dijete.\n\nOna se molila i neprestano plakala, da bi joj se otac popravio i k Bogu se već jednom okrenuo.\n\nNekoga dana dođe otac opet pijan kući. Dobro dijete padne na koljena pred ocem, te ga zamoli sklopljenim rukama i suznih očiju, neka se popravi i već jednom k Bogu obrati.\n\nNečovječni otac kao divlji i razdraženi tigar gurne nogom dijete u prsa tako, da mu se je kćerka onesvijestila i zanijemila, te joj krv potekla iz ustiju.\n\nKad je to razjareni otac vidio, kao da su ga gonili nečisti duhovi, pobjegne od kuće sav uzrujan, što je nedužno dijete tako nemilosrdno udario, i otiđe u vrt.\n\nMeđutim za neko vrijeme dođe dobro dijete k sebi, sklopi svoje nedužne ruke i opet stan moliti slabim glasom: „Oče nebeski, koji si pun smilovanja, ja ne prestajem moliti, dok mi se otac ne popravi. — Do sada sam ti za nj prikazivala svoje suze i molitve, a danas ti prikazujem za njega evo i svoju krv. Smiluj mu se, samo neka se popravi, pa rado umirem.\"\n\nNesretni otac sav je u očajanju bludio po vrtu, dok nije onako mamuran i umoran pao na zemlju i tvrdo zaspao.\n\nZa spavanja je imao strašne sne. Pričinilo mu se, da stoji pred sucem Božanskim, na oštrom i pravednom sudu Božjem.\n\nSud se posljednji začne i prikaže mu se anđeo, koji je čekao, da vagne sva njegova djela.\n\nNa lijevu stranu vage metne anđeo sve grijehe mladenačke toga bezbošca, njegove strašne i velike kletve, surovosti i nemilosrđa i sva zla djela njegova života, i zdjelica od vage duboko padne.\n\nGrješnik se od velikog straha stao tresti na svem tijelu pred oštrim i pravednim sudom Božjim, dok se najednom ne prikaže drugi anđeo, koji je vodio za ruku nedužno ljubazno dijete. — Otac prepozna u tom djetetu dobru kćerku svoju.\n\nOna brzo pristupi i položi na desnu stranu vage sve svoje molitve i suze, sve zle riječi i udarce, koje je nekriva i nedužna dobila od nemilosrdnoga svoga oca, sve uzdisaje i sve noći, koje je provela u molitvi za oca, ali sve je to bilo premalo, lijeva je zdjelica sveudilj teža od desne.\n\nŽalosnim očima pogleda dijete na pravednoga i milosrdnoga suca, položi svoju krv na desnu zdjelicu i reče: „Svoju krv dajem, da oca oslobodim.\"\n\nU tom času skoči lijeva zdjelica vage, otac bi spasen.\n\nOtac se na to probudi u vrtu, pohita kući i nađe kćerku mrtvu. Usnice su joj bile krvave od krvi, koju je darovala za svoga oca.\n\nStrašne sanje grozne prikaze u snu tako su potresle oca, da su ga opametile. Popravio se, lijepo se iza više godina ispovjedio i stao provoditi život dobra, krjeposna i pobožna kršćanina.\n\nKad je evo krv čovječja od tolike moći, da nam se Bog smiluje, od kolike je onda cijene i moći presv. krv Isusova?\n\nOdmah poslije općeg potopa dao je Bog zakon:\n\n„Tko prolije krv čovječju, neka se i njegova prolije, jer je čovjek stvoren na sliku i priliku Božju\" (Num. 35, 32).\n\nZnamo iz Sv. Pisma, kad je Kain ubio brata svoga Abela, da ga je Bog prokleo i rekao: „Što si to učinio? Krv brata tvoga viče sa zemlje k meni u nebo.\" (Gen. 4, 10).\n\nAko je pred Bogom krv siromašnoga čovjeka, koji nije ništa skrivio, od tolike cijene, od koliko je veće cijene i časti pred njim krv jedinorođenoga Sina njegova?\n\nŠto je krv svih ljudi, ako se isporedi samo s jednom kapi presv. krvi Isusove?\n\nPa eto vidimo neizmjernu ljubav Božju, kako nam Isus ovu presv. krv daje, da po njoj dobijemo oproštenje grijeha, milost Božju i spasenje duše svoje.\n\nŽivio neki mladić u mjestu L., koji se podao kartanju i grješnom životu. Kad je jedne večeri zaigrao sve, što je imao, i veliki dug načinio, počeo je psovati Boga i Isusa govoreći u svojoj očajnosti: „Sada o tebi, Isuse, ništa više ne ću čuti niti se više bojim tebe i tvojih prijetnja, jer gore ništa ne možeš učiniti, nego li što si mi ovu večer učinio.\"\n\nO bezbožni jeziče, dakle ništa gore?\n\nČekaj malo, pa ćeš se uvjeriti.\n\nVozio se kući sa svojim prijateljima, kola se prevalila, a on si prebio nogu. K toj bolesti dođe još i groznica, te su liječnici rekli, da za nekoliko dana mora umrijeti.\n\nSada upozna, da mu Isus može i više učiniti, ali mjesto da se pokaje, počeo je u očajnosti još većma huliti na Boga govoreći: „Bože, kad već imaš u tom veselje, da me mučiš, kad si mi uzeo novac i zdravlje, onda mi daj još i najveće zlo, a to je vječno prokletstvo.\" Tko ne će, kad takovo što čuje, zatvoriti sebi uši, tko se ne će nebu čuditi, da je zadržalo vatru, te ga nije pretvorilo u prah i pepeo.\n\nKako ovako A slušajte svršetak!\n\nU očajnosti toga nesrećnika udahnu Bog njegovu dušobrižniku dobru misao.\n\nOn stupi u sobu i teče bolesniku: „Čujte, mladi čovječe, jedan vaš dobar prijatelj je ovdje, koji bi se još prije smrti htio s vama oprostiti.\"\n\n„Tko je taj?\" zapita bolesnik, „kažite mu, neka uniđe.\" — Sluga Božji ispod svoje časne halje izvadi krvavo raspelo i reče: „Gledajte ovo raspelo, vidite Isusa krvlju oblivena, to je vaš najbolji prijatelj, koji želi s vama govoriti.\" — Milost Božja obasja i umekša bolesnika. Nepomično je gledao u raspetoga Spasitelja, a on kao da duši njegovoj govori: „Sinko, sad ću ti pokazati, da ti mogu najbolje i da ne ću najgore učiniti. Ja sam te već toliko puta mogao u paklu imati, ali po presv. krvi mojoj dobio si milost, da ću te vidjeti u nebeskom blaženstvu.\"\n\nNa to bolesnik proplače i sav u suzama pograbi raspelo iz ruku svećenikovih, poljubi ga, iskreno se ispovjedi i pričesti tako skrušeno, da se ni ispovjednik nije mogao uzdržati od suza.\n\nMalo iza toga čistu dušu svoju predade Gospodinu Bogu...\n\nI mi ćemo jednoć ležati na smrtnoj postelji i nama će jednom doći posljednji čas, možda i prije, nego li se nadamo.\n\nI nas će plašiti naši grijesi i strašan sud Božji.\n\nZato ne izgubimo nikada ufanja u moć presv. krvi Isusove.\n\nIsus naš dobri Spasitelj i za nas ju je prolio. On nas je na drvetu križa otkupio i svoju presv. krv prolijevao, da duše naše očisti i posveti. — O, molimo sada i na čas smrti svoje, neka nam svojom presv. krvlju otvori vrata nebeska.\n\nViše puta molimo molitvicu, za koju je sv. otac papa Pio X. za čas smrti podijelio potpuni oprost: „Gospodine Bože moj, već sada mirna i draga srca iz ruke tvoje primam smrt koje mu drago vrsti, kako se tebi svidi sa svim njezinim tjeskobama, mukama i bolima. Amen.\""
+  ],
+  [
+   "^Litanije presv\\. krvi Isusa Krista,$[\\s\\S]*?^3\\. Vječni Oče, ja Ti žrtvujem zasluge dra\\-$",
+   "•• Litanije presv. krvi Isusa Krista\n\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože, smiluj nam se! ⏎ Sine, Otkupitelju svijeta, Bože, smiluj nam se! ⏎ Sveto Trojstvo, jedan Bože, smiluj nam se! ⏎ Predragocjena krvi Spasitelja mojega, ⏎ Krvi Novoga Zavjeta, ⏎ Cijeno našega spasenja, ⏎ Izvore Božjih milosti, ⏎ Izvore žive vode, ⏎ Zalogu vječnoga blaženstva, ⏎ Žrtvo vječne pravednosti, ⏎ Ključu vrata nebeskih, ⏎ Očišćavanje naših duša, ⏎ Izbavljenje iz naših nevolja, ⏎ Sredstvo spasenja za naše grijehe, ⏎ Sredstvo za oproštenje grijeha, ⏎ Naplato naših dugova, ⏎ Otpuštanje zasluženih kazna, ⏎ Životno vrelo onima, koji žeđaju za spasom, ⏎ Ufanje siromašnima, ⏎ Utjeho žalosnih, ⏎ Okrepo slabih, ⏎ Liječe bolesnih, ⏎ Pomirenje grješnika, ⏎ Radosti pravednika, ⏎ Utočište sviju kršćana, ⏎ Udivljenje anđela, ⏎ Utjeho patrijarka, ⏎ Čeznuće proroka, ⏎ Jakosti apostola, ⏎ Pouzdanje mučenika, ⏎ Opravdanje ispovjedalaca, ⏎ Posvećenje djevica, ⏎ Blaženosti svetih, ⏎ očisti nas o sveta krvi! ⏎ Milostiv nam budi, oprosti nam, o Isuse! ⏎ Milostiv nam budi, usliši nas, o Isuse! ⏎ Od svakoga zla, ⏎ Od svake nepravde, ⏎ Od duha bludnosti, ⏎ Od svake oholosti i taštine, ⏎ Od svake lakomosti i zavisti, ⏎ Od svake neumjerenosti, ⏎ Od svake srditosti i mržnje, ⏎ Od svake lijenosti, ⏎ Od rata i pobune, ⏎ Od glada i skupoće, ⏎ Od kuge i raznih bolesti, ⏎ Od štetonosnih oluja, ⏎ Od nagle i zle smrti, ⏎ Od vječnoga prokletstva, ⏎ Po svojoj dragocjenoj i svetoj krvi, ⏎ Po velikoj cijeni našega spasenja, ⏎ Po svetoj krvi, koju si kod Svojega obrezanja prolio, ⏎ Po svetoj krvi, koja je na brdu Maslinskom iz Tvojih svetih žila tekla, ⏎ Po svetoj krvi, koju si prolio, kada su Te Tvoji neprijatelji zlostavljali, ⏎ Po svetoj krvi, koju si prolio, kada su Te grozno bičevali, ⏎ Po svetoj krvi, koju si prolio, kada su Te oštrim trnjem nemilice ovjenčali, ⏎ Po svetoj krvi, koju si prolio, kad si Svoj teški križ na Kalvariju nosio, ⏎ Po svetoj krvi, koju si prolio, kada su s Tvojega ranjenoga tijela odijelo Ti trgali, ⏎ Po svetoj krvi, koju si prolio, kad su Te na Križ razapinjali, ⏎ Po svetoj krvi, koju si na križu viseći prolio, ⏎ Po svetoj krvi, koju si prolio, kad su Ti sulicom sveti bok otvorili, ⏎ Po svetoj krvi, koju si na posljednjoj večeri Svojim učenicima pružio, ⏎ Po svetoj krvi, koja se dnevice u svetoj misi Gospodinu Bogu prikazuje, ⏎ oslobodi nas, o Isuse! ⏎ Mi siromašni grješnici, ⏎ Da nas poštediš, ⏎ Da nam oprostiš, ⏎ Da se udostojiš pravu nam pobožnost udijeliti, ⏎ Da se udostojiš sveto počitanje i Božji strah nam udijeliti, ⏎ Da se udostojiš nježnu nam ljubav prama sebi udijeliti, ⏎ Da se udostojiš gorljivu ljubav k svemu dobru nam udijeliti, ⏎ Da se udostojiš radosnu nam poslušnost prema Svojemu svetom zakonu udijeliti, ⏎ Da se udostojiš pravu nam mržnju na grijeh i svako zlo udijeliti, ⏎ Da se udostojiš iskreno nam pokajanje zbog naših grijeha podijeliti, ⏎ Da se udostojiš pomoći nam, da svoj život od srca popravimo, ⏎ Da se udostojiš svojom svetom krvlju duše naše oprati, ⏎ Da se udostojiš svojom dragocjenom krvlju duše naše pokrijepiti, ⏎ Da se udostojiš svojom svetom krvi nas u našim nevoljama utješiti, ⏎ Da se udostojiš svojom svetom krvi s Bogom nas pomiriti, ⏎ Da se udostojiš svojom svetom krvi do svake nam krjeposti pomoći, ⏎ Da se udostojiš po svojoj svetoj krvi u ljubavi nas Božjoj stalne učiniti, ⏎ Da se udostojiš po svojoj svetoj krvi u napastima nas očuvati, ⏎ Da se udostojiš po svojoj svetoj krvi zaslužene nam kazni oprostiti, ⏎ Da se udostojiš po svojoj svetoj krvi u samrtnom času biti nam na pomoći, ⏎ Da se udostojiš, po svojoj svetoj krvi podati nam milost, da sretno umremo, ⏎ Da se udostojiš po svojoj svetoj krvi od muka čistilišnih nas osloboditi, ⏎ Da se udostojiš po svojoj svetoj krvi sve nas u nebu blažene učiniti, ⏎ molimo Te, usliši nas! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, oprosti nam, o Isuse! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, usliši nas, o Isuse! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, smiluj se nam, o Isuse! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas!\n\nKako ovako Pomolimo se.\n\nO moj premilostivi Spasitelju! Po dragocjenoj za me prolivenoj krvi Svojoj i po neizrecivim zaslugama Svojega presvetoga trpljenja daj, da se moja duša od sviju grijeha očisti, i udijeli mi milost, da Te moje srce sve više i više ljubi i da Ti bude vazda sve zahvalnije, te da se što više trudi, bogoljubnim, Tebi milim životom, zavrijediti, da uniđe u onu slavu, koju si nam Ti, žrtvujući Svoju krv i Svoj život, tako drago i milo pribavio. Amen.\n\nSedam prinosa predragocjene krvi Isusove.\n\n1. Vječni Oče, ja Ti žrtvujem zasluge dragocjene krvi Isusove, Tvojega preljubljenoga Sina i mojega Božanskoga Spasitelja za raširenje i uzvišenje sv. Crkve, moje drage Majke, za uzdržanje i blagostanje njezine vidljive vrhovne glave, našega sv. Oca pape, za kardinale, biskupe i dušobrižnike i za sve službenike Crkvene.\n\nSlava Ocu i Sinu i Duhu svetomu itd., Hvala čast i slava budi sada i do vijeka Isusu propetomu, koji nas je Svojom krvlju otkupio.\n\n2. Vječni Oče, ja Ti žrtvujem zasluge dragocjene krvi Isusa Tvojega preljubljenoga Sina i mojega Božanskoga Spasitelja za mir i jedinstvo katoličkih kraljeva i knezova, za poniženje neprijatelja sv. vjere i za dobrobit kršćanskoga puka.\n\nSlava Ocu i Sinu i Duhu Svetomu... Hvala, čast i slava budi sada i do vijeka Isusu Propetomu, koji nas je Svojom krvlju otkupio.\n\n3. Vječni Oče, ja Ti žrtvujem zasluge dra-"
+  ],
+  [
+   "^50$[\\s\\S]*?^5\\. Vječni Oče! Ukaži nam milosrđe poradi$",
+   "— Kriste, očuvaj nas od svakoga zla. — Krist je s nama! — Oče naš, Zdravo Marijo, Slava Ocu i Sinu i Duhu Svetomu...\n\n1. Vječni Oče! Ukaži nam milosrđe poradi krvi Isusove. Znameniuj nas krvlju svojega neokaljanoga Jaganjca, Isusa Krista, kao što si nekoć znamenovao svoj narod Izraelski, da ga oslobodiš od smrti. I ti, o Marijo, majko milosrđa, moli i ublaži Boga za nas i isprosi nam milost, za koju te molimo.\n\nSlava Ocu i Sinu i Duhu svetomu...\n\n2. Vječni Oče! Ukaži nam milosrđe poradi svete krvi Isusove. Izbavi nas od brodoloma svjetskoga, kao što si Nou izbavio od općega potopa. I ti, o Marijo, kraljice spasenja, moli i ublaži Boga za nas i isprosi nam milost, za koju te molimo...\n\nSlava Ocu i Sinu i Duhu svetomu...\n\n3. Vječni Oče! Ukaži nam milosrđe poradi krvi Isusove. Oslobodi nas od zasluženih kazna, kao što si Lota oslobodio od požara Sodome. I ti, o Marijo, zagovornice naša, moli i ublaži Boga za nas, i isprosi nam milost, za koju te molimo.\n\nSlava Ocu i Sinu i Duhu Svetomu...\n\n4. Vječni Oče, ukaži nam milosrđe poradi krvi Isusove. Utješi nas u sadašnjim nevoljama i potrebama, kao što si nekoć Joba, Anu i Tobiju u njihovim nevoljama utješio. I ti, o Marijo, tješiteljice žalosnih, moli i ublaži Boga za nas, i isprosi nam milost, za koju te molimo.\n\nSlava Ocu i Sinu i Duhu Svetomu...\n\n5. Vječni Oče! Ukaži nam milosrđe poradi"
+  ],
+  [
+   "^\\(Svaki put 100 dana oprosta\\. Pijo IX\\. 5\\. kolov\\.$[\\s\\S]*?^sv\\. Franje Asiškoga\\.\\)\\.$",
+   "(Svaki put 100 dana oprosta. Pijo IX. 5. kolov. 1854.). Ovu je lijepu molitvu sastavio i raširio sv. Benedikto Josip Labre, hodočasnik i trećoredac sv. Franje Asiškoga.)."
+  ],
+  [
+   "^i Spasitelju! \\(300 dana oprosta, kolikogod$[\\s\\S]*?^o Vječni Oče, prikazujemo\\. Ti krv, muku$",
+   "i Spasitelju! (300 dana oprosta, kolikogod puta ovu molitvicu skrušeno i pobožno izmoliš. Pio VII. 20. trav. 1807.).\n\nTebe dakle molimo, dođi u pomoć dušama, koje još u čistilištu trpe, koje si Ti svojom dragocjenom krvlju otkupio.\n\n(300 dana oprosta svaki put. Pijo X. 13. rujna 1908.).\n\nVječni Oče, prikazujem Ti predragocjenu krv Isusa Krista u zadovoljštinu za svoje grijehe i za potrebe sv. Crkve. (Svaki put 100 dana oprosta. Može se namijeniti dušama u čistilištu.).\n\nVječni Oče, prikazujemo Ti krv, muku"
+  ],
+  [
+   "^Prikazna molitva\\.$[\\s\\S]*?^I SMRTI ISUSOVOJ\\.$",
+   "•• Prikazna molitva\n\nO preljubezni Isuse, Spasitelju moj i sve moje! Danas prikazujem Tebi i posvećujem za uvijek vas svoj još preostali život, svoje tijelo sa svim njegovim bijedama, svoju dušu sa svim njezinim slaboćama, sve svoje molitve i poslove i svu ljubav i sve muke i borbe, a osobito svoju smrt sa svim njenim okolnostima, svoju zadnju borbu i svoje posljednje trpljenje. Ja sjedinjujem sve to i svako pojedino s Tvojom ljubavlju, Tvojim ranama i Tvojom dragocjenom krvlju za uvijek i neopazivo. Ako li pak ikada od tuge ili malodušnosti, od putenosti ili uzrujanosti, od boli ili žalosti ne bi na Te mislio, o moj preslatki Isuse, tada — molim te i zaklinjem za Tvoju ljubav i Tvoju svetu krv, opomeni se mene, svojega djeteta i moje današnje posvete. Amen.\n\nMOLITVE NA ČAST PREGORKOJ MUCI\nI SMRTI ISUSOVOJ."
+  ],
+  [
+   "^Litanije o muci i\\. smrti Isusovoj\\.$[\\s\\S]*?^molimo Te, usliši nas ! 0!$",
+   "•• Litanije o muci i smrti Isusovoj\n\nGospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Oče nebeski, Bože! ⏎ Sine, Otkupitelju svijeta, Bože! ⏎ Duše Sveti, Bože! ⏎ Sveto Trojstvo, jedan Bože! ⏎ Isuse, za trideset srebrnjaka prodani, ⏎ Isuse, u vrtu do smrti ožalošćeni, ⏎ Isuse, na molitvi krvavim znojem obliveni, ⏎ Isuse, od Jude himbenim cjelovom izdani, ⏎ Isuse, konopcima kao razbojnik svezani, ⏎ Isuse, na sud Anin i Kaifin potezani, ⏎ Isuse, od sluge teškom zaušnicom udarani, ⏎ Isuse, od Kaife bogopsovkom okrivljeni, ⏎ Isuse, u Tvoj nebeski obraz popljuvani, ⏎ Isuse, prikrivenim obrazom i zaušnicama napastovani, ⏎ Isuse, od Petra tri put zatajeni, ⏎ Isuse, od Iruda kao lud u bijeloj sviti poruženi, ⏎ Isuse, Pilatu kao zločinac predani, ⏎ Isuse, gori od Barabe ubojice procijenjeni, ⏎ Isuse, preljutim bičevima rastrgani, ⏎ Isuse, za pogrdu crvenom haljinom zaodjeveni, ⏎ Isuse, trnjem prenemilostivo okrunjeni, ⏎ Isuse, od dna pete do vrh glave jednom ranom učinjeni, ⏎ Isuse, na pregrdnu smrt nepravedno osuđeni, ⏎ Isuse, pod preteškim križem satrveni, ⏎ Isuse, kao umiljeno janje na krvavu žrtvu povedeni, ⏎ Isuse, čavlima na križ pribijeni, ⏎ Isuse, među dva razbojnika na križu uzdignuti, ⏎ Isuse, na križu poruženi i opsovani, ⏎ Isuse, žučju i octom napojeni, ⏎ Isuse, iz ljubavi k nama na križu umrli, ⏎ Isuse, po smrti svojoj sulicom u prsa ranjeni, ⏎ Isuse, s križa u krilo žalosne Majke položeni, ⏎ Isuse, od žalosne Majke Svoje groznim suzama oplakani, ⏎ Isuse, u novi grob ukopani, ⏎ smiluj nam se! ⏎ Milostiv budi, oprosti nam, Isuse! ⏎ Milostiv budi, usliši nas, Isuse! ⏎ Od svakoga zla, ⏎ Od svakoga grijeha, ⏎ Od nagle i nepripravne smrti, ⏎ Od smrti vječne, ⏎ Za pregorku muku i smrt svoju, ⏎ Za predragocjenu krv Svoju na križu prolivenu, ⏎ Za pet smrtnih rana Svojih, ⏎ Za boli prežalosne Majke Svoje, ⏎ oslobodi nas, Isuse! ⏎ Mi griješnici, ⏎ Da se dostojiš vazdašnje živo spominjanje krvi i muke i smrti Svoje u našem srcu probuditi, ⏎ Da se dostojiš pravu pokoru i sretnu nam smrt milostivo dopustiti, ⏎ Da se dostojiš u Svojoj svetoj milosti i ljubavi nas uzdržati, ⏎ Da se dostojiš svim vjernim mrtvima pokoj vječni darovati, ⏎ molimo Te, usliši nas! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, oprosti nam, Isuse! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, usliši nas, Isuse! ⏎ Jaganjče Božji, koji oduzimaš grijehe svijeta, smiluj nam se, Isuse! ⏎ Kriste, čuj nas! ⏎ Kriste, usliši nas! ⏎ Gospodine, smiluj se! ⏎ Kriste, smiluj se! ⏎ Gospodine, smiluj se! ⏎ Oče naš. Zdravo Marijo. ⏎ Klanjamo Ti se, Kriste, i blagoslivamo Te, jer si svojim svetim križem svijet otkupio. ⏎ Gospodine, usliši molitvu moju! ⏎ I vapaj moj neka k Tebi dođe!"
+  ],
+  [
+   "^62$[\\s\\S]*?^našem\\. Amen\\.$",
+   "Pomolimo se. Gospodine Isuse Kriste, Otkupitelju svijeta, koji si presvetu krv Svoju prolio za otpuštanje grijeha, Tebe ponizno molimo za onu pregorku muku, koju si za nas na križu umirući podnio, smiluj se nama, i prinesi za nas Ocu nebeskomu neprocjenjeno dostojanstvo krvi, muke i smrti Svoje, da sretno preminemo s ovoga svijeta i otkupljenja Tvojega dionici postanemo na vijeke. Koji s Ocem i Duhom svetim živiš i kraljuješ u vijeke vjekova. Amen.\n\nMoli za nas, sveta Bogorodice! ⏎ Sada i na čas smrti naše.\n\nPomolimo se. Neka moli za nas, prosimo, Gospodine, sada i na čas smrti naše pred dobrotom Tvojom Blažena Djevica Marija, majka Tvoja, kojoj presvetu dušu prođe mač boli u vrijeme muke i smrti Tvoje, kad s najvećom samilosti promatraše, gdje dragocjenu krvcu Svoju prolijevaš do zadnje kapi za spasenje naše. Koji živiš i kraljuješ u vijeke vijeka. Amen.\n\nPomolimo se. Bože, koji si jedinorođenoga Sina svoga mukom i prolivenom krvi iz pet rana njegovih čovječansku narav grijehom izgubljenu ispravio, udijeli nam, molimo, da koji primljene od njega rane štujemo na zemlji, dostojni budemo neprocjenjene krvi njegove plod zadobiti na nebu. Po istom Kristu Gospodinu našem. Amen."
+  ],
+  [
+   "^Molitva o pojedinim člancima muke Isusove\\.$[\\s\\S]*?^a$",
+   "•• Molitva o pojedinim člancima muke Isusove\n\n(300 dana oprosta jednom na dan; ako se cijeli mjesec moli svaki dan, potpuni oprost na jedan od zadnja tri dana u mjesecu uz običajne uvjete: ispovijed i sv. pričest. Pijo VII. 25. 8. 1820.).\n\nBože, koji si za otkupljenje svijeta htio da se rodiš i da budeš obrezan, zabačen od Židova, od izdajnika Jude poljupcem izdan, užetima vezan, da te poput nedužnog janjeta vode za žrtvu, da te nedostojno izlože pogledima Ane, Kajfe, Pilata i Heroda, optuže od lažnih svjedoka, da te muče bičevima i porugama, popljuju, trnjem krune, zaušnicama tuku, trskom udaraju, lice ti zastru, da ti odijelo svuku, na križ te čavlima pribiju, na križ te uzdignu, da te ubroje među razbojnike, napoje žučju i octom i sulicom probodu; ti, Gospodine, po ovim presvetim mukama svojim, što ih se ja nevrijedan spominjem, i po svetom križu i smrti svojoj, oslobodi me muka paklenih i udostoj se tamo uvesti me kamo si uveo razbojnika s tobom razapeta. Koji s Ocem i Duhom svetim živiš i kraljuješ Bog po sve vijeke vjekova. Amen. (Dodaj još 5 puta Očenaš, Zdravo Marijo i Slava Ocu.).\n\n•• Molitvice sv. Grgura o Muci Gospodinovoj\n\nO Gospodine Isuse Kriste! Klanjam se Tebi na križu obješenu i trnovom krunom okrunjenu; molim te, da me križ tvoj oslobodi od anđela kazne. Amen. Oče naš.\n\nO Gospodine Isuse Kriste! Klanjam se Tebi na križu ranjenom, žučju i octom napojenomu; molim Te, da rane tvoje budu lijek duše moje. Amen. Oče naš.\n\nO Gospodine Isuse Kriste! Poradi one gorčine, što si ju podnio radi mene bijednika na križu, osobito onaj čas, kada je preplemenita duša tvoja izašla iz blagoslovenog tijela tvoga; molim te, smiluj se duši mojoj, kad bude izlazila iz tijela, i uvedi je u život vječni. Amen. Oče naš."
+  ],
+  [
+   "^Druga molitva raspetomu Isusu za sretnu$[\\s\\S]*?^se sadašnjega ovoga zaziva moga: i$",
+   "•• Druga molitva raspetomu Isusu za sretnu smrt\n\n(300 dana oprosta jedamput na dan, a u godini dvaputa potpuni oprost uz obične uvjete.).\n\nRaspeti moj Isuse! Primi milostivo ovu molitvu, koju sada k Tebi upravljam za smrtni čas života moga, kada će pomanjkati sva sjetila moja.\n\nKada dakle, preslatki Isuse, nemoćne i oborene oči moje ne budu mogle više Tebe gledati: spomeni se žarkoga onoga pogleda, koji sada k Tebi obraćam, i smiluj mi se!\n\nKada se osuše usne moje, te ne budem mogao više presvetih rana Tvojih poljubiti: spomeni se žarkih onih cjelova, koje na presvete rane Tvoje sada pritiskujem, i smiluj mi se!\n\nKada oleđene ruke moje, te ne budem mogao više njima zagrliti križa Tvoga: spomeni se one ljubavi, kojom te sada grlim i smiluj mi se!\n\nKada napokon oteče i ukoči se jezik moj, a ja više ne budem mogao govoriti, spomeni se sadašnjega ovoga zaziva moga:\n\nIsuse, Marijo i Josipe, vama izručam dušu svoju!"
+  ],
+  [
+   "si dana oprosta, jednom u danu\\. Pijo 4\\. VII\\. \\.",
+   "(300 dana oprosta, jednom u danu. Pijo 4. VII."
+  ],
+  [
+   "otajstvo imuke",
+   "Kako ovako otajstvo muke"
+  ],
+  [
+   "kacgod se ove molitve skrušeno",
+   "kadgod se ove molitve skrušena"
+  ],
   [
    "^kupio, \\.\\. \\|.*$",
    "kupio.\n"
@@ -43,10 +111,6 @@
   [
    "^Božja u neizmjerno,.*$",
    "Božja u neizmjerno.\n"
-  ],
-  [
-   "^vama osim Isusa Krista i to raspetoga[^\\n]*\\n+1, 2\\.\\)\\. A propovijedajući[\\s\\S]*?riječi sv\\. Pavla Židovima ?:",
-   "vama osim Isusa Krista i to raspetoga.\" (1 Kor.,\n1, 2.).\n\n"
   ],
   [
    "^čina, ?\\|?$",
@@ -65,10 +129,6 @@
    "\n7. O Isuse, živote"
   ],
   [
-   "^i Spasitelju! \\(300 dana oprosta, kolikogod[\\s\\S]*?1807\\.\\)\\. ?,?",
-   "i Spasitelju!\n"
-  ],
-  [
    "^ljuto ne ucviliš,.*$",
    "ljuto ne ucviliš.\n"
   ],
@@ -79,10 +139,6 @@
   [
    "^(?:\\W*)(Klanjamo ti se,? Kriste, i blagosivamo te[.,])\\W*\\n+\\W*(Jer s[iu] svojim svetim križem svijet otku)-?\\n?pio[.! ]*(?:\\n?(?:ai|Ik))? *$",
    "\n\\1 \\2pio.\n"
-  ],
-  [
-   "^(grijehe i za potrebe sv\\. Crkve:)[^\\n]*\\n+dana oprosta[^\\n]*\\n+čistilištu\\.\\)[^\\n]*\\n+o? ?",
-   "grijehe i za potrebe sv. Crkve.\n\n"
   ],
   [
    "^(\\([1]00 dan oprosta)",
@@ -169,10 +225,6 @@
    "Amen."
   ],
   [
-   "^PROMATRANJA\\n[\\s\\S]*?^O štovanju presv\\. krvi Isusove\\.$",
-   "Promatranja o predragocijenoj krvi\n\nO štovanju presv. krvi Isusove.\n"
-  ],
-  [
    "^Ostaci presv\\. krvi\\. — Čašćenje presv\\. krvi\\n+u Ludbregu\\.",
    "\nOstaci presv. krvi. — Čašćenje presv. krvi u Ludbregu.\n"
   ],
@@ -202,82 +254,22 @@
   ],
   [
    "^Molitva presvetoj Krvi protiv sedam glavnih\\n+grijeha\\.\\n\\(Prema Kani[^\\n]*",
-   "\nMolitva presvetoj Krvi protiv sedam glavnih grijeha.\n"
+   "\nMolitva presvetoj Krvi protiv sedam glavnih grijeha.\n\n(Prema Kanižlićevom molitveniku).\n"
   ],
   [
    "^Pozdrav svetih rana\\.\\n+\\(Iz Kani[^\\n]*\\n+EVO o prel",
-   "\nPozdrav svetih rana.\n\nEvo o prel"
+   "\nPozdrav svetih rana.\n\n(Iz Kanižlićeva molitvenika.)\n\nEvo o prel"
   ],
   [
    "^Molitva sv\\. Anzeima.*$",
    "\nMolitva sv. Anzelma.\n"
   ],
   [
-   "^ujmo jedan lijepi primjer:[\\s\\S]*?^(?=Više puta molimo molitvicu)",
-   "\n"
-  ],
-  [
-   "^Litanije presv\\. krvi Isusa Krista,[\\s\\S]*?^(?=Sedam prinosa predragocjene)",
-   "\n"
-  ],
-  [
-   "^(Sedam prinosa predragocjene krvi Isusove\\.)[\\s\\S]*?^(?=3\\. Vječni Oče, ja Ti)",
-   "\\1\n\n"
-  ],
-  [
-   "^— čuvaj nas od svakoga[\\s\\S]*?^(?=5\\. Vječni Oče! Ukaži)",
-   "\n"
-  ],
-  [
-   "^Prikazna molitva\\.[\\s\\S]*?^(?=Vjenčić molitava\\. Molitve na čast pregorkoj)",
-   "\n"
-  ],
-  [
-   "^Litanije o muci i\\. smrti[\\s\\S]*?^(?=Molitva sv\\. Anzelma)",
-   "\n"
-  ],
-  [
-   "^Molitva o pojedinim člancima[\\s\\S]*?^(?=Molitvice sv\\. Grgura)",
-   "\n"
-  ],
-  [
-   "^(Molitvice sv\\. Grgura o Muci Gospodinovoj\\.)[\\s\\S]*?^Q (?=Gospodine Isuse Kriste)",
-   "\\1\n\nO "
-  ],
-  [
-   "^Druga molitva raspetomu Isusu[\\s\\S]*?^(?=Na čast Isusu u presv)",
-   "\n"
-  ],
-  [
-   "^Sv\\. Crkva je ovu pobožnost obdarila mnogim[\\s\\S]*?^(?=Molitva pristupna)",
-   "\n"
-  ],
-  [
    "^Uzdasi k presvetoj",
    "\nUzdasi k presvetoj"
   ],
   [
-   "\\n+\\([^()]*?(?:oprost|dana? op)[^()]*(?:\\([^()]*\\)[^()]*)*\\)\\W*$",
-   ""
-  ],
-  [
-   "\\(100 dana oprosta\\)\\.",
-   ""
-  ],
-  [
-   "^ana oprosta svaki put\\.[^\\n]*\\n+19089[^\\n]*$",
-   ""
-  ],
-  [
-   "^si dana oprosta, jednom[^\\n]*\\n+1815[^\\n]*$",
-   ""
-  ],
-  [
-   "^\\(Svaki put 100 dana oprosta\\. Pijo IX[\\s\\S]*?Asiškoga\\.\\)\\.",
-   ""
-  ],
-  [
-   "^\\.? ?(?:kreno vat st ag Ta a|LA|Ju|m\\.?|£|> u|> e|- |x žu omagoaja|Idući k prvom stajal.*|Klečeći pred velikim oltarom\\.|\\+ Amen\\.)$",
+   "^\\.? ?(?:kreno vat st ag Ta a|LA|Ju|m\\.?|£|> u|> e|- |x žu omagoaja|\\+ Amen\\.)$",
    ""
   ],
   [
@@ -1197,6 +1189,14 @@
   [
    "vječni\\. —— A da",
    "vječni. — A da"
+  ],
+  [
+   "^Kako ovako ",
+   ""
+  ],
+  [
+   "Kako ovako ",
+   ""
   ]
  ],
  "names": [

@@ -4,7 +4,7 @@
  "dates": "1723. – iza 1782.",
  "about": "Benediktinac iz samostana u Sankt Gallenu",
  "translator": "Sestre Krvi Isusove u Banjoj Luci; himne, pretpjeve i dio psalama Petar Angjelić; dio psalama iz Vatančićeva psaltira",
- "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju. Zazivi „Gospodine, otvori usne moje“, koji se ponavljaju na početku svakoga sata, ovdje su ispušteni",
+ "edition": "Krk, Kurykta, bez godine (predgovor prijevodu od 11. lipnja 1904.); po 31. njemačkom izdanju",
  "written": "18. stoljeće",
  "shelf": "classics",
  "order": 50,
@@ -362,14 +362,6 @@
   [
    "^(F|¥|y|Y|\\?•|JP|^7|i')[.,]* (?=[A-ZČĆŠŽĐ])",
    "V. "
-  ],
-  [
-   "^\\((Vcrbum|En ut|O esca|Jesu dec|Salve,|Vcxilla|Equis|Adoro Te|Quam rec|Memento|Creator|Pange|Aeterne|Sacris|Crux).{3,40}$",
-   ""
-  ],
-  [
-   "^\\(\\d+ dana oprosta.{0,60}$",
-   ""
   ]
  ],
  "fix": [
@@ -387,10 +379,6 @@
   ],
   [
    " !§£■§",
-   ""
-  ],
-  [
-   "^Gospodine[.,]? otvori usne mo[\\s\\S]{0,60}?navij?[\\s\\S]*$",
    ""
   ],
   [
@@ -1928,6 +1916,78 @@
   [
    "(?<![\\w])zadnji put(?!\\w)",
    "zadnji put"
+  ],
+  [
+   "\\(Vcrbum supernum",
+   "(Verbum supernum"
+  ],
+  [
+   "Jesu decus Angelicura",
+   "Jesu decus Angelicum"
+  ],
+  [
+   "Jesu sumrac bonus",
+   "Jesu summe bonus"
+  ],
+  [
+   "Salve, cupot",
+   "Salve, caput"
+  ],
+  [
+   "\\(Vcxilla",
+   "(Vexilla"
+  ],
+  [
+   "Adoro Te devole",
+   "Adoro Te devote"
+  ],
+  [
+   "lingua' gloriosi",
+   "lingua gloriosi"
+  ],
+  [
+   "\\s*(?:\\\\n|\\n|⏎)\\s*6\\^6(?=\\s*(?:\\\\n|\\n|⏎))",
+   ""
+  ],
+  [
+   "\\(En ut saperba",
+   "(En ut superba"
+  ],
+  [
+   "otvori usne mojel",
+   "otvori usne moje!"
+  ],
+  [
+   "slavu Tvojul",
+   "slavu Tvoju!"
+  ],
+  [
+   "(?<=slavu Tvoju) I(?=\\s*(?:\\\\n|\\n|⏎))",
+   "!"
+  ],
+  [
+   "(?<=pomoć mi priteci) I(?=\\s*(?:\\\\n|\\n|⏎))",
+   "!"
+  ],
+  [
+   "Ocu i Sidu",
+   "Ocu i Sinu"
+  ],
+  [
+   "i Dubu Svetomu",
+   "i Duhu Svetomu"
+  ],
+  [
+   "I sta će moja naviješćati",
+   "I usta će moja naviješćati"
+  ],
+  [
+   "(?<=vazda) 1 u vijeke",
+   " i u vijeke"
+  ],
+  [
+   "tako? o i(?=\\s*(?:\\\\n|\\n|⏎)vazda)|ta o i(?=\\s*(?:\\\\n|\\n|⏎))",
+   "tako i"
   ]
  ],
  "names": [

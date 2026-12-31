@@ -4,7 +4,7 @@
  "dates": "19. stoljeće",
  "about": "Franjevac trećoredac, sastavljač priručnika Počasne straže Srca Isusova",
  "translator": "",
- "edition": "Zagreb, tisak i naklada Antuna Scholza, 1899. Ustrojstvo bratovštine, oprosti, staroslavenska misa i litanije izostavljeni su; mjesta kojima je u skenu odrezan rub stranice označena su s […].",
+ "edition": "Zagreb, tisak i naklada Antuna Scholza, 1899.",
  "written": "oko 1897.",
  "shelf": "classics",
  "order": 75,
@@ -12,62 +12,501 @@
  "file": 0,
  "evidence": "Naslovna strana: „Živio Isus! Priručnik Počasne Straže Presvetoga Srca Isusova. S odobrenjem crkvene Oblasti. Priredio jedan Svećenik Samostanskog Trećeg Reda Sv. Franje. Zagreb. Tisak i naklada Antuna Scholza 1899.“ Dozvola Krčkoga biskupskog ordinarijata od 27. srpnja 1897.; redovničko dopuštenje, Zadar, 8. kolovoza 1897.: „sastavljen od našeg Redovnika F. S. D.“ Predgovor je potpisan „Fr. S. D.“; puno ime nije navedeno.",
  "rights": "Sastavljač je poznat samo po slovima F. S. D.; knjiga je tiskana 1899.",
- "start": "^§1 Dan Po",
+ "start": "^• Priručnik",
  "stop": "^KAZALO",
  "heads": [
   [
    1,
-   "^§1 "
+   "^• "
   ],
   [
    2,
-   "^§2 "
+   "^•• "
+  ],
+  [
+   3,
+   "^••• "
   ]
  ],
  "titled": false,
  "poems": 40,
- "cuts": [
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ],
-  [
-   "^§X",
-   "^§[12] "
-  ]
- ],
+ "cuts": [],
  "text": [
   [
+   "^K B: 1112\\.$[\\s\\S]*?^U vod\\.$",
+   "• Priručnik Počasne Straže Presvetoga Srca Isusova\n\nDragovoljno dozvoljuje se tisak ove pobožne knjige. Od biskupskoga ordinarijata. U Krku, dne 27. julija 1897. Antun, biskup.\n\nRazgledan ovi »Priručnik« sastavljen od našeg Redovnika F. S. D. dopuštamo da se tiska. Iz č. Namastira Sv. Mihovila. Zadar, 8. kolovoza 1897. Fr. Carevko Buić, redodržavnik.\n\n• Pobožna Zadruga Počasne Straže Presvetog Srca Isusova\n\n•• Uvod"
+  ],
+  [
+   "^Fr\\. 8\\. D,$[\\s\\S]*?^Isusova\\.$",
+   "Kako ovako Fr. S. D.\n\n• Prvi dio\n\n•• 1. Poviest Počasne Straže Srca Isusova"
+  ],
+  [
+   "^2\\. U čem sastoji Počasna Straža\\.$[\\s\\S]*?^\\. Eda se temeljito shvati jezgra$",
+   "•• 2. U čem sastoji Počasna Straža\n\nEda se temeljito shvati jezgra"
+  ],
+  [
+   "^3\\. Ustrojstvo Počasne Straže\\.$",
+   "•• 3. Ustrojstvo Počasne Straže"
+  ],
+  [
+   "^4\\. Osnovanje Počasne Straže\\.$",
+   "•• 4. Osnovanje Počasne Straže"
+  ],
+  [
+   "^š nima svi grješnici i bezbošci ;$",
+   "š njima svi grješnici i bezbošci;"
+  ],
+  [
+   "^\\. ob desnu Oca čašćen od angjelske$",
+   "ob desnu Oca čašćen od angjelske"
+  ],
+  [
+   "^Cc\\) Sveti Franjo Asiški$",
+   "Kako ovako c) Sveti Franjo Asiški"
+  ],
+  [
+   "^tohraništa, gdje je neprestano po\\-$",
+   "tohraništa, gdje je neprestano po-"
+  ],
+  [
+   "^grdjivan, zanemaren i$",
+   "grdjivan, zanemaren i svakojako"
+  ],
+  [
+   "^skromno i tiho je na ovom zemalj\\-$",
+   "skromno i tiho je na ovom zemalj-"
+  ],
+  [
+   "^našu, bijaše raspalila i ranila Srce >$",
+   "našu, bijaše raspalila i ranila Srce"
+  ],
+  [
+   "^milujući i žaleći dragoga Isusa; ovi\\.$",
+   "milujući i žaleći dragoga Isusa; ovi"
+  ],
+  [
+   "^rieči i strasti\\. Cesto iskaljuju svoju$",
+   "rieči i strasti. Često iskaljuju svoju"
+  ],
+  [
+   "^je lsus u svako doba vojsku sebi$",
+   "je Isus u svako doba vojsku sebi"
+  ],
+  [
+   "^od uajmlagjih Pukovnija, koje vo\\-$",
+   "od najmlagjih Pukovnija, koje vo-"
+  ],
+  [
+   "^Juu na obranu časti i slave Go\\.$",
+   "juju na obranu časti i slave Go-"
+  ],
+  [
+   "^Krv i Vodu što iz Rane Srca Isu\\.$",
+   "Krv i Vodu što iz Rane Srca Isu-"
+  ],
+  [
+   "^Za griehe svih ljudi\\. U tu Svrhu$",
+   "za griehe svih ljudi. U tu svrhu"
+  ],
+  [
+   "^\"sat na dan do žrtvenika gdje Isus$",
+   "sat na dan do žrtvenika gdje Isus"
+  ],
+  [
+   "^Žžanska Ljubav prama nama\\.$",
+   "Kako ovako žanska Ljubav prama nama."
+  ],
+  [
+   "^! > Prama ovomu nevidljivomu pred\\-$",
+   "Prama ovomu nevidljivomu pred-"
+  ],
+  [
+   "^ometu, koji ima bezbroj stepena,$",
+   "metu, koji ima bezbroj stepena,"
+  ],
+  [
+   "^Svieta sačinjavaju one odabrane$",
+   "svieta sačinjavaju one odabrane"
+  ],
+  [
+   "^Šš njim prikazuju vječnomu ocu kao \\-$",
+   "š njim prikazuju vječnomu ocu kao"
+  ],
+  [
+   "^kršćanske savršenosti, Počasna je$",
+   "kršćanske savršenosti. Počasna je"
+  ],
+  [
+   "^smakni, propni ga\\. Proti ovomu$",
+   "smakni, propni ga. Proti ovomu"
+  ],
+  [
+   "^Prkos dušmanima svojim, to bla\\-$",
+   "prkos dušmanima svojim, to bla-"
+  ],
+  [
+   "^gareta,$",
+   "Kako ovako gareta."
+  ],
+  [
+   "^sa zaručnikom svojim\\. Sta imaju$",
+   "sa zaručnikom svojim. Šta imaju"
+  ],
+  [
+   "^u Životu Isusovu, pa i mi nemo\\-$",
+   "u životu Isusovu, pa i mi nemo-"
+  ],
+  [
+   "^vrata nebeskog Jerusolima, i dva\\.$",
+   "vrata nebeskog Jerusolima, i dva-"
+  ],
+  [
+   "^pismo označuje vrieme OVOg Života,$",
+   "pismo označuje vrieme ovog života,"
+  ],
+  [
+   "^beznog Srca njegova, Kod Počasne$",
+   "beznog Srca njegova. Kod Počasne"
+  ],
+  [
+   "^Svojoj časnoj službi\\. Od ove raz\\.$",
+   "svojoj časnoj službi. Od ove raz-"
+  ],
+  [
+   "^javuo izložen u crkvi ili kapeli u$",
+   "javno izložen u crkvi ili kapeli u"
+  ],
+  [
+   "^0—7 sa Gospostvima, od 7\\-—8 sa$",
+   "Kako ovako 6—7 sa Gospostvima, od 7—8 sa"
+  ],
+  [
+   "^od 9\\-—10 sa Poglavarstvima, od$",
+   "Kako ovako od 9—10 sa Poglavarstvima, od"
+  ],
+  [
+   "^10—11 sa Arhangjelima, od 11\\.—12$",
+   "10—11 sa Arhangjelima, od 11—12"
+  ],
+  [
+   "^sa Angjelima\\. '$",
+   "Kako ovako sa Angjelima."
+  ],
+  [
+   "^\\.5\\. Naša lozinka i usklik, nemože$",
+   "5. Naša lozinka i usklik, nemože"
+  ],
+  [
+   "^usklikom članovi megjusobuo spo\\-$",
+   "usklikom članovi megjusobno spo-"
+  ],
+  [
+   "^znaju\\. i pozdravljaju; ovaj usklik$",
+   "znaju i pozdravljaju; ovaj usklik"
+  ],
+  [
+   "^čeiku naših govora, kako je i na$",
+   "četku naših govora, kako je i na"
+  ],
+  [
+   "^O upravi, ustanovama itd\\.$",
+   "Kako ovako o upravi, ustanovama itd."
+  ],
+  [
+   "^2\\. Biskup koji želi da u nje\\- \\|$",
+   "Kako ovako 2. Biskup koji želi da u nje-"
+  ],
+  [
+   "^megju biskupom, bratovštinam, po\\-$",
+   "megju biskupom, bratovštinam, po-"
+  ],
+  [
+   "^svakog mjeseca Mogu si imenovati$",
+   "svakog mjeseca. Mogu si imenovati"
+  ],
+  [
+   "^Svrhu poslati Odluku Podig\\.$",
+   "Kako ovako svrhu poslati Odluku Podig-"
+  ],
+  [
+   "^one Države\\.\\*\\)$",
+   "Kako ovako one Države."
+  ],
+  [
+   "^Pridruženja,$",
+   "Kako ovako Pridruženja,"
+  ],
+  [
+   "^€\\) koju, ujedno sa ustanovama$",
+   "Kako ovako c) koju, ujedno sa ustanovama"
+  ],
+  [
+   "^Upravitelja, b\\) list\" posinovljenja,$",
+   "Upravitelja, b) list posinovljenja,"
+  ],
+  [
+   "^zanskcm upravitelju, d\\) da imena$",
+   "zanskom upravitelju, d) da imena"
+  ],
+  [
+   "^istih: članova dva tri puta godimice$",
+   "istih članova dva tri puta godimice"
+  ],
+  [
+   "^štine da budu unesena u zapisnik,\\*\\)$",
+   "štine da budu unesena u zapisnik."
+  ],
+  [
+   "^S pukom, Poradi časti daje se taj$",
+   "s pukom. Poradi časti daje se taj"
+  ],
+  [
+   "^i ovim sličnima, te Po izboru od\\-$",
+   "i ovim sličnima, te po izboru od-"
+  ],
+  [
+   "^ličnim i poduzetnim vjernicima,$",
+   "ličnim i poduzetnim vjernicima."
+  ],
+  [
+   "^koje ciene dostojnim da budu čla\\.$",
+   "koje ciene dostojnim da budu čla-"
+  ],
+  [
+   "^upravitelju; d\\) Razglasivati će na\\.$",
+   "upravitelju; d) Razglasivati će na-"
+  ],
+  [
+   "^revnost megju članovima; £\\) u$",
+   "Kako ovako revnost megju članovima; e) u"
+  ],
+  [
+   "^čelu lista lozinku: Živio Isus!; 1\\)$",
+   "čelu lista lozinku: Živio Isus!; f)"
+  ],
+  [
+   "^nomu Upravitelju, \\.$",
+   "Kako ovako nomu Upravitelju."
+  ],
+  [
+   "^obilnija nagrada, —— :$",
+   "Kako ovako obilnija nagrada."
+  ],
+  [
+   "^biskup potvrdi za svoju biskupiju,$[\\s\\S]*?^Pričešću; — poslije mise molitve$",
+   "biskup potvrdi za svoju biskupiju.\n\n•• Ustanove Pobožne Zadruge Počasne Straže Srca Isusova osnovane u crkvi ..... odlukom Presvjetlog Biskupa ...\n\n1. Svrha ove pobožne zadruge jest sakupiti svaki dan i na svaku uru dneva okolo probogjenog Srca Isusova srca vjerna i pobožna, koja će mu svojim klanjanjem i ljubavlju naknaditi za nehajstvo i uvrjede, što ih prima u presv. oltarskom Sakramentu na uzdarje svojih dobročinstva.\n\n2. Članovi odaberu jednu uru na dan, koju daju zabilježiti na Dobniku. Kroz tu uru baveći se svejedno svojim poslom, nastoje češće pomišljati na G. N. Isukrsta, posvećujući mu za taj sat osobitim načinom svoje misli, djela i nevolje, a nada sve srce i ljubav svoju.\n\n3. Dobnik, sa imenima članova, bit će izložen u Kapeli namjenjenoj Počasnoj Straži.\n\n4. Članovi se sakupljaju svakog prvog petka ili nedjelje u mjesecu na dva javna bogoslužja. U jutro biva sveta Misa (u petak in duplici, Misa votiva S. Cordiss, solemnis cum gloria et Credo) za žive i preminuvše članove sa naknadnom sv. Pričešću; — poslije mise molitve kako niže u ovoj knjižici, i po mogućnosti kratki govor. U večer: molitve, čitanje ili govor i blagoslov Presv. Sakramentom."
+  ],
+  [
+   "^\\.\\.\\.\\.$[\\s\\S]*?^38$",
+   "5. Ništa ne obvezuje pod griehom.\n\n6. Upisanje je besplatno; dobrovoljni prinosi upotrebljavaju se za uzdržanje oltara i širenje ove pobožnosti.\n\n7. Zaštitnici pobožne Zadruge jesu: Mila Gospoja Presv. Srca, Sv. Josip, Sv. Franjo Asiški, Sv. Franjo Saleški i bl. Margareta M. Alacoque.\n\n8. Poglavita svetkovina jest dan Presv. Srca Isusova.\n\n9. Mnogo čašni .... je Upravitelj pobožne Zadruge. Njega može zamjeniti i drugi svećenik."
+  ],
+  [
+   "^5\\. Poglaviti Oprosti i Povlastice podie\\-$[\\s\\S]*?^2, Dan Počasne Straže\\.$",
+   "•• 5. Poglaviti Oprosti i Povlastice podieljene Nadbratovštinam Počasne Straže i njima pridruženim Bratovštinama\n\n••• Potpuni Oprosti\n\n1. Na dan upisanja; uvjeti: ispovied, pričest i moliti se po namjeni Sv. Oca Pape.\n\n2. Na Svetkovinu Srca Isusova, ili sliedeću nedjelju, uvjeti kao gori i pohoditi crkvu bratovštine.\n\n3. Svaki prvi petak ili prvu nedjelju u mjesecu; uvjeti kao pod br. 2.\n\n4. Jednom na mjesec na izbor; istim uvjetima.\n\n5. Jednom na mjesec onima koji budu vjerno danomice ovršivali svoju uru straže, istim uvjetima.\n\nPod istim uvjetima dobivaju članovi potpuni oprost:\n\n6. Na svetkovine Začeća, Porogjenja, Navještenja, očištenja, Uznesenja Bl. Dj. Marije.\n\n7. Na Sve Svete, na mrtvi dan.\n\n8. Na blagdane: Sv. Josipa, sv. Apostola Petra i Pavla.\n\n9. Na dan sv. Ivana Evang. i sv. Grgura.\n\n10. U svakoj od šest nedjelja ili petaka predidućih Svetkovinu Srca Isusova, uvjeti kao gori i pohoditi crkvu gdje se drži pobožnost Srcu Isusovu.\n\n11. Na času smrti ako skrušenim srcem zazoveš ime Isusovo.\n\n••• Djelomični Oprosti\n\n1. Od 30 godina i toliko četrdesetica: na mlado ljeto, tri Kralja, na sedamdeseticu, šezdeseticu, pedeseticu; na veliki petak i veliku subotu; kroz svu osminu Vazmenu, na Markovo, na tri dana prošnja, u nedjelju i osminu Duhova, na Stjepanju, Ivanju i Mladence.\n\n2. Od 15 godina i toliko četrdesetica: Na pepelnicu, u četvrtoj nedjelji Korizme, i trećoj Došašća, na Badnji, na I. i II. misi božićnjoj.\n\n3. Od 10 godina i toliko četrdesetica: Kroz sve ostale dane korizme, na post Duhova, na jesenske i zimske Kvatre, u prvoj, drugoj, četvrtoj nedjelji Došašća.\n\n4. Od 7 godina i toliko četrdesetica: u četiri nedjelje predhodeće svetkovini Presv. Srca, pohodiš li crkvu bratovštine; svakidan devetnice pred Svetkovinom Presv. Srca, pod istim uvjetom.\n\n5. Za svaku uru straže po propisima učinjenu, pomoliš li se za mir, iskorenuće jereza i uzvišenje sv. matere crkve.\n\nOpaske: Svi navedeni oprosti mogu se namjeniti za duše, očistilišta; mjesto da pohodiš crkvu možeš izmoliti jednom Oče naš, Zdravo Marijo i Slava ocu sa molitvicom: Tvog, Isuse, Srca plam — nek razžeže srca nam. Gdje neima crkve bratovštine dobivaju se oprosti ako se pohodi bud koja druga crkva. (Juxta Decr. Congr. Indulg. et Relig. die 14. Augusti 1889.)\n\n• Drugi dio. Počastna Straža u Djelu i Molitvi\n\n•• 1. Ura Straže\n\nPoglavita vježba ove pobožne zadruge sastoji u uri straže. Svaki član odabere jedan sat ob dan ili ob noć, koji će biti posvećen Srcu Isusovu. Obrazac te posvete nalazi se već na upisnom listiću. Da se vjerno spomeneš svaki dan tvoga sata, uzmi koji znak da te dosjeti, budeš li točan, u kratko će ti proći u pohvalnu navadu.\n\nPrikazav usmenom ili unutarnjom molitvicom svoju uru, napreduj naprosto svoj rad obavljajući točno sve svoje zvaničke dužnosti. Nastoj ipak kroz to vrieme pohoditi glavom Isusa u Svetotajstvu; nije li ti to moguće, pohodi ga barem jedan i više puta srcem i pameću. Budi ti preporučeno da često kroz tu uru prineseš žrtvu naknadnicu vječnomu Ocu od Krvi i vode neprocjenjene, u smislu obrasca tiskana na upisnici. Uzor tvomu vladanju za uru straže budi ti sam Isus, predstavljajući si kako je slično djelo Isus obavljao za svog umrlog života, kako bi to obavio da je na tvojem mjestu, dapače kako živi u Svetotajstvu, gdje neprestance vječnome Ocu za nas hvale uzdaje, š njim nas pomiruje; za nas prosi, za nas naknagjuje, pa i ti se š njim združi u istom duhu, radi na slavu božju, blagodareći za dobra prjeta, proseći za nove potrebe, i u duhu pokore i ustrpljenja izplaćivaj dug za griehe, te tješi Presv. Srce za sve uvrjede i bešćašća što prima u tom Svetotajstvu, osobito u tvojem mjestu i od ljudi tvojega stališa.\n\nNe samo k' Isusu na bližem oltaru ima se prenesti srce tvoje, nego jošter k' umirućemu na križu, te promatrati preveliko djelo Ljubavi: otvor Presv. Srca! Adam iz drveta bijaše upio otrov: Isus iz drveta daje nam spasonosnu liekariju; od rebra Adama spavajućega stvorena bi žena, zaručnica njegova; iz boka Isusa uspavana na križu izlazi zaručnica neporočna, sveta crkva, mati naša, sa sedam darova, sedam Sakramenata, kojima se mi na spasenje preporagjamo, peremo i hranimo: Slava i hvala ranjenom Srcu Isusovu!\n\n•• 2. Dan Počasne Straže"
+  ],
+  [
+   "^s\\nj Razne molitre:“$[\\s\\S]*?^meniti,$",
+   "•• Razne molitve\n\n••• 1. Zavjetna Molitva\n\nkojom novi članovi stupaju u Počasnu Stražu.\n\nPreslatki, preljubezni i premili Isuse, ja N. N., da proslavim koliko je do mene, klanjanja vriedno Srce tvoje, da mu iskažem svoju ljubav, te da ga tješim radi zaboravi i neharnosti ljudske, stupam danas svojevoljno i svesrdno u Počasnu Stražu presv. Srca tvoga; i obećajem ti pomoću tvoje svete milosti, da ću bit vjeran od ure... do... ure prije (ili po) podne, koju uzimam za svoju uru straže, te se nalaziti duhom ili tielom pred Svetohraništem, da te častim, ljubim i naknagjujem. Amen. — Tvog, Isuse, Srca plam — nek razžeže srca nam. — Presvetog Srca Gospojo mila — Počasnoj Straži obranom bila. Sv. Josipe, prijatelju Presv. Srca, moli za nas.\n\n••• 2. Posveta ure Straže\n\nGospodine Isuse preslatki moj Spasitelju, ja ti poklanjam ovu uru Straže, kroz koju u družtvu sa... (imenuj svete pokrovitelje odabrane ure) želim osobitim načinom ljubiti, slaviti, a nada sve tješiti božansko Srce tvoje.\n\nPrimi za to misli moje, djelovanje moje i nevolje moje; primi nada sve srce moje, koje ti bezuvjetno poklanjam, proseći te da ga razpališ ognjem tvoje čiste ljubavi.\n\n••• 3. Dragocieno prikazanje Krvi i Vode\n\nOče sveti: primi kao pomirnu žrtvu za potrebe svete crkve i kao naknadu za griehe ljudske neprocienjenu Krv i Vodu, što protekoše iz rane božanskog Srca Isusova, te smiluj se nama.\n\nIsuse moj, preljubezni i preslatki Spasitelju, dopusti da ti poklonim, a po tebi da poklonim vječnomu Ocu, neprocienjenu Krv i Vodu što protekoše iz rane zadane tvomu božanskome Srcu na drvu križa. Udostoj se navratiti tu Krv i Vodu na sve duše, osobito na one jadnih grješnika i na moju. Očisti, preporodi, spasi sve ljude zaslugama svojima. Dozvoli mi napokon da unigjem u ljubezno Srce tvoje i tu da na vieke prebivam. Tako budi.\n\n(Za svaku uru straže 7 godina oprosta, za svako prikazanje 200 dana).\n\n••• 4. Molitva kojom se svako jutro posvećuje djelovanje Srcu Isusovu\n\nGospodine moj Isukrste, ujedno sa onom božanskom namjerom kojom si ti Presvetim Srcem svojim hvalio Boga na ovoj zemlji, a sada ga hvališ u oltarskom Sakramentu po svem svietu do konca vieka, ja za cieli ovaj dan bez ni najmanje iznimke, nasljedujući prečisto Srce bl. Marije neoskvrnute Djeve, poklanjam ti prevelikom radošću, sve moje namjere i misli, sva moja čustva i djela, sve rieči i želje moje.\n\nJa ti prikazujem u tu svrhu nevolje, gorkosti, poniženstva i križe, što ih je tvoja Providnost na mojem putu posadila. Prikazujem ti ih onom namjerom, kojom se prikazuje i žrtvuje samo presveto Srce tvoje. Oh neka moja mala žrtva urodi obilnim blagoslovom po crkvu, za družtvo i po jadne grješnike, braću moju. Primi ju po rukama Marijinim ujedno sa žrtvama neoskvrnutoga Srca njezina. Tako budi. Tvojom žrtvom želim biti — o Isuse plemeniti."
+  ],
+  [
+   "^o\\n\\n\\n57$[\\s\\S]*?^kao niže\\.$",
+   "srca nek ti govori i opetuje neprestance.\n\nLjubim tebe; no previše mlako, ⏎ — Kada ću te ljubit žarko, jako?\n\n•• Pobožnosti za prvi Petak ili prvu Nedjelju u mjesecu\n\nPetak je dan najdraži Srcu Isusovu, kako je to sam izjavio Bl. Margareti. Članovi dakle počasne Straže imaju ga sprovesti u većem sjedinjenju sa Presv. Srcem u duhu naknade. Osobito za prve petke u mjesecu opredjeljena su dva javna bogoslužja, koja će se obaviti u crkvam gdje je utemeljena poč. Straža: jedna u jutro sa naknadom sv. Pričesti, druga u večer istoga dana. Ovima je pobožnostima podieljen potpuni oprost. Ova pobožnost može se služiti i prve sliedeće nedjelje. Ako u istome mjestu opstoji druga bratovština Srca Isusova nek se bogoslužje stopi ujedno. Stoji u volji upravitelja držati se sliedećeg reda ili izmjeniti molitve po svojem razboru.\n\n••• a) Jutarnja pobožnost\n\nKako ovako 1. Zavjetna Misa Presv. Srca.\n\nOpaska: U onim crkvama ili kapelama, gdje svakog prvog petka u mjesecu biskupskom se dozvolom drži javno posebno bogoslužje na čast Božanskog Srca, S. O. Papa dopušta da se čita i zavjetna Misa Presv. Srca, ako u taj dan ne pada koji blagdan Gospodnji ili festum duplex primae vel secundae classis, ili ferija, vigilia, osmina privilegirana. — Odluka urbis et orbis 28. lipnja 1889. — Sveti Zbor nad obredima otpisom 20. svibnja 1890. izjavi da ova misa zavjetna ima se služiti eo ritu quo celebrantur Missae votivae solemniter, to jest sa Gloria, Credo i jednom molitvom:\n\n2. Općenita naknadna pričest; poslije koje svećenik u ime svih ponavlja pristup u zadrugu Poč. Straže sliedećom molitvom:\n\nGospodine Isuse, Spasitelju i Kralju moj! ja ponavljam danas svim srcem učinjenu nakanu da ljubim, slavim i tješim poklona vriedno Srce tvoje u redovima tvoje Počasne Straže. Udostoj se, učitelju blagi, učiniti me sve to vjernijim zaljubljenijim i gorućijim! Podieli, prosim te, ovu milost svim članovima, za preslatko Srce tvoje prečiste Majke. Tako budi.\n\nZa tim nadodaje jednu od sliedećih molitava:\n\n••• Poklon Presv. Srcu kopljem probodenomu\n\nO Isuse toli ljubezni, a toli malo ljubljeni! Mi se ponizno prostiremo po dno tvojeg križa, da zajamčimo božanskomu Srcu tvojemu kopljem otvorenomu i ljubavlju raspaljenu naše najdublje štovanje.\n\nHvala ti preljubezni Spasitelju, što si dopustio da ti vojnik probode božanska prsa i što si nam time otvorio vrata spasa u tajinstvenoj korablji Srca tvoga. Dopusti da se u njem zaklonimo u ove zlosretne dane, da izbjegnemo potopu opačina, koje provališe na zemlju. Mi blagosivamo tisuću puta onaj čas u kojem protekoše pod oštrim kopljem neprocienjena Krv i Voda iz rane udarene Presvetom Srcu tvojem. Udostoj se navrnuti je na spas jadnoga i grješnoga svieta. Operi, očisti, preporodi duše vodom isteklom iz tog pravog vodeništa Siloje. Dopusti Gospodine da mi u nju utopimo opačine naše i svih ljudi, moleći te za neizmjernu ljubav, koja raspaljuje Srce tvoje, da nas jošter spasiš. Napokon, preslatki Isuse, dopusti nam, da izaberemo naš stan u ovom božanskom Srcu za uvjek, tu da probavimo život svoj, i u miru ispustimo dušu svoju. — Tako budi.\n\n••• Naknadna Otprošnja\n\nBožansko Srce Isusovo! ... Srce Žrtvo i posvetilište, ... Srce kraljevsko i sjajno! ... za koje neharni sviet neima van nehajstva i pogrda ... dopusti svojoj Počasnoj Straži da dogje danas do tvojih nogu vapiti milosrgje i otprošnje za izdajstva i svetogrgja kojih si ti žrtva u Svetotajstvu ljubavi svoje.\n\nNaknadna ti počast o Isuse, za psosti kojima bogogrdno odjekuje zemlja.\n\nNaknadna ti počast za pogrgjenja Svetotajstva i blagdana tvojih.\n\nNaknadna ti počast za nečednosti i obeščašćenja mjesta ovoga svetoga.\n\nNaknadna ti počast za nemar, s kojega stoje daleko od tebe toliki kršćani.\n\nNaknadna ti počast, napokon, za sve zločine.\n\nKako ovako Milost i oprost svim ljudima.\n\nA ti Oče sveti, previsoko Veličanstvo toli bezstidno pogrgjeno, deh, poštedi nas, smiluj se obzirom na klanjanja dostojno Srce božanskoga sina tvoga, koje bdije u svetištima cieloga svieta, trajna žrtva za griehe naše!\n\nMi ti prinosimo njegove neizrecive poklone i njegova neprestana prikazivanja! ... Mi ti se predstavljamo odjeveni njegovim zaslugama, njegovom krvlju i ljubavlju njegovom! ...\n\nDeh nek bude uslišan vapaj ove krvi nama na uhar; nek prestanu uvrjede; nek se ukoreni ljubav tvoja, i nek kraljuje u srcima svih ljudi, a svi ljudi kraljevali jednom s tobom u raju. Amen.\n\n••• b) Večernja Pobožnost\n\n1. Prikazanje ure Straže, k. g. — kojoj se nadodaje: Posvuda budi hvaljeno — Presveto Srce Isusovo. — Posvuda budi hvaljeno — Presveto Srce Isusovo. Po tom se može moliti krunica Presv. Srca, kao niže."
+  ],
+  [
+   "^\\|\\n\\n\\n\\|$[\\s\\S]*?^pred izloženim Svetotajstvom\\.$",
+   "Presvetog Srca Gospojo mila — ⏎ Počasnoj Straži obranom bila.\n\nOpaska: Ovdje može Upravitelj držati kratki govor da pouči, obodri, oznani sve što se tiče Počasne Straže. Priopćiti će preporuke za molitve, javiti će prijete milosti od članova; za jedne i druge izmolit će skupština ukupno po koji Oče naš, Zdravu Mariju, Slava ocu.\n\nSliedeća molitva čitati će se svečano i čuvstveno po mogućnosti pred izloženim Svetotajstvom."
+  ],
+  [
+   "^Molitva Naknadnica\\. 3$",
+   "••• Molitva Naknadnica"
+  ],
+  [
+   "^dušnim i svečanim obećanjima, što$[\\s\\S]*?^i kraljuješ u vieke viekova\\. Amen\\.$",
+   "ćemo ti sada učiniti, ganuti božansko Srce tvoje, te isprositi milosrgje za se, za nevoljni i griešni sviet, za sve one koji nemaju sreće da te ljube!\n\nDa u buduće mi ti svi obećajemo:\n\nRadi nemarnosti i nezahvalnosti ljudske: ⏎ Radi zapuštenja u oltarskom Sakramentu: ⏎ Radi zločina grješničkih: ⏎ Radi mržnje bezbožaca: ⏎ Radi psosti, koje se proti tebi rigaju: ⏎ Radi uvrjeda nanesenih tvojemu božanstvu: ⏎ Radi svetogrgja, kojima se obezčašćuje otajstvo tvoje ljubavi: ⏎ Radi nečednosti i nepristojnosti počinjenih u tvojem svetom hramu: ⏎ Radi izdajstva, kojih si ti klanjanja vriedna žrtva: ⏎ Radi hladnoće većeg diela sinova tvojih: ⏎ Radi pogrgjena ljubeznih poziva tvojih: ⏎ Radi nevjernosti onih koji se nazivaju prijateljima tvojima: ⏎ Radi našeg otpora milostima tvojim: ⏎ Radi vlastitih naših nevjera: ⏎ Radi neizrecive tvrdokornosti naše: ⏎ Radi dugog našeg oklievanja da te obljubimo: ⏎ Radi naše mlakosti u svetoj službi tvojoj: ⏎ Radi gorke tuge, koju ti prouzrokuje pogubljenje duša: ⏎ Radi dugog tvojeg čekanja na vratima srdaca naših: ⏎ Radi gorkih odvrgnuća kojima te opajamo: ⏎ Radi ljubeznih uzdisaja tvojih: ⏎ Radi tvojih suza ljubeznica: ⏎ Radi tvojeg ljubeznog robovanja: ⏎ Radi ljubeznog mučeništva tvoga: ⏎ Mi ćemo te tješiti, Gospodine.\n\nMolitva. Božanski Spasitelju Isuse, koji si od Srca vinuo ovu žalostnu tužbu: tražio sam tko da me tješi, a nisam ga našo! ... udostoj se primiti ponizni danak utješenja naših, te nas tako tvrdo ogradi milošću tvojom, da izbjegavajući u naprijed sve što ti može na žao biti, pokažemo se u svačem i svuda vjernim i ljubeznim stražarima tvojim. Mi te zato prosimo za Srce tvoje, mili Isuse, koji si Bog s Ocem i Duhom Svetim, te živiš i kraljuješ u vieke viekova. Amen."
+  ],
+  [
+   "^Na blagoslovu Svetotajstvom$[\\s\\S]*?^Himna Počasne Straže\\.$",
+   "Na blagoslovu Svetotajstvom pjesma: Počitajmo (ili Svetotajstvu dakle ovomu) itd. Za tim se podieli blagoslov.\n\nPresveto Srce Isusovo, smiluj nam se. (Dvaput).\n\nPrečisto Srce Marijino, moli za nas. (Dvaput).\n\nOpaska: Pjevači zapjevaju sliedeću himnu Poč. Straže a u to se diele bodreći listići, po kojim će se članovi ravnat za taj mjesec. Pokraj oltara pripravan je stol sa dvie košarice, članovi redom pristupaju stolu te u praznoj košarici puštaju odrabljeni listić, a iz druge dižu listak, koji im Isus dosudi.\n\n•• Himna Počasne Straže"
+  ],
+  [
+   "^T4$[\\s\\S]*?^Mjesta, društva ili Župe Presv\\. Srcu,$",
+   "•• Svečana Posveta Mjesta, društva ili Župe Presv. Srcu"
+  ],
+  [
+   "^ljudi, kao braće moje\\.$[\\s\\S]*?^po istom K\\. G\\. n\\. Amen\\.$",
+   "Kako ovako ljudi, kao braće moje.\n\nČuvaj nas, brani nas, sahrani nas u božanskom Srcu tvojem do onog blaženog časa kad budemo u nebeskoj otačbini sa angjelima pripjevati za sve vieke:\n\nSlava! Ljubav! Harnost! Hvala bez konca preljubeznomu i prepoljubljenomu Srcu slatkog našeg Spasitelja Isusa. Tako budi — tako budi!\n\n•• Litanije o presv. Srcu Isusovu\n\nKako su bile odobrene od svetog zbora obreda za nekoja mjesta dne 27. lipnja 1898.\n\nGospodine, smiluj se! ⏎ Krste, smiluj se! ⏎ Gospodine smiluj se! ⏎ Krste, čuj nas! ⏎ Krste, usliši nas! ⏎ Oče nebeski Bože, ⏎ Sine odkupitelju svieta Bože, ⏎ Duše sveti Bože, ⏎ Sveto Trojstvo jedan Bože, ⏎ Srce Isusa, Sina Oca vječnoga. ⏎ Srce Isusovo, u utrobi Djevice Majke od Duha Svetoga napravljeno. ⏎ Srce Isusovo, s Riečju božjom bitno sjedinjeno. ⏎ Srce Isusovo, neizmjerno Veličanstvo. ⏎ Srce Isusovo, Hrame sveti Boga. ⏎ Srce Isusovo, Svetohranište previšnjega. ⏎ Srce Isusovo, dome božji i vrata nebeska. ⏎ Srce Isusovo, goruća peća ljubavi. ⏎ Srce Isusovo, prebivalište pravde i ljubavi. ⏎ Srce Isusovo, puno dobrote i ljubavi. ⏎ Srce Isusovo, dubino svake kreposti. ⏎ Srce Isusovo, svake pohvale predostojno. ⏎ Srce Isusovo, kralju i središte svih srdaca. ⏎ Srce Isusovo, u kom je sve blago mudrosti i znanja. ⏎ Srce Isusovo, u kom prebiva sva punoća božanstva. ⏎ Srce Isusovo, u kom se je Otac vrlo nasladio. ⏎ Srce Isusovo, od čije punoće mi smo svi primili. ⏎ Srce Isusovo, željo gora vječnih. ⏎ Srce Isusovo, ustrpljivo i vele milostivo. ⏎ Srce Isusovo, bogato za svih koji te zazivaju. ⏎ Srce Isusovo, izvore života i svetosti. ⏎ Srce Isusovo, pomirenje za griehe naše. ⏎ Srce Isusovo, pogrdami nasićeno. ⏎ Srce Isusovo, za opačine naše skrušeno. ⏎ Srce Isusovo, sve do smrti poslušno. ⏎ Srce Isusovo, kopljem probodeno. ⏎ Srce Isusovo, izvore svake utjehe. ⏎ Srce Isusovo, živote i uskrsnuće naše. ⏎ Srce Isusovo, miru i pomirenje naše. ⏎ Srce Isusovo, žrtvo grješnika. ⏎ Srce Isusovo, spase u te ufajućih. ⏎ Srce Isusovo, ufanje u te umirućih. ⏎ Srce Isusovo slasti svih svetaca. ⏎ smiluj nam se! ⏎ Jaganjče Božji, koji odnimaš griehe svieta; oprosti nam Gospodine. ⏎ Jaganjče Božji, koji odnimaš griehe svieta; usliši nas Gospodine. ⏎ Jaganjče Božji koji odnimaš griehe svieta; smiluj nam se Gospodine. ⏎ Kriste čuj nas! ⏎ Krste usliši nas! ⏎ Gospodine smiluj se! ⏎ Isuse blaga i ponižna Srca ⏎ Učini srca naša po Srcu tvojem.\n\nPomolimo se. Dopusti, molimo te, svemogući Bože, da se mi, koji se presvetim Srcem ljubljenoga Sina tvoga ponosimo, i glavna njegova prama nam dobročinstva spominjemo, njihovim se djelom i plodom razblažimo, po istom K. G. n. Amen."
+  ],
+  [
+   "^Svagdanja Posveta Presv\\. Srcu\\.$[\\s\\S]*?^\\(100 dana oprosta\\)\\.$",
+   "•• Svagdanja Posveta Presv. Srcu\n\nPreljubljeni moj Isuse, ja... da ti se pokažem zahvalnim, te da naknadim za nevjere svoje, prikazujem ti srce moje, i potpuno ti ga posvećujem, i tvojom svetom pomoću odlučujem ne pristati u naprijed na nikakav grieh, (jednom na dan 100 dana oprosta, za mjesec dana pred slikom Srca Isusova potpuni oprost uz obične uvjete) Tvog, Isuse, Srca plam, — nek ražeže srca nam. Slatko Srce Marijino budi moj spas. (za svaku 300 dana oprosta).\n\n•• Za umiruće\n\nO preblagi Isuse, ljubitelju duša, molim te za smrtnu muku presv. Srca tvoga, i za žalosti bezgrješne Majke tvoje: operi krvlju svojom grješnike cieloga svieta, koji su sada na umoru, te će još danas preminuti — Amen. ⏎ Srce Isusovo u smrtnoj muci, ⏎ smiluj se umirućima!\n\nKako ovako (100 dana oprosta)."
+  ],
+  [
+   "^Za pohod Svetotajstva budi$[\\s\\S]*?^PO Sv\\. Alfonzu\\.$",
+   "Za pohod Svetotajstva budi preporučena divna knjižica: Trideset i jedan dan pred Presv. Sakramentom, priredio O. J. Vladić — Sarajevo, tisak Spindler et Löschner 1890. Što mi ovdje donosimo služit će veoma uspješno za pohod i pričest, osobito kad se budu kratkim razmatranjem promozgala navedena čustva.\n\n•• Molitva pri pohodu Svetotajstva po Sv. Alfonzu"
+  ],
+  [
+   "^svetom oltarskom Sakramentu pua$",
+   "svetom oltarskom Sakramentu pun"
+  ],
+  [
+   "^iri uzroka: 1\\. da ti zahvalim na$",
+   "tri uzroka: 1. da ti zahvalim na"
+  ],
+  [
+   "^ie od danas unaprjed učini od mene$",
+   "od danas unaprjed učini od mene"
+  ],
+  [
+   "^njenje tvoje svete yolje\\. Preporu\\-$",
+   "njenje tvoje svete volje. Preporu-"
+  ],
+  [
+   "^cieli mjesec potpuni oprost\\),$",
+   "Kako ovako cieli mjesec potpuni oprost)."
+  ],
+  [
+   "^88$[\\s\\S]*?^svaku molbu, koja od srca dolazi\\.$",
+   "Nu ipak ako ćeš da ti prišapnem koji predmet razgovara, evo ti ih nekoliko, koji će ti moć rabiti za pojedine dane u sedmici.\n\n1. Neimaš li osoba, koje da mi preporučiš? Reci mi, kako se zovu tvoji roditelji, učiteljice, drugarice; kod svakog imena dodaj ono što bi rada da im učinim ... Pitaj, pitaj mnogo i mnogo. Meni su toli draga blagodarna srca, koja za druge sebe zapostavljaju.\n\nGovori mi o svim onima, koji ti čine dobra, o siromasima, kojim bi htjela pomoći, — o bolesnim, koje si vidjela trpjeti, — o grješnicima, koje bi željela obratiti; — ob onim koji te više ne ljube, pa bi ih htjela privesti srcu svomu. Za sve upravi mi kratku vruću molbu, spomeni mi da sam obećao uslišati svaku molbu, koja od srca dolazi."
+  ],
+  [
+   "^dati, a i dajem uviek kada to pod\\-$[\\s\\S]*?^su ti sabitačna: \\| ELLA$",
+   "dati, a i dajem uviek kada to podpomaže da se duše poboljšaju ... Što ćeš dakle kćerko!\n\n3. Imaš li osnova koje ti srce obuzimlju? Nuder mi ih potanko ispripovjedaj. Jesi li zabrinuta za svoje zvanje? Što misliš, što želiš? Bi li rada udovoljiti svojim učiteljicama ... svojoj majci? ... Što ćeš učiniti za njih ... A za me neimaš jedne dobre željice: Zašto ne bi učinila štogod dobra za svoje drugarice? Reci mi što ti je u srcu, što kaniš polučiti? ... kojim ćeš se sredstvima poslužiti? Govori mi o neuspjehu svojih namjera: ja ću ti svemu uzrok otkriti ... Koga zoveš učestnikom svoga djelovanja? Ja sam kćerko gospodar srdaca, te ih blago vodim kud mi drago ... umiri se ... ja ću postaviti uza te osobe koje su ti probitačne."
+  ],
+  [
+   "^ge nemarno ili hladno od tebe odale\\-$",
+   "se nemarno ili hladno od tebe odale-"
+  ],
+  [
+   "^priopćiš\\? Zašto me ne bi učinila$[\\s\\S]*?^mi nevolje tvoje, otkri mi kako si$",
+   "priopćiš? Zašto me ne bi učinila dionikom tvojih radosti? Reci mi sve što te je od jučer obveselilo, obradovalo i jedan ti smiešak izmamilo!\n\nJedan neočekivani posjet, jedna nagrada kojoj se nisi nadala, jedna bojazan koja se je u čas razišla, sretan uspjeh kakve osnove, jedan znak ljubavi, jedan list, jedna uspomena, koju si primila ... Ja sam kćerko moja, koji sam ti to pribavio: zašto da mi se ne pokažeš zahvalnom ... te mi svim srcem ne kažeš: hvala? Jere zahvalnost privlačuje drugo dobročinsvo, i dobročincu je milo što se spominje njegova blagodarnost.\n\n6. Želiš li postići koju krjepost? Trebuješ li moje pomoći? Kaži mi diete, nevolje svoje: očituj se nevino preda mnom ... Nabrajajuć mi nevolje tvoje, otkri mi kako si"
+  ],
+  [
+   "^Zaručnica:$[\\s\\S]*?^Revnosti Srca Isusova, obuzmi srce\\nmoje\\.$",
+   "Kako ovako Zaručnica:\n\nRazumila sam te moj Isuse, nastojat ću se vladati po rieči tvojoj; hvala ti ... ja idem, a ti me blagoslovi.\n\n•• Združenje sa Presv. Srcem\n\nDuboko klanjanje Srca Isusova, ja se s tobom združujem. ⏎ Ljubavi vruća Srca Isusova, ... ja se s tobom itd. ⏎ Revnosti žarka Srca Isusova ... ⏎ Naknade predostojne Srca Isusova, ja se s vama ... ⏎ Zahvale Srca Isusova, ⏎ Pouzdanje stalno Srca Isusova, ⏎ Molitve goruće Srca Isusova, ⏎ Poniznosti smjerna Srca Isusova, ⏎ Mučanje značajno Srca Isusova, ⏎ Posluhu vjerni Srca Isusova, ⏎ Blagosti i miru Srca Isusova, ⏎ Dobroto neizreciva Srca Isusova, ⏎ Milosrgje svestrano Srca Isusova, ⏎ Sabranje duboko Srca Isusova, ⏎ Patnje i žrtve Srca Isusova, ⏎ Ustrpljivosti beskrajna Srca Isusova, ⏎ Boli unutarnje Srca Isusova, ⏎ Pokoravanje čedno Srca Isusova, ⏎ Namjere, želje i voljo Srca Isusova, ja se s vama združujem!\n\n•• Uzdasi k Srcu Isusovu\n\nLjubavi Srca Isusova, ražeži srce moje. ⏎ Blagosti Srca Isusova, napuni srce moje. ⏎ Jakosti Srca Isusova, ohrabri srce moje. ⏎ Milosrgje Srca Isusova, odrieši srce moje. ⏎ Ustrpljivosti Srca Isusova, potrpi srce moje. ⏎ Kraljestvo Srca Isusova, osvoji srce moje. ⏎ Znanosti Srca Isusova, poduči srce moje. ⏎ Voljo Srca Isusova, upravljaj srcem mojim. ⏎ Revnosti Srca Isusova, obuzmi srce moje."
+  ],
+  [
+   "^Četvrt sata s Isusom poslije$[\\s\\S]*?^svete Pričesti\\.$",
+   "•• Četvrt sata s Isusom poslije svete Pričesti"
+  ],
+  [
+   "^Tastužiti\\. — Svetiti ime tvoje, moj$[\\s\\S]*?^da svuda kraljuješš \\.\\.\\. No što$",
+   "rastužiti. — Svetiti ime tvoje, moj Bože, znači izgovarati ga češće. Ja hoću svaki sat imati ga u ustima; kad u meni nastane borba izmegju strasti i dužnosti šaputati ću tiho ove rieči kao amanet sveta života: Isuse blagi i ponizni srcem, smiluj mi se!\n\n3. Pridi kraljestvo tvoje: o Isuse ti si u srcu mojem, ti si dakle u kraljestvu, što si izabrao; kraljuj, molim, uvjek i potpuno. — Tvoje je kraljestvo, blagi Isuse, i srce drugih ljudi. Oh da mogu učiniti da zavladaš i srcima tolikih jadnih nevjernika, do kojih još nije doprla luč tvoga Evangjelja! Da mi je učiniti da kraljuješ u srcu tolikih nesretnika koji su vjeru izgubili! Jadnici, kako im je nesnosan život! Sa vjerom izgubili su i cilj života svoga, izgubili su ufanje u radost, kojoj neima kraja, izgubiše melem koji ublažuje ljudske boli, sve, gotovo sve izgubiše ... Želim Isuse da svuda kraljuješ ... No što"
+  ],
+  [
+   "^li mi koja naredba nenadana i teši “$[\\s\\S]*?^podigni pokunjeno srce moje! Jest,$",
+   "li mi koja naredba nenadana i teška? Ti si, Bože moj, koga ću slušati, komu ću se svegjer i u svačem pokoravati. — Hoćeš li mi poslati kakvo poniženje? Tjelesnih patnja? Žalosnih viesti kojim nisam pripravan? Hoćeš li dopustiti da mi neuspije koji posao? Hoće li mi krivo suditi, zamjeriti; hoću li bit pogrgjen? ... Sve što ti drago Isuse moj; od ovog časa ja sve primam, te ako li iz slabosti plačem, daj oprosti mi, ako pomrmljen zaustavi mrmljanje na usnama mojima, ako izgubim ustrpljenje daj da upoznam da nisam dostojan utjeha tvojih; ako klonem duhom, podigni pokunjeno srce moje! Jest,"
+  ],
+  [
+   "^\\.preljubezniva volja! — Poviše, ako$",
+   "preljubezniva volja! — Poviše, ako"
+  ],
+  [
+   "^\\.da postanem žaludan, da me svak$",
+   "da postanem zaludan, da me svak"
+  ],
+  [
+   "^KR Kruh naš\\. svagdanji daj nam$",
+   "Kako ovako 5. Kruh naš svagdanji daj nam"
+  ],
+  [
+   "^ome, tvoje sam diete, što ti pružam$",
+   "me, tvoje sam diete, što ti pružam"
+  ],
+  [
+   "^ne budi previše obilan ovim te\\.$",
+   "ne budi previše obilan ovim tje-"
+  ],
+  [
+   "^razuma, te\\.nek mi je čitati ili čut;$",
+   "razuma, te nek mi je čitati ili čuti"
+  ],
+  [
+   "^se sad na pričestio, kada ću se\\)$",
+   "se sad na pričestio, kada ću se"
+  ],
+  [
+   "^moć opet pričestitir Ove milosti$",
+   "moć opet pričestiti? Ove milosti"
+  ],
+  [
+   "^da me oslobodiš, sve druge ne\\-$[\\s\\S]*?^Isuse \\.$",
+   "da me oslobodiš, sve druge nevolje nisu van kušnje i spokoravanje; ja ih primam jer mi ih ti šalješ dobri moj Bože! — Ja sada idem o Isuse, ja se dielim od tvog oltara, ali želim da dogješ i ti sa mnom ... Ajdemo raditi ... moliti ... trpjeti ... zajedno.\n\n•• Krunica na čast Presv. Srca Isusova\n\nKako ovako — Bože na pomoć moju nastoj!\n\n— Gospodine na pomoć meni pospješi. — Slava ocu itd.\n\nI. Preljubeznivi moj Isuse, kad promatram tvoje dobro srce, te ga vidim puno milosrgja i blagosti naprama grješnicima, srce se moje uzigrava i napunja pouzdanja da ćeš me dobro primiti. Vajme! Koliko sam grieha počinio! No sada poput Petra i Mandaljene skrušen plačem ih i mrzim, jer su uvrjeda tebi, neizmjerna dobroto. Daj, oprosti mi, molim te za tvoje blago Srce, daj mi umrjeti prije nego li te ikada uvrjedim, a da živem jedino da ti ljubav vratim.\n\n1. Oče naš, pet Slava ocu, i jednom:\n\nTvog, Isuse, Srca plam ⏎ Nek ražeže srca nam!\n\nII. Blagoslivljam, Isuse moj, preponizno Srce tvoje, i zahvaljujem ti što dajuć mi ga za uzor, ne samo me silno nutkaš da ga oponašam, nego jošter ne gledeć na tolika svoja poniženja put mi kažeš i na njem me ravnaš. Luda li mene i neharna! Oh koliko sam puta od njeg sašao! Oprosti mi. Neću više oholosti, već krotkim srcem u poniženju sliedit ću te i postići mir i spasenje. Okriepi me ti, i na vieke ću blagosivati Srce tvoje."
+  ],
+  [
+   "^107$[\\s\\S]*?^\\.\\. kg\\.$",
+   "Oče naš, 5 slava ocu, Tvog, Isuse ... k. g."
+  ],
+  [
+   "^Oče naš, 5 slava ocu, Tvog,$[\\s\\S]*?^Isuse\\.\\.\\. k\\. £\\.$",
+   "Oče naš, 5 slava ocu, Tvog, Isuse ... k. g."
+  ],
+  [
+   "^108$[\\s\\S]*?^vesti, i udieli mi milost da u na\\-\\|$",
+   "vesti, i udieli mi milost da u na-"
+  ],
+  [
+   "^Oče naš, Slava ocu, Tvog,$[\\s\\S]*?^Isuse\\.\\.\\. k\\. g\\.$",
+   "Oče naš, Slava ocu, Tvog, Isuse ... k. g."
+  ],
+  [
+   "^> Oče naš, 5 Slava ocu, Tvog,$[\\s\\S]*?^Spasitelju moj, dopusti mi da klek\\-$",
+   "Oče naš, 5 Slava ocu, Tvog, Isuse .., k. g.\n\nObratimo se k Mariji, njoj se većma posvećujući i uzdajući se u njezino materinsko srce, molimo ju.\n\nPo velikim dostojanstvima preslatkoga srca tvoga, isprosi mi, o velika Majko božja i Majko moja Marijo, pravu i čvrstu ljubav k Presvetomu Srcu Isusa sina tvoga, da u njem sabran sa svojim mislima i čuvstvima, ispunim sve svoje dužnosti, i veselim srcem služim uviek, no osobito danas, Isusu.\n\n— Srce Isusovo goruće ljubavlju za nas. ⏎ — Ražeži srce naše ljubavlju svojom.\n\nPomolimo se. Onim nek nas ognjem, molimo Gospodine, Duh sveti ražeže, koji Gospodin nas Isukrst iz samoga Srca svoga posla na zemlju, i htio je da se silno raspali; koji s tobom žive i kraljuje u jedinstvu istoga Duha Svetoga Bog po sve vieke viekova. Amen.\n\n(300 dana oprosta za svaki put).\n\n•• Ura Sveta\n\nPobožnost ure svete spominje molitvu Isusovu na Gedsemanu u oči svoje smrti u noći od četvrtka na Veliki Petak. Sastoji u tom, što se sprovede jedan sat u razmišljanju i molitvi, po mogućnosti od 11—12 u noći od četvrtka na petak svake sedmice; no može se uzeti svaki drugi sat od večernje četvrtka do zore u petak.\n\nOvu je pobožnost pokrenuo sam Spasitelj, te ju od svoje mile učenice Margarete ovim riečima zatražio.\n\nSvake noći od četvrtka na petak činiti ću te dionicom smrtne tuge, što sam je htjeo pokusiti u vrtu maslinskom ... A da se sa mnom združiš u onoj poniznoj molitvi, koju ćeš tada prikazati Ocu mome, ustati ćeš od jedanaest sati do ponoći, prostrieti ćeš se licem do zemlje, da time ublažiš božju sržbu, proseći milost za grješnike, te da osladiš donekle gorkost što ju oćutih, jer me apoštoli moji zapustiše, te sam im morao predbaciti da nisu bili vriedni jedan sat probdjeti sa mnom. Iz ovih se rieči razumi da je ura sveta izmegju najdražih pobožnosti Srcu Isusovu. Njezina je svrha tješiti ga zbog ljudske neharnosti, naknaditi za uvrjede, isprositi najnužnije milosti umirućima, nevoljnicima, te napokon pobuditi u srcima živo kajanje za griehe.\n\nPreporuča se probaviti svetu uru glavom ili to bar duhom pred Presv. Sakramentom, gdje Isus nastavlja do konca viekova svoje žrtvovanje i hrvanje smrtno.\n\nSvako bogoljubno razmatranje doći će dobro za ovaj sat, no još najbolje promatranje Isusovih boli i čustava na gori maslinskoj. Ovih ti se oris ovdje niže donaša.\n\n••• Pripravna molitva\n\nPreljubezni i prežrtvovani Isuse Spasitelju moj, dopusti mi da klek-"
+  ],
+  [
+   "^tvoje Presvete Duše na gori ma\\-$[\\s\\S]*?^114$",
+   "tvoje Presvete Duše na gori maslinskoj.\n\nO Isuse! preslatki i preucviljeni Učitelju, potrpi me kod sebe ... usliši me ... blagoslovi me ... i utopi me u moru čemera, što će naskoro navaliti i poplaviti preblago Srce tvoje! Amen.\n\n••• Prvi četvrt sata\n\nDuša moja žalosna je do smrti.\n\nPromatrajmo velikog Pokornika ljubavi Isusa, neskvrnutog Jaganjca, koji se predstavlja Ocu svome, opterećen zloćama svega svieta. On je postao grieh za nas, go-"
+  ],
+  [
+   "se kao gnjusnu gubu \\|",
+   "se kao gnjusnu gubu!\n"
+  ],
+  [
+   "^te, Gospodine, ufah \\.\\.\\. va$[\\s\\S]*?^119$",
+   "Kako ovako te, Gospodine, ufah ...\n\n••• Treći četvrt sata\n\nKako to! niste mogli bdjeti jedan sat sa mnom?"
+  ],
+  [
+   "^umirućima, pa i nam kad nadogje$[\\s\\S]*?^mnoštvu dušmana, koji dolažahu da$",
+   "umirućima, pa i nam kad nadogje odlučni čas kad ćemo se morati tebi predstaviti i primiti osudu, kojom ćemo biti čestiti ili biedni za sve vjekove. Amen.\n\n••• Zadnji četvrt sata\n\nGle! sin će čovječji biti predan u ruke griešnika. Ustanite, idimo.\n\nIsus bijaše trikrat zamolio: Oče, ako je moguće, nek mimoide ova čaša, dodajući namah: Ne moja, nego tvoja, Oče, volja neka bude! No sveta volja očeva bijaše da božanski molitelj pogje na smrt, jer je smrt ciena grieha. — Ustanimo, reče apostolom, idimo. Kamo to slatki moj Učitelju i Gospodine? Judi na poljubac, k sudnici, ka stupu, na Kalvarije, na sramotno stratište ... I hodeći u susret mnoštvu dušmana, koji dolažahu da"
+  ],
+  [
+   "^i22$[\\s\\S]*?^ego$",
+   "ga uhvate, — Koga ištete? reče njima. Isusa Nazaranina... Ja sam.\n\nO veliki borioče od ljubavi, o velikodušni vogjo, koji nas pozivaš u svoju pratnju. Evo nas! Tvoji počasni Stražari bit će ti dobri pratioci; uspeti će se s tobom do glavice boli, što no je glavica ljubovnika. Pod tvojim će zapovjedništvom, o kralju neumrli svih viekova, dobri bojak biti, kneza će tmina predobiti, sviet nadvladati, sebi odlučno umrjeti, da uzmognu tebi samomu na vieke živjeti.\n\nKako ovako Idimo i umrimo š njime!\n\nPrenesimo se duhom na Kalvarije, — klanjajmo se božanskomu osugjeniku umirućemu na drvu križa. Ljubav umire od ljubavi! Ah nećemo li i mi odsele živjeti samo da ga ljubimo? Da! na uzdarje predajmo se posve Isusu; i po Njemu, š Njime i u Njemu volji božjoj.\n\nPridružimo naše slabašno prikazanje njegovu neprestanu prikazanju na oltarima. Uzvratimo napokon žrtvu za žrtvu, ljubav za ljubav probodenomu Srcu Isusovu, i pribjegnimo u družtvu Djevice Presvete, sv. Ivana i svete Mandaljene u tu božansku i preslatku ranu, te nikada više ne izlazimo.\n\n••• Zaključak\n\nOče sveti, koji si toliko ljubio sviet, te si dao i žrtvovao za nj Jedinca svoga, mi ti zahvaljujemo za to neiskazano milosrgje. Pošto mi to dostojno nemožemo, zahvaljujemo ti Srcem slatke i svete naše Žrtve! Učiniv se naše otkupljenje, budi jošter na tom naša zahvala!\n\nA ti, Spasitelju, Jaganjče i žrtvovana Ljubavi, budi hvaljen, proslavljen, uzveličan po sve vieke, jer si se prikazao za spas biednih stvorova tvojih! Srcem Marijinim po dno križa žrtvovanim, rječitim glasom suza ove Majke i Žrtve, hvale ti uzdajemo i svečano obećavamo, o Isuse, bježati od grieha, pobijati naša zla nagnuća i nadvladati našu lienost za dobro, naše težnje za sviet i naslade njegove, govoreći sa tvojom vjernom zaručnicom, bl. Margaretom Marijom: Ljubav me je predobila, njezino će biti viekom Srce moje. Amen. Ovo je pokoj moj!\n\nPotpuni oprost za svaki put, pričestiš li se u četvrtak ili u petak."
+  ],
+  [
+   "^Misa Presv\\. Srca Isusova\\.$[\\s\\S]*?^Bogu hvali\\.$",
+   "• Misa Presv. Srca Isusova. Staroslavenskim jezikom\n\n(vjerno prepisana iz Misala tiskana u Rimu godine 1893.)\n\n•• Čin Misi\n\nJerej: V’ ime Otca, i Sina, i Duha svetago. Amen.\n\nKako ovako V’nidu k’ oltarju božiju.\n\nSluga: K’ Bogu veseleštumu junost moju.\n\nJer: Sudi mi, Bože, i rasudi prju moju ot jezika ne prjepodobna: ot človjeka nepravedna, i l’stiva izbavi me.\n\nSl: Jako ti esi, Bože krjepost’ moja: v’skuju otrinu me, i v’skuju sjetuje hoždu, egda s’tužaet me vrag?\n\nJer: Pošli svjet tvoj, i istinu tvoju, ta me nastavista, i v’vedosta v’goru svetuju tvoju, i v’ selenija tvoja.\n\nSl: I v’nidu k’ oltarju božiju: k’ Bogu veseleštumu junost moju.\n\nJer: Ispovjem se tebê v’gusleh Bože, Bože moj: v’skuju priskrbna esi, duše moja, i v’skuju s’ muštaeši me?\n\nSl: Up’vaj na Boga, jako ošte ispovjem se emu: spasenie licu moemu, i Bog moj.\n\nJer: Slava Otcu, i Sinu, i Duhu svetomu.\n\nSl: Jakože bje iskoni, i ninje i v’segda, i v’vieki viekov: Amen.\n\nKako ovako Jer: V’nidu k’oltarju božiju.\n\nSl. K’ Bogu veseleštumu junost moju.\n\nJer: Pomošt’ naša v’ime Gospoda.\n\nSl: S’tvoršago nebo, i zemlju.\n\nJer: Ispovjedaju se Bogu v’semoguštumu, blaženej Marii v’segda Djevi blaženomu Mihovilu Arhan’gjelu, blaženomu Ivanu Kr’stitelju, svetima Apostoloma Petru i Pavlu, vsîm svetim, i vam bratie, jako s’grješih zjelo pomišleniem, slovom, i djelom: moj grjeh’, moj grjeh’, moj prêveliki grjeh’. Têmžde molju: blaženuju Mariju v’ segda Djevu, blaženoga Mihovila Arhan’gjela, blaženago Ivana Kr’stitelja, svetaja apostola Petra i Pavla, v’se svetie, i vas, bratie, moliti se za me k’ Gospodevi Bogu našemu.\n\nSl: Pomiluj te v’semogi Bog’, i otpustiv grjehi tvoje, privedi te v’život vječni.\n\nKako ovako Jer: Amen.\n\nSl: Ispovjedaju itd. govoreći mjesto: Vam bratie i Vas bratie, tebî otče i tebe otče.\n\nJer: Pomiluj vas v’semogi Bog’, i ot’pustiv’ grjehi vaše privedi vas’ v’život vječni.\n\nKako ovako Sl: Amen.\n\nJer: Proštenie, otrješenie i ot’puštenie grieh’ naših, da podast’ nam’ vsemogi, i milosr’di Gospod.\n\nKako ovako Sl: Amen.\n\nJer: Bože, ti obrašt’ se oživiši ni.\n\nSl: I ljudie tvoi v’zveselet’ se o tebî.\n\nJer: Javi nam, Gospodi, milost’ tvoju.\n\nSl: I s’pasenie tvoe dažd’ nam’.\n\nJer: Gospodi, usliši molitav’ moju.\n\nSl: I v’pl moi k’ tebî da pridet’.\n\nKako ovako Jer: Gospod s’ vami.\n\nKako ovako Sl: I s’ duhom Tvoim.\n\nJer: (Stupajuć na oltar). Pomolim’ se: otimi ot’ nas’ molim’ te Gospodi, bezakonija naša: da k’ svetim’ svetih’ čistimi misl’mi s’podobim’ se v’niti. Hr’stom’ Gospodem’ našim’. Amen’.\n\nMolim’ te, Gospodi, utežaniji svetih’ tvojih, ih’že mošti s’de sut’ i v’seh svetih’: da ot’pustiti izvoliši v’se grjehi moje. Amen.\n\n(Na svečanoj misi svečenik blagosiva tamjan govoreći:) Têm’ da blago † sloviši se, v’ negože č’st’ s’žežeši se. Amen.\n\nKako ovako (I kadi oltar).\n\n•• Pristup\n\nIzidjete, i vidite, d’šteri sione, cesara Salomuna s vjencem, im’že vjenča i mati ego v’d’n ženitvi ego, i v’dn veselija sr’d’ca ego. Ps. 44. Otrignu sr’d’ce moe slovo blago: glagolju az’ djela moja cesarju — Slava Otcu. — Izidjete.\n\n•• Gospodi\n\nJer: Gospodi, pomiluj. — Sl: Gospodi, pomiluj. ⏎ Jer: Gospodi, pomiluj. — Sl: Hr’ste, pomiluj. ⏎ Jer: Hr’ste, pomiluj. — Sl: Hr’ste, pomiluj. ⏎ Jer: Gospod, pomiluj. — Sl: Gospodi, pomiluj. ⏎ Jer: Gospodi, pomiluj.\n\n•• Slava\n\nSlava v’ višnjih Bogu. I na zemli mir’ človjekom blagovolenija. Hvalim’ te. Blagoslovlaem’ te. Klanaem’ ti se. Slavoslovim’ te. Hvali v’zdaem’ tebî velikie radi slavi tvoee. Gospodi Bože, cesarju nebeski, Bože Otče v’ semogi. Gospodi sine edinorodni Isuse Hr’ste. Gospodi Bože, agn’če boži sine ot’č. V’zemlei grjehi mira, pomiluj nas. V’zemlei grjehi mira, primi molenija naša. Sjedei o desnuju ot’ca, pomiluj nas. Jako ti edin’ svet’. Ti edin’ Gospod’. Ti edin viš’ni, Isuse Hr’ste. S’ svetim Duhom, v’ slavê Boga Otca. Amen. — Gospod’ s’ vami — I s’ duhom’ tvoim’.\n\n•• Pomolim’ se\n\nDažd’ nam’, Gospodi Isuse, prêsvetago Sr’d’ca svoego krjepost’mi oblešti se, i stradanii raspaliti se: da i obrazu blagosti tvoee podob’ni i tvoego iskupljenija utegnem’ biti pričest’nici. Iže živeši i cesarstvueši v’ jedinstvê Duha Svetago Bog, v’ v’se vieki viek’ov — Amen’.\n\nČ’tenie Epistolie Bl. Pavla Apostola k’ Efesiem.\n\nBratie: M’nî m’nšemu v’seh svetih dana bist’ si blagodjet’ v’ eziceh blagovjestiti neisljedovatelnoe bogat’stvo hr’stovo, i prosvjetiti v’se, č’to est’ stroenie tajni s’krvenie ot viek’ v’ Bozî s’ zdav’šem v’sa. Sego radi pre’klanaju koljenie moe k’otcu Gospoda našego Isu-hr’sta, iz negože v’sako ot’č’stvo na nebeseh, i na zemlji imenuet se, da dast’ vam’ po bogatstvu slavi svoee, siloju utv’rditi se Duhom ego v’ nutr’nago človjeka: prêbivati Hr’stu vjeroju v’ sr’d’cih vaših’: v ljub’vi korenovani, i osnovani, da v’zmožete razumjeti s’ v’simi svetimi, č’to est’ širota, i dl’gota, i visota i glubina: razumjeti ošte, prêspêjuštuju razum’ ljub’v’ hrs’tovu, da se napul’nite v’ sacêm napl’neniem’ božim’. — Bogu hvali.\n\nStepen. Mat 21. R’cite d’šteri sionovî se cesar tvoj gredet’ tebî krot’k’. Vr. Is. Ne budet’ skr’b’n, ni s’mut’liv: ne v’zovet’, niže uslišit’ se v’nje glas’ ego. Allel. Allel. Vr. Mat. Naučite se ot’ mene, jako krot’k, esam’, i s’mjer’n’ sr’d’cem: i obreštete pokoj dušam’ vašim. Allel.\n\nSvećenik na sred oltara: Očisti sr’d’ce moe, i ust’nê moe, v’semogi Bože, iže ust’nê Isaie proroka kamikom’ ogn’nim’ očistil’ esi: tako me tvoim blagim pomilovaniem’ očistiti izvoli, da svetoe Evangjelie tvoe dostojno v’zmogu v’zvjestiti. Hr’stom Gdem’ našim’. Amen.\n\nPoveli Gospodi blagosloviti. — Budi Gospod’ v’sr’d’ci moem’, i v’ ustnu moeju: da dostojno i podob’no v’zvještu Evangjelie ego. Amen.\n\n•• Evangjelie\n\nJer: Gospod’ s’ vami. — Sl: I s’ duhom’ tvoim.\n\nJer: † Posljedovanie sv. Evangjelija ot’ Ivana. — Sl: Slava tebî, Gospodi.\n\nV’ ono vrieme: reče Isus učenikom’ svoim: jakože v’ zljubi me ot’c, i az’ v’zljubih’ vi. Budête v’ ljub’vê moei. Ašte zapovjedi moe s’bljudete, prêbudete v’ljub’vi moei jakože i az zapovjedi Ot’ca moego s’bljus’ i prebivaju v’ ljub’vi ego. Se glagolah’ vam: da radost’ moja v’ vas budet’, i radost’ vaša napl’nit’ se. Se est’ zapovjed’ moja, da se ljubite meždu soboju, jakože v’zljubih’ vi. Bol’še see ljub’ve ni k’tože ne imat, da k’to dušu svoju položit’ za drugi svoje. Vi druzi moi este, ašte s’tvorite eliko az zapovjedaju vam! Juže ne reku vas rab’: rab’ bo ne vjest’, č’to tvorit’ Gospodin ego. Vi že rjeh drugi: jako v’ sa jaže slišah’ ot’ ot’ca moego skazah’ vam’. Ne vi mene izbraste, n’ az’ izbrah vi, i položih’ vi, da idete, i plod’ prinesete: i plod’ vaš prêbudet’, da egože koliždo prosite u ot’ca v’ime moe, dast’ vam’.\n\nKako ovako Sl: Hvala tebî, Hr’ste.\n\nSvećenik ljubeć knjigu: Črez’ evan’gjelska rečenija, da očistet se naša s’grješenija.\n\n•• Vjeruju\n\nVjeruju v’ edinago Boga: Otca v’semoguštago, tvor’ca nebu i zemlji, vidimim’ v’ sîm i nevidimim’. I v’ edinago Gospoda Isusa Hr’sta, sina božija edinorod’nago. I ot’ ot’ca roždenago prêžde v’sêh’ viek’. Boga ot’ Boga, svjet’ ot’ svjeta, Boga istin’na ot’ Boga istin’nago. Roždena ne s’tvorena edinosušt’na Ot’cu: im’že v’sa biše. Iže nas radi človjek’, i našego radi s’pasenija s’nide s’nebes. (Ovdje se poklekne). I v’pulti se ot’ Duha sveta iz’ Marie Djevi: i v’človječi se. Raspet’ že za ni pri pontiscem Pilatê mučen’, i pogreben’ bist’. I v’ skr’se v’ treti d’n, po pisaniju. I v’zide na nebo; sjedit’ o des’nuju ot’ca. I paki imat’ priti s’ slavoju sudit’ živim’ i mr’tvim’: egože cesar’stviju ne budet’ konca. I v’Duha svetago, Gospoda i životvoreštago: ot’ ot’ca i sina ishodeštago. S’ ot’cem že i sinom’ kup’no poklanaema, i s’slavema: iže glagolal’ est’ proroki. I edinu svetuju katolič’sku i apostol’sku cr’k’v’. Ispovjedaju edino krštenie v’ ot’puštenie griehov’. I čaju v’skresenija mrtvih. I života buduštago vieka. Amen.\n\n•• Prinos\n\n— Gospod’ s’vami. — I s’Duhom tvoim’.\n\nPomolim’ se: Paralip 1. Gospodi Bože, v’nezlobê srd’ca moego vesel’ prines v’sa: i ljudi tvoe vidjeh’ velikoju radostiju, tebî prinosešte dari: Bože izraelev’, s’hrani siju volju sr’d’ca ih. Allel.\n\nPrikazujuć hostiju: Primi, sveti Ot’če, v’semogi vječni Bože, siju neporoč’nuju žrtvu, juže az’ nedostojan’ rab’ tvoj prinošu tebi Bogu moemu živomu i istin’nomu, za bezčisl’nie grjehi, i pregrešenija i neradênija moja, i za v’se okr’st’ stoeštee, n’ i za v’se vjernie hr’stijane živie i mr’tvie: da m’nê, i im uspjeet na spasenie v’život’ vječni. Amen.\n\nUlivajuć vodu u kalež: Bože, iže človječ’skago sušt’stva dostojanstvo div’no s’zdal’ esi i div’nie ob’novil esi: dažd’ nam’ see vodi i vina tajnoju, togo bož’stva biti ob’št’nikom, iže človječ’stva našego izvoli biti pričest’nik’, Isuhr’st Sin’ tvoj Gospod’ naš, iže s’ toboju živet’ i cesar’stvuet v’edinstvê Duha svetago Bog’: v’ v’se vieki viekov’. Amen.\n\nPrikazujuć kalež: Prinosim tebi, Gospodi, čašu spasenija, tvoju milost molešte: da pred’ licem’ bož’stvenago velič’stvija tvoego, za naše i v’sego mira s’pasenije s’voneju blagouhanija v’zidet’. Amen.\n\nV’ dušê s’mjerenija i v’sr’dcî s’krušenija v’sprimim’ se toboju Gospodi: i tako budi žrtva naša prêd toboju d’n’s daugod’na budet’ tebî, Gospodi Bože.\n\nPridi svetotvor’če, v’semogi viečni Bože i blagoslovi siju žr’tvu tvoemu svetomu imeni ugotovanu.\n\nKad se ima okaditi oltar: Hodatajstvom blaženago Mihovila Arhan’gjela, stoeštago o des’nuju ol’tara kadil’nago, i v’seh izbranih’ svoih’ kadilo se izvoli Gospod blagosloviti, i v’ vonju blagouhanija prieti. Hr’stom’ Gdem’ našim. Amen.\n\nKadeći oltar: Kadilo se toboju blagoslovljeno, v’zidi k’tebi, Gospodi, i s’nidi na nas’ milost’ tvoja. — Da se ispravit’ Gospodi, molit’v moja jako kadilo pred toboju, v’zdejanie ruku moeju žr’tva večernaja. Položi, Gospodi, hranenie ustom’ moim’, i dv’ri ograždenija o ust’nah mojih’; da ne uklonih’ se sr’d’ce moe v’ slovesa lukav’na, nep’števati vini o grjesêh. V’žeži v’ nas’ Gospodi ogn’ svoee prijazni, i plamen vječn’ie ljub’ve. Amen.\n\nKada umiva ruke: Umiju v’ nepovin’nih rucê moi; i obidu ol’tar’ tvoj, Gospodi — Da uslišu glas hvali: i povjem v’sa čudesa tvoja. — Gospodi v’zljubih krasotu domu tvoego: i mjesto selenija slavi tvoee. — Ne pogubi s’ nečistivimi, Bože duše moee; i s’muži kr’vi, života moego. — V’ ihže ruku bezakonija sut’ desnica ih’ ispl’ni se mit’. — Az’že nezloboju moeju hodêh — izbavi me, i pomiluj me. — Noga moja sta na pravote’: v’ cr’k’vah blagoslovlju te, Gospodi. — Slava ot’cu, i sinu i Duhu svetomu. Jakože bje iskoni, i ninê i v’segda, i v’ vieki viekov. Amen.\n\nPosredi oltara: Primi, svetaja Troice, se prinošenie, eže tebi prinosim’ v’ pamet’ muki, v’s’kr’senija, i v’znesenija Isu’hr’sta Gospoda našego: i v’ č’st, blaženie Marije v’segda Djevi, i blaženago Ivana Kr’stitelja, i svetuju Apostolu Petra i Pavla, i sih’ i v’seh’ svetih’, da im prospijet’ v’ č’st, a nam’ v’ s’pasenie: i ti za ni hodatajstvovati da izvolet’ na nebeseh’, ih’že pamet’ tvorim’ na zemlji. Têm’žde Hr’stom’ Gospodem’ našim’. Amen.\n\nOkrenuv se puku: Molite, bratie: da moja i vaša žr’tva priet’na budet’ u Boga ot’ca v’semoguštago.\n\nSluga: Primi Gospod’ žr’tvu ot’ ruku tvoeju v’ hvalu i slavu imene svoego, v’ pol’zu takožde našu, i v’see cr’kve svetie svoee. — Amen’.\n\n•• Tajna\n\nOnêm’ ni ognem’ molim’ te Gospodi, Duh’ sveti da raspalit’, iže Gospod’ naš’ Isu-hr’st, ot’ v’nutr’nih’ sr’d’ca svoego pos’la na zemlju, i v’shotê zêlo v’zgorjeti se emu. Iže s’ toboju ... v’ edin’stve togožde Duha ...\n\n•• Predglasje\n\nJer: V’ v’se vieki viekov’ — Sl: Amen.\n\nJer: Gospod’ s vami. — Sl: I s’ duhom’ tvoim’.\n\nJer: Gore sr’d’ca. — Sl: Imam’ k’ Gospodevi.\n\nJer: Hvali v’zdadim’ Gospodevi Bogu našemu. — Sl: Dostojno i praved’no est’.\n\nV’ istinu dostojno i praved’no est’, pravo i spasitel’no, nam tebî svegda i v’ zdê hvali v’ zdavati: Gospodi Sveti, Ot’če v’semogi, vječ’ni Bože. Jako v’pl’štenoga Slovese tajn’stvom’ novi v’ očiju uma našego svjet’ tvoego sijanija prosvjeti se: da egda vidimo Boga poznavaem’ têm v’ljub’v’ nevidimih’ v’zdvignem se. I togo radi s’angjeli i s’arhan’gjeli, s’prêstoli i gospod’stvii, s’vs’eju že siloju nebeskago vojn’stvija pjesn’ slavi tvoee v’spjevaem’ bez’ konca glagoljušte.\n\nSvet’, Svet’, Svet’, Gospod’ Bog’ Sabaot’. — Pl’na sut’ nebesa i zemlja slavi tovee. — Osanna v’ viš’njih’ — Blagoslovlen’ gredi v’ime Gospod’ne — Osanna v’ viš’njih’.\n\n•• Pravilo misi\n\nTebe ubo, v’semilostivi Ot’če, Isuhr’stom Sinom’ tvoim’ Gospodem’ našim’, priležno molim’ i prosim’ da priet’na imêeši i blagosloviši si da † nija, sie † dari, sie † svetie žr’tvi neskvr’n’nie, pr’veje, eže tebi prinosim’ za cr’k’v’ tvoju svetuju katolič’sku: juže umiriti, hraniti, s’ediniti i stroiti izvoli v’ v’sei v’senelei: kup’no s’ rabom’ svoim Papoju našim’ I. i Episkopom’ našim’ I. i (Kraljem’ našim’ I.) i s’ v’sjemi pravovjer’niki, katolič’skie že i Apostol’skie vjeri djelateli.\n\nPomeni, Gospodi, rabi i rabine svoe I. i I. ....... I v’se ok’rst stoeštee, ih’že tebê vjera znaema est’ i vjedomo blagoč’stie, za neže tebê prinosim’ ili iže ti prinoset’ siju žr’tvu hvalenija, za sebe i za v’se svoe: za izbavlenie duš’ svoih’, za up’vanie s’pasenija i zdravija svoego; tebê že v’zdajut objeti svoe vječnomu Bogu, živomu i istin’nomu.\n\nPričeštajušte se i pamet’ čtušte, pr’vêe slav’nie v’segda Djevi Marie, roditel’nice Boga i Gospoda našego Isuhr’sta; n’ i blaženih’ Apostol’ i mučenik’ tvoih, Petra i Pavla, Andreje, Jakova, Ivana, Tomi, Jakova Pilipa, Bartolomeja, Mateja Simuna i Tadeja: Lina, Klita, Klimenta, Siksta, Kornjela, Čubrijana, Lovrenca, Hr’sogona, Ivana i Pavla, Kuzmi i Damijana: i v’sêh svetih’ tvoih’, ih’že utežaniji i molitvami podažd’, da v’ v’seh’ zastupljenija tvoego ogradim’ se pomoštiju. Têmžde Hr’stom Gospodem’ našim’. Amen.\n\nSe ubo prinošenie službi našee, n’ i v’see čeljadi tvoee, molim’ te Gospodi’, da ugodno primeše: d’ni že naše v’svoem’ mirê ustroiši, i ot’ vječ’nago osuždenija nas’ izbaviti, i k’ izabranih’ svoih’ poveliši stadu pričisliti. Hr’stom Gospodem našim’. Amen.\n\nJeže prinošenie ti, Bože v’ v’seh’ molim te blagoslov † ljeno, pripi- † sano, utvrž † deno, sloves’no i blagopriet’no s’tvoriti izvoliši, da nam tjelo † i Kr’v † budet’ v’zljubljenago Sina tvoego Gospoda našego Isu-hr’sta.\n\nIže d’n’ prêžde neže postrada priet’ hljeb’ v’ svetej i č’stnei rucê svoi, i v’zved’ oči na nebo, k’ tebê Bogu Ot’cu svoemu v’semoguštumu, tebê hvali v’zdav’ blago † slovi, prêlomi, i dast’ učenikom’ svoim’ glagole: Primête i jedite ot’ sego v’si:\n\nKako ovako [Se bo est’ tielo moe.]\n\nPodob’nim’ obrazom’ po večeri, priem’ i siju dr’žav’nu čašu v’ svetei i č’stnei rucê svoi: takožde tebê hvali v’zdav’ blago † slovi i dast’ učenikom’ svoim, glagole: primête i pite iz’ nee v’si.\n\n[Se bo est’ čaša kr’ve moee, novago i vječ’nago zavjeta: tajna vjeri: jaže za vi i za mnogie i zliet’ se v’ ot’puštenie griehov.]\n\nSi jeliko krat tvoriti budete, v’ moju pamet’ s’tvorite.\n\nOt’ nudježe i pametujušte, Gospodi, mi rabi tvoi, n’ i ljudie tvoi svetii, togožde Hr’sta sina tvoego Gospoda našego toli blaženuju muku, takoždeže i ot’ preispod’nih’ v’skr’senie, n’ i na nebesa slav’noe v’znesenie: prinosim’ držav’nomu velič’stviju tvoemu ot’ tvoih’ darov’ i dajani, žr’tvu † čistu, žrtvu † svetu, žr’tvu neporoč’nu: hljeb † sveti žizni vječnie, i čašu † vječnago s’pasenija.\n\nNa njaže milostivim’ i vedrenim’ licem’ v’zrêti izvoli i prijetna imjeti, jakože prijetni imjeti izvolil’ esi dari otroka svoego praved’nago Avela, i žr’tvu patrijarha našego Avraama, i juže tebê prinese veliki jerej tvoi Melkisedek’ svetuju žr’tvu, neporočnuju trêbu.\n\nPriležno te molim, v’semogi Bože: poveli si prinesti rukama svetago angjela tvoego na visoki oltar’ tvoj, prêd lice bož’stvenago velič’stvija tvoego: da eliko ašte ot’ sego ol’tar’nago pričeštenija, sveto svetoe sina tvoego Tie † lo i Kr † v’ v’sprimem’, v’sakim’ blagosloveniem nebeskim’ i blagodatiju napl’nim’ se, têmžde Hr’stom’ Gospodem našim’. Amen.\n\nPomeni ošte, Gospodi, rabi i rabine svoe I. i I. iže prêd’variše ni s’znameniem vjeri, i s’pet’ v’ s’nê mira .... Têm, Gospodi, i v’sêm v’Hr’stê počivajuštem, mjesto prohlaždenija, svjeta i mira, da dasi, molim’: têmžde Hr’stom’ Gospodem’ našim’. Amen.\n\nNam’ že ubo grješnikom’ rabom’ tvoim’, na množ’stvo štedrot’ tvoih’ up’vajuštem’, č’st’ eteru, i s’ druženie dati izvoli, s’ tvoimi svetimi Apostoli i mučeniki: s’Ivanom’, Stjepanom’ Matijem’, Varnavoju, Ignacijem’, Aleksandrom’, Marcelinom’, Petrom, Pelicitoju, Agatoju, Lucieju Agneju, Cecilieju, Anastazieju i s’ v’sêmi svetimi tvoimi: v’ kih’ s’druženie nas’ ne cjenitelj’ utežanija, n’ proštenija, molim te štedritel’ primi.\n\nHr’stom’ Gospodem’ našim. — Im’že v’sa si, Gospodi, v’segda blaga tvoriši, sve † tiši. ži † viši, blago † slovlaeši i podaeši nam’. — Têm, i s’ † têm’, i v’ † tom’, est’ tebî Bogu Ot’cu † v’semoguštumu, v’ edinstvê Duha † Svetago, v’saka č’st i slava.\n\nV’ v’se vieki viekov’. — Odg: Amen’.\n\nPomolim se: zapovjed’mi s’pasitel’nimi naučeni, i bož’stvenim’ nastavleniem’ v’ obraženi smêem glagolati:\n\nOt’če naš, iže esi na nebeseh’ sveti se ime tvoe: pridi cesar’stvo tvoe budi volja tvoja; jako na nebesi i na zemlji. Hljeb naš v’seden’ni dažd’ nam d’nes’ i ot’pusti nam’ dl’gi naše, jakože i mi ot’puštaem’ dl’žnikom našim. I ne v’ vedi nas’ v’ napast. — Odg: N’ izbavi nas ot’ neprijazni. Amen.\n\nIzbavi ni molim’te Gospodi, ot’ v’sêh z’l’ minuv’ših’, nastoještih’ i buduštih’: i hodatajstvujušti blaženei i slavnei v’segda Djevi Bogorodici Marii, s’ blaženimi Apostoli tvoimi Petrom’ i Pavlom’ i Andrêem, i v’simi svetimi; dažd’ milostivo † mir v’ d’ni naše, da milostiju tvoeju pomoženi, i ot’ grieha v’segda svobod’ni budem’, i ot’ v’sakogo s’muštenija bezpečalni. Têmžde Gospodem našim’ Isu-hr’stom’ Sinom, tvoim’, iže s’toboju živet’ i cesar’stvuet’ v’ edinstve’ Duha svetago Bog, v’ v’se vieki viekov’. Odg: Amen.\n\nMir’ † Gospoden’ budi † v’segda s’va † mi. — Odg: I s’ duhom’ tvoim’.\n\nSe s’mješenie i posveštenie Tjela i Kr’ve Gospoda našego Isuhr’sta, budi priemljuštim’ nam’ v’ život’ vječni. Amen.\n\nAgn’če boži, v’zemlei griehi mira, pomiluj nas’. Agn’če boži v’zemlei griehi mira pomiluj nas’. — Agnče boži, v’zemlei griehi mira, daruj nam’ mir’.\n\nGospodi Isu-hr’ste, iže reče Apostolom svoim’ mir’ ostavlaju vam’, mir moj daju vam’: ne zri grieh moih’, n’ vjeru cr’kve svoee: juže po volji svoei umiriti i s’ediniti izvoli. Iže živeši i cesar’stvueši Bog’ v’ vse vieki viekov’. Amen.\n\nNa svečanim misama: Mir’ s’toboju: Odg: I s’duhom’ tvoim’.\n\nGospodi Isu-hr’ste, sinu Boga živago, iže voleju ot’čeju, kupno djelajuštu Duhu svetomu, s’m’rtiju svoeju, mir’ oživotvoril’ esi, izbavi me sim’ svetosvetim’ Tielom’ i Krviju svoeju, ot’ v’sêh bezakonii moih’ i ot’ v’sih’ z’l, i s’tvori me tvoim v’segda priljepljati se zapovjedem, i ot’ tebe nikoliže ot’lučiti se ne dopusti. Iže s’têmžde Bogom Ot’cem i Duhom svetim’ živeši, i cesar’stvueši Bog’ v’ vieki viekov’. Amen.\n\nPrietie Tiela tvoego, Gospodi Isu-hr’ste, eže az’ nedostojan’ prieti dr’zaju, ne budi m’nê v’ sud’ i osuždenie: n’ tvoeju milostiju da prospiet m’nê v’ zastupljenie duše i tiela i v’prietie cjelbi. Iže živeši i cesar’stvueši s’ Bogom’ Ot’cem v’edinstvê Duha svetago Bog’, v’ vse vieki viekov. Amen.\n\nHljeb nebeski primu i ime Gospodne prizovu.\n\nGospodi nêsam’ dostojan da v’nideši pod’ krov’ moj: n’ t’kmo r’ci slovom’ i izcjelet duša moja. (Trikrat).\n\nTielo Gospoda našego Isu hr’sta s’hrani dušu moju v’život’ vječni. Amen.\n\nAko se ima tko pričestiti sluga moli. Ispovjedaju se Bogu v’semoguč’tumu itd.; svećenik: pomiluj vas, — i Proštenie ot’grješenie itd. se ag’nc boži, se v’ zemljei griehi mira, — Gospodi nêsam’ dostojan’ trikrat; pak svakomu djeleći sv. pričest: Tielo Gospoda našego Isu-hr’sta s’hranit’ dušu tvoju v’ život’ vječni. Amen.\n\nČ’to v’zdam’ Gospodevi za v’sa jaže v’zdast’ m’ne? Čašu spasenija primu i ime Gospod’ne prizovu. Hvale prizovu Gospoda, i ot’ vrag’ moih’ s’pasen’ budu.\n\nKrv’ Gospoda našego Isu-hr’sta s’hrani’ dušu moju v’ život’ vječ’ni. Amen.\n\n•• Po Pričešteniju\n\nJeže usti priehom’, Gospodi čistoju misliju da v’mjestim’ i ot’ dara vremen’nago budi nam’ cjelba vječ’naja.\n\nTielo tvoe, Gospodi, eže prieh’ i krv’, juže pih’ da priljepih se utrobê moei: i podažd’; da v’ m’ne ne ostanet’ grjehov’na s’kvr’na, egože čistie i svetie nasitiše tajni Iže živeši i cesar’stvueši v’ vieki viekov’. Amen.\n\nPsalm’ 33. V’ kusite, i vidite, jako blag’ est’ Gospod’ v’ viek’ milost ego. Alel.\n\nJer: Gospod’ s’ vami. — Sl: I s’ duhom’ tvoim’.\n\nPomolimo se. Da podadet nam’, Gospodi Isuse, tvoe svet’bi bož’stvenoe gorjenie: imže, priem’še blagost’ slad’čaišago Sr’d’ca tvoego, naučim’ se zemnaja prêzrjeti, i ljubiti nebes’naja. Iže živeši.\n\nJer: Gospod’ s’vami. — Sl.: I s’duhom’ tvoim’.\n\nJer: Idjete misa est’; — Sl: Bogu hvali.\n\nUgod’na budi tebê, svetaja Troice, služ’ba rabotanija moego: i podažd’; da žrtva, juže očima velič’stvija tvoego nedostojan, prinesoh’, budet’ tebê priet’na, m’nê že i v’sêm za neže prinesoh’ ju toboju milujuštem’, budet’ umilostivitel’na. Hr’stom’ Gospodem’ našim. Amen.\n\nBlagoslovi vas’ v’semogi Bog’: Ot’c’ i Sin’ † i Duh’ sveti. — Odg: Amen’.\n\nJer: Gospod’ s’ vami; — Sl: I s’ duhom’ tvoim’.\n\nJer: † Začelo svetago Evangjelija ot’ Ivana.\n\nKako ovako Sl: Slava tebê, Gospodi.\n\nIskoni bje slovo, i slovo bje u Boga, i Bog’ bje slovo. Se bje iskoni u Boga. V’sa têm’ biše: i bez’ nego ničesože ne bist’, eže bist; v’ tom’ život’ bje, i život’ bje svjet človjekom’: i svjet v’ tmi’ svêtit’se i tma ego ne ob’et’. Bist človjek’ pos’lan’ ot Boga, emuže bje ime Ivan’. S’ pride v’svjedetel’stvo da svjedetel’stvuet’ o svjetê, da v’si vjeru imut’ im’. No bje t’ svjet’, n’ da svjedetelstvuet’ o svjetê. Bje svjet istin’ni, iže prosvještaet’ v’sakogo človjeka greduštago v’mir’ se. V’ mirê bje, i mir’ têm’ bist’, i mir’ ego ne pozna V’ svoja pride, i svoi ego ne prieše. Eliko že ih priet’ i, dast’ im’ oblast’ čedom’ božiem’ biti, vjerujuštim v’ ime ego iže ne ot’ kr’ve, ni ot’ pohoti pl’t’skie, ni ot’ pohoti muž’skie, n’ ot’ Boga rodiše se. (Ovdje se poklekne) I slovo plt bist’ i v’seli se v’ ni: i vidjehom’ slavu ego, slavu jako edinočedago ot’ Ot’ca, ispln’ blagodjeti i istini.\n\nKako ovako Bogu hvali."
+  ],
+  [
+   "^Živio \\$ Isus!$[\\s\\S]*?^Duša malena pred Presv, Srcem\\.$",
+   "• Dodatak Priručniku Počasne Straže Srca Isusova. Trideset i tri Listića bodreća na ljubav i nasljedovanje Presv. Srca Isusova\n\n•• 1. Vrsta namienjena svjetovnim osobam\n\nEt folia... ad sanitatem gentium (Apoc. XXII, 2).\n\n•• 1. Duša malena pred Presv. Srcem"
+  ],
+  [
+   "^Dogjite k meni svi\\. — Ovaj je poziv$[\\s\\S]*?^i veoma će te dobro razumjeti,$",
+   "Dogjite k meni svi. — Ovaj je poziv od Srca Isusova. A komu? ... svima; a osobito tebi draga dušo, koja si umorna, opterećena, prokušana! ... On hoće da te ublaži, utješi! ... Ako ti i ovog mjeseca pruža čašu čemera, ne kloni duhom! Idi k Isusu ... Ne čuješ li da te opet zove: dogji k meni? A tko bi bolje od njega izcijelio rane tvoje, ublažio tvoje boli? ... tko trpi, rado sa trpećim opći: Srce Isusovo ranjeno od ljudske nezahvalnosti veoma će te dobro razumjeti."
+  ],
+  [
+   "^Smilujte se meni barem vi koji jes$[\\s\\S]*?^Ljubav će te naučiti kako da ljubav tješiš !$",
+   "Smilujte se meni barem vi koji jeste prijatelji moji! ... U skrajnoj ucviljenosti u koju ga bacaju pogubljenje duša, zločini griješnika, neharnost sinova svojih, Isus se tebi obraća da si nagje malko utjehe ... Smiluj mu se ... Otac je veoma raztužen, Srce bolno, rascviljeno, koje u tebe prosi jednu sažalnu riječ. jedan znak ljubavi koja će mu tugu ublažiti! Ovaj mjesec, a najme za sat naknadne straže budi slatka tješiteljica rastužena Srca Isusova! Ljubav će te naučiti kako da ljubav tješiš!"
+  ],
+  [
+   "^Što se bojiš dušo malovjerna\\? Ako te$[\\s\\S]*?^Srca Isusova, '$",
+   "Što se bojiš dušo malovjerna? Ako te Isus kuša, ako ruši sve tvoje nade, riečju ako te iskušuje, nemoj ipak dvojiti o njegovoj providnosti, o njegovoj ljubavi, o Srcu njegovom! ...\n\nZnade on čas kad će zapovjedati vjetrovima kušnje, vihrima napasti i povratiti tišinu ... Ne misli da je sve izgubljeno kada pogibelj prijeti .... Isus spava, dali je s tobom u lagjici ... Vjeruj; i čim rekneš: Gospodine spasi me, pogiboh! ne sumnjiči više o božjoj pomoći: to bi bilo sumnjičiti o ljubavi i svemogućstvu Srca Isusova."
+  ],
+  [
+   "^\\. Sestro: moja, prijateljice moji i gi$[\\s\\S]*?^Prijatelju\\. oi a$",
+   "Sestro moja, prijateljice moja, ti si ukrala srce moje. Draga dušo, kojoj dobri učitelj dijeli ovako slatke naslove rastopi se od radosti, zahvalnosti i ljubavi slušajući ove riječi: Brat, Prijatelj! što ima na svijetu boljega? .... A kad ovaj Brat, ovaj Prijatelj jest sam Isus! ... Što se može više poželjeti? Za čim bi jošte hlepila uživajući ljubav takova Brata? ... Česa bi se mogla strašiti naslonjena o desnu takova prijatelja? Oh ničesa nego da ga dosta ne ljubiš ... da se dosta ne pouzdaješ u presveto Srce njegovo! Vanka dakle nemirom, samo ljubavi i pouzdanja. Nikad nećeč prećerati u čustvima prama toli dobru Bratu .... toli blagu Prijatelju."
+  ],
+  [
+   "^Oče moj, u ruke tvoje predajem dušu$[\\s\\S]*?^kuniš, baci$",
+   "Oče moj, u ruke tvoje predajem dušu moju! ... U najžešćoj boli poslije nego je bio zapušten, odbijen od Oca svoga, Isus izrazuje srcem svojim ovim riječima zadnju svoju oporuku. Velik je nauk sakriven u ovom Učiteljevom vladanju! ako je nebo tvrdo od mjedi, ako te smetenost, tuga uništuju, ako misliš da si odbijena od lica gospodnjega, mjesto da očajaš i da se pokuniš, baci se u Srce Isusovo i reci po njegovu izgledu: Oče u ruke tvoje predajem dušu moju, ja se predajem ljubavi tvojoj i stalno vjerujem da ćeš me osloboditi."
+  ],
+  [
+   "^Ja sam ljiljan doline 1 \\*\\. \\. Cvijeće je$[\\s\\S]*?^ljeno od zemaljskih stvari , , \\. Čezni za$",
+   "Ja sam ljiljan doline! ... Cvijeće je radost našeg zemaljskog putovanja: Srce Isusovo hoće da bude najslagja radost duše naše. Ovaj se mjesec ono tebi dariva kao krasni ljiljan. Promatraj njegovu ljepotu, opoji se njegovim miomirisom, posadi ga na srce svoje da ti ga ubavo razveseli i njegove boli ublaži; jer je ljiljan dobar za liječiti rane. Nu ovaj cvijet, znak čistoće, uvijek gramzi da se zemlji otme, te da se što više podigne. Srce Isusovo Božanski je ljiljan, iziskivati će dakle da bude tvoje srce čisto, nevino, odciepljeno od zemaljskih stvari ... Čezni za ovo visoko uzdignuće, postani i ti od svoje strane ljiljanom, pa će te Isus na svoje Srce položiti."
+  ],
+  [
    "^2, Dan Počasne Straže\\.(?=\\n+Sa urom straže neima cieniti)",
-   "\n§1 Dan Počasne Straže\n"
+   "\n•• 2. Dan Počasne Straže\n"
   ],
   [
    "^1 rieči toga dana,\\n+\\|\\n+\\|\\n+\\(\\n+45\\n+4, Iza kratke usmene molitve(?=\\n+vruće ti se preporuča njekoliko ča\\-)",
@@ -94,92 +533,32 @@
    "knadnu svetu Pričest.\n\n11. U zahlagju svetohraništa"
   ],
   [
-   "^s\\n+j Razne molitre:“\\n+1\\. Zavjetna Molitva(?=\\n+kojom novi članovi stupaju u Počasnu <)",
-   "\n§X\n"
-  ],
-  [
    "^6\\. Molitva naknadnica\\.(?=\\n+Isuse, Bože moj, ljubljeni moj,)",
-   "\n§1 Molitva naknadnica\n"
+   "\n••• 6. Molitva naknadnica\n"
   ],
   [
    "^o\\n+57(?=\\n+srca nek ti govori i opetuje ne\\-)",
    ""
   ],
   [
-   "^prestance\\.(?=\\n+Ljubim \\.no)",
-   "prestance […]"
-  ],
-  [
-   "^Ljubim \\.no\\n+— Kada ću te ljubit\\n+: Bi šelju\\n+Pobožnosti za ri ot prvu Nedjelj(?=\\n+Petak je dan najdraži Srcu pa)",
-   "\n§X\n"
-  ],
-  [
    "^Molitva Poč\\. Straže Mariji podno\\n+\\. križa\\. '(?=\\n+O Marijo! najnježnija i najtuž\\-\\.)",
-   "\n§1 Molitva Počasne Straže Mariji podno križa\n"
+   "\n••• Molitva Počasne Straže Mariji podno križa\n"
   ],
   [
    "^okako pristupi “vojnik božanskomu\\n+pi\\n+64\\n+tielu tvoga sina te ga skrozimice(?=\\n+probode! udostoj se, molimo te,)",
    "kako pristupi vojnik božanskomu\ntielu tvoga sina te ga skrozimice"
   ],
   [
-   "^\\|\\n+\\|\\n+£\\n+65(?=\\n+Presvetog Srca Gospojo mila \\-—)",
-   "\n§X\n"
-  ],
-  [
-   "^Molitva Naknadnica\\. 3(?=\\n+Božanski Spasitelju Isuse! udo\\-)",
-   "\n§1 Naknada Srcu Isusovu\n"
-  ],
-  [
-   "^5\\n+\\. Ta\\.\\n+66(?=\\n+ćemo ti sada učiniti, ganuti bo\\-)",
-   ""
-  ],
-  [
-   "^da te ljube!\\n+Da u buduće mi ti\\n+jemo :(?=\\n+Radi nemarnosti i nezahval\\-)",
-   "da te ljube! […]\n"
-  ],
-  [
-   "^Radi nečednosti i nepristoj\\-\\n+: <\\n+e\\.\\n+svi obeća\\-\\n+Mi ćemo te tješiti, Gospodine\\.\\n+rr\\n+nosti počinjenih u tvojem(?=\\n+svetom hramu:)",
-   "Radi nečednosti i nepristoj-\nnosti počinjenih u tvojem"
-  ],
-  [
-   "^—_\\._\\n+iti, Gospodine\\.\\n+\\* LL LL\\n+67\\n+š\\n+Mi ćemo te ije\\n+68(?=\\n+Radi dugog tvojeg čekanja:)",
-   ""
-  ],
-  [
-   "^me\\n+Mi ćemo te tješiti, Gospodine,\\n+Molitva\\. '(?=\\n+Božanski Spasitelju Isuse, koji)",
-   "Mi ćemo te tješiti, Gospodine,\n"
-  ],
-  [
-   "^t—\\n+Ka\\n+69\\n+jim\\. Mi te zato prosimo za Srce(?=\\n+tvoje, mili Isuse, koji si Bog)",
-   "jim. Mi te zato prosimo za Srce"
-  ],
-  [
-   "^s Oceni Duhom Svetim, te živiš(?=\\n+i kraljuješ u vieke viekova\\. Amen\\.)",
-   "s Ocem i Duhom Svetim, te živiš"
-  ],
-  [
-   "^Na blagoslovu Svetotajstvom\\n+pjesma: Počitajmo \\(ili Svetotajstvu\\n+dakle ovomu\\) itd\\. Za tim se po\\-(?=\\n+dieli blagoslov\\. ')",
-   "\n§X\n"
-  ],
-  [
    "^Himna Počasne Straže\\.(?=\\n+Pritecite u radosti ')",
-   "\n§1 Himna Počasne Straže\n"
+   "\n•• Himna Počasne Straže\n"
   ],
   [
    "^T4\\n+Svečana Posveta\\n+Mjesta, društva ili Župe Presv\\. Srcu,(?=\\n+Srce Isusovo, klanjanja vriedno,\\.)",
-   "\n§1 Posveta Presvetomu Srcu\n"
-  ],
-  [
-   "^ljudi, kao braće moje\\.(?=\\n+po)",
-   "ljudi, kao braće moje. […]"
-  ],
-  [
-   "^po\\n+TG \\+(?=\\n+Čuvaj \\.nas, brani nas, sahrani > Oče nebeski Bože,)",
-   "\n§X\n"
+   "\n•• Posveta Presvetomu Srcu\n"
   ],
   [
    "^Naknadno klanjanje i naknadna\\n+Pričest\\.(?=\\n+Eu oltaru, k' oltaru sve duše)",
-   "\n§1 Naknadno klanjanje i naknadna Pričest\n"
+   "\n•• Naknadno klanjanje i naknadna Pričest\n"
   ],
   [
    "^Eu oltaru, k' oltaru sve duše(?=\\n+koje ste shvatile neizmjernu ljubav)",
@@ -190,192 +569,20 @@
    ""
   ],
   [
-   "^Za pohod Svetotajstva budi(?=\\n+preporučena divna knjižica: Tride\\-)",
-   "\n§X\n"
-  ],
-  [
    "^Povjerljivi razgovor sa Isusom u\\n+Sakramentu\\.(?=\\n+ŽZaručnica:)",
-   "\n§1 Povjerljivi razgovor sa Isusom u Sakramentu\n"
+   "\n•• Povjerljivi razgovor sa Isusom u Sakramentu\n"
   ],
   [
    "^Nr\\n+87(?=\\n+sveti rekao: tko se s dobrima za\\-)",
    ""
   ],
   [
-   "^88\\n+Nu ipak ako ćeš i pri\\n+i\\| eš da ti prišap\\-\\n+nem koji predmet raz jowara\\n+€VO ti ih nekoliko, koji će ti moć\\n+rabiti za pojedine dane u sedmici,\\n+1\\. Neimaš li osoba, koj i\\n+Preporučiš\\? Reci mi, i ko(?=\\n+tvoji roditelji, učiteljice, drugarice ;)",
-   "Nu ipak ako ćeš […]\n\n1. Neimaš li osoba […]"
-  ],
-  [
-   "^A Govori mi o svim onima, koji ti(?=\\n+čine dobra, o siromasima, kojim bi)",
-   "Govori mi o svim onima, koji ti"
-  ],
-  [
-   "^htjela pomoći, — o bolesni j\\n+jela E snim, k\\n+si vidjela trpjeti, — o grješiićima,\\n+koje bi željela obratiti; — ob onim\\n+koji te više ne ljube bi\\n+htjela privesti e, satni\\. iza da\\n+upravi mi kratku vruću molbu spo\\-\\n+meni mi da sam obećao uslišati\\n+svaku molbu, koja od srca dolazi\\.\\n+89(?=\\n+A nije li od srca molitva koju iz\\-)",
-   "htjela pomoći, — o bolesni[…]\nsi vidjela trpjeti, — o grješnicima,\nkoje bi željela obratiti; — ob onim\nkoji te više ne ljube […] Spo-\nmeni mi da sam obećao uslišati\nsvaku molbu, koja od srca dolazi."
-  ],
-  [
-   "^dati, a i dajem uviek kada to pod\\-\\n+90\\n+pomaže da se duše pobolišaj\\n+to ćeš dakle kćerko!\\n+3\\. Imaš li osnova koje ti(?=\\n+obuzimlju \\? Nuder_mi S ku)",
-   "dati, a i dajem uviek kada to pod-\npomaže da se duše pobolišaj […]\n\n3. Imaš li osnova koje te"
-  ],
-  [
-   "^obuzimlju \\? Nuder_mi S ku\\n+ropi is li zabrinuta sa\\n+svoje zvanje\\? Sto _ misliš, š\\n+želiš 2 Bi li rada Miek o\\n+učiteljicama \\. \\. \\. svojoj mejeli\\n+Što ćeš učiniti za njih \\. \\.\\. A za\\n+osno jedne dobre željice:\\n+o ne bi učinila štogod dobra\\n+Za Svoje drugarice\\? Reci mi što\\n+i Je u srcu, što kaniš polučiti\\?\\n+i\\.\" \\.ćeš se sredstvima poslužiti \\?\\n+ovori mi o neuspjehu svojih na\\-\\n+“aa ja ću ti svemu uzrok ot\\-\\n+ne ku, Koga zoveš učestnikom\\n+voga djelovanja\\? Ja sam kćerko:\\n+gospodar srdaca, te ih blago vodi >\\n+o mi drago\\. ,, umiri se x\\n+ću postaviti koje\\n+su ti sabitačna: \\| ELLA\\n+\\|\\n+\\|\\n+91(?=\\n+4\\. Tišti li te kakova nevolja\\?)",
-   "obuzimlju? […]\n"
-  ],
-  [
-   "^ge nemarno ili hladno od tebe odale\\-(?=\\n+čuju, a da se ne siećaš u čem si)",
-   "se nemarno ili hladno od tebe odale-"
-  ],
-  [
-   "^priopćiš\\? Zašto me ne bi učinila\\n+92\\n+rije tvojih radosti\\? Reci mi\\n+E o a je od jučer obveselilo\\n+dovalo i jedan ti smiešak iz\\.\\n+mamilo ! 7\\n+“ o neočekivani posjet, jedna\\n+i im a kojoj se nisi nadala, jedna\\n+leo koja se je u čas razišla\\n+: \\.\\. uspjeh kakve osnove; jedan\\n+> ljubavi, jedan list, jedna us\\-\\n+a koju si primila , , , Ja sam\\n+o moja, koji sam ti to pri\\n+čerko 1 ; i O priba\\-\\n+koja da mi se ne ookazek\\n+nom \\.\\.\\. te mi svim\\n+Inon Srcem\\n+Po hvala\\? Jere zahvalnost\\n+e \\. dobročinsvo, i do\\-\\n+I u je milo što se inj\\n+njegova blagodarnost\\. sake\\n+se, Želiš li postići koju krjepost\\?\\n+a rivi pomoći\\? Kaži mi\\n+lete, nevolje svoje: očituj\\n+Vino preda _ mnom Na ajajuć\\n+1 : om \\.\\., Nabrajajuć\\n+mi nevolje tvoje, otkri mi kako si\\n+98(?=\\n+putena, ponosna, osjetljiva, sebična,)",
-   "priopćiš? Zašto me ne bi učinila\n[…]\notkri mi kako si"
-  ],
-  [
-   "^94(?=\\n+zapoviedi\\. Ti već znadeš : ja čitam)",
-   ""
-  ],
-  [
-   "^———— 1\\n+95(?=\\n+Zaručnica:)",
-   ""
-  ],
-  [
-   "^stojat ću se vladati po rieči maa 3\\n+hvala ti \\. \\. \\. ja idem, ati me\\.\\n+goslovi\\.(?=\\n+Združenje sa Presv\\. Srcem\\.)",
-   "stojat ću se vladati po rieči […]\nhvala ti . . . ja idem […]"
-  ],
-  [
-   "^Združenje sa Presv\\. Srcem\\.(?=\\n+Duboko klanjanje Srca Isusova, ja)",
-   "\n§X\n"
-  ],
-  [
-   "^Četvrt sata s Isusom poslije\\n+svete Pričesti\\.(?=\\n+1\\. Oče naš koji jesi na nebe\\-)",
-   "\n§1 Četvrt sata s Isusom poslije svete Pričesti\n"
-  ],
-  [
-   "^7\\n+93(?=\\n+dam nebo da to blaženstvo oćutim\\.)",
-   ""
-  ],
-  [
-   "^Tastužiti\\. — Svetiti ime tvoje, moj\\n+Bože, znači izgovarati ga češće\\.\\n+9\\n+ću svaki sat imati\\. ga 'u\\n+istina kad u meni nastane sa:\\n+izmegju strasti i dužnosti\\. šapu i\\n+ću tiho ove rieči kao amanet sveta(?=\\n+života: Isuse blagi i ponizni srcem,\\.)",
-   "rastužiti. — Svetiti ime tvoje, moj\nBože, znači izgovarati ga češće. […]\n[…] ove rieči kao amanet sveta"
-  ],
-  [
-   "^ti si u srcu mojem, ti si ki\\n+kraljestvu, što si izabrao; ik lo,\\n+molim, uvjek i potpuno\\. — iv: je\\n+je kraljestvo, blagi\\. Isuse, i \\.\\.\\n+drugih ljudi\\. Oh da mogu da\\n+da zavladaš i srcima tolikih ja \\.:\\n+nevjernika, do kojih još nije dop f\\n+luč tvoga Evangjelja! Da mA\\n+učiniti da kraljuješ u gen\\n+nesretnika koji su vjeru izgu =: ;\\n+Jadnici, kako im je nesnosan io\\n+Sa vjerom izgubili a Še kao\\n+a, izgubili su ufanje 1 :(?=\\n+kojoj set kraja, izgubiše melem)",
-   "ti si u srcu mojem […]\nuvjek i potpuno. […]\nOh da mogu […]\nda zavladaš i srcima tolikih […]\nnevjernika, do kojih još nije […]\nluč tvoga Evangjelja! […]\nnesretnika koji su vjeru izgubili […]\nizgubili su ufanje […]"
-  ],
-  [
-   "^\\|\\n+“>\\n+\\|\\n+101(?=\\n+da mi zapovjedaju, a ja ću ih sliepo)",
-   ""
-  ],
-  [
-   "^li mi koja naredba nenadana i teši “\\n+Ti si, Bože moj, koga ću sluša i,\\n+komu ću se svegjer i slomi\\.\\n+pokoravati\\. — Hoćeš li mi pi(?=\\n+kakvo poniženje\\? Tjelesnih patnja:)",
-   "li mi koja naredba nenadana […]\nTi si, Bože moj, koga ću slušati,\nkomu ću se svegjer […]\npokoravati. — Hoćeš li mi […]"
-  ],
-  [
-   "^“uspije koji posao\\? Hoće li a\\n+krivo suditi, zamjeriti; hoću li bi(?=\\n+pogrgjen\\? \\. \\. \\. Sve što ti drago)",
-   "uspije koji posao? Hoće li […]\nkrivo suditi, zamjeriti; hoću li […]"
-  ],
-  [
-   "^ljen zaustavi mrmljanje na \\.\\.(?=\\n+mojima, ako izgubim ustrpljenje daj)",
-   "ljen zaustavi mrmljanje na […]"
-  ],
-  [
-   "^utjeha tvojih; ako klonem \\.\\.(?=\\n+podigni pokunjeno srce moje! Jest,)",
-   "utjeha tvojih; ako klonem […]"
-  ],
-  [
-   "^102(?=\\n+nek se vrši tvoja sveta, božanska)",
-   ""
-  ],
-  [
-   "^/\\n+'\\n+103(?=\\n+takovih rieči koje podižu srce i)",
-   ""
-  ],
-  [
-   "^104(?=\\n+Uvrjediše me riečima, djelom, mi\\-)",
-   ""
-  ],
-  [
-   "^da me oslobodiš, sve druge ne\\-\\n+“vanje; ja\\n+105\\n+volje nisu van kušnje i spokora\\-\\n+ih primam jer % ih ka\\n+ješ i moj Bože! — Ja sada\\n+šalješ dobri moj Bože“ \\|\\n+ide o Isuse, ja se dielim od tvog(?=\\n+oltara, ali želim da dogješ 1 ti sa)",
-   "da me oslobodiš […]\nJa sada\nidem, o Isuse, ja se dielim od tvog"
-  ],
-  [
-   "^Krunica na čast Presv\\. Srca\\n+Isusova\\.\\n+— Bože na pomoć moju nastoj!\\n+\\* — Gospodine na po meni\\n+ješi\\. — Slava ocu itd\\.(?=\\n+PK reljubeznivi moj Isuse, kad)",
-   "\n§1 Krunica na čast Presvetoga Srca Isusova\n"
-  ],
-  [
-   "^PK reljubeznivi moj Isuse, kad(?=\\n+promatram tvoje dobro srce, te ga)",
-   "I. Preljubeznivi moj Isuse, kad"
-  ],
-  [
-   "^prama grješnicima, srce se maje\\n+uzigrava i napunja povečanje K\\.\\n+ćeš me dobro primiti\\. Vajme ! :\\n+liko sam grieha počinio ! a sa š\\n+poput Petra i Mandaljene S o\\n+plačem ih i mrzim, jer su uvrje a\\n+106(?=\\n+tebi, neizmjerna dobroto\\. Daj, opro\\-)",
-   "prama grješnicima, srce se moje\nuzigrava i napunja […]\nplačem ih i mrzim, jer su uvrjeda"
-  ],
-  [
-   "^Sti mi, molim te za\\. tvoje \"bla o\\n+Srce, daj mi umrjeti prije nego kh(?=\\n+te ikada uvrjedim, a da Živem je\\-)",
-   "sti mi, molim te za tvoje blago\nSrce, daj mi umrjeti prije nego li"
-  ],
-  [
-   "^boo naš, pet Slava ocu, i\\n+Tvog, Isuse, Srca plam\\n+ek ražeže srca nam!(?=\\n+II\\. \\. Blagoslivljam, Isuse moj)",
-   ""
-  ],
-  [
-   "^II\\. \\. Blagoslivljam, Isuse moj\\n+Preponizno Srce tvoje, i zahvaliu\\.\\n+jem ti što dajuć mi ga za die\\n+ne samo me sino nutkaš da ga\\n+gom, nego jošter ne gledeć\\n+ale: a Svoja poniženja put mi\\n+: ! na njem me ravnaš\\. Luda\\n+1 mene i neharna! Oh koliko sam\\n+puta od njeg sašao! Oprosti mi\\n+Neću više oholosti, već krotkim\\n+srcem u poniženju sliedit ću te i\\n+o mir i spasenje\\. Okriepi me\\n+= Vieke ću blagosivati Srce\\n+Ana —\\n+Isuse \\.\\n+107\\n+Oče naš, 5 slava\\. ocu, Tvog,\\n+\\.\\. kg\\.(?=\\n+III\\. Divim se, Isuse moj pre\\-)",
-   "\n[…]\n"
-  ],
-  [
-   "^Oče naš, 5 slava ocu, Tvog,\\n+Isuse\\.\\.\\. k\\. £\\.(?=\\n+IV\\. Pred preblagim Srcem tvo\\-)",
-   ""
-  ],
-  [
-   "^108\\n+\\|(?=\\n+vesti, i udieli mi milost da u na\\-\\|)",
-   ""
-  ],
-  [
-   "^Oče naš, Slava ocu, Tvog,\\n+Isuse\\.\\.\\. k\\. g\\.(?=\\n+V\\. Nek se pjevaju hvalospjevi,)",
-   ""
-  ],
-  [
-   "^> Oče naš, 5 Slava ocu, Tvog,\\n+isuse \\.\\., kog\\.\\n+: Obratimo se k, Mariji, njoj se većma\\n+posvećujući i uzdajući se u njezino mate\\-\\n+minsko srce, molimo ju\\.\\n+\\|\\n+l\\n+10%(?=\\n+Po velikim dostojanstvima pre\\-)",
-   ""
-  ],
-  [
-   "^Po velikim dostojanstvima pre\\-\\n+slatkoga srca tvoga, isprost mi, 0:\\n+velika Majko božja i Majko ma\\n+Marijo, pravu i čvrstu ljubav k \\.\\*\\n+svetomu Srcu Isusa sina toga, a\\.\\n+u njem sabran sa svojim mislima\\n+i Čuvstvima, ispunim sve svoje\\n+dužnosti, i veselim srcem služim\\n+uviek, no osobito danas, Isusu, a4(?=\\n+_ Srce Isusovo goruće lju)",
-   "Po velikim dostojanstvima pre-\nslatkoga srca tvoga, isprosi mi, o\nvelika Majko božja i Majko moja\nMarijo, pravu i čvrstu ljubav k pre-\nsvetomu Srcu Isusa sina tvoga, da\nu njem sabran sa svojim mislima\ni čuvstvima, ispunim sve svoje\ndužnosti, i veselim srcem služim\nuviek, no osobito danas, Isusu. […]"
-  ],
-  [
-   "^(?=\\n+ju za nas\\. : :)",
-   "\n§X\n"
-  ],
-  [
-   "^Ura Sveta\\.\\n+Pobožnost u inj\\n+molitvu Isusovu ha ge ca\\n+OE Svoje smrti u noći od čekinje\\n+na Veliki Petak, Sastoji u to i\\n+što Se sprovede jedan sat u =\\n+ra i molitvi, po mogućnosti\\n+ada sa\\. u noći od četvrtka na\\n+i Svake sedmice; no može se\\n+uZeti svaki drugi sat od večerni\\n+četvrtka do zore u petak “E\\n+so ž Pobožnost pokrenuo sam\\n+J te Ju od svoje mile uč\\n+\\] e mile uče\\-\\n+nice Margarete ovim riečima\\n+tražio\\. o\\n+pona \\. od četvrtka na petak\\n+č e dionicom smrt\\n+aa j irtne tuge\\n+sam je htjeo pokusiti u ak\\n+Par ekom \\*\\.\\. A da se sa mno :\\n+z ri vev \\. \\. \\. : če\\n+S diska Onoj poniznoj molitvi\\n+Ju Ćeš tada prikazati Ocu mome\\.\\n+,\\n+r\\n+pi\\n+se\\n+N\\n+Hi\\n+ustati ćeš od jedanaest sati do\\n+ponoći, prostrieti ćeš se licem do\\n+zemlje, da time ublažiš božju sržbu,\\n+proseći milost za grješnike, te da\\n+osladiš donekle gorkost što ju oću\\-\\n+tih, jer me apoštoli moji zapustiše,\\n+te sam im morao predbaciti da nisu\\n+bili vriedni jedan sat probdjeti\\n+sa mnom\\. Iz ovih se rieči razumi\\n+da je ura sveta izmegju najdražih\\n+pobožnosti Srcu Isusovu\\. Njezina\\n+je svrha tješiti ga zbog ljudske\\n+neharnosti, naknaditi za uvrjede,\\n+isprositi najnužnije milosti umiru\\-\\n+ćima, nevoljnicima, te napokon po\\-\\n+buditi u srcima živo kajanje za\\n+griehe\\.\\n+Preporuča se probaviti svetu\\n+uru glavom ili to bar duhom pred\\n+Presv\\. Sakramentom, gdje Isus na\\-\\n+stavlja do konca viekova svoje\\n+žrtvovanje i hrvanje smrtno\\.\\n+112\\n+Svako bogoljubno razmatranje\\n+doći će dobro za ovaj sat, no još\\n+najbolje promatranje Isusovih boli\\n+i čustava na gori maslinskoj\\. Ovih\\n+ti se oris ovdje niže donaša\\.(?=\\n+Pripravna molitva\\.)",
-   "\n§1 Sveta ura\n"
-  ],
-  [
    "^Pripravna molitva\\.(?=\\n+Preljubezni i prežrtvovani Isuse)",
-   "\n§2 Pripravna molitva\n"
-  ],
-  [
-   "^\\|\\n+113(?=\\n+presvete Majke, bl\\. Margarete M\\.)",
-   ""
-  ],
-  [
-   "^mi \\| preslatki i preucviljeni(?=\\n+Učitelju, potrpi me kod sebe\\.\\.\\.)",
-   "[…] preslatki i preucviljeni"
-  ],
-  [
-   "^usliši me\\.\\.\\. blagoslovi me\\.\\.\\. 1(?=\\n+utopi me u moru čemera, što će)",
-   "usliši me... blagoslovi me..."
+   "\n••• Pripravna molitva\n"
   ],
   [
    "^Prvi četvrt sata\\.(?=\\n+Duša moja žalosna je do smrti\\.)",
-   "\n§2 Prvi četvrt sata\n"
-  ],
-  [
-   "^terećen zloćama svega svieta\\. On\\n+j ostao grieh za nas, go\\-\\n+je p g :\\n+114(?=\\n+vori Sv\\. Pavao\\. On se je postavio)",
-   "terećen zloćama svega svieta. On\nje postao grieh za nas, go-"
-  ],
-  [
-   "^se kao gnjusnu gubu \\|(?=\\n+Pod ovim plaštem zločinca, on)",
-   "se kao gnjusnu gubu […]"
+   "\n••• Prvi četvrt sata\n"
   ],
   [
    "^\\|\\n+\\|\\n+\\|\\n+x\\n+115(?=\\n+prostrt licem na zemlji vapije:)",
@@ -387,7 +594,7 @@
   ],
   [
    "^odluku da te nećemo više uvriediti,\\n+Oprost nama Gospodine, oprost\\n+svim griešnicima, braći našoj,\\n+Djelo skrušenja\\.\\n+116\\n+Drugi četvrt sata\\.(?=\\n+\\. Oče moj, ako je moguće nek me)",
-   "odluku da te nećemo više uvriediti.\nOprost nama Gospodine, oprost\nsvim griešnicima, braći našoj.\n\n§2 Drugi četvrt sata\n"
+   "odluku da te nećemo više uvriediti.\nOprost nama Gospodine, oprost\nsvim griešnicima, braći našoj.\n\n••• Drugi četvrt sata\n"
   ],
   [
    "^\\. Oče moj, ako je moguće nek me\\n+mmoigje ova čaša! '\\n+x Isus nije samo uzeo na se opa\\-\\n+a ama te ih pred božanskim\\n+eličanstvom ispoviedio, nego mora(?=\\n+jošter za njih kazan podnieti: u)",
@@ -406,192 +613,140 @@
    "Vajme! promislimo da se je i"
   ],
   [
-   "^demo\\. Pomiluj mene, Bože \\. U\\n+te, Gospodine, ufah \\.\\.\\. va(?=\\n+Treći četvrt sata\\.)",
-   "demo. Pomiluj mene, Bože. U\nte, Gospodine, ufah ... "
-  ],
-  [
-   "^Treći četvrt sata\\.(?=\\n+Kako to! niste mogli jeti)",
-   "\n§2 Treći četvrt sata\n"
-  ],
-  [
-   "^Kako to! niste mogli jeti\\n+; : 4\\. bdjet\\n+jedan sat sa mnom \\# , mir\\n+\\. ——————\\n+—\\n+119(?=\\n+Zrtva ona sveta, sva oblivena)",
-   "Kako to! niste mogli bdjeti\njedan sat sa mnom?\n"
-  ],
-  [
    "^120(?=\\n+ročištu ljubavi, kamo si ih toli\\. mi\\-)",
    ""
-  ],
-  [
-   "^11\\n+odlučni čas kad ćemo se e(?=\\n+tebi predstaviti i primiti osudu,)",
-   "odlučni čas kad ćemo se […]"
-  ],
-  [
-   "^Zadnji četvrt sata\\.(?=\\n+Gle! sin će čovječji biti predan)",
-   "\n§2 Zadnji četvrt sata\n"
-  ],
-  [
-   "^u ruke griešnika\\. Ustanite, vim(?=\\n+Isus bijaše trikrat zamolio : S,)",
-   "u ruke griešnika. Ustanite, […]"
-  ],
-  [
-   "^Isus bijaše trikrat zamolio : S,(?=\\n+ako je moguće, nek mimoide ova)",
-   "Isus bijaše trikrat zamolio: Oče,"
-  ],
-  [
-   "^čaša, dodajući namah: Ne >\\n+nego tvoja, Oče, volja neka \\| u \\.(?=\\n+No sveta volja očeva bijaše da)",
-   "čaša, dodajući namah: Ne […]\nnego tvoja, Oče, volja neka […]"
-  ],
-  [
-   "^božanski molitelj pogje na od\\n+jer je smrt ciena grieha\\. — s a\\n+nimo, reče apostolom, idimo, aj:\\n+to slatki moj Učitelju i iki \\|\\n+Judi na poljubac, k sudnici, ka\\n+stupu, na Kalvarije, na m\\n+stratište :\\. \\. \\[o hodeći Pe\\n+mnoštvu dušmana, koji dolažahu da(?=\\n+i22)",
-   "božanski molitelj pogje na […]\njer je smrt ciena grieha. — […] idimo\nto slatki moj Učitelju […]\nJudi na poljubac, k sudnici, k\nstupu, na Kalvarije, na […]\nstratište […]\nmnoštvu dušmana, koji dolažahu da"
-  ],
-  [
-   "^i22(?=\\n+ga uhvate, — Koga ištete\\? reče)",
-   ""
-  ],
-  [
-   "^123\\n+Njemu, š Njime i u Njemu volji\\n+božjoj\\. : 4\\n+Pridružimo naše slabašno a\\n+kazanje njegovu ian jon\\n+j ima\\. Uzvratimo na\\-\\n+zanju na oltarima\\.\\n+> o žrtvu za žrtvu, ljubav za\\n+uha probodenomu Srcu ne\\n+i pribjegni u družtvu\\n+i pribjegnimo i\\n+zatete, sv\\. lvana i svete md\\n+daljene u tu božansku i presla\\n+ranu, te nikada više ne izlazimo\\.\\n+\\)\\n+Zaključak\\.\\n+Oče sveti, koji si toliko map\\n+sviet, te si dao i mekeo doo\\n+Jedinca svoga, mi ti zahva ea\\n+za to neiskazano milosrgje\\. oi\\n+Tijemo ti Srcem slatke \\| svete naše\\n+juj i Srcem sla \\.naš\\n+died Učiniv se naše apie i\\.\\n+budi jošter na tom naša zahvala“(?=\\n+124)",
-   "Njemu, š Njime i u Njemu volji\nbožjoj. […] ljubav za\nljubav […]\n\n§2 Zaključak\n"
   ],
   [
    "^124(?=\\n+A ti, Spasitelju, Jaganjče i žr\\-)",
    ""
   ],
   [
-   "^Ovo je pokoj moj!\\n+Potpuni oprost za svaki put, pričestiš\\n+li se u četvrtak ili u petak\\.(?=\\n+ego)",
-   "\n§X\n"
-  ],
-  [
-   "^Živio \\$ Isus!\\n+\\&\\-\\n+Dodatak Priručniku\\n+Počasne Straže Srca Isusova\\.\\n+Trideset i tri Listića\\n+bodreća na ljubav i nasljedovanje\\n+Presv\\. Srca Isusova\\.\\n+1\\. Vrsta namienjena svjetovnim osobam\\.\\n+Et folia\\.,\\. ad sanitatem gentium\\n+\\(Apoc\\. XXII, 2\\)\\.\\n+ŽIVIO ZISUS!\\n+2\\n+E\\n+e\\n+pje\\n+Ses\"\\n+P\\n+o\\n+2 \\* >\\n+a č\\n+> j «\\n+c fag 3 “wu == = 299\\? : «\\n+CO “Uisoaseg 96 x g\\n+€, A sa\" af\\n+Cve,, STRAŽA PRE\\. =“\\n+U CRKVI \\?\\n+mnom m\\n+161\\n+Živio \\+ Isus\\.\\n+I\\n+Duša malena pred Presv, Srcem\\.(?=\\n+Ako ne postanete slični djeci, nećete)",
-   "\n§1 Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova\n\n§2 1. Duša malena pred Presv. Srcem\n"
-  ],
-  [
    "^Hu\\n+Živio \\+ Isus\\.\\n+II\\.\\n+Duša oživljena od Presv\\. Srca\\.(?=\\n+Ju sam život! — Ovaj mjesec postavi)",
-   "\n§2 2. Duša oživljena od Presv. Srca\n"
+   "\n•• 2. Duša oživljena od Presv. Srca\n"
   ],
   [
    "^š\\n+li\\n+163\\n+Živio \\+ Isus\\.\\n+NI\\. '\\n+Duša pomilovana od Presv\\. Srca\\.(?=\\n+Milo ma je tebe!\\. \\. , Ti možda čamiš)",
-   "\n§2 3. Duša pomilovana od Presv. Srca\n"
+   "\n•• 3. Duša pomilovana od Presv. Srca\n"
   ],
   [
    "^164\\n+Živio \\+ Isus\\.\\n+IV\\.\\n+Duša kuca na vrata Presv\\. Srca\\.(?=\\n+Kucajte \\+ otvorit će Vam se! Ti si već)",
-   "\n§2 4. Duša kuca na vrata Presv. Srca\n"
+   "\n•• 4. Duša kuca na vrata Presv. Srca\n"
   ],
   [
    "^a\\n+g\\n+165\\n+Živio \\+ Isus\\.\\n+V\\.\\n+Duša budna očekuje pohod Presv\\. Srca\\.(?=\\n+Pohoditi ću Jerusolim sa svjetiljkom)",
-   "\n§2 5. Duša budna očekuje pohod Presv. Srca\n"
+   "\n•• 5. Duša budna očekuje pohod Presv. Srca\n"
   ],
   [
    "^166\\n+Živio T Isus\\.\\n+VI\\.\\n+Duša poduprta od Presv\\. Srca(?=\\n+Neće un prelomiti trstiku prebijenu\\. —)",
-   "\n§2 6. Duša poduprta od Presv. Srca\n"
+   "\n•• 6. Duša poduprta od Presv. Srca\n"
   ],
   [
    "^hk\\n+167\\n+Živio \\+ Isus\\.\\n+VII\\.\\n+Duša koja hodi sa Presv\\. Srcem\\.(?=\\n+On se pridruži njima na putu\\.\\.\\. , od)",
-   "\n§2 7. Duša koja hodi sa Presv. Srcem\n"
+   "\n•• 7. Duša koja hodi sa Presv. Srcem\n"
   ],
   [
    "^o\\n+168\\n+Živio \\+ Isus\\.\\n+VIII\\.\\n+Duša spašena od Presv\\. Srca\\.(?=\\n+Ja sam došao da spasim što bijaše po\\-)",
-   "\n§2 8. Duša spašena od Presv. Srca\n"
+   "\n•• 8. Duša spašena od Presv. Srca\n"
   ],
   [
    "^==\\n+169\\n+Živio 7 Isus\\.\\n+IX\\.\\n+\\. Duša pouzdanica Srca Isusova\\.(?=\\n+Komu ćemo poći Gospodine \\? — Po\\-)",
-   "\n§2 9. Duša pouzdanica Srca Isusova\n"
+   "\n•• 9. Duša pouzdanica Srca Isusova\n"
   ],
   [
    "^170\\n+Živio \\+ Isue\\.\\n+X\\.\\n+Duša sabrana posluša Srce Isusovo\\.(?=\\n+Slušati ću što reče srcu momu: — Ovaj)",
-   "\n§2 10. Duša sabrana posluša Srce Isusovo\n"
+   "\n•• 10. Duša sabrana posluša Srce Isusovo\n"
   ],
   [
    "^\\+\\n+172\\n+Živio \\+ Isus\\.\\n+XI\\.\\n+Duša umirena od Presv\\. Srca\\.(?=\\n+Mir s vami! — Neprijatelj je što uz\\-)",
-   "\n§2 11. Duša umirena od Presv. Srca\n"
+   "\n•• 11. Duša umirena od Presv. Srca\n"
   ],
   [
    "^172\\n+Živio \\+ Isus\\.\\n+XII\\.\\n+Duša obogaćena od Presv\\. Srca,(?=\\n+Ja sam ubog i u nuždi od mladosti)",
-   "\n§2 12. Duša obogaćena od Presv. Srca\n"
+   "\n•• 12. Duša obogaćena od Presv. Srca\n"
   ],
   [
    "^1783\\n+Živio Y Isus\\.\\n+XIII\\.\\n+Duša pokorna Presv\\. Srcu\\.(?=\\n+Oče moj neka bude tvoja volja a ne)",
-   "\n§2 13. Duša pokorna Presv. Srcu\n"
+   "\n•• 13. Duša pokorna Presv. Srcu\n"
   ],
   [
    "^174\\n+Živio T Isus\\n+XIV\\.\\n+Duša gasi žegju Presv\\. Srca\\.(?=\\n+\\. Zegjam \\.\\.\\. — Ova je rieč izašla iz)",
-   "\n§2 14. Duša gasi žegju Presv. Srca\n"
+   "\n•• 14. Duša gasi žegju Presv. Srca\n"
   ],
   [
    "^175\\n+Živio \\+ Isus\\.\\n+XV\\.\\n+Duša progonjena sa Rresv\\. Srcem\\.(?=\\n+Nije učenik povrh Učitelja\\. — Nije)",
-   "\n§2 15. Duša progonjena sa Presv. Srcem\n"
+   "\n•• 15. Duša progonjena sa Presv. Srcem\n"
   ],
   [
    "^176\\n+Živio \\+ Isus\\. \\.\\n+XVI\\.\\n+Duša utješana od Presv\\. Srca\\.(?=\\n+Dogjite k meni svi\\. — Ovaj je poziv)",
-   "\n§2 16. Duša utješana od Presv. Srca\n"
+   "\n•• 16. Duša utješana od Presv. Srca\n"
   ],
   [
    "^a\\n+i:\\n+Živio Y Isus\\.\\n+XVII\\.\\n+Duša poslušna sa Presv\\. Srcem\\.(?=\\n+Bi poslušan sve do smrti\\. \\. \\. Isus nije)",
-   "\n§2 17. Duša poslušna sa Presv. Srcem\n"
+   "\n•• 17. Duša poslušna sa Presv. Srcem\n"
   ],
   [
    "^12\\n+Živio T Isus\\.\\n+XVIII\\.\\n+Duša okrjepljena od Presv\\. Srca\\.(?=\\n+Zar_niste mogli jedan sat probdjeti sa)",
-   "\n§2 18. Duša okrjepljena od Presv. Srca\n"
+   "\n•• 18. Duša okrjepljena od Presv. Srca\n"
   ],
   [
    "^179%\\n+Živio \\+ Isus\\.\\n+XIX\\.\\n+Duša mirno trpi sa Presv\\. Srcem\\.(?=\\n+A Isuse mučaše \\| — U sudnici, pri stupu\\.)",
-   "\n§2 19. Duša mirno trpi sa Presv. Srcem\n"
+   "\n•• 19. Duša mirno trpi sa Presv. Srcem\n"
   ],
   [
    "^180\\n+Živio \\+ Isus\\.\\n+XX\\.\\n+Duša slatka tješiteljica Presv\\. Srca\\.(?=\\n+Smilujte se meni barem vi koji jes)",
-   "\n§2 20. Duša slatka tješiteljica Presv. Srca\n"
+   "\n•• 20. Duša slatka tješiteljica Presv. Srca\n"
   ],
   [
    "^181\\n+Živio \\+ Isus\\.\\n+XXL\\n+Duša apoštolom Presv Srca\\.(?=\\n+Revnost za kuću tvoju me je skončala!)",
-   "\n§2 21. Duša apoštolom Presv. Srca\n"
+   "\n•• 21. Duša apoštolom Presv. Srca\n"
   ],
   [
    "^182\\n+Živio T Isus\\.\\n+XXII\\.\\n+Duše ozdravljena od Presv\\. Srca\\.(?=\\n+On ozdravljaše svih! \\.\\. \\. Kojom go\\-)",
-   "\n§2 22. Duša ozdravljena od Presv. Srca\n"
+   "\n•• 22. Duša ozdravljena od Presv. Srca\n"
   ],
   [
    "^1\\n+ne\\n+183\\n+Živio \\+ Isus\\.\\n+XXIII\\.\\n+Duša prokušana od Presv\\. Srca\\.(?=\\n+Što se bojiš dušo malovjerna\\? Ako te)",
-   "\n§2 23. Duša prokušana od Presv. Srca\n"
+   "\n•• 23. Duša prokušana od Presv. Srca\n"
   ],
   [
    "^184\\n+Živio \\+ Isus\\.\\n+Xx\\.\\n+Duša sestra i prijateljica Presv\\. Srca\\.(?=\\n+\\. Sestro: moja, prijateljice moji i gi)",
-   "\n§2 24. Duša sestra i prijateljica Presv. Srca\n"
+   "\n•• 24. Duša sestra i prijateljica Presv. Srca\n"
   ],
   [
    "^185\\n+Živio \\+ Isus\\n+XXV\\.\\n+Duša sažaluje Presv\\. Srce\\.(?=\\n+Probodoše ruke moje i noge moje!\\.\\.\\.)",
-   "\n§2 25. Duša sažaluje Presv. Srce\n"
+   "\n•• 25. Duša sažaluje Presv. Srce\n"
   ],
   [
    "^186\\n+Živio \\+ Isus\\.\\n+XXVI\\.\\n+Duša se predaje Pres, Srcu\\.(?=\\n+Oče moj, u ruke tvoje predajem dušu)",
-   "\n§2 26. Duša se predaje Presv. Srcu\n"
+   "\n•• 26. Duša se predaje Presv. Srcu\n"
   ],
   [
    "^187\\n+Živio \\+ Isus\\.\\n+XXVII\\.\\n+Duša osamljena sa Presv\\. Srcem\\.(?=\\n+Ja ću ju odvesti u samotu:\\.\\.\\. i tu)",
-   "\n§2 27. Duša osamljena sa Presv. Srcem\n"
+   "\n•• 27. Duša osamljena sa Presv. Srcem\n"
   ],
   [
    "^188\\n+Živio \\+ Isus\\.\\n+XXVIII,\\n+Duša propeta od Presv\\. Srca\\.(?=\\n+Oni ga propeše! —\\-\\. Srce Isusovo, puno)",
-   "\n§2 28. Duša propeta od Presv. Srca\n"
+   "\n•• 28. Duša propeta od Presv. Srca\n"
   ],
   [
    "^i\\n+189\\n+Zivio Y Isus\\.\\n+XXIX\\.\\n+Duša zahvalna Presv\\. Srcu\\.(?=\\n+On me je ljubio\\.\\.\\. i predao se je)",
-   "\n§2 29. Duša zahvalna Presv. Srcu\n"
+   "\n•• 29. Duša zahvalna Presv. Srcu\n"
   ],
   [
    "^190\\n+Živio T Isus\\.\\n+XXX\\.\\n+Duša prilika Srca Isusova(?=\\n+Učinimo čovjeka na nepriliku našu\\. —)",
-   "\n§2 30. Duša prilika Srca Isusova\n"
+   "\n•• 30. Duša prilika Srca Isusova\n"
   ],
   [
    "^191\\n+Zivio \\+ Isus\\.\\n+XXXI\\.\\n+Duša razveseljena od Presv\\. Srca\\.(?=\\n+Ja sam ljiljan doline 1 \\*\\. \\. Cvijeće je)",
-   "\n§2 31. Duša razveseljena od Presv. Srca\n"
+   "\n•• 31. Duša razveseljena od Presv. Srca\n"
   ],
   [
    "^192\\n+Zivio Y Isus\\.\\n+XAXII\\.\\n+“Duša pouzdanica Presv\\. Srca\\.(?=\\n+Veoma sam želio združiti se s tobom! — :)",
-   "\n§2 32. Duša pouzdanica Presv. Srca\n"
+   "\n•• 32. Duša pouzdanica Presv. Srca\n"
   ],
   [
    "^\\+\\n+193\\n+Zivio r Isus\\.\\n+XAXIII\\.\\n+Duša pretvorena od Presv\\. Srca\\.(?=\\n+Ovo je tielo moje! \\. \\.\\. Pod neznat\\-)",
-   "\n§2 33. Duša pretvorena od Presv. Srca\n"
+   "\n•• 33. Duša pretvorena od Presv. Srca\n"
   ],
   [
    "^kušnja koja taj kalež sačinjava\\. digni je\\n+gled na Isusa\\.\\.\\. Združi se sa presve x\\.\\n+voljom Srca njegova, i\\. reci mu u svakoj(?=\\n+stisci: Oče, ne po mojoj volji nego po)",
@@ -600,30 +755,6 @@
   [
    "^\\. Zegjam \\.\\.\\. — Ova je rieč izašla iz(?=\\n+Srca Isusova, A česa se može žednjeti)",
    "Žegjam... — Ova je rieč izašla iz"
-  ],
-  [
-   "^od Srca Isusova\\. A komu\\? i\\n+osobito tebi draga dušo, koja gost :\\n+opterećena, prokušana!\\.,\\. On hoć la\\n+te ublaži, utješi! ,\\.\\. Ako ti i ovo slos\\n+E o: čašu čemera, ne kloni Por\\n+i: susu\\.\\.\\. Ne čuješ li da te opet\\n+» ve: dogji k meni\\? A tko bi bolje od\\n+ia izcijelio rane tvoje, ublažio tvoje\\n+of de \\. tko trpi, rado sa trpećim opći:\\n+ei sovo ranjeno od ljudske nezahval\\-\\n+i veoma će te dobro razumjeti,(?=\\n+Od tvoje mile desnice)",
-   "od Srca Isusova. […]\nosobito tebi draga dušo […]\nopterećena, prokušana! […] A tko bi bolje od\n[…] izcijelio rane tvoje […]\ntko trpi, rado sa trpećim opći […]"
-  ],
-  [
-   "^Što se bojiš dušo malovjerna\\? Ako te\\n+isus kuša, ako ruši sve tvoje nade, riečju\\n+ako te iskušuje, nemoj ipak dvojiti o nje\\-\\n+govoj provid nja o njegovoj ljubavi,\\n+u njegovom! \\.\\.\\. oh\\n+i sah: Si Ema kad će zapovjedati vje\\-\\n+trovima kušnje, vihrima napasti i povratiti(?=\\n+tišinu\\.\\.\\. Ne misli da je sve izgubljeno)",
-   "Isus kuša, ako ruši sve tvoje nade […]"
-  ],
-  [
-   "^kada pogibelj prijeti \\. \\. \\. \\. isus spas a,\\n+dali je s tobom u lagjici \\. \\. \\. Vjeruj; :\\n+čim rekneš : Gospodine spasi me, pogibok !(?=\\n+ne sumnjiči više o božjoj pomoći: a bi)",
-   "kada pogibelj prijeti... Isus spasava […]\nčim rekneš: Gospodine spasi me, pogiboh!"
-  ],
-  [
-   "^\\. Sestro: moja, prijateljice moji i gi\\n+ukrala srce moje\\. Ditrx dno kojoj niža\\n+učitelj dijeli ovako slatke naslove rastopi\\n+se od radosti, zahvalnosti i ljubavi ikiti\\-\\n+kri ed Brat, Prijatelj! što ima na\\n+etu boljega\\? \\. \\., , “A kad j\\n+ovaj Prijatelj jest sam Isus! , mr\\n+može više poželjeti\\? Za čim bi jošte hle\\-\\n+Ka\\. a ljubav takova Brata\\?\\n+i se mogla strašiti naslonj a\\. o\\n+desnu takova prijatelja\\? Oh miteša seko\\n+da ga dosta ne ljubiš\\.\\.\\. da se došte\\n+bad Pouzdaješ u presveto Srce njegovo!\\n+anka dakle nemirom, \\. samo\\. ljubavi i 0\\-\\n+uzdanja\\. Nikad nećeč prećerati u Etikčvima\\n+prama toli dobru Bratu , \\. toli bl\\n+Prijatelju\\. oi a(?=\\n+Božanski moj Prijatelju)",
-   "Sestro moja, prijateljice moja […] ukrala si srce moje. […] Brat, Prijatelj! […] ovaj Prijatelj jest sam Isus! […]\n"
-  ],
-  [
-   "^kuniš, baci(?=\\n+U tvoje Srce premilo)",
-   "kuniš, baci […]"
-  ],
-  [
-   "^znak čistoće, uvijek gramzi da\\n+otme, te da se što više podigne\\. Srce Isu\\-\\n+da bude tvoje\\n+ljeno od zemaljskih stvari , , \\. Čezni za(?=\\n+Ljiljane krasni dubrave)",
-   "znak čistoće […]"
   ]
  ],
  "sub": [
@@ -1316,6 +1447,194 @@
   [
    "grob om",
    "grobom"
+  ],
+  [
+   "(?<=[a-zčćžšđ])- Kako ovako ",
+   ""
+  ],
+  [
+   "najkako ovako ",
+   "naj"
+  ],
+  [
+   " Kako ovako ",
+   " "
+  ],
+  [
+   "BI\\. (?=Marg|Gosp|Djev)",
+   "Bl. "
+  ],
+  [
+   "ove\\. mile",
+   "ove mile"
+  ],
+  [
+   "nevoljama\\.:",
+   "nevoljama."
+  ],
+  [
+   "srca ljudska\\. X",
+   "srca ljudska."
+  ],
+  [
+   "nije\\. seci",
+   "mjeseci"
+  ],
+  [
+   "nagrada,",
+   "nagrada."
+  ],
+  [
+   "veličanstvu, sjaju i čudeosima",
+   "veličanstvu, sjaju i čudesima"
+  ],
+  [
+   "Bourg\\- Ain",
+   "Bourg-Ain"
+  ],
+  [
+   "Dađe si narisati",
+   "Dade si narisati"
+  ],
+  [
+   "Paray\\- Le\\-Monial",
+   "Paray-Le-Monial"
+  ],
+  [
+   "Presv, Srcu kopljem",
+   "Presv. Srcu kopljem"
+  ],
+  [
+   "sa Mandaljenom b4 pokornicom po dno križa ina",
+   "sa Mandaljenom pokornicom po dno križa i na"
+  ],
+  [
+   "uru službe, da svakojako\\.",
+   "uru službe, da"
+  ],
+  [
+   "gori plaimen",
+   "gori plamen"
+  ],
+  [
+   "od 12—i sa",
+   "od 12—1 sa"
+  ],
+  [
+   "Njihova je dakle, možemo ustvrditi, uloga najvažnija i najživotnija, po obećanju Isusovu bit će i najkako ovako obilnija nagrada\\.",
+   "Njihova je dakle, možemo ustvrditi, uloga najvažnija i najživotnija, po obećanju Isusovu bit će i najobilnija nagrada."
+  ],
+  [
+   "Cielog dana",
+   "cielog dana"
+  ],
+  [
+   "pitaš Za raznih",
+   "pitaš za raznih"
+  ],
+  [
+   "bez oklievanja, Umij",
+   "bez oklievanja. 2. Umij"
+  ],
+  [
+   "Svaki dan obavi",
+   "svaki dan obavi"
+  ],
+  [
+   "rieči toga dana,",
+   "rieči toga dana."
+  ],
+  [
+   "prisutnomu Božanstvu: od",
+   "prisutnomu Božanstvu; od"
+  ],
+  [
+   "pobudi u Srcu vruću",
+   "pobudi u srcu vruću"
+  ],
+  [
+   "gdje Vrši svoju",
+   "gdje vrši svoju"
+  ],
+  [
+   "Mane Pripravit",
+   "mane pripravit"
+  ],
+  [
+   "tvoje mane Pripravit",
+   "tvoje mane pripravit"
+  ],
+  [
+   "nego Pristupiš",
+   "nego pristupiš"
+  ],
+  [
+   "rane Srca tvoga",
+   "rane srca tvoga"
+  ],
+  [
+   "namjestniku Savjest",
+   "namjestniku savjest"
+  ],
+  [
+   "bistro, Primi",
+   "bistro, primi"
+  ],
+  [
+   "samo Otvoreno",
+   "samo otvoreno"
+  ],
+  [
+   "možeš Pohiti",
+   "možeš pohiti"
+  ],
+  [
+   "nebajstvo",
+   "nehajstvo"
+  ],
+  [
+   "puno pitaj Za dušu",
+   "puno pitaj za dušu"
+  ],
+  [
+   "na se opa\\[…\\] te ih",
+   "na se opačine naše, te ih"
+  ],
+  [
+   "pripada, Sve osobe",
+   "pripada, sve osobe"
+  ],
+  [
+   "jednoćemo ti sada",
+   "jednodušnim i svečanim obećanjima, što ćemo ti sada"
+  ],
+  [
+   "sposobna Si za sve",
+   "sposobna si za sve"
+  ],
+  [
+   "ne Prevariš, budi",
+   "ne prevariš, budi"
+  ],
+  [
+   "oproštenje Svoju učiteljicu",
+   "oproštenje svoju učiteljicu"
+  ],
+  [
+   "novim darovima,",
+   "novim darovima."
+  ],
+  [
+   "Dobro, diete moje!,",
+   "Dobro, diete moje!"
+  ],
+  [
+   "od tebe odieliti",
+   "od tebe odieliti."
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "names": [
@@ -1429,58 +1748,6 @@
   "pobolišaj",
   "gled"
  ],
- "rename": {
-  "§1 Dan Počasne Straže": "Dan Počasne Straže",
-  "§1 Molitva naknadnica": "Molitva naknadnica",
-  "§1 Molitva Počasne Straže Mariji podno križa": "Molitva Počasne Straže Mariji podno križa",
-  "§1 Naknada Srcu Isusovu": "Naknada Srcu Isusovu",
-  "§1 Himna Počasne Straže": "Himna Počasne Straže",
-  "§1 Posveta Presvetomu Srcu": "Posveta Presvetomu Srcu",
-  "§1 Naknadno klanjanje i naknadna Pričest": "Naknadno klanjanje i naknadna Pričest",
-  "§1 Povjerljivi razgovor sa Isusom u Sakramentu": "Povjerljivi razgovor sa Isusom u Sakramentu",
-  "§1 Četvrt sata s Isusom poslije svete Pričesti": "Četvrt sata s Isusom poslije svete Pričesti",
-  "§1 Krunica na čast Presvetoga Srca Isusova": "Krunica na čast Presvetoga Srca Isusova",
-  "§1 Sveta ura": "Sveta ura",
-  "§2 Pripravna molitva": "Pripravna molitva",
-  "§2 Prvi četvrt sata": "Prvi četvrt sata",
-  "§2 Drugi četvrt sata": "Drugi četvrt sata",
-  "§2 Treći četvrt sata": "Treći četvrt sata",
-  "§2 Zadnji četvrt sata": "Zadnji četvrt sata",
-  "§2 Zaključak": "Zaključak",
-  "§1 Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova": "Trideset i tri listića, bodreća na ljubav i nasljedovanje Presv. Srca Isusova",
-  "§2 1. Duša malena pred Presv. Srcem": "1. Duša malena pred Presv. Srcem",
-  "§2 2. Duša oživljena od Presv. Srca": "2. Duša oživljena od Presv. Srca",
-  "§2 3. Duša pomilovana od Presv. Srca": "3. Duša pomilovana od Presv. Srca",
-  "§2 4. Duša kuca na vrata Presv. Srca": "4. Duša kuca na vrata Presv. Srca",
-  "§2 5. Duša budna očekuje pohod Presv. Srca": "5. Duša budna očekuje pohod Presv. Srca",
-  "§2 6. Duša poduprta od Presv. Srca": "6. Duša poduprta od Presv. Srca",
-  "§2 7. Duša koja hodi sa Presv. Srcem": "7. Duša koja hodi sa Presv. Srcem",
-  "§2 8. Duša spašena od Presv. Srca": "8. Duša spašena od Presv. Srca",
-  "§2 9. Duša pouzdanica Srca Isusova": "9. Duša pouzdanica Srca Isusova",
-  "§2 10. Duša sabrana posluša Srce Isusovo": "10. Duša sabrana posluša Srce Isusovo",
-  "§2 11. Duša umirena od Presv. Srca": "11. Duša umirena od Presv. Srca",
-  "§2 12. Duša obogaćena od Presv. Srca": "12. Duša obogaćena od Presv. Srca",
-  "§2 13. Duša pokorna Presv. Srcu": "13. Duša pokorna Presv. Srcu",
-  "§2 14. Duša gasi žegju Presv. Srca": "14. Duša gasi žegju Presv. Srca",
-  "§2 15. Duša progonjena sa Presv. Srcem": "15. Duša progonjena sa Presv. Srcem",
-  "§2 16. Duša utješana od Presv. Srca": "16. Duša utješana od Presv. Srca",
-  "§2 17. Duša poslušna sa Presv. Srcem": "17. Duša poslušna sa Presv. Srcem",
-  "§2 18. Duša okrjepljena od Presv. Srca": "18. Duša okrjepljena od Presv. Srca",
-  "§2 19. Duša mirno trpi sa Presv. Srcem": "19. Duša mirno trpi sa Presv. Srcem",
-  "§2 20. Duša slatka tješiteljica Presv. Srca": "20. Duša slatka tješiteljica Presv. Srca",
-  "§2 21. Duša apoštolom Presv. Srca": "21. Duša apoštolom Presv. Srca",
-  "§2 22. Duša ozdravljena od Presv. Srca": "22. Duša ozdravljena od Presv. Srca",
-  "§2 23. Duša prokušana od Presv. Srca": "23. Duša prokušana od Presv. Srca",
-  "§2 24. Duša sestra i prijateljica Presv. Srca": "24. Duša sestra i prijateljica Presv. Srca",
-  "§2 25. Duša sažaluje Presv. Srce": "25. Duša sažaluje Presv. Srce",
-  "§2 26. Duša se predaje Presv. Srcu": "26. Duša se predaje Presv. Srcu",
-  "§2 27. Duša osamljena sa Presv. Srcem": "27. Duša osamljena sa Presv. Srcem",
-  "§2 28. Duša propeta od Presv. Srca": "28. Duša propeta od Presv. Srca",
-  "§2 29. Duša zahvalna Presv. Srcu": "29. Duša zahvalna Presv. Srcu",
-  "§2 30. Duša prilika Srca Isusova": "30. Duša prilika Srca Isusova",
-  "§2 31. Duša razveseljena od Presv. Srca": "31. Duša razveseljena od Presv. Srca",
-  "§2 32. Duša pouzdanica Presv. Srca": "32. Duša pouzdanica Presv. Srca",
-  "§2 33. Duša pretvorena od Presv. Srca": "33. Duša pretvorena od Presv. Srca"
- },
+ "rename": {},
  "notes": "^\\*+\\)"
 }

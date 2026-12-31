@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { loadText, loadCatalog } from "../site/passages.mjs";
 import { library, SHELVES, passageText } from "../site/library.mjs";
-import { SIGNED } from "../site/library.mjs";
+import { SIGNED, signs } from "../site/library.mjs";
 import { situations } from "../site/situations.mjs";
 import fs from "node:fs";
 const THEMES = JSON.parse(fs.readFileSync(new URL("../site/themes.json", import.meta.url), "utf8")).groups.flatMap((g) => g.themes.map((t) => t.id));
@@ -57,6 +57,6 @@ for (const lang of ["en", "hr"]) test(lang + ": every everyday situation is comp
 });
 
 test("every rule of library/signed.txt signs something", () => {
-  const all = ["en", "hr"].flatMap((l) => library(l).books); assert(SIGNED.length >= 20);
-  for (const [slug, head, who] of SIGNED) { const b = all.find((x) => x.slug === slug); assert(b, slug); assert(b.sections.some((s) => s.path.join(" > ").startsWith(head)), `${slug}: ${head}`); assert(who.length > 2 && who.length < 90, who); }
+  const all = ["en", "hr"].flatMap((l) => library(l).books.map((b) => [l, b])); assert(SIGNED.length >= 20);
+  for (const x of SIGNED) { const [slug, head, who] = x; assert(slug === "*" || all.some(([, b]) => b.slug === slug), slug); assert(all.some(([l, b]) => b.sections.some((s) => signs(x, b.slug, l, s.path.join(" > ")))), `${slug}: ${head}`); assert(who.length > 2 && who.length < 90, who); }
 });

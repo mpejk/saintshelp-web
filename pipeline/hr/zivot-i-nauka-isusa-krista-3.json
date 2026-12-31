@@ -13,10 +13,38 @@
  "twin": "",
  "evidence": "ŽIVOT I NAUKA ISUSA KRISTA IZ ČETIRI SV. EVANĐELJA U RAZMATRANJIMA. NAPISAO MATIJA KULUNČIĆ D. I. III. Svezak DUHOVSKO DOBA (Od nedjelje Presv. Trojstva do prve nedjelje Došašća). HRVATSKA KNJIŽARA - SPLIT. Imprimatur: Split, 4. III. 1927., Dr. Jakov Čuka, gen. vikar.",
  "rights": "Izvorno hrvatsko djelo, tiskano 1927.; o. Matija Kulunčić D. I. rođen je 15. 2. 1855. u Subotici, umro 24. 6. 1945. u Zagrebu (Jesuit Online Necrology, Boston College: „Kulunčić, Matthias”). Više od 70 godina od smrti.",
- "start": "^PRVI TJEDAN PO DUHOVIMA",
+ "start": "^§Dalnja",
  "stop": "^GDJE JE ŠTO",
- "skip": "(253|267|281)\\. Nedjelja",
+ "skip": "",
  "text": [
+  [
+   "^DALNJA ODOBRENJA I PREPORUKA PRESVJ\\.$[\\s\\S]*?^gLJIJOII BIJO$",
+   "§Dalnja odobrenja i preporuka presvj. episkopata\n\nKako ovako Br. 7660.\n\nHrvatska Knjižara u Splitu izdala je nedavno knjigu pod naslovom: »Život i nauka Isusa Krista iz četiri sv. Evanđelja u razmatranjima« od Matije Kulunčića D. I. I. svezak, Božićno doba (od prve nedjelje Došašća do Sedamdesetnice). Razmatranja su razdijeljena prema crkvenoj godini na božićno, uskrsno i duhovsko doba, pa će iza prvog sveska slijediti u pravo vrijeme ostali svesci.\n\nRazmatranja su izvorna. Odlikuju se kratkoćom oblika, jasnoćom izražaja, bogatstvom sadržaja i toplinom jezika. Svećenstvu će poslužiti ne samo za privatno razmatranje, nego još većma za propovijedi kršćanskome puku. Razmatranja M. Kulunčića nadomjestit će svećenstvu desetke i desetke knjiga prazne često propovjedničke literature. Bogatstvu bibličke uzvišene nauke dodao je pisac solidnu asketsku pouku.\n\nS tih razloga ovaj nadbiskupski duhovni stol navedeno djelo svećenstvu najtoplije preporučuje i dopušta, da se — gdje je to moguće — nabavi na račun crkvene blagajne za župnu knjižnicu.\n\nKako ovako U Zagrebu.\n\nSveske sam, istina, samo letimice pogledao, nu ipak moram kazati, da je Vaše djelo osobite vrijednosti i da će u velike koristiti svim staležima za unapredjenje duhovnoga života. Ja ću ga svome Svećenstvu rado i toplo preporučiti. Jedno samo žalim, što nas je u Srbiji malo, a u Banatu opet nema Svećenika našega jezika.\n\nBeograd, 24. II. 1927. † Fr. Ivan Rafael, Nadbiskup, Apoštolski Administrator.\n\nVašu knjigu »Život i nauka Isusa Krista u razmatranjima« sam primio. Preporučiću ju Svećenicima. Narodu ne mogu, jer ne umije hrvatski. Mnogo ste se potrudili, pa eto krasan uspjeh. Tisak je lijep i oblik mi se sviđa.\n\nLjubljana, 11. II. 1927. † Antun Bonaventura, v. r., biskup.\n\nVaša knjiga, ki ste mi jo poslati blagovolili v dveh zvezkih, me je jako razveselila. Bog blagoslovi Vaš mnogoletni trud in Vam dodeli mnogo čitateljev, da se beseda božja bolj in bolj razširi in ustali v naših srcih, ki so žejna resnice, in sprejemljiva za besedo božjo, ako se jim podaja v prikupni obliki. Uverjen sem, da bo tudi naša slovenska duhovščina rada segla po njej in iz nje črpala duha Kristusovega, ki naj med nami zavlada, da bomo vedno bolj zmožni vojskovati se za svete borbe Gospodove. V škofijskemu »Oglasniku« bom priporočil toplo Vaše delo našim duhovnikom, Vam pa naj stotero povrne obilni trud Gospod Jezus, ki ste ga svojim delom proslavili.\n\nMaribor, 14. II. 1927. † Andrej, škof lavantinski.\n\nP. Mathias Kulunčić S. I. praeclarum opus lingua croatica concinnavit sub titulo: Vita et doctrina D. N. Iesu Christi ex quatuor Evangeliis. Continet autem pias meditationes, quae aptae videntur pro usu non solum Cleri, sed fidelium quoque omnium, quorum interest emolumentum spirituale sibi ex eis acquirere. Opus omnino laudandum, hisce Ven. Clero commendatur. Recentibus diebus reliquit prelum prima et secunda pars, quae comparari potest in Split apud »Hrvatska Knjižara«, prima pars pro 80, secunda pro 36 denariis.\n\nSubotica, 31. octobris 1926. Ludovicus Budanović, Protonotarius et Administrator Apostolicus."
+  ],
+  [
+   "^\\(Neđeljno Evanđelje\\)\\.$[\\s\\S]*?^Vidi 100\\. razmatranje u uskrsno doba,$",
+   "(Nedjeljno Evanđelje). Vidi 100. razmatranje u uskrsno doba."
+  ],
+  [
+   "^\\(Nedjeljno Evanđelje\\.\\) \\|\\nVidi 101\\. razmatranje u uskrsno doba\\.$",
+   "(Nedjeljno Evanđelje.) Vidi 101. razmatranje u uskrsno doba."
+  ],
+  [
+   "^\\(Nedjeljno Evanđelje\\.\\) '$[\\s\\S]*?^Vidi 96\\. razmatranje u uskrsno doba\\.$",
+   "(Nedjeljno Evanđelje.) Vidi 96. razmatranje u uskrsno doba."
+  ],
+  [
+   "^Ispitaj se u' čem si: dosad griješio, i! ro\\. čvrsto,$[\\s\\S]*?^da ćeš to poprimi\" pw dante su iki x s$",
+   "Ispitaj se u čem si dosad griješio, i odluči čvrsto, da ćeš to popraviti."
+  ],
+  [
+   "^Kada nam je čista duša\\? Za to je elidm 1\\. da$",
+   "Kada nam je čista duša? Za to je potrebno 1. da"
+  ],
+  [
+   "^dušama u čistilištu\\. 3\\. Da se s Bogom sjedinimo mo\\-$[\\s\\S]*?^Služiš li se snadlstsiima, što sv\\. Crkva phi ha$",
+   "dušama u čistilištu. 3. Da se s Bogom sjedinimo molitvom, čestim pobožnim čuvstvima, strjelovitim molitvama.\n\nSlužiš li se sredstvima, što sv. Crkva upotre-"
+  ],
   [
    "^FONEDJELJAK",
    "PONEDJELJAK"
@@ -167,6 +195,10 @@
   ]
  ],
  "heads": [
+  [
+   1,
+   "^§Dalnja"
+  ],
   [
    1,
    "^\\W*[A-ZČĆŽŠĐ1 ]+ TJEDAN\\b[^a-zčćžšđ]*$|^DEVETNICA PRESVETOM|^DVADESET.* PO DUHOVIMA|^Tri načina moljenja"
@@ -832,6 +864,10 @@
   [
    "svi Josip",
    "sv. Josip"
+  ],
+  [
+   "^Kako ovako ",
+   ""
   ]
  ],
  "words": {
@@ -2396,6 +2432,7 @@
   "Tri načina moljenja.": "Tri načina moljenja",
   "PRVI NAČIN MOLJENJA,": "Prvi način moljenja",
   "DRUGI NAČIN MOLJENJA.": "Drugi način moljenja",
-  "TREĆI NAČIN MOLJENJA.": "Treći način moljenja"
+  "TREĆI NAČIN MOLJENJA.": "Treći način moljenja",
+  "§Dalnja odobrenja i preporuka presvj. episkopata": "Dalnja odobrenja i preporuka presvj. episkopata"
  }
 }

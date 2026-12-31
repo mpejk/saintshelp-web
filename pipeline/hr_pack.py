@@ -19,12 +19,19 @@ def misread(rows, root):                               # passages with a word th
     W = Words(root); S = settings(); seen = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hr-seen.json"), encoding="utf8")); names = {k: {n.lower() for n in o.get("names", [])} | set(seen.get(k, "").split()) for k, o in S.items()}
     return np.array([doubtful(re.sub(r" (?:" + "|".join(S.get(x["b"], {}).get("words", ["(?!)"])) + r") (?=[^\W\d_])", " ", x["t"]), W, names[x["b"]]) for x in rows])
 
+def garbled(rows, root):                               # the share of a passage's words that are no words: what cannot be read stands behind what can, but is never left out
+    W = Words(root); out = []
+    for x in rows:
+        w = WORD.findall(x["t"]); out.append(sum(1 for y in w if (len(y) == 1 and y.lower() not in "aeiouksz") or (len(y) > 2 and y[0].islower() and not W.known(y))) / max(8, len(w)))
+    return np.array(out)
+
 if __name__ == "__main__":
     root, vec, rows = sys.argv[1:4]; V = np.load(vec).astype(np.float32); rows = [json.loads(l) for l in open(rows, encoding="utf8")]; assert len(V) == len(rows)
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../data/hr"); bad = misread(rows, root); info = pack(V, out)
     book = np.array([x["b"] for x in rows]); pos, neg = np.isin(book, COUNSEL), np.isin(book, OTHER); m = pos | neg; y = pos[m].astype(np.float32)
     b, c = learn(V[m], y, np.where(y > 0, .5 / pos.sum(), .5 / neg.sum()).astype(np.float32)); p = 1 / (1 + np.exp(-(V @ b + c)))
     p = p * np.clip(np.array([len(x["t"].split()) for x in rows]) / 45, .3, 1)
+    p = p * np.clip((.3 - garbled(rows, root)) * 8, 0, 1)
     np.clip(p * 255, 1, 255).astype(np.uint8).tofile(out + "/prior.bin")
     old = json.load(open(out + "/search.json")) if os.path.exists(out + "/search.json") else {}
     rough = [k for k in dict.fromkeys(book.tolist()) if bad[book == k].mean() > .45 and settings()[k].get("shelf") != "scripture"]      # poor scans, said on the page of the book
