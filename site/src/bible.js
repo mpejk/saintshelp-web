@@ -32,6 +32,7 @@ export function bibleRef(t, lang = "en") {
     if (refs.length > 1 || refs[0].chapter !== c) {
       const l = refs.map((r) => r.chapter + (from ? "|" + (r.to > r.from ? `${r.from}–${r.to}` : r.from) : r.from ? `|${r.from}${r.to ? "–" + r.to : " ff."}` : "")), asked = from ? c + "|" + (to > from ? `${from}–${to}` : from) : String(c), say = (x, s) => x.replace("|", s), many = l.length > 1;
       note = [`Psalm ${say(asked, ":")} in modern Bibles is ${many ? "Psalms" : "Psalm"} ${l.map((x) => say(x, ":")).join(" and ")} in this one, which counts the psalms as the Vulgate does.`, `Psalam ${say(asked, ",")} u današnjim Biblijama ovdje ${many ? "su Psalmi" : "je Psalam"} ${l.map((x) => say(x, ",")).join(" i ").replace(/ ff\./g, " i dalje")}, jer ova Biblija broji psalme po Vulgati.`];
+      if (lang === "en" && c === 115) note = [`Psalm ${say(asked, ":")} in modern Bibles is the second part of Psalm 113 in this one, which counts the psalms as the Vulgate does. Its verses are counted from 1 again.`, ""];
     }
     if (c > 8 && c < 148 && !(refs.length === 1 && refs[0].chapter === c)) other = own;
     if (from && lang === "en" && TITLED.has(c)) { refs.at(-1).more = 2; note = [`${refs[0].chapter !== c ? `Psalm ${c} in modern Bibles is Psalm ${refs[0].chapter} in this one, which counts the psalms as the Vulgate does. ` : ""}Its title is counted here as the first verse or two, so verse ${from} of many modern Bibles can stand one or two numbers further on.`, ""]; }
@@ -48,10 +49,10 @@ export function lookUp(b, { book, refs }) {
     if (!x) { say.push({ kind: "lost", c }); continue; }
     open.push([c, x[0]]); if (!from) { ids.push(...x[2].map((_, i) => x[1] + i)); continue; }
     if (from > end || to > end) say.push({ kind: "verse", c, end, v: to > Math.max(from, end + 1) ? `${Math.max(from, end + 1)}–${to}` : to });
-    const lost = []; for (let v = from; v <= Math.min((to || end) + more, end); v++) { const at = x[2].findIndex((s) => held(s).includes(v)); if (at < 0) { if (v <= (to || end)) lost.push(v); continue; } let i = ids.indexOf(x[1] + at); if (i < 0) { i = ids.push(x[1] + at) - 1; marks[i] = []; } if (!more) marks[i].push(v); }
+    const lost = []; for (let v = from; v <= Math.min((to || end) + more, end); v++) { const at = x[2].findIndex((s) => held(s).includes(v)); if (at < 0) { if (v <= (to || end)) lost.push(v); continue; } let i = ids.indexOf(x[1] + at); if (i < 0) { i = ids.push(x[1] + at) - 1; marks[i] = []; } if (!more) held(x[2][at]).forEach((w, k) => { if (w === v) marks[i].push(k); }); }
     if (lost.length) say.push({ kind: "gone", c, v: lost });
   }
-  return { ids, say, open, marks };
+  return { ids, say, open, marks };      // marks: which verses of each passage were asked for, by their place in it
 }
 
 // The verses a passage really holds: [15, 16, 18, 19] → "15–16, 18–19", in Croatian "15–16.18–19". A verse that is missing is never covered up.

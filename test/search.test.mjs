@@ -44,11 +44,11 @@ test("Bible references are recognised", () => {
 test("psalms of today's Bibles are found in the numbering of the Vulgate, verse by verse", () => {
   const at = (q) => bibleRef(q, "hr").refs.map((r) => `${r.chapter}:${r.from ?? ""}-${r.to ?? ""}`).join(" ");
   for (const [q, x] of [["Ps 9,3", "9:3-3"], ["Ps 10,1", "9:22-22"], ["Ps 23", "22:-"], ["Ps 114,2", "113:2-2"], ["Ps 115,1", "113:9-9"], ["Ps 116,9", "114:9-9"], ["Ps 116,12", "115:12-12"], ["Ps 116,8-11", "114:8-9 115:10-11"], ["Ps 116", "114:- 115:-"], ["Ps 147,11", "146:11-11"], ["Ps 147,15", "147:15-15"], ["Ps 147", "146:- 147:-"], ["Ps 148,1", "148:1-1"]]) assert.equal(at(q), x, q);
-  assert.equal(bibleRef("Ps 116,12", "hr").other.chapter, 116); assert.equal(bibleRef("Otk 21,4", "hr").book, "Apocalypse");
+  assert.equal(bibleRef("Ps 116,12", "hr").other.chapter, 116); for (let c = 1; c <= 150; c++) for (const l of ["en", "hr"]) for (const q of [`Ps ${c}`, `Ps ${c}:3`, `Ps ${c}:2-6`]) assert(bibleRef(q, l).refs.length, q); assert.equal(bibleRef("Otk 21,4", "hr").book, "Apocalypse");
 });
 test("a verse that never was is told from a verse this copy has lost", () => {
   const b = { last: { John: [0, 51, 25, 36] }, John: [null, ["x/1/#s0", 5, ["1-20", "22-51"]], null, ["x/2/#s2", 7, ["1-13", "14-17", "18-36"]]] }, f = (q) => lookUp(b, bibleRef(q));
-  assert.deepEqual(f("John 3:16").ids, [8]); assert.deepEqual(f("John 3:16").marks, [[16]]); assert.deepEqual(f("John 3:17-18").ids, [8, 9]); assert.deepEqual(f("John 3").ids, [7, 8, 9]);
+  assert.deepEqual(f("John 3:16").ids, [8]); assert.deepEqual(f("John 3:16").marks, [[2]]); assert.deepEqual(f("John 3:17-18").ids, [8, 9]); assert.deepEqual(f("John 3").ids, [7, 8, 9]);
   assert.deepEqual([f("John 3:99").ids, f("John 3:99").say[0].kind], [[], "verse"]); assert.equal(f("John 1:21").say[0].kind, "gone"); assert.equal(f("John 2:1").say[0].kind, "lost"); assert.equal(f("John 4").say[0].kind, "chapter"); assert.equal(f("Mark 1"), null);
 });
 test("language detection", () => { assert(expand("Kako moliti").foreign); assert(expand("tjeskoba i strah").foreign); for (const q of ["how to pray", "pride", "sin", "peace", "I am sad", "do I need a priest"]) assert(!expand(q).foreign, q); assert(expand("mir", true).foreign); });

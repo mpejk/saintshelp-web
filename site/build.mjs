@@ -27,7 +27,10 @@ fs.rmSync(OUT, { recursive: true, force: true });
 const LISTS = { hr: read("site/words/hr.txt"), en: read("site/words/en.txt") }, WORDS = "w" + hash(LISTS.hr, LISTS.en); for (const l in LISTS) write(`m/${WORDS}/${l}.txt`, LISTS[l]);
 const THEMES = JSON.parse(read("site/themes.json"));
 // The last verse of every chapter, by the Douay Bible, which is complete. Both Bibles here follow the Vulgate, so a verse the Croatian scan has lost can be told from one that never was.
-const verseEnds = () => { const o = {}; for (const b of library("en").books) if (b.shelf === "scripture") for (const s of b.sections) (o[s.path[0]] ||= [0])[+s.path[1].replace(/\D+/g, "")] = Math.max(...s.passages.flatMap((p) => verses(p) || [])); return o; };
+// The Douay counts Psalm 113 from 1 again at "Not to us, O Lord"; the Vulgate, and with it bible.js, goes on with 9.
+const counted = (s) => { const again = s.path[0] === "Psalms" && /\b113$/.test(s.path[1]); let last = 0, add = 0; return s.passages.map((p) => (verses(p) || []).map((v) => { if (again && v === 1 && last === 8) add = 8; last = v; return v + add; })); };
+const runs = (l) => l.reduce((r, v) => { const z = r.at(-1); if (z && v === z[1] + 1) z[1] = v; else r.push([v, v]); return r; }, []).map(([a, z]) => (z > a ? `${a}-${z}` : a)).join(",");
+const verseEnds = () => { const o = {}; for (const b of library("en").books) if (b.shelf === "scripture") for (const s of b.sections) (o[s.path[0]] ||= [0])[+s.path[1].replace(/\D+/g, "")] = Math.max(...counted(s).flat()); return o; };
 // ---- search data, one set for each edition ----
 function load(E) {
   const { books, total } = library(E.lang), bySlug = new Map(books.map((b) => [b.slug, b]));
@@ -43,8 +46,8 @@ function load(E) {
     themes: Object.fromEntries(all.map((t) => [t.id, T(t.en, t.hr)])),
   };
   for (const b of books) if (b.shelf === "scripture") b.pages.forEach((pg, k) => pg.forEach((x) => { const [name, ch] = x.s.path, n = +ch.replace(/\D+/g, ""), bk = b.books?.[name] || name; if (bk !== name) bible.names[bk] = name; if ((bible[bk] ||= [])[n]) return;
-    const l = x.s.passages.map((p) => (verses(p) || [])), end = Math.max(...l.flat()); if (!(bible.last[bk][n] >= end)) bible.last[bk][n] = end;
-    bible[bk][n] = [`${b.slug}/${k + 1}/#s${x.i}`, b.o + x.s.passages[0].n, l.map((v) => verseSpan(v).replace(/–/g, "-").replace(/ /g, ""))]; }));
+    const l = counted(x.s), end = Math.max(...l.flat()); if (!(bible.last[bk][n] >= end)) bible.last[bk][n] = end;
+    bible[bk][n] = [`${b.slug}/${k + 1}/#s${x.i}`, b.o + x.s.passages[0].n, l.map(runs)]; }));
   const metaJson = JSON.stringify(meta), bibleJson = JSON.stringify(bible), d = dayData(E, bySlug), daysJson = JSON.stringify(d);
   if (keys(list).join() !== JSON.parse(read(E.data + "/situations.json")).keys.join()) throw new Error(`Run ${E.dir && "EDITION=hr "}node site/situations.mjs`);
   const listJson = JSON.stringify(list.map(({ n, say, theme, other }) => ({ n, say, theme, other })));

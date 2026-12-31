@@ -86,12 +86,12 @@ async function bible(ref, b, back) {
   const r = lookUp(b, ref); if (!r) return false; const mine = id, name = b.names[ref.book] || ref.book, at = (c, v) => `${name} ${c}${v ? (HR ? "," : ":") + v : ""}`;
   const other = ref.other && lookUp(b, { book: ref.book, refs: [ref.other] }), say = r.say.map((s) => ({
     chapter: T(`${name} has no chapter ${s.c}. The last one is ${s.end}.`, `${name}: poglavlje ${s.c} ne postoji. Posljednje je ${s.end}.`), lost: T(`${at(s.c)} is missing from this copy of the book.`, `${at(s.c)}: to poglavlje nedostaje u ovom prijepisu.`),
-    verse: T(`${at(s.c, s.v)} does not exist. The chapter ends with verse ${s.end}.`, `${at(s.c, s.v)} ne postoji. Poglavlje završava retkom ${s.end}.`), gone: s.v && T(`${at(s.c, [].concat(s.v).join(", "))} is missing from this copy of the book.`, `${at(s.c, [].concat(s.v).join("."))} nedostaje u ovom prijepisu.`),
+    verse: T(`${at(s.c, s.v)} does not exist. The chapter ends with verse ${s.end}.`, `${at(s.c, s.v)} ne postoji. Poglavlje završava retkom ${s.end}.`), gone: s.v && T(`${at(s.c, [].concat(s.v).join(", "))}: this copy has no verse of that number. Its text may stand under the number beside it.`, `${at(s.c, [].concat(s.v).join("."))}: u ovom prijepisu nema retka s tim brojem. Njegov tekst može stajati pod susjednim brojem.`),
   })[s.kind]);
   const btn = ([c, u], quiet) => `<a class="btn${quiet ? " quiet" : ""}" href="${BASE}read/${u}">${T("Open", "Otvori")}: ${esc(at(c))}</a>`;
   if (r.ids.length) await show({ ids: r.ids, stage: "full" }, back?.n || 3, back?.y ?? null); else { last = null; $("#list").innerHTML = ""; $("#more").hidden = true; }
   if (mine !== id) return true; open = false;
-  const cards = $$("#list .quote"); if (cards.length <= r.marks.length) cards.forEach((c, i) => { const s = $$("blockquote sup", c), hit = s.filter((x) => r.marks[i]?.includes(+x.textContent)); if (hit.length < s.length) hit.forEach((x) => x.parentElement.classList.add("hit")); });
+  const cards = $$("#list .quote"); if (cards.length <= r.marks.length) cards.forEach((c, i) => { const s = $$("blockquote sup", c), hit = s.filter((_, k) => r.marks[i]?.includes(k)); if (hit.length < s.length) hit.forEach((x) => x.parentElement.classList.add("hit")); });
   if (say.length) status(`<b>${esc(say.join(" "))}</b>`);
   $("#direct").innerHTML = r.open.length || other?.open.length ? `<p class="go bible">${r.open.map((x) => btn(x)).join(" ")}${ref.note ? `<small>${T(...ref.note)}</small>` : ""}${other?.open.length ? `<small>${T("If you meant the number the Vulgate gives it:", "Ako ste mislili na broj po Vulgati:")} <a href="${BASE}read/${other.open[0][1]}">${esc(at(other.open[0][0]))}</a></small>` : ""}</p>` : "";
   return true;
