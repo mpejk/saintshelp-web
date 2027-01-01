@@ -52,6 +52,7 @@ test("scripts name each other with the version, and offline use keeps them all",
   const js = files.filter((f) => /\/js\/[^/]+\.js$/.test(f)), sw = fs.readFileSync(path.join(DIR, "sw.js"), "utf8"), v = sw.match(/V = "(\w+)"/)[1];
   for (const f of js) { const s = fs.readFileSync(f, "utf8"); assert(sw.includes(path.basename(f)), f); for (const [, u] of s.matchAll(/"(\.\/[^"]+\.js[^"]*)"/g)) assert(u.endsWith("?" + v), `${f}: ${u}`); assert(!/\(\?<[=!][^…]/.test(s), `${f}: Safari before 16.4 cannot read lookbehind`); }
   assert(!/__[A-Z]+__/.test(sw));
+  const app = fs.readFileSync(path.join(DIR, "js/app.js"), "utf8"); assert(app.includes(`root.dataset.v !== "${v}"`)); for (const f of html.filter((_, i) => i % 300 === 0)) { const s = fs.readFileSync(f, "utf8"); if (/<html/.test(s)) assert(s.includes(`data-v="${v}"`), f); }      // a page of another release is noticed
 });
 test("public addresses follow SITE", () => {
   assert(fs.readFileSync(path.join(DIR, "about/index.html"), "utf8").includes(`rel="canonical" href="${SITE}/about/"`)); assert(fs.readFileSync(path.join(DIR, "robots.txt"), "utf8").includes(`${SITE}/sitemap.txt`));

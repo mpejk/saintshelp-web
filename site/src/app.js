@@ -4,6 +4,9 @@ const root = document.documentElement, store = {
   set(k, v) { try { localStorage.setItem("saintshelp." + k, JSON.stringify(v)); return true; } catch { return false; } },
 };
 export { store };
+// For some minutes after a release a server on the way can still hand out the old page with the new scripts. Then the page is asked for once more, past that server's copy.
+if (root.dataset.v !== "__SITE__") { let k = "__SITE__"; try { k = sessionStorage.getItem("saintshelp.fresh"); sessionStorage.setItem("saintshelp.fresh", "__SITE__"); } catch { /* no second try, or it would go on for ever */ } if (k !== "__SITE__") location.replace(`${location.pathname}?r=__SITE__${location.hash}`); }
+else if (/^\?r=/.test(location.search)) history.replaceState(history.state, "", location.pathname + location.hash);
 // ROOT: the site; BASE: this edition of it (English at the top, Croatian in hr/)
 export const ROOT = root.dataset.base, BASE = root.dataset.home, DATA = `${ROOT}d/${root.dataset.d}/`, MODEL = `${ROOT}m/${root.dataset.m}/`;
 export const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];

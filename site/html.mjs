@@ -11,7 +11,7 @@ export function shell({ base, home, site, v, title, desc, body, page, cls = "", 
     .map(([k, href, en, cro]) => `<a href="${home}${href}"${page === k ? ' aria-current="page"' : ""}>${icons[k]}<span>${T(en, cro)}</span></a>`).join("");
   const both = exact && twin !== undefined ? [["en", hr ? twin : path], ["hr", hr ? path : twin]].map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${site}/${p}">`).join("") : "";
   return `<!doctype html>
-<html lang="${lang}" data-base="${base}" data-home="${home}" data-d="${v.data}" data-m="${v.model}">
+<html lang="${lang}" data-base="${base}" data-home="${home}" data-d="${v.data}" data-m="${v.model}" data-v="${v.site}">
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">

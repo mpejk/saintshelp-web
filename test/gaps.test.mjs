@@ -41,3 +41,4 @@ test("what was put back from the pictures of the pages is in the texts", () => {
   const k = read(new URL("kinkead-baltimore-catechism.txt", EN)); for (const [, now] of JSON.parse(read(new URL("../pipeline/kinkead-print.json", import.meta.url))).filter((x) => x[1].length > 30)) assert(k.includes(now) || now.includes("fulf") , now);
 });
 test("the old genitive plural is a letter, not the digit 4", () => { for (const w of ["angjel4", "grijeh4", "redovnik4", "radnik4"]) for (const f of fs.readdirSync(new URL("texts/", HR))) assert(!new RegExp(`(?<!\\p{L})${w}(?!\\d)`, "u").test(read(new URL("texts/" + f, HR))), `${f}: ${w}`); });
+test("no working sign of the correction is left in a text", () => { for (const d of [new URL("texts/", HR), EN]) for (const f of fs.readdirSync(d)) assert(!/¶|\[UNREADABLE|⟦|▶/.test(read(new URL(f, d))), f); });
