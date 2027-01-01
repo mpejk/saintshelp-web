@@ -42,3 +42,15 @@ test("a Croatian question about a saint never confuses persons", async () => {
   r = await e.search("Ivan Arški o molitvi"); assert.equal(r.who.id, "vianney"); assert(r.who.other); assert(r.ids.every((i) => e.bookOf(i).slug !== "jeanne-d-arc"));
   assert.equal((await e.search("Ivana Arška")).who.id, "joan-of-arc");
 });
+
+const text = (r, n) => r.ids.slice(0, n).map((i) => e.texts[i]).join("\n");
+test("a single word finds what the books say about it, also under its old name", async () => {
+  for (const [q, want] of [["Islam", /islam|muham/i], ["Muslimani", /musliman|muham/i], ["Pravoslavci", /pravoslav|raskol|skizm|grčk/i], ["Masoni", /mason|slobodn\S+ zidar/i]]) { const r = await e.search(q); assert(r.ids.length, `${q}: nothing found`); assert.match(text(r, 5), want, q); }
+});
+test("Jews and walls: both are looked for when the marks are left out, and only the walls of Jericho fall", async () => {
+  for (const q of ["Židovi", "Tko su Židovi?", "Tko su zidovi?"]) assert.match(text(await e.search(q), 3), /židov|žudij|jevrej/i, q);
+  for (const q of ["Kako su srušeni jerihonski zidovi?", "Kako je pao Jerihon?"]) assert.match(e.texts[(await e.search(q)).ids[0]], /jeri[hk]/i, q);
+});
+test("the passage of Kempis on wanting to hear what is new comes first", async () => {
+  const r = await e.search("Nemir u srcu zbog novosti"); assert.equal(e.bookOf(r.ids[0]).slug, "nasljeduj-hrista"); assert.match(e.texts[r.ids[0]], /novosti slušati, od tada ti je nemir u srcu/);
+});

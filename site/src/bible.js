@@ -23,15 +23,20 @@ const TITLED = new Set("3 4 5 6 7 8 9 12 13 18 19 20 21 22 30 31 34 36 38 39 40 
 // The book is given by its Douay name in both languages; d/…/bible.json knows where it stands and what the edition calls it.
 // refs: [{ chapter, from, to }], from and to are null when the whole chapter is meant. other: the same number read as the Vulgate counts.
 export function bibleRef(t, lang = "en") {
-  const m = t.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/\./g, " ").match(/^([123]?\s*[a-z ]+?)\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?$/); if (!m) return null;
+  const m = t.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/[.?!;]+/g, " ").trim().match(/^([123]?\s*[a-z ]+?)\s*(\d{1,3})(?:\s*[:,]\s*(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?)?$/); if (!m) return null;
   const name = m[1].replace(/\s+/g, "").replace(/^(evandelje|poslanica)(po)?/, ""), book = lang === "hr" ? HR[name] || N[name] : N[name] || HR[name]; if (!book) return null;
-  const c = +m[2], from = m[3] ? +m[3] : null, to = from && Math.max(from, +m[4] || from), own = { chapter: c, from, to }; let refs = [own], note = null, other = null;
+  const c = +m[2], sep = lang === "hr" ? "," : ":";
+  // a place that cannot be: said openly, never guessed
+  if (!c || m[3] === "0" || (m[3] && !+m[3]) || (m[4] && !+m[4])) return { book, refs: [], bad: !c ? ["There is no chapter 0. Chapters are counted from 1.", "Poglavlje 0 ne postoji. Poglavlja se broje od 1."] : [`There is no verse 0. Verses are counted from 1.`, `Redak 0 ne postoji. Redci se broje od 1.`], chapter: c };
+  if (m[4] && +m[4] < +m[3]) return { book, refs: [], bad: [`The range ${c}${sep}${+m[3]}–${+m[4]} runs backwards. Write the smaller verse first: ${c}${sep}${+m[4]}–${+m[3]}.`, `Raspon ${c}${sep}${+m[3]}–${+m[4]} ide unatrag. Napišite najprije manji redak: ${c}${sep}${+m[4]}–${+m[3]}.`], chapter: c };
+  const from = m[3] ? +m[3] : null, to = from && (+m[4] || from), own = { chapter: c, from, to }; let refs = [own], note = null, other = null;
   if (book === "Psalms") {
     if (from) { refs = []; for (let v = from; v <= to; v++) { const [k, w] = vulgate(c, v), r = refs.at(-1); if (r?.chapter === k) r.to = w; else refs.push({ chapter: k, from: w, to: w }); } }
     else refs = (PARTS[c] || [[vulgate(c, 1)[0], null, null]]).map(([chapter, a, z]) => ({ chapter, from: a === 1 && !z ? null : a, to: z }));
     if (refs.length > 1 || refs[0].chapter !== c) {
       const l = refs.map((r) => r.chapter + (from ? "|" + (r.to > r.from ? `${r.from}–${r.to}` : r.from) : r.from ? `|${r.from}${r.to ? "–" + r.to : " ff."}` : "")), asked = from ? c + "|" + (to > from ? `${from}–${to}` : from) : String(c), say = (x, s) => x.replace("|", s), many = l.length > 1;
       note = [`Psalm ${say(asked, ":")} in modern Bibles is ${many ? "Psalms" : "Psalm"} ${l.map((x) => say(x, ":")).join(" and ")} in this one, which counts the psalms as the Vulgate does.`, `Psalam ${say(asked, ",")} u današnjim Biblijama ovdje ${many ? "su Psalmi" : "je Psalam"} ${l.map((x) => say(x, ",")).join(" i ").replace(/ ff\./g, " i dalje")}, jer ova Biblija broji psalme po Vulgati.`];
+      if (lang === "en" && c === 10) note = [`Psalm ${say(asked, ":")} in modern Bibles is the second part of Psalm 9 in this one, which counts the psalms as the Vulgate does. Its verses are counted from 1 again.`, ""];
       if (lang === "en" && c === 115) note = [`Psalm ${say(asked, ":")} in modern Bibles is the second part of Psalm 113 in this one, which counts the psalms as the Vulgate does. Its verses are counted from 1 again.`, ""];
     }
     if (c > 8 && c < 148 && !(refs.length === 1 && refs[0].chapter === c)) other = own;

@@ -9,7 +9,7 @@ self.addEventListener("activate", (e) => e.waitUntil((async () => {
   const c = await caches.open(KEEP);                                          // and the search data of older releases
   for (const r of await c.keys()) { const p = new URL(r.url).pathname.slice(BASE.length); if (/^[dm]\//.test(p) && !NOW.some((x) => p.startsWith(x))) await c.delete(r); }
   await self.clients.claim();
-  if (renewed) for (const w of await self.clients.matchAll({ type: "window" })) if ([BASE, BASE + "hr/"].includes(w.url.slice(self.location.origin.length))) w.navigate(w.url).catch(() => {});      // the old front page is on the screen: show the new one
+  if (renewed) for (const w of await self.clients.matchAll({ type: "window" })) w.postMessage("renewed");      // an empty front page loads itself again (home.js)
 })()));
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin || !u.pathname.startsWith(BASE)) return;

@@ -5,7 +5,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { ROOT } from "../site/passages.mjs";
-import { library } from "../site/library.mjs";
+import { library, passageText } from "../site/library.mjs";
+import { exact, tokens } from "../site/src/exact.js";
 
 const OUT = "dist-test", DIR = path.join(ROOT, OUT), BASE = "/sub/", SITE = "https://example.org/sub";
 execFileSync("node", ["site/build.mjs"], { cwd: ROOT, env: { ...process.env, OUT, BASE, SITE } });
@@ -19,7 +20,7 @@ test("every internal link leads somewhere", () => {
   const ids = new Map(), have = (f) => { if (!ids.has(f)) ids.set(f, fs.existsSync(f) ? new Set([...fs.readFileSync(f, "utf8").matchAll(/ id="([^"]+)"/g)].map((m) => m[1])) : null); return ids.get(f); };
   for (const f of html) for (const [, u] of fs.readFileSync(f, "utf8").matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(https:|#|data:)/.test(u)) { if (u[0] === "#" && u !== "#") assert(have(f).has(u.slice(1)), `${f}: ${u}`); continue; }
-    assert(u.startsWith(BASE), `${path.relative(DIR, f)}: ${u}`); const [p, h] = u.slice(BASE.length).split("#"), q = p.split("?")[0], t = path.join(DIR, q === "" || q.endsWith("/") ? q + "index.html" : q);
+    assert(u.startsWith(BASE), `${path.relative(DIR, f)}: ${u}`); const [p, h] = u.slice(BASE.length).replace(/#q=.*/, "").split("#"), q = p.split("?")[0], t = path.join(DIR, q === "" || q.endsWith("/") ? q + "index.html" : q);
     const set = have(t); assert(set, `${path.relative(DIR, f)} → ${u}`); if (h && t.endsWith(".html")) assert(set.has(h), `${path.relative(DIR, f)} → ${u}`);
   }
 });
@@ -74,4 +75,27 @@ test("saints are called by their usual names", () => {
   const known = new Set(fs.readFileSync(new URL("./saints.txt", import.meta.url), "utf8").split("\n")), check = (l, who, where) => assert(known.has(`${l}|${who}`), `${who} (${where}): is this the usual name today? If so, add it to test/saints.txt`);
   for (const f of files.filter((x) => x.endsWith("days.json"))) { const j = JSON.parse(fs.readFileSync(f, "utf8")), l = j.feasts["12-28"].startsWith("Nevina") ? "hr" : "en"; for (const [k, [, who]] of Object.entries(j.days)) check(l, who, k); }
   for (const [l, books] of [["hr", HR], ["en", EN]]) for (const b of books) if (/^(Sv|Bl|St|Ven)\. /.test(b.author)) check(l, b.author, b.slug);
+});
+
+test("the question never goes into an address, and the site says truly what the server sees", () => {
+  for (const f of files.filter((x) => /\.js$/.test(x))) assert(!/[?&]q=\$\{|[?&]q="? ?\+/.test(fs.readFileSync(f, "utf8")), f);
+  for (const [d, yes, no] of [["", /server on which the site stands/, /not sent anywhere|no account/i], ["hr", /poslužitelj na kojem ona stoji/, /nikamo ne šalje|Nema računa/]]) { const s = fs.readFileSync(path.join(DIR, d, "about/index.html"), "utf8"); assert.match(s, yes); assert.doesNotMatch(s, no); }
+});
+test("“Exact words” finds every passage that has them, and only those", async () => {
+  for (const [list, qs] of [[EN, ["Freemasons", "without the Holy Ghost", "humility"]], [HR, ["židovi", "zidovi", "novosti slušati"]]]) {
+    const texts = list.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText))), root = files.filter((f) => /\/x\/0\.bin$/.test(f)).map((f) => path.dirname(f));
+    for (const q of qs) {
+      const want = tokens(q), real = texts.flatMap((t, i) => { const w = tokens(t); return w.some((_, k) => want.every((x, j) => w[k + j] === x)) ? [i] : []; });
+      const got = await Promise.all(root.map((r) => exact(q, async (k) => { const b = fs.readFileSync(path.join(r, k + ".bin")); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); })));
+      assert(real.length, q); assert(got.some((r) => r.ids.join() === real.join()), `${q}: ${real.length} passages`);
+    }
+  }
+});
+test("an objection is marked as one and leads to its answer", () => {
+  const b = EN.find((x) => x.slug === "aquinas-summa-virtues"), s = b.sections.find((x) => x.path.at(-1) === "Objections"), k = b.pages.findIndex((pg) => pg.some((x) => x.passages.some((p) => p.n === s.passages[0].n)));
+  const h = fs.readFileSync(path.join(DIR, "read", b.slug, String(k + 1), "index.html"), "utf8"); assert(h.includes("An objection, which the writer answers further on.")); assert.match(h, new RegExp(`data-p="${s.passages[0].n}"[^>]* data-re="\\d+"`));
+});
+test("a book of which only a part is here says so", () => {
+  for (const b of ["istine-vikovicne", "kisa-ruza-svete-terezije"]) assert.match(fs.readFileSync(path.join(DIR, "hr/library/index.html"), "utf8").split(b)[1].slice(0, 900), /dio knjige/, b);
+  for (const f of html.filter((x) => /\/hr\/(books|library)\//.test(x))) assert(!fs.readFileSync(f, "utf8").includes("nepotpun prijepis"), f);
 });

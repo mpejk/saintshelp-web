@@ -6,7 +6,7 @@ The site is two complete editions: English at `/` and Croatian at `/hr/`. Each h
 
 Live: [www.saintshelp.com](https://www.saintshelp.com/)
 
-The whole site is a folder of plain files. There is no server, database, account, key or monthly cost. Any static host can serve it; this repository publishes itself to GitHub Pages.
+The whole site is a folder of plain files. There is no server, database, key or monthly cost. Any static host can serve it; this repository publishes itself to GitHub Pages.
 
 ## Run it
 
@@ -43,7 +43,7 @@ checks the texts, the search and the built site.
 3. The same model finds the everyday situation the question is about ("should I exercise" is about care of health and recreation, not "spiritual exercises"), and the search also looks for the way old books speak of that matter. The situations themselves are never shown, and no passage is chosen beforehand for any question.
 4. All of this is combined, at most two passages per author are shown first, and weak matches are left out. If nothing is close enough, or only a part of the question is covered, the site says so. A question that names a saint is answered with that saint's own words; if there are none, the site says that too.
 
-The model can compare texts. It cannot write any. Questions never leave the device. Questions typed in the other language are matched to search words of the books' language (`site/src/vocabulary.js`, `site/src/question-hr.js`); quotations are not translated.
+The model can compare texts. It cannot write any. The search runs in the visitor's browser: the question is not put into an address, a page title or a request (`carry()`, `brought()` in `site/src/home.js`). Like every site, the server sees which files are fetched, among them the pages of the books that are shown. Questions typed in the other language are matched to search words of the books' language (`site/src/vocabulary.js`, `site/src/question-hr.js`); quotations are not translated.
 
 ### The notebook
 

@@ -68,9 +68,13 @@ export class Search {
   // The question names someone (people.js). What may answer it: that person's own words, else the books about the person, else, said openly, passages that only mention the name.
   //   only: [[from, to], …] or a list of single passages; kind: own | life | some (a few pages of their own) | about | named | none; other: the books of the other language hold this person's own words
   async whose(q) {
-    const p = person(q); if (!p) return null; const { who, bare, says, life } = p, { books, by = [], elsewhere = [] } = this.meta, lang = this.lang === LANG.hr ? 1 : 0;
+    const p = person(q); if (!p) return null; const { who, bare, says, life, to } = p, { books, by = [], elsewhere = [] } = this.meta, lang = this.lang === LANG.hr ? 1 : 0;
     const cut = by.map(([a, z]) => [a, z]), own = by.filter((x) => who.by.includes(x[2])).map((x) => [x[0], x[1]]), about = books.filter((b) => who.about.includes(b.slug)).map((b) => [b.o, b.o + b.c]);
     for (const b of books) if (who.by.includes(b.author)) { let o = b.o; for (const [a, z] of cut) if (a >= b.o && a < b.o + b.c) { if (a > o) own.push([o, a]); o = z; } if (o < b.o + b.c) own.push([o, b.o + b.c]); }      // letters by others in the same book are not this person's
+    if (to) {                                                // one person's letters to another
+      const its = own.flatMap(([a, z]) => (this.meta.to || []).filter((x) => x[2] === to.id && x[0] < z && x[1] > a).map((x) => [Math.max(a, x[0]), Math.min(z, x[1])])), r = { id: who.id, name: who.name[lang], to: to.name[lang], other: elsewhere.includes(who.id) };
+      const about = this.lang.terms(bare).length > 0; if (its.length) return { ...r, kind: "letters", all: !about, only: its, ask: about ? bare : q }; return own.length ? { ...r, kind: "noletters", only: own, ask: bare || q } : { ...r, kind: "none" };
+    }
     const r = { id: who.id, name: who.name[lang], other: elsewhere.includes(who.id) }, topic = this.lang.terms(bare).length || this.lang.expand(bare).foreign;
     if (!topic) {
       if (!own.length && !about.length) return says ? { ...r, kind: "none" } : null;
@@ -128,7 +132,9 @@ export class Search {
       const enough = (e.sure ? W.answer - 0.07 : W.answer) + (like.length ? 0 : 0.02) - (like[0]?.sim > 0.8 ? 0.06 : 0);      // a question we know almost word for word
       far = near < enough;                  // nothing answers it well: the closest are shown as such when the question is about life at all, otherwise nothing
       cut = far && !only && !always && !(like.length && near >= enough - W.far) ? [] : best.filter((x) => worth(x[1]) >= Math.max(nearest - W.spread, only ? 0.05 : W.floor));
-      if (only) far = nearest < W.answer + 0.08 && !best.slice(0, 3).some((x) => asked[x[1]]);      // someone was named: the closest passages of their books, said to be only that when they do not even name the matter
+      // a word or two alone ("Islam", "Freemasons") give the model too little to compare: then the passages that hold the word, or its old name, are what was asked for
+      if (far && !only && cov && !e.foreign && ask.trim().split(/\s+/).length < (cut.length ? 2 : 3)) { const hold = best.filter((x) => cov[x[1]] >= 0.69); if (hold.length) { cut = hold; far = false; } }
+      if (only) far = nearest < W.answer + 0.08 && !who.all && !best.slice(0, 3).some((x) => asked[x[1]]);      // someone was named: the closest passages of their books, said to be only that when they do not even name the matter
     }
     const ids = pick(cut, scope || only ? 99 : 2, max).map((x) => x[1]), held = cov && !e.foreign ? Math.max(0, ...ids.slice(0, 3).map((i) => cov[i])) : 1;
     if (sem && !only && ids.length && !(like[0]?.sim > 0.8) && held < W.whole && near < W.answer + W.clear) far = true;      // the first passages speak of a part of the question only

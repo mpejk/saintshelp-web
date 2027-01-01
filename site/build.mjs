@@ -8,6 +8,7 @@ import { ROOT } from "./passages.mjs";
 import { library, SHELVES, sectionRef, verses, passageText, signatures } from "./library.mjs";
 import { situations, keys } from "./situations.mjs";
 import { buildPostings, letters } from "./postings.mjs";
+import { buildExact } from "./exact.mjs";
 import { shell, esc, T, attr, setLang } from "./html.mjs";
 import { EDITIONS } from "./editions.mjs";
 import { icons } from "./icons.mjs";
@@ -28,7 +29,8 @@ const LISTS = { hr: read("site/words/hr.txt"), en: read("site/words/en.txt") }, 
 const THEMES = JSON.parse(read("site/themes.json"));
 // The last verse of every chapter, by the Douay Bible, which is complete. Both Bibles here follow the Vulgate, so a verse the Croatian scan has lost can be told from one that never was.
 // The Douay counts Psalm 113 from 1 again at "Not to us, O Lord"; the Vulgate, and with it bible.js, goes on with 9.
-const counted = (s) => { const again = s.path[0] === "Psalms" && /\b113$/.test(s.path[1]); let last = 0, add = 0; return s.passages.map((p) => (verses(p) || []).map((v) => { if (again && v === 1 && last === 8) add = 8; last = v; return v + add; })); };
+// The Douay has two psalms in two parts, each counted from 1: Psalm 9 (21 verses, then 18) and Psalm 113 (8, then 18). The second part goes on counting here, so that 9,22 is found.
+const counted = (s) => { const first = s.path[0] === "Psalms" && { 9: 21, 113: 8 }[+s.path[1].replace(/\D+/g, "")]; let last = 0, add = 0; return s.passages.map((p) => (verses(p) || []).map((v) => { if (first && v === 1 && last === first) add = first; last = v; return v + add; })); };
 const runs = (l) => l.reduce((r, v) => { const z = r.at(-1); if (z && v === z[1] + 1) z[1] = v; else r.push([v, v]); return r; }, []).map(([a, z]) => (z > a ? `${a}-${z}` : a)).join(",");
 const verseEnds = () => { const o = {}; for (const b of library("en").books) if (b.shelf === "scripture") for (const s of b.sections) (o[s.path[0]] ||= [0])[+s.path[1].replace(/\D+/g, "")] = Math.max(...counted(s).flat()); return o; };
 // ---- search data, one set for each edition ----
@@ -51,12 +53,12 @@ function load(E) {
   const metaJson = JSON.stringify(meta), bibleJson = JSON.stringify(bible), d = dayData(E, bySlug), daysJson = JSON.stringify(d);
   if (keys(list).join() !== JSON.parse(read(E.data + "/situations.json")).keys.join()) throw new Error(`Run ${E.dir && "EDITION=hr "}node site/situations.mjs`);
   const listJson = JSON.stringify(list.map(({ n, say, theme, other }) => ({ n, say, theme, other })));
-  const v = { data: hash(known, listJson, metaJson, bibleJson, daysJson, marks, vec, prior, ...shards), model: hash(model, vocab) };
+  const v = { data: hash(known, listJson, metaJson, bibleJson, daysJson, marks, vec, prior, read("site/src/exact.js"), read("site/exact.mjs"), ...shards), model: hash(model, vocab) };
   write(`d/${v.data}/meta.json`, metaJson); write(`d/${v.data}/bible.json`, bibleJson); write(`d/${v.data}/days.json`, daysJson);
   write(`d/${v.data}/situations.bin`, known); write(`d/${v.data}/situations.json`, listJson);
   if (marks) write(`d/${v.data}/letters.txt`, marks);
   write(`d/${v.data}/vectors.bin`, vec); write(`d/${v.data}/prior.bin`, prior);
-  shards.forEach((s, i) => write(`d/${v.data}/w/${i}.bin`, s));
+  shards.forEach((s, i) => write(`d/${v.data}/w/${i}.bin`, s)); buildExact(texts).forEach((s, i) => write(`d/${v.data}/x/${i}.bin`, s));
   write(`m/${v.model}/model.bin`, model); write(`m/${v.model}/vocab.txt`, vocab);
   return { E, books, total, bySlug, themes, all, prior, v, days: Object.keys(d.days).length };
 }
@@ -122,7 +124,7 @@ const page = (p, o) => { const f = E.dir + p; if (!o.hidden) paths.push(f); writ
 const twinOf = (b) => OTHER.books.find((y) => (HR ? y.slug === b.twin : y.twin === b.slug));      // the same work in the other language
 
 // ---- passages as HTML ----
-const verseMark = (h) => h.replace(/^\[(\d+)\] ?/, '<sup>$1</sup>');
+const verseMark = (h) => h.replace(/^(?:\[\d+\] ?)+/, (m) => m.replace(/\[(\d+)\] ?/g, "<sup>$1</sup>"));
 const number = (h) => h.replace(/^(\d{1,3}(?:\.| Q\.)) /, '<span class="no">$1</span> ');      // the edition's own paragraph numbers, set quietly
 function passageHtml(b, p) { return p.parts.map((x) => `<p>${b.shelf === "scripture" ? verseMark(nice(x.text)) : number(nice(x.text))}</p>`).join(""); }
 const pageOf = (b, n) => { let k = b.pages.findIndex((pg) => pg[0].passages[0].n > n); return k < 0 ? b.pages.length : k; };
@@ -138,10 +140,16 @@ function card(slug, n) {
   const { b, s, p } = find(slug, n), url = `${HOME}read/${slug}/${pageOf(b, n)}/#p${n}`, ref = reference(b, s, p);
   return `<article class="quote" data-b="${slug}" data-p="${n}"><blockquote>${passageHtml(b, p)}</blockquote>
 <p class="src"><b>${esc(b.shelf === "scripture" ? ref : s.by || b.author)}</b>${b.shelf === "scripture" ? "" : ` <cite>${esc(titleOf(b, s))}</cite>`}<span class="ref">${b.shelf === "scripture" ? esc(b.short) : esc(ref)}</span><span class="cred">${credit(b)}</span></p>${p.note ? `\n<p class="remark">${esc(p.note)}</p>` : ""}
-<div class="row"><a class="more" href="${url}">${T("Read in the book", "Čitaj u knjizi")}</a>${actions}</div></article>`;
+<div class="row"><a class="more" href="${url}">${T("Read in the book", "Čitaj u knjizi")}</a>${p.re ? `<a class="more re" href="${HOME}read/${slug}/${pageOf(b, p.re)}/#p${p.re}">${T("The answer", "Odgovor")}</a>` : ""}${actions}</div></article>`;
 }
 
 // ---- reader ----
+// An objection is stated to be answered: it says so wherever it is shown, and the answer is one step away.
+for (const b of books) b.sections.forEach((s, i) => {
+  const mark = (p, to) => { p.note ||= T("An objection, which the writer answers further on.", "Prigovor na koji pisac dalje odgovara."); p.re = to.n; };
+  if (s.path.at(-1) === "Objections") { const a = b.sections.slice(i + 1, i + 3).find((x) => /answer$/.test(x.path.at(-1)) && x.path.at(-2) === s.path.at(-2)); if (a) s.passages.forEach((p) => mark(p, a.passages[0])); }
+  if (b.slug === "obrana-u-borbi-proti-modernom-bezvjerstvu") { const k = s.passages.findIndex((p) => p.parts.some((x) => /^(O|Odg|Odgov)[.:,]? /.test(x.text))); for (const p of s.passages.slice(0, Math.max(0, k))) mark(p, s.passages[k]); }
+});
 for (const b of books) {
   b.pages.forEach((pg, k) => {
     let last = [];
@@ -150,14 +158,14 @@ for (const b of books) {
       const heads = h.slice(i).map((t, j) => { const lv = i + j === 0 && h.length > 1 ? 2 : 3; return `<h${lv}>${esc(t)}${x.first ? "" : ` <small>${T("continued", "nastavak")}</small>`}</h${lv}>`; }).join("");
       last = h;
       const paras = new Map();
-      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"${p.note ? ` data-note="${esc(p.note)}"` : ""}`}>${b.shelf === "scripture" ? verseMark(t) : number(t)}</span>`); });
+      for (const p of x.passages) p.parts.forEach((q, j) => { if (!paras.has(q.par)) paras.set(q.par, ""); const t = nice(q.text); paras.set(q.par, paras.get(q.par) + `<span data-p="${p.n}"${j ? "" : ` id="p${p.n}" tabindex="0"${p.note ? ` data-note="${esc(p.note)}"` : ""}${p.re ? ` data-re="${p.re}"` : ""}`}>${b.shelf === "scripture" ? verseMark(t) : number(t)}</span>`); });
       return `<section data-h="${esc(sectionRef(b, x.s))}"${x.s.by ? ` data-by="${esc(x.s.by)}" data-in="${esc(titleOf(b, x.s))}"` : ""} id="s${x.i}${x.first ? "" : "-" + (k + 1)}">${heads}${[...paras.values()].map((t) => `<p>${t}</p>`).join("\n")}</section>`;
     }).join("\n");
     const nav = `<nav class="turn">${k ? `<a rel="prev" href="${HOME}read/${b.slug}/${k}/">${T("Previous page", "Prethodna stranica")}</a>` : "<span></span>"}<span>${k + 1} / ${b.pages.length}</span>${k + 1 < b.pages.length ? `<a rel="next" href="${HOME}read/${b.slug}/${k + 2}/">${T("Next page", "Sljedeća stranica")}</a>` : "<span></span>"}</nav>`;
     page(`read/${b.slug}/${k + 1}/`, {
       title: `${pg[0].s.path.join(", ").slice(0, 90)} – ${b.title}`, desc: T(`${b.title} by ${b.author}, page ${k + 1} of ${b.pages.length}. Full text, free to read.`, `${b.title}, ${b.author}, stranica ${k + 1} od ${b.pages.length}. Cijeli tekst, besplatno.`), page: "library", cls: "read", script: "reader", hidden: true, exact: false, twin: OTHER.E.dir + (twinOf(b) ? `library/${twinOf(b).slug}/` : "library/"),
       body: `<h1 class="vh">${esc(b.title)}</h1><div class="bar"><a href="${HOME}library/${b.slug}/"><b>${esc(b.title)}</b> <span>${esc(b.author)}</span></a><div class="size"><button type="button" data-size="-1" ${attr("aria-label", "Smaller text", "Manja slova")}>A</button><button type="button" data-size="1" ${attr("aria-label", "Larger text", "Veća slova")}>A</button></div></div>
-<article class="text" data-cred="${credit(b)}" data-b="${b.slug}"${b.shelf === "scripture" ? ` data-bible="${esc(b.short)}"` : ""} data-page="${k + 1}">${html}</article>${nav}
+<article class="text" data-cred="${credit(b)}" data-b="${b.slug}"${b.shelf === "scripture" ? ` data-bible="${esc(b.short)}"` : ""} data-page="${k + 1}" data-pages="${b.pages.length}">${html}</article>${nav}
 <div class="pick" hidden><p></p>${allActions}<button type="button" class="x" ${attr("aria-label", "Close", "Zatvori")}>${icons.close}</button></div>`,
     });
   });
@@ -166,7 +174,7 @@ for (const b of books) {
 // ---- library ----
 const n0 = (n) => n.toLocaleString(HR ? "hr-HR" : "en-US"), many = (n) => (HR && n % 10 > 1 && n % 10 < 5 && !(n % 100 > 11 && n % 100 < 15) ? "knjige" : "knjiga");
 // Said beside the title when a book is not whole here; its page says what is missing.
-const PART = { "nepotpuna snimka": "sveti-antun-padovanski nasljeduj-hrista tri-knjige-o-teznji-za-savrsenstvom zivot-i-nauka-isusa-krista-2 ziva-ruzica vrt-bogoljubnosti zvoncec-nebeski koledar-svetaca osvajac-istoka-sv-franjo-ksaver blazeni-marko-krizevcanin srce-marijino", "nepotpun prijepis": "vjezbaj-se-u-savrsenosti-1 vjezbaj-se-u-savrsenosti-2 vjezbaj-se-u-savrsenosti-3 prava-poboznost zivot-i-nauka-isusa-krista-1 zivot-i-nauka-isusa-krista-4 citanja-i-evandjelja-simoncic", "dio knjige": "pjesme-svete-terezije sveta-prica-o-solunskoj-braci" };
+const PART = { "nepotpuna snimka": "sveti-antun-padovanski nasljeduj-hrista tri-knjige-o-teznji-za-savrsenstvom zivot-i-nauka-isusa-krista-2 ziva-ruzica vrt-bogoljubnosti zvoncec-nebeski koledar-svetaca osvajac-istoka-sv-franjo-ksaver blazeni-marko-krizevcanin srce-marijino", "dio knjige": "pjesme-svete-terezije kisa-ruza-svete-terezije istine-vikovicne sveta-prica-o-solunskoj-braci" };
 const part = (b) => { const l = Object.keys(PART).find((k) => PART[k].split(" ").includes(b.slug)); return l ? ` <small class="part">${l}</small>` : ""; };
 // Other names people look for a book or a writer by. The title stays as the edition has it.
 const ALSO = HR ? { "Sveto pismo": "Biblija Sveti", "Toma Kempenac": "Kempis Kempenski", "Sv. Franjo Saleški": "Sales", "Sv. Terezija od Djeteta Isusa": "Mala Terezija iz Lisieuxa Lisieux", "Sv. Terezija Avilska": "Velika Terezija od Isusa", "Sv. Alfonz Marija Liguori": "Alfons", "Sv. Ljudevit Marija Grignon Montfortski": "Montfort Louis", "O. Alfonz Rodriguez D. I.": "Alfons Rodrigues", "Josip Deharbe": "Joseph", "Lorenzo Scupoli": "Lovro Skupoli", "Franjo Spirago": "Franz", "Georges Bertrin": "Lourdes", "nasljeduj-hrista": "Naslijeduj Krista Nasljedovanje Krista", "duhovni-boj": "Duhovna borba", "filotea": "Filoteja", "sveto-pismo-evandjelja-stadler": "Novi zavjet evanđelje evanđelja Matej Marko Luka Ivan", "sveto-pismo-stari-zavjet-skaric": "Stari zavjet psalmi", "sveto-pismo-poslanice-skaric": "Novi zavjet poslanice Pavao Otkrivenje Apokalipsa", "prava-poboznost": "Prava pobožnost prema Mariji", "miomirisni-cvjetici": "Cvjetići svetog Franje", "povijest-jedne-duse": "Autobiografija", "sveti-ciril-i-metod-bartolini": "Ćiril", "sv-ciril-i-metod-tkalcic": "Ćiril" }
@@ -194,7 +202,7 @@ const rough = new Set(JSON.parse(read(E.data + "/search.json")).rough || []);   
 for (const b of books) {
   const groups = []; const seen = new Set();
   b.pages.forEach((pg, k) => pg.forEach((x) => {
-    if (seen.has(x.i)) return; seen.add(x.i);
+    if (seen.has(x.i)) return; seen.add(x.i); if (x.i && b.sections[x.i - 1].path.join() === x.s.path.join()) return;      // the same chapter in another voice
     const href = `${HOME}read/${b.slug}/${k + 1}/#s${x.i}`, [top, ...rest] = x.s.path;
     let g = groups.at(-1); if (!g || g.top !== top) groups.push((g = { top, items: [] }));
     g.items.push({ href, t: rest.join(", ") });
@@ -208,8 +216,8 @@ for (const b of books) {
     body: `<p class="crumb"><a href="${HOME}library/">${T("Library", "Knjižnica")}</a></p><h1>${esc(b.title)}</h1>
 <p class="lead">${part(b) ? part(b).trim() + "<br>" : ""}<b>${esc(b.author)}</b>${b.dates ? ` <span>(${esc(b.dates)})</span>` : ""}${b.about ? `<br><span>${esc(b.about.replace(/\.$/, ""))}.</span>` : ""}</p>
 <p class="go"><a class="btn" id="start" href="${HOME}read/${b.slug}/1/">${T("Start reading", "Počni čitati")}</a></p>
-<form class="inside" action="${HOME}" method="get"><input type="hidden" name="in" value="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input name="q" type="search" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
-${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] marks a place where words are unreadable in the scan." : ""}`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a>, ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Znak […] označuje mjesto gdje su riječi na snimci nečitljive." : ""}`)}</p>` : ""}
+<form class="inside" method="dialog" data-in="${b.slug}"><label><span class="vh">${T("Search inside this book", "Traži u ovoj knjizi")}</span><input type="search" autocomplete="off" required ${attr("placeholder", "Search inside this book", "Traži u ovoj knjizi")}></label><button>${T("Search", "Traži")}</button></form>
+${b.source.scan ? `<p class="note">${T(`This text was read by a computer from a <a href="${esc(b.source.url)}">scan of the printed book</a>, ${rough.has(b.slug) ? "and the scan is a poor one: many words are misread" : "so a few words may be misread"}. Compare with the page before you quote it in print.${gaps.has(b.slug) ? " The sign […] means that part of the text is missing in the digital copy." : ""} Footnotes, indexes and advertisements of the printed book are not always carried over.`, `Ovaj je tekst računalo pročitalo sa <a href="${esc(b.source.url)}">snimke tiskane knjige</a>, ${rough.has(b.slug) ? "a snimka je loša: mnoge su riječi krivo pročitane" : "pa je poneka riječ možda krivo pročitana"}. Prije objavljivanja navoda usporedite ga sa stranicom.${gaps.has(b.slug) ? " Oznaka […] znači da dio teksta nedostaje u digitalnom prijepisu." : ""} Bilješke ispod teksta, kazala i oglasi iz tiskane knjige nisu uvijek preneseni.`)}</p>` : ""}
 <h2>${T("Contents", "Sadržaj")}</h2>${toc}
 <h2>${T("This edition", "Ovo izdanje")}</h2><dl class="facts">${b.translator ? `<dt>${T("Translation", "Prijevod")}</dt><dd>${esc(b.translator)}</dd>` : ""}<dt>${T("Published", "Objavljeno")}</dt><dd>${esc(b.edition)}</dd>${b.written ? `<dt>${T("Written", "Napisano")}</dt><dd>${esc(b.written)}</dd>` : ""}<dt>${T("Text from", "Tekst iz")}</dt><dd><a href="${esc(b.source.url)}">${esc(b.source.name)}</a></dd><dt>${T("Length", "Duljina")}</dt><dd>${n0(b.words)} ${T("words", "riječi")}</dd></dl>`,
   });
@@ -223,7 +231,7 @@ for (const g of themes.groups) for (const t of g.themes) {
     title: T(`${t.en} – from Scripture and Catholic writers`, `${t.hr} – iz Svetoga pisma i katoličkih pisaca`), desc: T(`Passages on ${t.en.toLowerCase()} from Scripture and the saints, each with its source.`, `${t.hr}: odlomci iz Svetoga pisma i svetaca, svaki sa svojim izvorom.`), page: "themes",
     body: `<h1 class="orn">${T(t.en, t.hr)}</h1><div class="quotes">${t.passages.slice(0, 3).map(([s, n]) => card(s, n)).join("\n")}</div>
 ${t.passages.length > 3 ? `<details class="rest"><summary>${T(`${t.passages.length - 3} more`, `Još ${t.passages.length - 3}`)}</summary>${t.passages.slice(3).map(([s, n]) => card(s, n)).join("\n")}</details>` : ""}
-<p class="go c"><a href="${HOME}?q=${encodeURIComponent(HR ? t.hr : t.q)}">${T("Search the whole library for this", "Traži ovo u cijeloj knjižnici")}</a></p>
+<p class="go c"><a href="${HOME}#q=${encodeURIComponent(HR ? t.hr : t.q)}">${T("Search the whole library for this", "Traži ovo u cijeloj knjižnici")}</a></p>
 <nav class="near"><h2>${T(g.en, g.hr)}</h2>${near.map((x) => `<a href="${HOME}themes/${x.id}/">${T(x.en, x.hr)}</a>`).join("")}</nav>`,
   });
 }
@@ -239,14 +247,14 @@ const [eb, ename, ech, ev, etext] = E.epigraph, epi = bySlug.get(eb).sections.fi
 if (!epi?.includes(etext)) throw new Error("the epigraph on the home page is not in the Bible text");
 // ---- home, saved, about, 404 ----
 const shelves = SHELVES.filter(([id]) => books.some((b) => b.shelf === id));
-const scope = `<select name="in" id="in" ${attr("aria-label", "Where to search", "Gdje tražiti")}><option value="">${T("All books", "Sve knjige")}</option><optgroup label="${T("Shelves", "Police")}">${shelves.map(([id, en, hr]) => `<option value="${id}">${T(en, hr)}</option>`).join("")}</optgroup>${shelves.map(([id, en, hr]) => `<optgroup label="${T(en, hr)}">${books.filter((b) => b.shelf === id).map((b) => `<option value="${b.slug}">${esc(b.shelf === "scripture" ? b.title : `${b.author}: ${b.title}`)}</option>`).join("")}</optgroup>`).join("")}</select>`;
+const scope = `<select id="in" ${attr("aria-label", "Where to search", "Gdje tražiti")}><option value="">${T("All books", "Sve knjige")}</option><optgroup label="${T("Shelves", "Police")}">${shelves.map(([id, en, hr]) => `<option value="${id}">${T(en, hr)}</option>`).join("")}</optgroup>${shelves.map(([id, en, hr]) => `<optgroup label="${T(en, hr)}">${books.filter((b) => b.shelf === id).map((b) => `<option value="${b.slug}">${esc(b.shelf === "scripture" ? b.title : `${b.author}: ${b.title}`)}</option>`).join("")}</optgroup>`).join("")}</select>`;
 page("", {
   title: T("SaintsHelp – the counsel of the saints, in their own words", "SaintsHelp – savjet svetaca, njihovim riječima"), page: "search", cls: "home", script: "home",
-  desc: T(`Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} books, free, no account.`, `Pitajte svojim riječima i pročitajte što su napisali Sveto pismo i sveci, od riječi do riječi, s izvorom. ${books.length} ${many(books.length)} na hrvatskom, besplatno, bez računa.`),
+  desc: T(`Ask in your own words and read what Scripture and the saints wrote, word for word, with the source. ${books.length} books, free.`, `Pitajte svojim riječima i pročitajte što su napisali Sveto pismo i sveci, od riječi do riječi, s izvorom. ${books.length} ${many(books.length)} na hrvatskom, besplatno.`),
   body: `<div class="ask"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="${BASE}emblem.svg#full"/></svg><h1>${T("The counsel of the saints, in their own words", "Savjet svetaca, njihovim riječima")}</h1>
 <p class="epi"><span>${esc(etext)}</span> <cite>${esc(`${ename} ${ech}${T(":", ", ")}${ev}`)}</cite></p>
-<form id="ask" action="${HOME}" method="get" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" name="q" rows="1" maxlength="300" enterkeyhint="go" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button type="button" id="wipe" hidden ${attr("aria-label", "Clear the question", "Obriši upisano")}>${icons.close}</button><button>${T("Ask", "Pitaj")}</button>
-<div class="where"><span>${T("Look in", "Traži u")}</span>${scope}</div></form></div>
+<form id="ask" method="dialog" role="search"><label for="q" class="vh">${T("Your question", "Vaše pitanje")}</label><textarea id="q" rows="1" maxlength="300" enterkeyhint="go" autocomplete="off" required ${attr("placeholder", "Ask a question", "Postavite pitanje")}></textarea><button type="button" id="wipe" hidden ${attr("aria-label", "Clear the question", "Obriši upisano")}>${icons.close}</button><button>${T("Ask", "Pitaj")}</button>
+<div class="where"><span>${T("Look in", "Traži u")}</span>${scope}<label class="words"><input type="checkbox" id="words"> ${T("Exact words", "Točne riječi")}</label></div></form></div>
 <div id="results" hidden></div>
 <div id="front">
 <section class="before" id="before" hidden></section>
@@ -256,12 +264,13 @@ page("", {
 <p class="missal"><a href="https://mpejk.github.io/tlm-kalendar/" target="_blank" rel="noopener">${T("Calendar of the Traditional Latin Mass, in Latin and Croatian", "Kalendar tradicionalne latinske mise, na latinskom i hrvatskom")}</a></p></section></div>`,
 });
 page("saved/", {
-  title: T("Notebook – SaintsHelp", "Bilježnica – SaintsHelp"), desc: T("Your questions and saved passages, on this device.", "Vaša pitanja i spremljeni odlomci, na ovom uređaju."), page: "saved", script: "saved", hidden: true,
-  body: `<h1>${T("Notebook", "Bilježnica")}</h1><p class="lead">${T("Your questions with the passages they found, and the passages you saved. Kept on this device only.", "Vaša pitanja s odlomcima koje ste dobili i odlomci koje ste spremili. Čuva se samo na ovom uređaju.")}</p>
+  title: T("Notebook – SaintsHelp", "Bilježnica – SaintsHelp"), desc: T("Your questions and saved passages, in this browser.", "Vaša pitanja i spremljeni odlomci, u ovom pregledniku."), page: "saved", script: "saved", hidden: true,
+  body: `<h1>${T("Notebook", "Bilježnica")}</h1><p class="lead">${T("Your questions with the passages they found, and the passages you saved. Kept in this browser only.", "Vaša pitanja s odlomcima koje ste dobili i odlomci koje ste spremili. Čuva se samo u ovom pregledniku.")}</p>
 <div class="tabs" role="tablist"><button type="button" role="tab" id="tab-asked" aria-controls="asked">${T("Questions", "Pitanja")} <small></small></button><button type="button" role="tab" id="tab-kept" aria-controls="kept">${T("Saved passages", "Spremljeni odlomci")} <small></small></button></div>
 <section id="asked" role="tabpanel" aria-labelledby="tab-asked"><div id="questions"></div><p class="empty" hidden>${T(`No questions yet. <a href="${HOME}">Ask one</a>, and it will be kept here with its first three passages.`, `Još nema pitanja. <a href="${HOME}">Postavite prvo</a> i ostat će zapisano ovdje, s prva tri odlomka.`)}</p></section>
 <section id="kept" role="tabpanel" aria-labelledby="tab-kept" hidden><div id="saved" class="quotes"></div><p class="empty" hidden>${T("Nothing saved yet. Tap Save under any passage to keep it here.", "Još nema spremljenih odlomaka. Dodirnite Spremi ispod odlomka da ga sačuvate ovdje.")}</p></section>
-<p class="go tools"><button type="button" class="btn quiet" id="export">${T("Download as a text file", "Preuzmi kao tekstnu datoteku")}</button><button type="button" class="link" id="clear">${T("Delete all questions", "Obriši sva pitanja")}</button></p>`,
+<p class="go tools"><button type="button" class="btn quiet" id="export">${T("Download as a text file", "Preuzmi kao tekstnu datoteku")}</button><button type="button" class="link" id="clear">${T("Delete the questions in English", "Obriši pitanja na hrvatskom")}</button><button type="button" class="link" id="clear-all">${T("Delete the questions in both languages", "Obriši pitanja na oba jezika")}</button></p>
+<p class="keep"><label><input type="checkbox" id="keep" checked> ${T("Write my questions down in this browser", "Zapisuj moja pitanja u ovom pregledniku")}</label><small id="kept-off" hidden>${T("New questions are not written down. Those already in the list stay until you delete them.", "Nova se pitanja ne zapisuju. Ona koja su već na popisu ostaju dok ih ne obrišete.")}</small></p>`,
 });
 const counts = SHELVES.map(([id, en, hr]) => `<li>${T(en, hr)}: ${books.filter((b) => b.shelf === id).length}</li>`).join("");
 page("about/", {

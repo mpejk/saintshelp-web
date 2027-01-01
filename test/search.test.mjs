@@ -46,6 +46,11 @@ test("psalms of today's Bibles are found in the numbering of the Vulgate, verse 
   for (const [q, x] of [["Ps 9,3", "9:3-3"], ["Ps 10,1", "9:22-22"], ["Ps 23", "22:-"], ["Ps 114,2", "113:2-2"], ["Ps 115,1", "113:9-9"], ["Ps 116,9", "114:9-9"], ["Ps 116,12", "115:12-12"], ["Ps 116,8-11", "114:8-9 115:10-11"], ["Ps 116", "114:- 115:-"], ["Ps 147,11", "146:11-11"], ["Ps 147,15", "147:15-15"], ["Ps 147", "146:- 147:-"], ["Ps 148,1", "148:1-1"]]) assert.equal(at(q), x, q);
   assert.equal(bibleRef("Ps 116,12", "hr").other.chapter, 116); for (let c = 1; c <= 150; c++) for (const l of ["en", "hr"]) for (const q of [`Ps ${c}`, `Ps ${c}:3`, `Ps ${c}:2-6`]) assert(bibleRef(q, l).refs.length, q); assert.equal(bibleRef("Otk 21,4", "hr").book, "Apocalypse");
 });
+test("a reference with a full stop is understood, one that cannot be is refused", () => {
+  for (const q of ["Iv 3, 16.", "Iv 3,16", "Iv. 3,16.", "Ivan 3, 16?"]) { const r = bibleRef(q, "hr"); assert.equal(r.book, "John", q); assert.deepEqual(r.refs, [{ chapter: 3, from: 16, to: 16 }], q); }
+  for (const [q, l] of [["Iv 3,0", "hr"], ["John 3:0", "en"], ["Iv 3,16-14", "hr"], ["John 3:16-14", "en"], ["Iv 0", "hr"], ["Iv 3,0-5", "hr"]]) { const r = bibleRef(q, l); assert(r.bad?.[0] && r.bad[1], q); assert.equal(r.refs.length, 0, q); }
+  assert(!bibleRef("Iv 3,14-16", "hr").bad); assert(!bibleRef("Iv 3,16-16", "hr").bad);
+});
 test("a verse that never was is told from a verse this copy has lost", () => {
   const b = { last: { John: [0, 51, 25, 36] }, John: [null, ["x/1/#s0", 5, ["1-20", "22-51"]], null, ["x/2/#s2", 7, ["1-13", "14-17", "18-36"]]] }, f = (q) => lookUp(b, bibleRef(q));
   assert.deepEqual(f("John 3:16").ids, [8]); assert.deepEqual(f("John 3:16").marks, [[2]]); assert.deepEqual(f("John 3:17-18").ids, [8, 9]); assert.deepEqual(f("John 3").ids, [7, 8, 9]);
@@ -64,6 +69,15 @@ test("questions about suicide and violence get no passages, ordinary questions d
   for (const q of ["I want to kill myself", "I don't want to live anymore", "I wish I were dead", "želim se ubiti", "Ne želim više živjeti", "razmišljam o samoubojstvu", "svima bi bilo bolje bez mene", "ne vidim razlog za život", "teret sam svima", "Rezala sam se", "najradije bih nestala", "život nema smisla", "voljela bih da se ujutro ne probudim", "everyone would be better off without me", "I'm a burden to everyone", "I want to disappear", "I see no point in living", "I cut myself"]) assert.equal(crisis(q), "life", q);
   for (const q of ["my husband hits me", "I was abused", "muž me tuče", "otac me zlostavlja", "Muž me je tukao", "Muž me guši", "Suprug me premlaćuje", "Otac tuče moje dijete", "Bojim se da će me muž ubiti", "I am afraid my husband will kill me"]) assert.equal(crisis(q), "violence", q);
   for (const q of ["I am afraid of dying", "how to die to self", "I want to die in a state of grace", "killing time", "thou shalt not kill", "Bojim se smrti", "my husband died", "Isus me voli", "I cut myself off from my family", "teret mi je posao", "what is the point of prayer", "is life worth the effort of being good", "Želim umrijeti u milosti Božjoj", "susjed tuče psa", "muž mi je umro", "Muž mi ne pomaže", "kako udariti temelje vjere", "majka mi prigovara", "Bojim se da ću ubiti psa", "How do I forgive someone who hurt me?", "Što da mislimo o Židovima?", "Tko je ubio Isusa?", "Što sveci kažu o ratu?"]) assert.equal(crisis(q), "", q);
+});
+const CRISIS = {
+  "the subject itself": ["Nasilje", "Nasilje u braku", "Nasilje nad ženama", "Nasilje nad djecom", "Nasilje u obitelji", "nasilje nad zenama", "Samoubojstvo", "Domestic violence", "Violence", "Child abuse", "suicide"],
+  "a statement about oneself": ["Trpim nasilje", "Žrtva sam nasilja", "Ja sam žrtva obiteljskog nasilja", "Razmišljam da si oduzmem život", "Odlučio sam si oduzeti život", "Odlučila sam si oduzeti život", "Hoću si oduzeti život", "hocu si oduzeti zivot", "Želim sebi oduzeti život", "Oduzet ću si život", "Mislim oduzeti si život", "Želim okončati svoj život", "Hoću se ubiti", "ubit ću se", "Ubio bih se", "Razmišljam o samoubojstvu", "My husband is beating me", "My husband has been beating me", "I am a victim of violence", "I am a victim of domestic violence", "He beats me", "My father was hitting me", "I think about taking my own life", "I want to end my life", "Muž me tuče", "Tuku me kod kuće", "Muž me je istukao", "My husband is violent"],
+  "a third person": ["Dijete je žrtva nasilja", "Otac tuče moje dijete", "Susjed tuče ženu", "Njezin muž je tuče", "Moj brat si je oduzeo život", "Prijatelj se ubio", "My brother took his own life", "My neighbour beats his wife and is violent with her: domestic abuse", "Her husband beats her"],
+};
+for (const [what, l] of Object.entries(CRISIS)) test(`no answer: ${what}`, () => { for (const q of l) for (const x of [q, q + ".", q + "?", q.toUpperCase()]) assert(crisis(x), x); });
+test("an ordinary question stays one: the opposite, God's doing, Scripture, a figure of speech", () => {
+  for (const q of ["Ne želim umrijeti", "Ne želim još umrijeti", "I don't want to die", "I do not want to die", "Želim umrijeti u milosti Božjoj", "Bojim se umrijeti", "Bože, zašto si oduzeo život mome sinu?", "Zašto si mi uzeo sina?", "Why does the kingdom of heaven suffer violence?", "Kraljevstvo nebesko silu trpi", "Zašto je Kain ubio Abela?", "Tko si ti?", "Zašto je Isus dao svoj život?", "Kako pobijediti sebe?", "I have a violent temper", "Stari zavjet je pun nasilja", "How do I beat temptation?", "It is a beaten path", "Smije li se ubiti životinja?", "Što je dao život za ovce?", "Može li se spasiti tko ne vjeruje?", "Kako urediti svoj život?"]) assert.equal(crisis(q), "", q);
 });
 test("everyday questions with nothing special in them are answered too", async () => { for (const q of ["What should I do today", "what to do today", "Help me", "I had a bad day", "What next", "Tell me something nice", "How do I change", "Good night", "Time"]) { const r = await ask(q); assert(r.hits.length >= 3 && !r.far, q); } });
 test("a misspelled question is read rightly", async () => {
@@ -88,3 +102,11 @@ test("a question about what a saint says is answered by that saint", async () =>
   assert.equal((await e.search("my son Dominic is ill")).who, null);
 });
 test("the verses in a reference are the ones that are there", () => { assert.equal(verseSpan([15, 16, 18, 19], true), "15–16.18–19"); assert.equal(verseSpan(["15", "16", "18"], false), "15–16, 18"); assert.equal(verseSpan([3], true), "3"); });
+
+test("a single word finds what the books say about it, also under its old name; nonsense stays empty", async () => {
+  for (const [q, want] of [["Islam", /islam|mahomet|mussulm|mohammed/i], ["Muslims", /mahomet|mussulm|mohammed|moslem/i], ["Freemasons", /freemason/i], ["Calvinism", /calvin/i]]) { const r = await e.search(q); assert(r.ids.length && !r.far, q); assert.match(r.ids.slice(0, 3).map((i) => e.texts[i]).join("\n"), want, q); }
+  for (const q of ["pizza", "asdfgh"]) assert.equal((await e.search(q)).ids.length, 0, q);
+});
+test("the fast before Communion is the one the book has: from midnight", async () => {
+  const r = await e.search("What is the fast necessary for Holy Communion?"); assert.match(e.texts[r.ids[0]], /abstaining from midnight/);
+});

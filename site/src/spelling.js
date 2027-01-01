@@ -1,6 +1,7 @@
 import { stem } from "./croatian.js";
 // A wrong letter must not cost anyone an answer: a word that no list knows is read as the nearest word that one knows.
 // Only the question is corrected, never a quotation, and the visitor is told what was searched for.
+// Only a slip of the pen is corrected. Where the nearest word is another word or a name ("hereza", "Tereza"), the question is searched as it stands and the other word is offered (maybe).
 //   known words: site/words/*.txt, the most usual first (made by pipeline/words.mjs)
 const plain = (w) => w.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’'`]/g, "");
 const KEYS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"], NEAR = new Set();
@@ -51,37 +52,41 @@ export class Speller {
   nearest(w, many = 3) {
     const a = plain(w), n = a.length, best = [], mine = letters(a); if (n < 3 || n > 24) return [];
     const max = 0.01 + (n < 4 ? 0.8 : n < 6 ? 1 : n < 9 ? 1.6 : 2);
-    const put = (word, cost) => { if (!best.some((x) => x[0] === word)) best.push([word, cost]); };
+    const put = (word, cost, d) => { if (!best.some((x) => x[0] === word)) best.push([word, cost, d]); };
     for (let i = 0; i < this.key.length; i++) {
       const k = this.key[i]; if (Math.abs(k.length - n) > 2 || k.length < 2 || (n < 5 && i > 9000)) continue;
       let x = mine ^ this.has[i], c = 0; while (x) { x &= x - 1; if (++c > 4) break; } if (c > 4 || (c > 2 && n < 6)) continue;      // too many other letters
-      const d = apart(a, k, max); if (d <= max) put(this.list[this.of.get(k)], 3.2 * d + Math.log(i + 30) * 0.55);
+      const d = apart(a, k, max); if (d <= max) put(this.list[this.of.get(k)], 3.2 * d + Math.log(i + 30) * 0.55, k[0] === a[0] ? d : 9);
     }
     for (let i = 1; i < n - 1; i++) {                        // "nemogu", "alot": the space is missing
       const x = this.of.get(a.slice(0, i)), y = this.of.get(a.slice(i)); if (x === undefined || y === undefined) continue;
       const l = this.list[x], r = this.list[y], small = SMALL[this.lang]; if (!small.has(l) && !small.has(r) && (x > 900 || y > 900 || i < 3 || n - i < 3)) continue;
       if ((i === 1 && !small.has(l)) || (n - i === 1 && !small.has(r))) continue;
-      put(`${l} ${r}`, (this.lang === "hr" && l === "ne" ? 1.2 : 3.6) + Math.log(Math.max(x, y) + 30) * 0.55);
+      put(`${l} ${r}`, (this.lang === "hr" && l === "ne" ? 1.2 : 3.6) + Math.log(Math.max(x, y) + 30) * 0.55, small.has(l) && y < 2500 ? 0.9 : 9);
     }
     return best.sort((p, q) => p[1] - q[1]).slice(0, many);
   }
-  // → { text, changed, words, known, others: the question with the second and third guess }
+  // A slip of the pen: one letter, or two in a long word, and no other word as near.
+  slip(w, [a, b]) { const n = plain(w).length; return a[2] <= 1.05 || (n > 7 && a[2] <= 1.7 && !(b && b[1] < a[1] + 1)) || (n > 11 && a[2] <= 2.1); }
+  // → { text, changed, words, known, others: the question with the second and third guess, maybe: what else may have been meant }
   read(q) {
-    const marks = this.lang === "hr" && /[čćšžđ]/i.test(q), all = [...q.matchAll(/[\p{L}\p{M}]+(?:[’'`][\p{L}\p{M}]+)*/gu)], shout = q === q.toUpperCase(), guess = []; let known = 0;
+    const marks = this.lang === "hr" && /[čćšžđ]/i.test(q), all = [...q.matchAll(/[\p{L}\p{M}]+(?:[’'`][\p{L}\p{M}]+)*/gu)], shout = q === q.toUpperCase(), guess = [], unsure = []; let known = 0;
     all.forEach((m, k) => {
       const w = m[0].normalize("NFC"), low = w.toLowerCase(); if (low.length < 2) { known += this.rank.has(low) ? 1 : 0; return; }
+      if (marks && /^zidov(i|a|e|ima)$/.test(low)) { known++; unsure.push([m.index, m[0], [["ž" + low.slice(1)]]]); return; }      // walls or Jews: both are words
       if (this.rank.has(low)) { known++; return; }
       const same = this.of.get(plain(low)) ?? this.of.get(plain(low).replace(/s$/, "")); if (same !== undefined && (this.of.has(plain(low)) || /[’'`]s$/.test(low))) { known++; if (marks && this.of.has(plain(low))) guess.push([m.index, m[0], [[this.list[same], 0]], true]); return; }
       if (/[’'`]/.test(low) && this.lang === "en" && low.split(/[’'`]/).every((x) => x.length < 3 || this.knows(x))) { known++; return; }
       if (this.bends(low)) { known++; return; }
       const cap = (x) => x && /^\p{Lu}/u.test(x[0]); if (!shout && cap(m) && (cap(all[k + 1]) || (k && cap(all[k - 1])))) return;      // two words with capitals are a name: Padre Pio
       const near = this.nearest(low); if (k && !shout && /^\p{Lu}/u.test(w) && !(near.length && w.length > 4 && this.of.get(plain(near[0][0])) < 4000)) return;      // a name
-      if (near.length) guess.push([m.index, m[0], near, false]);
+      if (near.length) (this.slip(low, near) ? guess : unsure).push([m.index, m[0], near, false]);
     });
-    const write = (pick) => { let out = "", at = 0; guess.forEach(([i, w, near], k) => { let x = (near[pick(k)] || near[0])[0]; if (this.lang === "hr" && !marks) x = x.replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); if (w[0] !== w[0].toLowerCase()) x = x[0].toUpperCase() + x.slice(1); out += q.slice(at, i) + x; at = i + w.length; }); return out + q.slice(at); };
-    const wrong = guess.filter((g) => !g[3]), text = write(() => 0), others = [];
+    const write = (pick, guess = this.guess) => { let out = "", at = 0; guess.forEach(([i, w, near], k) => { let x = (near[pick(k)] || near[0])[0]; if (this.lang === "hr" && !marks) x = x.replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); if (w[0] !== w[0].toLowerCase()) x = x[0].toUpperCase() + x.slice(1); out += q.slice(at, i) + x; at = i + w.length; }); return out + q.slice(at); };
+    this.guess = guess; const wrong = guess.filter((g) => !g[3]), text = write(() => 0), others = [];
     guess.forEach((g, k) => { if (!g[3]) for (let j = 1; j < g[2].length; j++) if (g[2][j][1] < g[2][0][1] + 2.2) others.push(write((i) => (i === k ? j : 0))); });
-    return { text, changed: wrong.length > 0, words: all.length, known, others, lang: this.lang };
+    const maybe = unsure.length ? [0, 1].map((j) => write((i) => j, [...guess.map((g) => [g[0], g[1], [g[2][0]]]), ...unsure.map((u) => [u[0], u[1], u[2][0][1] + 2 > u[2][1]?.[1] ? u[2] : [u[2][0]]])].sort((a, b) => a[0] - b[0]))) : [];
+    return { text, changed: wrong.length > 0, words: all.length, known, others, maybe: [...new Set(maybe)], lang: this.lang };
   }
   // The question as it should be written, for the list of questions: "sto da jedem" → "Što da jedem?" The words are not changed, only č, ć, š, ž, đ, apostrophes, capitals and the mark at the end.
   write(q) {
@@ -101,7 +106,7 @@ export class Speller {
 
 // Reads the question in the language it is written in. first: the language of the books
 export function reading(q, spellers, first) {
-  const all = [first, first === "hr" ? "en" : "hr"].map((l) => spellers[l]?.read(q)).filter(Boolean); if (!all.length) return { text: q, changed: false, others: [] };
+  const all = [first, first === "hr" ? "en" : "hr"].map((l) => spellers[l]?.read(q)).filter(Boolean); if (!all.length) return { text: q, changed: false, others: [], maybe: [] };
   return all[1] && all[1].known > all[0].known ? all[1] : all[0];
 }
 // The same question written properly, for the list on the front page and in the notebook. exact: typed so on purpose

@@ -1,5 +1,5 @@
 // The notebook: questions in the language of the page with the passages each was given, and the passages saved by hand.
-import { $, $$, saved, asked, home, esc, T, HR, LANG, plain, full, card, markSaved, toast } from "./app.js";
+import { $, $$, saved, asked, store, home, esc, T, HR, LANG, plain, full, card, markSaved, toast } from "./app.js";
 import { icons, bin } from "./parts.js";
 
 const kept = $("#saved"), list = $("#questions");
@@ -8,14 +8,14 @@ const near = (t) => {
   const d = new Date(), y = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1), on = new Date(t).toDateString();
   return on === d.toDateString() ? T("Today", "Danas") : on === y.toDateString() ? T("Yesterday", "Jučer") : day(t);
 };
-const again = (x) => `${home(x.lang)}?${new URLSearchParams({ q: x.q, ...(x.in && { in: x.in }) })}`;
+const again = (x) => `${home(x.lang)}#ask${x.at}`;      // the front page looks the question up in this browser; the address holds only the time it was asked
 const writers = (x) => [x.lang !== LANG && T("in the Croatian books", "u engleskim knjigama"), ...new Set(x.a.map((p) => p.who))].filter(Boolean).join(" · ");
 
 function counts() {
   const a = asked.mine().length, k = saved.all().length;
   $("#tab-asked small").textContent = a || ""; $("#tab-kept small").textContent = k || "";
   $("#asked .empty").hidden = a > 0; $("#kept .empty").hidden = k > 0;
-  $("#export").hidden = !(a + k); $("#clear").hidden = !a || $("#asked").hidden;
+  $("#export").hidden = !(a + k); const here = !$("#asked").hidden, all = asked.all().length; $("#clear").hidden = !a || !here; $("#clear-all").hidden = !(all > a) || !here; $(".keep").hidden = !here; $("#keep").checked = asked.on(); $("#kept-off").hidden = asked.on();
 }
 function draw() {
   let last = "", h = "";
@@ -73,11 +73,16 @@ function route() {                                            // #asked, #kept, 
 draw(); route(); addEventListener("hashchange", route);
 addEventListener("storage", redraw); addEventListener("savedchange", redraw);
 
-$("#clear").addEventListener("click", () => {
-  if (!confirm(T("Delete all your questions in English from this device?", "Obrisati sva vaša pitanja na hrvatskom s ovog uređaja?"))) return;
-  const l = asked.mine(); asked.put(asked.all().filter((x) => !asked.own(x))); draw(); $("#tab-asked").focus();
-  toast(T("All questions deleted", "Sva su pitanja obrisana"), () => { const now = asked.all(); asked.put([...now, ...l.filter((x) => !now.some((y) => y.at === x.at))].sort((a, b) => b.at - a.at)); draw(); });
-});
+// Each language has its own list, so the message says which one was emptied.
+function wipe(out, sure, done) {
+  if (!confirm(sure)) return;
+  const l = asked.all().filter(out); asked.put(asked.all().filter((x) => !out(x))); draw(); $("#tab-asked").focus();
+  toast(done, () => { const now = asked.all(); asked.put([...now, ...l.filter((x) => !now.some((y) => y.at === x.at))].sort((a, b) => b.at - a.at)); draw(); });
+}
+$("#clear").addEventListener("click", () => wipe(asked.own, T("Delete all your questions in English from this browser? Questions in Croatian stay.", "Obrisati sva vaša pitanja na hrvatskom iz ovog preglednika? Pitanja na engleskom ostaju."), T("The questions in English are deleted", "Obrisana su pitanja na hrvatskom")));
+$("#clear-all").addEventListener("click", () => wipe(() => true, T("Delete all your questions in both languages from this browser?", "Obrisati sva vaša pitanja na oba jezika iz ovog preglednika?"), T("The questions in both languages are deleted", "Obrisana su pitanja na oba jezika")));
+// Saved passages are not touched by this.
+$("#keep").addEventListener("change", (e) => { store.set("history", e.target.checked); counts(); toast(e.target.checked ? T("New questions are written down", "Nova se pitanja zapisuju") : T("New questions are no longer written down", "Nova se pitanja više ne zapisuju")); });
 $("#export").addEventListener("click", () => {
   const p = (q) => plain(q) + "\n" + full(q.url), l = asked.mine(), k = saved.all(), a = document.createElement("a");
   const text = [l.length && T("QUESTIONS", "PITANJA"), ...l.map((x) => `${asked.title(x)}\n${day(x.at)}\n\n${x.a.map(p).join("\n\n")}`), k.length && T("SAVED PASSAGES", "SPREMLJENI ODLOMCI"), ...k.map(p)].filter(Boolean).join("\n\n\n");

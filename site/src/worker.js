@@ -4,6 +4,7 @@ import { Embedder } from "./embedder.js";
 import { SHARDS } from "./text.js";
 import { Speller, reading, title, tongue, likeliest } from "./spelling.js";
 import { crisis } from "./topics.js";
+import { exact } from "./exact.js";
 
 let engine, urls, model = null, prior = null, lists = null, kept = null, latest = 0;
 const get = async (u, onBytes) => {                            // a dropped connection is tried again before anyone is told
@@ -46,12 +47,17 @@ const answer = (id, stage, read, t, { ids, foreign, who, far }) => { if (latest 
 onmessage = async ({ data: m }) => {
   if (m.type === "init") { urls = m.urls; engine = new Search(m.meta, (p) => get(urls.data + p)); getPrior().catch(() => {}); spell(); return; }
   if (m.type === "warm") { warm().then(() => postMessage({ type: "ready" }), () => {}); return; }
+  if (m.type === "exact") {                                  // the words just as they were typed, in the order of the books
+    latest = m.id; try { const r = await exact(m.q, (k) => get(`${urls.data}x/${k}.bin`), (id) => { const b = engine.bookOf(id); return !m.scope || b.shelf === m.scope || b.slug === m.scope; }); if (latest === m.id) postMessage({ type: "results", id: m.id, stage: "full", exact: { kind: r.kind, hits: r.hits, all: r.ids.length }, ids: r.ids.slice(0, 5000) }); }
+    catch (e) { if (latest === m.id) postMessage({ type: "failed", id: m.id, gone: !!e.gone, message: String(e.message || e) }); }
+    return;
+  }
   if (m.type === "search") {
     latest = m.id; const ready = model && (await Promise.race([model.then(() => true, () => false), new Promise((r) => setTimeout(r, 30, false))]));
     try {
-      const r = m.exact ? { text: m.q, changed: false, others: [] } : reading(m.q, await spell(), engine.meta.lang || "en"); if (latest !== m.id) return;
-      if (r.changed) { if ([r.text, ...r.others].some(crisis)) { postMessage({ type: "none", id: m.id }); return; } }
-      let q = r.text, read = r.changed ? q : ""; const lists = await spell(), own = engine.meta.lang || "en", name = () => ({ title: title(q, lists, own, m.exact), say: tongue(m.q, lists, own) });
+      const r = m.exact ? { text: m.q, changed: false, others: [], maybe: [] } : reading(m.q, await spell(), engine.meta.lang || "en"); if (latest !== m.id) return;
+      if (r.changed || r.maybe.length) { if ([r.text, ...r.others, ...r.maybe].some(crisis)) { postMessage({ type: "none", id: m.id }); return; } }
+      let q = r.text, read = r.changed ? q : ""; const lists = await spell(), own = engine.meta.lang || "en", name = () => ({ maybe: r.maybe, title: title(q, lists, own, m.exact), say: tongue(m.q, lists, own) });
       await getPrior().catch(getPrior);
       if (!ready) answer(m.id, "words", read, name(), await engine.search(q, { scope: m.scope, hint: m.hint }));
       const e = await warm(); if (latest !== m.id) return;

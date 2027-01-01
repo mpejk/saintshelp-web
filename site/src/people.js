@@ -25,7 +25,7 @@ export const PEOPLE = [
   P("assisi", "St. Francis of Assisi | Sv. Franjo Asiški", "francis( of assisi)?|franj\\p{L}* (asi[sšz]\\p{L}*|iz asiza)|{SV}franj(o|e|i|u|om|in\\p{L}*)", "St. Francis of Assisi | Sv. Franjo Asiški", "life-of-francis lady-poverty povijest-sv-franje-asiskoga-1 povijest-sv-franje-asiskoga-2 miomirisni-cvjetici vjencic-svetog-franje"),
   P("frances-of-rome", "St. Frances of Rome | Sv. Franciska Rimska", "frances of rome|franci[sš]k\\p{L}* rimsk\\p{L}*", "", "life-of-frances-of-rome"),
   P("augustine", "St. Augustine | Sv. Augustin", "augustine('?s)?(?! (ilg|baker))|(aurelij\\p{L}* )?august?in(a|u|om|ov\\p{L}*)?(?! (marij|ilg|kažot))", "St. Augustine | Sv. Augustin", "bertrand-saint-augustin", "Augustine | Augustin"),
-  P("jerome", "St. Jerome | Sv. Jeronim", "jerome('?s)?|{SV}jeronim\\p{L}{0,4}|jeronim(?! filip)", "St. Jerome | Sv. Jeronim"),
+  P("jerome", "St. Jerome | Sv. Jeronim", "jerome('?s)?|{SV}jeronim\\p{L}{0,4}|jeronim(a|u|e|om)?(?! filip)", "St. Jerome | Sv. Jeronim"),
   P("ambrose", "St. Ambrose | Sv. Ambrozije", "ambrose('?s)?|ambro[zž]ij\\p{L}*|ambrosij\\p{L}*", "St. Ambrose", "", "Ambrose | Ambrozije Ambrosije"),
   P("gregory-nazianzen", "St. Gregory Nazianzen | Sv. Grgur Nazijanski", "gregory (of )?nazian\\p{L}*|(grgur\\p{L}* )?naz[ij]\\p{L}*jan\\p{L}*|grgur\\p{L}* nazijan\\p{L}*", "St. Gregory Nazianzen | Sv. Grgur Nazijanski"),
   P("gregory-nyssa", "St. Gregory of Nyssa | Sv. Grgur Niški", "gregory of nyssa|grgur\\p{L}* (ni[sš]k|ni[sš]en|nis\\p{L}*)\\p{L}*", "St. Gregory of Nyssa"),
@@ -100,7 +100,19 @@ const LIFE = /^\s*(who (is|was|were)|tell me about|(the )?life of|tko (je|su)( b
 const MINE = /(^|[^\p{L}])(my|our|moj\p{L}*|mog\p{L}?|mom\p{L}?|na[sš]\p{L}*|susjed\p{L}*|kolega|kolegic\p{L}*)(?!\p{L})/iu;
 
 // → { who: person, rest: the question without the name, bare: what is asked about, says: whether the person's own words are asked for, life: whether the person is asked about }
+// "What did St. Augustine write to St. Jerome?": the second one is who the letter went to. In Croatian the ending tells: "piše Jeronimu".
+const WRITE = /(^|[^\p{L}])(writes?|wrote|written|writing|letters?|epistles?|replie[sd]|reply|answers?|answered|pi[sš]\p{L}*|na?pisa\p{L}*|pism\p{L}*|poslanic\p{L}*|odgov\p{L}*|poru[cč]\p{L}*)(?!\p{L})/iu;
+export function receiver(q) {
+  if (!WRITE.test(q)) return null;
+  for (const who of PEOPLE) { const m = q.match(who.re); if (!m) continue; const at = m.index + m[1].length, name = m[2], before = q.slice(0, at);
+    if (/(^|\s)to\s+(pope |bishop )?$/i.test(before) || (/(u|i|om[eu]?)$/i.test(name.trim()) && /\p{L}{4,}[ui]$/iu.test(name.trim()) && !/(^|\s)(o|po|u|na|pri)\s+(sv\.?\s+)?$/iu.test(before) && /[čćšžđ]|(^|\s)(sto|sta|kako|je|pise|pisao|pisma|pismo|poslanica|poslanice)(\s|$)/iu.test(q))) return { who, q: (before.replace(/(^|\s)to\s+(pope |bishop )?$/i, " ") + " " + q.slice(at + name.length)).replace(/\s+([?!.,])/g, "$1").replace(/\s+/g, " ").trim() };
+  }
+  return null;
+}
 export function person(q) {
+  const to = receiver(q), from = to && named(to.q); return from && from.who !== to.who ? { ...from, says: true, to: to.who } : named(q);
+}
+function named(q) {
   for (const who of PEOPLE) {
     const m = q.match(who.re); if (!m) continue; const at = m.index + m[1].length, name = m[2], after = q.slice(at + name.length), rest = (q.slice(0, at) + " " + after).replace(/\s+/g, " ").trim(), says = SAYS.test(rest) || ON.test(after);
     if (who.id === "bible" && !says && at && !/(^|\s)(u|iz|in|from)\s+(the\s+)?$/iu.test(q.slice(0, at)) && !/^(what|where|how) /i.test(name)) return null;      // "how should I read the Bible" asks about it, not what it says

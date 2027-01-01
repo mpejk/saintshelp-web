@@ -23,6 +23,6 @@ export function engine(lang = edition().lang) {
   { const list = situations(lang); if (keys(list).join() !== JSON.parse(fs.readFileSync(path.join(ROOT, E.data, "situations.json"), "utf8")).keys.join()) throw new Error(`Run EDITION=${lang} node site/situations.mjs`); e.setSituations(buf("situations.bin"), list); }
   Object.assign(e.meta, signatures(lang));
   const spellers = Object.fromEntries(["hr", "en"].map((l) => [l, new Speller(fs.readFileSync(path.join(ROOT, `site/words/${l}.txt`), "utf8"), l)])), embed = (t) => m.embed(t);
-  const read = (q) => { const r = reading(q, spellers, lang); return r.changed ? likeliest(r, e, embed) : r.text; };
-  return { crisis, topics, read, search: async (q0, { exact, ...o } = {}) => { const q = exact ? q0 : read(q0); return { read: q, ...(await e.search(q, { embed, ...o })) }; }, raw: e, signatures: e.meta.by, model: m, texts, books, bookOf: (id) => books.findLast((b) => b.o <= id) };
+  const read = (q) => { const r = reading(q, spellers, lang); return r.changed ? likeliest(r, e, embed) : r.text; }, maybe = (q) => reading(q, spellers, lang).maybe;
+  return { crisis, topics, read, maybe, search: async (q0, { exact, ...o } = {}) => { const q = exact ? q0 : read(q0); return { read: q, ...(await e.search(q, { embed, ...o })) }; }, raw: e, signatures: e.meta.by, model: m, texts, books, bookOf: (id) => books.findLast((b) => b.o <= id) };
 }

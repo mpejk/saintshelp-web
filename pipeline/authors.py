@@ -65,7 +65,7 @@ AUTHORS = {
  "St. John of the Cross": ("1542–1591", "Carmelite priest and mystic, Doctor of the Church"),
  "St. Anselm": ("1033–1109", "Archbishop of Canterbury, Doctor of the Church"),
  "Walter Hilton": ("died 1396", "Augustinian canon of Thurgarton"),
- "Anonymous (14th century)": ("14th century", "Unknown English contemplative"),
+ "Anonymous (14th century)": ("", "Unknown English contemplative"),
  "Bl. Henry Suso": ("c. 1295–1366", "Dominican priest and mystic"),
  "Johannes Tauler": ("c. 1300–1361", "Dominican preacher of Strasbourg"),
  "Bl. John of Ruysbroeck": ("1293–1381", "Flemish priest and mystic"),

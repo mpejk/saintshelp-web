@@ -67,7 +67,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 #q{grid-row:1;grid-column:1/-1;resize:none;border:0;background:none;outline:0;font:400 23px/1.4 var(--read);padding:16px 18px 8px;width:100%;overflow:hidden;min-height:58px}
 #q::placeholder,input::placeholder{color:var(--soft);opacity:1}
 #ask button:not(#wipe){grid-row:2;grid-column:2;margin:6px;min-height:46px}
-.where{display:flex;align-items:center;gap:6px;padding:0 6px 0 18px;color:var(--soft);min-width:0;font-size:17px}.where span{flex:none}
+.where{display:flex;align-items:center;gap:6px;padding:0 6px 0 18px;color:var(--soft);min-width:0;font-size:17px}.where span{flex:none}.where{flex-wrap:wrap}.where .words{display:flex;align-items:center;gap:8px;min-height:44px;margin-left:auto;padding-right:12px;white-space:nowrap}.where .words input,.keep input{width:18px;height:18px;accent-color:var(--ink);margin:0}.keep{text-align:center;color:var(--soft)}.keep label{display:inline-flex;align-items:center;gap:10px;min-height:44px}.keep small{display:block}
 .where select{appearance:none;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 4px center/10px;color:var(--ink);padding:0 20px 0 2px;min-height:44px;min-width:0;max-width:100%;field-sizing:content;text-overflow:ellipsis;border-radius:2px;font-size:17px}
 .where select option,.where select optgroup{background:var(--paper);color:var(--ink)}
 .begin{margin-top:38px;text-align:center}.begin h2{margin:0 0 4px}

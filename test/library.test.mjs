@@ -13,13 +13,17 @@ const { books, total } = library(lang);
 
 test(lang + ": passages joined together give back every book, character for character", () => {
   for (const b of books) {
-    const raw = loadText(b.slug, lang); let n = 0;
-    b.sections.forEach((s, i) => {
-      const paras = [];
-      for (const p of s.passages) { assert.equal(p.n, n++, b.slug); for (const x of p.parts) paras[x.par] = (paras[x.par] ?? "") + x.text; }
-      assert.deepEqual(paras, raw[i].paras, `${b.slug}: ${s.path.join(", ")}`);
-    });
-    assert.equal(n, b.count);
+    const raw = loadText(b.slug, lang); let n = 0, i = 0;
+    for (const r of raw) {                                     // one section of the book; the council of Carthage has one for each speaker
+      const all = [];
+      do {
+        const s = b.sections[i++], paras = []; assert.deepEqual(s.path, r.path, b.slug);
+        for (const p of s.passages) { assert.equal(p.n, n++, b.slug); for (const x of p.parts) paras[x.par] = (paras[x.par] ?? "") + x.text; }
+        all.push(...paras);
+      } while (all.length < r.paras.length);
+      assert.deepEqual(all, r.paras, `${b.slug}: ${r.path.join(", ")}`);
+    }
+    assert.equal(i, b.sections.length, b.slug); assert.equal(n, b.count);
   }
 });
 

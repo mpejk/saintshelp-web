@@ -81,8 +81,18 @@ function splitBible(paras) {
   return out;
 }
 
+// The council of eighty-seven bishops in St. Cyprian's works: each says his judgment in a paragraph of his own ("Euchratius of Thenae said: …"), and each is named as the one who said it.
+const COUNCIL = ["cyprian-treatises", "Judgment of Eighty-Seven Bishops on the Baptism of Heretics. Prooemium"];
+function voices(s) {
+  return s.paras.map((t, i) => {
+    if (!i) return { path: s.path, paras: [t], by: "Acts of the Council of Carthage (256)" };
+    const m = t.match(/^(?:Also )?(?:[Aa]nother )?([A-Z][^:]{3,60}?)(?: said)?:/); if (!m) throw new Error(`The council of Carthage: who says “${t.slice(0, 60)}”?`);
+    return { path: s.path, paras: [t], ...(m[1] !== "Cyprian of Carthage" && { by: `${m[1]}, at the Council of Carthage (256)` }) };
+  });
+}
+
 export function loadBook(book, lang = edition().lang) {
-  const sections = loadText(book.slug, lang); let n = 0;
+  const sections = loadText(book.slug, lang).flatMap((s) => (book.slug === COUNCIL[0] && s.path.at(-1).endsWith(COUNCIL[1]) ? voices(s) : [s])); let n = 0;
   for (const s of sections) {
     s.passages = (book.shelf === "scripture" ? splitBible(s.paras) : split(s.paras, lang)).map((parts) => ({ n: n++, parts }));
   }

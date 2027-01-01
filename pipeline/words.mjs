@@ -10,6 +10,7 @@ import { situations } from "../site/situations.mjs";
 import { words as hrWords } from "../site/src/croatian.js";
 import { rawWords } from "../site/src/text.js";
 import { Speller } from "../site/src/spelling.js";
+import { more } from "./more_words.mjs";
 
 const DIR = path.resolve(process.argv[2]), MOST = { hr: 70000, en: 45000 };
 const count = (list, of) => { const n = new Map(); for (const t of list) for (const w of of(t)) n.set(w, (n.get(w) || 0) + 1); return n; };
@@ -29,5 +30,6 @@ for (const lang of ["hr", "en"]) {
   const out = [...new Set(list.map((x) => x[0]))].filter((w) => !slip(w)).slice(0, MOST[lang]), has = new Set(out);
   // names on the title pages: "Assisi", "Ars", "Križevčanin"
   for (const w of of(library(lang).books.flatMap((b) => `${b.title} ${b.author}`.match(/\p{Lu}[\p{L}\p{M}]+/gu) || []).join(" "))) if (w.length > 2 && !has.has(w)) { has.add(w); out.push(w); }
+  for (const w of more(lang, library(lang).books.flatMap((b) => b.sections.flatMap((s) => s.passages.map(passageText))))) if (w.length > 2 && !has.has(w)) { has.add(w); out.push(w); }      // words of faith and names
   fs.writeFileSync(path.join(ROOT, "site/words", `${lang}.txt`), out.join("\n") + "\n"); console.log(lang, list.length, "→", out.length, out.slice(0, 40).join(" "), "…", out.slice(-15).join(" "));
 }

@@ -12,6 +12,11 @@ export const T = (en, hr) => (HR ? hr : en);
 export const home = (lang) => ROOT + (lang === "hr" ? "hr/" : "");
 export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// A question goes from one page to another in the memory of this tab, never in the address: an address is sent to the server and stays in the browser's history.
+export const carry = (x) => { try { sessionStorage.setItem("saintshelp.ask", JSON.stringify({ ...x, t: Date.now() })); } catch { /* private mode: the other page opens without the question */ } };
+export const carried = () => { try { const x = JSON.parse(sessionStorage.getItem("saintshelp.ask")); sessionStorage.removeItem("saintshelp.ask"); return x && Date.now() - x.t < 2e4 ? x : null; } catch { return null; } };
+export const plainClick = (e) => e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey;
+
 // The other language is another set of pages, with other books. The choice is remembered for the next visit.
 document.addEventListener("click", (e) => { const a = e.target.closest("a[hreflang]"); if (a) try { localStorage.setItem("saintshelp.lang", a.hreflang); } catch { /* private mode */ } });
 $("#theme")?.addEventListener("click", () => {
@@ -38,22 +43,25 @@ export const source = (q) => [q.who, q.title, q.ref].filter(Boolean).join(", ") 
 export const plain = (q) => `${q.lang === "hr" ? "„" : "“"}${q.text}”\n— ${source(q)}${q.note ? `\n${q.note}` : ""}`;
 // Passage numbers can move when a book is corrected; the opening words tell whether a number still means the same passage.
 export const opening = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim().slice(0, 60);
+// … and a link that is sent or kept carries them, so that it leads to the same words after a correction: #p865=vjera-je-bogoslovna-krepost
+export const slip = (t) => opening(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/ /g, "-");
 export const full = (u) => new URL(u, location.href).href;
 
 export const saved = {
   all: () => store.get("quotes", []),
   at: (l, { k, text }) => l.findIndex((q) => q.k === k && opening(q.text) === opening(text)),
   has: (q) => saved.at(saved.all(), q) >= 0,
-  url: (q) => `${q.url.split("#")[0]}#p${q.k.split(":")[1]}=${encodeURIComponent(opening(q.text))}`,      // the reader checks the words
+  url: (q) => `${q.url.split("#")[0]}#p${q.k.split(":")[1]}=${encodeURIComponent(slip(q.text))}`,      // the reader checks the words
   put: (l) => store.set("quotes", l),
   toggle(q) { const l = saved.all(), i = saved.at(l, q); if (i < 0) l.unshift({ ...q, at: Date.now() }); else l.splice(i, 1); return store.set("quotes", l) ? i < 0 : null; },
 };
 
-// The questions asked on this device, newest first, each with the passages it was given. Nothing is ever sent anywhere.
+// The questions asked on this device, newest first, each with the passages it was given. They are kept in this browser only.
 const MOST = 200;
 export const asked = {
+  on: () => store.get("history", true) !== false,            // the visitor can switch this off in the notebook; saved passages are another thing
   all: () => store.get("asked", []),
-  same: (a, b) => a.lang === b.lang && a.in === b.in && a.q.toLowerCase() === b.q.toLowerCase(),
+  same: (a, b) => a.lang === b.lang && (a.in || "") === (b.in || "") && (a.as || "") === (b.as || "") && a.q.toLowerCase() === b.q.toLowerCase(),
   has: (x) => asked.all().some((y) => asked.same(x, y)),
   add(x) {
     const l = [x, ...asked.all().filter((y) => !asked.same(x, y))];
@@ -95,7 +103,7 @@ export async function act(kind, q, btn) {
   if (kind === "save") { const on = saved.toggle(q); if (on === null) return toast(T("This browser does not allow saving.", "Ovaj preglednik ne dopušta spremanje.")); btn?.setAttribute("aria-pressed", on); toast(on ? T("Saved", "Spremljeno") : T("Removed", "Uklonjeno")); dispatchEvent(new Event("savedchange")); }
   if (kind === "copy") toast((await copy(plain(q))) ? T("Copied with its source", "Kopirano s izvorom") : T("Could not copy", "Kopiranje nije uspjelo"));
   if (kind === "share") {
-    const d = { text: plain(q), url: full(q.url) };
+    const d = { text: plain(q), url: full(saved.url(q)) };
     if (navigator.share) { try { await navigator.share(d); } catch (e) { if (e.name !== "AbortError") toast(T("Could not share", "Dijeljenje nije uspjelo")); } }
     else toast((await copy(d.text + "\n" + d.url)) ? T("Copied with a link", "Kopirano s poveznicom") : T("Could not copy", "Kopiranje nije uspjelo"));
   }

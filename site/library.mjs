@@ -42,7 +42,7 @@ function paginate(book) {
 }
 
 export function verses(p) {                                   // the verse numbers of a Bible passage
-  const v = p.parts.map((x) => +(x.text.match(/^\[(\d+)\]/) || [])[1]).filter(Boolean);
+  const v = p.parts.flatMap((x) => [...(x.text.match(/^(?:\[\d+\] ?)+/) || [""])[0].matchAll(/\d+/g)].map(Number));      // the edition may print one sentence under several numbers: "16. 17. 18."
   return v.length ? v : null;
 }
 
@@ -55,7 +55,7 @@ const memo = {};
 export function library(lang = edition().lang) {
   if (memo[lang]) return memo[lang];
   let o = 0;
-  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); for (const s of b.sections) { const h = s.path.join(" > "), r = SIGNED.find((x) => x[1][0] === "…" && signs(x, c.slug, lang, h)) || SIGNED.filter((x) => signs(x, c.slug, lang, h)).sort((x, y) => y[1].length - x[1].length)[0]; if (r) s.by = r[2]; }
+  const books = loadCatalog(lang).map((c) => { const b = loadBook(c, lang); for (const s of b.sections) { const h = s.path.join(" > "), r = SIGNED.find((x) => x[1][0] === "…" && signs(x, c.slug, lang, h)) || SIGNED.filter((x) => signs(x, c.slug, lang, h)).sort((x, y) => y[1].length - x[1].length)[0]; if (r && !s.by) s.by = r[2]; }
     for (const [slug, open, note] of NOTES) if (slug === c.slug) { const p = b.sections.flatMap((s) => s.passages).find((x) => passageText(x).startsWith(open)); if (!p) throw new Error(`library/notes.txt: no passage of ${slug} begins with “${open}”`); p.note = note; }
     b.pages = paginate(b); b.o = o; o += b.count; return b; });
   books.sort((a, b) => a.o - b.o);
@@ -67,5 +67,10 @@ export const passageText = (p) => p.parts.map((x) => x.text).join(" ").replace(/
 const authors = (lang) => new Set(library(lang).books.flatMap((b) => [b.author, ...b.sections.map((s) => s.by).filter(Boolean)]));
 export function signatures(lang) {
   const by = library(lang).books.flatMap((b) => b.sections.filter((s) => s.by && s.passages.length).map((s) => [b.o + s.passages[0].n, b.o + s.passages.at(-1).n + 1, s.by]));
-  const there = authors(lang === "hr" ? "en" : "hr"); return { by, elsewhere: PEOPLE.filter((p) => p.by.some((a) => there.has(a))).map((p) => p.id) };
+  // who a letter went to: by its heading, or, for a letter by someone else in a person's own collection, that person
+  const to = library(lang).books.flatMap((b) => { const self = PEOPLE.find((p) => p.by.includes(b.author)); return b.sections.filter((s) => s.passages.length && !/note|editor|translator|prevodi|urednik/i.test(s.by || "")).flatMap((s) => {
+    const h = s.path[0], m = h.match(/^(?:Letter|Epistle|Poslanica|Pismo) [\dIVXLC]+\.?\s*(.*)$/i); if (!m) return [];
+    const t = lang === "hr" ? m[1].split(/\. /)[0] : m[1].match(/(?:^|\s)to (.*)$/i)?.[1], who = t ? PEOPLE.filter((p) => p.re.test(t)) : lang !== "hr" && s.by && /^from /i.test(m[1]) && self ? [self] : [];
+    return who.map((p) => [b.o + s.passages[0].n, b.o + s.passages.at(-1).n + 1, p.id]); }); });
+  const there = authors(lang === "hr" ? "en" : "hr"); return { by, to, elsewhere: PEOPLE.filter((p) => p.by.some((a) => there.has(a))).map((p) => p.id) };
 }

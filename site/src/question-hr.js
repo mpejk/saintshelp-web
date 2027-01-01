@@ -35,7 +35,7 @@ sumnja:vjera|ateist:nevjernik vjera|vjerovati:vjera|očaj:očajanje ufanje|bezna
 povjerenje:ufanje pouzdanje|pouzdanje:ufanje|predanje:volja božja|providnost:promisao providnost|budućnost:briga sutra providnost|odluka:savjet izbor zvanje|odlučiti:savjet izbor|poziv:zvanje|zvanje:stalež
 sreća:blaženstvo radost|sretan:blaženstvo radost|radost:veselje|zahvalnost:zahvaliti harnost|zahvalan:harnost|ljubaznost:blagost ljubav|mir:pokoj|strpljenje:strpljivost ustrpljivost|strpljiv:strpljivost ustrpljivost|nestrpljiv:nestrpljivost strpljivost
 napast:kušnja iskušenje|iskušenje:napast kušnja|kušnja:napast|ponizan:poniznost|poniznost:poniženje|raj:nebo blaženstvo|nebo:raj|čistilište:duše|đavao:sotona napast|sotona:đavao
-židov:žudije jevreji|židovi:žudije jevreji|židovima:žudije jevreji|židove:žudije jevreji|židova:žudije jevreji|musliman:muhamedanci turci|muslimani:muhamedanci turci|muslimanima:muhamedanci turci|muslimane:muhamedanci turci|islam:muhamedanci turci|islamu:muhamedanci turci|pravoslavci:raskolnici grčki|pravoslavni:raskolnici grčki|pravoslavcima:raskolnici grčki|pravoslavnima:raskolnici grčki|masoni:slobodni zidari framasuni|mason:slobodni zidari framasuni|masonima:slobodni zidari framasuni|komunizam:socijalizam|komunizmu:socijalizam|komunisti:socijalizam|komunistima:socijalizam|ateisti:bezbožnici bezvjerci|ateistima:bezbožnici bezvjerci|hereza:krivovjerje|herezi:krivovjerje|heretici:krivovjerci|hereticima:krivovjerci|protestanti:krivovjerci luterani|protestantima:krivovjerci luterani
+židov:žudije jevreji|židovi:žudije jevreji|židovima:žudije jevreji|židove:žudije jevreji|židova:žudije jevreji|musliman:muhamedanci turci|muslimani:muhamedanci turci|muslimanima:muhamedanci turci|muslimane:muhamedanci turci|islam:muhamedanci turci|jerihonski:jeriho jerihon jeriko|jerihon:jeriho jeriko|islamu:muhamedanci turci|pravoslavci:raskolnici grčki|pravoslavni:raskolnici grčki|pravoslavcima:raskolnici grčki|pravoslavnima:raskolnici grčki|masoni:slobodni zidari framasuni|mason:slobodni zidari framasuni|masonima:slobodni zidari framasuni|komunizam:socijalizam|komunizmu:socijalizam|komunisti:socijalizam|komunistima:socijalizam|ateisti:bezbožnici bezvjerci|ateistima:bezbožnici bezvjerci|hereza:krivovjerje|herezi:krivovjerje|heretici:krivovjerci|hereticima:krivovjerci|protestanti:krivovjerci luterani|protestantima:krivovjerci luterani
 `));
 
 const ENGLISH = new Map(table(`
@@ -57,9 +57,10 @@ export function isEnglish(q, hint = false) {
 }
 
 let letters = new Map();                                      // "cistoca" → "čistoća", from the words of the library
-export const setLetters = (list) => { letters = new Map(list.filter(Boolean).map((w) => [bare(w), w])); for (const k of OLD.keys()) if (bare(k) !== k && !letters.has(bare(k))) letters.set(bare(k), k); for (const x of ["i", "a", "e", "ima", "ka", "ke"]) letters.set("zidov" + x, "židov" + x); };      // "zidovi" is hardly ever about walls
+export const setLetters = (list) => { letters = new Map(list.filter(Boolean).map((w) => [bare(w), w])); for (const k of OLD.keys()) if (bare(k) !== k && !letters.has(bare(k))) letters.set(bare(k), k); for (const x of ["i", "a", "e", "ima", "ka", "ke"]) letters.set("zidov" + x, "židov" + x); };      // typed without marks, "zidovi" is seldom about walls: both words are looked for (TWO)
+const TWO = /(?:^|[^\p{L}])zidov(i|a|e|ima)(?!\p{L})/giu;
 const bare = (w) => w.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
-const spell = (q) => (/[čćšžđ]/i.test(q) ? q.replace(/\b(z)idov(?=(i|a|e|ima|k\p{L}*)(?!\p{L}))/giu, (m, z) => (z === "z" ? "ž" : "Ž") + "idov") : q.replace(/[a-z]+/gi, (w) => { const x = letters.get(w.toLowerCase()) || letters.get(w.toLowerCase().replace(/dj/g, "d")); return x ? (w[0] !== w[0].toLowerCase() ? x[0].toUpperCase() + x.slice(1) : x) : w; }));
+const spell = (q) => (/[čćšžđ]/i.test(q) ? q : q.replace(/[a-z]+/gi, (w) => { const x = letters.get(w.toLowerCase()) || letters.get(w.toLowerCase().replace(/dj/g, "d")); return x ? (w[0] !== w[0].toLowerCase() ? x[0].toUpperCase() + x.slice(1) : x) : w; }));
 
 const PHRASE = [[/\bdečk/, "mladić čistoća ženidba"], [/(id|ić|iš|dolaz|hod)\S*.*\bcrkvu\b/, "misa nedjelja vjera"], [/(gubit|izgubi|umr)\S*.*(djetet|sin|kćer|beb)/, "smrt djeteta roditelji utjeha"], [/zašto.*(zl[oa]|patnj|nevolj)|(dopušta|dozvoljava|pušta).*(zl[oa]|patnj)/, "Bog dopušta nevolje providnost"], [/ne (mogu|spavam).*spava|nesanic/, "san počinak briga"], [/(sve|drug)\S* vjer|izvan crkve/, "krivovjerci spasenje prava Crkva"], [/(ne slaž|svađ|posvađ)\S*/, "sloga nesloga"]];      // words that mean something together
 // words that carry a sentence but say nothing of what is asked: they count little, and a passage need not hold them
@@ -73,6 +74,8 @@ export function expand(q, hint = false) {
     sure = hit.length > 1; text = [...new Set(hit)].join(", "); if (!hit.length) { text = q.trim(); }
   } else text = spell(text);
   add(text.replace(/(^|\s)misl(im|imo|iš|ite|iti|e)(?=\s+o\s)/giu, " "), 1);      // "što da mislimo o …" asks about the thing, not about thinking
+  if (!weights.size && !foreign) for (const w of text.toLowerCase().match(/\p{L}+/gu) || []) if (OLD.has(w)) add(OLD.get(w), 1);      // "Nada" alone is hope, not the small word of "nada mnom"
+  if (!foreign && !/[čćšžđ]/i.test(q)) for (const m of q.matchAll(TWO)) add(m[0], 0.7);
   for (const [re, w] of PHRASE) if (!foreign && re.test(text.toLowerCase())) add(w, 0.6);
   for (const t of [...weights.keys()]) if (BY_STEM.get(t)?.startsWith("!")) { add(BY_STEM.get(t), 0.9); weights.set(t, 0.2); }
   const said = [...weights.keys()].filter((t) => weights.get(t) === 1 || weights.get(t) === 0.2), heavy = said.filter((t) => !LIGHT.has(t)); if (heavy.length) for (const t of said) if (LIGHT.has(t)) weights.set(t, 0.3);

@@ -1,4 +1,4 @@
-import { $, $$, HR, resume, store, T } from "./app.js";
+import { $, $$, BASE, HR, resume, store, carry, T } from "./app.js";
 import { fold as old } from "./croatian.js";
 resume($("#resume"));
 const find = $("#find"), fold = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -12,3 +12,5 @@ find?.addEventListener("input", () => {
 });
 const start = $("#start"), slug = start?.getAttribute("href").match(/read\/([^/]+)/)[1], at = slug && store.get("place." + slug);
 if (at) { start.href = at; start.innerHTML = T("Continue reading", "Nastavi čitati"); }
+// The search inside one book: the question goes to the front page in the memory of this tab, not in the address.
+$(".inside")?.addEventListener("submit", (e) => { e.preventDefault(); const q = $("input", e.target).value.trim(); if (!q) return; carry({ q, in: e.target.dataset.in }); location.href = BASE; });

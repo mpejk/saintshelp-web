@@ -40,7 +40,7 @@ FIX = {
  "imitation-of-christ": [(r"\bremainis\b", "remains"), (r"\beventh subtlety", "even the subtlety"), (r"such has have been", "such as have been")],
  "julian-revelations": [(r"thou shah not", "thou shalt not")],
  "jerome-letters": [(r"\bI shah be\b", "I shall be")],
- "cyprian-treatises": [(r"\bin in reality", "in reality"), (r"but it you are not able", "but if you are not able"), (r"\banti matter\b", "and matter"), (r"\bthat l He\b", "that He")],
+ "cyprian-treatises": [(r"our Mother6 the", "our Mother the"), (r"\bin in reality", "in reality"), (r"but it you are not able", "but if you are not able"), (r"\banti matter\b", "and matter"), (r"\bthat l He\b", "that He")],
  "cyril-catechetical-lectures": [(r"\bso an earth", "so on earth")],
  "gregory-nyssa-works": [(r"knowledge450of", "knowledge of")],
  "didache": [(r"\b6for out", "for out"), (r"thou3canst", "thou canst"), (r"the4baptizer", "the baptizer")],
@@ -49,6 +49,7 @@ FIX = {
  "damascene-holy-images": [(r"[⁰¹²³⁴-⁹]+", "")],
  "five-minute-sermons-1": [(r"\bFaster Sunday\b", "Easter Sunday"), (r"\bmast suffer\b", "must suffer"), (r"\\n—usccb\.org/bible:[^\\]*$", "")],
  "five-minute-sermons-2": [(r"\bdaring it\b", "during it"), (r"^\[Page 46 missing\].*$", "")],
+ "rolle-fire-of-love": [(r"\s*</div\d?>?\s*$", "")],
  "catherine-dialogue": [(r"‰ge Žnorme et dŽlicat", "âge énorme et délicat"), (r"\bna•ve\b", "naïve"), (r"\bin vi‰", "in viâ")],
  "gregory-nyssa-macrina": [(r"\s?\[\d{3,4} ?[A-D]\]", "")],
  "lady-poverty": [(r"\s*♦[^♦]*♦\s*", " ")],
@@ -63,6 +64,7 @@ FIX = {
 
 # misprints of the source file in headings
 HEAD = {
+ "anselm-devotions": [("Argument of the Poslogion", "Argument of the Proslogion")],
  "sulpicius-martin": [("converts a Rubber", "converts a Robber"), ("destroys/Heathen", "destroys Heathen")],
  "cassian-conferences": [("through Jack of", "through lack of"), ("whose lands lsrael", "whose lands Israel"), ("the devil i and", "the devil and"), ("value of the lost of the flesh", "value of the lust of the flesh")],
  "gregory-nyssa-macrina": [("To the Monk Olympius] [960A. Introduction", "Introduction"), (" [988C", ""), ("Body Maeks of", "Body Marks of"), ("Burial. Service", "Burial Service")],
@@ -157,9 +159,37 @@ def reprint(secs):
             if p.strip(): new.append(p.strip())
             new += [x for a, x in kinkead.AFTER if re.search(a, p)]
         sec[1] = new
+        sec[0] = [h.replace("Basic Catholic Prayers", "Prayers") for h in sec[0]]
+    # word for word against the pictures of the print (archive.org, explanationofbal00kink)
+    for old, new in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "kinkead-print.json"), encoding="utf8")):
+        hit = 0
+        for sec in secs:
+            for k, p in enumerate(sec[1]):
+                if old in p: sec[1][k] = p.replace(old, new); hit += 1
+        if hit != 1: print("!! kinkead-print: found", hit, "times:", old)
     for i, (a, _) in enumerate(kinkead.R):
         if i not in used: print("!! kinkead: correction matches nothing:", a)
     return [x for x in secs if x[1]]
+
+# The source file lacks pages 46 and 47 of this book: read from another copy of the same printing (archive.org, fiveminutesermon02paul, pictures 51 and 52)
+P46 = ["And they received the gentle answer, \"Do nothing more than that which is appointed you.\"",
+ "And the profligate Roman soldiers asked him, saying: \"What shall we do?\" And he said to them: \"Do violence to no man; neither calumniate any man, and be content with your pay.\"",
+ "We see from these answers how penance and salvation are within the reach of all. With the people—i.e., those who were of the House of Israel—St. John was more strict, saying: \"He that hath two coats let him give to him that hath none, and he that hath meat let him do in like manner.\"",
+ "Now, to every one of us penance consists in banishing from our hearts every grievous sin. This can be done by a good confession and faithful performance of what is enjoined by the confessor.",
+ "After such a preparation we cannot fail to make a worthy Christmas Communion."]
+P47 = ["Thou shalt call his name Jesus. For he shall save his people from their sins.",
+ "There is no day, my dear brethren, in the whole year which is so joyfully looked forward to as that which is now almost dawning on us. Old and young, rich and poor, good and bad, all have some happy memories of Christmas, some bright hopes attached to it, and a warm place in the heart for it. To many, it is true, this joy is only worldly; it is that, perhaps, of having a good dinner, of receiving nice presents, of meeting pleasant friends. Still, even these joys are not displeasing to our Lord; he is not angry if we are happy now, even if it is not altogether for his sake. The only pleasures which he would deny us are those which come from the breaking of his laws; specially from drunkenness and impurity, which are too apt to prevail in these holiday times.",
+ "Still, though he does not grudge us innocent pleasures, he would fain have us think more of the real joy, far above all others, which this beautiful day ought to bring us. This real and lasting joy is that on this day he, the Saviour of the world, first appeared in it; that he came on this day to free us from sin, to open the way for us to that pure happiness which alone can for ever satisfy our souls. And not only to enable us to have a claim by a late repentance to that happiness when we die, but to give us a foretaste of it now; not only to free us from sin in the next world, but to do it now and here.",
+ "What is the reason, then, my brethren, that we do not make this the first joy of our hearts on Christmas day, as our Lord wishes that we should, instead of thinking so much of those others, which should be only reminders of it? There is only one reason possible, and that is, that we do not feel the weight and burden and misery of sin as it really is; that we wish indeed to escape from its punishment, but not from itself; it is because we do not really hate our sins as they should be hated that it does not fill us with joy to remember that the divine Child was this day born to save us from them.",
+ "Yes, this is the reason why we do not feel the joy, "]
+def pages46(secs):
+    out = []
+    for path, ps in secs:
+        i = next((i for i, p in enumerate(ps) if p == "[46]" or p.endswith("received the gentle …")), None)
+        if i is None: out.append([path, ps]); continue
+        a = ps[i]; j = next(j for j, p in enumerate(ps) if p.startswith("… which should be our chief one"))
+        out += [[path, ps[:i] + [a.replace("And they received the gentle …", P46[0])] + P46[1:]], [path[:-1] + ["Sermon XII. Christmas Eve"], P47[:-1] + [P47[-1] + ps[j][2:]] + ps[j + 1:]]]
+    assert len(out) == len(secs) + 1, "pages 46 and 47"; return out
 
 def correct(slug, secs, src):
     """Called by the importer for every book that does not come from a scan."""
@@ -182,6 +212,7 @@ def correct(slug, secs, src):
         if slug == "aquinas-summa-virtues": path = [re.sub(r"\s*\[\*.*$", "", x) for x in path]
         if new: out.append([path, new])
     if slug in SPLIT: out = split(slug, out)
+    if slug == "five-minute-sermons-2": out = pages46(out)
     if slug == "kinkead-baltimore-catechism": out = reprint(out)
     for i, (a, _) in enumerate(FIX.get(slug, ())):
         if i not in used: print(f"!! {slug}: correction matches nothing: {a}")

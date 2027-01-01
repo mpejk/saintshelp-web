@@ -14,6 +14,7 @@ export function shell({ base, home, site, v, title, desc, body, page, cls = "", 
 <html lang="${lang}" data-base="${base}" data-home="${home}" data-d="${v.data}" data-m="${v.model}">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -21,7 +22,7 @@ export function shell({ base, home, site, v, title, desc, body, page, cls = "", 
 <link rel="canonical" href="${site}/${path}">${both}
 <meta name="theme-color" content="#fdfcf8"><meta name="apple-mobile-web-app-title" content="SaintsHelp">
 <link rel="icon" href="${base}icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${base}icon-180.png"><link rel="manifest" href="${base}manifest${hr ? "-hr" : ""}.webmanifest">
-<script>(function(h){function g(k){try{return localStorage.getItem("saintshelp."+k)}catch(e){}}${cls === "home" && !hr ? `var l=g("lang");if(l!=="en"&&l!=="hr")l=/^(hr|bs|sr|sh)/.test(navigator.language)?"hr":"en";if(l==="hr"&&!/[?&]q=/.test(location.search))location.replace(h.dataset.home+"hr/");` : ""}var t=g("theme"),z=g("size");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";h.dataset.theme=t;if(z)h.style.setProperty("--size",z);if(t==="dark")document.querySelector("meta[name=theme-color]").content="#17120e"})(document.documentElement)</script>
+<script>(function(h){function g(k){try{return localStorage.getItem("saintshelp."+k)}catch(e){}}${cls === "home" && !hr ? `var l=g("lang");if(l!=="en"&&l!=="hr")l=/^(hr|bs|sr|sh)/.test(navigator.language)?"hr":"en";var c;try{c=sessionStorage.getItem("saintshelp.ask")}catch(e){}if(l==="hr"&&!c&&!history.state&&!/[?&]q=/.test(location.search)&&!/^#(q=|ask)/.test(location.hash))location.replace(h.dataset.home+"hr/");` : ""}var t=g("theme"),z=g("size");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";h.dataset.theme=t;if(z)h.style.setProperty("--size",z);if(t==="dark")document.querySelector("meta[name=theme-color]").content="#17120e"})(document.documentElement)</script>
 <link rel="preload" href="${base}fonts/old-standard-tt-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${base}style.css?${v.site}">${head}
 </head>

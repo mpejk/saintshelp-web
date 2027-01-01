@@ -90,7 +90,7 @@
    "url": "https://archive.org/details/svetopismostarogainovogauvitaslog1-12ivanmatijaskaric",
    "scan": true
   },
-  "words": 558451
+  "words": 558485
  },
  {
   "slug": "sveto-pismo-poslanice-skaric",
@@ -489,7 +489,7 @@
   "dates": "oko 347. – 420.",
   "about": "Crkveni otac i naučitelj, prevoditelj Svetoga pisma",
   "translator": "O. Ivan Marković",
-  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke ispod teksta nisu prenesene. Mjesta koja se u skenu ne mogu pročitati označena su s […].",
+  "edition": "Zagreb, naklada i tisak Hrv. katol. tiskovnog družtva, 1908. Prevoditeljeve bilješke ispod teksta nisu prenesene. Mjesta koja nedostaju u prijepisu označena su s […].",
   "written": "oko 370. – 420.",
   "shelf": "fathers",
   "source": {
@@ -497,7 +497,7 @@
    "url": "https://archive.org/details/IzabranePoslaniceSv.Jeronima2.SvezakIvanMarkovic",
    "scan": true
   },
-  "words": 79181
+  "words": 79133
  },
  {
   "slug": "nasljeduj-hrista",
@@ -515,7 +515,7 @@
    "url": "https://archive.org/details/nasljeduj_hrista_1903-toma_kempenac",
    "scan": true
   },
-  "words": 53361
+  "words": 53369
  },
  {
   "slug": "duhovni-boj",
@@ -585,7 +585,7 @@
    "url": "https://archive.org/details/vjezbaj_se_u_savrsenosti_1905-alfonzo_rodriguez",
    "scan": true
   },
-  "words": 182557
+  "words": 198680
  },
  {
   "slug": "vjezbaj-se-u-savrsenosti-2",
@@ -602,7 +602,7 @@
    "url": "https://archive.org/details/vjezbaj_se_u_savrsenosti_1905-alfonzo_rodriguez",
    "scan": true
   },
-  "words": 187555
+  "words": 192391
  },
  {
   "slug": "vjezbaj-se-u-savrsenosti-3",
@@ -619,7 +619,7 @@
    "url": "https://archive.org/details/vjezbaj_se_u_krscanskoj_savrsenosti_i_kreposti_3_dio_1904-alfonzo_rodriguez",
    "scan": true
   },
-  "words": 153610
+  "words": 150747
  },
  {
   "slug": "tri-knjige-o-teznji-za-savrsenstvom",
@@ -653,7 +653,7 @@
    "url": "https://archive.org/details/pomoc_u_bolesti_prirucnik_bolesnicima_1910-martin_markov",
    "scan": true
   },
-  "words": 70083
+  "words": 70084
  },
  {
   "slug": "vjecno-klanjanje",
@@ -704,7 +704,7 @@
    "url": "https://archive.org/details/zivot_i_nauka_isusa_krista_1_bozicno_doba_1927-matija_kuluncic",
    "scan": true
   },
-  "words": 71131
+  "words": 71927
  },
  {
   "slug": "razgovor-s-bogom",
@@ -721,7 +721,7 @@
    "url": "https://archive.org/details/razgovor_s_bogom_molitvenik-cvjetko_rubetic",
    "scan": true
   },
-  "words": 46562
+  "words": 47248
  },
  {
   "slug": "zivot-i-nauka-isusa-krista-2",
@@ -781,7 +781,7 @@
   "dates": "",
   "about": "Pisac pučkih molitvenih knjiga; knjižicu, pisanu ikavicom, složio je u Szent-Istvánu za bunjevačke Hrvate",
   "translator": "",
-  "edition": "Izdavanje sedmo. Subotica, tisak Kardoša, 1892. U snimljenom primjerku nedostaju stranice 17–96 (pisme od krunice, Litanije Lauretanske, razdil o bratinstvima) i 98–109 (molitve na svetoj misi).",
+  "edition": "Izdavanje sedmo. Subotica, tisak Kardoša, 1892. U snimljenom primjerku nedostaju stranice 17–96 (pisme od krunice, Litanije Lauretanske, razdil o bratinstvima) i 99–110 (molitve na svetoj misi). U istoj je snimci ispred ove uvezana druga knjiga, koja ovdje nije prenesena.",
   "written": "",
   "shelf": "classics",
   "source": {
@@ -857,7 +857,7 @@
    "url": "https://archive.org/details/zivot_i_nauka_isusa_krista_iv-m_kuluncic",
    "scan": true
   },
-  "words": 53637
+  "words": 55116
  },
  {
   "slug": "kanizlic-promisljanja",
@@ -883,7 +883,7 @@
   "dates": "",
   "about": "Kanonici dubrovački; molitvenik je započeo Stijepo Skurla (umro prije 1890.), a dovršio ga je Vice Palunko (1842. – 1921.), poslije biskup",
   "translator": "",
-  "edition": "Dubrovnik, naklada knjižare Drag. Pretnera, 1890. U snimku nedostaju str. 81. i 82., a nekoliko riječi na str. 187. nisu čitljive ([…]). Izvornik ima dubrovački govor (prišo, dostojo, svijeh)",
+  "edition": "Dubrovnik, naklada knjižare Drag. Pretnera, 1890. U snimku nedostaju str. 81. i 82. ([…]). Izvornik ima dubrovački govor (prišo, dostojo, svijeh)",
   "written": 1890,
   "shelf": "classics",
   "source": {
@@ -891,7 +891,7 @@
    "url": "https://archive.org/details/vrt_bogoljubnosti_molitvenik_1890-stijepo_skurla",
    "scan": true
   },
-  "words": 47355
+  "words": 47358
  },
  {
   "slug": "zvoncec-nebeski",
@@ -1282,7 +1282,7 @@
    "url": "https://archive.org/details/sveti_dominik_1921-lacordaire",
    "scan": true
   },
-  "words": 63534
+  "words": 63628
  },
  {
   "slug": "sveti-ignacije-lojolski",
@@ -1316,7 +1316,7 @@
    "url": "https://archive.org/details/zivot_svetog_alojzija_gonzage_uzora_i_zastitnika_krscanske_mladezi_1891-v.cepari",
    "scan": true
   },
-  "words": 96780
+  "words": 96792
  },
  {
   "slug": "zarucnica-isusova",
@@ -1391,7 +1391,7 @@
   "title": "Miomirisni cvjetići iz života siromaška Isukrstova sv. Franje Asiškoga",
   "author": "Nepoznati franjevac",
   "dates": "14. stoljeće",
-  "about": "Legende o svetom Franji i njegovim prvim drugovima. Nekoliko redaka koji su u izvornom tisku nečitljivi označeno je s […]",
+  "about": "Legende o svetom Franji i njegovim prvim drugovima.",
   "translator": "Fra Narcis",
   "edition": "Zagreb, Tiskara i litografija C. Albrechta, 1913.",
   "written": "14. stoljeće",
@@ -1401,7 +1401,7 @@
    "url": "https://archive.org/details/miomirisni_cvjetici_1913-fra_narcis",
    "scan": true
   },
-  "words": 33958
+  "words": 34526
  },
  {
   "slug": "zivot-isusa-hrista-gudek-1",
@@ -1520,7 +1520,7 @@
    "url": "https://archive.org/details/sveti_vlaho_biskup_i_mucenik_od_sevasta_1871-stijepo_skurla",
    "scan": true
   },
-  "words": 59064
+  "words": 65149
  },
  {
   "slug": "sveta-bernardica-subiru",
@@ -1554,7 +1554,7 @@
    "url": "https://archive.org/details/sveta_terezija_od_maloga_isusa_1935",
    "scan": true
   },
-  "words": 9357
+  "words": 9368
  },
  {
   "slug": "koledar-svetaca",
@@ -1612,7 +1612,7 @@
   "title": "Cvjetnjak svetog Antuna Padovanskoga",
   "author": "Pisac nije naveden",
   "dates": "",
-  "about": "Iz molitvenika franjevaca konventualaca u Splitu: pobožnost trinaest utoraka, misa, molitve za ispovijed i pričest, devetnice, molitve za razne potrebe, blagoslovi, pouke svetog Antuna, kruh svetog Antuna i kratak život, a na kraju bratovština svetog Antuna, posebne molitve i pobožnosti, križni put, krunice, litanije i himni. Riječi koje se na snimci ne mogu pročitati označene su s […]",
+  "about": "Iz molitvenika franjevaca konventualaca u Splitu: pobožnost trinaest utoraka, misa, molitve za ispovijed i pričest, devetnice, molitve za razne potrebe, blagoslovi, pouke svetog Antuna, kruh svetog Antuna i kratak život, a na kraju bratovština svetog Antuna, posebne molitve i pobožnosti, križni put, krunice, litanije i himni. Listovi snimljenoga primjerka mjestimice su poderani ili preklopljeni; riječi koje zbog toga nedostaju označene su s […]",
   "translator": "",
   "edition": "Šesto popunjeno izdanje. Izdali oo. franjevci konventualci u Splitu; Jugoslovanska tiskarna u Ljubljani, 1934.",
   "written": "1934.",
@@ -1826,7 +1826,7 @@
    "url": "https://archive.org/details/ave_maria_molitvenik_1905-oci_kapucini_rijeka",
    "scan": true
   },
-  "words": 62780
+  "words": 62927
  },
  {
   "slug": "prava-poboznost",
@@ -1844,7 +1844,7 @@
    "url": "https://archive.org/details/propoviedi_o_nauku_krscanskom_knjiga_1890-jeronim_filipovic",
    "scan": true
   },
-  "words": 39316
+  "words": 39795
  },
  {
   "slug": "srce-marijino",
@@ -2422,7 +2422,7 @@
    "url": "https://archive.org/details/homilije_za_sve_nedjelje_1891-martin_stiglic",
    "scan": true
   },
-  "words": 124059
+  "words": 124327
  },
  {
   "slug": "propoviedi-o-nauku-krscanskom-8",
@@ -2669,7 +2669,7 @@
   "dates": "",
   "about": "Župnik u Gracu kod Vrbovca. Uz svako evanđelje stoji kratko tumačenje i pouka; raspored čitanja onaj je koji je vrijedio prije liturgijske obnove 1969.",
   "translator": "",
-  "edition": "Zagreb, Ignjat Granitz, 1904.; stranice kojih u primjerku nema dodane su iz starijega izdanja iste knjige (stariji pravopis). Čitanja, evanđelja i poučenja tiskana su redom, kako je u knjizi; oznake poglavlja i redaka ispuštene su, a nečitljiva mjesta označena su s […].",
+  "edition": "Zagreb, Ignjat Granitz, 1904.; stranice kojih u primjerku nema dodane su iz starijega izdanja iste knjige (stariji pravopis). Čitanja, evanđelja i poučenja tiskana su redom, kako je u knjizi; oznake poglavlja i redaka ispuštene su.",
   "written": "",
   "shelf": "sermons",
   "source": {
@@ -2677,7 +2677,7 @@
    "url": "https://archive.org/details/citanja_i_evandjelja_za_sve_nedjelje_i_blagdane_crkvenoga_godista_1904-djuro_simoncic",
    "scan": true
   },
-  "words": 38963
+  "words": 39189
  },
  {
   "slug": "o-pristojnom-ponasanju-i-o-cistoci",

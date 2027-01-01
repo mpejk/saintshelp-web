@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """After corrections in the texts: the sayings of library/hr/days.txt get the corrected words.
 
-  python3 pipeline/hr_follow.py OLD_TEXTS          OLD_TEXTS: a copy of library/hr/texts/ from before (the same paragraphs, line by line)"""
+  python3 pipeline/hr_follow.py OLD_TEXTS          OLD_TEXTS: a copy of library/hr/texts/ from before"""
 import difflib, json, os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); OLD = sys.argv[1] if len(sys.argv) > 1 else ""; NEW = R + "/library/hr/texts"
 flat = lambda l: re.sub(r"\s+", " ", l.replace("\\n", " ")).strip()
@@ -15,9 +15,16 @@ class Book:
     def __init__(self, slug):
         r = lambda d: [flat(l) for l in open(f"{d}/{slug}.txt", encoding="utf8").read().split("\n")]
         self.a, self.b = r(OLD), r(NEW)
-        if len(self.a) != len(self.b):                                                                # Scripture with verses put back: the same verse of the same chapter
+        if len(self.a) != len(self.b) and any(k for k, _ in keys(self.b)):                            # Scripture with verses put back: the same verse of the same chapter
             b = {k: l for k, l in keys(self.b) if k}; self.b = [b.get(k, l) for k, l in keys(self.a)]
-        assert len(self.a) == len(self.b), slug + ": not the same paragraphs"; self.changed = [i for i, (x, y) in enumerate(zip(self.a, self.b)) if x != y]
+        elif len(self.a) != len(self.b):                                                              # paragraphs put back: each old one beside the new one that holds most of its words
+            out = []
+            for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, self.a, self.b, autojunk=False).get_opcodes():
+                for i in range(i1, i2):
+                    if op == "equal": out.append(self.b[j1 + i - i1]); continue
+                    w = set(self.a[i].split(" ")); out.append(max(self.b[j1:j2], key=lambda l: len(w & set(l.split(" "))) / (len(w) + 1), default=self.a[i]))
+            self.b = out
+        self.changed = [i for i, (x, y) in enumerate(zip(self.a, self.b)) if x != y]
     def follow(self, w, whole=False):
         w = flat(w)
         for i in self.changed:

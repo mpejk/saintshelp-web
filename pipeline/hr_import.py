@@ -232,8 +232,11 @@ if __name__ == "__main__":
             import hr_second; t, seen, log, _ = hr_second.second(t, hr_second.reading(f"{root}/hr/txt/{o['second']}.txt"), W, o.get("names", []), hr_second.Pairs(root)); hr_second.remember(slug, seen); print("   second reading:", dict(log))
         import hr_proof, hr_tidy; T = hr_proof.apply(slug, "\n".join(t) + "\n", json.load(open(hr_proof.FILE, encoding="utf8")).get(slug, []))[0]
         if not slug.startswith("sveto-pismo"): T = hr_tidy.rules(T, W)[0]
+        import hr_restored; T, lost = hr_restored.apply(slug, T); f = f"{LIB}/texts/{slug}.txt"
+        for x in lost: print("!! restored text has lost its place:", x)
+        if os.path.exists(f): hr_restored.report(slug, open(f, encoding="utf8").read(), T)
         t = T.rstrip("\n").split("\n")
-        open(f"{LIB}/texts/{slug}.txt", "w", encoding="utf8").write(T)
+        open(f, "w", encoding="utf8").write(T)
         ps = [l for l in t if l and not l.startswith("# ")]; bad = [doubtful(p, W) for p in ps]; n = sum(len(p.split()) for p in ps)
         print(f"{slug}: {n} words, {sum(l.startswith('# ') for l in t)} sections, {len(ps)} paragraphs, {sum(not b for b in bad) * 100 // max(1, len(ps))}% without a doubtful word")
         if "--check" in opts:
