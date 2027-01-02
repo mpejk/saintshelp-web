@@ -94,6 +94,7 @@ export class Search {
 
   // q: the question; scope: "" | shelf | book slug; embed: text → vector (left out while the model is loading)
   async search(q, { scope = "", hint = false, embed = null, max = 25, always = false, W = { ...WEIGHT, ...this.meta.weight } } = {}) {
+    q = q.replace(/^[\s„“”"»«]+|[\s„“”"»«.…]+$/g, "") || q;        // copied with its quotation marks or a full stop, it is the same question
     const named = scope ? null : await this.whose(q), { only, ...who } = named || {}, ask = named ? named.ask : q;
     if (named?.kind === "none") return { ids: [], who, text: q, foreign: false, sem: null, best: [], like: [] };
     const inScope = (b) => !scope || b.shelf === scope || b.slug === scope, mask = only && this.mask(only), may = (i) => !mask || mask[i];

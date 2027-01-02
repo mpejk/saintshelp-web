@@ -51,6 +51,11 @@ test("Jews and walls: both are looked for when the marks are left out, and only 
   for (const q of ["Židovi", "Tko su Židovi?", "Tko su zidovi?"]) assert.match(text(await e.search(q), 3), /židov|žudij|jevrej/i, q);
   for (const q of ["Kako su srušeni jerihonski zidovi?", "Kako je pao Jerihon?"]) assert.match(e.texts[(await e.search(q)).ids[0]], /jeri[hk]/i, q);
 });
+test("the question printed on the blog is met by the sentence of Kempis printed there", async () => {
+  for (const q of ["Stalno gledam u mobitel", "stalno gledam u mobitel", "Stalno gledam u mobitel.", "„Stalno gledam u mobitel“", "Stalno gledam u mobitel?"]) {
+    const r = await e.search(q); assert.equal(e.bookOf(r.ids[0]).slug, "nasljeduj-hrista", q); assert.match(e.texts[r.ids[0]], /Otkad ti je milo kadšto novosti slušati, od tada ti je nemir u srcu podnositi\./, q); assert(!r.far, q);
+  }
+});
 test("the passage of Kempis on wanting to hear what is new comes first", async () => {
   const r = await e.search("Nemir u srcu zbog novosti"); assert.equal(e.bookOf(r.ids[0]).slug, "nasljeduj-hrista"); assert.match(e.texts[r.ids[0]], /novosti slušati, od tada ti je nemir u srcu/);
 });
